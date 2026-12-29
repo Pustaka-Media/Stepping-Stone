@@ -2,6263 +2,3051 @@
 
 <h2>Daftar Bab Buku 09</h2>
 
-<p><strong>Batas Cakupan:</strong> Doppler cooling; red detuning; keseimbangan Doppler; MOT enam sinar; aplikasi optik kisi dan atom ultradingin. TIDAK membahas kondensasi Bose-Einstein lebih jauh (dibahas di cabang Fisika Kuantum)</p>
+<p><strong>Batas Cakupan:</strong> Doppler cooling; red detuning; keseimbangan Doppler; MOT enam sinar; aplikasi optik kisi dan atom ultradingin. TIDAK membahas kondensasi Bose-Einstein lebih jauh (dibahas di cabang Fisika Kuantum).</p>
+
+<h2>Daftar Pustaka Utama</h2>
+
+<ol>
+
+  <li>Foot, C. J. (2005). <em>Atomic Physics</em> (Oxford Master Series in Physics). Oxford University Press. ISBN 978-0-19-850696-6. <a href="https://global.oup.com/academic/product/atomic-physics-9780198506966">https://global.oup.com/academic/product/atomic-physics-9780198506966</a></li>
+
+  <li>Metcalf, H. J., &amp; van der Straten, P. (1999). <em>Laser Cooling and Trapping</em> (Graduate Texts in Contemporary Physics). Springer. ISBN 978-0-387-98728-6. <a href="https://www.vitalsource.com/products/laser-cooling-and-trapping-harold-j-metcalf-peter-van-v9781461214700">https://www.vitalsource.com/products/laser-cooling-and-trapping-harold-j-metcalf-peter-van-v9781461214700</a></li>
+
+</ol>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)</h2></summary>
+<summary><h2>Bab 1: Momentum Foton dan Tekanan Radiasi Optik</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan dasar mekanis interaksi cahaya resonan dengan atom dua tingkat yang menghasilkan gaya hamburan terarah.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>A. Gaya hamburan radiasi pada atom dua tingkat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung besar gaya hamburan tunak dari laju absorpsi foton dan emisi spontan pada atom dua tingkat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Transisi siklik tertutup antara tingkat dasar dan tereksitasi</li>
+    <li>Arah momentum absorpsi searah vektor gelombang laser</li>
+    <li>Rerata momentum emisi spontan bernilai nol per siklus</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Gaya hamburan F_scatt menyatakan transfer momentum rata-rata per satuan waktu ke atom. Vektor gelombang k = 2π/λ menentukan arah dan skala momentum foton.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>F_scatt = ħk Γ ρ_ee = (ħk Γ / 2) [s_0 / (1 + s_0 + (2δ/Γ)²)]. Langkah: tentukan s_0 = I/I_sat, hitung detuning ternormalisasi 2δ/Γ, lalu kalikan energi momentum foton.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada resonansi (δ = 0) dengan s_0 = 1 untuk Rb-87 (λ = 780,24 nm, Γ/2π = 6,065 MHz), F_scatt = ħkΓ/4 = 8,09 × 10^-21 N. Latihan: Hitung F_scatt saat s_0 = 2 dan δ = 0. Kunci: 1,08 × 10^-20 N.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT). Ruang subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup gaya dipol konservatif dari gradien intensitas laser jauh dari resonansi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT). Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjadi fondasi bagi perhitungan percepatan maksimum dan efek Doppler pada bab berikutnya.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
+  <summary><h3>B. Momentum foton tunggal dan laju pentalan atom</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menentukan perubahan kecepatan atom akibat satu kali absorpsi foton pada transisi D2 alkali.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Momentum foton p = h/λ pada panjang gelombang optik</li>
+    <li>Kekekalan momentum linear saat penyerapan tunggal</li>
+    <li>Kecepatan pentalan v_r sebagai kuantum perubahan laju atom</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kecepatan pentalan v_r = ħk/m menunjukkan seberapa besar laju atom berubah saat menyerap satu foton. Besaran ini kecil dibandingkan kecepatan termal ruang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>v_r = h / (m λ). Langkah: hitung massa isotop dalam kg dari satuan massa atom, kemudian bagi konstanta Planck dengan hasil kali massa dan panjang gelombang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT) diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Untuk Rb-87 pada λ = 780,24 nm (m = 86,909 u), v_r = 5,88 mm/s. Latihan: Hitung v_r untuk Na-23 pada λ = 589,16 nm. Kunci: 29,46 mm/s.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas pentalan non-relativistik pada satu dimensi propagasi foton.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT) dengan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melengkapi analisis gaya hamburan dengan skala diskrit tiap peristiwa serapan.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>C. Persamaan Bloch optik dan populasi keadaan tereksitasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menurunkan populasi tunak keadaan tereksitasi ρ_ee dari persamaan gerak matriks kerapatan dua tingkat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Frekuensi Rabi Ω sebagai ukuran kuat kopling medan listrik</li>
+    <li>Laju peluruhan spontan Γ pada suku diagonal</li>
+    <li>Konstanta koherensi optik dan solusi tunak dρ/dt = 0</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Matriks kerapatan ρ merangkum populasi (ρ_gg, ρ_ee) dan koherensi fase (ρ_ge, ρ_eg). Detuning laser δ = ω_L - ω_0 mengukur simpangan frekuensi terhadap resonansi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>ρ_ee = (Ω²/4) / (δ² + Γ²/4 + Ω²/2). Langkah: substitusi Ω² = s_0 Γ²/2, kemudian sederhanakan penyebut ke bentuk Lorentzian yang diperlebar daya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Bila Ω = Γ dan δ = 0, ρ_ee = (1/4)/(1/4 + 1/2) = 0,333. Latihan: Tentukan ρ_ee ketika Ω = Γ dan δ = Γ/2. Kunci: 0,250.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT). Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Asumsi aproksimasi gelombang putar (RWA) berlaku untuk detuning kecil dibanding ω_0.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Hasil ρ_ee langsung dipakai dalam rumus gaya hamburan radiasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>D. Parameter saturasi intensitas dan lebar garis alami</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan ambang intensitas saturasi I_sat dan pelebaran daya profil absorpsi Lorentzian.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Definisi I_sat = πhcΓ/(3λ³) dari laju emisi spontan</li>
+    <li>Hubungan lebar penuh setengah maksimum FWHM dengan s_0</li>
+    <li>Batas jenuh ρ_ee menuju 0,5 pada intensitas sangat tinggi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Intensitas saturasi I_sat menandai titik ketika laju stimulasi sebanding dengan peluruhan spontan. Parameter saturasi s_0 = I/I_sat bersifat tak berdimensi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Γ_eff = Γ √(1 + s_0). Langkah: hitung I_sat dari λ dan waktu hidup τ = 1/Γ, tentukan s_0 = I/I_sat, lalu evaluasi lebar garis efektif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT) yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem orde ikatan setengah kali (nb-na); He2 berorde nol diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Untuk Rb-87 dengan I_sat = 1,67 mW/cm² dan I = 5,01 mW/cm², s_0 = 3,00 sehingga Γ_eff = 2Γ = 12,13 MHz. Latihan: Tentukan s_0 agar Γ_eff = 3Γ. Kunci: s_0 = 8,00.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pelebaran Doppler akibat gerak termal kolektif uap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan dasar penentuan lebar garis efektif pada pendinginan molasses.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>E. Hamburan spontan versus emisi terstimulasi dalam pendinginan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membedakan peran disipatif emisi spontan dengan sifat reversibel emisi terstimulasi pada gerak atom.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Transfer momentum searah pada absorpsi dari berkas laser</li>
+    <li>Sifat isotropik emisi spontan yang merata nol</li>
+    <li>Penghapusan energi kinetik melalui siklus absorpsi-emisi spontan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Hamburan spontan bersifat ireversibel karena foton dipancarkan ke sudut ruang acak 4π steradian. Emisi terstimulasi memancarkan foton searah berkas sehingga tidak membuang momentum.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Δp_siklus = ħk - ħk_s, dengan nilai harap ⟨ħk_s⟩ = 0. Langkah: bandingkan perubahan energi kinetik total dan fluktuasi kuadrat momentum untuk N siklus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk melambatkan atom Rb-87 dari v = 300 m/s dengan v_r = 5,88 mm/s dibutuhkan N = v/v_r = 51.020 foton. Latihan: Hitung jumlah foton untuk mengurangi laju sebesar 120 m/s. Kunci: 20.408 foton.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya meninjau proses pada satu sumbu linear sebelum masuk ke ruang tiga dimensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT) untuk dipakai pada bab berikutnya, "Teknik analisis terkait red detuning". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem orde ikatan setengah kali (nb-na); He2 berorde nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Menghubungkan sifat kuantum emisi spontan dengan difusi momentum di Bab 3.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Batas percepatan maksimum gaya radiasi untuk Rubidium-87</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung percepatan deselerasi maksimum a_max dan panjang lintasan henti minimum atom alkali.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas asimtotik laju hamburan Γ/2 saat s_0 tak hingga</li>
+    <li>Skala percepatan a_max dalam satuan gravitasi g</li>
+    <li>Panjang henti balok atom termal dari kinematika lurus</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Percepatan maksimum a_max tercapai ketika ρ_ee jenuh pada 0,5. Gaya tidak dapat melampaui ħkΓ/2 karena waktu hidup keadaan tereksitasi membatasi siklus emisi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>a_max = ħkΓ / (2m); L_min = v_0² / (2 a_max). Langkah: evaluasi a_max dalam m/s², lalu hitung jarak minimum menghentikan atom dari laju awal v_0.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk Rb-87, a_max = 1 × 10^5 m/s² (sekitar 1 × 10^4 g). Dari v_0 = 300 m/s, L_min = 40,1 cm. Latihan: Hitung L_min untuk v_0 = 200 m/s. Kunci: 17,8 cm.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Abaikan pergeseran frekuensi Doppler selama perlambatan yang kelak diatasi Zeeman slower.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 1 sekaligus menjembatani kebutuhan red detuning pada Bab 2.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Teknik analisis terkait red detuning</h2></summary>
+<summary><h2>Bab 2: Efek Doppler Optik dan Red Detuning</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui besaran penentu dan hubungan dasar red detuning; Bukti, data, dan contoh pendukung red detuning; Batas keabsahan dan kegagalan model red detuning; Salah tafsir yang lazim mengenai red detuning. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait red detuning sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan cara frekuensi laser digeser ke bawah resonansi agar atom bergerak menyerap foton dari arah hadapan.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar red detuning</h3></summary>
+  <summary><h3>A. Pergeseran frekuensi Doppler untuk berkas laser berlawanan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan red detuning secara tepat dalam rangkaian teknik analisis terkait red detuning. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai red detuning — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merumuskan frekuensi efektif yang dirasakan atom bergerak relatif terhadap dua berkas kontra-propagasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait red detuning</li>
-    <li>Pokok hubungan dasar red detuning pada subbab ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dimensi hitung terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Atom menghadap berkas mengalami pergeseran frekuensi biru</li>
+    <li>Atom menjauhi berkas mengalami pergeseran frekuensi merah</li>
+    <li>Detuning efektif δ_eff = δ ∓ k·v</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti red detuning sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Unsur istilah yang menyusunnya (red detuning) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait red detuning umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Efek Doppler non-relativistik menggeser frekuensi sudut cahaya sebesar -k·v pada kerangka diam atom. Tanda negatif berlaku untuk berkas yang merambat berlawanan dengan kecepatan v.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur red detuning diringkas oleh pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi red detuning pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>δ_+ = δ - kv (berkas lawan arah v &gt; 0); δ_- = δ + kv (berkas searah). Langkah: kalikan k = 2π/λ dengan komponen kecepatan v_z.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus red detuning dari awal sampai akhir: rumusan soal, penerapan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP pada red detuning, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data red detuning yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang red detuning dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk Rb-87 (λ = 780,24 nm) dan v_z = 5 m/s, Δν_D = v_z/λ = 6,41 MHz. Latihan: Hitung Δν_D saat v_z = 2,5 m/s. Kunci: 3,20 MHz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait red detuning. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung red detuning") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mencakup Doppler orde pertama (v/c sangat kecil).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, red detuning meletakkan bekal bagi seluruh rangkaian teknik analisis terkait red detuning. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung red detuning", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil red detuning sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada red detuning rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait red detuning. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjadi input utama bagi model gaya hambat pada subbab berikutnya.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung red detuning</h3></summary>
+  <summary><h3>B. Makna fisis red detuning terhadap resonansi transisi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan red detuning secara tepat dalam rangkaian teknik analisis terkait red detuning. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai red detuning — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menganalisis alasan frekuensi laser harus berada di bawah resonansi (δ &lt; 0) untuk menghasilkan pendinginan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam teknik analisis terkait red detuning</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung red detuning pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Resonansi selektif kecepatan bagi atom yang datang mendekat</li>
+    <li>Penekanan absorpsi foton dari berkas pendorong belakang</li>
+    <li>Peran blue detuning yang justru memicu pemanasan termal</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: red detuning dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Pembaca dikenalkan pada kosakata pokoknya — red detuning — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait red detuning, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Red detuning berarti ω_L &lt; ω_0 sehingga δ = ω_L - ω_0 bernilai negatif. Kondisi ini memastikan atom yang bergerak menuju sumber laser tergeser lebih dekat ke puncak resonansi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada red detuning bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal red detuning dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Syarat resonansi: δ - kv = 0, memberikan v_res = δ/k &lt; 0 pada berkas +z. Langkah: periksa tanda δ sebelum mengevaluasi gaya bersih.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait red detuning diambil kasus yang memuat red detuning, lalu red detuning dikerjakan mengikuti pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data red detuning dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga red detuning harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Saat δ/2π = -6,065 MHz pada Rb-87, atom dengan laju |v| = 4,73 m/s berada tepat pada puncak resonansi berkas depan. Latihan: Hitung |v_res| jika δ/2π = -12,13 MHz. Kunci: 9,46 m/s.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait red detuning. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar red detuning") dan subbab berikutnya ("Batas keabsahan dan kegagalan model red detuning") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pergeseran AC Stark akibat intensitas laser tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar red detuning" sebagai bekal masuk; tanpa bekal itu, red detuning kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model red detuning", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait red detuning dengan pakem orde ikatan setengah kali (nb-na); He2 berorde nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjelaskan asal gaya pendingin berlawanan arah kecepatan.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model red detuning</h3></summary>
+  <summary><h3>C. Gaya hambat linear pada atom bergerak lambat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan red detuning secara tepat dalam rangkaian teknik analisis terkait red detuning. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok red detuning tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menurunkan pendekatan linear F(v) ≈ -βv dari selisih dua gaya hamburan berlawanan arah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait red detuning</li>
-    <li>Pokok kegagalan model red detuning pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Ekspansi Taylor orde pertama untuk |kv| jauh di bawah Γ</li>
+    <li>Penjumlahan aljabar F_+ dan F_- dengan s_0 identik</li>
+    <li>Kestabilan gaya pemulih kecepatan menuju v = 0</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah red detuning, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — red detuning — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait red detuning. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Gaya total pada atom merupakan superposisi dorongan dua berkas kontra-propagasi. Di sekitar v = 0, kemiringan kurva gaya bernilai negatif saat δ &lt; 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks red detuning.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada red detuning, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>F_tot(v) = F_+(v) - F_-(v) ≈ 8 ħk² s_0 (δ/Γ) v / [1 + s_0 + (2δ/Γ)²]². Langkah: evaluasi faktor dalam kurung untuk nilai δ dan s_0 yang diberikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait red detuning yang memuat red detuning: diketahui dan ditanyakan ditulis lebih dulu, pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan diterapkan pada red detuning baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada red detuning diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada red detuning, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada δ = -Γ/2 dan s_0 = 1, penyebut kuadrat bernilai 9 sehingga F/v = -4ħk²/9. Untuk Rb-87, nilai ini -2,05 × 10^-21 N·s/m. Latihan: Hitung F(v) pada v = 0,2 m/s. Kunci: -4,10 × 10^-22 N.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait red detuning. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung red detuning") dan subbab berikutnya ("Salah tafsir yang lazim mengenai red detuning") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pendekatan linear hanya akurat untuk laju atom |v| &lt; Γ/(4k).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung red detuning" sebagai bekal masuk; tanpa bekal itu, red detuning kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai red detuning", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Membentuk dasar definisi koefisien gesek β pada subbab D.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai red detuning</h3></summary>
+  <summary><h3>D. Koefisien gesek optik beta dan waktu redaman</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan red detuning secara tepat dalam rangkaian teknik analisis terkait red detuning. Pada akhir subbab, pembaca sanggup membedakan red detuning dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait red detuning.</p>
+  <p>Menghitung konstanta gesek β dan waktu relaksasi kecepatan τ_d = m/β pada molasses satu dimensi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai red detuning dalam teknik analisis terkait red detuning</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; kerangka kerja terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Hubungan F = -βv dengan persamaan gerak dv/dt = -(β/m)v</li>
+    <li>Nilai maksimum β pada detuning δ = -Γ/2</li>
+    <li>Skala waktu pendinginan orde puluhan mikrodetik</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: red detuning dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Pembaca dikenalkan pada kosakata pokoknya — red detuning — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait red detuning, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Koefisien gesek optik β (N·s/m) analog dengan hambatan viskos cairan kental. Waktu redaman τ_d menyatakan lama waktu laju atom menyusut ke 1/e nilai awalnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada red detuning bertumpu pada pakem cabang ini: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal red detuning dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>β = -4 ħk² s_0 (2δ/Γ) / [1 + s_0 + (2δ/Γ)²]²; τ_d = m/β. Langkah: periksa positifnya β saat δ &lt; 0, lalu bagi massa atom dengan β.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait red detuning diambil kasus yang memuat red detuning, lalu red detuning dikerjakan mengikuti pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data red detuning dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga red detuning harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada s_0 = 0,5 dan δ = -Γ/2 untuk Rb-87, β = 1,56 × 10^-21 N·s/m sehingga τ_d = m/β = 92,4 μs. Latihan: Hitung laju sisa dari v_0 = 1 m/s setelah 92,4 μs. Kunci: 0,368 m/s.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait red detuning dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model red detuning") dan subbab berikutnya ("Pertanyaan terbuka terkait red detuning") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengabaikan pemanasan difusi stokastik yang dibahas pada Bab 3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model red detuning" sebagai bekal masuk; tanpa bekal itu, red detuning kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait red detuning", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait red detuning dengan pakem orde ikatan setengah kali (nb-na); He2 berorde nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada red detuning, kekeliruan khas pembaca adalah tertukar antara red detuning dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Diterapkan langsung pada persamaan kesetimbangan Doppler.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait red detuning</h3></summary>
+  <summary><h3>E. Rentang kecepatan tangkap dari profil Lorentzian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan red detuning secara tepat dalam rangkaian teknik analisis terkait red detuning. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok red detuning tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memperkirakan batas kecepatan tangkap atom v_c tempat gaya hambat mencapai nilai puncak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait red detuning dalam teknik analisis terkait red detuning</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Lebar profil kecepatan sebanding dengan Γ/(2k)</li>
+    <li>Pengaruh pelebaran daya s_0 terhadap lebar tangkap</li>
+    <li>Kegagalan pengereman atom cepat di luar kurva Lorentzian</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: red detuning dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — red detuning — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait red detuning, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kecepatan tangkap v_c adalah laju terbesar tempat atom masih merasakan perlambatan signifikan dari pasangan berkas molasses. Atom di atas v_c melintas tanpa tertangkap.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada red detuning bertumpu pada pakem cabang ini: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal red detuning dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>v_c ≈ Γ √(1 + s_0) / (2k). Langkah: hitung Γ/(2k) dalam m/s lalu kalikan faktor pelebaran daya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait red detuning diambil kasus yang memuat red detuning, lalu red detuning dikerjakan mengikuti pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data red detuning dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga red detuning harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Untuk Rb-87 pada s_0 = 0, v_c ≈ 2,37 m/s; saat s_0 = 3, v_c ≈ 4,73 m/s. Latihan: Tentukan v_c untuk Na-23 (λ = 589,16 nm, Γ/2π = 9,795 MHz) pada s_0 = 0. Kunci: 2,89 m/s.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait red detuning dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai red detuning") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan red detuning") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku untuk molasses murni tanpa gradien medan magnet.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai red detuning" sebagai bekal masuk; tanpa bekal itu, red detuning kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan red detuning", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait red detuning dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan red detuning</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan red detuning secara tepat dalam rangkaian teknik analisis terkait red detuning. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil red detuning dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan red detuning dalam teknik analisis terkait red detuning</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: red detuning dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Unsur istilah yang menyusunnya (red detuning) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait red detuning umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada red detuning bertumpu pada pakem cabang ini: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal red detuning dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait red detuning diambil kasus yang memuat red detuning, lalu red detuning dikerjakan mengikuti pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data red detuning dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga red detuning harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait red detuning. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait red detuning") dan subbab berikutnya ("Sintesis sementara mengenai red detuning") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait red detuning" sebagai bekal masuk; tanpa bekal itu, red detuning kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai red detuning", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait red detuning dengan pakem holografi merekam amplitudo dan fase sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada red detuning, kekeliruan khas pembaca adalah tertukar antara red detuning dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai red detuning</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan red detuning secara tepat dalam rangkaian teknik analisis terkait red detuning. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok red detuning tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai red detuning dalam teknik analisis terkait red detuning</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah red detuning, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Istilah penyusunnya — red detuning — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait red detuning. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks red detuning.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada red detuning, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait red detuning yang memuat red detuning: diketahui dan ditanyakan ditulis lebih dulu, pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR diterapkan pada red detuning baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada red detuning diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada red detuning, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait red detuning. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan red detuning") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan red detuning" sebagai bekal masuk; tanpa bekal itu, red detuning kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait red detuning untuk dipakai pada bab berikutnya, "MOT enam sinar". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Berlanjut ke kajian keseimbangan pemanasan-pendinginan pada Bab 3.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: MOT enam sinar</h2></summary>
+<summary><h2>Bab 3: Molasses Optik Satu Dimensi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui pengertian MOT enam sinar dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar MOT enam sinar; Mekanisme MOT enam sinar langkah demi langkah; Bukti, data, dan contoh pendukung MOT enam sinar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan MOT enam sinar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas keseimbangan gaya viskos dan pemanasan difusi momentum dari emisi spontan acak.</p>
 
   <details>
-  <summary><h3>A. Pengertian MOT enam sinar dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Konfigurasi dua berkas laser kontra-propagasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian MOT enam sinar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok MOT enam sinar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan tata letak optik dua sinar berlawanan arah dengan intensitas dan detuning seragam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian MOT enam sinar dalam MOT enam sinar</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kolimasi diameter berkas agar menutupi volume interaksi</li>
+    <li>Penyeimbangan daya optik melalui pembagi berkas polarisasi</li>
+    <li>Dampak ketidakseimbangan intensitas terhadap kecepatan hanyut</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: MOT enam sinar dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Unsur istilah yang menyusunnya (MOT enam sinar) diurai lebih dulu, sebab kekeliruan pada MOT enam sinar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Molasses optik 1D dibentuk oleh dua gelombang datar dengan vektor gelombang +k dan -k. Atom merasakan lingkungan seperti cairan kental yang meredam laju gerak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada MOT enam sinar bertumpu pada pakem cabang ini: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal MOT enam sinar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>ΔI/I = (I_+ - I_-)/(I_+ + I_-); laju hanyut v_d ≈ (ΔI/I) Γ/(4k). Langkah: hitung rasio ketidakseimbangan intensitas lalu kalikan skala kecepatan alami.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi MOT enam sinar diambil kasus yang memuat MOT enam sinar, lalu MOT enam sinar dikerjakan mengikuti pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data MOT enam sinar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga MOT enam sinar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Ketidakseimbangan daya 2% pada Rb-87 (Γ/4k = 1,18 m/s) menimbulkan v_d = 0,024 m/s. Latihan: Berapa v_d bila ΔI/I = 5%? Kunci: 0,059 m/s.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam MOT enam sinar. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar MOT enam sinar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup efek interferensi polarisasi spasial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, MOT enam sinar meletakkan bekal bagi seluruh rangkaian MOT enam sinar. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar MOT enam sinar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan MOT enam sinar dengan pakem orde ikatan setengah kali (nb-na); He2 berorde nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mendasari analisis keseimbangan gaya dan difusi momentum berikutnya.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar MOT enam sinar</h3></summary>
+  <summary><h3>B. Keseimbangan gaya hamburan terhadap kecepatan atom</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian MOT enam sinar. Pada akhir subbab, pembaca sanggup membedakan MOT enam sinar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam MOT enam sinar.</p>
+  <p>Memetakan kurva gaya total F(v) lengkap terhadap kecepatan dan menentukan stabilitas titik nol.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam MOT enam sinar</li>
-    <li>Pokok hubungan dasar MOT enam sinar pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Penjumlahan profil Lorentzian simetris di +δ/k dan -δ/k</li>
+    <li>Kemiringan negatif stabil di sekitar titik asal v = 0</li>
+    <li>Rentang kecepatan di mana gaya hambat turun menjadi setengah puncak</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah MOT enam sinar, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — MOT enam sinar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di MOT enam sinar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada plot F(v) terhadap v, dua puncak berlawanan tanda muncul di sekitar ±δ/k. Titik setimbang v = 0 bersifat stabil karena simpangan kecil selalu ditarik kembali.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks MOT enam sinar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada MOT enam sinar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>dF/dv|_{v=0} = -β &lt; 0 (stabil). Langkah: evaluasi F pada v = 0,5 m/s, 2 m/s, dan 5 m/s untuk memastikan transisi dari rezim linear ke peluruhan ekor.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang MOT enam sinar yang memuat MOT enam sinar: diketahui dan ditanyakan ditulis lebih dulu, pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm diterapkan pada MOT enam sinar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada MOT enam sinar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada MOT enam sinar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada δ = -Γ/2 dan s_0 = 1 untuk Rb-87, F(v) memuncak di v ≈ -2,37 m/s sebesar +0,27 ħkΓ. Latihan: Tentukan tanda F(v) saat v = +3 m/s pada δ &lt; 0. Kunci: Negatif (mengerem).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini MOT enam sinar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian MOT enam sinar dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme MOT enam sinar langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku pada intensitas rendah hingga sedang di mana aproksimasi penjumlahan tak koheren sah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian MOT enam sinar dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, MOT enam sinar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme MOT enam sinar langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem orde ikatan setengah kali (nb-na); He2 berorde nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada MOT enam sinar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghubungkan stabilitas mekanik dengan model difusi termal.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme MOT enam sinar langkah demi langkah</h3></summary>
+  <summary><h3>C. Fluktuasi momentum dari emisi spontan acak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian MOT enam sinar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai MOT enam sinar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung gerak acak (random walk) momentum atom akibat arah emisi spontan yang isotropik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme MOT enam sinar langkah demi langkah dalam MOT enam sinar</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Rerata langkah momentum bernilai nol tetapi varians positif</li>
+    <li>Laju pertumbuhan kuadrat momentum d⟨p²⟩/dt</li>
+    <li>Peran emisi spontan sebagai sumber pemanasan intrinsik</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti MOT enam sinar sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Istilah penyusunnya — MOT enam sinar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam MOT enam sinar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Meskipun rata-rata gaya emisi spontan nol, nilai harap kuadratnya tidak nol. Setiap siklus absorpsi dan emisi menambah energi kinetik acak sebesar (ħk)²/m.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur MOT enam sinar diringkas oleh pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi MOT enam sinar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>⟨Δp²⟩ = N (ħk)² (1 + α), dengan α faktor geometri emisi dipol (rata-rata 1). Langkah: kalikan total laju hamburan R_scatt dari kedua berkas dengan (ħk)².</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus MOT enam sinar dari awal sampai akhir: rumusan soal, penerapan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis pada MOT enam sinar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data MOT enam sinar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang MOT enam sinar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk Rb-87 dengan R_scatt = 10^7 s^-1 per berkas, total laju perubahan ⟨p²⟩ adalah 4 × 10^7 (ħk)² s^-1. Latihan: Hitung peningkatan laju rms v_rms selama 100 μs dari keadaan diam. Kunci: 0,37 m/s.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam MOT enam sinar. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar MOT enam sinar") dan subbab berikutnya ("Bukti, data, dan contoh pendukung MOT enam sinar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengabaikan korelasi foton sub-Poissonian yang kecil pada s_0 rendah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar MOT enam sinar" sebagai bekal masuk; tanpa bekal itu, MOT enam sinar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung MOT enam sinar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil MOT enam sinar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada MOT enam sinar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam MOT enam sinar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menghasilkan koefisien difusi D_p pada subbab selanjutnya.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung MOT enam sinar</h3></summary>
+  <summary><h3>D. Koefisien difusi momentum dan pemanasan atomik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian MOT enam sinar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil MOT enam sinar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menentukan nilai koefisien difusi D_p dan laju kenaikan energi kinetik dalam molasses optik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam MOT enam sinar</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung MOT enam sinar pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Definisi D_p = (1/2) d⟨p²⟩/dt untuk difusi 1D</li>
+    <li>Kontribusi absorpsi dan emisi spontan pada D_p</li>
+    <li>Laju pemanasan termal dE/dt = D_p / m</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti MOT enam sinar sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Pembaca dikenalkan pada kosakata pokoknya — MOT enam sinar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di MOT enam sinar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Koefisien difusi momentum D_p (kg²·m²/s³) mengukur kecepatan penyebaran distribusi momentum. Nilai D_p berbanding lurus dengan intensitas total cahaya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur MOT enam sinar diringkas oleh pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi MOT enam sinar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>D_p = (ħk)² (R_+ + R_-) ≈ ħ²k² Γ s_0 / [1 + s_0 + (2δ/Γ)²]. Langkah: substitusi s_0 dan 2δ/Γ pada kondisi setimbang v ≈ 0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus MOT enam sinar dari awal sampai akhir: rumusan soal, penerapan pakem orde ikatan setengah kali (nb-na); He2 berorde nol pada MOT enam sinar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data MOT enam sinar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang MOT enam sinar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk Rb-87 pada s_0 = 0,2 dan δ = -Γ/2, penyebut bernilai 2,2 sehingga D_p = 0,091 ħ²k²Γ. Latihan: Hitung dE/dt = D_p/m dalam satuan μK/ms (bagi k_B). Kunci: 34,9 μK/ms.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam MOT enam sinar. Ruang subbab sebelumnya ("Mekanisme MOT enam sinar langkah demi langkah") dan subbab berikutnya ("Penerapan MOT enam sinar pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Asumsi s_0 kecil sehingga suku fluktuasi emisi terstimulasi dapat diabaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme MOT enam sinar langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, MOT enam sinar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan MOT enam sinar pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil MOT enam sinar sebagai bahan mentahnya.</p>
+  <p>Dipasangkan dengan β untuk menurunkan suhu Doppler di Bab 4.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Penerapan MOT enam sinar pada kasus nyata</h3></summary>
+  <summary><h3>E. Persamaan Fokker-Planck untuk distribusi kecepatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian MOT enam sinar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil MOT enam sinar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merumuskan evolusi fungsi distribusi P(p,t) melalui keseimbangan aliran drift dan difusi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan MOT enam sinar pada kasus nyata dalam MOT enam sinar</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Suku arus drift -(β/m) p P(p,t)</li>
+    <li>Suku difusi -D_p ∂P/∂p dalam ruang momentum</li>
+    <li>Solusi stasioner distribusi Gaussian Maxwell-Boltzmann</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: MOT enam sinar dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — MOT enam sinar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di MOT enam sinar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Persamaan Fokker-Planck menghubungkan redaman deterministik dan difusi acak. Di keadaan tunak, arus total bernilai nol sehingga suhu efektif atom konstan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada MOT enam sinar bertumpu pada pakem cabang ini: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal MOT enam sinar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>∂P/∂t = ∂[(β/m) p P]/∂p + D_p ∂²P/∂p². Solusi tunak: P(p) ∝ exp(-p² / (2 m k_B T)) dengan k_B T = D_p / β.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi MOT enam sinar diambil kasus yang memuat MOT enam sinar, lalu MOT enam sinar dikerjakan mengikuti pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data MOT enam sinar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga MOT enam sinar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Rasio D_p/β = 2,02 × 10^-27 J setara dengan suhu T = (D_p/β)/k_B = 146 μK. Latihan: Jika D_p tetap dan β naik dua kali lipat, berapa suhu akhir barunya? Kunci: 73 μK.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam MOT enam sinar. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung MOT enam sinar") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan MOT enam sinar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Solusi analitik mengasumsikan β dan D_p tidak bergantung momentum di dekat p = 0.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung MOT enam sinar" sebagai bekal masuk; tanpa bekal itu, MOT enam sinar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan MOT enam sinar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan MOT enam sinar dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada MOT enam sinar, kekeliruan khas pembaca adalah tertukar antara MOT enam sinar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan MOT enam sinar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian MOT enam sinar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil MOT enam sinar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan MOT enam sinar dalam MOT enam sinar</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: MOT enam sinar dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Unsur istilah yang menyusunnya (MOT enam sinar) diurai lebih dulu, sebab kekeliruan pada MOT enam sinar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada MOT enam sinar bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal MOT enam sinar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi MOT enam sinar diambil kasus yang memuat MOT enam sinar, lalu MOT enam sinar dikerjakan mengikuti pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data MOT enam sinar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga MOT enam sinar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam MOT enam sinar. Ruang subbab sebelumnya ("Penerapan MOT enam sinar pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam MOT enam sinar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan MOT enam sinar pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, MOT enam sinar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam MOT enam sinar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan MOT enam sinar dengan pakem orde ikatan setengah kali (nb-na); He2 berorde nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada MOT enam sinar, kekeliruan khas pembaca adalah tertukar antara MOT enam sinar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam MOT enam sinar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian MOT enam sinar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil MOT enam sinar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam MOT enam sinar dalam MOT enam sinar</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah MOT enam sinar, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Unsur istilah yang menyusunnya (MOT enam sinar) diurai lebih dulu, sebab kekeliruan pada MOT enam sinar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks MOT enam sinar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada MOT enam sinar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang MOT enam sinar yang memuat MOT enam sinar: diketahui dan ditanyakan ditulis lebih dulu, pakem orde ikatan setengah kali (nb-na); He2 berorde nol diterapkan pada MOT enam sinar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada MOT enam sinar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada MOT enam sinar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam MOT enam sinar. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan MOT enam sinar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan MOT enam sinar" sebagai bekal masuk; tanpa bekal itu, MOT enam sinar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal MOT enam sinar untuk dipakai pada bab berikutnya, "Pendalaman: doppler cooling". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi dasar langsung bagi penurunan batas suhu Doppler pada Bab 4.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Pendalaman: doppler cooling</h2></summary>
+<summary><h2>Bab 4: Batas Suhu Doppler dan Keseimbangan Termal</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui besaran penentu dan hubungan dasar doppler cooling; Mekanisme doppler cooling langkah demi langkah; Bukti, data, dan contoh pendukung doppler cooling; Penerapan doppler cooling pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: doppler cooling sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menurunkan suhu terendah teori Doppler dan membandingkannya pada beberapa isotop atom alkali.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar doppler cooling</h3></summary>
+  <summary><h3>A. Penurunan suhu Doppler minimum dari rasio difusi dan gesek</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian pendalaman: doppler cooling. Pada akhir subbab, pembaca sanggup membedakan doppler cooling dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: doppler cooling.</p>
+  <p>Menurunkan persamaan analitik T_D dari keseimbangan laju pendinginan dan pemanasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam pendalaman: doppler cooling</li>
-    <li>Pokok hubungan dasar doppler cooling pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kesetaraan k_B T = D_p / β pada keadaan tunak</li>
+    <li>Pengurangan faktor s_0 pada batas intensitas rendah</li>
+    <li>Ketergantungan suhu akhir terhadap fungsi detuning</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah doppler cooling, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Unsur istilah yang menyusunnya (doppler cooling) diurai lebih dulu, sebab kekeliruan pada pendalaman: doppler cooling umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Batas suhu Doppler T_D adalah batas teoretis minimum untuk pendinginan atom dua tingkat. Besar T_D hanya ditentukan oleh lebar garis alami Γ.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks doppler cooling.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada doppler cooling, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>k_B T(δ) = (ħΓ/4) [(1 + (2δ/Γ)²) / (-2δ/Γ)]. Langkah: tulis x = -2δ/Γ &gt; 0 sehingga fungsi menjadi (x + 1/x)/2.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: doppler cooling yang memuat doppler cooling: diketahui dan ditanyakan ditulis lebih dulu, pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis diterapkan pada doppler cooling baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada doppler cooling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada doppler cooling, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Evaluasi T(δ) untuk Rb-87 (ħΓ/2k_B = 145,5 μK) saat x = 2 (δ = -Γ): T = 145,5 × (2,5/2) = 181,9 μK. Latihan: Hitung T saat x = 0,5 (δ = -Γ/4). Kunci: 181,9 μK.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: doppler cooling. Ruang subbab berikutnya ("Mekanisme doppler cooling langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya berlaku pada rezim intensitas rendah (s_0 jauh lebih kecil dari 1).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, doppler cooling meletakkan bekal bagi seluruh rangkaian pendalaman: doppler cooling. Ke depan, hasilnya diteruskan ke "Mekanisme doppler cooling langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada doppler cooling ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (orde ikatan setengah kali (nb-na); He2 berorde nol); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mempersiapkan penentuan nilai optimum detuning pada subbab B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme doppler cooling langkah demi langkah</h3></summary>
+  <summary><h3>B. Kondisi detuning optimal setengah lebar garis alami</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian pendalaman: doppler cooling. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok doppler cooling tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan secara kalkulus bahwa suhu minimum dicapai tepat pada δ = -Γ/2.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme doppler cooling langkah demi langkah dalam pendalaman: doppler cooling</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Turunan pertama fungsi f(x) = (x + 1/x)/2 sama dengan nol</li>
+    <li>Nilai minimum global T_D = ħΓ / (2 k_B)</li>
+    <li>Dampak pelebaran daya terhadap kenaikan suhu efektif</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti doppler cooling sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Pembaca dikenalkan pada kosakata pokoknya — doppler cooling — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: doppler cooling, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Fungsi simetris (x + 1/x)/2 mencapai nilai minimum tunggal sebesar 1 pada x = 1. Hal ini setara dengan detuning laser setengah lebar garis alami di bawah resonansi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur doppler cooling diringkas oleh pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi doppler cooling pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>df/dx = (1 - 1/x²)/2 = 0 ⇒ x = 1 ⇒ δ = -Γ/2; T_D = ħΓ / (2 k_B). Langkah: sertakan koreksi intensitas (1 + s_0) untuk laser kuat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus doppler cooling dari awal sampai akhir: rumusan soal, penerapan pakem orde ikatan setengah kali (nb-na); He2 berorde nol pada doppler cooling, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data doppler cooling yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang doppler cooling dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Dengan s_0 = 1 dan δ = -Γ/2 untuk Rb-87, suhu naik menjadi 291 μK pada pendekatan klasik linier. Latihan: Tentukan nilai δ/2π optimal untuk Cs-133 (Γ/2π = 5,223 MHz). Kunci: -2,612 MHz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: doppler cooling dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar doppler cooling") dan subbab berikutnya ("Bukti, data, dan contoh pendukung doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengabaikan efek sub-Doppler akibat struktur tingkat hiperhalus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar doppler cooling" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil doppler cooling sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada doppler cooling rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: doppler cooling. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjadi rujukan angka pada perbandingan spesies atom alkali.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung doppler cooling</h3></summary>
+  <summary><h3>C. Nilai suhu Doppler untuk Na-23, Rb-87, dan Cs-133</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian pendalaman: doppler cooling. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil doppler cooling dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan batas suhu Doppler dan kecepatan termal rms untuk tiga atom alkali populer.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam pendalaman: doppler cooling</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung doppler cooling pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Suhu Doppler bergantung murni pada laju peluruhan spontan Γ</li>
+    <li>Kecepatan Doppler v_D = √(k_B T_D / m)</li>
+    <li>Hubungan waktu hidup keadaan tereksitasi terhadap T_D</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: doppler cooling dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Pembaca dikenalkan pada kosakata pokoknya — doppler cooling — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: doppler cooling, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Atom dengan lebar garis alami lebih sempit memiliki batas suhu Doppler lebih rendah. Sebaliknya, massa isotop yang lebih besar menghasilkan kecepatan rms lebih kecil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada doppler cooling bertumpu pada pakem cabang ini: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal doppler cooling dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>T_D = ħΓ / (2 k_B); v_D = √(k_B T_D / m). Langkah: hitung T_D dalam μK lalu evaluasi v_D dalam cm/s.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: doppler cooling diambil kasus yang memuat doppler cooling, lalu doppler cooling dikerjakan mengikuti pakem holografi merekam amplitudo dan fase sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data doppler cooling dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga doppler cooling harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Na-23 memiliki T_D = 235,0 μK; Rb-87 memiliki T_D = 145,5 μK; Cs-133 memiliki T_D = 125,3 μK. Latihan: Hitung kecepatan rms 1D v_D untuk Rb-87. Kunci: 11,8 cm/s.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: doppler cooling. Ruang subbab sebelumnya ("Mekanisme doppler cooling langkah demi langkah") dan subbab berikutnya ("Penerapan doppler cooling pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Nilai berlaku untuk transisi tertutup D2 masing-masing unsur.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme doppler cooling langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan doppler cooling pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan pendalaman: doppler cooling dengan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memberi tolok ukur bagi hasil eksperimen aktual pada subbab D.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan doppler cooling pada kasus nyata</h3></summary>
+  <summary><h3>D. Deviasi eksperimen awal dari prediksi teori Doppler</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian pendalaman: doppler cooling. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok doppler cooling tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menganalisis temuan suhu awan atom di bawah batas Doppler yang memicu lahirnya teori sub-Doppler.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan doppler cooling pada kasus nyata dalam pendalaman: doppler cooling</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengukuran Lett dkk. (1988) pada natrium sebesar 43 μK</li>
+    <li>Perbedaan signifikan terhadap teori dua tingkat (235 μK)</li>
+    <li>Peran struktur sub-tingkat Zeeman dan polarisasi lokal</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah doppler cooling, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Istilah penyusunnya — doppler cooling — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: doppler cooling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Eksperimen molasses awal menghasilkan awan atom hingga enam kali lebih dingin daripada T_D. Anomali ini membuktikan model atom dua tingkat belum memadai untuk atom alkali.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks doppler cooling.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada doppler cooling, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Rasio anomali r = T_eks / T_D. Langkah: bandingkan hasil ukur dengan batas Doppler teoritis untuk mengidentifikasi rezim pendinginan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: doppler cooling yang memuat doppler cooling: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen diterapkan pada doppler cooling baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada doppler cooling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada doppler cooling, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Natrium terukur pada 43 μK dibanding T_D = 235 μK menghasilkan rasio r = 0,183. Latihan: Jika awan Rb-87 terukur 20 μK, hitung rasio terhadap T_D = 145,5 μK. Kunci: 0,137.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: doppler cooling dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung doppler cooling") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya meninjau gejala makroskopik sebelum mekanisme mikroskopik di Bab 6.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung doppler cooling" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada doppler cooling ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (holografi merekam amplitudo dan fase sekaligus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengarahkan pembaca menuju kebutuhan model molasses tiga dimensi.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam doppler cooling</h3></summary>
+  <summary><h3>E. Pengukuran suhu awan atom dengan metode time-of-flight</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian pendalaman: doppler cooling. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai doppler cooling — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan suhu awan atom dari pelebaran radius Gaussian selama ekspansi balistik bebas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam doppler cooling dalam pendalaman: doppler cooling</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Mematikan berkas laser dan medan magnet secara serentak</li>
+    <li>Evolusi varians posisi σ(t)² = σ_0² + (k_B T / m) t²</li>
+    <li>Regresi linear σ² terhadap kuadrat waktu jatuh t²</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah doppler cooling, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Unsur istilah yang menyusunnya (doppler cooling) diurai lebih dulu, sebab kekeliruan pada pendalaman: doppler cooling umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Metode time-of-flight (TOF) mengukur suhu tanpa mengganggu keadaan energi selama jatuh bebas. Kemiringan grafik σ² terhadap t² berbanding lurus dengan T/m.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks doppler cooling.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada doppler cooling, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>T = (m / k_B) [σ(t)² - σ_0²] / t². Langkah: ubah radius 1/e² awan ke simpangan baku σ = w/2 lalu hitung gradien terhadap t².</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: doppler cooling yang memuat doppler cooling: diketahui dan ditanyakan ditulis lebih dulu, pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR diterapkan pada doppler cooling baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada doppler cooling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada doppler cooling, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Awan Rb-87 dengan σ_0 = 0,50 mm melebar menjadi σ = 1,30 mm setelah t = 10 ms. Maka T = 150,5 μK. Latihan: Hitung σ saat t = 15 ms bila T = 100 μK dan σ_0 = 0,50 mm. Kunci: 1,55 mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: doppler cooling. Ruang subbab sebelumnya ("Penerapan doppler cooling pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengabaikan tumbukan antar atom selama fase ekspansi balistik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan doppler cooling pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: doppler cooling untuk dipakai pada bab berikutnya, "Studi kasus: red detuning pada sistem nyata". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Digunakan kembali pada diagnostik karakterisasi MOT di Bab 14.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Studi kasus: red detuning pada sistem nyata</h2></summary>
+<summary><h2>Bab 5: Molasses Optik Tiga Dimensi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui besaran penentu dan hubungan dasar red detuning; Mekanisme red detuning langkah demi langkah; Batas keabsahan dan kegagalan model red detuning; Sejarah singkat pemahaman tentang red detuning. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: red detuning pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperluas konsep redaman ke ruang tiga dimensi menggunakan enam berkas laser ortogonal.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar red detuning</h3></summary>
+  <summary><h3>A. Geometri enam berkas laser ortogonal berlawanan arah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan red detuning secara tepat dalam rangkaian studi kasus: red detuning pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok red detuning tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merancang tata letak tiga pasang berkas pada sumbu x, y, dan z yang saling berpotongan tegak lurus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam studi kasus: red detuning pada sistem nyata</li>
-    <li>Pokok hubungan dasar red detuning pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Persilangan ketiga sumbu di pusat ruang vakum</li>
+    <li>Pembagian intensitas merata pada keenam lengan sinar</li>
+    <li>Volume interaksi ditentukan oleh irisan ketiga diameter berkas</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah red detuning, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Istilah penyusunnya — red detuning — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: red detuning pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Molasses 3D terbentuk di daerah tumpang tindih tiga pasangan berkas kontra-propagasi. Setiap komponen kecepatan v_x, v_y, v_z mengalami perlambatan lokal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks red detuning.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada red detuning, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>V_overlap ≈ (4/3) π r_b³ (pendekatan sferis untuk radius berkas r_b). Langkah: hitung intensitas total I_tot = 6 I_beam.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: red detuning pada sistem nyata yang memuat red detuning: diketahui dan ditanyakan ditulis lebih dulu, pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding diterapkan pada red detuning baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada red detuning diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada red detuning, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika daya tiap berkas 10 mW dengan diameter 2 cm (r = 1 cm), I_beam = 3,18 mW/cm² dan I_tot = 19,1 mW/cm². Latihan: Hitung s_0 total untuk Rb-87 (I_sat = 1,67 mW/cm²). Kunci: 11,4.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: red detuning pada sistem nyata. Ruang subbab berikutnya ("Mekanisme red detuning langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Asumsi profil intensitas seragam (flat-top) pada daerah pusat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, red detuning meletakkan bekal bagi seluruh rangkaian studi kasus: red detuning pada sistem nyata. Ke depan, hasilnya diteruskan ke "Mekanisme red detuning langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada red detuning ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menentukan besar parameter saturasi efektif dalam ruang 3D.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme red detuning langkah demi langkah</h3></summary>
+  <summary><h3>B. Koppel kecepatan dan gesek isotropik dalam ruang 3D</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan red detuning secara tepat dalam rangkaian studi kasus: red detuning pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok red detuning tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan pengaruh parameter saturasi total dari keenam berkas terhadap penurunan gesek tiap sumbu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme red detuning langkah demi langkah dalam studi kasus: red detuning pada sistem nyata</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Efek saturasi silang antar pasangan sumbu x, y, dan z</li>
+    <li>Koefisien gesek β_3D sedikit lebih kecil daripada 1D pada I yang sama</li>
+    <li>Arah gaya viskos selalu antiparalel vektor kecepatan v</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah red detuning, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (red detuning) diurai lebih dulu, sebab kekeliruan pada studi kasus: red detuning pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Atom yang sedang menyerap foton dari sumbu x juga terkena cahaya dari sumbu y dan z. Intensitas total menaikkan s_0 efektif di penyebut rumus gaya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks red detuning.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada red detuning, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>F_i ≈ -β_3D v_i dengan β_3D = -4 ħk² s_0 (2δ/Γ) / [1 + 6 s_0 + (2δ/Γ)²]². Langkah: bandingkan penyebut dengan kasus 1D untuk melihat pengaruh saturasi silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: red detuning pada sistem nyata yang memuat red detuning: diketahui dan ditanyakan ditulis lebih dulu, pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis diterapkan pada red detuning baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada red detuning diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada red detuning, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada s_0 = 0,2 per berkas dan δ = -Γ/2, penyebut 3D menjadi (1 + 1,2 + 1)² = 10,24 dibanding 1D sebesar 1,96. Latihan: Tentukan rasio β_3D/β_1D pada kondisi tersebut. Kunci: 0,191.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: red detuning pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar red detuning") dan subbab berikutnya ("Batas keabsahan dan kegagalan model red detuning") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengabaikan efek interferensi koheren antara berkas berbeda sumbu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar red detuning" sebagai bekal masuk; tanpa bekal itu, red detuning kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model red detuning", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada red detuning ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melengkapi pemahaman tentang redaman termal sebelum bahasan difusi ruang.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model red detuning</h3></summary>
+  <summary><h3>C. Interferensi polarisasi dan gradien medan listrik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan red detuning secara tepat dalam rangkaian studi kasus: red detuning pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan red detuning dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: red detuning pada sistem nyata.</p>
+  <p>Mengidentifikasi pola interferensi gelombang berdiri yang muncul saat enam berkas saling bertemu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: red detuning pada sistem nyata</li>
-    <li>Pokok kegagalan model red detuning pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Superposisi medan listrik bergantung fase relatif sinar</li>
+    <li>Modulasi lokal polarisasi antara linear dan sirkuler</li>
+    <li>Pengaruh getaran cermin terhadap pergeseran kisi cahaya</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: red detuning dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Pembaca dikenalkan pada kosakata pokoknya — red detuning — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: red detuning pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Superposisi enam berkas koheren membentuk kisi intensitas dan polarisasi berperiode skala panjang gelombang. Pola ini menjadi sumber pergeseran AC Stark lokal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada red detuning bertumpu pada pakem cabang ini: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal red detuning dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Δx_fringe = λ / 2. Langkah: hitung jarak antar simpul intensitas untuk berkas laser yang bersilangan 180°.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: red detuning pada sistem nyata diambil kasus yang memuat red detuning, lalu red detuning dikerjakan mengikuti pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data red detuning dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga red detuning harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Untuk Rb-87 (λ = 780,24 nm), periode kisi cahaya adalah λ/2 = 390,12 nm. Latihan: Hitung periode kisi untuk Na-23 (λ = 589,16 nm). Kunci: 294,58 nm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: red detuning pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme red detuning langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang red detuning") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perhitungan lengkap Hamiltonian atom dalam kisi 3D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme red detuning langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, red detuning kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang red detuning", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan studi kasus: red detuning pada sistem nyata dengan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi pengantar langsung untuk mekanisme pendinginan Sisyphus pada Bab 6.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang red detuning</h3></summary>
+  <summary><h3>D. Ketiadaan gaya pemulih posisi pada molasses murni</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan red detuning secara tepat dalam rangkaian studi kasus: red detuning pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan red detuning dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: red detuning pada sistem nyata.</p>
+  <p>Menjelaskan alasan awan atom tetap menyebar perlahan meski kecepatan termalnya sangat rendah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang red detuning dalam studi kasus: red detuning pada sistem nyata</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Gaya optik molasses hanya bergantung pada v, bukan posisi r</li>
+    <li>Tidak ada titik minimum potensial ruang di pusat berkas</li>
+    <li>Atom mengalami gerak Brown teredam (overdamped)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti red detuning sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Istilah penyusunnya — red detuning — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: red detuning pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Molasses optik mendinginkan distribusi momentum tetapi tidak menjebak atom. Karena tidak terdapat gaya pegas -κr, fluktuasi acak membuat atom melayang keluar zona sinar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur red detuning diringkas oleh pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi red detuning pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>⟨r²(t)⟩ = 6 D_pos t dengan D_pos = k_B T / β. Langkah: hitung D_pos dalam m²/s lalu evaluasi waktu difusi melintasi jari-jari berkas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus red detuning dari awal sampai akhir: rumusan soal, penerapan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm pada red detuning, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data red detuning yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang red detuning dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk T = 100 μK dan β = 1,5 × 10^-21 N·s/m, D_pos = 9,2 × 10^-7 m²/s. Dalam t = 1 s, r_rms = 2,35 mm. Latihan: Hitung r_rms setelah t = 4 s. Kunci: 4,70 mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: red detuning pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model red detuning") dan subbab berikutnya ("Sintesis sementara mengenai red detuning") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan percepatan gravitasi ke bawah yang juga mempercepat jatuhnya awan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model red detuning" sebagai bekal masuk; tanpa bekal itu, red detuning kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai red detuning", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil red detuning sebagai bahan mentahnya.</p>
+  <p>Memotivasi perlunya medan magnet kuadrupol untuk jebakan MOT di Bab 8-9.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai red detuning</h3></summary>
+  <summary><h3>E. Waktu tinggal awan atom akibat difusi ruang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan red detuning secara tepat dalam rangkaian studi kasus: red detuning pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil red detuning dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memperkirakan lamanya atom bertahan di dalam zona tumpang tindih berkas sebelum hilang ke dinding.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai red detuning dalam studi kasus: red detuning pada sistem nyata</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Hubungan waktu tinggal τ_esc ≈ r_b² / (6 D_pos)</li>
+    <li>Peningkatan waktu tinggal pada radius berkas yang lebih lebar</li>
+    <li>Pengaruh kecepatan jatuh gravitasi pada batas atas waktu tinggal</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah red detuning, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — red detuning — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: red detuning pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Atom akan lepas dari wilayah molasses saat jarak difusi atau jarak jatuh gravitasi melampaui jari-jari sinar laser. Biasanya waktu tinggal berkisar ratusan milidetik hingga detik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks red detuning.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada red detuning, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>τ_esc = r_b² / (6 D_pos); jarak jatuh y = (1/2) g t². Langkah: bandingkan batas waktu difusi dan batas waktu gravitasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: red detuning pada sistem nyata yang memuat red detuning: diketahui dan ditanyakan ditulis lebih dulu, pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P diterapkan pada red detuning baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada red detuning diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada red detuning, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Dengan r_b = 1 cm dan D_pos = 9,2 × 10^-7 m²/s, τ_esc = 18,1 s, tetapi gravitasi menjatuhkan atom 1 cm dalam t = √(2r_b/g) = 45,2 ms. Latihan: Hitung waktu jatuh gravitasi untuk r_b = 2 cm. Kunci: 63,9 ms.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: red detuning pada sistem nyata. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang red detuning") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup pembuangan akibat tumbukan gas latar belakang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang red detuning" sebagai bekal masuk; tanpa bekal itu, red detuning kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: red detuning pada sistem nyata untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup pembahasan molasses murni dan membuka pintu sub-Doppler.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin</h2></summary>
+<summary><h2>Bab 6: Mekanisme Pendinginan Sub-Doppler</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui pengertian aplikasi optik kisi dan atom ultradingin dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi optik kisi dan atom ultradingin; Penerapan aplikasi optik kisi dan atom ultradingin pada kasus nyata; Pertanyaan terbuka terkait aplikasi optik kisi dan atom ultradingin. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan mekanisme pendinginan melampaui batas Doppler melalui pemompaan optik dan gradien polarisasi.</p>
 
   <details>
-  <summary><h3>A. Pengertian aplikasi optik kisi dan atom ultradingin dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Struktur tingkat hiperhalus dan sub-tingkat Zeeman</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi optik kisi dan atom ultradingin secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi optik kisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggambarkan multi-tingkat m_F pada atom alkali sebagai prasyarat pendinginan gradien polarisasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian aplikasi optik kisi dalam batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin</li>
-    <li>Pokok atom ultradingin pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pemisahan energi hiperhalus akibat kopling spin inti I dan elektron J</li>
+    <li>Sub-tingkat magnetik m_F terdegenerasi tanpa medan magnet</li>
+    <li>Aturan seleksi Δm_F = 0, ±1 untuk polarisasi berbeda</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi optik kisi dan atom ultradingin sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Pembaca dikenalkan pada kosakata pokoknya — aplikasi optik kisi; atom ultradingin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pendinginan sub-Doppler memanfaatkan struktur multi-tingkat dasar seperti F_g = 2 pada Rb-87. Pergeseran energi cahaya berbeda untuk tiap m_F bergantung pada polarisasi lokal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi optik kisi dan atom ultradingin diringkas oleh pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi optik kisi dan atom ultradingin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>ΔE_LS(m_F) = (ħΩ² / 4δ) C(m_F). Langkah: periksa tanda detuning δ &lt; 0 sehingga pergeseran cahaya menurunkan energi sub-tingkat yang paling kuat berkopling.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi optik kisi dari awal sampai akhir: rumusan soal, penerapan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis pada aplikasi optik kisi dan atom ultradingin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi optik kisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi optik kisi dan atom ultradingin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Bila Ω/2π = 6 MHz dan δ/2π = -30 MHz, skala ΔE_LS/h = -0,30 MHz (setara 14,4 μK). Latihan: Berapa ΔE_LS/h jika δ diperbesar menjadi -60 MHz? Kunci: -0,15 MHz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi optik kisi dan atom ultradingin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas transisi F_g → F_e = F_g + 1 pada aproksimasi detuning besar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi optik kisi dan atom ultradingin meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi optik kisi dan atom ultradingin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi optik kisi dan atom ultradingin sebagai bahan mentahnya.</p>
+  <p>Menjadi fondasi visualisasi bukit-lembah potensial pada efek Sisyphus.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi optik kisi dan atom ultradingin</h3></summary>
+  <summary><h3>B. Konfigurasi polarisasi lin-perp-lin dalam medan berdiri</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi optik kisi dan atom ultradingin secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi optik kisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memetakan variasi polarisasi periodik dari dua gelombang linier ortogonal berlawanan arah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin</li>
-    <li>Pokok hubungan dasar aplikasi optik kisi pada subbab ini</li>
-    <li>Pokok atom ultradingin pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Polarisasi berubah dari σ⁺, linier, σ⁻, linier tiap λ/8</li>
+    <li>Interferensi dua komponen ortogonal menciptakan eliptisitas periodik</li>
+    <li>Modulasi spasial energi dasar bagi m_F = -1/2 dan +1/2</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi optik kisi dan atom ultradingin dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Pembaca dikenalkan pada kosakata pokoknya — aplikasi optik kisi; atom ultradingin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ketika dua sinar berpolarisasi linier saling tegak lurus merambat berlawanan, intensitas total konstan tetapi polarisasinya berosilasi cepat dalam ruang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi optik kisi dan atom ultradingin bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi optik kisi dan atom ultradingin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>E(z) = E_0 [x̂ cos(kz) + i ŷ sin(kz)]. Langkah: evaluasi rasio fase pada z = 0, λ/8, λ/4, dan 3λ/8 untuk mengidentifikasi tipe polarisasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin diambil kasus yang memuat aplikasi optik kisi, lalu aplikasi optik kisi dan atom ultradingin dikerjakan mengikuti pakem orde ikatan setengah kali (nb-na); He2 berorde nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi optik kisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi optik kisi dan atom ultradingin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada λ = 780,24 nm, transisi dari σ⁺ ke σ⁻ berjarak λ/4 = 195,06 nm. Latihan: Tentukan jarak perpindahan dari σ⁺ ke polarisasi linier terdekat. Kunci: 97,53 nm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi optik kisi dan atom ultradingin dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan aplikasi optik kisi dan atom ultradingin pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan 1D yang merupakan model idealisasi dari interaksi polarisasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi optik kisi dan atom ultradingin dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi optik kisi dan atom ultradingin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi optik kisi dan atom ultradingin pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin dengan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi optik kisi dan atom ultradingin, kekeliruan khas pembaca adalah tertukar antara aplikasi optik kisi dan atom ultradingin, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Langsung digunakan untuk menerangkan siklus Sisyphus pada subbab C.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan aplikasi optik kisi dan atom ultradingin pada kasus nyata</h3></summary>
+  <summary><h3>C. Efek Sisyphus dan pemompaan optik berkala</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi optik kisi dan atom ultradingin secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi optik kisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan siklus kehilangan energi kinetik saat atom terus memanjat bukit potensial cahaya sebelum dipompa turun.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan aplikasi optik kisi dalam batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin</li>
-    <li>Pokok atom ultradingin pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Atom mulai di lembah potensial dan kehilangan laju saat mendaki</li>
+    <li>Pemompaan optik paling mungkin terjadi di puncak bukit</li>
+    <li>Selisih energi dibuang melalui foton fluoresensi berenergi sedikit lebih tinggi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi optik kisi dan atom ultradingin dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — holografi merekam amplitudo dan fase sekaligus. Unsur istilah yang menyusunnya (aplikasi optik kisi; atom ultradingin) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada mekanisme Sisyphus, atom secara rata-rata selalu mendaki lereng potensial AC Stark dan jatuh kembali ke lembah lewat emisi spontan. Energi kinetik berubah menjadi energi foton.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi optik kisi dan atom ultradingin bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi optik kisi dan atom ultradingin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>ΔE_siklus ≈ U_0 (kedalaman sumur cahaya); syarat v τ_p ≈ λ/4. Langkah: cocokkan waktu pemompaan optik τ_p dengan jarak λ/4.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin diambil kasus yang memuat aplikasi optik kisi, lalu aplikasi optik kisi dan atom ultradingin dikerjakan mengikuti pakem orde ikatan setengah kali (nb-na); He2 berorde nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi optik kisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi optik kisi dan atom ultradingin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Untuk kedalaman potensial U_0/k_B = 15 μK dan atom Rb-87 bergerak pada v = 0,1 m/s, energi kinetik awal adalah 52 μK. Setelah 3 siklus, energi turun di bawah 10 μK. Latihan: Berapa siklus untuk membuang 90 μK jika ΔE = 15 μK/siklus? Kunci: 6 siklus.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi optik kisi dan atom ultradingin") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi optik kisi dan atom ultradingin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Efek melemah bila atom bergerak terlalu cepat sehingga melewati beberapa puncak sebelum terpompa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi optik kisi dan atom ultradingin" sebagai bekal masuk; tanpa bekal itu, aplikasi optik kisi dan atom ultradingin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi optik kisi dan atom ultradingin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin dengan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi optik kisi dan atom ultradingin, kekeliruan khas pembaca adalah tertukar antara aplikasi optik kisi dan atom ultradingin, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menjelaskan mengapa suhu molasses aktual jauh lebih rendah daripada T_D.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait aplikasi optik kisi dan atom ultradingin</h3></summary>
+  <summary><h3>D. Pendinginan polarisasi sigma-plus sigma-minus</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi optik kisi dan atom ultradingin secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi optik kisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membedakan mekanisme σ⁺-σ⁻ yang tidak memiliki modulasi kedalaman energi dari efek Sisyphus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi optik kisi dalam batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin</li>
-    <li>Pokok atom ultradingin pada subbab ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Polarisasi lokal tetap linier tetapi arah sumbu memutar bak heliks</li>
+    <li>Asimetri populasi m_F akibat gerak atom menembus sumbu putar</li>
+    <li>Keseimbangan gaya gesek berasal dari perbedaan laju serap σ⁺ dan σ⁻</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi optik kisi dan atom ultradingin, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Unsur istilah yang menyusunnya (aplikasi optik kisi; atom ultradingin) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dua berkas berpolarisasi sirkuler berlawanan menghasilkan medan linier dengan arah putar heliks periode λ/2. Atom bergerak merasakan rotasi kerangka yang memicu ketidakseimbangan populasi spin.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi optik kisi dan atom ultradingin.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi optik kisi dan atom ultradingin, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>ω_rot = k v. Langkah: bandingkan frekuensi rotasi k·v dengan laju pemompaan optik γ_p untuk menilai efisiensi pendinginan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin yang memuat aplikasi optik kisi: diketahui dan ditanyakan ditulis lebih dulu, pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP diterapkan pada aplikasi optik kisi dan atom ultradingin baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi optik kisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi optik kisi dan atom ultradingin, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada v = 5 cm/s dan λ = 780,24 nm, ω_rot/2π = v/λ = 64,1 kHz. Latihan: Hitung kecepatan atom agar ω_rot/2π = 100 kHz. Kunci: 7,80 cm/s.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin. Ruang subbab sebelumnya ("Penerapan aplikasi optik kisi dan atom ultradingin pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi optik kisi dan atom ultradingin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mekanisme tidak bergantung pada bukit AC Stark tetapi menuntut F_g ≥ 1.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi optik kisi dan atom ultradingin pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi optik kisi dan atom ultradingin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi optik kisi dan atom ultradingin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem holografi merekam amplitudo dan fase sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjelaskan pendinginan efektif di geometri MOT enam sinar yang memakai polarisasi sirkuler.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan aplikasi optik kisi dan atom ultradingin</h3></summary>
+  <summary><h3>E. Hubungan kedalaman sumur cahaya terhadap suhu akhir</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi optik kisi dan atom ultradingin secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi optik kisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memperkirakan suhu akhir pendinginan sub-Doppler sebagai kelipatan kecil dari kedalaman potensial U_0.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi optik kisi dalam batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin</li>
-    <li>Pokok atom ultradingin pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Skala suhu linier terhadap parameter Ω² / |δ|</li>
+    <li>Pengurangan intensitas bertahap untuk menekan suhu akhir</li>
+    <li>Batas bawah suhu saat mendekati energi pentalan tunggal E_r</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi optik kisi dan atom ultradingin, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (aplikasi optik kisi; atom ultradingin) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Berbeda dengan batas Doppler yang konstan, suhu sub-Doppler dapat diturunkan dengan memperkecil rasio I/|δ|. Penurunan berlanjut hingga mendekati batas pentalan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi optik kisi dan atom ultradingin.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi optik kisi dan atom ultradingin, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>k_B T ≈ C · ħ Ω² / |δ|, dengan konstanta C orde 0,1-0,5 tergantung struktur atom. Langkah: perkecil I atau perbesar |δ| sambil menjaga s_0 tidak nol.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin yang memuat aplikasi optik kisi: diketahui dan ditanyakan ditulis lebih dulu, pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen diterapkan pada aplikasi optik kisi dan atom ultradingin baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi optik kisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi optik kisi dan atom ultradingin, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika T = 40 μK pada I = 10 mW/cm² dan δ = -2Γ, menurunkan daya ke I = 2,5 mW/cm² (detuning tetap) memangkas T menjadi sekitar 10 μK. Latihan: Berapa suhu bila δ digandakan ke -4Γ pada I = 10 mW/cm²? Kunci: 20 μK.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi optik kisi dan atom ultradingin") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi optik kisi dan atom ultradingin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hukum linier gagal bila T mendekati beberapa kali suhu pentalan T_r.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi optik kisi dan atom ultradingin" sebagai bekal masuk; tanpa bekal itu, aplikasi optik kisi dan atom ultradingin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi optik kisi dan atom ultradingin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi optik kisi dan atom ultradingin ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai aplikasi optik kisi dan atom ultradingin</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi optik kisi dan atom ultradingin secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi optik kisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi optik kisi dalam batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin</li>
-    <li>Pokok atom ultradingin pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi optik kisi dan atom ultradingin dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — holografi merekam amplitudo dan fase sekaligus. Unsur istilah yang menyusunnya (aplikasi optik kisi; atom ultradingin) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi optik kisi dan atom ultradingin bertumpu pada pakem cabang ini: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi optik kisi dan atom ultradingin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin diambil kasus yang memuat aplikasi optik kisi, lalu aplikasi optik kisi dan atom ultradingin dikerjakan mengikuti pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi optik kisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi optik kisi dan atom ultradingin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi optik kisi dan atom ultradingin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi optik kisi dan atom ultradingin" sebagai bekal masuk; tanpa bekal itu, aplikasi optik kisi dan atom ultradingin kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang aplikasi optik kisi dan atom ultradingin dengan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Membuka pembahasan batas pentalan foton tunggal pada Bab 7.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin</h2></summary>
+<summary><h2>Bab 7: Batas Pentalan Foton Tunggal</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui pengertian aplikasi optik kisi dan atom ultradingin dan kedudukannya dalam bab ini; Mekanisme aplikasi optik kisi dan atom ultradingin langkah demi langkah; Salah tafsir yang lazim mengenai aplikasi optik kisi dan atom ultradingin; Teknik pengukuran yang terkait dengan aplikasi optik kisi dan atom ultradingin. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini meninjau batas fundamental pendinginan optik yang berasal dari momentum diskrit satu foton.</p>
 
   <details>
-  <summary><h3>A. Pengertian aplikasi optik kisi dan atom ultradingin dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Definisi kecepatan dan suhu pentalan atomik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi optik kisi dan atom ultradingin secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi optik kisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung skala energi dan suhu pentalan foton tunggal bagi atom alkali.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian aplikasi optik kisi dalam salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin</li>
-    <li>Pokok atom ultradingin pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Energi pentalan E_r = (ħk)² / (2m)</li>
+    <li>Suhu pentalan T_r = 2 E_r / k_B</li>
+    <li>Keterbatasan fisis bila satu foton emisi mengacak laju atom</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi optik kisi dan atom ultradingin sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Istilah penyusunnya — aplikasi optik kisi; atom ultradingin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Suhu pentalan T_r adalah skala suhu setara energi kinetik atom yang diam setelah menyerap satu foton. Proses emisi spontan acak mencegah pendinginan standar turun di bawah nilai ini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi optik kisi dan atom ultradingin diringkas oleh pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi optik kisi dan atom ultradingin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>E_r = ħ² k² / (2m); T_r = ħ² k² / (m k_B). Langkah: hitung k = 2π/λ lalu evaluasi E_r dalam Joule dan suhu dalam nanokelvin.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi optik kisi dari awal sampai akhir: rumusan soal, penerapan pakem orde ikatan setengah kali (nb-na); He2 berorde nol pada aplikasi optik kisi dan atom ultradingin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi optik kisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi optik kisi dan atom ultradingin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk Rb-87 (λ = 780,24 nm), E_r/h = 3,77 kHz dan T_r = 362 nK. Latihan: Hitung T_r untuk Cs-133 (λ = 852,35 nm, m = 132,905 u). Kunci: 198 nK.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin. Ruang subbab berikutnya ("Mekanisme aplikasi optik kisi dan atom ultradingin langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas rejim di mana energi ikat kisi mengalahkan energi pentalan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi optik kisi dan atom ultradingin meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi optik kisi dan atom ultradingin langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi optik kisi dan atom ultradingin sebagai bahan mentahnya.</p>
+  <p>Menjadi batas bawah pembanding bagi suhu Doppler Bab 4.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme aplikasi optik kisi dan atom ultradingin langkah demi langkah</h3></summary>
+  <summary><h3>B. Perbandingan suhu pentalan terhadap suhu Doppler</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi optik kisi dan atom ultradingin secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin. Pada akhir subbab, pembaca sanggup membedakan aplikasi optik kisi dari atom ultradingin dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin.</p>
+  <p>Menganalisis rasio besar antara T_D dan T_r untuk memetakan ruang kerja sub-Doppler.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme aplikasi optik kisi dalam salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin</li>
-    <li>Pokok atom ultradingin langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>T_D orde ratusan mikrokelvin</li>
+    <li>T_r orde ratusan nanokelvin</li>
+    <li>Rentang dua hingga tiga orde magnitudo bagi eksperimen presisi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi optik kisi dan atom ultradingin dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — aplikasi optik kisi; atom ultradingin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kesenjangan lebar antara T_D dan T_r membuka ruang luas bagi teknik Sisyphus, pendinginan Raman, dan pendinginan evaporatif lanjutan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi optik kisi dan atom ultradingin bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi optik kisi dan atom ultradingin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>R = T_D / T_r = (m Γ) / (2 ħ k²). Langkah: evaluasi rasio menggunakan satuan yang seragam (misalnya keduanya dalam nanokelvin).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin diambil kasus yang memuat aplikasi optik kisi, lalu aplikasi optik kisi dan atom ultradingin dikerjakan mengikuti pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi optik kisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi optik kisi dan atom ultradingin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada Rb-87, T_D/T_r = 1 × 10^5 / 362 ≈ 402. Latihan: Jika T_D = 125 μK dan T_r = 198 nK untuk Cs-133, hitung rasio R. Kunci: 631.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin. Ruang subbab sebelumnya ("Pengertian aplikasi optik kisi dan atom ultradingin dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi optik kisi dan atom ultradingin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku pada transisi dipol listrik kuat atom alkali.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi optik kisi dan atom ultradingin dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi optik kisi dan atom ultradingin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi optik kisi dan atom ultradingin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin dengan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi optik kisi dan atom ultradingin, kekeliruan khas pembaca adalah tertukar antara aplikasi optik kisi dan atom ultradingin, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menilai efisiensi berbagai skema pendinginan sub-recoil.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai aplikasi optik kisi dan atom ultradingin</h3></summary>
+  <summary><h3>C. Pendinginan selektif kecepatan dengan resonansi koheren</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi optik kisi dan atom ultradingin secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi optik kisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan konsep keadaan gelap (dark state) dalam skema VSCPT untuk menembus batas pentalan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi optik kisi dalam salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin</li>
-    <li>Pokok atom ultradingin pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Superposisi kuantum keadaan dasar yang terputus dari laser</li>
+    <li>Atom dengan p ≈ 0 terjebak di dark state tanpa menyerap foton</li>
+    <li>Pengumpulan populasi bertahap di dekat momentum nol</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi optik kisi dan atom ultradingin sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Pembaca dikenalkan pada kosakata pokoknya — aplikasi optik kisi; atom ultradingin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Velocity-Selective Coherent Population Trapping (VSCPT) memanfaatkan interferensi kuantum destruktif untuk menghentikan hamburan foton hanya pada atom berkecepatan nyaris nol.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi optik kisi dan atom ultradingin diringkas oleh pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi optik kisi dan atom ultradingin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Syarat resonansi keadaan gelap: |p ≈ 0⟩ terkopel dengan laju hamburan γ_dark ∝ p². Langkah: tingkatkan waktu interaksi τ agar lebar puncak momentum menyempit ∝ 1/√τ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi optik kisi dari awal sampai akhir: rumusan soal, penerapan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding pada aplikasi optik kisi dan atom ultradingin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi optik kisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi optik kisi dan atom ultradingin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Peningkatan waktu interaksi 4 kali lipat mempersempit lebar momentum efektif sekitar faktor 2 (suhu turun faktor 4). Latihan: Bila suhu turun dari 400 nK dengan menaikkan τ sembilan kali lipat, berapa suhu momentum efektifnya? Kunci: Setara 1/3 lebar momentum awal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aplikasi optik kisi dan atom ultradingin langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi optik kisi dan atom ultradingin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan kualitatif tanpa menuliskan operator evolusi lengkap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi optik kisi dan atom ultradingin langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi optik kisi dan atom ultradingin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi optik kisi dan atom ultradingin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi optik kisi dan atom ultradingin sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi optik kisi dan atom ultradingin rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menunjukkan jalan menuju suhu sub-recoil sebelum pendinginan evaporatif.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan aplikasi optik kisi dan atom ultradingin</h3></summary>
+  <summary><h3>D. Pendinginan Raman terpulsasi untuk atom alkali</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi optik kisi dan atom ultradingin secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi optik kisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menguraikan penggunaan dua berkas laser Raman berlawanan untuk menggeser atom ke kecepatan mendekati nol.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi optik kisi dalam salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin</li>
-    <li>Pokok atom ultradingin pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Transisi Raman dua foton antara dua tingkat hiperhalus dasar</li>
+    <li>Lebar pita efektif sangat sempit akibat tidak adanya peluruhan cepat</li>
+    <li>Urutan pulsa terprogram dan pemompaan ulang optik</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi optik kisi dan atom ultradingin dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (aplikasi optik kisi; atom ultradingin) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pulsa Raman menyapu momentum atom sebesar 2ħk ke arah v = 0 dengan akurasi sangat tinggi. Atom di dekat v = 0 dijaga tidak tersentuh oleh pulsa berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi optik kisi dan atom ultradingin bertumpu pada pakem cabang ini: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi optik kisi dan atom ultradingin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Δp_Raman = 2 ħ k; Δv_Raman = 2 v_r. Langkah: hitung jumlah langkah kecepatan diskrit untuk menurunkan atom dari kecepatan awal ke dekat nol.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin diambil kasus yang memuat aplikasi optik kisi, lalu aplikasi optik kisi dan atom ultradingin dikerjakan mengikuti pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi optik kisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi optik kisi dan atom ultradingin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Untuk Rb-87 (v_r = 5,88 mm/s), satu pulsa Raman menggeser laju sebesar 11,77 mm/s. Latihan: Berapa pulsa Raman minimal untuk mengerem atom dari 58,8 mm/s ke 0? Kunci: 5 pulsa.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi optik kisi dan atom ultradingin") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi optik kisi dan atom ultradingin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Terbatas oleh kerapatan optik awan agar foton pemompa ulang tidak memanaskan kembali.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi optik kisi dan atom ultradingin" sebagai bekal masuk; tanpa bekal itu, aplikasi optik kisi dan atom ultradingin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi optik kisi dan atom ultradingin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin dengan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi optik kisi dan atom ultradingin, kekeliruan khas pembaca adalah tertukar antara aplikasi optik kisi dan atom ultradingin, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melengkapi opsi sub-recoil tanpa mengandalkan perangkap magnetik murni.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai aplikasi optik kisi dan atom ultradingin</h3></summary>
+  <summary><h3>E. Limitasi densitas fase dalam pendinginan laser murni</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi optik kisi dan atom ultradingin secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi optik kisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan alasan pendinginan optik tidak cukup untuk mencapai degenerasi kuantum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi optik kisi dalam salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin</li>
-    <li>Pokok atom ultradingin pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Definisi kerapatan ruang fase D = n λ_dB³</li>
+    <li>Panjang gelombang de Broglie termal λ_dB = h / √(2π m k_B T)</li>
+    <li>Batasan reabsorpsi foton menahan kepadatan maksimum n</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi optik kisi dan atom ultradingin sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (aplikasi optik kisi; atom ultradingin) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kerapatan ruang fase D mengukur tumpang tindih fungsi gelombang termal antar atom. Pendinginan laser murni mentok di sekitar D ≈ 10^-5 akibat pemanasan reabsorpsi cahaya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi optik kisi dan atom ultradingin diringkas oleh pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi optik kisi dan atom ultradingin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>λ_dB = h / √(2π m k_B T); D = n λ_dB³. Langkah: hitung λ_dB pada suhu T lalu pangkatkan tiga dan kalikan kepadatan atom n.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi optik kisi dari awal sampai akhir: rumusan soal, penerapan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen pada aplikasi optik kisi dan atom ultradingin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi optik kisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi optik kisi dan atom ultradingin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk Rb-87 pada T = 100 μK, λ_dB = 18,7 nm; jika n = 10^11 cm^-3 (10^17 m^-3), D = 6,5 × 10^-7. Latihan: Berapa kenaikan D jika T turun 10 kali dan n tetap? Kunci: Naik faktor 31,6 (menjadi 2,06 × 10^-5).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi optik kisi dan atom ultradingin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>TIDAK membahas kondensasi Bose-Einstein lebih jauh sesuai batas cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi optik kisi dan atom ultradingin" sebagai bekal masuk; tanpa bekal itu, aplikasi optik kisi dan atom ultradingin kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang aplikasi optik kisi dan atom ultradingin untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar MOT enam sinar". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi optik kisi dan atom ultradingin sebagai bahan mentahnya.</p>
+  <p>Menutup pembahasan batas pendinginan optik dan membuka rancangan jebakan ruang Bab 8.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Pertanyaan terbuka seputar MOT enam sinar</h2></summary>
+<summary><h2>Bab 8: Medan Magnet Kuadrupol dan Pergeseran Zeeman</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui pengertian MOT enam sinar dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar MOT enam sinar; Penerapan MOT enam sinar pada kasus nyata; Batas keabsahan dan kegagalan model MOT enam sinar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar MOT enam sinar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas perancangan medan magnet tidak seragam untuk memberi ketergantungan posisi pada resonansi atom.</p>
 
   <details>
-  <summary><h3>A. Pengertian MOT enam sinar dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Konfigurasi kumparan anti-Helmholtz tiga dimensi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian pertanyaan terbuka seputar MOT enam sinar. Pada akhir subbab, pembaca sanggup membedakan MOT enam sinar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar MOT enam sinar.</p>
+  <p>Menjelaskan struktur sepasang kumparan sejajar berarus berlawanan yang menciptakan titik medan nol di pusat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian MOT enam sinar dalam pertanyaan terbuka seputar MOT enam sinar</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Arus berlawanan menghapus medan B di titik tengah z = 0</li>
+    <li>Sumbu simetri aksial z memiliki gradien dua kali lebih kuat</li>
+    <li>Persamaan Maxwell ∇·B = 0 memaksa B_r = -(1/2) B&#x27; r</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: MOT enam sinar dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (MOT enam sinar) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar MOT enam sinar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pasangan kumparan anti-Helmholtz berjari-jari R dan berjarak s menghasilkan medan kuadrupol linear di sekitar pusatnya. Titik B = 0 menjadi lokasi keseimbangan jebakan MOT.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada MOT enam sinar bertumpu pada pakem cabang ini: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal MOT enam sinar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>B(r, z) = B&#x27; (-(x/2) x̂ - (y/2) ŷ + z ẑ). Langkah: pastikan rasio gradien aksial terhadap radial selalu bernilai 2:1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar MOT enam sinar diambil kasus yang memuat MOT enam sinar, lalu MOT enam sinar dikerjakan mengikuti pakem holografi merekam amplitudo dan fase sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data MOT enam sinar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga MOT enam sinar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Bila gradien aksial B&#x27;_z = 15 G/cm, gradien radial B&#x27;_r = 7,5 G/cm. Pada z = 4 mm, |B| = 6 G. Latihan: Hitung |B| pada titik (x=4 mm, y=0, z=0). Kunci: 3 G.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar MOT enam sinar. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar MOT enam sinar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya meninjau daerah linier di dekat titik asal |r|, |z| jauh di bawah R.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, MOT enam sinar meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar MOT enam sinar. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar MOT enam sinar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar MOT enam sinar dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi fondasi perhitungan pergeseran Zeeman linier pada subbab berikutnya.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar MOT enam sinar</h3></summary>
+  <summary><h3>B. Gradien medan magnet aksial dan radial linier</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian pertanyaan terbuka seputar MOT enam sinar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai MOT enam sinar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung besar gradien aksial B&#x27;_z dari arus, jumlah lilitan, dan geometri kumparan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar MOT enam sinar</li>
-    <li>Pokok hubungan dasar MOT enam sinar pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Hukum Biot-Savart di sepanjang sumbu simetri kumparan</li>
+    <li>Ketergantungan kuat gradien terhadap arus I dan jumlah lilitan N</li>
+    <li>Optimalisasi jarak pisah s = √3 R untuk kelinearan maksimum</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti MOT enam sinar sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Istilah penyusunnya — MOT enam sinar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar MOT enam sinar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Desain kumparan MOT menyeimbangkan kebutuhan gradien tinggi (10-20 G/cm) dengan batas disipasi panas arus listrik pada kabel tembaga.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur MOT enam sinar diringkas oleh pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi MOT enam sinar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>B&#x27;_z = (3 μ_0 N I R s) / [2 (R² + (s/2)²)^(5/2)]. Langkah: masukkan parameter geometri dalam meter dan arus dalam Ampere untuk mendapatkan T/m (1 T/m = 100 G/cm).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus MOT enam sinar dari awal sampai akhir: rumusan soal, penerapan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat pada MOT enam sinar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data MOT enam sinar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang MOT enam sinar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Kumparan N = 100 lilitan, R = 0,05 m, s = 0,08 m, I = 3 A menghasilkan gradien aksial sekitar 0,14 T/m (14 G/cm). Latihan: Jika arus dinaikkan ke 4,5 A, berapa gradien barunya? Kunci: 21 G/cm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar MOT enam sinar. Ruang subbab sebelumnya ("Pengertian MOT enam sinar dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan MOT enam sinar pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan ketebalan gulungan kawat (model lilitan tipis).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian MOT enam sinar dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, MOT enam sinar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan MOT enam sinar pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil MOT enam sinar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada MOT enam sinar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar MOT enam sinar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memungkinkan penyesuaian kekuatan pegas magnetik MOT di Bab 9.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan MOT enam sinar pada kasus nyata</h3></summary>
+  <summary><h3>C. Efek Zeeman lemah pada transisi tertutup siklik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian pertanyaan terbuka seputar MOT enam sinar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai MOT enam sinar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung pergeseran energi sub-tingkat m_F akibat medan magnet lokal yang lemah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan MOT enam sinar pada kasus nyata dalam pertanyaan terbuka seputar MOT enam sinar</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Rumus ΔE = g_F μ_B m_F B</li>
+    <li>Faktor Lande hiperhalus g_F bagi atom alkali</li>
+    <li>Diferensiasi sensitivitas transisi σ⁺ dan σ⁻ terhadap posisi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah MOT enam sinar, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Unsur istilah yang menyusunnya (MOT enam sinar) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar MOT enam sinar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada medan rendah beberapa Gauss, efek Zeeman bersifat linier terhadap B. Energi sub-tingkat m_F terpecah simetris sehingga transisi optik bergantung posisi atom.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks MOT enam sinar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada MOT enam sinar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Δω_Z = μ&#x27; B / ħ, dengan μ&#x27; = (g_e m_e - g_g m_g) μ_B. Langkah: evaluasi nilai μ&#x27;/h dalam MHz/G untuk transisi siklik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar MOT enam sinar yang memuat MOT enam sinar: diketahui dan ditanyakan ditulis lebih dulu, pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 diterapkan pada MOT enam sinar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada MOT enam sinar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada MOT enam sinar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Untuk transisi siklik Rb-87 (μ&#x27;/h ≈ 1,40 MHz/G) pada B = 10 G, pergeseran Zeeman adalah 14,0 MHz. Latihan: Hitung Δν_Z pada posisi z = 5 mm dengan gradien 12 G/cm. Kunci: 8,40 MHz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar MOT enam sinar. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar MOT enam sinar") dan subbab berikutnya ("Batas keabsahan dan kegagalan model MOT enam sinar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup rezim Paschen-Back pada medan magnet sangat kuat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar MOT enam sinar" sebagai bekal masuk; tanpa bekal itu, MOT enam sinar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model MOT enam sinar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada MOT enam sinar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Diterjemahkan langsung menjadi gaya pemulih posisi di Bab 9.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model MOT enam sinar</h3></summary>
+  <summary><h3>D. Aturan seleksi polarisasi sirkuler terhadap arah medan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian pertanyaan terbuka seputar MOT enam sinar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok MOT enam sinar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghubungkan aturan seleksi momentum sudut foton Δm_F = ±1 dengan arah medan B di kedua sisi titik nol.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar MOT enam sinar</li>
-    <li>Pokok kegagalan model MOT enam sinar pada subbab ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; kerangka kerja terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Foton σ⁺ menaikkan m_F sebesar +1</li>
+    <li>Foton σ⁻ menurunkan m_F sebesar -1</li>
+    <li>Pembalikan arah B di z = 0 menukar peran σ⁺ dan σ⁻ secara alami</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti MOT enam sinar sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Istilah penyusunnya — MOT enam sinar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar MOT enam sinar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Karena arah B berbalik saat melewati z = 0, atom yang bergeser ke +z selalu lebih dekat resonansi dengan berkas pembalik yang datang dari kanan bila polarisasinya dipilih tepat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur MOT enam sinar diringkas oleh pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi MOT enam sinar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Δm_F = +1 untuk penyerapan σ⁺; Δm_F = -1 untuk penyerapan σ⁻ relatif terhadap sumbu kuantisasi lokal. Langkah: pastikan helisitas berkas di +z cocok dengan transisi turun ΔE &lt; 0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus MOT enam sinar dari awal sampai akhir: rumusan soal, penerapan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR pada MOT enam sinar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data MOT enam sinar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang MOT enam sinar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk δ &lt; 0 dan atom berada di +z (ΔE_{m=-1} &lt; 0), atom paling kuat menyerap berkas yang menggerakkan transisi Δm = -1 menuju pusat. Latihan: Ke mana arah gaya jika polarisasi berkas salah ditukar? Kunci: Menjauhi pusat (anti-jebakan).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar MOT enam sinar. Ruang subbab sebelumnya ("Penerapan MOT enam sinar pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait MOT enam sinar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan skematis transisi model J=0 → J=1 yang berlaku luas untuk atom alkali.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan MOT enam sinar pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, MOT enam sinar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait MOT enam sinar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil MOT enam sinar sebagai bahan mentahnya.</p>
+  <p>Merupakan inti mekanisme penjebakan MOT.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait MOT enam sinar</h3></summary>
+  <summary><h3>E. Kesesuaian gradien medan dengan lebar garis transisi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian pertanyaan terbuka seputar MOT enam sinar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok MOT enam sinar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menentukan jendela gradien medan optimal agar pergeseran Zeeman tidak melebihi lebar garis tangkap.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait MOT enam sinar dalam pertanyaan terbuka seputar MOT enam sinar</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pergeseran Zeeman di tepi berkas harus sebanding dengan |δ|</li>
+    <li>Gradien terlalu rendah membuat gaya pegas lemah</li>
+    <li>Gradien terlalu tinggi memperkecil volume tangkap atom</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah MOT enam sinar, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (MOT enam sinar) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar MOT enam sinar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pemilihan gradien medan magnet harus selaras dengan lebar garis Γ dan detuning laser δ. Untuk atom alkali umum, gradien optimal berkisar 10-15 G/cm.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks MOT enam sinar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada MOT enam sinar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>B&#x27;_opt ≈ |δ| / (μ&#x27; r_eff). Langkah: substitusi detuning tipikal δ = -2Γ dan radius awan tangkap 5 mm.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar MOT enam sinar yang memuat MOT enam sinar: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen diterapkan pada MOT enam sinar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada MOT enam sinar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada MOT enam sinar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Untuk Rb-87 (μ&#x27;/h = 1,4 MHz/G) dengan |δ|/2π = 12 MHz dan r_eff = 0,6 cm, B&#x27;_opt ≈ 14,3 G/cm. Latihan: Berapa radius tangkap jika B&#x27; dinaikkan ke 24 G/cm pada δ tetap? Kunci: 0,36 cm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar MOT enam sinar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model MOT enam sinar") dan subbab berikutnya ("Sejarah singkat pemahaman tentang MOT enam sinar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup efek kompresi sementara CMOT yang dibahas pada Bab 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model MOT enam sinar" sebagai bekal masuk; tanpa bekal itu, MOT enam sinar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang MOT enam sinar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang MOT enam sinar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian pertanyaan terbuka seputar MOT enam sinar. Pada akhir subbab, pembaca sanggup membedakan MOT enam sinar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar MOT enam sinar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang MOT enam sinar dalam pertanyaan terbuka seputar MOT enam sinar</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti MOT enam sinar sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Istilah penyusunnya — MOT enam sinar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar MOT enam sinar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur MOT enam sinar diringkas oleh pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi MOT enam sinar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus MOT enam sinar dari awal sampai akhir: rumusan soal, penerapan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 pada MOT enam sinar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data MOT enam sinar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang MOT enam sinar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar MOT enam sinar. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait MOT enam sinar") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam MOT enam sinar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait MOT enam sinar" sebagai bekal masuk; tanpa bekal itu, MOT enam sinar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam MOT enam sinar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem orde ikatan setengah kali (nb-na); He2 berorde nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil MOT enam sinar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam MOT enam sinar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian pertanyaan terbuka seputar MOT enam sinar. Pada akhir subbab, pembaca sanggup membedakan MOT enam sinar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar MOT enam sinar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam MOT enam sinar dalam pertanyaan terbuka seputar MOT enam sinar</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: MOT enam sinar dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Istilah penyusunnya — MOT enam sinar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar MOT enam sinar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada MOT enam sinar bertumpu pada pakem cabang ini: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal MOT enam sinar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar MOT enam sinar diambil kasus yang memuat MOT enam sinar, lalu MOT enam sinar dikerjakan mengikuti pakem holografi merekam amplitudo dan fase sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data MOT enam sinar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga MOT enam sinar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar MOT enam sinar. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang MOT enam sinar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang MOT enam sinar" sebagai bekal masuk; tanpa bekal itu, MOT enam sinar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar MOT enam sinar untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada MOT enam sinar". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar MOT enam sinar dengan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjembatani rancangan medan magnet ke persamaan gerak MOT di Bab 9.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Besaran dan hubungan kunci pada MOT enam sinar</h2></summary>
+<summary><h2>Bab 9: Prinsip Kerja Jebakan Magneto-Optik MOT</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui pengertian MOT enam sinar dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar MOT enam sinar; Bukti, data, dan contoh pendukung MOT enam sinar; Batas keabsahan dan kegagalan model MOT enam sinar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada MOT enam sinar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menggabungkan gaya gesek Doppler dan pergeseran Zeeman menjadi persamaan gerak osilator teredam.</p>
 
   <details>
-  <summary><h3>A. Pengertian MOT enam sinar dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Mekanisme gaya pemulih bergantung posisi di pusat nol</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian besaran dan hubungan kunci pada MOT enam sinar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok MOT enam sinar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merumuskan gaya optik posisi F(z) pada atom diam yang bergeser dari titik nol medan magnet.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian MOT enam sinar dalam besaran dan hubungan kunci pada MOT enam sinar</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Detuning efektif δ_± = δ ∓ kv ± μ&#x27; B&#x27; z / ħ</li>
+    <li>Selisih hamburan F_+ dan F_- menghasilkan gaya -κz</li>
+    <li>Stabilitas potensial harmonik di pusat jebakan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti MOT enam sinar sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Unsur istilah yang menyusunnya (MOT enam sinar) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada MOT enam sinar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada MOT, posisi atom mengubah pergeseran Zeeman sehingga menciptakan ketidakseimbangan serapan cahaya yang selalu mendorong atom kembali ke pusat z = 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur MOT enam sinar diringkas oleh pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi MOT enam sinar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>F_MOT(z, v) = -β v - κ z, dengan κ = (μ&#x27; B&#x27; / ħk) β. Langkah: hitung dulu β dari parameter molasses lalu kalikan rasio gradien Zeeman terhadap k.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus MOT enam sinar dari awal sampai akhir: rumusan soal, penerapan pakem orde ikatan setengah kali (nb-na); He2 berorde nol pada MOT enam sinar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data MOT enam sinar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang MOT enam sinar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Dengan β = 1,5 × 10^-21 N·s/m dan B&#x27; = 15 G/cm untuk Rb-87, μ&#x27;B&#x27;/(ħk) = 10,3 s^-1 sehingga κ = 1,55 × 10^-20 N/m. Latihan: Hitung gaya pemulih pada jarak z = 2 mm. Kunci: -3,10 × 10^-23 N.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada MOT enam sinar. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar MOT enam sinar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aproksimasi linier sah selama |μ&#x27;B&#x27;z/ħ| lebih kecil dari Γ.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, MOT enam sinar meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada MOT enam sinar. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar MOT enam sinar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil MOT enam sinar sebagai bahan mentahnya.</p>
+  <p>Menjelaskan sinergi langsung antara Doppler cooling dan gradien medan.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar MOT enam sinar</h3></summary>
+  <summary><h3>B. Kombinasi gaya gesek Doppler dan gaya pegas magnetik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian besaran dan hubungan kunci pada MOT enam sinar. Pada akhir subbab, pembaca sanggup membedakan MOT enam sinar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada MOT enam sinar.</p>
+  <p>Membandingkan kontribusi gaya kecepatan dan gaya posisi pada awan atom tipikal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada MOT enam sinar</li>
-    <li>Pokok hubungan dasar MOT enam sinar pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Rasio redaman γ = β/m dan frekuensi sudut ω_0 = √(κ/m)</li>
+    <li>Pemeriksaan rezim overdamped (γ &gt; 2ω_0)</li>
+    <li>Kembali lambat atom tanpa osilasi bolak-balik</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti MOT enam sinar sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — MOT enam sinar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada MOT enam sinar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Gaya gesek di dalam MOT sangat kuat dibanding kekakuan pegasnya. Akibatnya atom bergerak seperti bola logam dalam madu yang perlahan merayap turun ke pusat jebakan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur MOT enam sinar diringkas oleh pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi MOT enam sinar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>ω_0 = √(κ/m); γ = β/m; syarat overdamped: γ &gt; 2ω_0. Langkah: evaluasi keduanya dalam rad/s dan s^-1 lalu bandingkan rasio γ/(2ω_0).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus MOT enam sinar dari awal sampai akhir: rumusan soal, penerapan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis pada MOT enam sinar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data MOT enam sinar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang MOT enam sinar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk Rb-87 dengan β = 1,5 × 10^-21 N·s/m dan κ = 1,55 × 10^-20 N/m, γ = 10.395 s^-1 sedangkan ω_0 = 327,7 rad/s. Karena γ &gt;&gt; 2ω_0, gerak sangat overdamped. Latihan: Hitung konstanta waktu relaksasi posisi τ_pos = β/κ. Kunci: 96,8 ms.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada MOT enam sinar. Ruang subbab sebelumnya ("Pengertian MOT enam sinar dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung MOT enam sinar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengabaikan gaya tolak akibat reabsorpsi foton di awan sangat padat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian MOT enam sinar dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, MOT enam sinar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung MOT enam sinar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil MOT enam sinar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada MOT enam sinar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada MOT enam sinar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjadi dasar pemodelan dinamika pemuatan dan stabilitas MOT.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung MOT enam sinar</h3></summary>
+  <summary><h3>C. Persamaan gerak osilator teredam pada atom terjebak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian besaran dan hubungan kunci pada MOT enam sinar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil MOT enam sinar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyelesaikan persamaan diferensial gerak posisi rata-rata atom menuju titik pusat jebakan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada MOT enam sinar</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung MOT enam sinar pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Persamaan m z̈ + β ż + κ z = 0</li>
+    <li>Dua akar karakteristik r_1 ≈ -κ/β (lambat) dan r_2 ≈ -β/m (cepat)</li>
+    <li>Skala waktu pemadatan spasial awan orde puluhan milidetik</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: MOT enam sinar dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Pembaca dikenalkan pada kosakata pokoknya — MOT enam sinar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada MOT enam sinar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Lintasan atom menuju pusat MOT terbagi dua tahap: pengereman cepat kecepatan dalam mikrodetik, diikuti perayapan lambat posisi dalam puluhan milidetik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada MOT enam sinar bertumpu pada pakem cabang ini: holografi merekam amplitudo dan fase sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal MOT enam sinar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>z(t) ≈ z_0 exp(-κt / β) pada waktu t &gt;&gt; m/β. Langkah: tentukan τ_pos = β/κ untuk mengestimasi berapa lama awan memadat ke pusat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada MOT enam sinar diambil kasus yang memuat MOT enam sinar, lalu MOT enam sinar dikerjakan mengikuti pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data MOT enam sinar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga MOT enam sinar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Bila atom dilepas diam di z_0 = 4 mm dengan τ_pos = 96,8 ms, posisinya setelah 100 ms adalah 1,42 mm. Latihan: Hitung waktu agar z turun menjadi 10% dari nilai awal. Kunci: 223 ms.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada MOT enam sinar. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar MOT enam sinar") dan subbab berikutnya ("Batas keabsahan dan kegagalan model MOT enam sinar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Model satu partikel tanpa tumbukan maupun gaya radiasi kolektif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar MOT enam sinar" sebagai bekal masuk; tanpa bekal itu, MOT enam sinar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model MOT enam sinar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada MOT enam sinar dengan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memprediksi respons transien saat medan magnet MOT dinyalakan.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model MOT enam sinar</h3></summary>
+  <summary><h3>D. Konstanta pegas efektif kappa dan frekuensi jebakan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian besaran dan hubungan kunci pada MOT enam sinar. Pada akhir subbab, pembaca sanggup membedakan MOT enam sinar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada MOT enam sinar.</p>
+  <p>Menganalisis pengaruh detuning, intensitas, dan gradien medan terhadap nilai κ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada MOT enam sinar</li>
-    <li>Pokok kegagalan model MOT enam sinar pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>κ berbanding lurus dengan gradien B&#x27;</li>
+    <li>Ketergantungan non-monoton κ terhadap detuning δ</li>
+    <li>Optimasi rasio gradien terhadap intensitas agar awan kompak</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah MOT enam sinar, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Pembaca dikenalkan pada kosakata pokoknya — MOT enam sinar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada MOT enam sinar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Nilai konstanta pegas κ menentukan seberapa rapat atom dikurung di sekitar titik nol medan. Penyetelan κ memungkinkan kendali ukuran awan atom secara real-time.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks MOT enam sinar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada MOT enam sinar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>κ = (μ&#x27; B&#x27; / ħk) β(δ, s_0). Langkah: perhatikan bahwa memperkecil |δ| menaikkan κ tetapi mempersempit wilayah tangkap linear.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada MOT enam sinar yang memuat MOT enam sinar: diketahui dan ditanyakan ditulis lebih dulu, pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P diterapkan pada MOT enam sinar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada MOT enam sinar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada MOT enam sinar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika gradien dinaikkan dari 10 G/cm ke 20 G/cm pada parameter laser tetap, κ naik tepat dua kali lipat dan frekuensi ω_0 naik √2 kali. Latihan: Hitung persentase kenaikan ω_0 tersebut. Kunci: 41,4%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada MOT enam sinar. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung MOT enam sinar") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan MOT enam sinar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memasukkan koreksi saturasi silang enam sinar secara penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung MOT enam sinar" sebagai bekal masuk; tanpa bekal itu, MOT enam sinar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan MOT enam sinar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Digunakan untuk memperkirakan ukuran termal awan pada subbab E.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan MOT enam sinar</h3></summary>
+  <summary><h3>E. Estimasi radius awan atom menggunakan teorema ekuipartisi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian besaran dan hubungan kunci pada MOT enam sinar. Pada akhir subbab, pembaca sanggup membedakan MOT enam sinar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada MOT enam sinar.</p>
+  <p>Menghitung ukuran radius Gaussian σ_z awan atom MOT dari suhu T dan konstanta pegas κ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan MOT enam sinar dalam besaran dan hubungan kunci pada MOT enam sinar</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Energi potensial rata-rata (1/2) κ ⟨z²⟩ = (1/2) k_B T</li>
+    <li>Hubungan radius rms σ_z = √(k_B T / κ)</li>
+    <li>Batas transisi ke rezim terbatas kepadatan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti MOT enam sinar sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — MOT enam sinar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada MOT enam sinar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk awan tipis (jumlah atom kecil), interaksi antar atom dapat diabaikan sehingga ukuran awan ditentukan semata oleh keseimbangan energi termal dan pegas magnetik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur MOT enam sinar diringkas oleh pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi MOT enam sinar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>σ_z = √(k_B T / κ); ukuran penuh FWHM = 2,355 σ_z. Langkah: substitusi T dalam Kelvin dan κ dalam N/m.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus MOT enam sinar dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada MOT enam sinar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data MOT enam sinar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang MOT enam sinar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk Rb-87 pada T = 146 μK dan κ = 1,55 × 10^-20 N/m, σ_z = 0,361 mm (FWHM = 0,85 mm). Latihan: Hitung σ_z jika suhu turun menjadi 36,5 μK akibat sub-Doppler. Kunci: 0,180 mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada MOT enam sinar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model MOT enam sinar") dan subbab berikutnya ("Sintesis sementara mengenai MOT enam sinar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Gagal untuk awan padat di atas 10^8 atom yang dikendalikan gaya tolak reabsorpsi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model MOT enam sinar" sebagai bekal masuk; tanpa bekal itu, MOT enam sinar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai MOT enam sinar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil MOT enam sinar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada MOT enam sinar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada MOT enam sinar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai MOT enam sinar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian besaran dan hubungan kunci pada MOT enam sinar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai MOT enam sinar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai MOT enam sinar dalam besaran dan hubungan kunci pada MOT enam sinar</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti MOT enam sinar sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — MOT enam sinar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada MOT enam sinar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur MOT enam sinar diringkas oleh pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi MOT enam sinar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus MOT enam sinar dari awal sampai akhir: rumusan soal, penerapan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis pada MOT enam sinar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data MOT enam sinar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang MOT enam sinar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada MOT enam sinar. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan MOT enam sinar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan MOT enam sinar" sebagai bekal masuk; tanpa bekal itu, MOT enam sinar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada MOT enam sinar untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan keseimbangan Doppler". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil MOT enam sinar sebagai bahan mentahnya.</p>
+  <p>Menyiapkan analisis konfigurasi optik enam sinar pada Bab 10.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Contoh penerapan gagasan keseimbangan Doppler</h2></summary>
+<summary><h2>Bab 10: Konfigurasi MOT Enam Sinar dan Polarisasi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui pengertian keseimbangan Doppler dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar keseimbangan Doppler; Mekanisme keseimbangan Doppler langkah demi langkah; Penerapan keseimbangan Doppler pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan keseimbangan Doppler sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas arsitektur optik enam lengan sinar untuk memastikan keseimbangan gaya dan polarisasi di titik jebakan.</p>
 
   <details>
-  <summary><h3>A. Pengertian keseimbangan Doppler dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Skema pembagian daya berkas pendingin tiga sumbu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keseimbangan Doppler secara tepat dalam rangkaian contoh penerapan gagasan keseimbangan Doppler. Pada akhir subbab, pembaca sanggup membedakan keseimbangan Doppler dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan keseimbangan Doppler.</p>
+  <p>Merancang jaringan pembagi berkas polarisasi (PBS) dan pelat setengah gelombang (HWP) untuk membagi daya laser.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian keseimbangan Doppler dalam contoh penerapan gagasan keseimbangan Doppler</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Keluaran serat optik menjaga profil mode Gaussian TEM_00</li>
+    <li>Pengaturan HWP menentukan rasio daya antar sumbu x, y, dan z</li>
+    <li>Menyamakan intensitas di ketiga sumbu utama</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keseimbangan Doppler dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Pembaca dikenalkan pada kosakata pokoknya — keseimbangan Doppler — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan keseimbangan Doppler, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Stabilitas MOT sangat bergantung pada keseragaman intensitas keenam berkas. Sistem PBS dan HWP memungkinkan penyesuaian daya tiap sumbu secara halus tanpa memutar laser.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keseimbangan Doppler bertumpu pada pakem cabang ini: holografi merekam amplitudo dan fase sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keseimbangan Doppler dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>I_refl = I_0 sin²(2θ); I_trans = I_0 cos²(2θ). Langkah: set θ = 22,5° untuk membagi daya 50:50 dan θ = 17,6° untuk rasio 1:2.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan keseimbangan Doppler diambil kasus yang memuat keseimbangan Doppler, lalu keseimbangan Doppler dikerjakan mengikuti pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keseimbangan Doppler dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keseimbangan Doppler harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Dari daya total 30 mW ke tiga lengan utama, tiap lengan mendapat 10 mW dengan HWP pertama pada θ = 17,6° (10 mW pantul, 20 mW terus). Latihan: Berapa sudut HWP kedua untuk membelah 20 mW menjadi dua berkas 10 mW? Kunci: 22,5°.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan keseimbangan Doppler dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar keseimbangan Doppler") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengabaikan rugi pantulan sekitar 1-2% per elemen optik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keseimbangan Doppler meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan keseimbangan Doppler. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar keseimbangan Doppler", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan keseimbangan Doppler dengan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memastikan kondisi awal intensitas untuk penyeimbangan polarisasi berikutnya.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar keseimbangan Doppler</h3></summary>
+  <summary><h3>B. Pengaturan pelat seperempat gelombang pada enam lengan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keseimbangan Doppler secara tepat dalam rangkaian contoh penerapan gagasan keseimbangan Doppler. Pada akhir subbab, pembaca sanggup membedakan keseimbangan Doppler dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan keseimbangan Doppler.</p>
+  <p>Menetapkan orientasi sumbu cepat pelat λ/4 (QWP) guna memperoleh polarisasi sirkuler σ⁺ dan σ⁻ murni.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan keseimbangan Doppler</li>
-    <li>Pokok hubungan dasar keseimbangan Doppler pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Sumbu cepat miring 45° terhadap polarisasi linier masuk</li>
+    <li>Pembalikan helisitas alami saat sinar dipantulkan cermin 0°</li>
+    <li>Korelasi polarisasi sumbu aksial vs sumbu radial</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keseimbangan Doppler, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Pembaca dikenalkan pada kosakata pokoknya — keseimbangan Doppler — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan keseimbangan Doppler, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada sumbu aksial (arah B keluar), polarisasi masuk harus berlawanan dengan pasangan sumbu radial akibat perbedaan tanda gradien kuadrupol (∇·B = 0).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keseimbangan Doppler.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keseimbangan Doppler, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Sudut QWP = ±45° relatif terhadap sumbu transmisi PBS. Langkah: periksa orientasi vektor B lokal sebelum menetapkan tanda +45° atau -45°.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan keseimbangan Doppler yang memuat keseimbangan Doppler: diketahui dan ditanyakan ditulis lebih dulu, pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm diterapkan pada keseimbangan Doppler baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keseimbangan Doppler diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keseimbangan Doppler, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Kesalahan penyetelan sudut QWP sebesar 5° menurunkan kemurnian daya sirkuler dari 100% ke cos²(10°) = 97,0% pada arah yang diinginkan. Latihan: Hitung kemurnian jika meleset 15°. Kunci: 75,0%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan keseimbangan Doppler. Ruang subbab sebelumnya ("Pengertian keseimbangan Doppler dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme keseimbangan Doppler langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pengaruh birefringence kaca jendela vakum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian keseimbangan Doppler dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, keseimbangan Doppler kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme keseimbangan Doppler langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keseimbangan Doppler ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencegah pembentukan anti-jebakan akibat kesalahan polarisasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme keseimbangan Doppler langkah demi langkah</h3></summary>
+  <summary><h3>C. Skema retro-refleksi cermin versus berkas independen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keseimbangan Doppler secara tepat dalam rangkaian contoh penerapan gagasan keseimbangan Doppler. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keseimbangan Doppler tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan keuntungan praktis retro-refleksi dengan kestabilan daya skema enam berkas terpisah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme keseimbangan Doppler langkah demi langkah dalam contoh penerapan gagasan keseimbangan Doppler</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Retro-refleksi memangkas kebutuhan daya laser hingga setengahnya</li>
+    <li>Rugi transmisi dua kali melewati jendela vakum menyebabkan ketidakseimbangan daya</li>
+    <li>Kompensasi lewat berkas sedikit konvergen pada lengan balik</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keseimbangan Doppler, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Istilah penyusunnya — keseimbangan Doppler — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan keseimbangan Doppler. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Skema retro-refleksi memakai tiga sinar yang dipantulkan kembali melalui QWP ganda sehingga lebih sederhana. Namun rugi daya 5-10% pada jendela menggeser pusat awan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keseimbangan Doppler.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keseimbangan Doppler, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>I_balik = T_win² R_mir I_datang. Langkah: hitung selisih intensitas relatif (1 - T_win² R_mir) untuk memperkirakan pergeseran pusat jebakan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan keseimbangan Doppler yang memuat keseimbangan Doppler: diketahui dan ditanyakan ditulis lebih dulu, pakem holografi merekam amplitudo dan fase sekaligus diterapkan pada keseimbangan Doppler baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keseimbangan Doppler diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keseimbangan Doppler, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Dengan transmisi jendela T_win = 0,96 dan refleksi cermin R_mir = 0,99, I_balik = 0,912 I_datang (rugi 8,8%). Latihan: Hitung rasio daya balik bila T_win = 0,98 dan R_mir = 0,99. Kunci: 0,951.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan keseimbangan Doppler dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar keseimbangan Doppler") dan subbab berikutnya ("Penerapan keseimbangan Doppler pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas geometri standar enam berkas, bukan tetrahedral MOT.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar keseimbangan Doppler" sebagai bekal masuk; tanpa bekal itu, keseimbangan Doppler kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan keseimbangan Doppler pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keseimbangan Doppler ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memberi panduan penyeimbangan gaya di laboratorium eksperimen.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan keseimbangan Doppler pada kasus nyata</h3></summary>
+  <summary><h3>D. Toleransi ketidakseimbangan daya terhadap pergeseran pusat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keseimbangan Doppler secara tepat dalam rangkaian contoh penerapan gagasan keseimbangan Doppler. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keseimbangan Doppler — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung jarak pergeseran posisi awan Δz akibat selisih intensitas antar pasangan sinar berlawanan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan keseimbangan Doppler pada kasus nyata dalam contoh penerapan gagasan keseimbangan Doppler</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pergeseran pusat saat gaya dorong ΔF = κ Δz</li>
+    <li>Kerugian simetri bila awan menjauh dari titik nol B</li>
+    <li>Ketidaksesuaian pusat MOT dengan titik fokus optik kisi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keseimbangan Doppler sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Istilah penyusunnya — keseimbangan Doppler — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan keseimbangan Doppler. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ketidakseimbangan daya membuat awan mencari posisi keseimbangan baru tempat pergeseran Zeeman mengkompensasi perbedaan intensitas cahaya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keseimbangan Doppler diringkas oleh pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keseimbangan Doppler pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Δz ≈ (ΔI / I_tot) · (Γ / (2 μ&#x27; B&#x27;)). Langkah: ubah ketidakseimbangan daya menjadi pergeseran frekuensi efektif lalu bagi gradien Zeeman.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keseimbangan Doppler dari awal sampai akhir: rumusan soal, penerapan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm pada keseimbangan Doppler, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keseimbangan Doppler yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keseimbangan Doppler dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Selisih daya 4% pada Rb-87 (Γ/2π = 6,07 MHz, μ&#x27;/h = 1,4 MHz/G, B&#x27; = 15 G/cm) menggeser awan sebesar Δz ≈ 0,12 mm. Latihan: Berapa Δz jika B&#x27; diperlemah menjadi 7,5 G/cm? Kunci: 0,24 mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan keseimbangan Doppler. Ruang subbab sebelumnya ("Mekanisme keseimbangan Doppler langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model keseimbangan Doppler") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Model satu sumbu tanpa efek pembayangan antar atom.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme keseimbangan Doppler langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, keseimbangan Doppler kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model keseimbangan Doppler", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keseimbangan Doppler sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada keseimbangan Doppler rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan keseimbangan Doppler. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem holografi merekam amplitudo dan fase sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menunjukkan pentingnya pengamatan posisi awan saat melakukan pencitraan.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model keseimbangan Doppler</h3></summary>
+  <summary><h3>E. Kompensasi medan magnet bumi dengan kumparan trim</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keseimbangan Doppler secara tepat dalam rangkaian contoh penerapan gagasan keseimbangan Doppler. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keseimbangan Doppler — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merancang tiga pasang kumparan Helmholtz kecil untuk membatalkan medan magnet latar belakang laboratorium.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan keseimbangan Doppler</li>
-    <li>Pokok kegagalan model keseimbangan Doppler pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Medan magnet bumi sekitar 0,3-0,5 G menggeser titik B = 0</li>
+    <li>Pergeseran awan saat berpindah dari MOT ke molasses optik</li>
+    <li>Penyetelan arus trim guna memaksimalkan waktu pengembangan molasses</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keseimbangan Doppler sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (keseimbangan Doppler) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan keseimbangan Doppler umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Tanpa kompensasi medan latar belakang, posisi nol kuadrupol bergeser dan sub-Doppler cooling terganggu oleh pemisahan Zeeman residu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keseimbangan Doppler diringkas oleh pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keseimbangan Doppler pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Δz_bg = B_bg / B&#x27;. Langkah: ukur komponen B_x, B_y, B_z dengan fluxgate magnetometer lalu atur arus kumparan trim hingga medan residu &lt; 10 mG.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keseimbangan Doppler dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada keseimbangan Doppler, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keseimbangan Doppler yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keseimbangan Doppler dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Medan bumi B_bg = 0,45 G pada gradien 15 G/cm menggeser titik nol MOT sebesar 0,30 mm. Latihan: Berapa pergeseran bila B&#x27; diturunkan ke 5 G/cm saat CMOT? Kunci: 0,90 mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan keseimbangan Doppler. Ruang subbab sebelumnya ("Penerapan keseimbangan Doppler pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai keseimbangan Doppler") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup pelindung mu-metal penuh yang lazim di jam atom.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan keseimbangan Doppler pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, keseimbangan Doppler kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai keseimbangan Doppler", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keseimbangan Doppler sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Salah tafsir yang lazim mengenai keseimbangan Doppler</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keseimbangan Doppler secara tepat dalam rangkaian contoh penerapan gagasan keseimbangan Doppler. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keseimbangan Doppler — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai keseimbangan Doppler dalam contoh penerapan gagasan keseimbangan Doppler</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keseimbangan Doppler sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — keseimbangan Doppler — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan keseimbangan Doppler. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keseimbangan Doppler diringkas oleh pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keseimbangan Doppler pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keseimbangan Doppler dari awal sampai akhir: rumusan soal, penerapan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP pada keseimbangan Doppler, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keseimbangan Doppler yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keseimbangan Doppler dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan keseimbangan Doppler dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model keseimbangan Doppler") dan subbab berikutnya ("Sintesis sementara mengenai keseimbangan Doppler") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model keseimbangan Doppler" sebagai bekal masuk; tanpa bekal itu, keseimbangan Doppler kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai keseimbangan Doppler", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keseimbangan Doppler sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada keseimbangan Doppler rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan keseimbangan Doppler. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai keseimbangan Doppler</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keseimbangan Doppler secara tepat dalam rangkaian contoh penerapan gagasan keseimbangan Doppler. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keseimbangan Doppler tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai keseimbangan Doppler dalam contoh penerapan gagasan keseimbangan Doppler</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keseimbangan Doppler sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Unsur istilah yang menyusunnya (keseimbangan Doppler) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan keseimbangan Doppler umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keseimbangan Doppler diringkas oleh pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keseimbangan Doppler pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keseimbangan Doppler dari awal sampai akhir: rumusan soal, penerapan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen pada keseimbangan Doppler, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keseimbangan Doppler yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keseimbangan Doppler dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan keseimbangan Doppler. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai keseimbangan Doppler") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai keseimbangan Doppler" sebagai bekal masuk; tanpa bekal itu, keseimbangan Doppler kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan keseimbangan Doppler untuk dipakai pada bab berikutnya, "Teknik analisis terkait doppler cooling". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keseimbangan Doppler sebagai bahan mentahnya.</p>
+  <p>Menjamin kesiapan medan sebelum pembahasan sistem laser di Bab 11.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Teknik analisis terkait doppler cooling</h2></summary>
+<summary><h2>Bab 11: Sistem Laser Pendingin dan Laser Repump</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui mekanisme doppler cooling langkah demi langkah; Bukti, data, dan contoh pendukung doppler cooling; Penerapan doppler cooling pada kasus nyata; Salah tafsir yang lazim mengenai doppler cooling. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait doppler cooling sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan perangkat keras sumber laser sempit dan stabilisasi frekuensi untuk mempertahankan resonansi atom.</p>
 
   <details>
-  <summary><h3>A. Mekanisme doppler cooling langkah demi langkah</h3></summary>
+  <summary><h3>A. Kebutuhan laser repump akibat kebocoran transisi hiperhalus</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian teknik analisis terkait doppler cooling. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok doppler cooling tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan mekanisme hilangnya atom ke tingkat dasar gelap dan fungsi berkas repump untuk mengembalikannya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme doppler cooling langkah demi langkah dalam teknik analisis terkait doppler cooling</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Transisi siklik D2 masih memiliki probabilitas eksitasi off-resonansi</li>
+    <li>Peluruhan ke tingkat dasar F_g = 1 tidak lagi terserap laser pendingin</li>
+    <li>Laser repump memompa balik atom ke siklus pendinginan utama</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: doppler cooling dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Pembaca dikenalkan pada kosakata pokoknya — doppler cooling — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait doppler cooling, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Karena tingkat hiperhalus tereksitasi F_e = 2 hanya terpisah ratusan MHz dari F_e = 3 pada Rb-87, atom sesekali bocor ke F_g = 1. Tanpa repump, awan MOT hilang dalam milidetik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada doppler cooling bertumpu pada pakem cabang ini: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal doppler cooling dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>R_leak ∝ (Γ / 2 Δ_hf)²; daya repump hanya perlu 5-10% daya pendingin. Langkah: periksa jarak hiperhalus Δ_hf untuk memastikan daya repump cukup memulihkan populasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait doppler cooling diambil kasus yang memuat doppler cooling, lalu doppler cooling dikerjakan mengikuti pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data doppler cooling dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga doppler cooling harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada Rb-87, pemisahan F_e = 2 ke 3 adalah 266,65 MHz sehingga rasio kebocoran kira-kira 1 dari 1000 siklus hamburan. Latihan: Jika R_scatt = 10^7 s^-1, berapa waktu hidup atom tanpa repump? Kunci: Sekitar 0,1 ms.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait doppler cooling dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan khusus struktur D2 atom alkali (Rb-87 dan Cs-133).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, doppler cooling meletakkan bekal bagi seluruh rangkaian teknik analisis terkait doppler cooling. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait doppler cooling dengan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada doppler cooling, kekeliruan khas pembaca adalah tertukar antara doppler cooling dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melengkapi rancangan sumber cahaya ganda bagi pengoperasian MOT.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung doppler cooling</h3></summary>
+  <summary><h3>B. Dioda laser rongga eksternal ECDL untuk lebar pita sempit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian teknik analisis terkait doppler cooling. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai doppler cooling — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menguraikan prinsip kisi difraksi konfigurasi Littrow untuk menyempitkan lebar garis laser dioda.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam teknik analisis terkait doppler cooling</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung doppler cooling pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Umpan balik optik orde pertama memilih satu mode longitudinal</li>
+    <li>Penyempitan lebar garis dari puluhan MHz ke di bawah 1 MHz</li>
+    <li>Penyetelan frekuensi halus lewat aktuator piezoelektrik (PZT)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti doppler cooling sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Unsur istilah yang menyusunnya (doppler cooling) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait doppler cooling umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Laser dioda biasa memiliki lebar garis melebihi Γ atom sehingga tidak efisien. ECDL mengunci panjang gelombang melalui sudut kisi difraksi sehingga selaras dengan transisi atom.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur doppler cooling diringkas oleh pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi doppler cooling pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>λ = 2 d sin θ_L. Langkah: tentukan sudut Littrow θ_L dari kerapatan garis kisi (misalnya 1800 garis/mm).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus doppler cooling dari awal sampai akhir: rumusan soal, penerapan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat pada doppler cooling, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data doppler cooling yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang doppler cooling dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada kisi 1800 garis/mm (d = 555,6 nm) untuk λ = 780,24 nm, sin θ_L = 0,7022 sehingga θ_L = 44,6°. Latihan: Hitung sudut Littrow untuk λ = 852,35 nm pada kisi yang sama. Kunci: 50,1°.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait doppler cooling dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme doppler cooling langkah demi langkah") dan subbab berikutnya ("Penerapan doppler cooling pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas arsitektur DBR atau fiber laser berdaya tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme doppler cooling langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan doppler cooling pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil doppler cooling sebagai bahan mentahnya.</p>
+  <p>Menghasilkan sumber laser stabil untuk penguncian frekuensi di subbab C.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan doppler cooling pada kasus nyata</h3></summary>
+  <summary><h3>C. Penguncian frekuensi saturasi absorpsi pada sel uap</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian teknik analisis terkait doppler cooling. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil doppler cooling dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menganalisis teknik bebas Doppler untuk memunculkan puncak referensi setajam lebar garis alami.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan doppler cooling pada kasus nyata dalam teknik analisis terkait doppler cooling</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Berkas pompa kuat menjenuhkan kelompok kecepatan atom v_z = 0</li>
+    <li>Berkas probe lemah mendeteksi celah transparansi (Lamb dip)</li>
+    <li>Puncak persilangan (crossover) di tengah antara dua transisi nyata</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: doppler cooling dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Pembaca dikenalkan pada kosakata pokoknya — doppler cooling — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait doppler cooling, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Spektroskopi absorpsi biasa tertutup pelebaran Doppler ratusan MHz. Saturasi absorpsi menyingkirkan pelebaran tersebut sehingga mengunci laser ke ketelitian sub-MHz.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada doppler cooling bertumpu pada pakem cabang ini: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal doppler cooling dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Δν_D = (ν_0 / c) √(8 k_B T ln 2 / m). Langkah: bandingkan lebar pelebaran Doppler uap ruang dengan lebar garis alami Γ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait doppler cooling diambil kasus yang memuat doppler cooling, lalu doppler cooling dikerjakan mengikuti pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data doppler cooling dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga doppler cooling harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada T = 300 K untuk Rb-87 (ν_0 = 384,2 THz), lebar Doppler Δν_D ≈ 512 MHz dibanding Γ/2π = 6,07 MHz. Latihan: Hitung rasio pelebaran Doppler terhadap Γ. Kunci: 84,3.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait doppler cooling dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung doppler cooling") dan subbab berikutnya ("Salah tafsir yang lazim mengenai doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas prinsip fisis tanpa sirkuit PID elektronik terperinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung doppler cooling" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait doppler cooling dengan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada doppler cooling, kekeliruan khas pembaca adalah tertukar antara doppler cooling dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyediakan referensi frekuensi mutlak sebelum digeser oleh AOM.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai doppler cooling</h3></summary>
+  <summary><h3>D. Modulasi frekuensi dengan modulator akusto-optik AOM</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian teknik analisis terkait doppler cooling. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil doppler cooling dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggunakan difraksi Bragg pada kristal piezoelektrik untuk menggeser frekuensi dan mengatur daya sinar secara cepat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai doppler cooling dalam teknik analisis terkait doppler cooling</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pergeseran frekuensi ±f_RF sebesar puluhan hingga ratusan MHz</li>
+    <li>Pengaturan waktu mati (shutter) dalam hitungan ratusan nanodetik</li>
+    <li>Konfigurasi double-pass untuk menjaga arah berkas konstan saat detuning diubah</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah doppler cooling, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Unsur istilah yang menyusunnya (doppler cooling) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait doppler cooling umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>AOM bertindak ganda sebagai penggeser frekuensi halus ke wilayah red detuning sekaligus saklar cepat saat eksperimen time-of-flight dimulai.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks doppler cooling.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada doppler cooling, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>f_out = f_in + m f_RF (m = ±1). Langkah: pada konfigurasi double-pass, kalikan pergeseran frekuensi dengan faktor 2.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait doppler cooling yang memuat doppler cooling: diketahui dan ditanyakan ditulis lebih dulu, pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis diterapkan pada doppler cooling baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada doppler cooling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada doppler cooling, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Laser dikunci pada puncak crossover berjarak -133 MHz dari resonansi. AOM double-pass disetel f_RF = +60 MHz agar detuning akhir δ/2π = -133 + 120 = -13 MHz. Latihan: Berapa f_RF agar δ/2π = -6 MHz? Kunci: +63,5 MHz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait doppler cooling dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan doppler cooling pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Efisiensi difraksi tipikal berkisar 60-85% per lintasan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan doppler cooling pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada doppler cooling ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menjamin presisi detuning untuk proses pendinginan dan pencitraan.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan doppler cooling</h3></summary>
+  <summary><h3>E. Stabilitas jangka panjang frekuensi terhadap derau termal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian teknik analisis terkait doppler cooling. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai doppler cooling — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menganalisis pengaruh suhu dan arus terhadap pergeseran frekuensi rongga eksternal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan doppler cooling dalam teknik analisis terkait doppler cooling</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Ekspansi termal dudukan PZT menggeser panjang rongga L</li>
+    <li>Kontrol suhu Peltier dengan kestabilan di bawah 1 mK</li>
+    <li>Koreksi otomatis menggunakan sinyal error loop umpan balik</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah doppler cooling, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Pembaca dikenalkan pada kosakata pokoknya — doppler cooling — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait doppler cooling, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Stabilitas termal dan mekanik sangat menentukan keandalan operasional MOT selama berjam-jam tanpa kehilangan kunci resonansi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks doppler cooling.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada doppler cooling, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Δν / ν = -ΔL / L. Langkah: hitung perubahan panjang rongga yang menyebabkan pergeseran 1 MHz.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait doppler cooling yang memuat doppler cooling: diketahui dan ditanyakan ditulis lebih dulu, pakem orde ikatan setengah kali (nb-na); He2 berorde nol diterapkan pada doppler cooling baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada doppler cooling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada doppler cooling, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Untuk rongga L = 2 cm pada ν = 384,2 THz, pergeseran 1 MHz setara ΔL = 52 pm. Latihan: Berapa pergeseran frekuensi jika ΔL = 1 nm? Kunci: 19,2 MHz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait doppler cooling. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan derau akustik frekuensi tinggi yang disaring kontrol arus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai doppler cooling" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait doppler cooling untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada doppler cooling ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (holografi merekam amplitudo dan fase sekaligus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menutup aspek perangkat keras laser sebelum kajian pemuatan atom Bab 12.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin</h2></summary>
+<summary><h2>Bab 12: Pemuatan Atom dari Uap Latar Belakang</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui pengertian aplikasi optik kisi dan atom ultradingin dan kedudukannya dalam bab ini; Mekanisme aplikasi optik kisi dan atom ultradingin langkah demi langkah; Batas keabsahan dan kegagalan model aplikasi optik kisi dan atom ultradingin; Sejarah singkat pemahaman tentang aplikasi optik kisi dan atom ultradingin. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan kinetika penangkapan atom lambat dari uap suhu ruang ke dalam volume perangkap MOT.</p>
 
   <details>
-  <summary><h3>A. Pengertian aplikasi optik kisi dan atom ultradingin dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Persamaan laju pemuatan dan kehilangan atom dalam MOT</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi optik kisi dan atom ultradingin secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi optik kisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merumuskan persamaan diferensial pertumbuhan jumlah atom N(t) beserta solusi eksponensialnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian aplikasi optik kisi dalam besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin</li>
-    <li>Pokok atom ultradingin pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Laju pemuatan konstan R dari ekor kecepatan lambat uap</li>
+    <li>Laju kehilangan satu badan γ_loss N akibat tumbukan gas latar</li>
+    <li>Jumlah atom tunak N_ss = R / γ_loss</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi optik kisi dan atom ultradingin, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — aplikasi optik kisi; atom ultradingin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jumlah atom di dalam MOT meningkat cepat saat laser dinyalakan hingga laju penangkapan seimbang dengan laju kehilangan akibat tumbukan termal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi optik kisi dan atom ultradingin.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi optik kisi dan atom ultradingin, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>dN/dt = R - γ_loss N ⇒ N(t) = (R/γ_loss)[1 - exp(-γ_loss t)]. Langkah: identifikasi waktu pengisian τ_load = 1/γ_loss.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin yang memuat aplikasi optik kisi: diketahui dan ditanyakan ditulis lebih dulu, pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat diterapkan pada aplikasi optik kisi dan atom ultradingin baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi optik kisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi optik kisi dan atom ultradingin, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika R = 10^8 s^-1 dan τ_load = 2 s (γ_loss = 0,5 s^-1), maka N_ss = 2 × 10^8 atom. Latihan: Hitung N(t) pada t = 2 s. Kunci: 1,26 × 10^8 atom.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme aplikasi optik kisi dan atom ultradingin langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengabaikan suku kehilangan dua badan -β_loss N² yang dibahas pada Bab 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi optik kisi dan atom ultradingin meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi optik kisi dan atom ultradingin langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan parameter vakum dengan kapasitas awan atom.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme aplikasi optik kisi dan atom ultradingin langkah demi langkah</h3></summary>
+  <summary><h3>B. Kecepatan tangkap efektif dari distribusi Maxwell-Boltzmann</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi optik kisi dan atom ultradingin secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi optik kisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memperkirakan fraksi atom uap ruang yang bergerak lebih lambat daripada kecepatan tangkap v_c.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme aplikasi optik kisi dalam besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin</li>
-    <li>Pokok atom ultradingin langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Distribusi laju rendah f(v) ∝ v²</li>
+    <li>Fraksi atom lambat sangat sensitif terhadap pangkat empat v_c</li>
+    <li>Laju pemuatan R ∝ n_bg r_b² v_c⁴ / v_th³</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi optik kisi dan atom ultradingin sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Unsur istilah yang menyusunnya (aplikasi optik kisi; atom ultradingin) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Walau hanya sebagian kecil atom uap ruang yang berada di bawah v_c (sekitar 20-40 m/s), peningkatan kecil ukuran berkas r_b atau kecepatan tangkap mendongkrak R secara drastis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi optik kisi dan atom ultradingin diringkas oleh pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi optik kisi dan atom ultradingin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>v_c ≈ √(2 a_max r_b). Langkah: evaluasi v_c lalu hitung rasio (v_c / v_th)³ untuk mengestimasi fraksi tertangkap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi optik kisi dari awal sampai akhir: rumusan soal, penerapan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 pada aplikasi optik kisi dan atom ultradingin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi optik kisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi optik kisi dan atom ultradingin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Dengan a_max = 1,11 × 10^5 m/s² dan r_b = 1 cm, v_c ≈ 47,1 m/s (mendekati 25-35 m/s praktis akibat pergeseran Doppler). Latihan: Jika r_b diperbesar 2 kali lipat, berapa faktor kenaikan R (pada v_c ∝ √r_b)? Kunci: 16 kali lipat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin. Ruang subbab sebelumnya ("Pengertian aplikasi optik kisi dan atom ultradingin dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi optik kisi dan atom ultradingin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Asumsi pemodelan perlambatan konstan yang merupakan batas atas teoritis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi optik kisi dan atom ultradingin dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi optik kisi dan atom ultradingin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi optik kisi dan atom ultradingin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi optik kisi dan atom ultradingin sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi optik kisi dan atom ultradingin rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjelaskan keuntungan memakai berkas laser berdiameter besar.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model aplikasi optik kisi dan atom ultradingin</h3></summary>
+  <summary><h3>C. Waktu pengisian awan atom dan jumlah atom tunak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi optik kisi dan atom ultradingin secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi optik kisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung hubungan antara waktu muat, tekanan vakum, dan jumlah atom maksimum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin</li>
-    <li>Pokok kegagalan model aplikasi optik kisi pada subbab ini</li>
-    <li>Pokok atom ultradingin pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Peningkatan tekanan uap rubidium menaikkan R maupun γ_loss</li>
+    <li>Pada batas uap tunggal, N_ss menjadi nyaris tidak bergantung tekanan Rb</li>
+    <li>Pentingnya menjaga gas asing non-Rb tetap ultra-rendah</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi optik kisi dan atom ultradingin sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Unsur istilah yang menyusunnya (aplikasi optik kisi; atom ultradingin) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Bila tekanan uap hanya berasal dari atom rubidium, baik laju tangkap maupun laju kehilangan sebanding dengan tekanan Rb sehingga rasio N_ss cenderung jenuh.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi optik kisi dan atom ultradingin diringkas oleh pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi optik kisi dan atom ultradingin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>γ_loss = γ_Rb + γ_bg. Langkah: perhatikan bila γ_bg jauh lebih besar daripada γ_Rb, menaikkan tekanan Rb akan menambah N_ss.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi optik kisi dari awal sampai akhir: rumusan soal, penerapan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis pada aplikasi optik kisi dan atom ultradingin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi optik kisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi optik kisi dan atom ultradingin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Jika τ_load = 1 s saat tekanan tinggi dan naik ke 5 s saat vakum membaik tanpa kehilangan R dari Zeeman slower, N_ss melonjak 5 kali. Latihan: Bila N_ss = 5 × 10^7 dengan τ_load = 0,8 s, berapa laju pemuatan R? Kunci: 6,25 × 10^7 s^-1.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin. Ruang subbab sebelumnya ("Mekanisme aplikasi optik kisi dan atom ultradingin langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi optik kisi dan atom ultradingin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan satu spesies gas dominan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi optik kisi dan atom ultradingin langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi optik kisi dan atom ultradingin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi optik kisi dan atom ultradingin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi optik kisi dan atom ultradingin sebagai bahan mentahnya.</p>
+  <p>Menilai kompromi antara kecepatan ulang eksperimen dan jumlah atom.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang aplikasi optik kisi dan atom ultradingin</h3></summary>
+  <summary><h3>D. Pengaruh tekanan uap rubidium dan vakum ultra-tinggi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi optik kisi dan atom ultradingin secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi optik kisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menentukan kisaran tekanan ruang vakum ultra-tinggi (UHV) yang diperlukan untuk pengoperasian MOT.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi optik kisi dalam besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin</li>
-    <li>Pokok atom ultradingin pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Tekanan latar tipikal 10^-9 hingga 10^-11 Torr</li>
+    <li>Penggunaan dispenser alkali dan pompa ion sputter</li>
+    <li>Estimasi waktu hidup atom dari penampang lintang tumbukan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi optik kisi dan atom ultradingin, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Istilah penyusunnya — aplikasi optik kisi; atom ultradingin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Satu tumbukan dengan molekul gas sisa bersuhu ruang (sekitar 300 K) langsung melempar atom ultradingin keluar dari perangkap.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi optik kisi dan atom ultradingin.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi optik kisi dan atom ultradingin, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>τ_life ≈ 1 / (n_gas σ v_rel). Langkah: konversi tekanan P ke rapat molekul n_gas = P/(k_B T) pada T = 300 K.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin yang memuat aplikasi optik kisi: diketahui dan ditanyakan ditulis lebih dulu, pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis diterapkan pada aplikasi optik kisi dan atom ultradingin baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi optik kisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi optik kisi dan atom ultradingin, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada P = 10^-9 Torr (1,33 × 10^-7 Pa), n_gas ≈ 3,2 × 10^13 m^-3. Dengan σ v_rel = 10^-14 m³/s, τ_life ≈ 3,1 s. Latihan: Berapa τ_life saat tekanan turun ke 10^-10 Torr? Kunci: 31 s.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi optik kisi dan atom ultradingin") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi optik kisi dan atom ultradingin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Nilai penampang lintang σ berbeda untuk H₂, N₂, dan Rb.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi optik kisi dan atom ultradingin" sebagai bekal masuk; tanpa bekal itu, aplikasi optik kisi dan atom ultradingin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi optik kisi dan atom ultradingin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan syarat lingkungan untuk jebakan dipol optik di Bab 15.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai aplikasi optik kisi dan atom ultradingin</h3></summary>
+  <summary><h3>E. Pemuatan berkecepatan tinggi dengan Zeeman slower</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi optik kisi dan atom ultradingin secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin. Pada akhir subbab, pembaca sanggup membedakan aplikasi optik kisi dari atom ultradingin dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin.</p>
+  <p>Menguraikan penggunaan tabung medan magnet berubah guna mengerem balok atom termal sebelum masuk MOT.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi optik kisi dalam besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin</li>
-    <li>Pokok atom ultradingin pada subbab ini</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Profil medan B(z) = B_0 √(1 - z/L) menjaga resonansi sepanjang tabung</li>
+    <li>Pemisahan ruang sumber oven dan ruang eksperimen UHV</li>
+    <li>Laju pemuatan melampaui 10^9 atom/s</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi optik kisi dan atom ultradingin dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Unsur istilah yang menyusunnya (aplikasi optik kisi; atom ultradingin) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk eksperimen yang membutuhkan miliaran atom dalam vakum ultra-tinggi, MOT diisi oleh balok atom yang telah diperlambat oleh Zeeman slower.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi optik kisi dan atom ultradingin bertumpu pada pakem cabang ini: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi optik kisi dan atom ultradingin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>B(z) = B_0 √(1 - z/L), dengan L = v_0² / (2 η a_max). Langkah: pilih faktor efisiensi η ≈ 0,5 agar tidak terjadi kehilangan resonansi akibat fluktuasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin diambil kasus yang memuat aplikasi optik kisi, lalu aplikasi optik kisi dan atom ultradingin dikerjakan mengikuti pakem orde ikatan setengah kali (nb-na); He2 berorde nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi optik kisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi optik kisi dan atom ultradingin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Untuk mengerem atom Rb-87 dari v_0 = 300 m/s dengan η = 0,5 (a = 5,55 × 10^4 m/s²), panjang tabung L = 81 cm. Latihan: Hitung L jika η dinaikkan ke 0,75. Kunci: 54 cm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi optik kisi dan atom ultradingin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup detail pendinginan melintang 2D sebelum masuk MOT.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi optik kisi dan atom ultradingin" sebagai bekal masuk; tanpa bekal itu, aplikasi optik kisi dan atom ultradingin kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin untuk dipakai pada bab berikutnya, "Bukti dan data mengenai doppler cooling". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada aplikasi optik kisi dan atom ultradingin dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup aspek pemuatan atom dan mengarah ke interaksi padat di Bab 13.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Bukti dan data mengenai doppler cooling</h2></summary>
+<summary><h2>Bab 13: Tumbukan dan Batas Kepadatan Awan MOT</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui besaran penentu dan hubungan dasar doppler cooling; Mekanisme doppler cooling langkah demi langkah; Bukti, data, dan contoh pendukung doppler cooling; Salah tafsir yang lazim mengenai doppler cooling. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai doppler cooling sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menganalisis efek kolektif yang membatasi kepadatan ruang maksimum di dalam jebakan magneto-optik.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar doppler cooling</h3></summary>
+  <summary><h3>A. Penyerapan ulang foton dan gaya tolak radiasi internal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian bukti dan data mengenai doppler cooling. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil doppler cooling dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan mekanisme tolakan Coulomb semu antar atom akibat pertukaran foton fluoresensi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai doppler cooling</li>
-    <li>Pokok hubungan dasar doppler cooling pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Atom terluar menyerap foton yang dipancarkan atom bagian dalam</li>
+    <li>Gaya tolak efektif F_rep ∝ r / r³ (mirip hukum Gauss)</li>
+    <li>Penciptaan batas kerapatan maksimum sekitar 10^10-10^11 cm^-3</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah doppler cooling, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Pembaca dikenalkan pada kosakata pokoknya — doppler cooling — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai doppler cooling, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ketika jumlah atom melewati 10^7, probabilitas foton diserap kembali oleh atom lain sebelum lolos meningkat tajam. Tekanan radiasi internal ini menggembungkan ukuran awan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks doppler cooling.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada doppler cooling, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>n_max ≈ (3/4π) (F_abs / F_rep_skala). Langkah: amati bahwa radius awan mulai tumbuh seperti N^(1/3) alih-alih konstan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai doppler cooling yang memuat doppler cooling: diketahui dan ditanyakan ditulis lebih dulu, pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding diterapkan pada doppler cooling baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada doppler cooling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada doppler cooling, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika jumlah atom N naik 8 kali dalam rezim densitas tetap (terbatas reabsorpsi), radius awan tumbuh 8^(1/3) = 2 kali lipat. Latihan: Berapa kenaikan radius jika N naik 27 kali? Kunci: 3 kali.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai doppler cooling dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme doppler cooling langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pendekatan sferis kerapatan seragam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, doppler cooling meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai doppler cooling. Ke depan, hasilnya diteruskan ke "Mekanisme doppler cooling langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada doppler cooling ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mendorong penggunaan metode dark-spot MOT pada subbab E.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme doppler cooling langkah demi langkah</h3></summary>
+  <summary><h3>B. Kehilangan akibat tumbukan perubahan keadaan hiperhalus</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian bukti dan data mengenai doppler cooling. Pada akhir subbab, pembaca sanggup membedakan doppler cooling dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai doppler cooling.</p>
+  <p>Menguraikan tumbukan inelastis antar dua atom dingin yang melepaskan energi hiperhalus ke energi kinetik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme doppler cooling langkah demi langkah dalam bukti dan data mengenai doppler cooling</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Relaksasi dari tingkat F_g atas ke F_g bawah melepas ΔE_hf</li>
+    <li>Energi ΔE_hf jauh melebihi kedalaman jebakan MOT</li>
+    <li>Kedua atom langsung terlempar keluar perangkap</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti doppler cooling sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — doppler cooling — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai doppler cooling, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada atom rubidium, energi hiperhalus setara ratusan milikelvin. Jika dilepaskan ke energi kinetik saat tumbukan, kecepatan atom jauh melampaui v_c MOT.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur doppler cooling diringkas oleh pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi doppler cooling pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>dN/dt = R - γ N - β_col ∫ n² d³r. Langkah: hitung energi kinetik hasil bagi ΔE_hf/2 per atom.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus doppler cooling dari awal sampai akhir: rumusan soal, penerapan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen pada doppler cooling, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data doppler cooling yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang doppler cooling dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada Rb-87 (ΔE_hf/h = 6,835 GHz), ΔE_hf/k_B = 328 mK sehingga tiap atom menerima 164 mK energi kinetik. Latihan: Hitung kecepatan pentalan atom Rb-87 tersebut. Kunci: 5,60 m/s.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai doppler cooling. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar doppler cooling") dan subbab berikutnya ("Bukti, data, dan contoh pendukung doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tergantung kuat pada intensitas laser dan keberadaan populasi tingkat tereksitasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar doppler cooling" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil doppler cooling sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada doppler cooling rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai doppler cooling. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjelaskan suku kehilangan kuadratik pada dinamika MOT padat.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung doppler cooling</h3></summary>
+  <summary><h3>C. Tumbukan pelepas energi radiatif pada awan padat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian bukti dan data mengenai doppler cooling. Pada akhir subbab, pembaca sanggup membedakan doppler cooling dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai doppler cooling.</p>
+  <p>Menganalisis tumbukan cahaya berbantu (light-assisted collisions) yang melibatkan satu atom tereksitasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai doppler cooling</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung doppler cooling pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Potensial dipol-dipol 1/r³ saat dua atom saling mendekat</li>
+    <li>Akselerasi atom menuju jarak dekat sebelum peluruhan spontan</li>
+    <li>Pelepasan energi kinetik melebihi kedalaman jebakan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti doppler cooling sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Pembaca dikenalkan pada kosakata pokoknya — doppler cooling — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai doppler cooling, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Saat laser menyala, satu atom dapat menyerap foton lalu menarik atom tetangga lewat gaya dipol. Energi potensial yang hilang selama pendekatan berubah menjadi energi kinetik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur doppler cooling diringkas oleh pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi doppler cooling pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Laju kehilangan dua badan: Γ_2 = β_lac n. Langkah: evaluasi penurunan waktu hidup efektif bila densitas naik sepuluh kali lipat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus doppler cooling dari awal sampai akhir: rumusan soal, penerapan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen pada doppler cooling, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data doppler cooling yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang doppler cooling dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Dengan β_lac = 10^-11 cm³/s dan n = 5 × 10^10 cm^-3, laju kehilangan Γ_2 = 0,5 s^-1 (τ_2 = 2 s). Latihan: Berapa τ_2 jika n = 2 × 10^11 cm^-3? Kunci: 0,5 s.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai doppler cooling. Ruang subbab sebelumnya ("Mekanisme doppler cooling langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Nilai β_lac sangat bergantung pada detuning laser pendingin.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme doppler cooling langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil doppler cooling sebagai bahan mentahnya.</p>
+  <p>Menunjukkan alasan laser MOT dimatikan segera sebelum transfer ke jebakan konservatif.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai doppler cooling</h3></summary>
+  <summary><h3>D. Kompresi sementara CMOT untuk meningkatkan kepadatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian bukti dan data mengenai doppler cooling. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok doppler cooling tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merancang urutan waktu pemampatan awan selama puluhan milidetik melalui peningkatan detuning dan gradien.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai doppler cooling dalam bukti dan data mengenai doppler cooling</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Memperbesar red detuning menurunkan laju hamburan dan reabsorpsi</li>
+    <li>Menaikkan gradien B&#x27; memperkeras konstanta pegas κ</li>
+    <li>Kepadatan meningkat satu orde magnitudo sebelum fase berikutnya</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah doppler cooling, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — doppler cooling — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai doppler cooling, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Compressed MOT (CMOT) mengorbankan laju tangkap sementara demi memadatkan awan atom secara tajam sebelum ditransfer ke jebakan dipol optik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks doppler cooling.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada doppler cooling, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Durasi tipikal Δt_CMOT = 10-50 ms; δ digeser dari -2Γ ke -5Γ. Langkah: evaluasi rasio penurunan laju reabsorpsi akibat detuning jauh.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai doppler cooling yang memuat doppler cooling: diketahui dan ditanyakan ditulis lebih dulu, pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR diterapkan pada doppler cooling baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada doppler cooling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada doppler cooling, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Menggeser δ dari -2Γ ke -6Γ memangkas laju hamburan sekitar faktor (1 + 4)/(1 + 36) ≈ 1/7,4 sehingga reabsorpsi turun tajam. Latihan: Jika radius awan mengecil faktor 2, berapa kali densitas n naik? Kunci: 8 kali.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai doppler cooling dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung doppler cooling") dan subbab berikutnya ("Sintesis sementara mengenai doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan kehilangan atom lambat bila waktu CMOT dijaga singkat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung doppler cooling" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem orde ikatan setengah kali (nb-na); He2 berorde nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada doppler cooling ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Prosedur standar sebelum memuat jebakan dipol di Bab 15.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai doppler cooling</h3></summary>
+  <summary><h3>E. Dark-spot MOT untuk menekan penyerapan ulang cahaya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian bukti dan data mengenai doppler cooling. Pada akhir subbab, pembaca sanggup membedakan doppler cooling dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai doppler cooling.</p>
+  <p>Memanfaatkan titik gelap di pusat berkas repump agar atom padat di tengah berhenti menyerap cahaya pendingin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai doppler cooling dalam bukti dan data mengenai doppler cooling</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Penghalang kecil diletakkan di tengah berkas repump</li>
+    <li>Atom di pusat jatuh ke tingkat gelap F_g bawah</li>
+    <li>Densitas puncak menembus 10^11 hingga 10^12 cm^-3</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: doppler cooling dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Istilah penyusunnya — doppler cooling — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai doppler cooling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dengan mengosongkan cahaya repump hanya di inti awan, atom bagian dalam tidak ikut memancarkan maupun menyerap foton sehingga gaya tolak reabsorpsi terhenti.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada doppler cooling bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal doppler cooling dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Radius daerah gelap r_dark ≈ 2-4 mm. Langkah: pastikan lapisan luar tetap terkena repump penuh agar proses penangkapan tidak terganggu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai doppler cooling diambil kasus yang memuat doppler cooling, lalu doppler cooling dikerjakan mengikuti pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data doppler cooling dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga doppler cooling harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Bila densitas awan naik dari 3 × 10^10 cm^-3 menjadi 6 × 10^11 cm^-3 memakai dark-spot MOT, faktor peningkatannya adalah 20 kali. Latihan: Jika volume awan tetap, hitung rasio kenaikan jumlah atom. Kunci: 20 kali.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai doppler cooling. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Banyak diterapkan pada atom natrium dan sesium.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai doppler cooling" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai doppler cooling untuk dipakai pada bab berikutnya, "Pendalaman: MOT enam sinar". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai doppler cooling dengan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup pembahasan batas densitas dan mengarah ke karakterisasi Bab 14.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Pendalaman: MOT enam sinar</h2></summary>
+<summary><h2>Bab 14: Diagnostik Optik dan Karakterisasi Awan Atom</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui pengertian MOT enam sinar dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar MOT enam sinar; Bukti, data, dan contoh pendukung MOT enam sinar; Batas keabsahan dan kegagalan model MOT enam sinar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: MOT enam sinar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas teknik pengukuran kuantitatif untuk mengekstrak jumlah atom, densitas kolom, radius, dan suhu.</p>
 
   <details>
-  <summary><h3>A. Pengertian MOT enam sinar dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Pengukuran jumlah atom melalui citra fluoresensi mutlak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian pendalaman: MOT enam sinar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil MOT enam sinar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung total atom N dari daya optik fluoresensi yang ditangkap lensa pengumpul menuju detektor.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian MOT enam sinar dalam pendalaman: MOT enam sinar</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Sudut ruang efektif lensa Ω_lens = π D² / (16 d²)</li>
+    <li>Daya foton P_fl = N ħω_0 R_scatt (Ω_lens / 4π)</li>
+    <li>Sensitivitas detektor fotodioda atau kamera CCD</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: MOT enam sinar dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — holografi merekam amplitudo dan fase sekaligus. Unsur istilah yang menyusunnya (MOT enam sinar) diurai lebih dulu, sebab kekeliruan pada pendalaman: MOT enam sinar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pengukuran fluoresensi bersifat sederhana karena langsung memakai cahaya pendingin MOT yang sedang menyala. Namun ketelitiannya terbatas oleh ketidakpastian s_0 dan ketebalan optik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada MOT enam sinar bertumpu pada pakem cabang ini: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal MOT enam sinar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>N = P_fl / [ħω_0 R_scatt (Ω_lens / 4π)]. Langkah: hitung fraksi cahaya tertangkap Ω_lens/4π lalu bagi daya terukur dengan daya pancar per atom.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: MOT enam sinar diambil kasus yang memuat MOT enam sinar, lalu MOT enam sinar dikerjakan mengikuti pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data MOT enam sinar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga MOT enam sinar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Lensa diameter D = 2,5 cm pada jarak d = 10 cm memiliki Ω_lens/4π = 3,91 × 10^-3. Untuk Rb-87 (E_γ = 2,55 × 10^-19 J) dan R_scatt = 10^7 s^-1, satu atom memberi 9,97 × 10^-15 W; P_fl = 1 μW berarti N = 1,00 × 10^8 atom. Latihan: Berapa P_fl jika N = 5 × 10^7 atom? Kunci: 0,50 μW.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: MOT enam sinar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar MOT enam sinar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Akurat untuk awan optik tipis di mana reabsorpsi dapat diabaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, MOT enam sinar meletakkan bekal bagi seluruh rangkaian pendalaman: MOT enam sinar. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar MOT enam sinar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan pendalaman: MOT enam sinar dengan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi teknik pencitraan absorpsi di subbab B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar MOT enam sinar</h3></summary>
+  <summary><h3>B. Pencitraan absorpsi bayangan dan kerapatan kolom optik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian pendalaman: MOT enam sinar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai MOT enam sinar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menggunakan hukum Beer-Lambert pada seberkas cahaya probe resonan untuk mengukur rapat kolom atom n_col(x,y).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam pendalaman: MOT enam sinar</li>
-    <li>Pokok hubungan dasar MOT enam sinar pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Rasio citra dengan atom I_abs terhadap citra referensi I_0</li>
+    <li>Optical depth OD(x,y) = -ln(I_abs / I_0)</li>
+    <li>Integrasi kerapatan kolom memberikan jumlah atom N mutlak</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah MOT enam sinar, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Unsur istilah yang menyusunnya (MOT enam sinar) diurai lebih dulu, sebab kekeliruan pada pendalaman: MOT enam sinar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pencitraan absorpsi adalah standar emas karakterisasi atom ultradingin karena hasilnya tidak bergantung pada efisiensi pengumpulan sudut lensa.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks MOT enam sinar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada MOT enam sinar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>OD(x,y) = -ln[(I_abs - I_bg)/(I_0 - I_bg)] = σ_0 ∫ n dz. Langkah: jumlahkan OD seluruh piksel lalu kalikan luas piksel efektif dibagi σ_0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: MOT enam sinar yang memuat MOT enam sinar: diketahui dan ditanyakan ditulis lebih dulu, pakem orde ikatan setengah kali (nb-na); He2 berorde nol diterapkan pada MOT enam sinar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada MOT enam sinar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada MOT enam sinar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika I_abs/I_0 = 0,20, maka OD = -ln(0,20) = 1,61. Dengan σ_0 = 2,90 × 10^-9 cm² (Rb-87, sirkuler), kerapatan kolom n_col = 5,55 × 10^8 cm^-2. Latihan: Hitung OD saat transmisi I_abs/I_0 = 0,50. Kunci: 0,693.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: MOT enam sinar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian MOT enam sinar dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung MOT enam sinar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Intensitas probe harus jauh di bawah I_sat agar tidak memicu saturasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian MOT enam sinar dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, MOT enam sinar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung MOT enam sinar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada MOT enam sinar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghasilkan peta spasial dua dimensi untuk analisis Gaussian.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung MOT enam sinar</h3></summary>
+  <summary><h3>C. Kalibrasi magnifikasi lensa dan sensitivitas kamera CCD</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian pendalaman: MOT enam sinar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil MOT enam sinar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung ukuran piksel efektif di bidang atom untuk memastikan ketepatan pengukuran radius dan integrasi N.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam pendalaman: MOT enam sinar</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung MOT enam sinar pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Magnifikasi M = d_i / d_o dari rasio jarak lensa</li>
+    <li>Ukuran piksel bidang atom p_eff = p_cam / M</li>
+    <li>Pengurangan frame latar belakang gelap (dark frame)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah MOT enam sinar, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Istilah penyusunnya — MOT enam sinar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: MOT enam sinar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kesalahan kalibrasi magnifikasi sebesar 5% akan menimbulkan kesalahan luas piksel dan jumlah atom terhitung sebesar 10%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks MOT enam sinar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada MOT enam sinar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>A_pix = (p_cam / M)². Langkah: verifikasi nilai M secara eksperimental dengan menjatuhkan awan atom di bawah gravitasi g.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: MOT enam sinar yang memuat MOT enam sinar: diketahui dan ditanyakan ditulis lebih dulu, pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding diterapkan pada MOT enam sinar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada MOT enam sinar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada MOT enam sinar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Kamera dengan ukuran piksel p_cam = 6,5 μm dan M = 0,50 memiliki p_eff = 13,0 μm (luas A_pix = 169 μm²). Latihan: Hitung p_eff jika magnifikasi dinaikkan menjadi M = 2,0. Kunci: 3,25 μm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: MOT enam sinar. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar MOT enam sinar") dan subbab berikutnya ("Batas keabsahan dan kegagalan model MOT enam sinar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan aberasi sferis pada daerah tepi bidang pandang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar MOT enam sinar" sebagai bekal masuk; tanpa bekal itu, MOT enam sinar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model MOT enam sinar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menentukan skala panjang yang dipakai pada fit Gaussian subbab D.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model MOT enam sinar</h3></summary>
+  <summary><h3>D. Analisis profil Gaussian untuk radius awan 1/e kuadrat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian pendalaman: MOT enam sinar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai MOT enam sinar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mencocokkan kurva distribusi Gaussian pada citra absorpsi guna menentukan lebar awan dan kepadatan puncak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: MOT enam sinar</li>
-    <li>Pokok kegagalan model MOT enam sinar pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Fungsi f(x) = A exp(-x² / (2σ_x²))</li>
+    <li>Hubungan radius 1/e² w = 2σ</li>
+    <li>Kepadatan puncak n_0 = N / [(2π)^(3/2) σ_x σ_y σ_z]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah MOT enam sinar, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Unsur istilah yang menyusunnya (MOT enam sinar) diurai lebih dulu, sebab kekeliruan pada pendalaman: MOT enam sinar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Awan atom dingin di dalam jebakan harmonik memiliki profil densitas mendekati distribusi Gaussian. Lebar σ menjadi besaran kunci pada uji time-of-flight.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks MOT enam sinar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada MOT enam sinar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>n_0 = N / [(2π)^(3/2) σ_x σ_y σ_z]. Langkah: ubah σ ke meter atau sentimeter agar konsisten dengan satuan densitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: MOT enam sinar yang memuat MOT enam sinar: diketahui dan ditanyakan ditulis lebih dulu, pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 diterapkan pada MOT enam sinar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada MOT enam sinar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada MOT enam sinar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Awan sferis N = 10^8 atom dengan σ = 0,5 mm memiliki n_0 = 10^8 / (15,75 × 1,25 × 10^-4 cm³) = 5,08 × 10^10 cm^-3. Latihan: Berapa n_0 bila σ mengecil separuh? Kunci: 4,06 × 10^11 cm^-3.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: MOT enam sinar. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung MOT enam sinar") dan subbab berikutnya ("Salah tafsir yang lazim mengenai MOT enam sinar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Profil mulai rata di puncak (flat-top) jika efek reabsorpsi mendominasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung MOT enam sinar" sebagai bekal masuk; tanpa bekal itu, MOT enam sinar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai MOT enam sinar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dihubungkan langsung dengan perhitungan suhu pada subbab E.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai MOT enam sinar</h3></summary>
+  <summary><h3>E. Ekstraksi suhu dari ekspansi balistik bebas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian pendalaman: MOT enam sinar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai MOT enam sinar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengevaluasi suhu T dari serangkaian citra absorpsi pada berbagai waktu jatuh bebas t_TOF.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai MOT enam sinar dalam pendalaman: MOT enam sinar</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Fit linear σ(t)² terhadap t² untuk meminimalkan derau piksel</li>
+    <li>Pemisahan suhu sumbu horizontal T_x dan vertikal T_z</li>
+    <li>Verifikasi simetri termalisasi awan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: MOT enam sinar dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Istilah penyusunnya — MOT enam sinar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: MOT enam sinar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dengan mengambil 5-10 titik waktu jatuh yang berbeda, efek ukuran awal awan σ_0 dapat dihilangkan secara akurat tanpa mengasumsikan titik sumber ideal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada MOT enam sinar bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal MOT enam sinar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>σ(t)² = σ_0² + (k_B T / m) t². Langkah: ambil kemiringan S = d(σ²)/dt² lalu hitung T = m S / k_B.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: MOT enam sinar diambil kasus yang memuat MOT enam sinar, lalu MOT enam sinar dikerjakan mengikuti pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data MOT enam sinar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga MOT enam sinar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Bila kemiringan S = 0,0040 m²/s² untuk Rb-87 (m = 1,443 × 10^-25 kg), maka T = 41,8 μK. Latihan: Hitung T jika S = 0,010 m²/s². Kunci: 104,5 μK.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: MOT enam sinar. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model MOT enam sinar") dan subbab berikutnya ("Sintesis sementara mengenai MOT enam sinar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Asumsi berkas laser dan medan magnet mati sempurna dalam skala mikrodetik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model MOT enam sinar" sebagai bekal masuk; tanpa bekal itu, MOT enam sinar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai MOT enam sinar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan pendalaman: MOT enam sinar dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada MOT enam sinar, kekeliruan khas pembaca adalah tertukar antara MOT enam sinar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai MOT enam sinar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan MOT enam sinar secara tepat dalam rangkaian pendalaman: MOT enam sinar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai MOT enam sinar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai MOT enam sinar dalam pendalaman: MOT enam sinar</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti MOT enam sinar sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — MOT enam sinar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: MOT enam sinar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur MOT enam sinar diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi MOT enam sinar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus MOT enam sinar dari awal sampai akhir: rumusan soal, penerapan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 pada MOT enam sinar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data MOT enam sinar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang MOT enam sinar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: MOT enam sinar. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai MOT enam sinar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai MOT enam sinar" sebagai bekal masuk; tanpa bekal itu, MOT enam sinar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: MOT enam sinar untuk dipakai pada bab berikutnya, "Studi kasus: keseimbangan Doppler pada sistem nyata". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil MOT enam sinar sebagai bahan mentahnya.</p>
+  <p>Menutup rangkaian diagnostik dan menyiapkan transfer ke jebakan dipol Bab 15.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Studi kasus: keseimbangan Doppler pada sistem nyata</h2></summary>
+<summary><h2>Bab 15: Jebakan Dipol Optik Far-Off-Resonance</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui besaran penentu dan hubungan dasar keseimbangan Doppler; Mekanisme keseimbangan Doppler langkah demi langkah; Penerapan keseimbangan Doppler pada kasus nyata; Pertanyaan terbuka terkait keseimbangan Doppler. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: keseimbangan Doppler pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan mekanisme kurungan atom menggunakan gaya dipol konservatif dari laser berdetuning sangat jauh.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar keseimbangan Doppler</h3></summary>
+  <summary><h3>A. Gaya dipol konservatif dari gradien intensitas laser</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keseimbangan Doppler secara tepat dalam rangkaian studi kasus: keseimbangan Doppler pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keseimbangan Doppler tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merumuskan gaya dipol optik dari interaksi momen dipol induksi dengan gradien medan cahaya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam studi kasus: keseimbangan Doppler pada sistem nyata</li>
-    <li>Pokok hubungan dasar keseimbangan Doppler pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Berbanding lurus dengan gradien intensitas ∇I</li>
+    <li>Berbanding terbalik dengan detuning δ (bukan δ²)</li>
+    <li>Sifat konservatif memungkinkan perangkap tanpa hamburan foton kuat</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keseimbangan Doppler dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Istilah penyusunnya — keseimbangan Doppler — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: keseimbangan Doppler pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jauh dari resonansi, gaya hamburan menurun seperti 1/δ² sementara potensial dipol hanya menurun seperti 1/δ. Celah skala ini memungkinkan penjebakan atom secara hampir tanpa pemanasan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keseimbangan Doppler bertumpu pada pakem cabang ini: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keseimbangan Doppler dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>U_dip(r) = (3 π c² / 2 ω_0³) (Γ / δ) I(r). Langkah: periksa tanda δ untuk menentukan apakah titik fokus menjadi sumur atau bukit potensial.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: keseimbangan Doppler pada sistem nyata diambil kasus yang memuat keseimbangan Doppler, lalu keseimbangan Doppler dikerjakan mengikuti pakem orde ikatan setengah kali (nb-na); He2 berorde nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keseimbangan Doppler dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keseimbangan Doppler harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Untuk Rb-87 pada λ = 1064 nm (red detuned jauh), intensitas fokus tinggi menciptakan potensial tarik sebesar puluhan mikrokelvin. Latihan: Jika daya laser digandakan pada fokus sama, berapa faktor kenaikan kedalaman |U_dip|? Kunci: 2 kali.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: keseimbangan Doppler pada sistem nyata. Ruang subbab berikutnya ("Mekanisme keseimbangan Doppler langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aproksimasi dua tingkat untuk detuning lebih kecil daripada jarak D1-D2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keseimbangan Doppler meletakkan bekal bagi seluruh rangkaian studi kasus: keseimbangan Doppler pada sistem nyata. Ke depan, hasilnya diteruskan ke "Mekanisme keseimbangan Doppler langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan studi kasus: keseimbangan Doppler pada sistem nyata dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada keseimbangan Doppler, kekeliruan khas pembaca adalah tertukar antara keseimbangan Doppler dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menjelaskan konsep jebakan cahaya merah dan biru pada subbab B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme keseimbangan Doppler langkah demi langkah</h3></summary>
+  <summary><h3>B. Potensial cahaya merah dan biru jauh dari resonansi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keseimbangan Doppler secara tepat dalam rangkaian studi kasus: keseimbangan Doppler pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keseimbangan Doppler — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan jebakan fokus sederhana (red detuned) dengan jebakan rongga atau donat (blue detuned).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme keseimbangan Doppler langkah demi langkah dalam studi kasus: keseimbangan Doppler pada sistem nyata</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Red detuning (δ &lt; 0) menarik atom ke titik intensitas tertinggi</li>
+    <li>Blue detuning (δ &gt; 0) mendorong atom ke wilayah gelap minimum</li>
+    <li>Keunggulan jebakan biru dalam menekan laju hamburan spontan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keseimbangan Doppler dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — holografi merekam amplitudo dan fase sekaligus. Unsur istilah yang menyusunnya (keseimbangan Doppler) diurai lebih dulu, sebab kekeliruan pada studi kasus: keseimbangan Doppler pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Laser YAG 1064 nm lazim dipakai untuk atom alkali karena letaknya merah jauh dari garis 780 nm, sehingga atom cukup dijebak tepat di titik pinggang fokus lensa.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keseimbangan Doppler bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keseimbangan Doppler dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>U_dip &lt; 0 saat ω_L &lt; ω_0; U_dip &gt; 0 saat ω_L &gt; ω_0. Langkah: cocokkan geometri berkas dengan tanda detuning yang dipilih.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: keseimbangan Doppler pada sistem nyata diambil kasus yang memuat keseimbangan Doppler, lalu keseimbangan Doppler dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keseimbangan Doppler dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keseimbangan Doppler harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Untuk Rb-87 (D2 780 nm), λ = 1064 nm memberikan δ &lt; 0 sehingga atom terkumpul di fokus; sebaliknya λ = 532 nm (δ &gt; 0) menolak atom. Latihan: Sebutkan jenis gaya untuk λ = 850 nm pada Rb-87. Kunci: Menarik (red detuned).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: keseimbangan Doppler pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar keseimbangan Doppler") dan subbab berikutnya ("Penerapan keseimbangan Doppler pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan panjang gelombang tunggal kontinu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar keseimbangan Doppler" sebagai bekal masuk; tanpa bekal itu, keseimbangan Doppler kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan keseimbangan Doppler pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan studi kasus: keseimbangan Doppler pada sistem nyata dengan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada keseimbangan Doppler, kekeliruan khas pembaca adalah tertukar antara keseimbangan Doppler dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengarahkan pilihan laser untuk laju hamburan rendah di subbab C.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan keseimbangan Doppler pada kasus nyata</h3></summary>
+  <summary><h3>C. Laju hamburan foton minimal pada detuning besar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keseimbangan Doppler secara tepat dalam rangkaian studi kasus: keseimbangan Doppler pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keseimbangan Doppler dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung hubungan antara laju hamburan residu dan kedalaman sumur potensial dipol.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan keseimbangan Doppler pada kasus nyata dalam studi kasus: keseimbangan Doppler pada sistem nyata</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>R_scatt = (Γ / ħδ) U_dip</li>
+    <li>Rasio laju pemanasan berbanding terbalik terhadap |δ|</li>
+    <li>Waktu simpan atom mencapai puluhan detik dalam UHV</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keseimbangan Doppler dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Istilah penyusunnya — keseimbangan Doppler — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: keseimbangan Doppler pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jebakan far-off-resonance (FORT) menjaga suhu awan tetap stabil selama detik karena atom rata-rata hanya menghamburkan beberapa foton per detik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keseimbangan Doppler bertumpu pada pakem cabang ini: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keseimbangan Doppler dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>R_scatt = (Γ / |δ|) (|U_dip| / ħ). Langkah: evaluasi |U_dip|/ħ dalam rad/s lalu kalikan rasio kecil Γ/|δ|.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: keseimbangan Doppler pada sistem nyata diambil kasus yang memuat keseimbangan Doppler, lalu keseimbangan Doppler dikerjakan mengikuti pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keseimbangan Doppler dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keseimbangan Doppler harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Untuk |U_dip|/k_B = 50 μK dan Γ/|δ| = 10^-6, R_scatt ≈ 6,5 s^-1. Latihan: Jika detuning diperjauh 5 kali sambil menjaga kedalaman tetap, berapa laju hamburan barunya? Kunci: 1,3 s^-1.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: keseimbangan Doppler pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme keseimbangan Doppler langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait keseimbangan Doppler") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan pemanasan akibat derau intensitas dan getaran posisi berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme keseimbangan Doppler langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, keseimbangan Doppler kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait keseimbangan Doppler", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan studi kasus: keseimbangan Doppler pada sistem nyata dengan pakem orde ikatan setengah kali (nb-na); He2 berorde nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada keseimbangan Doppler, kekeliruan khas pembaca adalah tertukar antara keseimbangan Doppler dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memastikan kompatibilitas perangkap untuk aplikasi kisi optik.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait keseimbangan Doppler</h3></summary>
+  <summary><h3>D. Pemuatan atom dari MOT ke jebakan dipol optik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keseimbangan Doppler secara tepat dalam rangkaian studi kasus: keseimbangan Doppler pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keseimbangan Doppler tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menetapkan urutan waktu penumpukan posisi dan pendinginan sub-Doppler agar efisiensi transfer tinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait keseimbangan Doppler dalam studi kasus: keseimbangan Doppler pada sistem nyata</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kedalaman FORT biasanya lebih kecil daripada T_D sehingga butuh suhu rendah</li>
+    <li>Syarat T_MOT jauh di bawah |U_0|/k_B</li>
+    <li>Fase CMOT menaikkan tumpang tindih kerapatan atom</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keseimbangan Doppler sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Pembaca dikenalkan pada kosakata pokoknya — keseimbangan Doppler — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: keseimbangan Doppler pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pemuatan yang efisien mensyaratkan awan atom yang lebih dingin daripada kedalaman potensial laser perangkap dan selaras tepat di pusat pinggang berkas Gaussian.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keseimbangan Doppler diringkas oleh pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keseimbangan Doppler pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>η_load ≈ exp(-k_B T / |U_0|) (pendekatan kasar Boltzmann). Langkah: turunkan T melalui molasses sub-Doppler sesaat sebelum laser dipol memikul beban penuh.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keseimbangan Doppler dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada keseimbangan Doppler, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keseimbangan Doppler yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keseimbangan Doppler dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Bila T = 30 μK dan kedalaman jebakan |U_0|/k_B = 150 μK, rasio |U_0|/(k_B T) = 5. Latihan: Hitung suhu maksimum yang disarankan agar rasio tetap minimal 5 saat |U_0|/k_B = 100 μK. Kunci: 20 μK.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: keseimbangan Doppler pada sistem nyata. Ruang subbab sebelumnya ("Penerapan keseimbangan Doppler pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang keseimbangan Doppler") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan efek AC Stark lokal di pusat fokus terhadap resonansi molasses.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan keseimbangan Doppler pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, keseimbangan Doppler kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang keseimbangan Doppler", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keseimbangan Doppler sebagai bahan mentahnya.</p>
+  <p>Menghubungkan fase akhir MOT ke perangkap konservatif.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang keseimbangan Doppler</h3></summary>
+  <summary><h3>E. Kedalaman potensial dan frekuensi osilasi harmonik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keseimbangan Doppler secara tepat dalam rangkaian studi kasus: keseimbangan Doppler pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keseimbangan Doppler tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menurunkan frekuensi osilasi radial ω_r dan aksial ω_z dari ekspansi kuadratik berkas Gaussian.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang keseimbangan Doppler dalam studi kasus: keseimbangan Doppler pada sistem nyata</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dimensi hitung terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pinggang berkas w_0 dan panjang Rayleigh z_R = π w_0² / λ</li>
+    <li>Frekuensi radial ω_r = √(4 |U_0| / (m w_0²))</li>
+    <li>Frekuensi aksial ω_z = √(2 |U_0| / (m z_R²))</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keseimbangan Doppler sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Unsur istilah yang menyusunnya (keseimbangan Doppler) diurai lebih dulu, sebab kekeliruan pada studi kasus: keseimbangan Doppler pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Di dekat pusat fokus berkas Gaussian, potensial dipol berbentuk parabola sehingga menghasilkan gerak harmonik dengan aspek rasio lonjong bak cerutu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keseimbangan Doppler diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keseimbangan Doppler pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>ω_r = √(4 |U_0| / (m w_0²)); z_R = π w_0² / λ. Langkah: hitung z_R lalu evaluasi perbandingan ω_r / ω_z = √2 z_R / w_0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keseimbangan Doppler dari awal sampai akhir: rumusan soal, penerapan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P pada keseimbangan Doppler, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keseimbangan Doppler yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keseimbangan Doppler dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk Rb-87 dalam berkas λ = 1064 nm, w_0 = 30 μm (z_R = 2,66 mm), |U_0|/k_B = 100 μK, maka ω_r/2π ≈ 1,03 kHz. Latihan: Hitung rasio ω_r/ω_z. Kunci: 125.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: keseimbangan Doppler pada sistem nyata. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait keseimbangan Doppler") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya berlaku di sekitar pusat di mana r &lt;&lt; w_0 dan z &lt;&lt; z_R.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait keseimbangan Doppler" sebagai bekal masuk; tanpa bekal itu, keseimbangan Doppler kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: keseimbangan Doppler pada sistem nyata untuk dipakai pada bab berikutnya, "Mekanisme di balik doppler cooling". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem holografi merekam amplitudo dan fase sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keseimbangan Doppler sebagai bahan mentahnya.</p>
+  <p>Menjadi fondasi analisis kisi optik gelombang berdiri pada Bab 16.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Mekanisme di balik doppler cooling</h2></summary>
+<summary><h2>Bab 16: Konsep Dasar Optik Kisi dan Interferensi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui pengertian doppler cooling dan kedudukannya dalam bab ini; Mekanisme doppler cooling langkah demi langkah; Bukti, data, dan contoh pendukung doppler cooling; Batas keabsahan dan kegagalan model doppler cooling. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik doppler cooling sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan pembentukan potensial periodik menyerupai kristal buatan melalui interferensi berkas laser.</p>
 
   <details>
-  <summary><h3>A. Pengertian doppler cooling dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Pembentukan kisi potensial periodik dari gelombang berdiri</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian mekanisme di balik doppler cooling. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai doppler cooling — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menurunkan bentuk potensial V(z) = V_0 sin²(kz) dari interferensi dua gelombang dipol kontra-propagasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian doppler cooling dalam mekanisme di balik doppler cooling</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Konstruksi simpul dan perut intensitas dengan jarak d = λ/2</li>
+    <li>Amplitudo puncak 4 kali lebih besar daripada berkas tunggal</li>
+    <li>Analogi kristal padat bebas cacat dan bebas fonon</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: doppler cooling dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Istilah penyusunnya — doppler cooling — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik doppler cooling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Memantulkan kembali berkas dipol optik menciptakan susunan periodik ribuan sumur potensial mikro yang dapat menampung atom secara teratur.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada doppler cooling bertumpu pada pakem cabang ini: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal doppler cooling dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>V(z) = V_0 sin²(k z) dengan V_0 = 4 |U_sing|. Langkah: perhatikan periode kisi d = λ/2 dalam orde ratusan nanometer.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik doppler cooling diambil kasus yang memuat doppler cooling, lalu doppler cooling dikerjakan mengikuti pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data doppler cooling dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga doppler cooling harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Laser λ = 1064 nm menghasilkan kisi optik dengan jarak antar sumur d = 532 nm. Latihan: Hitung jarak antar sumur untuk laser λ = 813 nm (panjang gelombang ajaib Sr). Kunci: 406,5 nm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik doppler cooling dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme doppler cooling langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Asumsi berkas kolimasi sempurna dengan rasio amplitudo ideal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, doppler cooling meletakkan bekal bagi seluruh rangkaian mekanisme di balik doppler cooling. Ke depan, hasilnya diteruskan ke "Mekanisme doppler cooling langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan mekanisme di balik doppler cooling dengan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperkenalkan satuan energi kisi pada subbab B dan C.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme doppler cooling langkah demi langkah</h3></summary>
+  <summary><h3>B. Geometri kisi optik satu, dua, dan tiga dimensi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian mekanisme di balik doppler cooling. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai doppler cooling — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan struktur ruang kisi pancake (1D), tabung (2D), dan kubus sederhana (3D).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme doppler cooling langkah demi langkah dalam mekanisme di balik doppler cooling</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>1D menghasilkan deretan cakram tipis (pancake)</li>
+    <li>2D menghasilkan tabung panjang satu dimensi</li>
+    <li>3D menghasilkan susunan kubus tiga dimensi menyerupai telur dalam rak</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti doppler cooling sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — doppler cooling — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik doppler cooling, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Penambahan pasangan sumbu gelombang berdiri secara ortogonal mengurangi derajat kebebasan gerak atom dari sistem kontinu menjadi lokal di tiap simpul.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur doppler cooling diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi doppler cooling pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>V(x,y,z) = V_0 [sin²(kx) + sin²(ky) + sin²(kz)]. Langkah: pastikan ada sedikit beda frekuensi antar sumbu agar tidak muncul interferensi silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus doppler cooling dari awal sampai akhir: rumusan soal, penerapan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen pada doppler cooling, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data doppler cooling yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang doppler cooling dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk menghindari interferensi silang sumbu x dan y, frekuensi sumbu y digeser 40 MHz memakai AOM. Latihan: Berapa panjang periode kisi kubus untuk λ = 1064 nm? Kunci: 532 nm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik doppler cooling. Ruang subbab sebelumnya ("Pengertian doppler cooling dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas geometri kubus ortogonal sederhana.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian doppler cooling dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil doppler cooling sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada doppler cooling rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik doppler cooling. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjadi wadah fisik bagi atom ultradingin pada aplikasi jam kisi optik.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung doppler cooling</h3></summary>
+  <summary><h3>C. Energi pentalan sebagai satuan alami skala kisi optik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian mekanisme di balik doppler cooling. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil doppler cooling dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyatakan kedalaman potensial kisi V_0 dalam satuan tak berdimensi s = V_0 / E_r.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam mekanisme di balik doppler cooling</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung doppler cooling pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>E_r = ħ² k² / (2m) menggunakan k laser kisi</li>
+    <li>Skala s = 5-10 memfasilitasi lompatan kuantum antar sumur</li>
+    <li>Skala s &gt; 30 mengunci atom terlokalisasi di masing-masing situs</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: doppler cooling dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — holografi merekam amplitudo dan fase sekaligus. Istilah penyusunnya — doppler cooling — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik doppler cooling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Menyatakan kedalaman kisi dalam satuan E_r memudahkan perbandingan lintas spesies atom maupun lintas panjang gelombang laser.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada doppler cooling bertumpu pada pakem cabang ini: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal doppler cooling dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>s = V_0 / E_r; frekuensi osilasi lokal ω_lat ≈ (2 E_r / ħ) √s. Langkah: hitung E_r laser kisi (bukan laser pendingin) lalu evaluasi s.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik doppler cooling diambil kasus yang memuat doppler cooling, lalu doppler cooling dikerjakan mengikuti pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data doppler cooling dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga doppler cooling harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada kisi Rb-87 (λ_lat = 1064 nm, E_r/h = 2,03 kHz), kedalaman s = 25 memberi V_0/h = 50,7 kHz dan ω_lat/2π ≈ 20,3 kHz. Latihan: Berapa V_0/h jika s = 16? Kunci: 32,5 kHz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik doppler cooling. Ruang subbab sebelumnya ("Mekanisme doppler cooling langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aproksimasi harmonik berlaku untuk s jauh lebih besar dari 1.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme doppler cooling langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan mekanisme di balik doppler cooling dengan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dipakai langsung untuk menaksir peluang tunneling pada subbab D.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model doppler cooling</h3></summary>
+  <summary><h3>D. Keterkaitan kedalaman kisi dengan amplitudo tunneling</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian mekanisme di balik doppler cooling. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil doppler cooling dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggambarkan penurunan eksponensial probabilitas lompatan kuantum J saat kedalaman kisi dinaikkan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik doppler cooling</li>
-    <li>Pokok kegagalan model doppler cooling pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Tinggi penghalang potensial membatasi tumpang tindih fungsi gelombang</li>
+    <li>Rumus asimtotik J/E_r ≈ (4/√π) s^(3/4) exp(-2√s)</li>
+    <li>Transisi dari fase superfluid menuju isolator secara konseptual</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: doppler cooling dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — holografi merekam amplitudo dan fase sekaligus. Unsur istilah yang menyusunnya (doppler cooling) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik doppler cooling umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Sifat unik optik kisi adalah kemampuan mengatur laju tunneling atom J secara instan hanya dengan memutar daya laser.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada doppler cooling bertumpu pada pakem cabang ini: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal doppler cooling dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>J/E_r ≈ (4/√π) s^(3/4) exp(-2√s). Langkah: evaluasi eksponen -2√s untuk melihat sensitivitas ekstrem terhadap perubahan daya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik doppler cooling diambil kasus yang memuat doppler cooling, lalu doppler cooling dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data doppler cooling dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga doppler cooling harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada s = 9 (√s = 3), J/E_r ≈ 0,029; bila s dinaikkan ke 16 (√s = 4), J/E_r turun menjadi 0,0061 (hampir lima kali lebih kecil). Latihan: Bandingkan nilai exp(-2√s) saat s naik dari 4 ke 16. Kunci: Menurun faktor e^4 ≈ 54,6.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik doppler cooling. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung doppler cooling") dan subbab berikutnya ("Salah tafsir yang lazim mengenai doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas model Bose-Hubbard penuh maupun BEC lebih jauh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung doppler cooling" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan mekanisme di balik doppler cooling dengan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan kebolehan kendali kuantum presisi tinggi di atas dasar atom ultradingin.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai doppler cooling</h3></summary>
+  <summary><h3>E. Pemuatan atom ultradingin ke pita Bloch terendah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian mekanisme di balik doppler cooling. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai doppler cooling — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan pentingnya ramping daya kisi secara adiabatik agar atom tetap tinggal di pita energi dasar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai doppler cooling dalam mekanisme di balik doppler cooling</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Syarat waktu naik adiabatik τ_ramp &gt;&gt; ħ / ΔE_gap</li>
+    <li>Pengukuran distribusi momentum lewat time-of-flight (band mapping)</li>
+    <li>Pencegahan pemanasan akibat transisi ke pita tereksitasi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti doppler cooling sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — doppler cooling — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik doppler cooling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Menyalakan kisi optik secara mendadak melontarkan atom ke pita atas sehingga memicu pemanasan. Peningkatan daya lambat menjaga atom di pita Bloch terendah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur doppler cooling diringkas oleh pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi doppler cooling pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Celah energi pita pertama ΔE_gap ≈ ħ ω_lat. Langkah: pilih τ_ramp orde puluhan milidetik untuk memenuhi syarat adiabatik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus doppler cooling dari awal sampai akhir: rumusan soal, penerapan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen pada doppler cooling, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data doppler cooling yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang doppler cooling dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Bila celah energi pita pertama ΔE_gap/h = 20 kHz, skala waktu 1/(20 kHz) = 50 μs; menaikkan kisi secara halus selama 20 ms jauh melampaui syarat adiabatik. Latihan: Mengapa menaikkan kisi dalam 10 μs merusak distribusi atom? Kunci: Lebih cepat dari 50 μs (diabatik).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik doppler cooling. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model doppler cooling") dan subbab berikutnya ("Pertanyaan terbuka terkait doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan pemuatan pita dasar tanpa membahas dinamika pita tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model doppler cooling" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil doppler cooling sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada doppler cooling rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik doppler cooling. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait doppler cooling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian mekanisme di balik doppler cooling. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil doppler cooling dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait doppler cooling dalam mekanisme di balik doppler cooling</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: doppler cooling dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Pembaca dikenalkan pada kosakata pokoknya — doppler cooling — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik doppler cooling, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada doppler cooling bertumpu pada pakem cabang ini: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal doppler cooling dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik doppler cooling diambil kasus yang memuat doppler cooling, lalu doppler cooling dikerjakan mengikuti pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data doppler cooling dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga doppler cooling harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik doppler cooling. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai doppler cooling") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai doppler cooling" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan mekanisme di balik doppler cooling dengan pakem holografi merekam amplitudo dan fase sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan doppler cooling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian mekanisme di balik doppler cooling. Pada akhir subbab, pembaca sanggup membedakan doppler cooling dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik doppler cooling.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan doppler cooling dalam mekanisme di balik doppler cooling</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dimensi hitung terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti doppler cooling sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Unsur istilah yang menyusunnya (doppler cooling) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik doppler cooling umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur doppler cooling diringkas oleh pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi doppler cooling pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus doppler cooling dari awal sampai akhir: rumusan soal, penerapan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen pada doppler cooling, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data doppler cooling yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang doppler cooling dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik doppler cooling dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait doppler cooling" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik doppler cooling untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang doppler cooling". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil doppler cooling sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada doppler cooling rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik doppler cooling. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem orde ikatan setengah kali (nb-na); He2 berorde nol, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menghubungkan kisi optik dengan metrologi presisi di Bab 17.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Batas keabsahan uraian tentang doppler cooling</h2></summary>
+<summary><h2>Bab 17: Aplikasi Atom Ultradingin pada Metrologi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui pengertian doppler cooling dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung doppler cooling; Penerapan doppler cooling pada kasus nyata; Batas keabsahan dan kegagalan model doppler cooling. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang doppler cooling sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mendemonstrasikan bagaimana atom terdinginkan merevolusi ketelitian jam atom, gravimetri, dan sensor kuantum.</p>
 
   <details>
-  <summary><h3>A. Pengertian doppler cooling dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Jam atom air mancur sesium berbasis awan terdinginkan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian batas keabsahan uraian tentang doppler cooling. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok doppler cooling tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menguraikan prinsip peluncuran vertikal awan atom Cs-133 melalui rongga gelombang mikro untuk standar waktu SI.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian doppler cooling dalam batas keabsahan uraian tentang doppler cooling</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Peluncuran vertikal memanfaatkan perbedaan frekuensi kecil antar berkas MOT</li>
+    <li>Waktu interogasi Ramsey T_R mencapai 0,5 hingga 1 detik</li>
+    <li>Lebar garis resonansi menyempit ke orde 1 Hz</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: doppler cooling dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Istilah penyusunnya — doppler cooling — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang doppler cooling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pendinginan laser memperpanjang waktu atom berada dalam rongga pengukur hingga seratus kali lebih lama dibanding balok termal, sehingga menurunkan ketidakpastian jam atom.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada doppler cooling bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal doppler cooling dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Δf_Ramsey = 1 / (2 T_R); tinggi puncak H = g T_R² / 8. Langkah: hitung tinggi lintasan vertikal untuk memperoleh waktu Ramsey tertentu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang doppler cooling diambil kasus yang memuat doppler cooling, lalu doppler cooling dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data doppler cooling dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga doppler cooling harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Untuk T_R = 0,5 s, tinggi puncak air mancur H = 9,81 × 0,25 / 8 = 30,7 cm dan Δf_Ramsey = 1,0 Hz. Latihan: Hitung Δf_Ramsey bila T_R = 1,0 s. Kunci: 0,5 Hz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang doppler cooling. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas mekanisme dasar transisi hiperhalus 9,192631770 GHz.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, doppler cooling meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang doppler cooling. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang doppler cooling dengan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Contoh puncak manfaat pendinginan Doppler dan sub-Doppler.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung doppler cooling</h3></summary>
+  <summary><h3>B. Interferometri atom untuk gravimetri dan giroskopi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian batas keabsahan uraian tentang doppler cooling. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai doppler cooling — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung pergeseran fase interferometer atom Mach-Zehnder (π/2 - π - π/2) di bawah medan gravitasi g.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang doppler cooling</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung doppler cooling pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pulsa Raman membelah, memantulkan, dan menggabungkan fungsi gelombang</li>
+    <li>Pergeseran fase Δφ = k_eff g T²</li>
+    <li>Sensitivitas tinggi terhadap anomali gravitasi lokal</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: doppler cooling dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Unsur istilah yang menyusunnya (doppler cooling) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang doppler cooling umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Sifat gelombang atom ultradingin memungkinkan pembangunan sensor percepatan dan rotasi berbasis interferensi kuantum yang melampaui presisi alat mekanis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada doppler cooling bertumpu pada pakem cabang ini: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal doppler cooling dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Δφ = k_eff g T², dengan k_eff = 2 k. Langkah: perhatikan pertumbuhan kuadratik sensitivitas terhadap interval waktu pulsa T.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang doppler cooling diambil kasus yang memuat doppler cooling, lalu doppler cooling dikerjakan mengikuti pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data doppler cooling dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga doppler cooling harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Untuk Rb-87 (k_eff = 1,61 × 10^7 m^-1) dan T = 100 ms, Δφ = 1,58 × 10^6 rad. Perubahan g sebesar 10^-9 g menggeser fase sebesar 1,58 mrad. Latihan: Hitung kenaikan sensitivitas Δφ jika T digandakan menjadi 200 ms. Kunci: 4 kali lipat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang doppler cooling. Ruang subbab sebelumnya ("Pengertian doppler cooling dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan doppler cooling pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan gradien gravitasi orde kedua dan efek Coriolis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian doppler cooling dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan doppler cooling pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang doppler cooling dengan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menerapkan prinsip Raman sub-recoil yang diperkenalkan di Bab 7.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan doppler cooling pada kasus nyata</h3></summary>
+  <summary><h3>C. Sensor medan magnet presisi tinggi berbasis spin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian batas keabsahan uraian tentang doppler cooling. Pada akhir subbab, pembaca sanggup membedakan doppler cooling dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang doppler cooling.</p>
+  <p>Menjelaskan pemanfaatan presesi Larmor atom dingin dalam jebakan optik untuk pemetaan medan magnet lemah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan doppler cooling pada kasus nyata dalam batas keabsahan uraian tentang doppler cooling</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Frekuensi Larmor ω_L = g_F μ_B B / ħ</li>
+    <li>Isolasi dari tumbukan dinding ruang akibat pengurungan optik</li>
+    <li>Resolusi spasial orde puluhan mikrometer</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti doppler cooling sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Unsur istilah yang menyusunnya (doppler cooling) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang doppler cooling umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Awan atom dingin memiliki waktu koherensi spin panjang tanpa terganggu oleh gas penyangga, ideal untuk mendeteksi medan magnet lemah berskala mikro.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur doppler cooling diringkas oleh pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi doppler cooling pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>f_L = (g_F μ_B / h) B. Langkah: gunakan sensitivitas Rb-87 sekitar 0,70 MHz/G untuk menerjemahkan frekuensi terukur menjadi kuat medan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus doppler cooling dari awal sampai akhir: rumusan soal, penerapan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen pada doppler cooling, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data doppler cooling yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang doppler cooling dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Presesi Larmor terukur 7,0 kHz pada Rb-87 menunjukkan kuat medan B = 10 mG. Latihan: Berapa f_L untuk medan 1 mG? Kunci: 700 Hz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang doppler cooling. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung doppler cooling") dan subbab berikutnya ("Batas keabsahan dan kegagalan model doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mencakup magnetometri skala medan lemah non-relativistik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung doppler cooling" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem orde ikatan setengah kali (nb-na); He2 berorde nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil doppler cooling sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada doppler cooling rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang doppler cooling. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem holografi merekam amplitudo dan fase sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melengkapi spektrum pemanfaatan atom ultradingin di metrologi.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model doppler cooling</h3></summary>
+  <summary><h3>D. Kisi optik strontium untuk standar frekuensi generasi baru</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian batas keabsahan uraian tentang doppler cooling. Pada akhir subbab, pembaca sanggup membedakan doppler cooling dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang doppler cooling.</p>
+  <p>Menguraikan konsep panjang gelombang ajaib (magic wavelength) agar pergeseran cahaya kisi tidak mengganggu transisi jam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang doppler cooling</li>
-    <li>Pokok kegagalan model doppler cooling pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menyamakan polarizabilitas keadaan dasar dan tereksitasi</li>
+    <li>Pergeseran AC Stark neto pada frekuensi transisi menjadi nol</li>
+    <li>Ribuan atom diukur serentak guna menekan derau kuantum</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah doppler cooling, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Pembaca dikenalkan pada kosakata pokoknya — doppler cooling — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang doppler cooling, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jam kisi optik strontium beroperasi pada frekuensi optik (ratusan THz) dan mencapai ketidakpastian fraksional di bawah 10^-18 berkat isolasi dari gerak Doppler.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks doppler cooling.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada doppler cooling, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Δν_AC = -(Δα / 4h) E_0² = 0 saat λ = λ_magic. Langkah: pilih laser kisi pada 813 nm untuk atom Sr-87.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang doppler cooling yang memuat doppler cooling: diketahui dan ditanyakan ditulis lebih dulu, pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR diterapkan pada doppler cooling baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada doppler cooling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada doppler cooling, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Peningkatan frekuensi dasar dari gelombang mikro (9,2 GHz) ke optik (429 THz) meningkatkan faktor kualitas Q lebih dari 46.000 kali pada lebar garis yang sama. Latihan: Hitung rasio frekuensi Sr (429 THz) terhadap Cs (9,19 GHz). Kunci: 46.681.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang doppler cooling. Ruang subbab sebelumnya ("Penerapan doppler cooling pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas teori relasi energi atom dua elektron secara rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan doppler cooling pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Contoh pemanfaatan puncak kisi optik dari Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam doppler cooling</h3></summary>
+  <summary><h3>E. Reduksi pergeseran Doppler orde pertama pada spektroskopi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian batas keabsahan uraian tentang doppler cooling. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil doppler cooling dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan keuntungan mengurung atom dalam rezim Lamb-Dicke (η &lt;&lt; 1) pada kisi optik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam doppler cooling dalam batas keabsahan uraian tentang doppler cooling</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dimensi hitung terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Parameter Lamb-Dicke η = k x_0</li>
+    <li>Saat x_0 &lt;&lt; λ/2π, pentalan diserap seluruh kisi</li>
+    <li>Pita pembawa (carrier) terbebas dari pelebaran Doppler dan pentalan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah doppler cooling, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Unsur istilah yang menyusunnya (doppler cooling) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang doppler cooling umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Di dalam sumur kisi yang cukup dalam, fungsi gelombang atom menyempit jauh di bawah panjang gelombang cahaya pengukur sehingga mengunci frekuensi resonansi sangat tajam.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks doppler cooling.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada doppler cooling, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>η = √(E_r / ħ ω_lat) &lt;&lt; 1. Langkah: bandingkan energi pentalan laser pengukur dengan jarak tingkat energi harmonik sumur kisi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang doppler cooling yang memuat doppler cooling: diketahui dan ditanyakan ditulis lebih dulu, pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 diterapkan pada doppler cooling baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada doppler cooling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada doppler cooling, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Bila E_r/h = 3,5 kHz dan ω_lat/2π = 56 kHz, η = √(3,5/56) = 0,25. Latihan: Berapa ω_lat/2π yang dibutuhkan agar η = 0,10? Kunci: 350 kHz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang doppler cooling. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Terbatas pada asumsi atom di keadaan vibrasi dasar n = 0.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model doppler cooling" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang doppler cooling untuk dipakai pada bab berikutnya, "Studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan pembahasan koreksi kesalahan sistematis di Bab 18.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata</h2></summary>
+<summary><h2>Bab 18: Batas Eksperimen dan Jembatan Fisika Kuantum</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi optik kisi dan atom ultradingin; Mekanisme aplikasi optik kisi dan atom ultradingin langkah demi langkah; Penerapan aplikasi optik kisi dan atom ultradingin pada kasus nyata; Salah tafsir yang lazim mengenai aplikasi optik kisi dan atom ultradingin. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup ini merangkum anggaran kesalahan sistematis eksperimen atom dingin dan arah riset pasca-MOT.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi optik kisi dan atom ultradingin</h3></summary>
+  <summary><h3>A. Anggaran kesalahan sistematis pergeseran Zeeman kuadratik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi optik kisi dan atom ultradingin secara tepat dalam rangkaian studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi optik kisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menganalisis pergeseran energi orde dua akibat medan bias kecil pada transisi jam atom.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata</li>
-    <li>Pokok hubungan dasar aplikasi optik kisi pada subbab ini</li>
-    <li>Pokok atom ultradingin pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Transisi m_F = 0 ke m_F = 0 kebal terhadap Zeeman linier</li>
+    <li>Pergeseran kuadratik Δν = K_Z B² tetap muncul</li>
+    <li>Evaluasi ketidakpastian akibat fluktuasi arus bias</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi optik kisi dan atom ultradingin dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — aplikasi optik kisi; atom ultradingin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk standar frekuensi dengan akurasi tinggi, pergeseran kuadratik harus dipetakan dan dikoreksi dengan sangat presisi memakai kalibrasi resonansi transisi sensitif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi optik kisi dan atom ultradingin bertumpu pada pakem cabang ini: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi optik kisi dan atom ultradingin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Δν = K_Z B²; ketidakpastian δ(Δν) = 2 K_Z B δB. Langkah: jaga medan bias kecil dan stabil guna menekan ralat kuadratik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata diambil kasus yang memuat aplikasi optik kisi, lalu aplikasi optik kisi dan atom ultradingin dikerjakan mengikuti pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi optik kisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi optik kisi dan atom ultradingin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada Cs-133 (K_Z = 427,45 Hz/G²) dengan B = 10 mG (0,01 G), pergeseran adalah 0,0427 Hz. Latihan: Hitung pergeseran pada B = 50 mG. Kunci: 1,07 Hz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme aplikasi optik kisi dan atom ultradingin langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan pergeseran orde empat yang tidak signifikan di bawah 1 G.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi optik kisi dan atom ultradingin meletakkan bekal bagi seluruh rangkaian studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi optik kisi dan atom ultradingin langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata dengan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi optik kisi dan atom ultradingin, kekeliruan khas pembaca adalah tertukar antara aplikasi optik kisi dan atom ultradingin, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melengkapi analisis ketidakpastian metrologi dari Bab 17.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme aplikasi optik kisi dan atom ultradingin langkah demi langkah</h3></summary>
+  <summary><h3>B. Pengaruh radiasi benda hitam ruang terhadap transisi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi optik kisi dan atom ultradingin secara tepat dalam rangkaian studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan aplikasi optik kisi dari atom ultradingin dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata.</p>
+  <p>Menghitung pergeseran AC Stark kecil yang dipicu foton inframerah termal dari dinding ruang vakum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme aplikasi optik kisi dalam studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata</li>
-    <li>Pokok atom ultradingin langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Spektrum radiasi benda hitam pada T = 300 K berpusat di ~10 μm</li>
+    <li>Pergeseran frekuensi sebanding dengan T⁴</li>
+    <li>Pentingnya kestabilan suhu lingkungan eksperimen</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi optik kisi dan atom ultradingin dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — holografi merekam amplitudo dan fase sekaligus. Istilah penyusunnya — aplikasi optik kisi; atom ultradingin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Meskipun atom dijaga pada puluhan nanokelvin, dinding kaca di sekitarnya bersuhu 300 K memancarkan radiasi termal yang menggeser tingkat energi atom.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi optik kisi dan atom ultradingin bertumpu pada pakem cabang ini: orde ikatan setengah kali (nb-na); He2 berorde nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi optik kisi dan atom ultradingin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Δν_BBR = β_BBR (T / 300 K)⁴. Langkah: pantau suhu dinding ruang vakum dengan termistor presisi tinggi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata diambil kasus yang memuat aplikasi optik kisi, lalu aplikasi optik kisi dan atom ultradingin dikerjakan mengikuti pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi optik kisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi optik kisi dan atom ultradingin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Jika ketidakpastian suhu ruang sekitar 1 K pada 300 K, fraksi perubahan T⁴ adalah 4/300 = 1,33%. Latihan: Berapa penurunan Δν_BBR bila perisai kriogenik menurunkan T ke 150 K? Kunci: Faktor 16 (turun ke 6,25%).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi optik kisi dan atom ultradingin") dan subbab berikutnya ("Penerapan aplikasi optik kisi dan atom ultradingin pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas desain detail perisai kriogenik ruang vakum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi optik kisi dan atom ultradingin" sebagai bekal masuk; tanpa bekal itu, aplikasi optik kisi dan atom ultradingin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi optik kisi dan atom ultradingin pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata dengan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi optik kisi dan atom ultradingin, kekeliruan khas pembaca adalah tertukar antara aplikasi optik kisi dan atom ultradingin, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggambarkan batas akhir ketelitian spektroskopi suhu ruang.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan aplikasi optik kisi dan atom ultradingin pada kasus nyata</h3></summary>
+  <summary><h3>C. Transisi menuju pendinginan evaporatif di luar lingkup MOT</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi optik kisi dan atom ultradingin secara tepat dalam rangkaian studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi optik kisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan konsep pelepasan atom terpanas secara selektif guna meningkatkan kerapatan ruang fase pasca-MOT.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan aplikasi optik kisi dalam studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata</li>
-    <li>Pokok atom ultradingin pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Pendinginan laser dihentikan setelah transfer ke jebakan konservatif</li>
+    <li>Pengurangan tinggi penghalang jebakan secara perlahan</li>
+    <li>Re-termalisasi lewat tumbukan elastis dua badan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi optik kisi dan atom ultradingin dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Istilah penyusunnya — aplikasi optik kisi; atom ultradingin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Setelah densitas atom diperbesar lewat CMOT dan dimuat ke perangkap dipol atau magnetik, pendinginan evaporatif menurunkan suhu hingga wilayah nanokelvin.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi optik kisi dan atom ultradingin bertumpu pada pakem cabang ini: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi optik kisi dan atom ultradingin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>D_akhir = n λ_dB³. Langkah: pastikan laju tumbukan elastis cukup cepat dibandingkan waktu hidup vakum.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata diambil kasus yang memuat aplikasi optik kisi, lalu aplikasi optik kisi dan atom ultradingin dikerjakan mengikuti pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi optik kisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi optik kisi dan atom ultradingin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Jika kehilangan atom dua pertiga selama evaporasi menaikkan suhu turun faktor 100, densitas ruang fase D melonjak ribuan kali lipat. Latihan: Mengapa evaporasi memerlukan vakum sangat tinggi? Kunci: Agar tumbukan latar tidak membuang atom sebelum termalisasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme aplikasi optik kisi dan atom ultradingin langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi optik kisi dan atom ultradingin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>TIDAK membahas kondensasi Bose-Einstein lebih jauh (dibahas di cabang Fisika Kuantum).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi optik kisi dan atom ultradingin langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi optik kisi dan atom ultradingin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi optik kisi dan atom ultradingin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata dengan pakem orde ikatan setengah kali (nb-na); He2 berorde nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi optik kisi dan atom ultradingin, kekeliruan khas pembaca adalah tertukar antara aplikasi optik kisi dan atom ultradingin, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menandai batas cakupan resmi buku ini sesuai deskripsi awal.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai aplikasi optik kisi dan atom ultradingin</h3></summary>
+  <summary><h3>D. Perbandingan kepadatan ruang fase atom sebelum degenerasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi optik kisi dan atom ultradingin secara tepat dalam rangkaian studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan aplikasi optik kisi dari atom ultradingin dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata.</p>
+  <p>Membandingkan performa bertahap mulai dari uap ruang, MOT standar, CMOT, hingga transfer FORT.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi optik kisi dalam studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata</li>
-    <li>Pokok atom ultradingin pada subbab ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; kerangka kerja terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Uap ruang: D sekitar 10^-18</li>
+    <li>MOT standar: D sekitar 10^-7</li>
+    <li>FORT pasca-transfer: D sekitar 10^-5</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi optik kisi dan atom ultradingin dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Istilah penyusunnya — aplikasi optik kisi; atom ultradingin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jebakan magneto-optik menutup lebih dari sepuluh orde magnitudo jarak menuju dunia kuantum makroskopik meskipun tahap akhirnya diteruskan metode non-optik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi optik kisi dan atom ultradingin bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi optik kisi dan atom ultradingin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Rasio peningkatan: log10(D_MOT / D_uap). Langkah: bandingkan hasil pada berbagai tahapan eksperimen untuk menilai kinerja sistem.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata diambil kasus yang memuat aplikasi optik kisi, lalu aplikasi optik kisi dan atom ultradingin dikerjakan mengikuti pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi optik kisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi optik kisi dan atom ultradingin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Kenaikan D dari 10^-18 (uap ruang 300 K) ke 10^-7 (MOT) mewakili peningkatan 11 orde magnitudo. Latihan: Berapa peningkatan jika D naik lagi dari 10^-7 ke 10^-5 pada FORT? Kunci: 2 orde magnitudo (100 kali).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata. Ruang subbab sebelumnya ("Penerapan aplikasi optik kisi dan atom ultradingin pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi optik kisi dan atom ultradingin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Angka representatif untuk Rubidium-87 pada sistem laboratorium standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi optik kisi dan atom ultradingin pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi optik kisi dan atom ultradingin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi optik kisi dan atom ultradingin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata dengan pakem orde ikatan setengah kali (nb-na); He2 berorde nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi optik kisi dan atom ultradingin, kekeliruan khas pembaca adalah tertukar antara aplikasi optik kisi dan atom ultradingin, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Merangkum perjalanan kuantitatif pendinginan laser dari Bab 1 hingga 18.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan aplikasi optik kisi dan atom ultradingin</h3></summary>
+  <summary><h3>E. Arah riset pendinginan laser untuk molekul dan ion</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi optik kisi dan atom ultradingin secara tepat dalam rangkaian studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi optik kisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menggambarkan tantangan perluasan teknik pendinginan ke molekul berstruktur vibrasi kompleks serta ion bermuatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi optik kisi dalam studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata</li>
-    <li>Pokok atom ultradingin pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Molekul memiliki banyak saluran peluruhan vibrasi-rotasi</li>
+    <li>Pemilihan molekul kuasi-siklik seperti SrF dan CaF</li>
+    <li>Pendinginan ion dalam perangkap Paul untuk komputasi kuantum</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi optik kisi dan atom ultradingin sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Pembaca dikenalkan pada kosakata pokoknya — aplikasi optik kisi; atom ultradingin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Prinsip dasar gaya Doppler, red detuning, dan penyeimbangan gaya MOT kini diadaptasi untuk mendinginkan molekul sederhana guna studi kimia ultradingin dan fisika fundamental.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi optik kisi dan atom ultradingin diringkas oleh pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi optik kisi dan atom ultradingin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Syarat pendinginan molekul: faktor Franck-Condon diagonal mendekati 1. Langkah: tambahkan beberapa laser repump vibrasi untuk menutup kebocoran utama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi optik kisi dari awal sampai akhir: rumusan soal, penerapan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP pada aplikasi optik kisi dan atom ultradingin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi optik kisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi optik kisi dan atom ultradingin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Bila faktor Franck-Condon transisi utama 0,98, setelah 50 hamburan fraksi sisa adalah 0,98^50 = 36,4%. Latihan: Berapa fraksi sisa bila faktor naik ke 0,995 setelah 50 hamburan? Kunci: 77,8%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi optik kisi dan atom ultradingin") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi optik kisi dan atom ultradingin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan pengantar tanpa menuliskan Hamiltonian rotasi-vibrasi molekul.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi optik kisi dan atom ultradingin" sebagai bekal masuk; tanpa bekal itu, aplikasi optik kisi dan atom ultradingin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi optik kisi dan atom ultradingin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi optik kisi dan atom ultradingin sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi optik kisi dan atom ultradingin rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam aplikasi optik kisi dan atom ultradingin</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi optik kisi dan atom ultradingin secara tepat dalam rangkaian studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi optik kisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi optik kisi dalam studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata</li>
-    <li>Pokok atom ultradingin pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi optik kisi dan atom ultradingin dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — aplikasi optik kisi; atom ultradingin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi optik kisi dan atom ultradingin bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi optik kisi dan atom ultradingin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata diambil kasus yang memuat aplikasi optik kisi, lalu aplikasi optik kisi dan atom ultradingin dikerjakan mengikuti pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi optik kisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi optik kisi dan atom ultradingin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi optik kisi dan atom ultradingin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi optik kisi dan atom ultradingin" sebagai bekal masuk; tanpa bekal itu, aplikasi optik kisi dan atom ultradingin kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata untuk dipakai pada bab berikutnya, "Doppler cooling". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan studi kasus: aplikasi optik kisi dan atom ultradingin pada sistem nyata dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 19: Doppler cooling</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui pengertian doppler cooling dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar doppler cooling; Mekanisme doppler cooling langkah demi langkah; Batas keabsahan dan kegagalan model doppler cooling. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan doppler cooling sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian doppler cooling dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian doppler cooling. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok doppler cooling tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian doppler cooling dalam doppler cooling</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah doppler cooling, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — doppler cooling — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam doppler cooling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks doppler cooling.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada doppler cooling, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang doppler cooling yang memuat doppler cooling: diketahui dan ditanyakan ditulis lebih dulu, pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen diterapkan pada doppler cooling baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada doppler cooling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada doppler cooling, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam doppler cooling. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, doppler cooling meletakkan bekal bagi seluruh rangkaian doppler cooling. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar doppler cooling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian doppler cooling. Pada akhir subbab, pembaca sanggup membedakan doppler cooling dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam doppler cooling.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam doppler cooling</li>
-    <li>Pokok hubungan dasar doppler cooling pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti doppler cooling sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Istilah penyusunnya — doppler cooling — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam doppler cooling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur doppler cooling diringkas oleh pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi doppler cooling pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus doppler cooling dari awal sampai akhir: rumusan soal, penerapan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan pada doppler cooling, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data doppler cooling yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang doppler cooling dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam doppler cooling. Ruang subbab sebelumnya ("Pengertian doppler cooling dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme doppler cooling langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian doppler cooling dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme doppler cooling langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil doppler cooling sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada doppler cooling rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam doppler cooling. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme doppler cooling langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian doppler cooling. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok doppler cooling tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme doppler cooling langkah demi langkah dalam doppler cooling</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: doppler cooling dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (doppler cooling) diurai lebih dulu, sebab kekeliruan pada doppler cooling umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada doppler cooling bertumpu pada pakem cabang ini: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal doppler cooling dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi doppler cooling diambil kasus yang memuat doppler cooling, lalu doppler cooling dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data doppler cooling dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga doppler cooling harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam doppler cooling. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar doppler cooling") dan subbab berikutnya ("Batas keabsahan dan kegagalan model doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar doppler cooling" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan doppler cooling dengan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada doppler cooling, kekeliruan khas pembaca adalah tertukar antara doppler cooling dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model doppler cooling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian doppler cooling. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil doppler cooling dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam doppler cooling</li>
-    <li>Pokok kegagalan model doppler cooling pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah doppler cooling, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Istilah penyusunnya — doppler cooling — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam doppler cooling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks doppler cooling.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada doppler cooling, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang doppler cooling yang memuat doppler cooling: diketahui dan ditanyakan ditulis lebih dulu, pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P diterapkan pada doppler cooling baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada doppler cooling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada doppler cooling, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam doppler cooling. Ruang subbab sebelumnya ("Mekanisme doppler cooling langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme doppler cooling langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem orde ikatan setengah kali (nb-na); He2 berorde nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai doppler cooling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian doppler cooling. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai doppler cooling — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai doppler cooling dalam doppler cooling</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti doppler cooling sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (doppler cooling) diurai lebih dulu, sebab kekeliruan pada doppler cooling umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur doppler cooling diringkas oleh pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi doppler cooling pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus doppler cooling dari awal sampai akhir: rumusan soal, penerapan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat pada doppler cooling, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data doppler cooling yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang doppler cooling dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam doppler cooling. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model doppler cooling") dan subbab berikutnya ("Sejarah singkat pemahaman tentang doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model doppler cooling" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil doppler cooling sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada doppler cooling rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam doppler cooling. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem holografi merekam amplitudo dan fase sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang doppler cooling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian doppler cooling. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai doppler cooling — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang doppler cooling dalam doppler cooling</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah doppler cooling, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — doppler cooling — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam doppler cooling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks doppler cooling.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada doppler cooling, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang doppler cooling yang memuat doppler cooling: diketahui dan ditanyakan ditulis lebih dulu, pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm diterapkan pada doppler cooling baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada doppler cooling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada doppler cooling, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini doppler cooling dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai doppler cooling") dan subbab berikutnya ("Sintesis sementara mengenai doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai doppler cooling" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai doppler cooling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian doppler cooling. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil doppler cooling dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai doppler cooling dalam doppler cooling</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah doppler cooling, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Pembaca dikenalkan pada kosakata pokoknya — doppler cooling — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di doppler cooling, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks doppler cooling.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada doppler cooling, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang doppler cooling yang memuat doppler cooling: diketahui dan ditanyakan ditulis lebih dulu, pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR diterapkan pada doppler cooling baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada doppler cooling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada doppler cooling, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam doppler cooling. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang doppler cooling" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal doppler cooling untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang keseimbangan Doppler". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem orde ikatan setengah kali (nb-na); He2 berorde nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Sejarah perkembangan pemahaman tentang keseimbangan Doppler</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui mekanisme keseimbangan Doppler langkah demi langkah; Bukti, data, dan contoh pendukung keseimbangan Doppler; Penerapan keseimbangan Doppler pada kasus nyata; Batas keabsahan dan kegagalan model keseimbangan Doppler. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang keseimbangan Doppler sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme keseimbangan Doppler langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keseimbangan Doppler secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keseimbangan Doppler. Pada akhir subbab, pembaca sanggup membedakan keseimbangan Doppler dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang keseimbangan Doppler.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme keseimbangan Doppler langkah demi langkah dalam sejarah perkembangan pemahaman tentang keseimbangan Doppler</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keseimbangan Doppler sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Istilah penyusunnya — keseimbangan Doppler — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang keseimbangan Doppler. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keseimbangan Doppler diringkas oleh pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keseimbangan Doppler pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keseimbangan Doppler dari awal sampai akhir: rumusan soal, penerapan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P pada keseimbangan Doppler, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keseimbangan Doppler yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keseimbangan Doppler dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang keseimbangan Doppler. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung keseimbangan Doppler") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keseimbangan Doppler meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang keseimbangan Doppler. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung keseimbangan Doppler", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keseimbangan Doppler sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada keseimbangan Doppler rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang keseimbangan Doppler. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung keseimbangan Doppler</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keseimbangan Doppler secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keseimbangan Doppler. Pada akhir subbab, pembaca sanggup membedakan keseimbangan Doppler dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang keseimbangan Doppler.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang keseimbangan Doppler</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung keseimbangan Doppler pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keseimbangan Doppler dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — keseimbangan Doppler — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang keseimbangan Doppler. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keseimbangan Doppler bertumpu pada pakem cabang ini: orde ikatan setengah kali (nb-na); He2 berorde nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keseimbangan Doppler dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang keseimbangan Doppler diambil kasus yang memuat keseimbangan Doppler, lalu keseimbangan Doppler dikerjakan mengikuti pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keseimbangan Doppler dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keseimbangan Doppler harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang keseimbangan Doppler. Ruang subbab sebelumnya ("Mekanisme keseimbangan Doppler langkah demi langkah") dan subbab berikutnya ("Penerapan keseimbangan Doppler pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme keseimbangan Doppler langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, keseimbangan Doppler kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan keseimbangan Doppler pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang keseimbangan Doppler dengan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan keseimbangan Doppler pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keseimbangan Doppler secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keseimbangan Doppler. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keseimbangan Doppler — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan keseimbangan Doppler pada kasus nyata dalam sejarah perkembangan pemahaman tentang keseimbangan Doppler</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keseimbangan Doppler, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Istilah penyusunnya — keseimbangan Doppler — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang keseimbangan Doppler. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keseimbangan Doppler.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keseimbangan Doppler, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang keseimbangan Doppler yang memuat keseimbangan Doppler: diketahui dan ditanyakan ditulis lebih dulu, pakem holografi merekam amplitudo dan fase sekaligus diterapkan pada keseimbangan Doppler baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keseimbangan Doppler diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keseimbangan Doppler, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang keseimbangan Doppler. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung keseimbangan Doppler") dan subbab berikutnya ("Batas keabsahan dan kegagalan model keseimbangan Doppler") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung keseimbangan Doppler" sebagai bekal masuk; tanpa bekal itu, keseimbangan Doppler kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model keseimbangan Doppler", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keseimbangan Doppler ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model keseimbangan Doppler</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keseimbangan Doppler secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keseimbangan Doppler. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keseimbangan Doppler tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang keseimbangan Doppler</li>
-    <li>Pokok kegagalan model keseimbangan Doppler pada subbab ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keseimbangan Doppler dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — holografi merekam amplitudo dan fase sekaligus. Pembaca dikenalkan pada kosakata pokoknya — keseimbangan Doppler — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang keseimbangan Doppler, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keseimbangan Doppler bertumpu pada pakem cabang ini: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keseimbangan Doppler dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang keseimbangan Doppler diambil kasus yang memuat keseimbangan Doppler, lalu keseimbangan Doppler dikerjakan mengikuti pakem orde ikatan setengah kali (nb-na); He2 berorde nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keseimbangan Doppler dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keseimbangan Doppler harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang keseimbangan Doppler dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan keseimbangan Doppler pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang keseimbangan Doppler") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan keseimbangan Doppler pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, keseimbangan Doppler kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang keseimbangan Doppler", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang keseimbangan Doppler dengan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang keseimbangan Doppler</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keseimbangan Doppler secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keseimbangan Doppler. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keseimbangan Doppler tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang keseimbangan Doppler dalam sejarah perkembangan pemahaman tentang keseimbangan Doppler</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keseimbangan Doppler sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Unsur istilah yang menyusunnya (keseimbangan Doppler) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang keseimbangan Doppler umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keseimbangan Doppler diringkas oleh pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keseimbangan Doppler pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keseimbangan Doppler dari awal sampai akhir: rumusan soal, penerapan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen pada keseimbangan Doppler, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keseimbangan Doppler yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keseimbangan Doppler dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang keseimbangan Doppler dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model keseimbangan Doppler") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan keseimbangan Doppler") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model keseimbangan Doppler" sebagai bekal masuk; tanpa bekal itu, keseimbangan Doppler kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan keseimbangan Doppler", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keseimbangan Doppler sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan keseimbangan Doppler</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keseimbangan Doppler secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keseimbangan Doppler. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keseimbangan Doppler dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan keseimbangan Doppler dalam sejarah perkembangan pemahaman tentang keseimbangan Doppler</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dimensi hitung terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keseimbangan Doppler dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Istilah penyusunnya — keseimbangan Doppler — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang keseimbangan Doppler. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keseimbangan Doppler bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keseimbangan Doppler dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang keseimbangan Doppler diambil kasus yang memuat keseimbangan Doppler, lalu keseimbangan Doppler dikerjakan mengikuti pakem holografi merekam amplitudo dan fase sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keseimbangan Doppler dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keseimbangan Doppler harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang keseimbangan Doppler. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang keseimbangan Doppler") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam keseimbangan Doppler") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang keseimbangan Doppler" sebagai bekal masuk; tanpa bekal itu, keseimbangan Doppler kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam keseimbangan Doppler", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang keseimbangan Doppler dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada keseimbangan Doppler, kekeliruan khas pembaca adalah tertukar antara keseimbangan Doppler dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam keseimbangan Doppler</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keseimbangan Doppler secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keseimbangan Doppler. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keseimbangan Doppler — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam keseimbangan Doppler dalam sejarah perkembangan pemahaman tentang keseimbangan Doppler</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keseimbangan Doppler sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — keseimbangan Doppler — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang keseimbangan Doppler, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keseimbangan Doppler diringkas oleh pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keseimbangan Doppler pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keseimbangan Doppler dari awal sampai akhir: rumusan soal, penerapan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P pada keseimbangan Doppler, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keseimbangan Doppler yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keseimbangan Doppler dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang keseimbangan Doppler. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan keseimbangan Doppler") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan keseimbangan Doppler" sebagai bekal masuk; tanpa bekal itu, keseimbangan Doppler kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang keseimbangan Doppler untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang doppler cooling". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keseimbangan Doppler sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Salah tafsir yang lazim tentang doppler cooling</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui besaran penentu dan hubungan dasar doppler cooling; Mekanisme doppler cooling langkah demi langkah; Bukti, data, dan contoh pendukung doppler cooling; Penerapan doppler cooling pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang doppler cooling sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar doppler cooling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian salah tafsir yang lazim tentang doppler cooling. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil doppler cooling dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang doppler cooling</li>
-    <li>Pokok hubungan dasar doppler cooling pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah doppler cooling, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Istilah penyusunnya — doppler cooling — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang doppler cooling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks doppler cooling.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada doppler cooling, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang doppler cooling yang memuat doppler cooling: diketahui dan ditanyakan ditulis lebih dulu, pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis diterapkan pada doppler cooling baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada doppler cooling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada doppler cooling, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang doppler cooling. Ruang subbab berikutnya ("Mekanisme doppler cooling langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, doppler cooling meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang doppler cooling. Ke depan, hasilnya diteruskan ke "Mekanisme doppler cooling langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada doppler cooling ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga bilangan kuantum n, l, m dari Schrödinger hidrogen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme doppler cooling langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian salah tafsir yang lazim tentang doppler cooling. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok doppler cooling tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme doppler cooling langkah demi langkah dalam salah tafsir yang lazim tentang doppler cooling</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah doppler cooling, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Istilah penyusunnya — doppler cooling — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang doppler cooling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks doppler cooling.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada doppler cooling, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang doppler cooling yang memuat doppler cooling: diketahui dan ditanyakan ditulis lebih dulu, pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm diterapkan pada doppler cooling baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada doppler cooling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada doppler cooling, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang doppler cooling dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar doppler cooling") dan subbab berikutnya ("Bukti, data, dan contoh pendukung doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar doppler cooling" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem orde ikatan setengah kali (nb-na); He2 berorde nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada doppler cooling ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung doppler cooling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian salah tafsir yang lazim tentang doppler cooling. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok doppler cooling tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang doppler cooling</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung doppler cooling pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah doppler cooling, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Istilah penyusunnya — doppler cooling — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang doppler cooling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks doppler cooling.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada doppler cooling, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang doppler cooling yang memuat doppler cooling: diketahui dan ditanyakan ditulis lebih dulu, pakem orde ikatan setengah kali (nb-na); He2 berorde nol diterapkan pada doppler cooling baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada doppler cooling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada doppler cooling, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang doppler cooling. Ruang subbab sebelumnya ("Mekanisme doppler cooling langkah demi langkah") dan subbab berikutnya ("Penerapan doppler cooling pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme doppler cooling langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan doppler cooling pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan doppler cooling pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian salah tafsir yang lazim tentang doppler cooling. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok doppler cooling tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan doppler cooling pada kasus nyata dalam salah tafsir yang lazim tentang doppler cooling</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah doppler cooling, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Unsur istilah yang menyusunnya (doppler cooling) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang doppler cooling umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks doppler cooling.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada doppler cooling, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang doppler cooling yang memuat doppler cooling: diketahui dan ditanyakan ditulis lebih dulu, pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P diterapkan pada doppler cooling baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada doppler cooling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada doppler cooling, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang doppler cooling dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung doppler cooling") dan subbab berikutnya ("Salah tafsir yang lazim mengenai doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung doppler cooling" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada doppler cooling ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga bilangan kuantum n, l, m dari Schrödinger hidrogen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai doppler cooling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian salah tafsir yang lazim tentang doppler cooling. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai doppler cooling — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai doppler cooling dalam salah tafsir yang lazim tentang doppler cooling</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti doppler cooling sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Istilah penyusunnya — doppler cooling — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang doppler cooling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur doppler cooling diringkas oleh pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi doppler cooling pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus doppler cooling dari awal sampai akhir: rumusan soal, penerapan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis pada doppler cooling, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data doppler cooling yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang doppler cooling dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang doppler cooling. Ruang subbab sebelumnya ("Penerapan doppler cooling pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan doppler cooling pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil doppler cooling sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada doppler cooling rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang doppler cooling. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait doppler cooling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian salah tafsir yang lazim tentang doppler cooling. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok doppler cooling tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait doppler cooling dalam salah tafsir yang lazim tentang doppler cooling</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah doppler cooling, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Istilah penyusunnya — doppler cooling — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang doppler cooling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks doppler cooling.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada doppler cooling, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang doppler cooling yang memuat doppler cooling: diketahui dan ditanyakan ditulis lebih dulu, pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP diterapkan pada doppler cooling baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada doppler cooling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada doppler cooling, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang doppler cooling. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai doppler cooling" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang doppler cooling untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan doppler cooling". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 22: Contoh penerapan gagasan doppler cooling</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui besaran penentu dan hubungan dasar doppler cooling; Bukti, data, dan contoh pendukung doppler cooling; Salah tafsir yang lazim mengenai doppler cooling; Pertanyaan terbuka terkait doppler cooling. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan doppler cooling sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar doppler cooling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian contoh penerapan gagasan doppler cooling. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil doppler cooling dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan doppler cooling</li>
-    <li>Pokok hubungan dasar doppler cooling pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti doppler cooling sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Pembaca dikenalkan pada kosakata pokoknya — doppler cooling — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan doppler cooling, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur doppler cooling diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi doppler cooling pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus doppler cooling dari awal sampai akhir: rumusan soal, penerapan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan pada doppler cooling, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data doppler cooling yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang doppler cooling dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan doppler cooling. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, doppler cooling meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan doppler cooling. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil doppler cooling sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada doppler cooling rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan doppler cooling. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung doppler cooling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian contoh penerapan gagasan doppler cooling. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok doppler cooling tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan doppler cooling</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung doppler cooling pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti doppler cooling sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Istilah penyusunnya — doppler cooling — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan doppler cooling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur doppler cooling diringkas oleh pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi doppler cooling pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus doppler cooling dari awal sampai akhir: rumusan soal, penerapan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat pada doppler cooling, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data doppler cooling yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang doppler cooling dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan doppler cooling. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar doppler cooling") dan subbab berikutnya ("Salah tafsir yang lazim mengenai doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar doppler cooling" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil doppler cooling sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai doppler cooling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian contoh penerapan gagasan doppler cooling. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai doppler cooling — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai doppler cooling dalam contoh penerapan gagasan doppler cooling</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: doppler cooling dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Istilah penyusunnya — doppler cooling — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan doppler cooling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada doppler cooling bertumpu pada pakem cabang ini: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal doppler cooling dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan doppler cooling diambil kasus yang memuat doppler cooling, lalu doppler cooling dikerjakan mengikuti pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data doppler cooling dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga doppler cooling harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan doppler cooling dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung doppler cooling") dan subbab berikutnya ("Pertanyaan terbuka terkait doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung doppler cooling" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan doppler cooling dengan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada doppler cooling, kekeliruan khas pembaca adalah tertukar antara doppler cooling dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait doppler cooling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian contoh penerapan gagasan doppler cooling. Pada akhir subbab, pembaca sanggup membedakan doppler cooling dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan doppler cooling.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait doppler cooling dalam contoh penerapan gagasan doppler cooling</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: doppler cooling dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Istilah penyusunnya — doppler cooling — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan doppler cooling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada doppler cooling bertumpu pada pakem cabang ini: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal doppler cooling dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan doppler cooling diambil kasus yang memuat doppler cooling, lalu doppler cooling dikerjakan mengikuti pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data doppler cooling dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga doppler cooling harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan doppler cooling dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai doppler cooling") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai doppler cooling" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam doppler cooling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan doppler cooling dengan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam doppler cooling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan doppler cooling secara tepat dalam rangkaian contoh penerapan gagasan doppler cooling. Pada akhir subbab, pembaca sanggup membedakan doppler cooling dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan doppler cooling.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam doppler cooling dalam contoh penerapan gagasan doppler cooling</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah doppler cooling, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Pembaca dikenalkan pada kosakata pokoknya — doppler cooling — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan doppler cooling, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks doppler cooling.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada doppler cooling, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan doppler cooling yang memuat doppler cooling: diketahui dan ditanyakan ditulis lebih dulu, pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP diterapkan pada doppler cooling baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada doppler cooling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada doppler cooling, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan doppler cooling. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait doppler cooling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait doppler cooling" sebagai bekal masuk; tanpa bekal itu, doppler cooling kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan doppler cooling untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 23: Sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini; Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT) yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: orde ikatan setengah kali (nb-na); He2 berorde nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT) diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT). Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT) dengan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT) diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT) dengan pakem orde ikatan setengah kali (nb-na); He2 berorde nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT) yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem orde ikatan setengah kali (nb-na); He2 berorde nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT) yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (holografi merekam amplitudo dan fase sekaligus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT)</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: pendinginan Laser dan Jebakan Magneto-Optik Atom (MOT). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Fisika Atom. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
+  <p>Menutup buku ini dan menjembatani pembaca ke Buku 10-11 Fisika Molekul.</p>
 
   </details>
 
