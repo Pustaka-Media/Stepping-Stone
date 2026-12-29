@@ -1,13 +1,15 @@
 <h1>Induktansi dan Transformator: Energi dalam Medan Magnet</h1>
 
-**Identitas Buku**
-- **Bidang:** 03. FISIKA
-- **Cabang:** 02. Elektromagnetisme
-- **Rumpun:** Magnetostatika dan Induksi
-- **Nomor Buku:** Blueprint Buku 45
-- **Level Pembaca:** Mahasiswa fisika/rekayasa tingkat dasar-menengah dan pembaca mandiri yang telah menguasai kalkulus diferensial-integral dasar serta hukum Faraday
-- **Prasyarat:** Potensial vektor magnetik dan dipol (Buku 43) serta induksi Faraday dan hukum Lenz (Buku 44)
-- **Batas Cakupan:** Buku ini membahas induktansi diri dan induktansi bersama, satuan henry (SI), energi tersimpan dalam induktor dan rapat energi medan magnet, transien RL, inti feromagnetik dan saturasi, prinsip transformator ideal dan non-ideal, efisiensi dan kerugian inti/tembaga (histeresis, arus eddy, Steinmetz), pencocokan impedansi, isolasi galvanik dan aplikasi catu daya pengantar, serta osilasi LC dan RLC teredam pengantar. Buku ini TIDAK membahas perancangan transformator daya industri penuh (Bidang 04 KELISTRIKAN), TIDAK membahas analisis rangkaian arus bolak-balik fasor RL/RC/RLC terpaksa secara menyeluruh (cakupan Buku 46), dan TIDAK membahas perancangan motor listrik DC penuh (cakupan Buku 47).
+<p><strong>Identitas Buku</strong></p>
+<ul>
+<li><strong>Bidang:</strong> 03. FISIKA</li>
+<li><strong>Cabang:</strong> 02. Elektromagnetisme</li>
+<li><strong>Rumpun:</strong> Magnetostatika dan Induksi</li>
+<li><strong>Nomor Buku:</strong> Blueprint Buku 45</li>
+<li><strong>Level Pembaca:</strong> Mahasiswa fisika/rekayasa tingkat dasar-menengah dan pembaca mandiri yang telah menguasai kalkulus diferensial-integral dasar serta hukum Faraday</li>
+<li><strong>Prasyarat:</strong> Potensial vektor magnetik dan dipol (Buku 43) serta induksi Faraday dan hukum Lenz (Buku 44)</li>
+<li><strong>Batas Cakupan:</strong> Buku ini membahas induktansi diri dan induktansi bersama, satuan henry (SI), energi tersimpan dalam induktor dan rapat energi medan magnet, transien RL, inti feromagnetik dan saturasi, prinsip transformator ideal dan non-ideal, efisiensi dan kerugian inti/tembaga (histeresis, arus eddy, Steinmetz), pencocokan impedansi, isolasi galvanik dan aplikasi catu daya pengantar, serta osilasi LC dan RLC teredam pengantar. Buku ini TIDAK membahas perancangan transformator daya industri penuh (Bidang 04 KELISTRIKAN), TIDAK membahas analisis rangkaian arus bolak-balik fasor RL/RC/RLC terpaksa secara menyeluruh (cakupan Buku 46), dan TIDAK membahas perancangan motor listrik DC penuh (cakupan Buku 47).</li>
+</ul>
 
 <h2>Daftar Bab Buku 45</h2>
 <details>
@@ -187,7 +189,7 @@
   <h4>Poin bahasan</h4><p>Asumsi arus $I$; penentuan medan $\mathbf{B}$; perhitungan fluks $\Phi_B$; perkalian dengan jumlah lilitan $N$ untuk memperoleh $\Lambda$; pembagian $\Lambda/I$ [S-1], [S-5].</p>
   <h4>Definisi &amp; notasi</h4><p>Alur standar penentuan $L$: $I \to \mathbf{B}(\mathbf{r}) \to \Phi_B = \int \mathbf{B}\cdot d\mathbf{A} \to \Lambda = N\Phi_B \to L = \Lambda/I$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Sama dengan definisi integral fluks dengan pengecekan wajib bahwa variabel arus $I$ saling meniadakan pada langkah terakhir [S-1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Terapkan 5 langkah untuk memeriksa dimensi akhir satuan $\mu_0 A / l$ menjadi $\text{H}$. Latihan: Susun diagram alir singkat pemilihan hukum Ampere (simetri tinggi) versus Biot-Savart (simetri rendah).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Terapkan 5 langkah pada solenoida panjang berinti udara dengan $N = 500$, $A = 4{,}0\times 10^{-4}\text{ m}^2$, dan $l = 0{,}25\text{ m}$: $B = \mu_0 N I/l$, $\Phi_B = B A$, $\Lambda = N\Phi_B$, sehingga $L = \Lambda/I = \mu_0 N^2 A/l = (4\pi\times 10^{-7})(500)^2(4{,}0\times 10^{-4})/0{,}25 \approx 0{,}503\text{ mH}$ (verifikasi dimensi $\text{H} = \text{T}\cdot\text{m}^2/\text{A}$). Latihan: Ulangi perhitungan untuk $N = 400$ dengan $A$ dan $l$ yang sama ($L \approx 0{,}322\text{ mH}$).</p>
   <h4>Batas Cakupan</h4><p>Hanya menghasilkan ekspresi analitik eksak jika distribusi arus dan simetri medan magnetik diketahui.</p>
   <h4>Keterkaitan</h4><p>Digunakan berulang kali pada Bab 3C-3E dan seluruh Bab 4.</p>
   <h4>Kesalahan umum</h4><p>Lupa memastikan apakah $I$ tercoret sempurna, yang menandakan kesalahan perhitungan fluks atau non-linearitas medium.</p>
@@ -308,8 +310,8 @@
   <h4>Tujuan</h4><p>Mahasiswa mampu membandingkan kelebihan, keterbatasan, dan kesesuaian fisis ketiga geometri induktor standar.</p>
   <h4>Poin bahasan</h4><p>Perbandingan ekspresi analitik, pola fluks bocor, kemudahan fabrikasi, dan potensi interferensi elektromagnetik (EMI) [S-1], [S-5].</p>
   <h4>Definisi &amp; notasi</h4><p>Interferensi elektromagnetik (EMI) sebagai gangguan akibat medan bocor eksternal.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Perbandingan rasio $L/N^2$ untuk dimensi setara antara solenoida ($\mu_0 A/l$) dan toroida ($rac{\mu_0 h}{2\pi}\ln(r_2/r_1)$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Bandingkan dua induktor $1\text{ mH}$ berbentuk solenoida terbuka vs toroida untuk rangkaian sensor peka medan luar. Latihan: Rancang pemilihan geometri untuk kabel instrumen bebas induksi luar dan untuk kumparan eksperimen medan seragam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perbandingan rasio $L/N^2$ untuk dimensi setara antara solenoida ($\mu_0 A/l$) dan toroida ($\frac{\mu_0 h}{2\pi}\ln(r_2/r_1)$) [S-1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk mencapai $L = 1{,}0\text{ mH}$ berinti udara, bandingkan solenoida ($A = 4{,}0\times 10^{-4}\text{ m}^2$, $l = 0{,}20\text{ m}$, rasio $L/N^2 = 2{,}51\times 10^{-9}\text{ H}$) yang memerlukan $N \approx 631$ lilitan terhadap toroida ($h = 0{,}020\text{ m}$, $r_1 = 0{,}020\text{ m}$, $r_2 = 0{,}040\text{ m}$, rasio $L/N^2 = 2{,}77\times 10^{-9}\text{ H}$) yang memerlukan $N \approx 601$ lilitan sekaligus jauh lebih rendah medan bocornya. Latihan: Tentukan geometri terbaik untuk kabel instrumen peka EMI versus kumparan kalibrasi medan seragam.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas aspek manufaktur mesin lilitan otomatis atau biaya produksi industri.</p>
   <h4>Keterkaitan</h4><p>Merangkum seluruh Bab 4 sebelum masuk ke satuan, standar, dan metrologi induktansi pada Bab 5.</p>
   <h4>Kesalahan umum</h4><p>Memilih solenoida udara terbuka untuk sistem yang padat komponen peka tanpa mempertimbangkan kopling magnetik parasit.</p>
@@ -462,7 +464,7 @@
   <h4>Poin bahasan</h4><p>Ketergantungan fluks pada $\cos\theta$ antara normal bidang kedua kumparan; kondisi ortogonal $\theta = 90^\circ$; penggunaan toroida atau perisai magnetik [S-1].</p>
   <h4>Definisi &amp; notasi</h4><p>Sudut antara sumbu magnetik kedua kumparan $\theta$ (derajat atau radian).</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk kopling dipol sederhana: $M(\theta) \propto \cos\theta$, mencapai nilai minimum mendekati nol pada $\theta = \pi/2$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada filter audio atau pemancar radio kecil, dua solenoida udara berdekatan dipasang membentuk sudut $90^\circ$ alih-alih sejajar. Latihan: Jelaskan mengapa orientasi ortogonal tetap menyisakan kopling kecil jika kedua kumparan berjarak sangat rapat dan tidak simetris.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dua solenoida udara memiliki induktansi bersama maksimum $M_0 = 2{,}0\text{ mH}$ saat sumbunya sejajar ($\theta = 0^\circ$). Bila pemasangan ortogonal meleset $5^\circ$ ($\theta = 85^\circ$), sisa kopling parasit adalah $M = M_0\cos 85^\circ \approx 0{,}174\text{ mH}$, dibandingkan kondisi ideal $\theta = 90^\circ$ ($M = 0$). Latihan: Hitung sudut toleransi maksimum jika sisa kopling harus di bawah $0{,}05\text{ mH}$ ($\theta \ge 88{,}6^\circ$).</p>
   <h4>Batas Cakupan</h4><p>Fokus pada intuisi geometri dasar; tidak membahas simulasi medan elemen hingga (FEA).</p>
   <h4>Keterkaitan</h4><p>Menghubungkan teori $M$ di Bab 2 dengan praktik eksperimen dan mitigasi interferensi pada Bab 16 dan Bab 19.</p>
   <h4>Kesalahan umum</h4><p>Menganggap pelindung aluminium tipis mampu memblokir medan magnetik frekuensi rendah (50 Hz) sama efektifnya seperti baja permeabilitas tinggi.</p>
@@ -1092,7 +1094,7 @@
   <h4>Poin bahasan</h4><p>Daya beban $P_L = V_s^2 R_L / (R_s + R_L)^2$; turunan $dP_L/dR_L = 0$; trade-off efisiensi 50% vs daya maksimum [S-6].</p>
   <h4>Definisi &amp; notasi</h4><p>Resistansi internal sumber $R_s$ ($\Omega$); resistansi beban aktual $R_L$ ($\Omega$).</p>
   <h4>Rumus &amp; prosedur</h4><p>$$P_{L,\max} = \frac{V_s^2}{4 R_s}\text{ tercapai saat } R_L = R_s$$</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Penguat audio memiliki $R_s = 800\,\Omega$ dan dihubungkan langsung ke speaker $R_L = 8\,\Omega$ dengan $V_s = 20\text{ V}$; daya ke speaker hanya $4{,}8\text{ mW}$. Latihan: Hitung daya maksimum teoritis apabila beban idealnya bernilai $800\,\Omega$ ($125\text{ mW}$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Penguat audio memiliki $R_s = 800\,\Omega$ dan dihubungkan langsung ke speaker $R_L = 8\,\Omega$ dengan $V_s = 20\text{ V}$; daya ke speaker hanya $4{,}9\text{ mW}$. Latihan: Hitung daya maksimum teoritis apabila beban idealnya bernilai $800\,\Omega$ ($125\text{ mW}$).</p>
   <h4>Batas Cakupan</h4><p>Dibatasi pada kasus beban resistif; beban reaktif kompleks menggunakan konjugat kompleks di Buku 46.</p>
   <h4>Keterkaitan</h4><p>Menjadi motivasi kuat mengapa transformator pencocok impedansi dibutuhkan.</p>
   <h4>Kesalahan umum</h4><p>Menerapkan pencocokan daya maksimum pada jaringan distribusi PLN (di mana tujuan utamanya adalah efisiensi tinggi, bukan daya maksimum 50%).</p>
@@ -1105,7 +1107,7 @@
   <h4>Poin bahasan</h4><p>Substitusi $V_p = (N_p/N_s)V_s$ dan $I_p = (N_s/N_p)I_s$ ke dalam definisi $Z_p = V_p/I_p$; munculnya faktor $(N_p/N_s)^2$ [S-6].</p>
   <h4>Definisi &amp; notasi</h4><p>Impedansi primer terpantul $Z_p$ ($\Omega$); impedansi beban sekunder $Z_s$ ($\Omega$).</p>
   <h4>Rumus &amp; prosedur</h4><p>$$Z_p = \frac{V_p}{I_p} = \left(\frac{N_p}{N_s}\right)^2 \frac{V_s}{I_s} = \left(\frac{N_p}{N_s}\right)^2 Z_s$$ [S-6].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Lanjutan contoh 15A, speaker $8\,\Omega$ dipasang melalui trafo $N_p:N_s = 10:1$ sehingga tampak oleh penguat sebagai $Z_p = 10^2 \times 8 = 800\,\Omega$ dan daya melonjak dari $4{,}8\text{ mW}$ menjadi $125\text{ mW}$. Latihan: Tentukan rasio lilitan agar beban $4\,\Omega$ terlihat sebagai $64\,\Omega$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Lanjutan contoh 15A, speaker $8\,\Omega$ dipasang melalui trafo $N_p:N_s = 10:1$ sehingga tampak oleh penguat sebagai $Z_p = 10^2 \times 8 = 800\,\Omega$ dan daya melonjak dari $4{,}9\text{ mW}$ menjadi $125\text{ mW}$. Latihan: Tentukan rasio lilitan agar beban $4\,\Omega$ terlihat sebagai $64\,\Omega$.</p>
   <h4>Batas Cakupan</h4><p>Model ideal tidak membatasi lebar pita frekuensi (bandwidth) pencocokan.</p>
   <h4>Keterkaitan</h4><p>Mempergunakan kembali formula refleksi resistansi yang dipakai pada Bab 12D.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan rasio lilitan linier $N_p/N_s$ tanpa dikuadratkan saat memantulkan impedansi.</p>
@@ -1398,7 +1400,7 @@
   <h4>Poin bahasan</h4><p>Pemilihan diameter, panjang, jumlah lilitan, dan ukuran kawat (AWG); estimasi resistansi DC kawat; koreksi faktor Nagaoka terhadap rumus ideal [S-1], [S-5].</p>
   <h4>Definisi &amp; notasi</h4><p>Target induktansi $L_{\text{target}}$ (H); resistansi kawat total $R_{\text{DC}}$ ($\Omega$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Penggabungan rumus $L = K_N \mu_0 N^2 A/l$ dengan $R_{\text{DC}} = \rho_{\text{Cu}} \cdot l_{\text{kawat}}/A_{\text{kawat}}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Merancang solenoida satu lapis pada pipa PVC berdiameter $4{,}0\text{ cm}$, panjang $20\text{ cm}$ untuk mencapai target $L \approx 0{,}5\text{ mH}$. Latihan: Hitung perkiraan deviasi apabila dipakai kawat lebih tipis yang memengaruhi faktor pengisian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk pipa PVC berdiameter $D = 4{,}0\text{ cm}$ ($A = \pi(0{,}020)^2 \approx 1{,}257\times 10^{-3}\text{ m}^2$), panjang $l = 0{,}20\text{ m}$ (rasio $D/l = 0{,}20$, faktor Nagaoka $K_N \approx 0{,}92$), target $L = 0{,}50\text{ mH}$ menghasilkan $N = \sqrt{L l / (K_N \mu_0 A)} \approx 262$ lilitan. Latihan: Hitung ulang jumlah lilitan jika target dinaikkan menjadi $1{,}0\text{ mH}$ ($N \approx 371$ lilitan).</p>
   <h4>Batas Cakupan</h4><p>Hanya skala meja laboratorium berdaya rendah; bukan panduan lilitan motor tegangan jala-jala.</p>
   <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 4A, 4B, 5A, dan 5D.</p>
   <h4>Kesalahan umum</h4><p>Tidak memperhitungkan tebal lapisan email isolasi kawat sehingga lilitan melampaui panjang pipa yang tersedia.</p>
@@ -1449,7 +1451,7 @@
   <h4>Tujuan</h4><p>Mahasiswa mampu menyusun laporan karakterisasi lengkap berisi neraca daya, ketidakpastian, evaluasi batas model, serta memetakan kelanjutan belajar ke Buku 46 dan Buku 47.</p>
   <h4>Poin bahasan</h4><p>Daftar periksa validasi model fisika; pelaporan angka penting dan satuan SI; pemetaan prasyarat ke Buku 46 (Rangkaian AC: RL, RC, dan Resonansi) serta Buku 47 (Studi Kasus Motor Listrik Sederhana).</p>
   <h4>Definisi &amp; notasi</h4><p>Integrasi lintas-bab dari fluks tergandeng hingga transformator nyata dan osilasi LC.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pemeriksaan silang neraca energi total $P_{\text{in}} = P_{\text{out}} + P_{\text{inti}} + P_{\text{Cu}}$ dalam rentang ketidakpastian eksperimen.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pemeriksaan silang neraca energi total $P_{\text{in}} = P_{\text{out}} + P_{\text{inti}} + P_{\text{Cu}}$ dalam rentang ketidakpastian eksperimen dan pelaporan satuan SI baku [S-1], [S-4], [S-6].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Audit laporan contoh yang menyatakan efisiensi $101{,}2\%$ dan identifikasi kesalahan sistematik pembacaan daya. Latihan: Susun ringkasan peta konsep satu halaman yang menghubungkan $L, M, U_B, \tau_L, a, \eta$, dan $\omega_0$.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas ulang analisis rangkaian AC fasor (Buku 46), desain transformator industri (Bidang 04), maupun torsi motor DC (Buku 47).</p>
   <h4>Keterkaitan</h4><p>Menutup seluruh cakupan Buku 45 dan membuka transisi mulus menuju Buku 46 (Rangkaian Arus Bolak-Balik).</p>
