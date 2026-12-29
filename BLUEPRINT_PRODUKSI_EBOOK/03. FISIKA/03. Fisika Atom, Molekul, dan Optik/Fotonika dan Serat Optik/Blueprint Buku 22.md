@@ -507,7 +507,7 @@ Blueprint ini merancang buku teks komprehensif mengenai fisika dan rekayasa sirk
   <h4>Poin bahasan</h4><p>Pemisahan daerah serapan (Ge) dan daerah penggandaan (Si, SACM); rasio ionisasi k_eff sangat rendah pada Si (≈ 0,02–0,1) menghasilkan faktor derau berlebih F(M) yang kecil; meningkatkan sensitivitas 6–10 dB [S-1][S-4].</p>
   <h4>Definisi &amp; notasi</h4><p>M faktor penguatan arus; k_eff = β_h / α_e rasio koefisien ionisasi; F(M) = k_eff M + (1 - k_eff)(2 - 1/M).</p>
   <h4>Rumus &amp; prosedur</h4><p>Rumus: F(M) = k_eff M + (1 - k_eff)(2 - 1/M). Prosedur: 1. Tentukan M target (biasanya 10–20). 2. Masukkan k_eff silikon (~0,05) vs germanium (~0,9). 3. Bandingkan faktor derau berlebih F(M). 4. Hitung produk gain-bandwidth GBP = M × f_3dB.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada penguatan M = 10, lapisan pengganda silikon (k_eff = 0,05) hanya menghasilkan F(10) ≈ 2,35, jauh lebih rendah dibanding lapisan germanium (k_eff = 0,9 → F ≈ 9,2). Latihan: hitung sensitivitas tambahan (dalam dB) dari M = 10 dengan F = 2,35.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada penguatan M = 10, lapisan pengganda silikon (k_eff = 0,05) hanya menghasilkan F(10) ≈ 2,31, jauh lebih rendah dibanding lapisan germanium (k_eff = 0,9 → F ≈ 9,2). Latihan: hitung sensitivitas tambahan (dalam dB) dari M = 10 dengan F = 2,31.</p>
   <h4>Batas Cakupan</h4><p>Prosedur kendali tegangan bias tinggi terhadap suhu tidak dibahas rinci [S-4].</p>
   <h4>Keterkaitan</h4><p>Menutup pembahasan penerima Ge-on-Si sebelum beralih ke integrasi sumber cahaya (Bab 8).</p>
   <h4>Kesalahan umum</h4><p>Memakai APD dengan bias terlalu dekat tegangan tembus (*breakdown*) hingga derau berlebih menutupi keuntungan penguatan.</p>
@@ -888,7 +888,7 @@ Blueprint ini merancang buku teks komprehensif mengenai fisika dan rekayasa sirk
   <h4>Poin bahasan</h4><p>Jaringan Beneš bersifat rearrangeably non-blocking dengan N·log2(N) − N/2 sakelar 2×2; Switch-and-Select menekan crosstalk orde pertama [S-1][S-5].</p>
   <h4>Definisi &amp; notasi</h4><p>N (jumlah port); K_Beneš = N·log2(N) − N/2; IL_max (dB); crosstalk orde pertama (XT₁).</p>
   <h4>Rumus &amp; prosedur</h4><p>Rumus: Jumlah tahap Beneš = 2·log2(N) − 1. Prosedur: 1. Hitung jumlah elemen sakelar 2×2. 2. Evaluasi panjang jalur maksimum dan jumlah persilangan waveguide. 3. Pilih topologi sesuai target XT₁.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk N = 16, jaringan Beneš membutuhkan 48 elemen sakelar 2×2 dalam 7 tahap. Jika rugi per tahap 0,6 dB, rugi jalur puncak mencapai 4,2 dB di luar rugi persilangan. Latihan: hitung jumlah elemen untuk N = 32.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk N = 16, jaringan Beneš membutuhkan 56 elemen sakelar 2×2 dalam 7 tahap. Jika rugi per tahap 0,6 dB, rugi jalur puncak mencapai 4,2 dB di luar rugi persilangan. Latihan: hitung jumlah elemen untuk N = 32.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas algoritma penjadwalan perangkat lunak bidang kendali SDN pusat data.</p>
   <h4>Keterkaitan</h4><p>Mengembangkan elemen MZI Bab 5 menjadi matriks sakelar berskala besar.</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan seluruh jalur dalam matriks Banyan memiliki panjang optik dan rugi identik.</p>
@@ -927,7 +927,7 @@ Blueprint ini merancang buku teks komprehensif mengenai fisika dan rekayasa sirk
   <h4>Poin bahasan</h4><p>MRR switch membelokkan satu kanal λ_i ke port drop sementara kanal lain diteruskan ke port through; susunan matriks cross-bar menekan area chip [S-1][S-5].</p>
   <h4>Definisi &amp; notasi</h4><p>FSR = λ² / (n_g·L); Q_load; BW_3dB; kerapatan kanal (kanal/mm²).</p>
   <h4>Rumus &amp; prosedur</h4><p>Rumus: FSR = λ² / (n_g·2πR). Prosedur: 1. Pilih jari-jari cincin R agar FSR melebihi rentang WDM. 2. Pastikan Q tidak memotong spektrum sinyal kecepatan tinggi. 3. Hitung toleransi detuning termal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Cincin silikon berjari-jari R = 10 μm (n_g = 4,2) pada 1.550 nm menghasilkan FSR ≈ 9,1 nm, cukup menampung empat kanal spasi 2 nm dengan isolasi lebih dari 20 dB. Latihan: hitung R untuk FSR = 20 nm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk router WDM 16 kanal berjarak Δλ = 1,6 nm (~200 GHz di pita C), diperlukan FSR minimum sedikitnya 16 × 1,6 = 25,6 nm agar kanal ujung tidak saling bertumpang tindih; dengan finesse F = 50, lebar pita resonansi Δλ_FWHM = 25,6 / 50 ≈ 0,51 nm sehingga isolasi antar-kanal tetangga melampaui 20 dB. Latihan: hitung jumlah kanal maksimum bila Δλ_spasi = 3,2 nm (~400 GHz) dan FSR cincin dibatasi 19,2 nm.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas multiplexer AWG berbasis silika di luar platform SOI.</p>
   <h4>Keterkaitan</h4><p>Memperluas pembahasan MRR Bab 5 menuju arsitektur router WDM.</p>
   <h4>Kesalahan umum</h4><p>Mendesain cincin ber-Q terlalu tinggi untuk sinyal 100 Gbps sehingga terjadi pemotongan sisi pita.</p>
@@ -1080,7 +1080,7 @@ Blueprint ini merancang buku teks komprehensif mengenai fisika dan rekayasa sirk
   <h4>Poin bahasan</h4><p>Efek Sagnac menghasilkan selisih fasa proporsional terhadap luas kumparan total dan kecepatan sudut; pandu gelombang Si₃N₄ rugi rendah unggul untuk panjang lintasan meter [S-1][S-5].</p>
   <h4>Definisi &amp; notasi</h4><p>Δφ_S = (8π·A_tot / (λ·c))·Ω = (2π·L·D / (λ·c))·Ω.</p>
   <h4>Rumus &amp; prosedur</h4><p>Rumus: A_eff = N_turn·A_ring. Prosedur: 1. Hitung luas total spiral. 2. Evaluasi rugi propagasi total untuk panjang L optimal. 3. Hitung batas noise ARW (Angle Random Walk).</p>
-  <h4>Contoh &amp; latihan</h4><p>Kumparan spiral Si₃N₄ berdiameter efektif 2 cm dan panjang 10 m menghasilkan faktor skala sekitar 1,35 rad/(rad/s) pada 1.550 nm. Latihan: hitung rugi sisipan total jika α = 0,05 dB/cm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kumparan spiral Si₃N₄ berdiameter efektif 2 cm dan panjang 10 m menghasilkan faktor skala sekitar 2,70 × 10⁻³ rad/(rad/s) pada 1.550 nm. Latihan: hitung rugi sisipan total jika α = 0,05 dB/cm.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulas giroskop mekanis MEMS atau integrasi unit pengukuran inersia (IMU).</p>
   <h4>Keterkaitan</h4><p>Menerapkan keunggulan rugi propagasi rendah Si₃N₄ dari Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Memakai pandu gelombang strip Si konvensional untuk kumparan panjang multi-meter tanpa mengontrol rugi propagasi.</p>
