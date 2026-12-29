@@ -69,7 +69,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan entri tingkat energi NIST untuk atom Na (3s ²S_{1/2}, 3p ²P°_{1/2}, 3p ²P°_{3/2}) dan hitung selisih energi dalam meV.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada Na, 3p ²P°_{1/2} = 16.956,17 cm⁻¹ dan 3p ²P°_{3/2} = 16.973,37 cm⁻¹; selisih Δν̃ = 17,20 cm⁻¹ ≈ 2,13 meV. Latihan: Uraikan seluruh bilangan kuantum (n, l, L, S, J, paritas) dari notasi NIST Hg I 5d¹⁰ 6s6p ³P°_2.</p>
   <h4>Batas Cakupan</h4><p>Analisis ketidakpastian kalibrasi panjang gelombang vakum berada di cabang Spektroskopi.</p>
-  <h4>Keterkaitan</h4><p>Menyediakan bahasa seragam untuk seluruh pembacaan diagram Grotrian di Bab 11–16.</p>
+  <h4>Keterkaitan</h4><p>Menyediakan bahasa seragam untuk seluruh pembacaan diagram Grotrian di Bab 10–16.</p>
   <h4>Kesalahan umum</h4><p>Mencampuradukkan energi eksitasi relatif terhadap keadaan dasar dengan energi ionisasi bertingkat.</p>
   </details>
   <details>
@@ -112,7 +112,7 @@
   <h4>Definisi &amp; notasi</h4><p>Uji konservasi mikrokeadaan: Σ_term (2S+1)(2L+1) = 2(2l₁+1) × 2(2l₂+1).</p>
   <h4>Rumus &amp; prosedur</h4><p>Kalikan degenerasi kedua subkulit secara terpisah lalu verifikasi bahwa jumlah (2J+1) seluruh level sama persis.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk 6s6p (Hg I): g = 2 × 6 = 12. Term ¹P°_1 (3) + ³P°_0 (1) + ³P°_1 (3) + ³P°_2 (5) = 12. Latihan: Verifikasi daftar term dan jumlah total mikrokeadaan untuk konfigurasi 3s4d dan 3p4s.</p>
-  <h4>Batas Cakupan</h4><p>Pergeseran tingkat energi oleh interaksi konfigurasi dibahas di Bab 10.</p>
+  <h4>Batas Cakupan</h4><p>Pergeseran tingkat energi oleh interaksi konfigurasi dibahas di Bab 9.</p>
   <h4>Keterkaitan</h4><p>Menjadi dasar langsung bagi diagram Grotrian dua elektron (He I dan Hg I).</p>
   <h4>Kesalahan umum</h4><p>Menghapus term singlet ¹P° karena mengira spin paralel selalu melanggar prinsip Pauli (pada elektron non-ekuivalen keduanya diizinkan).</p>
   </details>
@@ -362,7 +362,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan selisih energi antar-level dalam satu multiplet terhadap jarak ke term terdekat dengan J dan paritas yang sama.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada merkuri 6s6p, baik ³P°_1 maupun ¹P°_1 memiliki J=1 dan paritas ganjil sehingga keduanya bercampur kuat dan menyebabkan transisi interkombinasi 253,7 nm menjadi sangat terang! Latihan: Mengapa level ³P°_0 dan ³P°_2 merkuri tidak bercampur dengan ¹P°_1?</p>
   <h4>Batas Cakupan</h4><p>Diagonalisasi matriks 4×4 penuh pada kopling menengah dirangkum pada Bab 9.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan langsung alasan keistimewaan spektrum merkuri pada Bab 13–14.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan langsung alasan keistimewaan spektrum merkuri pada Bab 12–13.</p>
   <h4>Kesalahan umum</h4><p>Menganggap transisi interkombinasi 253,7 nm merkuri sama lemahnya dengan transisi terlarang helium.</p>
   </details>
 </details>
@@ -431,7 +431,7 @@
   <h4>Definisi &amp; notasi</h4><p>Rasio interval Landé Hg 6s6p = 2,62 vs LS ideal 2,00.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung koefisien pencampuran |³P°_1⟩_{aktual} = α|³P°_1⟩ + β|¹P°_1⟩ dari pergeseran energi terhadap aturan interval Landé.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pergeseran ke bawah level ³P°_1 akibat tolak-menolak energi dengan ¹P°_1 memperbesar selisih (E_2−E_1) dan memperkecil (E_1−E_0), langsung menaikkan rasio dari 2,00 ke 2,62. Latihan: Hitung persentase selisih terhadap pusat gravitasi multiplet ³P° merkuri.</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan koefisien β numerik lengkap disajikan dalam bab studi kasus Hg (Bab 14).</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan koefisien β numerik lengkap disajikan dalam bab studi kasus Hg (Bab 12–13).</p>
   <h4>Keterkaitan</h4><p>Menyiapkan analisis mendalam diagram Grotrian merkuri pada paruh kedua buku.</p>
   <h4>Kesalahan umum</h4><p>Melabeli seluruh transisi merkuri sebagai LS murni tanpa menyebut besarnya pencampuran singlet–triplet.</p>
   </details>
@@ -464,7 +464,7 @@
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada Na, transisi 3d ²D → 3s ²S terlarang (Δl = −2 dan paritas sama), sedangkan 3d ²D → 3p ²P° diizinkan (Δl = −1, ΔL = −1, paritas berubah). Latihan: Uji apakah transisi 4s ²S_{1/2} → 3s ²S_{1/2} dan 3p ²P°_{3/2} → 3s ²S_{1/2} diizinkan.</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan integral koefisien Clebsch–Gordan secara menyeluruh.</p>
   <h4>Keterkaitan</h4><p>Menjadi filter utama ketika menggambar dan membaca setiap panah dalam diagram Grotrian.</p>
-  <h4>Kesalahan umum</h4><p>Mengizinkan transisi ³S_0 → ¹S_0 atau ³P_0 → ³P_0 (lupa pengecualian J=0 ↛ J'=0).</p>
+  <h4>Kesalahan umum</h4><p>Mengizinkan transisi ¹S_0 → ¹S_0 atau ³P_0 → ³P_0 (lupa pengecualian J=0 ↛ J'=0).</p>
   </details>
   <details>
   <summary><h3>C. Aturan Intensitas Relatif Multiplet (Aturan Jumlah Burger–Dorgelo–Ornstein)</h3></summary>
@@ -520,7 +520,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Plot garis horizontal untuk tiap tingkat energi di dalam kolom L masing-masing, lalu hubungkan transisi yang diizinkan E1 hanya antar-kolom bersebelahan (ΔL = ±1).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada natrium (Na I), transisi seri utama (3s → np) selalu menghubungkan kolom S dengan kolom P yang bersebelahan; transisi tajam dan difus menghubungkan kolom P dengan S dan D. Latihan: Mengapa garis vertikal lurus di dalam kolom S tidak pernah ada pada diagram Grotrian standar atom satu elektron?</p>
   <h4>Batas Cakupan</h4><p>Konvensi diagram term molekul dengan sumbu jarak antar-inti dibahas di Fisika Molekul.</p>
-  <h4>Keterkaitan</h4><p>Menyediakan tata bahasa visual untuk studi kasus Na (Bab 11–12) dan Hg (Bab 13–14).</p>
+  <h4>Keterkaitan</h4><p>Menyediakan tata bahasa visual untuk studi kasus Na (Bab 10–11) dan Hg (Bab 12–13).</p>
   <h4>Kesalahan umum</h4><p>Menggambar panah transisi langsung dari kolom S ke kolom D pada atom alkali (melanggar ΔL = ±1).</p>
   </details>
   <details>
@@ -558,7 +558,7 @@
   <h4>Definisi &amp; notasi</h4><p>Batas konvergensi n → ∞ pada E = I₁, energi pengikatan sisa E_b = I₁ − E_n.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung energi foton yang diperlukan untuk mengionisasi atom yang sudah berada pada keadaan tereksitasi (fotoionisasi bertahap).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Atom natrium dalam keadaan tereksitasi 3p ²P° (E ≈ 2,10 eV) hanya memerlukan tambahan foton 5,139 − 2,10 = 3,04 eV (λ ≈ 408 nm) untuk terionisasi. Latihan: Hitung energi foton minimum untuk mengionisasi atom merkuri dari tingkat metastabil 6s6p ³P°_2 (5,46 eV) menuju batas ionisasi 10,438 eV.</p>
-  <h4>Batas Cakupan</h4><p>Struktur autoionisasi di atas batas ionisasi pertama hanya dibahas pada Bab 10.</p>
+  <h4>Batas Cakupan</h4><p>Struktur autoionisasi di atas batas ionisasi pertama hanya dibahas pada Bab 9.</p>
   <h4>Keterkaitan</h4><p>Memperjelas geometri batas atas setiap diagram Grotrian.</p>
   <h4>Kesalahan umum</h4><p>Menggambar tingkat energi n besar berjarak seragam alih-alih makin merapat secara eksponensial menuju batas ionisasi.</p>
   </details>
@@ -639,9 +639,9 @@
   <h4>Tujuan</h4><p>Pembaca mampu menyusun daftar periksa verifikasi lengkap sebelum memetakan garis spektral aktual.</p>
   <h4>Poin bahasan</h4><p>Daftar periksa lima tahap: (1) identifikasi konfigurasi dan paritas, (2) bangun simbol term LS/jj dan nilai J, (3) verifikasi urutan energi dengan aturan Hund dan rasio interval Landé, (4) terapkan aturan seleksi E1 dan tandai tingkat metastabil, (5) hitung panjang gelombang dan verifikasi terhadap NIST ASD (NIST ASD, 2024).</p>
   <h4>Definisi &amp; notasi</h4><p>Protokol pemetaan diagram Grotrian 5 tahap.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Terapkan protokol lima tahap ini pada kerangka awal untuk membedakan tata letak diagram Na I (Bab 11–12) dan Hg I (Bab 13–14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan protokol lima tahap ini pada kerangka awal untuk membedakan tata letak diagram Na I (Bab 10–11) dan Hg I (Bab 12–13).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada Na I, daftar periksa segera mengidentifikasi hanya satu panel doublet; pada Hg I, ia memunculkan dua panel plus satu garis interkombinasi utama 253,7 nm. Latihan: Sebutkan dua parameter paling krusial yang harus diperiksa dari NIST sebelum menggambar garis panah.</p>
-  <h4>Batas Cakupan</h4><p>Pembangunan tabel lengkap angka eksperimental dimulai langsung di Bab 11.</p>
+  <h4>Batas Cakupan</h4><p>Pembangunan tabel lengkap angka eksperimental dimulai langsung di Bab 10.</p>
   <h4>Keterkaitan</h4><p>Menjadi titik transisi dari teori dasar menuju analisis studi kasus penuh paruh kedua buku.</p>
   <h4>Kesalahan umum</h4><p>Langsung menggambar garis panah antar-tingkat energi sebelum memverifikasi paritas dan aturan seleksi ΔJ.</p>
   </details>
@@ -660,7 +660,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Konversikan setiap nilai T_n ke satuan eV menggunakan faktor 8.065,544 cm⁻¹/eV dan plot ke empat kolom L (S, P, D, F).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Tingkat 3d ²D terletak di 3,617 eV (lebih tinggi dari 4s di 3,191 eV karena penetrasi orbital s jauh lebih kuat daripada d). Latihan: Hitung energi ikat tersisa elektron pada tingkat 4p ²P°_{3/2} natrium dalam eV.</p>
   <h4>Batas Cakupan</h4><p>Struktur hiperhalus akibat spin inti ²³Na (I = 3/2) dibahas terpisah sebagai catatan resolusi tinggi.</p>
-  <h4>Keterkaitan</h4><p>Menjadi kerangka numerik utama bagi analisis garis spektral Na I pada Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Menjadi kerangka numerik utama bagi analisis garis spektral Na I pada Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Mengurutkan tingkat 3d di bawah 4s pada diagram Grotrian natrium seperti model hidrogen murni.</p>
   </details>
   <details>
@@ -699,7 +699,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Tandai setiap garis horizontal dengan label konfigurasi + simbol term ²ˢ⁺¹L_J di sisi kiri serta nilai energi (eV) di sisi kanan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Tingkat 3s diberi label 3s ²S_{1/2} (0 eV), 3p diberi label 3p ²P°_{1/2,3/2} (2,102 / 2,104 eV), dan puncak seluruh kolom ditutup oleh garis putus-putus ionisasi 5,139 eV. Latihan: Tentukan berapa milimeter tinggi selisih doublet 3p jika seluruh diagram (0–5,14 eV) digambar setinggi 150 mm.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup transisi eksitasi inti 2p⁵ 3s² natrium di atas 30 eV.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan peta visual lengkap sebelum menelaah empat deret garis emisi pada Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan peta visual lengkap sebelum menelaah empat deret garis emisi pada Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Mencoba menggambar doublet 3p pada skala proporsional murni di kertas A4 tanpa label pembesaran.</p>
   </details>
   <details>
@@ -725,7 +725,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi selisih bilangan gelombang tiap pasangan doublet terhadap lebar 3p (17,20 cm⁻¹) atau 4p (5,59 cm⁻¹).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pasangan kuning-hijau 568,3/568,8 nm memiliki Δν̃ ≈ 17,2 cm⁻¹ karena keduanya bermuara pada 3p ²P°_{1/2,3/2}. Latihan: Kelompokkan keenam pasangan garis berdasarkan warna/daerah spektrumnya.</p>
   <h4>Batas Cakupan</h4><p>Tidak memasukkan garis deret fundamental inframerah jauh di atas 1.800 nm.</p>
-  <h4>Keterkaitan</h4><p>Menjadi jembatan praktis dari peta tingkat energi Bab 11 ke rincian seri Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan praktis dari peta tingkat energi Bab 10 ke rincian seri Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Menganggap pasangan 568 nm berasal dari 3p menuju keadaan dasar 3s.</p>
   </details>
 </details>
@@ -795,7 +795,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan rasio terukur pada lampu bertekanan rendah tipis versus lampu jalan bertekanan tinggi tebal.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada eksperimen spektrometer tipis di laboratorium, D₂ terukur ~1,9–2,0 kali lebih kuat daripada D₁; saat arus lampu dinaikkan drastis, rasio turun mendekati 1,2 dan muncul cekungan pembalikan diri (self-reversal) di pusat garis. Latihan: Jelaskan hubungan antara f_{D₂} dan rasio bobot statistik (2J+1) tingkat ²P°.</p>
   <h4>Batas Cakupan</h4><p>Pemodelan transfer radiatif bintang (kurva pertumbuhan) berada di cabang Astrofisika.</p>
-  <h4>Keterkaitan</h4><p>Menyambungkan aturan jumlah multiplet Bab 8 dengan pengamatan laboratorium nyata.</p>
+  <h4>Keterkaitan</h4><p>Menyambungkan aturan jumlah multiplet Bab 7 dengan pengamatan laboratorium nyata.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan teori rasio 2:1 salah karena spektrometer lampu meja menunjukkan kedua garis kuning hampir sama terang.</p>
   </details>
 </details>
@@ -821,7 +821,7 @@
   <p><strong>Catatan:</strong> Memetakan tingkat-tingkat energi bersih sistem spin S = 0 pada merkuri.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi posisi energi tingkat ¹P°_1, ¹S_0, dan ¹D_2 di sisi kiri diagram Grotrian Hg I.</p>
-  <h4>Poin bahasan</h4><p>Konfigurasi tereksitasi singlet terendah meliputi: 6s6p ¹P°_1 (54.068,78 cm⁻¹ / 6,704 eV), 6s7s ¹S_0 (63.928,24 cm⁻¹ / 7,926 eV), 6s6d ¹D_2 (71.333,18 cm⁻¹ / 8,844 eV), dan 6s7p ¹P°_1 (71.396,22 cm⁻¹ / 8,852 eV) (NIST ASD, 2024).</p>
+  <h4>Poin bahasan</h4><p>Konfigurasi tereksitasi singlet terendah meliputi: 6s6p ¹P°_1 (54.068,78 cm⁻¹ / 6,704 eV), 6s7s ¹S_0 (63.928,24 cm⁻¹ / 7,926 eV), 6s6d ¹D_2 (71.333,18 cm⁻¹ / 8,844 eV), dan 6s7p ¹P°_1 (69.516,6 cm⁻¹ / 8,619 eV) (NIST ASD, 2024).</p>
   <h4>Definisi &amp; notasi</h4><p>Panel S=0: 6s6p ¹P°_1 (6,70 eV), 6s7s ¹S_0 (7,93 eV).</p>
   <h4>Rumus &amp; prosedur</h4><p>Plot tingkat singlet pada sisi kiri diagram Grotrian dengan batas ionisasi 10,44 eV di bagian puncak.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Transisi resonansi singlet 6s6p ¹P°_1 → 6s² ¹S_0 memancarkan foton ultraviolet vakum pada λ = 10⁷ / 54.068,78 = 184,95 nm. Latihan: Hitung panjang gelombang transisi singlet 6s7s ¹S_0 → 6s6p ¹P°_1 (1.014 nm, inframerah dekat).</p>
@@ -839,7 +839,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi pemisahan antar-level triplet: E(³P°_1) − E(³P°_0) = 1.767,22 cm⁻¹ dan E(³P°_2) − E(³P°_1) = 4.630,68 cm⁻¹.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Selisih 4.630,68 cm⁻¹ antara ³P°_2 dan ³P°_1 saja sudah setara 0,57 eV—lebih dari 250 kali lebar doublet natrium 3p! Latihan: Hitung panjang gelombang ketiga transisi triplet klasik dari 6s7s ³S_1 menuju 6s6p ³P°_{0,1,2}.</p>
   <h4>Batas Cakupan</h4><p>Eksitasi elektron inti 5d⁹ 6s² 6p di atas 8,5 eV dibahas terpisah sebagai batas model dua elektron.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan perhitungan triplet hijau–biru–ungu tampak lampu merkuri pada Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan perhitungan triplet hijau–biru–ungu tampak lampu merkuri pada Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menggambar ketiga level ³P°_{0,1,2} merkuri berimpit satu garis seperti doublet natrium.</p>
   </details>
   <details>
@@ -895,7 +895,7 @@
   <h4>Definisi &amp; notasi</h4><p>Triplet ³S_1 → ³P°_{2,1,0}: hijau 546,1 nm, biru 435,8 nm, ungu 404,7 nm.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung selisih bilangan gelombang masing-masing pasangan dari NIST lalu konversikan ke panjang gelombang vakum/udara.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: 62.350,46 − 44.042,98 = 18.307,48 cm⁻¹ → λ_vak = 546,22 nm (udara: 546,07 nm). Latihan: Verifikasi panjang gelombang udara garis biru (435,8 nm) dan ungu (404,7 nm) dari selisih bilangan gelombangnya.</p>
-  <h4>Batas Cakupan</h4><p>Struktur hiperhalus akibat berbagai isotop alami merkuri (¹⁹⁹Hg, ²⁰¹Hg, dll.) dibahas singkat pada Bab 16.</p>
+  <h4>Batas Cakupan</h4><p>Struktur hiperhalus akibat berbagai isotop alami merkuri (¹⁹⁹Hg, ²⁰¹Hg, dll.) dibahas singkat pada Bab 15.</p>
   <h4>Keterkaitan</h4><p>Menjadi inti tampilan visual warna hijau-biru khas lampu uap merkuri.</p>
   <h4>Kesalahan umum</h4><p>Tertukar urutan warna triplet (menempatkan ungu sebagai transisi ke ³P°_2 yang justru berjarak energi terkecil).</p>
   </details>
@@ -1005,7 +1005,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan konfigurasi valensi unsur untuk memprediksi berapa sistem multiplisitas yang muncul pada diagram Grotrian.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kromium (3d⁵ 4s¹) memunculkan sistem quintet, septet, dan triplet sekaligus sehingga spektrumnya memiliki ribuan garis; jauh berbeda dari natrium yang rapi dengan empat kolom doublet. Latihan: Tentukan sistem multiplisitas yang muncul pada konfigurasi dasar dan eksitasi pertama aluminium (3s² 3p¹ → 3s² ns).</p>
   <h4>Batas Cakupan</h4><p>Pemetaan garis spektrum besi/lantanida untuk bintang dibahas khusus di Astrofisika.</p>
-  <h4>Keterkaitan</h4><p>Menutup perluasan pembanding sebelum masuk ke faktor eksternal (isotop &amp; hiperhalus) pada Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Menutup perluasan pembanding sebelum masuk ke faktor eksternal (isotop &amp; hiperhalus) pada Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan skema satu-panel alkali untuk menganalisis atom golongan transisi blok d.</p>
   </details>
 </details>
@@ -1215,7 +1215,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Terapkan seluruh delapan kriteria terhadap satu paragraf pembahasan dan satu skema diagram Grotrian Na I atau Hg I.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Notasi 'Hg I 6s6p ³P°_1 → 6s² ¹S_0 (253,65 nm udara)' memenuhi seluruh kriteria ketepatan identitas, paritas, dan konvensi media. Latihan: Perbaiki tiga kesalahan notasi pada kalimat 'atom natrium tereksitasi ke 3p ²p_{3/2} pada 589 nm dan meluruh ke 3s ²s_{1/2}'.</p>
   <h4>Batas Cakupan</h4><p>Bukan menggantikan audit menyeluruh spektroskopi kuantitatif.</p>
-  <h4>Keterkaitan</h4><p>Menyediakan standar editorial tegas sebelum melangkah ke Bab 19–20.</p>
+  <h4>Keterkaitan</h4><p>Menyediakan standar editorial tegas sebelum melangkah ke Bab 18–20.</p>
   <h4>Kesalahan umum</h4><p>Menulis notasi '²P_{3/2}' tanpa tanda paritas ganjil ° saat mengacu ke tabel NIST resmi.</p>
   </details>
 </details>
@@ -1259,7 +1259,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Plot panjang gelombang standar terhadap posisi sudut difraksi terukur untuk membangun kurva regresi kalibrasi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Residu kalibrasi yang lebih kecil dari 0,1 nm di kelima titik acuan menjamin akurasi identifikasi garis tak dikenal (seperti deret Balmer hidrogen). Latihan: Sebutkan satu garis natrium yang tepat berada di antara garis hijau (546 nm) dan garis kuning merkuri (577 nm) — uji apakah garis D berada di sana atau sedikit di atasnya!</p>
   <h4>Batas Cakupan</h4><p>Analisis aberasi optik kamera CCD spektrometer berada di cabang Instrumentasi Optika.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan tabel panjang gelombang Bab 14 langsung pada eksperimen laboratorium fisika.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan tabel panjang gelombang Bab 13 langsung pada eksperimen laboratorium fisika.</p>
   <h4>Kesalahan umum</h4><p>Mengkalibrasi seluruh spektrum tampak hanya menggunakan dua garis yang terlalu berdekatan (seperti pasangan kuning 577/579 nm saja).</p>
   </details>
   <details>
@@ -1339,7 +1339,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu menyusun diagram Grotrian lengkap satu unsur pilihan (misalnya K I, Li I, atau Mg I) dari data NIST.</p>
   <h4>Poin bahasan</h4><p>Proyek mini menuntut pembaca mengekstraksi 10 tingkat energi terendah dan 8 garis transisi kuat dari NIST ASD, menentukan paritas dan simbol term, memverifikasi rasio Landé atau defek kuantum, menggambar kolom L, serta memeriksa aturan seleksi E1 dan konvensi udara/vakum (NIST ASD, 2024).</p>
   <h4>Definisi &amp; notasi</h4><p>Rubrik 5 kriteria: akurasi NIST, kelengkapan simbol term, ketepatan panah E1, konvensi satuan, keterbacaan visual.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Laksanakan kelima langkah proyek mini untuk atom litium (Li I) atau magnesium (Mg I) lalu audit menggunakan protokol Bab 17.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Laksanakan kelima langkah proyek mini untuk atom litium (Li I) atau magnesium (Mg I) lalu audit menggunakan protokol Bab 16–17.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada Mg I, siswa harus menampilkan dua panel (singlet dan triplet), tingkat metastabil ³P°_0,₂, serta garis interkombinasi 457 nm. Latihan: Susun daftar pustaka primer minimal tiga sumber resmi untuk melengkapi proyek mini tersebut.</p>
   <h4>Batas Cakupan</h4><p>Tidak mewajibkan simulasi komputasi numerik penuh.</p>
   <h4>Keterkaitan</h4><p>Mengubah teori pasif menjadi keterampilan pemetaan data spektral nyata.</p>
