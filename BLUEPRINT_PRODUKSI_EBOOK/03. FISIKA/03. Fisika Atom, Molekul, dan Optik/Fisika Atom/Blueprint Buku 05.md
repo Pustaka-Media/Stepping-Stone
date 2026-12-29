@@ -14,7 +14,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu menuliskan Hamiltonian atom berelektron Z dalam satuan SI dan satuan atom (Hartree).</p>
   <h4>Poin bahasan</h4><p>Perbandingan Hamiltonian hidrogenik terhadap atom banyak elektron; munculnya suku Σ 1/r_ij yang mengopling koordinat semua pasangan elektron; konversi satuan atom ℏ = m_e = e = 4πε_0 = 1 (Foot, 2005, Bab 3; Bransden &amp; Joachain, 2003, Bab 7).</p>
   <h4>Definisi &amp; notasi</h4><p>Z nomor atom, r_i jarak elektron ke inti, r_ij = |r_i - r_j|, energi Hartree E_h = 27,2114 eV, jari-jari Bohr a_0 = 5,2918×10⁻¹¹ m.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tulis H = Σ_{i=1}^N [-½∇_i² - Z/r_i] + Σ_{ikurang dari j} 1/r_ij dalam satuan atom. Hitung jumlah pasangan interaksi elektron N(N-1)/2 untuk setiap Z.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis H = Σ_{i=1}^N [-½∇_i² - Z/r_i] + Σ_{i &lt; j} 1/r_ij dalam satuan atom. Hitung jumlah pasangan interaksi elektron N(N-1)/2 untuk setiap Z.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk atom helium (Z = 2, N = 2) terdapat 1 pasangan interaksi 1/r_12; untuk karbon (Z = 6, N = 6) terdapat 15 pasangan. Latihan: Hitung jumlah suku 1/r_ij pada argon (Z = 18) dan kripton (Z = 36).</p>
   <h4>Batas Cakupan</h4><p>Berfokus pada inti diam (aproksimasi massa tak hingga) tanpa koreksi relativistik spin-orbit atau QED.</p>
   <h4>Keterkaitan</h4><p>Menjadi dasar bagi metode aproksimasi medan pusat (Bab 2) dan model Hartree–Fock (Bab 4).</p>
@@ -41,7 +41,7 @@
   <h4>Poin bahasan</h4><p>Definisi 1 E_h = 2 Ry = 27,2114 eV; faktor konversi 1 eV = 8.065,54 cm⁻¹; kemudahan menghapus konstanta fisik pada perhitungan struktur atom (Foot, 2005, Bab 1 &amp; 3).</p>
   <h4>Definisi &amp; notasi</h4><p>E_h (Hartree), Ry (Rydberg = 13,6057 eV), ν̃ (cm⁻¹), dan panjang gelombang λ = 1/ν̃.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan E(eV) = 27,2114 × E(E_h) dan ν̃(cm⁻¹) = 8.065,54 × E(eV).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Energi ionisasi hidrogen 0,5 E_h = 1 Ry = 13,6057 eV = 109.678 cm⁻¹ (setara batas deret Lyman 91,18 nm). Latihan: Konversikan energi ionisasi pertama neon (21,5645 eV) ke satuan E_h dan cm⁻¹.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Konstanta Rydberg massa tak hingga 0,5 E_h = 1 Ry = R_∞ = 13,6057 eV = 109.737 cm⁻¹; sedangkan energi ionisasi hidrogen nyata (dengan koreksi massa tereduksi) adalah 13,5984 eV = 109.678 cm⁻¹ (batas deret Lyman 91,18 nm). Latihan: Konversikan energi ionisasi pertama neon (21,5645 eV) ke satuan E_h dan cm⁻¹.</p>
   <h4>Batas Cakupan</h4><p>Mengabaikan koreksi massa tereduksi elektron–inti yang kecil (orde m_e/M_inti).</p>
   <h4>Keterkaitan</h4><p>Dipakai konsisten dalam perbandingan data tabel periodik NIST (Bab 11–16).</p>
   <h4>Kesalahan umum</h4><p>Mencampurkan satuan Hartree (27,21 eV) dengan Rydberg (13,61 eV) saat memasukkan nilai energi ke rumus transisi.</p>
@@ -56,7 +56,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan rasio H_SO / H_res terhadap α² Z² untuk menentukan kapan aproksimasi kopling LS mulai bergeser menuju kopling jj.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk karbon (Z = 6), α² Z² ≈ 0,0019 sehingga pemisahan struktur halus hanya puluhan cm⁻¹, jauh di bawah jarak antar-term elektrostatik (~10⁴ cm⁻¹). Latihan: Hitung α² Z² untuk kripton (Z = 36) dan jelaskan mengapa penyimpangan dari kopling LS mulai terasa.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada atom netral Z = 1..36; tidak membahas atom superberat (Z lebih dari 80) yang menuntut persamaan Dirac penuh.</p>
-  <h4>Keterkaitan</h4><p>Memberikan peta skala energi yang membenarkan penggunaan konfigurasi elektron sebelum pemisahan halus (Bab 9–10).</p>
+  <h4>Keterkaitan</h4><p>Memberikan peta skala energi yang membenarkan penggunaan konfigurasi elektron sebelum pemisahan halus (Bab 9).</p>
   <h4>Kesalahan umum</h4><p>Menganggap energi spin-orbit selalu dapat diabaikan pada semua unsur periode 4.</p>
   </details>
   <details>
@@ -87,7 +87,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan batas asimtotik Z_eff(r) → Z saat r → 0 dan Z_eff(r) → 1 saat r → ∞ bagi atom netral.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada litium (Z = 3), elektron 2s merasakan penetrasi lebih dekat ke inti dibandingkan 2p sehingga selisih energi 2s → 2p mencapai 1,85 eV (garis resonansi 670,8 nm). Latihan: Jelaskan mengapa pada natrium garis kuning D (3p → 3s) berenergi 2,10 eV sementara tingkat 3d jauh lebih dekat ke energi hidrogenik.</p>
   <h4>Batas Cakupan</h4><p>Hanya mengasumsikan potensial sferis rata-rata; suku non-sferis residual dibahas di Bab 9.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan secara fisis urutan pengisian kulit Aufbau pada Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan secara fisis urutan pengisian kulit Aufbau pada Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Menganggap pemisahan energi 2s–2p disebabkan oleh efek spin elektron; penyebab utamanya adalah bentuk non-Coulombik potensial perisai sferis.</p>
   </details>
   <details>
@@ -139,7 +139,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Periksa apakah dua keadaan berbeda memiliki konfigurasi orbital sama: jika ya, pemisahan energinya berasal dari H_res dan wajib dianalisis lewat kopling momentum sudut (Bab 9).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Konfigurasi karbon 1s² 2s² 2p² degenerat di dalam model medan pusat, tetapi H_res membelahnya menjadi ³P (dasar), ¹D (+1,26 eV), dan ¹S (+2,68 eV). Latihan: Sebutkan mengapa korelasi elektron jauh lebih penting untuk ion negatif H⁻ daripada untuk atom He.</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan metode coupled-cluster atau DFT modern.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan transisi menuju teori perturbasi helium (Bab 3) dan aturan Hund (Bab 8).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan transisi menuju teori perturbasi helium (Bab 3) dan aturan Hund (Bab 7).</p>
   <h4>Kesalahan umum</h4><p>Mengira potensial medan pusat cukup untuk menjelaskan seluruh garis spektral emisi sebuah atom.</p>
   </details>
 </details>
@@ -241,7 +241,7 @@
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk membetulkan hitung-ganda pada dua elektron, E_tot = ε_1 + ε_2 - J_12. Latihan: Tuliskan rumus koreksi E_tot terhadap Σ ε_i untuk atom N-elektron dalam model Hartree.</p>
   <h4>Batas Cakupan</h4><p>Tidak menyertakan prinsip larangan Pauli secara aljabar atau gaya tukar antar-elektron sejajar spin.</p>
   <h4>Keterkaitan</h4><p>Menjadi batu pijakan sebelum peningkatan menuju determinan Slater pada Hartree–Fock (Subbab 4B).</p>
-  <h4>Kesalahan umum</h4><p>Menjumlahkan seluruh energi orbital ε_i untuk memperoleh energi total atom tanpa mengurangkan suku interaksi ganda Σ_{ikurang dari j} J_ij.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan seluruh energi orbital ε_i untuk memperoleh energi total atom tanpa mengurangkan suku interaksi ganda Σ_{i &lt; j} J_ij.</p>
   </details>
   <details>
   <summary><h3>B. Persamaan Hartree–Fock dan Suku Tukar Non-Lokal</h3></summary>
@@ -309,7 +309,7 @@
   <h4>Definisi &amp; notasi</h4><p>Spin-orbital χ_i(q_j) = φ_{nlm_l}(r_j) σ_{m_s}(s_j), determinan Slater Ψ = (1/√N!) det|χ_i(q_j)|.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tulis determinan 3×3 untuk konfigurasi dasar litium 1s² 2s dengan baris (1sα, 1sβ, 2sα). Tukar dua kolom dan periksa perubahan tanda determinan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jika elektron ketiga litium dipaksa menempati keadaan 1sα kedua, kolom 1 dan 3 menjadi identik sehingga det = 0 (keadaan mustahil). Latihan: Hitung banyaknya faktor suku hasil ekspansi determinan Slater untuk atom karbon (N = 6) dan neon (N = 10).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada konstruksi satu determinan untuk kulit tertutup dan keadaan dasar; kombinasi linear multi-determinan dibahas pada Bab 9.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada konstruksi satu determinan untuk kulit tertutup dan keadaan dasar; kombinasi linear multi-determinan dibahas pada Bab 8.</p>
   <h4>Keterkaitan</h4><p>Menentukan kapasitas eksak subkulit atom pada Subbab 5B–5C dan menjadi pilar seluruh tabel periodik.</p>
   <h4>Kesalahan umum</h4><p>Menganggap Prinsip Pauli adalah 'gaya tolak magnetik' klasik; ia adalah kendala topologi/simetri intrinsik fungsi gelombang fermion.</p>
   </details>
@@ -429,7 +429,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu menjelaskan bahwa energi total atom—bukan energi satu orbital saja—menentukan konfigurasi pemenang pada Z = 21..30.</p>
   <h4>Poin bahasan</h4><p>Perhitungan energi tukar intra-kulit K(3d,3d) yang besar pada subkulit kompak 3d; persaingan biaya promosi elektron 4s → 3d terhadap keuntungan energi tukar 3d⁵ (Cr) dan 3d¹⁰ (Cu) (Bransden &amp; Joachain, 2003, Bab 7; NIST ASD, 2024).</p>
   <h4>Definisi &amp; notasi</h4><p>Energi promosi ΔE_prom, energi tukar total N_pair × K.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan banyaknya pasangan elektron berspin sejajar: pada d⁴s² terdapat C(4,2) + C(2,2) = 7 pasangan (6 antar-d + 1 antar-s? bukan: 2 elektron 4s berlawanan spin sehingga 0 pasangan sejajar s!), jadi d⁴s² = 6 pasangan d-d sejajar; d⁵s¹ = C(5,2) = 10 pasangan d-d sejajar (tambah 4 pasangan sejajar plus interaksi d-s!).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung pasangan spin sejajar: pada 3d⁴ 4s² terdapat C(4,2) = 6 pasangan d–d dan 4 pasangan d–s (total 10 pasangan), sedangkan pada 3d⁵ 4s¹ terdapat C(5,2) = 10 pasangan d–d dan 5 pasangan d–s (total 15 pasangan) (Foot, 2005, Bab 4; Bransden &amp; Joachain, 2003, Bab 7).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Konfigurasi Cr [Ar] 3d⁵ 4s¹ menambah jumlah pasangan spin sejajar secara signifikan sehingga memaksimalkan penurunan energi tukar dan menjadi keadaan dasar (⁷S_3). Latihan: Hitung selisih jumlah pasangan elektron 3d berspin sejajar antara d⁹s² dan d¹⁰s¹ (kasus tembaga).</p>
   <h4>Batas Cakupan</h4><p>Tidak menghitung integral Slater F² dan F⁴ numerik untuk logam transisi.</p>
   <h4>Keterkaitan</h4><p>Menjadi penjelasan kuantitatif bagi studi khusus Cr dan Cu di Bab 15.</p>
@@ -515,7 +515,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Selalu gunakan data spektroskopi NIST untuk memverifikasi urutan term tereksitasi alih-alih mengandalkan aturan Hund.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada konfigurasi karbon 2p², urutan term sesuai aturan Hund (³P dasar, ¹D menengah, ¹S tertinggi); tetapi pada konfigurasi 3d⁶ 4s¹ atau beberapa konfigurasi tereksitasi Ti, urutan term antar-multiplisitas saling tumpang tindih. Latihan: Mengapa aturan Hund tidak dapat dipakai untuk membandingkan energi ¹S pada konfigurasi 2p² terhadap ³P pada konfigurasi 2p 3s?</p>
   <h4>Batas Cakupan</h4><p>Hanya memberikan kriteria batas kualitatif.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan analisis kopling LS dan struktur halus lengkap pada Bab 9–10.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan analisis kopling LS dan struktur halus lengkap pada Bab 8–9.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan aturan Hund untuk meranking energi seluruh level tereksitasi dari berbagai konfigurasi berbeda.</p>
   </details>
 </details>
@@ -572,7 +572,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Periksa apakah jarak antar-term (misalnya ³P ke ¹D) masih jauh lebih besar daripada lebar pemisahan struktur halus (misalnya ³P_0 ke ³P_2).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada karbon (2p²), jarak ³P–¹D adalah 10.193 cm⁻¹ sementara lebar ³P_0–³P_2 hanya 43 cm⁻¹ (rasio ~240:1, LS sangat murni). Pada kripton (4p⁵ 5s) atau germanium (4p²), rasio menyempit drastis sehingga kopling mulai bergeser. Latihan: Tentukan pasangan nilai (j_1, j_2) dan total J yang sah untuk konfigurasi np n's dalam batas kopling jj.</p>
   <h4>Batas Cakupan</h4><p>Fokus konseptual pada batas transisi Z ≤ 36; studi lengkap kopling jj murni lazimnya dibahas pada atom Z lebih dari 50.</p>
-  <h4>Keterkaitan</h4><p>Menutup analisis term spektral dan menjembatani struktur halus pada Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Menutup analisis term spektral dan menjembatani struktur halus pada Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Menganggap aturan seleksi LS ΔS = 0 selalu mutlak tanpa memperhitungkan pencampuran spin-orbit pada atom lebih berat.</p>
   </details>
   <details>
@@ -863,7 +863,7 @@
   <h4>Poin bahasan</h4><p>Skala Mulliken mendefinisikan elektronegativitas absolut atom bebas sebagai rata-rata energi ionisasi pertama dan afinitas elektron: χ_M = (I₁ + EA) / 2, yang sebanding linier dengan skala Pauling empiris (χ_P ≈ 0,336 χ_M − 0,206 untuk eV) (Bransden &amp; Joachain, 2003, Bab 7).</p>
   <h4>Definisi &amp; notasi</h4><p>Elektronegativitas Mulliken χ_M (eV), faktor konversi empiris ke skala Pauling.</p>
   <h4>Rumus &amp; prosedur</h4><p>Substitusi nilai I₁ dan EA (dalam eV) dari NIST ASD ke persamaan χ_M = (I₁ + EA) / 2 lalu bandingkan urutan tren terhadap tabel Pauling.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk fluorin, χ_M = (17,423 + 3,401)/2 = 10,41 eV → χ_P ≈ 3,9 (dekat dengan nilai Pauling standar 3,98). Latihan: Hitung χ_M untuk natrium (I₁ = 5,139 eV, EA = 0,548 eV) dan klorin (I₁ = 12,968 eV, EA = 3,613 eV).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk fluorin, χ_M = (17,423 + 3,401)/2 = 10,41 eV; dengan konversi linier χ_P ≈ 0,336 χ_M − 0,206 diperoleh χ_P ≈ 3,29 (sedangkan skala Pauling standar fluorin adalah 3,98; selisih mencerminkan sifat aproksimatif regresi linier antar-skala). Latihan: Hitung χ_M untuk natrium (I₁ = 5,139 eV, EA = 0,548 eV) dan klorin (I₁ = 12,968 eV, EA = 3,613 eV).</p>
   <h4>Batas Cakupan</h4><p>Penggunaan elektronegativitas untuk menghitung persentase karakter ionik ikatan dibahas di Fisika Molekul.</p>
   <h4>Keterkaitan</h4><p>Menjembatani besaran atom murni dengan klasifikasi kimia periodik.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan nilai EA negatif dalam rumus rata-rata Mulliken tanpa verifikasi kestabilan anion.</p>
@@ -917,10 +917,10 @@
   <p><strong>Catatan:</strong> Membandingkan besar penetrasi inti untuk l = 0, 1, 2 pada periode 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menggunakan tren defek kuantum δ_s lebih besar dari δ_p lebih besar dari δ_d untuk memprediksi struktur spektral kalium.</p>
-  <h4>Poin bahasan</h4><p>Pada atom alkali K, defek kuantum terbesar dialami orbital s (δ_s ≈ 2,23) karena tidak ada penghalang sentrifugal; orbital p mengalami perisai sedang (δ_p ≈ 1,71); sedangkan orbital d dan f hampir hidrogenik (δ_d ≈ 0,25, δ_f ≈ 0,01) (Foot, 2005, Bab 4).</p>
+  <h4>Poin bahasan</h4><p>Pada atom alkali K, defek kuantum terbesar dialami orbital s (δ_s ≈ 2,23) karena tidak ada penghalang sentrifugal; orbital p mengalami perisai sedang (δ_p ≈ 1,77 untuk K 4p); sedangkan orbital d dan f hampir hidrogenik (δ_d ≈ 0,25, δ_f ≈ 0,01) (Foot, 2005, Bab 4).</p>
   <h4>Definisi &amp; notasi</h4><p>Bilangan kuantum utama efektif n* = n − δ_l.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung panjang gelombang prediksi transisi resonansi 4s → 4p dan 4s → 3d kalium dari nilai δ_l lalu bandingkan dengan tabel NIST.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan δ_{4s} = 2,23 dan δ_{4p} = 1,71, diperoleh ΔE ≈ 1,62 eV (λ ≈ 766 nm), sesuai garis doublet D kalium di inframerah dekat. Latihan: Hitung energi transisi 4s → 5s pada kalium dengan asumsi δ_s hampir konstan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan δ_{4s} = 2,23 (n* = 1,77) dan δ_{4p} = 1,77 (n* = 2,23), diperoleh ΔE = 13,6057 × (1/1,77² − 1/2,23²) = 1,61 eV (λ ≈ 772 nm, dekat garis doublet D kalium 766,5 nm dan 769,9 nm). Latihan: Hitung energi transisi 4s → 5s pada kalium dengan asumsi δ_s hampir konstan.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup efek pergeseran isotop ³⁹K/⁴¹K.</p>
   <h4>Keterkaitan</h4><p>Menegaskan sifat umum perisai orbital terhadap bilangan kuantum sudut l.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan nilai δ_l yang konstan tanpa menghiraukan ketergantungan lemah δ_l terhadap bilangan kuantum n.</p>
@@ -1005,7 +1005,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hitung nilai g_J lalu μ_eff untuk tiap unsur Z = 21..25 dan identifikasi nilai tertinggi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Ti (³F_2) memiliki g_J = 2/3, sehingga μ_eff = (2/3)√6 ≈ 1,63 μ_B (jauh lebih kecil dari momen spin murni 2√2 ≈ 2,83 μ_B akibat pembatalan L dan S). Latihan: Hitung μ_eff untuk Sc (²D_{3/2}) dan V (⁴F_{3/2}).</p>
   <h4>Batas Cakupan</h4><p>Sifat magnetik padatan logam Ti atau Cr (antiferomagnetik) dibahas di Fisika Zat Padat.</p>
-  <h4>Keterkaitan</h4><p>Menyajikan prediktabilitas kuantitatif sebelum eksperimen Stern–Gerlach pada Bab 18.</p>
+  <h4>Keterkaitan</h4><p>Menyajikan prediktabilitas kuantitatif sebelum eksperimen Stern–Gerlach pada Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan rumus spin-saja √(n(n+2)) μ_B untuk atom bebas di mana momentum sudut orbital L tidak teredam (unquenched).</p>
   </details>
 </details>
