@@ -2,7 +2,7 @@
 
 <h2>Daftar Bab Buku 19</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku ini memfokuskan bahasan pada fisika pemanduan cahaya di dalam serat optik: optika sinar dan TIR, apertur numerik, pandu gelombang planar dan silinder, fungsi Bessel dan mode LP, profil graded-index, penyambungan dan rugi kopel, fabrikasi preform, birefringence dan PMF, fotonika terintegrasi/PCF, pengukuran parameter mode, mode hibrida vektor, pengantar nonlinearitas, SDM (MCF/FMF), sensor FBG, serat khusus, serta studi kasus. Pembahasan rinci atenuasi dan dispersi berada di Buku 20, sedangkan detektor/modulator/penguat berada di Buku 21.</p>
+<p><strong>Batas Cakupan:</strong> Buku ini memfokuskan bahasan pada fisika pemanduan cahaya di dalam serat optik: optika sinar dan TIR, apertur numerik, pandu gelombang planar dan silinder, fungsi Bessel dan mode LP, profil graded-index, penyambungan dan rugi kopel, fabrikasi preform, birefringence dan PMF, fotonika terintegrasi/PCF, pengukuran parameter mode, kopler pasif FBT/AWG, mode hibrida vektor, pengantar nonlinearitas, SDM (MCF/FMF), sensor FBG, serat khusus, serta studi kasus. Pembahasan rinci atenuasi dan dispersi berada di Buku 20, sedangkan detektor/modulator/penguat berada di Buku 21.</p>
 
 <p><strong>Rujukan Utama:</strong> Saleh, B. E. A. &amp; Teich, M. C. (2019) <em>Fundamentals of Photonics</em> (3rd ed., John Wiley &amp; Sons); Agrawal, G. P. (2021) <em>Fiber-Optic Communication Systems</em> (5th ed., John Wiley &amp; Sons); Hecht, E. (2017) <em>Optics</em> (5th ed., Pearson).</p>
 
@@ -21,7 +21,7 @@
   <p>Pembaca mampu memahami bagaimana perbedaan indeks bias inti dan selubung mengurung cahaya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Prinsip dasar pemanduan cahaya di dalam serat optik.</li><li>Alur verifikasi teknis: Bandingkan nilai indeks bias $n_1$ dan $n_2$; kemudian Evaluasi peran lapisan jaket penyangga untuk ketahanan mekanis tanpa mengganggu pemanduan optik.</li><li>Langkah penentuan akhir: Evaluasi peran lapisan jaket penyangga untuk ketahanan mekanis tanpa mengganggu pemanduan optik.</li></ul>
+  <ul><li>Ruang lingkup konsep: Prinsip dasar pemanduan cahaya di dalam serat optik.</li><li>Alur verifikasi teknis: Bandingkan nilai indeks bias $n_1$ dan $n_2$; dilanjutkan Pastikan syarat $n_1 > n_2$ terpenuhi.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengira cahaya terpandu akibat cermin logam di dinding luar serat, bukan pemantulan internal total.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Serat optik terdiri atas inti (core) berindeks bias $n_1$ yang dikelilingi selubung (cladding) berindeks bias sedikit lebih rendah $n_2 < n_1$ serta jaket pelindung polimer di luar.</p>
@@ -53,7 +53,7 @@
   <p>Pembaca mampu memetakan tiga jendela panjang gelombang utama ($850$, $1.310$, dan $1.550\text{ nm}$).</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Sejarah dan jendela panjang gelombang komunikasi optik.</li><li>Alur verifikasi teknis: Identifikasi panjang gelombang operasi $\lambda$ pada sistem target; kemudian Tentukan jenis serat yang cocok.</li><li>Langkah penentuan akhir: Tentukan jenis serat yang cocok.</li></ul>
+  <ul><li>Ruang lingkup konsep: Sejarah dan jendela panjang gelombang komunikasi optik.</li><li>Alur verifikasi teknis: Identifikasi panjang gelombang operasi $\lambda$ pada sistem target; dilanjutkan Hubungkan $\lambda$ dengan frekuensi optik $\nu = c/\lambda$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menggunakan sumber $850\text{ nm}$ pada serat single-mode jarak jauh sehingga mode ganda dan rugi tinggi muncul.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pengembangan serat silika berrugi ultra-rendah mendorong penggunaan jendela $850\text{ nm}$ (jarak pendek multimode), $1.310\text{ nm}$ (dispersi kromatik nol), dan $1.550\text{ nm}$ (atenuasi terendah sekitar $0{,}2\text{ dB/km}$).</p>
@@ -85,7 +85,7 @@
   <p>Pembaca mampu membedakan profil indeks bias dan ukuran diameter inti masing-masing kelas serat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Klasifikasi serat: step-index, graded-index, multimode, dan single-mode.</li><li>Alur verifikasi teknis: Bandingkan profil $n(r)$ konstan (step) terhadap parabolik (graded); kemudian Pilih standar ITU-T relevan (misal G.652).</li><li>Titik kendali utama: serat single-mode berinti sempit ($8\text{–}9\,\mu\text{m}$) hanya merambatkan satu mode fundamental sehingga bebas dispersi intermodal.</li></ul>
+  <ul><li>Ruang lingkup konsep: Klasifikasi serat: step-index, graded-index, multimode, dan single-mode.</li><li>Alur verifikasi teknis: Bandingkan profil $n(r)$ konstan (step) terhadap parabolik (graded); dilanjutkan Cocokkan diameter inti dengan kebutuhan jarak dan laju bit.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menyambung langsung serat multimode $62{,}5\,\mu\text{m}$ ke single-mode $9\,\mu\text{m}$ tanpa mempertimbangkan rugi kopel besar.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Serat multimode memiliki inti lebar ($50$ atau $62{,}5\,\mu\text{m}$) yang mendukung banyak mode; serat single-mode berinti sempit ($8\text{–}9\,\mu\text{m}$) hanya merambatkan satu mode fundamental sehingga bebas dispersi intermodal.</p>
@@ -117,7 +117,7 @@
   <p>Pembaca mampu memilih model analisis tepat sesuai rasio diameter inti terhadap panjang gelombang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Perbedaan pendekatan optika sinar, gelombang skalar, dan elektromagnetik.</li><li>Alur verifikasi teknis: Hitung rasio $a/\lambda$ dari geometri inti dan panjang gelombang; kemudian Gunakan teori gelombang/Maxwell untuk pola medan dan cutoff.</li><li>Titik kendali utama: ketika $a \sim \lambda$ seperti pada single-mode, persamaan Maxwell dan fungsi Bessel wajib dipakai untuk mendeskripsikan mode.</li></ul>
+  <ul><li>Ruang lingkup konsep: Perbedaan pendekatan optika sinar, gelombang skalar, dan elektromagnetik.</li><li>Alur verifikasi teknis: Hitung rasio $a/\lambda$ dari geometri inti dan panjang gelombang; dilanjutkan Gunakan ray optics untuk intuisi cepat pada multimode.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menerapkan persamaan pantulan sinar geometri polos untuk menghitung diameter spot mode Gaussian single-mode.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Bila $a \gg \lambda$, optika sinar (Snellius dan TIR) cukup akurat; ketika $a \sim \lambda$ seperti pada single-mode, persamaan Maxwell dan fungsi Bessel wajib dipakai untuk mendeskripsikan mode.</p>
@@ -149,7 +149,7 @@
   <p>Pembaca mampu menghubungkan karakteristik pandu gelombang dengan kebutuhan aplikasi nyata.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Aplikasi industri: telekomunikasi, sensor serat, dan pencahayaan medis.</li><li>Alur verifikasi teknis: Tentukan apakah serat berfungsi membawa informasi, penginderaan, atau daya tinggi; kemudian Pilih spesifikasi selubung luar sesuai lingkungan.</li><li>Langkah penentuan akhir: Pilih spesifikasi selubung luar sesuai lingkungan.</li></ul>
+  <ul><li>Ruang lingkup konsep: Aplikasi industri: telekomunikasi, sensor serat, dan pencahayaan medis.</li><li>Alur verifikasi teknis: Tentukan apakah serat berfungsi membawa informasi, penginderaan, atau daya tinggi; dilanjutkan Cocokkan persyaratan ukuran inti dan ketahanan tekuk.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menggunakan serat telekomunikasi standar berinti kecil untuk mengirim daya laser pulsa megawatt tanpa memperhatikan ambang rusak.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Selain tulang punggung internet lintas samudra, serat optik digunakan untuk sensor regangan/suhu Bragg grating, endoskop medis, giroskop optik, serta pengiriman daya laser industri.</p>
@@ -188,7 +188,7 @@
   <p>Pembaca mampu menghitung sudut bias saat cahaya melintasi batas dua medium berbeda.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Hukum Snellius dan indeks bias efektif medium dielektrik.</li><li>Alur verifikasi teknis: Gambar garis normal tepat di titik datang; kemudian Selesaikan $\theta_2 = \arcsin((n_1/n_2)\sin\theta_1)$.</li><li>Langkah penentuan akhir: Selesaikan $\theta_2 = \arcsin((n_1/n_2)\sin\theta_1)$.</li></ul>
+  <ul><li>Ruang lingkup konsep: Hukum Snellius dan indeks bias efektif medium dielektrik.</li><li>Alur verifikasi teknis: Gambar garis normal tepat di titik datang; dilanjutkan Masukkan nilai $n_1, n_2$, dan $\theta_1$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengukur sudut datang terhadap permukaan antarmuka, bukan terhadap garis normal.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Hukum Snellius $n_1 \sin\theta_1 = n_2 \sin\theta_2$ menyatakan hubungan sinus sudut datang dan bias terhadap garis normal bidang antarmuka.</p>
@@ -220,7 +220,7 @@
   <p>Pembaca mampu menentukan batas sudut minimum agar seluruh energi cahaya dipantulkan ke dalam inti.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Sudut kritis ($\theta_c$) dan syarat pemantulan internal total (TIR).</li><li>Alur verifikasi teknis: Verifikasi kondisi $n_1 > n_2$; kemudian Ambil nilai $\arcsin$ untuk mendapatkan $\theta_c$.</li><li>Langkah penentuan akhir: Ambil nilai $\arcsin$ untuk mendapatkan $\theta_c$.</li></ul>
+  <ul><li>Ruang lingkup konsep: Sudut kritis ($\theta_c$) dan syarat pemantulan internal total (TIR).</li><li>Alur verifikasi teknis: Verifikasi kondisi $n_1 > n_2$; dilanjutkan Hitung rasio $n_2/n_1$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menganggap TIR dapat terjadi saat cahaya datang dari selubung ($n_2$) menuju inti ($n_1$).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>TIR terjadi hanya saat cahaya bergerak dari medium lebih rapat ($n_1$) ke kurang rapat ($n_2$) dengan sudut datang $\theta_1 \ge \theta_c = \arcsin(n_2/n_1)$.</p>
@@ -252,7 +252,7 @@
   <p>Pembaca mampu menghitung kapasitas penangkapan cahaya serat optik dari udara.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Apertur numerik (NA) dan sudut penerimaan maksimum ($\theta_a$).</li><li>Alur verifikasi teknis: Hitung $NA = \sqrt{n_1^2 - n_2^2}$; kemudian Hitung setengah sudut kerucut $\theta_a = \arcsin(NA/n_0)$.</li><li>Langkah penentuan akhir: Hitung setengah sudut kerucut $\theta_a = \arcsin(NA/n_0)$.</li></ul>
+  <ul><li>Ruang lingkup konsep: Apertur numerik (NA) dan sudut penerimaan maksimum ($\theta_a$).</li><li>Alur verifikasi teknis: Hitung $NA = \sqrt{n_1^2 - n_2^2}$; dilanjutkan Bagi dengan $n_0$ medium luar ($1{,}0$ untuk udara).</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menggunakan sudut penuh kerucut ($2\theta_a$) pada rumus $\sin\theta_a = NA$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Apertur numerik $NA = n_0 \sin\theta_a = \sqrt{n_1^2 - n_2^2} \approx n_1 \sqrt{2\Delta}$ mendefinisikan kerucut sudut penerimaan maksimum agar sinar tetap terpandu TIR di inti.</p>
@@ -284,7 +284,7 @@
   <p>Pembaca mampu membedakan lintasan sinar melewati sumbu pusat serat dari lintasan heliks.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Sinar meridional versus sinar miring (skew rays).</li><li>Alur verifikasi teknis: Identifikasi apakah vektor sinar terletak pada bidang yang memuat sumbu serat; kemudian Evaluasi kontribusi kebocoran sinar miring pada serat pendek.</li><li>Titik kendali utama: sinar miring tidak memotong sumbu sehingga membentuk lintasan heliks spiral dengan sudut penerimaan lebih besar.</li></ul>
+  <ul><li>Ruang lingkup konsep: Sinar meridional versus sinar miring (skew rays).</li><li>Alur verifikasi teknis: Identifikasi apakah vektor sinar terletak pada bidang yang memuat sumbu serat; dilanjutkan Gunakan NA standar untuk sinar meridional.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengira semua sinar di luar kerucut meridional langsung lenyap seketika di centimeter pertama serat.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Sinar meridional selalu memotong sumbu pusat serat dan membentuk pola zig-zag bidang; sinar miring tidak memotong sumbu sehingga membentuk lintasan heliks spiral dengan sudut penerimaan lebih besar.</p>
@@ -316,7 +316,7 @@
   <p>Pembaca mampu menghitung porsi daya yang terpantul kembali akibat ketakcocokan indeks bias.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Pantulan Fresnel pada ujung serat dan rugi sambungan udara.</li><li>Alur verifikasi teknis: Substitusi $n_1$ dan $n_0$ ke rumus reflektansi Fresnel normal; kemudian Gunakan index-matching gel atau konektor APC miring $8^\circ$ untuk menekannya.</li><li>Titik kendali utama: sekitar $3{,}5\%$ daya terpantul di tiap permukaan ujung.</li></ul>
+  <ul><li>Ruang lingkup konsep: Pantulan Fresnel pada ujung serat dan rugi sambungan udara.</li><li>Alur verifikasi teknis: Substitusi $n_1$ dan $n_0$ ke rumus reflektansi Fresnel normal; dilanjutkan Ubah ke satuan desibel rugi transmisi $-10\log_{10}(1-R)$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengabaikan celah udara mikro pada konektor sehingga muncul pantulan balik (back reflection) tinggi ke laser.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada antarmuka normal udara-silika, pantulan Fresnel memberi reflektansi $R = ((n_1 - n_0)/(n_1 + n_0))^2$; sekitar $3{,}5\%$ daya terpantul di tiap permukaan ujung.</p>
@@ -355,7 +355,7 @@
   <p>Pembaca mampu menurunkan persamaan eigen sudut mode dalam pandu gelombang pelat dielektrik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Kondisi resonansi fase transversal dan mode TE/TM.</li><li>Alur verifikasi teknis: Tulis pergeseran fase lintasan $2 k_0 n_1 d \cos\theta$; kemudian Samakan dengan $2m\pi$ untuk indeks mode $m = 0, 1, 2, \dots$.</li><li>Langkah penentuan akhir: Samakan dengan $2m\pi$ untuk indeks mode $m = 0, 1, 2, \dots$.</li></ul>
+  <ul><li>Ruang lingkup konsep: Kondisi resonansi fase transversal dan mode TE/TM.</li><li>Alur verifikasi teknis: Tulis pergeseran fase lintasan $2 k_0 n_1 d \cos\theta$; dilanjutkan Kurangi dengan dua pergeseran fase TIR $\phi_{TE}$ atau $\phi_{TM}$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana lupa memasukkan pergeseran fase TIR di batas dielektrik sehingga memprediksi jumlah mode keliru.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Agar pola medan stabil merambat tanpa saling meniadakan, total pergeseran fase dalam satu perjalanan bolak-balik melintasi tebal inti $d$ ditambah pergeseran fase TIR di kedua dinding harus kelipatan $2\pi$.</p>
@@ -387,7 +387,7 @@
   <p>Pembaca mampu menghitung seberapa jauh medan listrik merembes eksponensial keluar inti.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Gelombang evanescent dan kedalaman penetrasi ke selubung.</li><li>Alur verifikasi teknis: Hitung konstanta peluruhan $\gamma = k_0 \sqrt{n_1^2 \sin^2\theta - n_2^2}$; kemudian Evaluasi mengapa selubung serat harus jauh lebih tebal dari $d_p$.</li><li>Langkah penentuan akhir: Evaluasi mengapa selubung serat harus jauh lebih tebal dari $d_p$.</li></ul>
+  <ul><li>Ruang lingkup konsep: Gelombang evanescent dan kedalaman penetrasi ke selubung.</li><li>Alur verifikasi teknis: Hitung konstanta peluruhan $\gamma = k_0 \sqrt{n_1^2 \sin^2\theta - n_2^2}$; dilanjutkan Ambil kebalikannya $d_p = 1/\gamma$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana membuat ketebalan selubung terlalu tipis sehingga gelombang evanescent terserap oleh jaket luar.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Meskipun daya neto dipantulkan TIR, medan listrik tidak langsung nol di dinding inti melainkan meluruh eksponensial $e^{-\gamma x}$ dengan kedalaman penetrasi $d_p = 1/\gamma$.</p>
@@ -419,7 +419,7 @@
   <p>Pembaca mampu menempatkan nilai $\beta$ setiap mode terpandu di antara batas inti dan selubung.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Indeks bias efektif mode ($n_{eff}$) dan konstanta propagasi ($\beta$).</li><li>Alur verifikasi teknis: Hitung $n_{eff} = \beta / k_0$; kemudian Urutkan mode dari $\beta$ terbesar ($m=0$).</li><li>Langkah penentuan akhir: Urutkan mode dari $\beta$ terbesar ($m=0$).</li></ul>
+  <ul><li>Ruang lingkup konsep: Indeks bias efektif mode ($n_{eff}$) dan konstanta propagasi ($\beta$).</li><li>Alur verifikasi teknis: Hitung $n_{eff} = \beta / k_0$; dilanjutkan Pastikan $n_{eff}$ mendekati $n_1$ pada frekuensi tinggi (terkurung kuat) dan mendekati $n_2$ saat mendekati cutoff.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengira semua mode di satu serat merambat dengan kecepatan fase yang persis sama.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap mode memiliki konstanta propagasi $\beta = n_1 k_0 \sin\theta_m$ yang selalu memenuhi syarat $n_2 k_0 < \beta < n_1 k_0$, atau setara dengan $n_2 < n_{eff} < n_1$.</p>
@@ -451,7 +451,7 @@
   <p>Pembaca mampu menaksir berapa banyak mode terpandu yang didukung oleh tebal slab tertentu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Parameter frekuensi ternormalisasi ($V$) dan jumlah mode planar.</li><li>Alur verifikasi teknis: Hitung nilai $V$ tanpa satuan; kemudian Hitung perkiraan jumlah mode terpandu.</li><li>Titik kendali utama: jumlah mode TE planar didekati oleh $M = \lceil 2V/\pi \rceil$.</li></ul>
+  <ul><li>Ruang lingkup konsep: Parameter frekuensi ternormalisasi ($V$) dan jumlah mode planar.</li><li>Alur verifikasi teknis: Hitung nilai $V$ tanpa satuan; dilanjutkan Tentukan apakah $V < \pi/2$ (single-mode TE pada slab simetris).</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mencampur definisi $V$ slab (memakai lebar penuh $d$) dengan serat silinder (memakai jari-jari $a$).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Frekuensi ternormalisasi $V = (\pi d / \lambda) \sqrt{n_1^2 - n_2^2}$ merangkum dimensi, panjang gelombang, dan kontras indeks; jumlah mode TE planar didekati oleh $M = \lceil 2V/\pi \rceil$.</p>
@@ -483,7 +483,7 @@
   <p>Pembaca mampu memahami perbedaan syarat batas dan cutoff untuk polarisasi ortogonal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Pengenalan polarisasi TE dan TM pada pandu gelombang asimetris.</li><li>Alur verifikasi teknis: Identifikasi simetri struktur indeks bias ($n_{atas}$ vs $n_{bawah}$); kemudian Rancang ketebalan inti untuk mendukung polarisasi yang diinginkan.</li><li>Langkah penentuan akhir: Rancang ketebalan inti untuk mendukung polarisasi yang diinginkan.</li></ul>
+  <ul><li>Ruang lingkup konsep: Pengenalan polarisasi TE dan TM pada pandu gelombang asimetris.</li><li>Alur verifikasi teknis: Identifikasi simetri struktur indeks bias ($n_{atas}$ vs $n_{bawah}$); dilanjutkan Evaluasi kondisi polarisasi medan listrik sejajar bidang (TE) atau tegak lurus (TM).</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengasumsikan konstanta propagasi mode TE dan TM selalu identik pada struktur waveguide asimetris.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada pandu gelombang asimetris (seperti wafer silikon di atas silika dengan udara di atas), pergeseran fase TIR berbeda untuk TE dan TM sehingga mode TM memiliki ambang cutoff sedikit lebih tinggi daripada TE.</p>
@@ -522,7 +522,7 @@
   <p>Pembaca mampu memahami mengapa profil medan radial serat berbentuk fungsi Bessel ($J_l$) dan Hankel modifikasi ($K_l$).</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Persamaan Helmholtz dalam koordinat silinder dan fungsi Bessel.</li><li>Alur verifikasi teknis: Definisikan parameter transversal $u = a\sqrt{n_1^2 k_0^2 - \beta^2}$ dan $w = a\sqrt{\beta^2 - n_2^2 k_0^2}$; kemudian Terapkan syarat kontinuitas medan di batas $r = a$.</li><li>Langkah penentuan akhir: Terapkan syarat kontinuitas medan di batas $r = a$.</li></ul>
+  <ul><li>Ruang lingkup konsep: Persamaan Helmholtz dalam koordinat silinder dan fungsi Bessel.</li><li>Alur verifikasi teknis: Definisikan parameter transversal $u = a\sqrt{n_1^2 k_0^2 - \beta^2}$ dan $w = a\sqrt{\beta^2 - n_2^2 k_0^2}$; dilanjutkan Pastikan hubungan $u^2 + w^2 = V^2$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menggunakan fungsi sinus/kosinus kartesian untuk memodelkan distribusi radial serat optik silinder.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Solusi terpisah persamaan gelombang pada inti silinder menghasilkan osilasi halus $J_l(ur/a)$ di dalam inti dan peluruhan eksponensial $K_l(wr/a)$ di dalam selubung.</p>
@@ -554,7 +554,7 @@
   <p>Pembaca mampu menyederhanakan notasi mode hibrida ($HE/EH$) menjadi kelompok mode $LP_{lm}$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Aproksimasi weakly guiding ($\Delta \ll 1$) dan mode Linearly Polarized ($LP_{lm}$).</li><li>Alur verifikasi teknis: Verifikasi syarat panduan lemah $\Delta = (n_1 - n_2)/n_1 \ll 1$; kemudian Identifikasi mode fundamental $LP_{01}$.</li><li>Langkah penentuan akhir: Identifikasi mode fundamental $LP_{01}$.</li></ul>
+  <ul><li>Ruang lingkup konsep: Aproksimasi weakly guiding ($\Delta \ll 1$) dan mode Linearly Polarized ($LP_{lm}$).</li><li>Alur verifikasi teknis: Verifikasi syarat panduan lemah $\Delta = (n_1 - n_2)/n_1 \ll 1$; dilanjutkan Gunakan simbol $l$ untuk jumlah pasangan titik simpul azimut dan $m$ untuk radial.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menyebut mode $LP_{01}$ sebagai mode non-polar tanpa memperhatikan degenerasi dua polarisasi ortogonal.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Karena serat telekomunikasi memiliki $\Delta < 1\%$, komponen medan longitudinal sangat kecil sehingga mode hibrida terdegenerasi rapi menjadi mode terpolarisasi linier $LP_{lm}$ (fundamentalnya $LP_{01}$).</p>
@@ -586,7 +586,7 @@
   <p>Pembaca mampu menghitung ambang panjang gelombang cutoff untuk operasi serat single-mode.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Bilangan $V$ serat silinder dan syarat single-mode ($V < 2{,}405$).</li><li>Alur verifikasi teknis: Hitung $V = (2\pi a / \lambda) \sqrt{n_1^2 - n_2^2}$; kemudian Hitung panjang gelombang cutoff $\lambda_c = (2\pi a \cdot NA) / 2{,}405$.</li><li>Titik kendali utama: mode kedua ($LP_{11}$) muncul tepat pada akar pertama fungsi Bessel $J_0(u) = 0$ yaitu $V_c = 2{,}405$.</li></ul>
+  <ul><li>Ruang lingkup konsep: Bilangan $V$ serat silinder dan syarat single-mode ($V < 2{,}405$).</li><li>Alur verifikasi teknis: Hitung $V = (2\pi a / \lambda) \sqrt{n_1^2 - n_2^2}$; dilanjutkan Pastikan $V < 2{,}405$ untuk operasi single-mode murni.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana memakai diameter penuh ($2a$) langsung menggantikan jari-jari ($a$) ke dalam rumus bilangan $V$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk serat silinder step-index, $V = (2\pi a / \lambda) NA$; mode kedua ($LP_{11}$) muncul tepat pada akar pertama fungsi Bessel $J_0(u) = 0$ yaitu $V_c = 2{,}405$.</p>
@@ -618,7 +618,7 @@
   <p>Pembaca mampu menaksir kapasitas mode total pada serat step-index berbilangan $V$ besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Estimasi jumlah mode terpandu ($M \approx V^2/2$) pada serat multimode.</li><li>Alur verifikasi teknis: Hitung bilangan $V$ pada panjang gelombang sumber; kemudian Evaluasi bagaimana jumlah mode berkurang saat $\lambda$ naik.</li><li>Langkah penentuan akhir: Evaluasi bagaimana jumlah mode berkurang saat $\lambda$ naik.</li></ul>
+  <ul><li>Ruang lingkup konsep: Estimasi jumlah mode terpandu ($M \approx V^2/2$) pada serat multimode.</li><li>Alur verifikasi teknis: Hitung bilangan $V$ pada panjang gelombang sumber; dilanjutkan Gunakan $V^2/2$ untuk step-index atau $V^2/4$ untuk graded-index.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana memakai rumus $V^2/2$ saat bilangan $V = 3$ di mana hanya segelintir mode diskrit yang benar-benar ada.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ketika $V \gg 2{,}405$, jumlah total mode terpandu (termasuk dua keadaan polarisasi ortogonal) didekati baik oleh $M \approx V^2 / 2$ untuk step-index dan $M \approx V^2 / 4$ untuk graded-index parabolik.</p>
@@ -650,7 +650,7 @@
   <p>Pembaca mampu menghitung lebar efektif berkas Gaussian mode fundamental di serat single-mode.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Distribusi daya inti vs selubung dan Mode Field Diameter (MFD).</li><li>Alur verifikasi teknis: Hitung bilangan $V$ di rentang aman ($1{,}5 < V < 2{,}4$); kemudian Kalikan dua untuk memperoleh $MFD$.</li><li>Titik kendali utama: Mode Field Diameter ($MFD = 2w_0$) diestimasi oleh rumus empiris Marcuse dan menentukan efisiensi penyambungan serat.</li></ul>
+  <ul><li>Ruang lingkup konsep: Distribusi daya inti vs selubung dan Mode Field Diameter (MFD).</li><li>Alur verifikasi teknis: Hitung bilangan $V$ di rentang aman ($1{,}5 < V < 2{,}4$); dilanjutkan Terapkan rumus Marcuse $w_0/a \approx 0{,}65 + 1{,}619 V^{-1{,}5} + 2{,}879 V^{-6}$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menyamakan $MFD$ persis sama dengan diameter fisik inti $2a$ sehingga salah menghitung rugi offset.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Medan mode fundamental $LP_{01}$ meluas melampaui radius inti $a$; Mode Field Diameter ($MFD = 2w_0$) diestimasi oleh rumus empiris Marcuse dan menentukan efisiensi penyambungan serat.</p>
@@ -689,7 +689,7 @@
   <p>Pembaca mampu memahami parameter profil parabolik ($\alpha = 2$) yang memfokuskan ulang sinar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Profil indeks bias hukum pangkat ($\alpha$-profile).</li><li>Alur verifikasi teknis: Identifikasi eksponen profil $\alpha$ ($\alpha = 2$ parabolik, $\alpha \to \infty$ step-index); kemudian Evaluasi pengaruh $\alpha$ terhadap kesamaan waktu tempuh sinar.</li><li>Langkah penentuan akhir: Evaluasi pengaruh $\alpha$ terhadap kesamaan waktu tempuh sinar.</li></ul>
+  <ul><li>Ruang lingkup konsep: Profil indeks bias hukum pangkat ($\alpha$-profile).</li><li>Alur verifikasi teknis: Identifikasi eksponen profil $\alpha$ ($\alpha = 2$ parabolik, $\alpha \to \infty$ step-index); dilanjutkan Plot variasi $n(r)$ dari $r = 0$ ke $r = a$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menganggap profil parabolik memiliki apertur numerik konstan di seluruh penampang inti.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada serat graded-index, indeks bias turun bertahap dari puncak $n_1$ di sumbu pusat menuju $n_2$ di tepi sesuai $n^2(r) = n_1^2 [1 - 2\Delta(r/a)^\alpha]$.</p>
@@ -721,7 +721,7 @@
   <p>Pembaca mampu menghitung variasi sudut penerimaan lokal dari pusat inti menuju batas selubung.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Apertur numerik lokal $NA(r)$ pada serat graded-index.</li><li>Alur verifikasi teknis: Hitung $NA(0) = n_1\sqrt{2\Delta}$ di sumbu tengah; kemudian Evaluasi penurunan daya terima ketika berkas sinar meleset dari senter.</li><li>Langkah penentuan akhir: Evaluasi penurunan daya terima ketika berkas sinar meleset dari senter.</li></ul>
+  <ul><li>Ruang lingkup konsep: Apertur numerik lokal $NA(r)$ pada serat graded-index.</li><li>Alur verifikasi teknis: Hitung $NA(0) = n_1\sqrt{2\Delta}$ di sumbu tengah; dilanjutkan Kalikan dengan faktor $\sqrt{1 - (r/a)^2}$ untuk profil parabolik.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menggunakan nilai $NA(0)$ seragam pada seluruh permukaan inti saat menghitung rugi kopel.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Karena indeks bias menurun ke arah tepi, $NA(r) = \sqrt{n^2(r) - n_2^2} = NA(0) \sqrt{1 - (r/a)^\alpha}$ bernilai maksimum di pusat dan nol di batas selubung.</p>
@@ -753,7 +753,7 @@
   <p>Pembaca mampu menjelaskan mengapa sinar luar yang menempuh jarak lebih jauh tetap tiba hampir bersamaan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Lintasan sinusoidal sinar dan fenomena pemerataan waktu tempuh.</li><li>Alur verifikasi teknis: Tulis lintasan sinusoidal $r(z) = r_0 \cos(\sqrt{2\Delta} z / a)$; kemudian Bandingkan variasi kecepatan lokal dengan panjang jalur.</li><li>Langkah penentuan akhir: Bandingkan variasi kecepatan lokal dengan panjang jalur.</li></ul>
+  <ul><li>Ruang lingkup konsep: Lintasan sinusoidal sinar dan fenomena pemerataan waktu tempuh.</li><li>Alur verifikasi teknis: Tulis lintasan sinusoidal $r(z) = r_0 \cos(\sqrt{2\Delta} z / a)$; dilanjutkan Hitung periode fokus ulang (pitch) $Z_p = 2\pi a / \sqrt{2\Delta}$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengira sinar pada serat GRIN memantul patah-patah tajam di batas inti-selubung seperti step-index.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Sinar luar melengkung sinusoidal menempuh lintasan lebih panjang namun berada di daerah berindeks bias lebih rendah (kecepatan cahaya lebih tinggi $v = c/n$), sehingga selisih waktu tiba antar-mode menyusut drastis.</p>
@@ -785,7 +785,7 @@
   <p>Pembaca mampu mencocokkan generasi serat multimode graded-index terhadap target kecepatan 10G–100G.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Serat multimode OM3, OM4, dan OM5 untuk pusat data modern.</li><li>Alur verifikasi teknis: Periksa spesifikasi efektif modal bandwidth (EMB) standar TIA-492; kemudian Pilih kabel aqua/lime green sesuai kelas standar.</li><li>Langkah penentuan akhir: Pilih kabel aqua/lime green sesuai kelas standar.</li></ul>
+  <ul><li>Ruang lingkup konsep: Serat multimode OM3, OM4, dan OM5 untuk pusat data modern.</li><li>Alur verifikasi teknis: Periksa spesifikasi efektif modal bandwidth (EMB) standar TIA-492; dilanjutkan Bandingkan jarak tempuh maksimum per kecepatan data (10/40/100 Gbps).</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana memasang serat OM1 lama ($62{,}5\,\mu\text{m}$) untuk tautan $10\text{ Gbps}$ sejauh $300\text{ m}$ sehingga bandwidth jebol.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Serat OM3/OM4/OM5 merupakan serat graded-index $50/125\,\mu\text{m}$ yang dioptimalkan untuk laser VCSEL $850\text{ nm}$ (dan rentang SWDM $850\text{–}950\text{ nm}$ pada OM5).</p>
@@ -817,7 +817,7 @@
   <p>Pembaca mampu mengenal rekayasa profil indeks bias bertingkat untuk menahan rugi tekuk tajam.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Profil serat khusus: dispersion-shifted dan trench-assisted bend-insensitive.</li><li>Alur verifikasi teknis: Amati skema profil $n(r)$ dengan parit rendah di selubung dalam; kemudian Terapkan pada instalasi FTTH sempit.</li><li>Langkah penentuan akhir: Terapkan pada instalasi FTTH sempit.</li></ul>
+  <ul><li>Ruang lingkup konsep: Profil serat khusus: dispersion-shifted dan trench-assisted bend-insensitive.</li><li>Alur verifikasi teknis: Amati skema profil $n(r)$ dengan parit rendah di selubung dalam; dilanjutkan Bandingkan radius tekuk minimum G.652 ($30\text{ mm}$) terhadap G.657.B3 ($5\text{ mm}$).</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menekuk kabel G.652D standar pada sudut siku tajam $5\text{ mm}$ di dalam kotak sambungan dinding.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Menambahkan parit (trench) berindeks bias rendah mengelilingi inti pada serat single-mode (ITU-T G.657) mengunci medan evanescent lebih kuat sehingga serat dapat ditekuk rapat di dalam rumah/gedung tanpa rugi besar.</p>
@@ -856,7 +856,7 @@
   <p>Pembaca mampu menghitung kehilangan daya ketika dua inti serat single-mode tidak sejajar sempurna.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Rugi sambungan akibat pergeseran lateral, celah aksial, dan sudut.</li><li>Alur verifikasi teknis: Tentukan radius mode $w_0 = MFD / 2$; kemudian Hitung $\alpha_{lat} = 4{,}34 (d / w_0)^2$ dalam $\text{dB}$.</li><li>Titik kendali utama: bahkan offset $1\,\mu\text{m}$ langsung memangkas daya cukup berarti.</li></ul>
+  <ul><li>Ruang lingkup konsep: Rugi sambungan akibat pergeseran lateral, celah aksial, dan sudut.</li><li>Alur verifikasi teknis: Tentukan radius mode $w_0 = MFD / 2$; dilanjutkan Masukkan offset lateral $d$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengira pergeseran $2\,\mu\text{m}$ tak berpengaruh signifikan pada serat single-mode berdiameter inti $9\,\mu\text{m}$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada serat single-mode ($w_0 \approx 5\,\mu\text{m}$), pergeseran sumbu lateral $d$ memberi rugi dalam dB sebesar $\alpha_{lat} \approx 4{,}34 (d / w_0)^2$; bahkan offset $1\,\mu\text{m}$ langsung memangkas daya cukup berarti.</p>
@@ -888,7 +888,7 @@
   <p>Pembaca mampu membandingkan keandalan, rugi sambungan, dan biaya antara dua metode penyambungan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Fusion splicing versus mechanical splicing.</li><li>Alur verifikasi teknis: Kupas jaket dan bersihkan silika dengan alkohol isopropil; kemudian Pilih fusion untuk jaringan permanen dan mechanical untuk pemulihan cepat.</li><li>Titik kendali utama: mechanical splicing menyelaraskan ujung dengan gel pencocok indeks (rugi $0{,}2\text{–}0{,}5\text{ dB}$) untuk perbaikan darurat.</li></ul>
+  <ul><li>Ruang lingkup konsep: Fusion splicing versus mechanical splicing.</li><li>Alur verifikasi teknis: Kupas jaket dan bersihkan silika dengan alkohol isopropil; dilanjutkan Potong tegak lurus memakai cleaver presisi (sudut $<1^\circ$).</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menyambung serat dengan ujung patah miring $3^\circ$ sehingga muncul rongga udara dan rugi besar.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Fusion splicing melebur kedua ujung kaca dengan busur listrik menghasilkan rugi tipikal $0{,}02\text{–}0{,}05\text{ dB}$ dan pantulan sangat rendah; mechanical splicing menyelaraskan ujung dengan gel pencocok indeks (rugi $0{,}2\text{–}0{,}5\text{ dB}$) untuk perbaikan darurat.</p>
@@ -920,7 +920,7 @@
   <p>Pembaca mampu memilih jenis ferrule dan kemiringan ujung untuk meminimalkan return loss.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Jenis konektor serat optik dan poles ujung (PC, UPC, dan APC).</li><li>Alur verifikasi teknis: Cocokkan kode warna soket dan konektor (biru ke biru, hijau ke hijau); kemudian Bersihkan ferrule sebelum tiap pasang.</li><li>Titik kendali utama: konektor APC (hijau) dipoles miring $8^\circ$ sehingga pantulan keluar ke selubung dengan return loss di bawah $-60\text{ dB}$.</li></ul>
+  <ul><li>Ruang lingkup konsep: Jenis konektor serat optik dan poles ujung (PC, UPC, dan APC).</li><li>Alur verifikasi teknis: Cocokkan kode warna soket dan konektor (biru ke biru, hijau ke hijau); dilanjutkan Jangan pernah mencolokkan APC ke UPC karena akan merusak permukaan dan memicu rugi $>4\text{ dB}$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menyambungkan paksa konektor hijau APC ke adapter biru UPC hingga ujung kaca retak tergores.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Konektor UPC (biru) dipoles datar cembung dengan return loss sekitar $-50\text{ dB}$; konektor APC (hijau) dipoles miring $8^\circ$ sehingga pantulan keluar ke selubung dengan return loss di bawah $-60\text{ dB}$.</p>
@@ -952,7 +952,7 @@
   <p>Pembaca mampu menghitung kehilangan daya searah ketika berpindah dari serat besar ke serat kecil.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Rugi ketakcocokan ukuran inti dan apertur numerik (NA mismatch).</li><li>Alur verifikasi teknis: Bandingkan nilai $a_1$ vs $a_2$ dan $NA_1$ vs $NA_2$; kemudian Jumlahkan rugi dB bila keduanya tidak cocok.</li><li>Langkah penentuan akhir: Jumlahkan rugi dB bila keduanya tidak cocok.</li></ul>
+  <ul><li>Ruang lingkup konsep: Rugi ketakcocokan ukuran inti dan apertur numerik (NA mismatch).</li><li>Alur verifikasi teknis: Bandingkan nilai $a_1$ vs $a_2$ dan $NA_1$ vs $NA_2$; dilanjutkan Rugi ini bersifat satu arah (nol bila dari kecil ke besar).</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana memasang patch cord $50\,\mu\text{m}$ dan $62{,}5\,\mu\text{m}$ bergantian secara acak di satu rak jaringan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Saat cahaya bergerak dari serat berinti lebih besar ($a_1 > a_2$) atau NA lebih besar ($NA_1 > NA_2$), kelebihan daya hilang sebagai rugi $\alpha_{NA} = -20\log_{10}(NA_2/NA_1)$ dan $\alpha_a = -20\log_{10}(a_2/a_1)$.</p>
@@ -984,7 +984,7 @@
   <p>Pembaca mampu memahami efisiensi penyuntikan daya sumber optik ke ujung serat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Kopling sumber cahaya (LED dan laser) ke dalam serat optik.</li><li>Alur verifikasi teknis: Bandingkan pola radiasi sumber (sempit vs Lambertian); kemudian Gunakan lensa bola/asferis atau pigtail pabrik untuk memaksimalkan daya masuk.</li><li>Titik kendali utama: LED bersifat Lambertian melebar sehingga efisiensi kopling ke multimode sebanding dengan $NA^2$ dan sangat rendah ke single-mode.</li></ul>
+  <ul><li>Ruang lingkup konsep: Kopling sumber cahaya (LED dan laser) ke dalam serat optik.</li><li>Alur verifikasi teknis: Bandingkan pola radiasi sumber (sempit vs Lambertian); dilanjutkan Untuk LED ke step-index, gunakan taksiran efisiensi $\eta \approx NA^2$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengira LED biasa dapat digunakan pada tautan serat single-mode jarak puluhan kilometer.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Laser semikonduktor memiliki divergensi sempit dan cocok dikopel ke single-mode dengan efisiensi tinggi ($>50\%$); LED bersifat Lambertian melebar sehingga efisiensi kopling ke multimode sebanding dengan $NA^2$ dan sangat rendah ke single-mode.</p>
@@ -1023,7 +1023,7 @@
   <p>Pembaca mampu memahami deposisi uap kimia untuk menghasilkan kaca silika ultra-murni.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Prinsip metode MCVD, OVD, dan VAD untuk membuat preform silika.</li><li>Alur verifikasi teknis: Pilih metode deposisi dalam (MCVD) atau luar (OVD/VAD); kemudian Konsolidasikan jelaga silika menjadi batang kaca padat transparan.</li><li>Langkah penentuan akhir: Konsolidasikan jelaga silika menjadi batang kaca padat transparan.</li></ul>
+  <ul><li>Ruang lingkup konsep: Prinsip metode MCVD, OVD, dan VAD untuk membuat preform silika.</li><li>Alur verifikasi teknis: Pilih metode deposisi dalam (MCVD) atau luar (OVD/VAD); dilanjutkan Kendalikan aliran dopan untuk membentuk profil indeks target.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menganggap kaca jendela biasa cukup murni untuk ditarik menjadi serat komunikasi kilometeran.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pembuatan preform menggunakan reaksi oksidasi $\text{SiCl}_4$ dan dopan $\text{GeCl}_4$ (penaik indeks bias inti) atau $\text{B}/\text{F}$ (penurun indeks selubung) guna menekan pengotor logam dan ion $\text{OH}^-$.</p>
@@ -1055,7 +1055,7 @@
   <p>Pembaca mampu menghitung kecepatan tarik serat dari laju umpan preform berdasarkan kekekalan massa.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Menara penarikan serat (draw tower) dan kekekalan laju volume.</li><li>Alur verifikasi teknis: Ukur diameter preform ($D_p$) dan target diameter serat ($D_f$); kemudian Hitung kecepatan tarik gulung $v_f = v_p (D_p / D_f)^2$.</li><li>Titik kendali utama: kekekalan volume menuntut $v_f D_f^2 = v_p D_p^2$.</li></ul>
+  <ul><li>Ruang lingkup konsep: Menara penarikan serat (draw tower) dan kekekalan laju volume.</li><li>Alur verifikasi teknis: Ukur diameter preform ($D_p$) dan target diameter serat ($D_f$); dilanjutkan Masukkan laju umpan preform ($v_p$).</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana membiarkan debu mikro menempel pada permukaan silika cair sebelum diberi jaket akrilat sehingga memicu retak.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ujung preform dipanaskan hingga $\sim 2.000^\circ\text{C}$ lalu ditarik menjadi helai $125\,\mu\text{m}$; kekekalan volume menuntut $v_f D_f^2 = v_p D_p^2$.</p>
@@ -1087,7 +1087,7 @@
   <p>Pembaca mampu melindungi permukaan kaca dari kelembapan dan menguji keandalan mekanis serat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Pelapisan primer akrilat dan uji kekuatan tarik (proof test).</li><li>Alur verifikasi teknis: Terapkan lapisan dalam lunak (peredam microbend) dan lapisan luar keras; kemudian Pastikan seluruh panjang kabel lolos uji proof test.</li><li>Langkah penentuan akhir: Pastikan seluruh panjang kabel lolos uji proof test.</li></ul>
+  <ul><li>Ruang lingkup konsep: Pelapisan primer akrilat dan uji kekuatan tarik (proof test).</li><li>Alur verifikasi teknis: Terapkan lapisan dalam lunak (peredam microbend) dan lapisan luar keras; dilanjutkan Lakukan curing UV instan sebelum serat menyentuh puli.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengupas jaket akrilat memakai tang kasar logam yang menggores kaca silika.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Segera setelah ditarik, serat dilapisi akrilat UV dua lapis untuk mencegah goresan mikro dan diuji tarik kontinu (proof test tipikal $100\text{ kpsi}$ atau $\sim 0{,}69\text{ GPa}$) guna menyaring cacat lemah.</p>
@@ -1119,7 +1119,7 @@
   <p>Pembaca mampu memahami dampak eksentrisitas inti terhadap kemudahan penyambungan massal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Konsentrisitas inti-selubung dan toleransi geometri standar.</li><li>Alur verifikasi teknis: Ukur selisih pusat inti terhadap pusat selubung luar; kemudian Gunakan splicer core-alignment untuk tautan kritis jarak jauh.</li><li>Langkah penentuan akhir: Gunakan splicer core-alignment untuk tautan kritis jarak jauh.</li></ul>
+  <ul><li>Ruang lingkup konsep: Konsentrisitas inti-selubung dan toleransi geometri standar.</li><li>Alur verifikasi teknis: Ukur selisih pusat inti terhadap pusat selubung luar; dilanjutkan Pastikan non-circularity selubung $\le 1\%$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengabaikan toleransi geometri saat membeli serat murah tanpa sertifikat standar ITU-T.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Standar ITU-T G.652 membatasi kesalahan konsentrisitas inti-selubung $\le 0{,}6\,\mu\text{m}$ agar fusion splicer berbasis pelurusan selubung tetap menghasilkan rugi rendah.</p>
@@ -1151,7 +1151,7 @@
   <p>Pembaca mampu memilih konstruksi kabel luar/dalam gedung sesuai lingkungan mekanis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Penandaan kabel, struktur loose-tube vs tight-buffer, dan kode warna.</li><li>Alur verifikasi teknis: Identifikasi lokasi instalasi (tanam, udara, atau dalam rak); kemudian Gunakan kode warna standar TIA-598 untuk identifikasi 12 serat per tube.</li><li>Titik kendali utama: tight-buffer lebih lentur dan tahan api untuk instalasi dalam gedung.</li></ul>
+  <ul><li>Ruang lingkup konsep: Penandaan kabel, struktur loose-tube vs tight-buffer, dan kode warna.</li><li>Alur verifikasi teknis: Identifikasi lokasi instalasi (tanam, udara, atau dalam rak); dilanjutkan Pilih selubung LSZH untuk ruangan berpenghuni.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana memasang kabel luar ruang berisi gel mudah terbakar di dalam plafon kantor tertutup.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kabel loose-tube berisi gel penolak air melindungi serat dari regangan suhu luar ruang; tight-buffer lebih lentur dan tahan api untuk instalasi dalam gedung.</p>
@@ -1190,7 +1190,7 @@
   <p>Pembaca mampu memahami mengapa polarisasi cahaya acak berubah sepanjang serat standar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Asal mula birefringence linier akibat asimetri inti dan tegangan.</li><li>Alur verifikasi teknis: Bedakan sumbu cepat ($n$ kecil) dan sumbu lambat ($n$ besar); kemudian Evaluasi dampaknya pada sistem interferometer dan koheren.</li><li>Titik kendali utama: sedikit tekukan atau asimetri memicu selisih indeks $\Delta n = |n_x - n_y|$ sehingga keadaan polarisasi berputar acak.</li></ul>
+  <ul><li>Ruang lingkup konsep: Asal mula birefringence linier akibat asimetri inti dan tegangan.</li><li>Alur verifikasi teknis: Bedakan sumbu cepat ($n$ kecil) dan sumbu lambat ($n$ besar); dilanjutkan Hitung panjang ketukan (beat length) $L_B = \lambda / \Delta n$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengira cahaya terpolarisasi linier tetap mempertahankan arah getarnya di ujung serat biasa sepanjang $10\text{ km}$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Serat single-mode standar sebenarnya mendukung dua mode polarisasi ortogonal ($x$ dan $y$) yang hampir terdegenerasi; sedikit tekukan atau asimetri memicu selisih indeks $\Delta n = |n_x - n_y|$ sehingga keadaan polarisasi berputar acak.</p>
@@ -1222,7 +1222,7 @@
   <p>Pembaca mampu mengenal mekanisme penyisipan tegangan mekanis terarah untuk mengunci polarisasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Desain serat pemelihara polarisasi (Panda, Bow-Tie, dan inti elips).</li><li>Alur verifikasi teknis: Suntikkan cahaya terpolarisasi sejajar tepat dengan sumbu cepat atau lambat; kemudian Ukur Polarization Extinction Ratio (PER).</li><li>Langkah penentuan akhir: Ukur Polarization Extinction Ratio (PER).</li></ul>
+  <ul><li>Ruang lingkup konsep: Desain serat pemelihara polarisasi (Panda, Bow-Tie, dan inti elips).</li><li>Alur verifikasi teknis: Suntikkan cahaya terpolarisasi sejajar tepat dengan sumbu cepat atau lambat; dilanjutkan Gunakan konektor kunci (keyed PM connector) untuk penyambungan.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menyambung dua serat PM dengan selisih rotasi sudut sumbu $10^\circ$ sehingga PER langsung jatuh parah.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Serat Panda dan Bow-Tie menempatkan batang kaca berkoefisien muai berbeda di kiri-kanan inti sehingga menciptakan tegangan permanen besar yang memisahkan kedua sumbu polarisasi secara tegas.</p>
@@ -1254,7 +1254,7 @@
   <p>Pembaca mampu memodelkan rotasi polarisasi dan retardasi fase melalui perkalian matriks $2\times 2$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Kalkulus Jones dasar untuk melacak evolusi polarisasi di serat.</li><li>Alur verifikasi teknis: Tulis vektor Jones masukan ternormalisasi; kemudian Cek apakah keluaran tetap linier, melingkar, atau elips.</li><li>Titik kendali utama: elemen serat birefringent atau pelat gelombang dimodelkan oleh matriks $2\times 2$ yang mengubah fase relatif antar-komponen $E_x$ dan $E_y$.</li></ul>
+  <ul><li>Ruang lingkup konsep: Kalkulus Jones dasar untuk melacak evolusi polarisasi di serat.</li><li>Alur verifikasi teknis: Tulis vektor Jones masukan ternormalisasi; dilanjutkan Kalikan dengan matriks elemen (misal half-wave plate atau retarder).</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana melupakan urutan perkalian matriks non-komutatif saat menggabungkan beberapa komponen optik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Keadaan polarisasi ditulis sebagai vektor Jones; elemen serat birefringent atau pelat gelombang dimodelkan oleh matriks $2\times 2$ yang mengubah fase relatif antar-komponen $E_x$ dan $E_y$.</p>
@@ -1286,7 +1286,7 @@
   <p>Pembaca mampu menghubungkan kestabilan polarisasi dengan akurasi pengukuran fase presisi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Aplikasi PMF pada giroskop serat optik dan interferometer.</li><li>Alur verifikasi teknis: Verifikasi ketergantungan polarisasi perangkat hilir; kemudian Jaga kestabilan suhu koil sensor.</li><li>Langkah penentuan akhir: Jaga kestabilan suhu koil sensor.</li></ul>
+  <ul><li>Ruang lingkup konsep: Aplikasi PMF pada giroskop serat optik dan interferometer.</li><li>Alur verifikasi teknis: Verifikasi ketergantungan polarisasi perangkat hilir; dilanjutkan Minimalkan jumlah sambungan PM di sepanjang jalur.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana memakai patch cord single-mode biasa pada input modulator $\text{LiNbO}_3$ sehingga daya keluaran berayun liar.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Perangkat interferometrik (seperti sensor Sagnac dan modulator elektro-optik $\text{LiNbO}_3$) menuntut sinyal masukan berpolarisasi sejajar sumbu agar kontras interferensi tetap maksimum.</p>
@@ -1318,7 +1318,7 @@
   <p>Pembaca mampu memutuskan kapan PMF wajib dipakai dan kapan serat biasa sudah memadai.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Perbandingan biaya dan kerugian PMF terhadap serat standar.</li><li>Alur verifikasi teknis: Tentukan apakah panjang jalur pendek (laboratorium/rak) atau panjang ($>10\text{ km}$); kemudian Pilih PMF untuk panjang pendek sensitif polarisasi.</li><li>Titik kendali utama: oleh karena itu sistem telekomunikasi jarak jauh lebih memilih SMF plus pemrosesan sinyal digital penerima koheren.</li></ul>
+  <ul><li>Ruang lingkup konsep: Perbandingan biaya dan kerugian PMF terhadap serat standar.</li><li>Alur verifikasi teknis: Tentukan apakah panjang jalur pendek (laboratorium/rak) atau panjang ($>10\text{ km}$); dilanjutkan Evaluasi anggaran biaya dan toleransi penyambungan.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menggunakan PMF di seluruh jaringan tulang punggung metro jarak jauh yang tidak memerlukannya.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>PMF memiliki harga jauh lebih tinggi dan atenuasi sedikit lebih besar dari SMF standar; oleh karena itu sistem telekomunikasi jarak jauh lebih memilih SMF plus pemrosesan sinyal digital penerima koheren.</p>
@@ -1357,7 +1357,7 @@
   <p>Pembaca mampu membandingkan pengurungan cahaya pada cip fotonik terhadap serat optik silinder.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Struktur ridge, rib, dan strip waveguide pada platform fotonika terintegrasi.</li><li>Alur verifikasi teknis: Hitung kontras indeks bias $\Delta n$ platform cip; kemudian Pastikan kompatibilitas dengan proses fabrikasi CMOS.</li><li>Langkah penentuan akhir: Pastikan kompatibilitas dengan proses fabrikasi CMOS.</li></ul>
+  <ul><li>Ruang lingkup konsep: Struktur ridge, rib, dan strip waveguide pada platform fotonika terintegrasi.</li><li>Alur verifikasi teknis: Hitung kontras indeks bias $\Delta n$ platform cip; dilanjutkan Pilih geometri strip (tekuk sangat tajam) atau rib (rugi rambat rendah).</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengira ukuran pandu gelombang silikon dapat sebesar inti serat $9\,\mu\text{m}$ tanpa menjadi sangat multimode.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Fotonika silikon (SOI) memanfaatkan kontras indeks sangat besar antara silikon ($n \approx 3{,}48$) dan silika ($n \approx 1{,}44$) sehingga ukuran pandu gelombang menyusut menjadi ratusan nanometer.</p>
@@ -1389,7 +1389,7 @@
   <p>Pembaca mampu memanfaatkan tumpang tindih medan evanescent untuk membagi cahaya antar dua pandu gelombang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Kopler arah (directional coupler) dan pembagi daya optik.</li><li>Alur verifikasi teknis: Tentukan rasio pembagian daya target (misal $50:50$ atau $90:10$); kemudian Potong panjang interaksi $L = (\arcsin\sqrt{\eta}) / \kappa$.</li><li>Titik kendali utama: mengatur panjang $L = L_c / 2$ menghasilkan splitter $50:50$ ($3\text{ dB}$).</li></ul>
+  <ul><li>Ruang lingkup konsep: Kopler arah (directional coupler) dan pembagi daya optik.</li><li>Alur verifikasi teknis: Tentukan rasio pembagian daya target (misal $50:50$ atau $90:10$); dilanjutkan Atur celah antar-inti untuk menentukan koefisien kopling $\kappa$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana membuat celah kopler terlalu lebar sehingga medan evanescent tidak saling tumpang tindih.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ketika dua waveguide sejajar berjarak ratusan nanometer, energi berpindah bolak-balik secara periodik dengan panjang kopling $L_c = \pi / (2\kappa)$; mengatur panjang $L = L_c / 2$ menghasilkan splitter $50:50$ ($3\text{ dB}$).</p>
@@ -1421,7 +1421,7 @@
   <p>Pembaca mampu memilih struktur pembagi daya yang lebih tahan terhadap variasi proses fabrikasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Multi-Mode Interference (MMI) dan Y-splitter sebagai alternatif.</li><li>Alur verifikasi teknis: Evaluasi kebutuhan jumlah kanal keluaran ($1\times 2$, $1\times 4$, $1\times 8$); kemudian Pilih MMI untuk rugi sisip rendah dan toleransi lebar.</li><li>Titik kendali utama: MMI memanfaatkan interferensi mandiri di dalam ruang multimode lebar untuk menghasilkan keluaran $1\times N$ yang sangat kompak.</li></ul>
+  <ul><li>Ruang lingkup konsep: Multi-Mode Interference (MMI) dan Y-splitter sebagai alternatif.</li><li>Alur verifikasi teknis: Evaluasi kebutuhan jumlah kanal keluaran ($1\times 2$, $1\times 4$, $1\times 8$); dilanjutkan Periksa lebar pita panjang gelombang.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana lupa menambahkan kelebihan rugi sisip (excess loss) saat menghitung anggaran daya splitter.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Y-splitter simetris membagi daya merata di pita spektrum lebar; MMI memanfaatkan interferensi mandiri di dalam ruang multimode lebar untuk menghasilkan keluaran $1\times N$ yang sangat kompak.</p>
@@ -1453,7 +1453,7 @@
   <p>Pembaca mampu mengatasi perbedaan ukuran ekstrem antara serat ($MFD \approx 10\,\mu\text{m}$) dan silikon ($0{,}5\,\mu\text{m}$).</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Teknik kopel cahaya serat-ke-cip: edge coupler dan grating coupler.</li><li>Alur verifikasi teknis: Bandingkan kebutuhan pengujian wafer (grating) vs rugi rendah pita lebar (edge); kemudian Pertimbangkan ketergantungan polarisasi.</li><li>Titik kendali utama: grating coupler membelokkan cahaya vertikal ke atas sehingga mudah diuji di atas wafer.</li></ul>
+  <ul><li>Ruang lingkup konsep: Teknik kopel cahaya serat-ke-cip: edge coupler dan grating coupler.</li><li>Alur verifikasi teknis: Bandingkan kebutuhan pengujian wafer (grating) vs rugi rendah pita lebar (edge); dilanjutkan Hitung periode kisi $\Lambda$ untuk grating coupler pada $\lambda$ target.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menempelkan serat single-mode langsung ke ujung waveguide silikon polos $500\text{ nm}$ tanpa struktur konverter mode.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Edge coupler menggunakan tirus terbalik (inverted taper) agar mode membesar menyamai serat dengan lebar pita sangat luas; grating coupler membelokkan cahaya vertikal ke atas sehingga mudah diuji di atas wafer.</p>
@@ -1485,7 +1485,7 @@
   <p>Pembaca mampu mengenal serat berpola lubang udara mikroskopis yang memandu cahaya melalui efek PBG atau anti-resonan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Pengantar serat kristal fotonik (PCF / hollow-core fiber).</li><li>Alur verifikasi teknis: Identifikasi mekanisme pemanduan (modified TIR vs photonic bandgap); kemudian Evaluasi tantangan penyambungan ke SMF standar.</li><li>Langkah penentuan akhir: Evaluasi tantangan penyambungan ke SMF standar.</li></ul>
+  <ul><li>Ruang lingkup konsep: Pengantar serat kristal fotonik (PCF / hollow-core fiber).</li><li>Alur verifikasi teknis: Identifikasi mekanisme pemanduan (modified TIR vs photonic bandgap); dilanjutkan Bandingkan ambang nonlinearitas hollow-core terhadap silika padat.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana melakukan fusion splicing berdaya busur tinggi biasa pada PCF sehingga lubang udaranya meleleh menutup.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Serat kristal fotonik mengatur susunan lubang udara sepanjang selubung sehingga mampu mencapai sifat single-mode tak berujung (endlessly single-mode), dispersi unik, atau memandu cahaya di udara kosong (hollow-core).</p>
@@ -1524,7 +1524,7 @@
   <p>Pembaca mampu memverifikasi distribusi $n(r)$ pada preform dan serat jadi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Pengukuran profil indeks bias dekat-medan dan refracted near-field.</li><li>Alur verifikasi teknis: Potong ujung serat rata sempurna dan celupkan ke cairan indeks cocok; kemudian Cocokkan profil ukur terhadap spesifikasi step atau graded.</li><li>Langkah penentuan akhir: Cocokkan profil ukur terhadap spesifikasi step atau graded.</li></ul>
+  <ul><li>Ruang lingkup konsep: Pengukuran profil indeks bias dekat-medan dan refracted near-field.</li><li>Alur verifikasi teknis: Potong ujung serat rata sempurna dan celupkan ke cairan indeks cocok; dilanjutkan Pindai posisi radial melintasi inti dan selubung.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengukur ujung serat yang tergores kotor sehingga profil indeks terlihat berlubang palsu.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Metode refracted near-field (RNF) memindai berkas laser terfokus melintasi diameter ujung serat sambil merekam cahaya yang lolos membias guna memetakan profil $n(r)$ dengan resolusi sub-mikrometer.</p>
@@ -1556,7 +1556,7 @@
   <p>Pembaca mampu menentukan NA aktual serat multimode melalui pemetaan sudut pola cahaya keluar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Pengukuran apertur numerik (far-field scan) di laboratorium.</li><li>Alur verifikasi teknis: Pastikan seluruh mode serat terisi seimbang (overfilled launch); kemudian Ambil nilai $NA = \sin(\theta_{5\%})$.</li><li>Titik kendali utama: nilai $NA$ umumnya didefinisikan pada sudut setengah daya turun ke $5\%$ dari puncak.</li></ul>
+  <ul><li>Ruang lingkup konsep: Pengukuran apertur numerik (far-field scan) di laboratorium.</li><li>Alur verifikasi teknis: Pastikan seluruh mode serat terisi seimbang (overfilled launch); dilanjutkan Pindai sudut $\theta$ dari $-30^\circ$ ke $+30^\circ$ di jarak jauh.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengukur pola radiasi terlalu dekat ke ujung serat (zona Fresnel) sehingga distribusi sudut belum terbentuk.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pola pancaran jauh (far-field) diukur dengan memutar detektor foto melingkari ujung serat keluaran; nilai $NA$ umumnya didefinisikan pada sudut setengah daya turun ke $5\%$ dari puncak.</p>
@@ -1588,7 +1588,7 @@
   <p>Pembaca mampu menemukan batas bawah operasi single-mode serat sesuai standar IEC/ITU-T.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Pengukuran panjang gelombang cutoff ($\lambda_c$) dengan metode tekuk.</li><li>Alur verifikasi teknis: Rekam daya keluar $P_1(\lambda)$ saat serat berloop besar dan $P_2(\lambda)$ saat ditekuk kecil; kemudian Baca $\lambda_c$ tepat saat selisih turun ke $0{,}1\text{ dB}$.</li><li>Langkah penentuan akhir: Baca $\lambda_c$ tepat saat selisih turun ke $0{,}1\text{ dB}$.</li></ul>
+  <ul><li>Ruang lingkup konsep: Pengukuran panjang gelombang cutoff ($\lambda_c$) dengan metode tekuk.</li><li>Alur verifikasi teknis: Rekam daya keluar $P_1(\lambda)$ saat serat berloop besar dan $P_2(\lambda)$ saat ditekuk kecil; dilanjutkan Plot rasio $10\log_{10}(P_1/P_2)$ terhadap $\lambda$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana memotong sampel terlalu panjang atau terlalu pendek tanpa mengikuti aturan standar $2\text{ m}$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Panjang gelombang cutoff diukur dengan membandingkan spektrum daya transmisi serat lurus ($L = 2\text{ m}$) terhadap serat yang ditekuk satu lilitan ($R = 140\text{ mm}$) guna memadamkan mode $LP_{11}$.</p>
@@ -1620,7 +1620,7 @@
   <p>Pembaca mampu menghitung lebar Gaussian efektif untuk prediksi akurat rugi sambungan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Pengukuran Mode Field Diameter (MFD) pada serat single-mode.</li><li>Alur verifikasi teknis: Pasang sumber laser stabil pada $\lambda$ operasi ($1.310$ atau $1.550\text{ nm}$); kemudian Cocokkan kurva Gaussian $e^{-d^2 / w_0^2}$ untuk mendapatkan $MFD = 2w_0$.</li><li>Langkah penentuan akhir: Cocokkan kurva Gaussian $e^{-d^2 / w_0^2}$ untuk mendapatkan $MFD = 2w_0$.</li></ul>
+  <ul><li>Ruang lingkup konsep: Pengukuran Mode Field Diameter (MFD) pada serat single-mode.</li><li>Alur verifikasi teknis: Pasang sumber laser stabil pada $\lambda$ operasi ($1.310$ atau $1.550\text{ nm}$); dilanjutkan Ukur daya terhadap pergeseran lateral $d$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengukur $MFD$ pada $1.310\text{ nm}$ lalu langsung memakainya untuk perhitungan sambungan di $1.550\text{ nm}$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>MFD diperoleh dari lebar distribusi daya far-field memakai definisi Petermann II atau dari pergeseran offset melintang dua ujung serat yang digerakkan mikrometer presisi.</p>
@@ -1652,7 +1652,7 @@
   <p>Pembaca mampu mengenal cara kerja Optical Time-Domain Reflectometer melacak cacat di sepanjang serat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Pengantar pengujian refleksi OTDR untuk pemetaan sambungan.</li><li>Alur verifikasi teknis: Hitung jarak $z = c t / (2 n_g)$ dari waktu tunda pantulan; kemudian Pilih lebar pulsa sesuai jarak ukur.</li><li>Langkah penentuan akhir: Pilih lebar pulsa sesuai jarak ukur.</li></ul>
+  <ul><li>Ruang lingkup konsep: Pengantar pengujian refleksi OTDR untuk pemetaan sambungan.</li><li>Alur verifikasi teknis: Hitung jarak $z = c t / (2 n_g)$ dari waktu tunda pantulan; dilanjutkan Bedakan penurunan anak tangga tanpa lonjakan (splice) dari lonjakan tajam (konektor/patah).</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana memasukkan nilai indeks grup $n_g$ salah sehingga posisi galian perbaikan kabel meleset ratusan meter.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>OTDR mengirimkan pulsa cahaya pendek dan mengukur hamburan balik Rayleigh serta pantulan Fresnel terhadap waktu untuk memetakan lokasi sambungan, tekukan, dan ujung putus.</p>
@@ -1691,7 +1691,7 @@
   <p>Pembaca mampu memeriksa operasi single-mode serat G.652D di jendela $1.310$ dan $1.550\text{ nm}$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Studi kasus 1: Verifikasi single-mode pada serat standar ITU-T G.652.</li><li>Alur verifikasi teknis: Hitung nilai $V$ pada kedua jendela panjang gelombang; kemudian Evaluasi ukuran $MFD$ menggunakan rumus Marcuse.</li><li>Langkah penentuan akhir: Evaluasi ukuran $MFD$ menggunakan rumus Marcuse.</li></ul>
+  <ul><li>Ruang lingkup konsep: Studi kasus 1: Verifikasi single-mode pada serat standar ITU-T G.652.</li><li>Alur verifikasi teknis: Hitung nilai $V$ pada kedua jendela panjang gelombang; dilanjutkan Bandingkan dengan batas $2{,}405$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana panik melihat $V$ step-index teoritis $>2{,}4$ di $1.310\text{ nm}$ tanpa mengecek perbedaan profil aktual kabel.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Serat G.652D memiliki diameter inti efektif $\sim 8{,}2\,\mu\text{m}$, $MFD \approx 9{,}2\,\mu\text{m}$ di $1.310\text{ nm}$ dan $10{,}4\,\mu\text{m}$ di $1.550\text{ nm}$, serta $NA \approx 0{,}14$.</p>
@@ -1723,7 +1723,7 @@
   <p>Pembaca mampu membandingkan trade-off jumlah mode, jarak, dan biaya transceiver.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Studi kasus 2: Memilih serat OM4 vs OS2 untuk kampus $500\text{ m}$.</li><li>Alur verifikasi teknis: Periksa jarak fisik maksimum termasuk jalur cadangan; kemudian Rencanakan kapasitas cadangan untuk $10$ tahun ke depan.</li><li>Langkah penentuan akhir: Rencanakan kapasitas cadangan untuk $10$ tahun ke depan.</li></ul>
+  <ul><li>Ruang lingkup konsep: Studi kasus 2: Memilih serat OM4 vs OS2 untuk kampus $500\text{ m}$.</li><li>Alur verifikasi teknis: Periksa jarak fisik maksimum termasuk jalur cadangan; dilanjutkan Bandingkan batas kecepatan dan biaya total (kabel + modul optik).</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana memilih kabel hanya dari harga per meter termurah tanpa memperhitungkan kebutuhan upgrade bandwidth.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada tautan gedung kampus $500\text{ m}$, serat multimode OM4 sudah mencapai batas jarak $10\text{ Gbps}$, sedangkan single-mode OS2 siap ditingkatkan hingga $100\text{ Gbps}$ atau lebih tanpa mengganti kabel.</p>
@@ -1755,7 +1755,7 @@
   <p>Pembaca mampu menghitung total rugi penyuntikan dan konektor pada tautan pendek.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Studi kasus 3: Rugi kopel antara laser VCSEL, lensa, dan serat multimode.</li><li>Alur verifikasi teknis: Pastikan sudut divergensi berkas pasca-lensa lebih kecil dari $\theta_a$ serat; kemudian Jumlahkan seluruh rugi antarmuka dalam dB.</li><li>Langkah penentuan akhir: Jumlahkan seluruh rugi antarmuka dalam dB.</li></ul>
+  <ul><li>Ruang lingkup konsep: Studi kasus 3: Rugi kopel antara laser VCSEL, lensa, dan serat multimode.</li><li>Alur verifikasi teknis: Pastikan sudut divergensi berkas pasca-lensa lebih kecil dari $\theta_a$ serat; dilanjutkan Pastikan ukuran spot lebih kecil dari diameter inti.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengurangkan angka dB langsung dari satuan mW tanpa mengkonversi keduanya ke domain yang sama.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Penggunaan lensa pemfokus kecil mencocokkan sudut pancar laser dengan kerucut $NA$ serat sehingga meminimalkan rugi pantul dan ketakcocokan sudut.</p>
@@ -1787,7 +1787,7 @@
   <p>Pembaca mampu mengevaluasi pengurangan radius tekuk aman terhadap kerugian daya tautan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Studi kasus 4: Efek tekukan instalasi kotak sambungan pada serat G.652 vs G.657.</li><li>Alur verifikasi teknis: Ukur radius tekuk paling sempit pada jalur kotak distribusi; kemudian Pilih G.657 bila radius $<30\text{ mm}$.</li><li>Langkah penentuan akhir: Pilih G.657 bila radius $<30\text{ mm}$.</li></ul>
+  <ul><li>Ruang lingkup konsep: Studi kasus 4: Efek tekukan instalasi kotak sambungan pada serat G.652 vs G.657.</li><li>Alur verifikasi teknis: Ukur radius tekuk paling sempit pada jalur kotak distribusi; dilanjutkan Bandingkan terhadap spesifikasi pabrikan pada $1.550\text{ nm}$ (paling sensitif tekuk).</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menguji kelulusan instalasi tekuk hanya di $1.310\text{ nm}$ lalu langsung menyalakan sinyal $1.550\text{ nm}$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada instalasi padat di dinding apartemen, serat tahan tekuk G.657 mampu mempertahankan rugi $<0{,}1\text{ dB}$ per lilitan rapat dibandingkan lonjakan beberapa dB pada G.652.</p>
@@ -1819,7 +1819,7 @@
   <p>Pembaca mampu mengantisipasi rugi akibat sedikit selisih $MFD$ pada splicer otomatis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Studi kasus 5: Evaluasi sambungan serat berbeda merek/batch.</li><li>Alur verifikasi teknis: Baca nilai $MFD$ aktual pada sertifikat masing-masing gulungan serat; kemudian Pastikan nilai masih berada dalam anggaran rugi sambungan kontrak.</li><li>Langkah penentuan akhir: Pastikan nilai masih berada dalam anggaran rugi sambungan kontrak.</li></ul>
+  <ul><li>Ruang lingkup konsep: Studi kasus 5: Evaluasi sambungan serat berbeda merek/batch.</li><li>Alur verifikasi teknis: Baca nilai $MFD$ aktual pada sertifikat masing-masing gulungan serat; dilanjutkan Hitung rugi ketakcocokan mode inheren.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menyalahkan teknisi splicer karena rugi tidak bisa nol padahal penyebabnya adalah beda $MFD$ antar-pabrik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Perbedaan kecil $MFD$ antara dua pabrik ($w_1$ vs $w_2$) menimbulkan rugi inheren $\alpha_{MFD} = -20\log_{10}(2 w_1 w_2 / (w_1^2 + w_2^2))$ bahkan ketika pusat inti sejajar sempurna.</p>
@@ -1834,7 +1834,7 @@
   <p>Subbab ini membahas rugi mismatch mode spesifik tanpa membahas kalibrasi daya busur splicer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Analisis teknis di subbab ini melengkapi <em>Studi kasus 4: Efek tekukan instalasi kotak sambungan pada serat G.652 vs G.657</em> dan mendasari keputusan pada <em>Peta keterkaitan geometri serat, profil indeks, dan sifat mode</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Studi kasus 4: Efek tekukan instalasi kotak sambungan pada serat G.652 vs G.657</em> dan mendasari keputusan pada <em>Prinsip kopler Fused Biconical Taper (FBT) untuk pembagi serat</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyalahkan teknisi splicer karena rugi tidak bisa nol padahal penyebabnya adalah beda $MFD$ antar-pabrik.</p>
@@ -1844,199 +1844,199 @@
 </details>
 
 <details>
-<summary><h2>Bab 12: Rangkuman, Persamaan Kunci, dan Transisi ke Buku 20</h2></summary>
+<summary><h2>Bab 12: Kopling Antar-Serat, Fused Biconical Taper, dan Komponen Pasif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini membahas Rangkuman, Persamaan Kunci, dan Transisi ke Buku 20 melalui rangkaian materi: Peta keterkaitan geometri serat, profil indeks, dan sifat mode, Lembar rumus inti pandu gelombang serat optik, Daftar periksa pemilihan dan verifikasi fisik serat optik, Kesalahan konseptual umum dalam mempelajari serat optik, Penutup Buku 19 dan jembatan menuju Atenuasi dan Dispersi (Buku 20), Lampiran evaluasi komprehensif parameter pandu gelombang.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Kopling Antar-Serat, Fused Biconical Taper, dan Komponen Pasif melalui rangkaian materi: Prinsip kopler Fused Biconical Taper (FBT) untuk pembagi serat, Matriks transfer kopler $2\times 2$ dan sifat konservasi energi, Combiner pompa dan WDM kopler pasif untuk dua panjang gelombang, Serat attenuator pasif (VOA) dan terminator bebas pantulan, Arrayed Waveguide Grating (AWG) untuk multiplexing banyak kanal, Ringkasan antarmuka komponen pasif sebelum analisis mode vektor lanjut.</p>
 
   <details>
-  <summary><h3>A. Peta keterkaitan geometri serat, profil indeks, dan sifat mode</h3></summary>
+  <summary><h3>A. Prinsip kopler Fused Biconical Taper (FBT) untuk pembagi serat</h3></summary>
 
-  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menyatukan seluruh hubungan antar-parameter inti dari Bab 1 hingga Bab 11.</p>
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami bagaimana peleburan dan penarikan dua serat berdekatan membagi daya optik.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyatukan seluruh hubungan antar-parameter inti dari Bab 1 hingga Bab 11.</p>
+  <p>Pembaca mampu memahami bagaimana peleburan dan penarikan dua serat berdekatan membagi daya optik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Peta keterkaitan geometri serat, profil indeks, dan sifat mode.</li><li>Alur verifikasi teknis: Mulailah dari target jarak dan laju bit; kemudian Verifikasi parameter $V$, $\lambda_c$, $MFD$, dan anggaran rugi sambungan.</li><li>Titik kendali utama: semuanya menjadi input utama analisis redaman dan dispersi.</li></ul>
+  <ul><li>Ruang lingkup konsep: Prinsip kopler Fused Biconical Taper (FBT) untuk pembagi serat.</li><li>Alur verifikasi teknis: Kelupas jaket kedua serat di area interaksi; dilanjutkan Panaskan dan tarik perlahan sambil memantau daya keluaran port.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengira kopler FBT memiliki rugi seragam di seluruh pita $1.260\text{–}1.625\text{ nm}$ tanpa memperhatikan ketergantungan panjang gelombang.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Ukuran inti ($a$) dan kontras indeks ($n_1, n_2$) menentukan $NA$, bilangan $V$, jumlah mode ($M$), panjang gelombang cutoff ($\lambda_c$), dan diameter spot ($MFD$); semuanya menjadi input utama analisis redaman dan dispersi.</p>
+  <p>Kopler FBT menyatukan dua serat paralel pada zona tirus panas sehingga medan evanescent kedua inti saling tumpang tindih; panjang zona lebur mengatur rasio pembagian ($50:50$, $90:10$, atau $99:1$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Mulailah dari target jarak dan laju bit; 2. Pilih kelas serat (SMF/MMF) dan profil indeks; 3. Verifikasi parameter $V$, $\lambda_c$, $MFD$, dan anggaran rugi sambungan.</p>
+  <p>1. Kelupas jaket kedua serat di area interaksi; 2. Panaskan dan tarik perlahan sambil memantau daya keluaran port; 3. Hentikan penarikan tepat saat rasio pembagian target tercapai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika sebuah tautan membutuhkan satu mode murni di $\lambda = 1.550\text{ nm}$, kombinasi perubahan mana yang menurunkan $V$? <em>Kunci singkat:</em> Memperkecil jari-jari inti $a$, menurunkan $NA$, atau menaikkan panjang gelombang $\lambda$. <em>Latihan:</em> Bagaimana dampak penurunan $V$ terhadap ukuran $MFD$?</p>
+  <p>Kopler tap $95:5$ memiliki daya masuk $10\text{ mW}$. Berapa daya pada port utama (through) dan port sadapan (tap)? <em>Kunci singkat:</em> Port utama $9{,}5\text{ mW}$ (rugi $0{,}22\text{ dB}$); port tap $0{,}5\text{ mW}$ (rugi $13{,}0\text{ dB}$). <em>Latihan:</em> Hitung rugi pembagian teoritis pada kopler $90:10$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menyintesis konsep utama panduan gelombang Buku 19.</p>
+  <p>Subbab ini membahas komponen pasif FBT berbasis serat tanpa membahas kopler planar chip SOI (Bab 9).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Bertolak dari <em>Studi kasus 5: Evaluasi sambungan serat berbeda merek/batch</em>, uraian ini membuka jalan menuju <em>Lembar rumus inti pandu gelombang serat optik</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
+  <p>Bertolak dari <em>Studi kasus 5: Evaluasi sambungan serat berbeda merek/batch</em>, uraian ini membuka jalan menuju <em>Matriks transfer kopler $2\times 2$ dan sifat konservasi energi</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengubah ukuran inti tanpa memeriksa kembali posisi cutoff dan sensitivitas tekuk.</p>
+  <p>Mengira kopler FBT memiliki rugi seragam di seluruh pita $1.260\text{–}1.625\text{ nm}$ tanpa memperhatikan ketergantungan panjang gelombang.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Lembar rumus inti pandu gelombang serat optik</h3></summary>
+  <summary><h3>B. Matriks transfer kopler $2\times 2$ dan sifat konservasi energi</h3></summary>
 
-  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu merangkum persamaan kunci yang wajib dikuasai sebelum masuk ke Buku 20.</p>
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memodelkan hubungan amplitudo medan masukan dan keluaran kopler ideal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu merangkum persamaan kunci yang wajib dikuasai sebelum masuk ke Buku 20.</p>
+  <p>Pembaca mampu memodelkan hubungan amplitudo medan masukan dan keluaran kopler ideal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Lembar rumus inti pandu gelombang serat optik.</li><li>Alur verifikasi teknis: Periksa konsistensi satuan panjang ($a$ dan $\lambda$ sama-sama $\mu\text{m}$ atau $\text{m}$); kemudian Evaluasi kewajaran angka terhadap standar industri.</li><li>Langkah penentuan akhir: Evaluasi kewajaran angka terhadap standar industri.</li></ul>
+  <ul><li>Ruang lingkup konsep: Matriks transfer kopler $2\times 2$ dan sifat konservasi energi.</li><li>Alur verifikasi teknis: Tulis matriks transfer $2\times 2$ kopler ideal; dilanjutkan Pastikan jumlah daya kedua port keluar sama dengan daya masuk.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana melupakan pergeseran fase $\pi/2$ antar-port silang ketika merancang interferometer Mach-Zehnder serat.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Formula inti mencakup $\theta_c = \arcsin(n_2/n_1)$, $NA = \sqrt{n_1^2 - n_2^2}$, $V = (2\pi a/\lambda)NA$, cutoff $V_c = 2{,}405$, $M \approx V^2/2$ (SI) atau $V^2/4$ (GRIN), dan rugi lateral $4{,}34(d/w_0)^2$.</p>
+  <p>Untuk kopler $2\times 2$ tanpa rugi dengan rasio daya $\kappa^2$, port silang (cross) menerima pergeseran fase $\pi/2$ relatif terhadap port lurus (through) sesuai sifat uniter matriks transfer.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa konsistensi satuan panjang ($a$ dan $\lambda$ sama-sama $\mu\text{m}$ atau $\text{m}$); 2. Bedakan radius $a$ dengan diameter $2a$; 3. Evaluasi kewajaran angka terhadap standar industri.</p>
+  <p>1. Tulis matriks transfer $2\times 2$ kopler ideal; 2. Pastikan jumlah daya kedua port keluar sama dengan daya masuk; 3. Gunakan beda fase $\pi/2$ saat merangkai interferometer serat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Uji cepat: serat dengan $a = 4{,}5\,\mu\text{m}$ dan $NA = 0{,}12$ pada $\lambda = 1{,}55\,\mu\text{m}$. Hitung bilangan $V$. <em>Kunci singkat:</em> $V = (2\pi \times 4{,}5 \times 0{,}12) / 1{,}55 \approx 2{,}19$ (single-mode). <em>Latihan:</em> Hitung panjang gelombang cutoff $\lambda_c$.</p>
+  <p>Dua gelombang berdaya sama masuk ke kedua port masukan kopler $50:50$ dengan beda fase $\pi/2$. Bagaimana distribusi daya kedua port keluaran? <em>Kunci singkat:</em> Seluruh daya bergabung ke satu port keluaran ($100\%$) dan nol di port lainnya (interferensi konstruktif-destruktif). <em>Latihan:</em> Apa yang terjadi jika beda fasenya tepat $0\text{ rad}$?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini merangkum persamaan referensi tanpa menurunkan ulang fungsi Bessel.</p>
+  <p>Subbab ini memfokuskan pada analisis matriks ideal tanpa membahas ketergantungan polarisasi kopler.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Konsep pada bagian ini menjembatani hasil <em>Peta keterkaitan geometri serat, profil indeks, dan sifat mode</em> dengan penerapan di <em>Daftar periksa pemilihan dan verifikasi fisik serat optik</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Prinsip kopler Fused Biconical Taper (FBT) untuk pembagi serat</em> dengan penerapan di <em>Combiner pompa dan WDM kopler pasif untuk dua panjang gelombang</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan $V = (\pi d / \lambda) NA$ untuk serat dengan kesalahan memasukkan radius alih-alih diameter.</p>
+  <p>Melupakan pergeseran fase $\pi/2$ antar-port silang ketika merancang interferometer Mach-Zehnder serat.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Daftar periksa pemilihan dan verifikasi fisik serat optik</h3></summary>
+  <summary><h3>C. Combiner pompa dan WDM kopler pasif untuk dua panjang gelombang</h3></summary>
 
-  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memastikan spesifikasi kabel dan konektor cocok sebelum instalasi lapangan.</p>
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menggabungkan dua warna berbeda (misal $980\text{ nm}$ dan $1.550\text{ nm}$) ke dalam satu serat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memastikan spesifikasi kabel dan konektor cocok sebelum instalasi lapangan.</p>
+  <p>Pembaca mampu menggabungkan dua warna berbeda (misal $980\text{ nm}$ dan $1.550\text{ nm}$) ke dalam satu serat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Daftar periksa pemilihan dan verifikasi fisik serat optik.</li><li>Alur verifikasi teknis: Cocokkan kode kabel pada gulungan dengan gambar perancangan; kemudian Siapkan alat pembersih ferrule satu-klik.</li><li>Langkah penentuan akhir: Siapkan alat pembersih ferrule satu-klik.</li></ul>
+  <ul><li>Ruang lingkup konsep: Combiner pompa dan WDM kopler pasif untuk dua panjang gelombang.</li><li>Alur verifikasi teknis: Tentukan kedua pita panjang gelombang yang ingin digabung; dilanjutkan Atur panjang zona tirus agar $\lambda_1$ pindah $100\%$ dan $\lambda_2$ tetap $100\%$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana memakai kopler broadband $50:50$ biasa sebagai penggabung pompa-sinyal sehingga separuh daya terbuang.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Sebelum pemasangan, periksa tipe serat (OS2 vs OM4), kode warna konektor (APC vs UPC), radius tekuk minimum, bukti uji proof test, serta sertifikat geometri.</p>
+  <p>Kopler WDM FBT memanfaatkan fakta bahwa panjang kopling bergantung pada $\lambda$: satu panjang gelombang berpasangan penuh ke serat target sementara panjang gelombang lain tetap lurus.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cocokkan kode kabel pada gulungan dengan gambar perancangan; 2. Pastikan seluruh patch cord dan adapter sejenis polarisasi/poles; 3. Siapkan alat pembersih ferrule satu-klik.</p>
+  <p>1. Tentukan kedua pita panjang gelombang yang ingin digabung; 2. Atur panjang zona tirus agar $\lambda_1$ pindah $100\%$ dan $\lambda_2$ tetap $100\%$; 3. Evaluasi isolasi kanal antar-port.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari daftar periksa, kesalahan mana yang paling cepat merusak fisik ujung konektor saat disambung? <em>Kunci singkat:</em> Mencampurkan konektor hijau APC ($8^\circ$) ke adapter biru UPC ($0^\circ$) atau kotoran debu keras. <em>Latihan:</em> Mengapa pemeriksaan visual mikroskop konektor wajib pada jaringan berkecepatan tinggi?</p>
+  <p>WDM kopler $980/1.550\text{ nm}$ memiliki isolasi $20\text{ dB}$ pada port sinyal. Jika daya pompa $980\text{ nm}$ masuk $100\text{ mW}$, berapa daya pompa bocor ke port sinyal? <em>Kunci singkat:</em> $10^{-2} \times 100 = 1{,}0\text{ mW}$. <em>Latihan:</em> Mengapa isolasi tinggi penting sebelum masuk ke fotodetektor sinyal?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini membahas ceklis fisik instalasi dasar tanpa membahas uji OTDR panjang penuh.</p>
+  <p>Subbab ini membahas WDM kopler serat sederhana tanpa membahas filter thin-film DWDM rapat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Pembahasan ini memperluas cakupan <em>Lembar rumus inti pandu gelombang serat optik</em> agar siap dipakai pada analisis <em>Kesalahan konseptual umum dalam mempelajari serat optik</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Matriks transfer kopler $2\times 2$ dan sifat konservasi energi</em> agar siap dipakai pada analisis <em>Serat attenuator pasif (VOA) dan terminator bebas pantulan</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menginstal kabel tanpa menyimpan salinan sertifikat spesifikasi pabrik (datasheet/MTC).</p>
+  <p>Memakai kopler broadband $50:50$ biasa sebagai penggabung pompa-sinyal sehingga separuh daya terbuang.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Kesalahan konseptual umum dalam mempelajari serat optik</h3></summary>
+  <summary><h3>D. Serat attenuator pasif (VOA) dan terminator bebas pantulan</h3></summary>
 
-  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengoreksi miskonsepsi populer tentang pemanduan cahaya di dalam silika.</p>
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menekan daya berlebih atau menutup ujung serat tak terpakai tanpa memicu pantulan balik.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengoreksi miskonsepsi populer tentang pemanduan cahaya di dalam silika.</p>
+  <p>Pembaca mampu menekan daya berlebih atau menutup ujung serat tak terpakai tanpa memicu pantulan balik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Kesalahan konseptual umum dalam mempelajari serat optik.</li><li>Alur verifikasi teknis: Tinjau ulang batas pemantulan internal total ($n_1 > n_2$ di inti-selubung); kemudian Periksa kembali syarat fasa mode.</li><li>Langkah penentuan akhir: Periksa kembali syarat fasa mode.</li></ul>
+  <ul><li>Ruang lingkup konsep: Serat attenuator pasif (VOA) dan terminator bebas pantulan.</li><li>Alur verifikasi teknis: Pasang terminator APC/no-reflect pada seluruh port splitter yang belum berpelanggan; dilanjutkan Pilih nilai attenuator tetap ($3, 5, 10\text{ dB}$) untuk mencegah saturasi penerima.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana membiarkan ujung serat aktif terbuka tanpa tutup terminator sehingga pantulan balik merusak kestabilan laser.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Miskonsepsi umum meliputi mengira cahaya memantul dari cat jaket luar, menyamakan $MFD$ dengan diameter inti, dan mengira gelombang evanescent berarti energi bocor keluar terus-menerus.</p>
+  <p>Terminator serat menggunakan potongan miring atau gel penyerap indeks cocok untuk meniadakan pantulan Fresnel $4\%$ di ujung terbuka; attenuator pasif meredam daya terukur memakai doping ion penyerap atau offset celah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tinjau ulang batas pemantulan internal total ($n_1 > n_2$ di inti-selubung); 2. Bedakan medan evanescent meluruh dari gelombang radiasi bocor; 3. Periksa kembali syarat fasa mode.</p>
+  <p>1. Pasang terminator APC/no-reflect pada seluruh port splitter yang belum berpelanggan; 2. Pilih nilai attenuator tetap ($3, 5, 10\text{ dB}$) untuk mencegah saturasi penerima; 3. Verifikasi ORL jalur.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika cahaya terpandu TIR hanya terjadi di batas inti-selubung, apa fungsi sebenarnya lapisan selubung (cladding) yang tebal ($125\,\mu\text{m}$)? <em>Kunci singkat:</em> Memberi medium peluruh aman bagi medan evanescent sekaligus ketebalan mekanis agar serat tidak mudah patah dan mudah ditangani. <em>Latihan:</em> Apa akibatnya jika selubung luar dihilangkan seluruhnya?</p>
+  <p>Sebuah ujung serat datar terbuka memantulkan $3{,}5\%$ daya ($ORL \approx 14{,}6\text{ dB}$). Jika ditutup terminator berkualitas ($ORL = 55\text{ dB}$), berapa dB perbaikan pantulan baliknya? <em>Kunci singkat:</em> $55 - 14{,}6 = 40{,}4\text{ dB}$ lebih bersih! <em>Latihan:</em> Mengapa port PON kosong wajib diberi penutup terminasi?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini meluruskan kesalahpahaman dasar sebelum memasuki fisika propagasi lanjutan.</p>
+  <p>Subbab ini membahas proteksi ujung pasif tanpa membahas VOA elektronik MEMS.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Agar alur perancangan dari <em>Daftar periksa pemilihan dan verifikasi fisik serat optik</em> utuh, parameter di sini diteruskan ke <em>Penutup Buku 19 dan jembatan menuju Atenuasi dan Dispersi (Buku 20)</em>. <em>Sumber:</em> Hecht, E. (2017). <em>Optics</em> (5th ed.). Pearson.</p>
+  <p>Agar alur perancangan dari <em>Combiner pompa dan WDM kopler pasif untuk dua panjang gelombang</em> utuh, parameter di sini diteruskan ke <em>Arrayed Waveguide Grating (AWG) untuk multiplexing banyak kanal</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menjelaskan prinsip kerja serat optik dengan analogi pipa logam berongga yang dilapisi cermin.</p>
+  <p>Membiarkan ujung serat aktif terbuka tanpa tutup terminator sehingga pantulan balik merusak kestabilan laser.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Penutup Buku 19 dan jembatan menuju Atenuasi dan Dispersi (Buku 20)</h3></summary>
+  <summary><h3>E. Arrayed Waveguide Grating (AWG) untuk multiplexing banyak kanal</h3></summary>
 
-  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menutup bahasan struktur pandu gelombang dan mengantarkan ke rugi propagasi nyata.</p>
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami bagaimana perbedaan panjang jalur optik memisahkan puluhan panjang gelombang sekaligus.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menutup bahasan struktur pandu gelombang dan mengantarkan ke rugi propagasi nyata.</p>
+  <p>Pembaca mampu memahami bagaimana perbedaan panjang jalur optik memisahkan puluhan panjang gelombang sekaligus.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Penutup Buku 19 dan jembatan menuju Atenuasi dan Dispersi (Buku 20).</li><li>Alur verifikasi teknis: Simpan nilai $n_1, n_2, NA, V, MFD$ sebagai masukan analisis Buku 20; kemudian Lanjutkan ke perencanaan anggaran daya tautan.</li><li>Langkah penentuan akhir: Lanjutkan ke perencanaan anggaran daya tautan.</li></ul>
+  <ul><li>Ruang lingkup konsep: Arrayed Waveguide Grating (AWG) untuk multiplexing banyak kanal.</li><li>Alur verifikasi teknis: Hitung orde difraksi $m = n_c \Delta L / \lambda_0$; dilanjutkan Evaluasi spasi kanal ($100\text{ GHz}$ atau $50\text{ GHz}$).</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana memilih AWG tipe Gaussian sempit untuk jaringan DWDM berantai banyak sehingga toleransi drift laser sangat sempit.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Setelah memahami bagaimana cahaya terkurung dan mode terbentuk di dalam serat, langkah logis berikutnya adalah mempelajari mengapa daya cahaya melemah (atenuasi) dan pulsa melebar (dispersi) sepanjang kilometer di Buku 20.</p>
+  <p>AWG bertindak sebagai prisma optik di atas cip silika/silikon: cahaya dipancarkan melalui ruang difraksi bebas menuju susunan pandu gelombang dengan beda panjang konstan $\Delta L$, sehingga tiap panjang gelombang terfokus ke port keluaran berbeda.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Simpan nilai $n_1, n_2, NA, V, MFD$ sebagai masukan analisis Buku 20; 2. Pahami bahwa sifat mode langsung menentukan dispersi modal dan kromatik; 3. Lanjutkan ke perencanaan anggaran daya tautan.</p>
+  <p>1. Hitung orde difraksi $m = n_c \Delta L / \lambda_0$; 2. Evaluasi spasi kanal ($100\text{ GHz}$ atau $50\text{ GHz}$); 3. Pastikan rugi sisip seragam lintas kanal (flat-top vs Gaussian).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dua fenomena fisik utama apa yang paling membatasi jarak dan kecepatan komunikasi serat optik meski struktur pandu gelombang sudah sempurna? <em>Kunci singkat:</em> Atenuasi (membatasi jarak/daya) dan dispersi (membatasi laju bit/pelebaran pulsa). <em>Latihan:</em> Sebutkan $1$ jenis dispersi yang otomatis hilang bila beralih dari multimode ke single-mode.</p>
+  <p>Sebuah AWG $40$ kanal dengan spasi $100\text{ GHz}$ ($0{,}8\text{ nm}$) menutupi rentang panjang gelombang berapa nanometer? <em>Kunci singkat:</em> $40 \times 0{,}8 = 32\text{ nm}$ (hampir penuh menutupi pita C-band!). <em>Latihan:</em> Hitung jumlah kanal bila spasi diperapat menjadi $50\text{ GHz}$ ($0{,}4\text{ nm}$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab penutup ini menutup seluruh cakupan Buku 19 dan menghubungkan langsung ke Buku 20.</p>
+  <p>Subbab ini memperkenalkan prinsip dasar AWG pasif tanpa menguraikan rancangan ruang Rowland.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Analisis teknis di subbab ini melengkapi <em>Kesalahan konseptual umum dalam mempelajari serat optik</em> dan mendasari keputusan pada <em>Lampiran evaluasi komprehensif parameter pandu gelombang</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Serat attenuator pasif (VOA) dan terminator bebas pantulan</em> dan mendasari keputusan pada <em>Ringkasan antarmuka komponen pasif sebelum analisis mode vektor lanjut</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Merancang jarak tautan hanya dari parameter geometris mode tanpa menghitung atenuasi dan dispersi.</p>
+  <p>Memilih AWG tipe Gaussian sempit untuk jaringan DWDM berantai banyak sehingga toleransi drift laser sangat sempit.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Lampiran evaluasi komprehensif parameter pandu gelombang</h3></summary>
+  <summary><h3>F. Ringkasan antarmuka komponen pasif sebelum analisis mode vektor lanjut</h3></summary>
 
-  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menguji penguasaan gabungan seluruh konsep inti dalam satu soal analisis serat.</p>
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memeriksa akumulasi rugi pasif dan isolasi pada subsistem pandu gelombang.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguji penguasaan gabungan seluruh konsep inti dalam satu soal analisis serat.</p>
+  <p>Pembaca mampu memeriksa akumulasi rugi pasif dan isolasi pada subsistem pandu gelombang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Lampiran evaluasi komprehensif parameter pandu gelombang.</li><li>Alur verifikasi teknis: Hitung $\Delta, \theta_c, NA$ dari pasangan $n_1, n_2$; kemudian Hitung $MFD$ dan rugi sambungan bila ada offset.</li><li>Langkah penentuan akhir: Hitung $MFD$ dan rugi sambungan bila ada offset.</li></ul>
+  <ul><li>Ruang lingkup konsep: Ringkasan antarmuka komponen pasif sebelum analisis mode vektor lanjut.</li><li>Alur verifikasi teknis: Petakan seluruh kopler, WDM, dan terminator di skema jaringan; dilanjutkan Jumlahkan rugi sisip kasus terburuk dalam dB.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengabaikan akumulasi rugi komponen pasif kecil yang bila digabung dapat memangkas beberapa dB anggaran daya.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Evaluasi akhir menggabungkan perhitungan $\Delta$, $\theta_c$, $NA$, $V$, $\lambda_c$, $M$, dan rugi offset sambungan pada satu contoh desain serat.</p>
+  <p>Sebelum mendalami solusi vektor Maxwell (Bab 13) dan topik khusus (Bab 14–17), perancang wajib mampu menghitung total rugi sisip, rasio pembagian, dan pantulan dari seluruh elemen pasif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung $\Delta, \theta_c, NA$ dari pasangan $n_1, n_2$; 2. Evaluasi bilangan $V$ dan status single-mode atau multimode; 3. Hitung $MFD$ dan rugi sambungan bila ada offset.</p>
+  <p>1. Petakan seluruh kopler, WDM, dan terminator di skema jaringan; 2. Jumlahkan rugi sisip kasus terburuk dalam dB; 3. Verifikasi kecukupan isolasi dan ORL sebelum penyambungan ke serat utama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Serat memiliki $n_1 = 1{,}468$, $n_2 = 1{,}462$, $a = 4{,}5\,\mu\text{m}$ pada $\lambda = 1.550\text{ nm}$. Hitung $NA$ dan bilangan $V$. <em>Kunci singkat:</em> $NA = \sqrt{1{,}468^2 - 1{,}462^2} \approx 0{,}133$; $V = (2\pi \times 4{,}5 \times 0{,}133) / 1{,}55 \approx 2{,}42$ (tepat di sekitar batas cutoff teoritis). <em>Latihan:</em> Hitung berapa panjang gelombang $\lambda$ agar $V = 2{,}0$.</p>
+  <p>Sinyal melewati satu kopler $90:10$ (port $90\%$, rugi $0{,}5\text{ dB}$), satu WDM kopler ($0{,}6\text{ dB}$), dan satu pasang konektor APC ($0{,}4\text{ dB}$). Hitung total rugi pasifnya. <em>Kunci singkat:</em> $0{,}5 + 0{,}6 + 0{,}4 = 1{,}5\text{ dB}$. <em>Latihan:</em> Berapa total rugi jika sinyal diambil melalui port $10\%$ ($10{,}5\text{ dB}$)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab lampiran ini mengakhiri seluruh seri 18 bab? Tidak, pastikan kita punya 18 bab!</p>
+  <p>Subbab ini menutup cakupan komponen pasif Bab 12 sebagai jembatan menuju analisis mode hibrida vektor di Bab 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Bertolak dari <em>Penutup Buku 19 dan jembatan menuju Atenuasi dan Dispersi (Buku 20)</em>, uraian ini membuka jalan menuju <em>Persamaan Maxwell dalam serat silinder dielektrik tak bermagnet</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
+  <p>Bertolak dari <em>Arrayed Waveguide Grating (AWG) untuk multiplexing banyak kanal</em>, uraian ini membuka jalan menuju <em>Persamaan Maxwell dalam serat silinder dielektrik tak bermagnet</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Melompat ke hitungan dispersi tanpa memverifikasi terlebih dulu status mode serat.</p>
+  <p>Mengabaikan akumulasi rugi komponen pasif kecil yang bila digabung dapat memangkas beberapa dB anggaran daya.</p>
 
   </details>
 
@@ -2057,7 +2057,7 @@
   <p>Pembaca mampu memahami asal persamaan gelombang untuk komponen longitudinal $E_z$ dan $H_z$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Persamaan Maxwell dalam serat silinder dielektrik tak bermagnet.</li><li>Alur verifikasi teknis: Tulis persamaan Maxwell untuk medium homogen isotrop ($\epsilon = n^2\epsilon_0$); kemudian Pisahkan ketergantungan $e^{j(\beta z + l\phi - \omega t)}$.</li><li>Langkah penentuan akhir: Pisahkan ketergantungan $e^{j(\beta z + l\phi - \omega t)}$.</li></ul>
+  <ul><li>Ruang lingkup konsep: Persamaan Maxwell dalam serat silinder dielektrik tak bermagnet.</li><li>Alur verifikasi teknis: Tulis persamaan Maxwell untuk medium homogen isotrop ($\epsilon = n^2\epsilon_0$); dilanjutkan Ubah ke koordinat silinder $(r,\phi,z)$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengasumsikan seluruh mode serat berindeks kontras tinggi selalu murni TE atau TM.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada serat optik tanpa muatan bebas, solusi umum Maxwell diekspresikan lewat komponen aksial $E_z$ dan $H_z$ yang menghasilkan seluruh komponen transversal ($E_r, E_\phi, H_r, H_\phi$).</p>
@@ -2072,7 +2072,7 @@
   <p>Subbab ini membahas perumusan dasar Maxwell vektor tanpa menurunkan determinan $4\times 4$ penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Konsep pada bagian ini menjembatani hasil <em>Lampiran evaluasi komprehensif parameter pandu gelombang</em> dengan penerapan di <em>Perbedaan mode TE, TM, HE, dan EH berdasarkan dominansi aksial</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Ringkasan antarmuka komponen pasif sebelum analisis mode vektor lanjut</em> dengan penerapan di <em>Perbedaan mode TE, TM, HE, dan EH berdasarkan dominansi aksial</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan seluruh mode serat berindeks kontras tinggi selalu murni TE atau TM.</p>
@@ -2089,7 +2089,7 @@
   <p>Pembaca mampu mengklasifikasikan jenis mode vektor pada serat silinder step-index.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Perbedaan mode TE, TM, HE, dan EH berdasarkan dominansi aksial.</li><li>Alur verifikasi teknis: Periksa indeks azimut $l$; kemudian Bila $l \ge 1$, identifikasi mode fundamental $HE_{11}$ yang tak memiliki cutoff.</li><li>Titik kendali utama: untuk $l \ge 1$, kedua komponen aksial hadir bersamaan sehingga membentuk mode hibrida $HE_{lm}$ (dominan $H_z$) dan $EH_{lm}$ (dominan $E_z$).</li></ul>
+  <ul><li>Ruang lingkup konsep: Perbedaan mode TE, TM, HE, dan EH berdasarkan dominansi aksial.</li><li>Alur verifikasi teknis: Periksa indeks azimut $l$; dilanjutkan Bila $l = 0$, pisahkan TE dan TM.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menyebut mode fundamental serat silinder sebagai $TE_{01}$ padahal $TE_{01}$ memiliki batas cutoff.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Mode dengan $l = 0$ murni bersifat $TE_{0m}$ ($E_z = 0$) atau $TM_{0m}$ ($H_z = 0$); untuk $l \ge 1$, kedua komponen aksial hadir bersamaan sehingga membentuk mode hibrida $HE_{lm}$ (dominan $H_z$) dan $EH_{lm}$ (dominan $E_z$).</p>
@@ -2121,7 +2121,7 @@
   <p>Pembaca mampu memahami bagaimana $HE_{l+1,m}$ dan $EH_{l-1,m}$ bergabung ketika $\Delta \ll 1$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Degenerasi mode hibrida menjadi grup mode $LP_{lm}$.</li><li>Alur verifikasi teknis: Kelompokkan mode vektor berdasarkan kemiripan nilai $\beta$; kemudian Cek pemisahan saat $\Delta$ membesar.</li><li>Langkah penentuan akhir: Cek pemisahan saat $\Delta$ membesar.</li></ul>
+  <ul><li>Ruang lingkup konsep: Degenerasi mode hibrida menjadi grup mode $LP_{lm}$.</li><li>Alur verifikasi teknis: Kelompokkan mode vektor berdasarkan kemiripan nilai $\beta$; dilanjutkan Hitung derajat degenerasi tiap grup ($2$ untuk $LP_{0m}$, $4$ untuk $LP_{lm}, l \ge 1$).</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana lupa mengalikan faktor degenerasi saat menjumlahkan total kapasitas kanal SDM.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ketika selisih indeks kecil, kecepatan fase $HE_{21}$, $TE_{01}$, dan $TM_{01}$ nyaris sama sehingga secara eksperimen teramati sebagai satu kelompok mode $LP_{11}$ ($4$ degenerasi polarisasi).</p>
@@ -2153,7 +2153,7 @@
   <p>Pembaca mampu membedakan rambatan muka gelombang dari rambatan pulsa informasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Kecepatan fase ($v_p$) versus kecepatan grup ($v_g$) pada mode serat.</li><li>Alur verifikasi teknis: Hitung $v_p = c / n_{eff}$; kemudian Gunakan $n_g = n_{eff} - \lambda (dn_{eff}/d\lambda)$ untuk waktu tunda grup.</li><li>Langkah penentuan akhir: Gunakan $n_g = n_{eff} - \lambda (dn_{eff}/d\lambda)$ untuk waktu tunda grup.</li></ul>
+  <ul><li>Ruang lingkup konsep: Kecepatan fase ($v_p$) versus kecepatan grup ($v_g$) pada mode serat.</li><li>Alur verifikasi teknis: Hitung $v_p = c / n_{eff}$; dilanjutkan Gunakan kurva $\beta(\omega)$ untuk menentukan turunan $d\beta/d\omega$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menggunakan $v_p$ untuk menghitung waktu tiba pulsa komunikasi digital jarak jauh.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kecepatan fase $v_p = \omega / \beta$ menentukan rambatan fasa konstan, sedangkan kecepatan grup $v_g = d\omega / d\beta = c / n_g$ menentukan kecepatan selubung pulsa energi.</p>
@@ -2185,7 +2185,7 @@
   <p>Pembaca mampu membaca kurva universal $b(V)$ untuk memprediksi pengurungan setiap mode.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Penentuan konstanta propagasi ternormalisasi $b(V)$.</li><li>Alur verifikasi teknis: Hitung nilai bilangan $V$; kemudian Hitung ulang $n_{eff} \approx n_2 + b(n_1 - n_2)$.</li><li>Langkah penentuan akhir: Hitung ulang $n_{eff} \approx n_2 + b(n_1 - n_2)$.</li></ul>
+  <ul><li>Ruang lingkup konsep: Penentuan konstanta propagasi ternormalisasi $b(V)$.</li><li>Alur verifikasi teknis: Hitung nilai bilangan $V$; dilanjutkan Baca nilai $b$ dari kurva mode $LP_{lm}$ target.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mencoba mencari solusi mode di mana nilai $b$ negatif atau lebih besar dari satu.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Konstanta propagasi ternormalisasi $b = (n_{eff}^2 - n_2^2)/(n_1^2 - n_2^2)$ selalu berada di antara $0$ (saat cutoff) dan $1$ (sangat terkurung jauh di atas cutoff), sehingga satu grafik berlaku bagi semua serat step-index.</p>
@@ -2224,7 +2224,7 @@
   <p>Pembaca mampu menghitung kerapatan daya optik ($\text{W/cm}^2$) akibat luas efektif inti sangat kecil.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Intensitas optik tinggi di dalam inti kecil serat single-mode.</li><li>Alur verifikasi teknis: Konversikan daya optik $P$ ke Watt dan luas efektif $A_{eff}$ ke $\text{m}^2$; kemudian Evaluasi ambang munculnya efek nonlinear Kerr.</li><li>Langkah penentuan akhir: Evaluasi ambang munculnya efek nonlinear Kerr.</li></ul>
+  <ul><li>Ruang lingkup konsep: Intensitas optik tinggi di dalam inti kecil serat single-mode.</li><li>Alur verifikasi teknis: Konversikan daya optik $P$ ke Watt dan luas efektif $A_{eff}$ ke $\text{m}^2$; dilanjutkan Hitung intensitas $I = P / A_{eff}$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengira daya beberapa puluh miliwatt terlalu kecil untuk menimbulkan efek nonlinear di kaca silika.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Luas efektif mode ($A_{eff} \approx 80\,\mu\text{m}^2$) memusatkan daya laser beberapa miliwatt menjadi intensitas tinggi di sepanjang puluhan kilometer sehingga memicu efek nonlinear.</p>
@@ -2256,7 +2256,7 @@
   <p>Pembaca mampu memahami bagaimana cahaya kuat memodulasi fase gelombangnya sendiri (SPM).</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Efek Kerr dan indeks bias bergantung intensitas ($n = n_0 + n_2 I$).</li><li>Alur verifikasi teknis: Hitung intensitas $I = P / A_{eff}$; kemudian Hitung pergeseran fase nonlinear $\phi_{NL} = \gamma P L_{eff}$.</li><li>Langkah penentuan akhir: Hitung pergeseran fase nonlinear $\phi_{NL} = \gamma P L_{eff}$.</li></ul>
+  <ul><li>Ruang lingkup konsep: Efek Kerr dan indeks bias bergantung intensitas ($n = n_0 + n_2 I$).</li><li>Alur verifikasi teknis: Hitung intensitas $I = P / A_{eff}$; dilanjutkan Hitung pergeseran indeks $\Delta n = n_2 I$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengabaikan panjang efektif ($L_{eff}$) saat menghitung akumulasi fase nonlinear pada serat berrugi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada intensitas tinggi, indeks bias silika bertambah sebesar $n_2 I$ ($n_2 \approx 2{,}6 \times 10^{-20}\text{ m}^2/\text{W}$), memicu Self-Phase Modulation (SPM) yang melebarkan spektrum pulsa.</p>
@@ -2288,7 +2288,7 @@
   <p>Pembaca mampu menghitung panjang efektif serat yang ikut berkontribusi terhadap efek nonlinear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Panjang efektif interaksi ($L_{eff}$) dan koefisien nonlinear ($\gamma$).</li><li>Alur verifikasi teknis: Ubah atenuasi dari $\text{dB/km}$ ke $\text{km}^{-1}$ ($\alpha_{lin} = \alpha_{dB} / 4{,}343$); kemudian Periksa batas jenuh saat $L \gg 1/\alpha$.</li><li>Langkah penentuan akhir: Periksa batas jenuh saat $L \gg 1/\alpha$.</li></ul>
+  <ul><li>Ruang lingkup konsep: Panjang efektif interaksi ($L_{eff}$) dan koefisien nonlinear ($\gamma$).</li><li>Alur verifikasi teknis: Ubah atenuasi dari $\text{dB/km}$ ke $\text{km}^{-1}$ ($\alpha_{lin} = \alpha_{dB} / 4{,}343$); dilanjutkan Hitung $L_{eff}$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana memasukkan panjang fisik $L = 1.000\text{ km}$ langsung tanpa memperhitungkan peluruhan daya eksponensial.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Karena atenuasi melemahkan daya secara eksponensial, panjang efektif interaksi didefinisikan sebagai $L_{eff} = (1 - e^{-\alpha L}) / \alpha$ yang jenuh di sekitar $1/\alpha$ ($\sim 20\text{ km}$ pada $1.550\text{ nm}$).</p>
@@ -2320,7 +2320,7 @@
   <p>Pembaca mampu mengenali dua mekanisme hamburan inelastik yang membatasi daya kirim tunggal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Sekilas hamburan Brillouin (SBS) dan Raman (SRS) terstimulasi.</li><li>Alur verifikasi teknis: Periksa lebar garis spektral (linewidth) laser pemancar; kemudian Atur daya per kanal agar tetap di bawah ambang gangguan.</li><li>Titik kendali utama: SRS memindahkan daya dari kanal pendek ke panjang pada sistem WDM.</li></ul>
+  <ul><li>Ruang lingkup konsep: Sekilas hamburan Brillouin (SBS) dan Raman (SRS) terstimulasi.</li><li>Alur verifikasi teknis: Periksa lebar garis spektral (linewidth) laser pemancar; dilanjutkan Waspadai ambang SBS untuk sistem satu kanal jarak jauh.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana terus menaikkan daya laser pita sempit melebihi ambang SBS tanpa menyadari daya terima tidak bertambah.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>SBS memantulkan kembali daya ke arah sumber akibat interaksi gelombang akustik pada ambang daya rendah (beberapa mW untuk linewidth sempit); SRS memindahkan daya dari kanal pendek ke panjang pada sistem WDM.</p>
@@ -2352,7 +2352,7 @@
   <p>Pembaca mampu menilai manfaat serat berinti efektif lebar untuk sistem jarak jauh berdaya tinggi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Strategi mitigasi nonlinearitas melalui luas efektif besar (LEAF).</li><li>Alur verifikasi teknis: Bandingkan $A_{eff}$ serat SMF standar ($80\,\mu\text{m}^2$) terhadap LEAF ($125\,\mu\text{m}^2$); kemudian Pertimbangkan keseimbangan terhadap sensitivitas tekuk.</li><li>Langkah penentuan akhir: Pertimbangkan keseimbangan terhadap sensitivitas tekuk.</li></ul>
+  <ul><li>Ruang lingkup konsep: Strategi mitigasi nonlinearitas melalui luas efektif besar (LEAF).</li><li>Alur verifikasi teknis: Bandingkan $A_{eff}$ serat SMF standar ($80\,\mu\text{m}^2$) terhadap LEAF ($125\,\mu\text{m}^2$); dilanjutkan Hitung rasio penurunan intensitas puncak.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana memilih serat berluas efektif sangat kecil untuk tautan lintas benua berdaya tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Serat Large Effective Area Fiber ($A_{eff} > 100\text{–}130\,\mu\text{m}^2$) menurunkan intensitas puncak optik tanpa mengurangi total daya sinyal sehingga menekan efek Kerr dan SBS.</p>
@@ -2391,7 +2391,7 @@
   <p>Pembaca mampu memahami mengapa satu inti single-mode mendekati batas kapasitas nonlinear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Batas kapasitas Shannon dan motivasi Space-Division Multiplexing.</li><li>Alur verifikasi teknis: Identifikasi batas daya per kanal pada SMF tunggal; kemudian Evaluasi kepadatan informasi per penampang selubung.</li><li>Titik kendali utama: SDM memanfaatkan dimensi ruang paralel.</li></ul>
+  <ul><li>Ruang lingkup konsep: Batas kapasitas Shannon dan motivasi Space-Division Multiplexing.</li><li>Alur verifikasi teknis: Identifikasi batas daya per kanal pada SMF tunggal; dilanjutkan Bandingkan solusi paralel bundel serat vs multi-core fiber.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menempatkan inti terlalu rapat tanpa menghitung kopling silang (crosstalk) antar-inti.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setelah memaksimalkan WDM, polarisasi, dan modulasi tingkat tinggi, satu inti SMF mencapai batas kapasitas praktis (~100 Tbps) akibat nonlinearitas; SDM memanfaatkan dimensi ruang paralel.</p>
@@ -2423,7 +2423,7 @@
   <p>Pembaca mampu mengatur jarak antar-inti ($\Lambda$) agar medan evanescent tidak saling bocor.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Serat Multi-Core (MCF) dan pencegahan crosstalk antar-inti.</li><li>Alur verifikasi teknis: Tentukan jarak minimum antar-inti agar crosstalk di bawah $-30\text{ dB}$; kemudian Gunakan perangkat fan-in/fan-out di kedua ujung.</li><li>Titik kendali utama: jarak antar-inti (core pitch) dan parit indeks bias rendah menekan perpindahan daya silang antar-inti sepanjang puluhan kilometer.</li></ul>
+  <ul><li>Ruang lingkup konsep: Serat Multi-Core (MCF) dan pencegahan crosstalk antar-inti.</li><li>Alur verifikasi teknis: Tentukan jarak minimum antar-inti agar crosstalk di bawah $-30\text{ dB}$; dilanjutkan Gunakan struktur trench-assisted di tiap inti.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengabaikan kelengkungan gulungan kabel saat menguji crosstalk MCF.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Serat MCF menempatkan $4\text{ hingga }19$ inti dalam satu kaca selubung; jarak antar-inti (core pitch) dan parit indeks bias rendah menekan perpindahan daya silang antar-inti sepanjang puluhan kilometer.</p>
@@ -2455,7 +2455,7 @@
   <p>Pembaca mampu memanfaatkan sejumlah kecil mode orthogonal ($LP_{01}, LP_{11}$) sebagai kanal independen.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Serat Few-Mode (FMF) untuk transmisi mode terpilih.</li><li>Alur verifikasi teknis: Pilih bilangan $V$ untuk mendukung tepat jumlah mode target; kemudian Pasang multiplexer mode (photonic lantern).</li><li>Langkah penentuan akhir: Pasang multiplexer mode (photonic lantern).</li></ul>
+  <ul><li>Ruang lingkup konsep: Serat Few-Mode (FMF) untuk transmisi mode terpilih.</li><li>Alur verifikasi teknis: Pilih bilangan $V$ untuk mendukung tepat jumlah mode target; dilanjutkan Kendalikan selisih waktu tunda grup diferensial (DGD) antar-mode.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menganggap mode $LP_{01}$ dan $LP_{11}$ tidak pernah saling bercampur saat kabel bergetar atau tertekuk.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>FMF sengaja memiliki $V$ di atas $2{,}405$ (misal $3\text{–}6$) agar mendukung beberapa mode terbatas yang masing-masing membawa aliran data terpisah menggunakan pemrosesan MIMO di penerima.</p>
@@ -2487,7 +2487,7 @@
   <p>Pembaca mampu mengenal komponen penyesuai bertahap antara beberapa serat SMF dan satu FMF.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Photonic lantern dan teknologi multiplexer spasial.</li><li>Alur verifikasi teknis: Sesuaikan jumlah serat input SMF dengan jumlah mode target FMF; kemudian Ukur matriks transfer dan rugi ketakcocokan mode.</li><li>Langkah penentuan akhir: Ukur matriks transfer dan rugi ketakcocokan mode.</li></ul>
+  <ul><li>Ruang lingkup konsep: Photonic lantern dan teknologi multiplexer spasial.</li><li>Alur verifikasi teknis: Sesuaikan jumlah serat input SMF dengan jumlah mode target FMF; dilanjutkan Pastikan transisi tirus bersifat adiabatik untuk menekan rugi sisip.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menyambung langsung beberapa inti tanpa elemen penyesuai mode adiabatik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Photonic lantern melebur secara tirus beberapa serat single-mode menjadi satu ujung multimode sehingga tiap input membangkitkan kombinasi mode ortogonal yang dapat dipisahkan kembali.</p>
@@ -2519,7 +2519,7 @@
   <p>Pembaca mampu mengidentifikasi kendala praktis implementasi MCF/FMF di lapangan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Tantangan penyambungan dan penguatan sinyal pada sistem SDM.</li><li>Alur verifikasi teknis: Gunakan tanda orientasi mekanis atau pencitraan ujung untuk menyelaraskan MCF; kemudian Evaluasi kesiapan standar ITU-T sebelum adopsi komersial.</li><li>Titik kendali utama: penguatan sinyal membutuhkan penguat multi-core terintegrasi agar hemat daya dan biaya dibanding penguat terpisah.</li></ul>
+  <ul><li>Ruang lingkup konsep: Tantangan penyambungan dan penguatan sinyal pada sistem SDM.</li><li>Alur verifikasi teknis: Gunakan tanda orientasi mekanis atau pencitraan ujung untuk menyelaraskan MCF; dilanjutkan Verifikasi rugi seragam di seluruh inti.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menggunakan fusion splicer SMF biasa yang tidak memiliki kontrol rotasi sumbu untuk menyambung MCF.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Penyambungan MCF menuntut penyelarasan rotasi sudut sumbu akurat sekaligus pusat; penguatan sinyal membutuhkan penguat multi-core terintegrasi agar hemat daya dan biaya dibanding penguat terpisah.</p>
@@ -2558,7 +2558,7 @@
   <p>Pembaca mampu menghitung panjang gelombang pantulan Bragg dari periode kisi indeks bias.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Prinsip Fiber Bragg Grating (FBG) sebagai cermin spektral selektif.</li><li>Alur verifikasi teknis: Tentukan indeks efektif $n_{eff}$ dan periode kisi $\Lambda$; kemudian Amati pergeseran $\Delta \lambda_B$ saat serat teregang atau dipanaskan.</li><li>Langkah penentuan akhir: Amati pergeseran $\Delta \lambda_B$ saat serat teregang atau dipanaskan.</li></ul>
+  <ul><li>Ruang lingkup konsep: Prinsip Fiber Bragg Grating (FBG) sebagai cermin spektral selektif.</li><li>Alur verifikasi teknis: Tentukan indeks efektif $n_{eff}$ dan periode kisi $\Lambda$; dilanjutkan Hitung $\lambda_B = 2 n_{eff} \Lambda$.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengira FBG memantulkan seluruh pita cahaya seperti cermin logam lebar.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>FBG adalah modulasi periodik indeks bias di dalam inti serat yang memantulkan tepat satu panjang gelombang sempit $\lambda_B = 2 n_{eff} \Lambda$ sementara seluruh spektrum lain diteruskan.</p>
@@ -2590,7 +2590,7 @@
   <p>Pembaca mampu menerjemahkan pergeseran panjang gelombang menjadi nilai regangan atau suhu terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Sensitivitas FBG terhadap regangan mekanis dan perubahan suhu.</li><li>Alur verifikasi teknis: Rekam nilai $\lambda_B$ awal tanpa beban pada suhu ruang; kemudian Kompensasi efek suhu memakai satu FBG acuan bebas regangan.</li><li>Langkah penentuan akhir: Kompensasi efek suhu memakai satu FBG acuan bebas regangan.</li></ul>
+  <ul><li>Ruang lingkup konsep: Sensitivitas FBG terhadap regangan mekanis dan perubahan suhu.</li><li>Alur verifikasi teknis: Rekam nilai $\lambda_B$ awal tanpa beban pada suhu ruang; dilanjutkan Ukur pergeseran $\Delta \lambda_B$ memakai interrogator optik.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menggunakan satu sensor FBG tunggal tanpa kompensasi suhu sehingga memicu salah baca regangan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada $\lambda_B = 1.550\text{ nm}$, regangan memberi sensitivitas tipikal $\sim 1{,}2\text{ pm/}\mu\varepsilon$, sedangkan suhu memberi sensitivitas $\sim 10\text{–}13\text{ pm/}^\circ\text{C}$.</p>
@@ -2622,7 +2622,7 @@
   <p>Pembaca mampu membandingkan kesederhanaan sensor intensitas terhadap presisi interferometer.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Sensor serat optik berbasis modulasi intensitas dan interferometri.</li><li>Alur verifikasi teknis: Tentukan tingkat ketelitian yang diperlukan; kemudian Pilih interferometrik untuk pengukuran akustik atau tekanan presisi.</li><li>Titik kendali utama: interferometer (Mach-Zehnder/Fabry-Perot) mendeteksi perubahan fase kecil hingga fraksi nanometer.</li></ul>
+  <ul><li>Ruang lingkup konsep: Sensor serat optik berbasis modulasi intensitas dan interferometri.</li><li>Alur verifikasi teknis: Tentukan tingkat ketelitian yang diperlukan; dilanjutkan Pilih sensor intensitas untuk batas keberadaan sederhana.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengabaikan fluktuasi daya laser sumber pada sensor berbasis intensitas tanpa jalur acuan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Sensor intensitas memanfaatkan rugi tekuk mikro atau pantulan jarak untuk biaya rendah; interferometer (Mach-Zehnder/Fabry-Perot) mendeteksi perubahan fase kecil hingga fraksi nanometer.</p>
@@ -2654,7 +2654,7 @@
   <p>Pembaca mampu memahami bagaimana seluruh panjang kabel serat dapat berperan sebagai ribuan sensor.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Penginderaan terdistribusi berbasis hamburan Rayleigh, Raman, dan Brillouin.</li><li>Alur verifikasi teknis: Pilih jenis hamburan sesuai besaran fisik (Raman untuk suhu mutlak, Brillouin untuk regangan/suhu, Rayleigh untuk getaran); kemudian Evaluasi jangkauan jarak maksimum.</li><li>Langkah penentuan akhir: Evaluasi jangkauan jarak maksimum.</li></ul>
+  <ul><li>Ruang lingkup konsep: Penginderaan terdistribusi berbasis hamburan Rayleigh, Raman, dan Brillouin.</li><li>Alur verifikasi teknis: Pilih jenis hamburan sesuai besaran fisik (Raman untuk suhu mutlak, Brillouin untuk regangan/suhu, Rayleigh untuk getaran); dilanjutkan Tentukan resolusi spasial yang dibutuhkan.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana memilih kabel berlapis terlalu longgar untuk pengukuran regangan DTSS sehingga deformasi tanah tak tersalur ke serat.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Sistem DAS (akustik/Rayleigh), DTS (suhu/Raman), dan DTSS (suhu-regangan/Brillouin) menganalisis cahaya hamburan balik untuk memantau suhu atau getaran di setiap meter pipa minyak atau kabel daya.</p>
@@ -2686,7 +2686,7 @@
   <p>Pembaca mampu menilai kelayakan sensor serat dibanding sensor elektronik pada tegangan tinggi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Keunggulan serat optik dalam lingkungan ekstrem dan kebal EMI.</li><li>Alur verifikasi teknis: Identifikasi risiko EMI, ledakan, atau korosi di lingkungan target; kemudian Bandingkan total keandalan jangka panjang.</li><li>Langkah penentuan akhir: Bandingkan total keandalan jangka panjang.</li></ul>
+  <ul><li>Ruang lingkup konsep: Keunggulan serat optik dalam lingkungan ekstrem dan kebal EMI.</li><li>Alur verifikasi teknis: Identifikasi risiko EMI, ledakan, atau korosi di lingkungan target; dilanjutkan Pilih lapisan serat khusus (polimida untuk suhu tinggi, karbon hermetik untuk kelembapan).</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana memakai serat berlapis akrilat biasa pada lingkungan bersuhu $250^\circ\text{C}$ sehingga jaket langsung meleleh.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Karena terbuat dari kaca dielektrik murni tanpa arus listrik, sensor serat kebal terhadap interferensi elektromagnetik (EMI), tahan suhu tinggi, dan aman dari percikan api di area bahan bakar.</p>
@@ -2725,7 +2725,7 @@
   <p>Pembaca mampu membandingkan kemudahan penanganan POF terhadap atenuasi yang lebih tinggi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Karakteristik serat optik plastik (PMMA) berinti besar.</li><li>Alur verifikasi teknis: Hitung $NA$ tinggi khas POF; kemudian Batasi jarak tautan pada puluhan meter (misal audio rumah, mobil, atau pabrik).</li><li>Langkah penentuan akhir: Batasi jarak tautan pada puluhan meter (misal audio rumah, mobil, atau pabrik).</li></ul>
+  <ul><li>Ruang lingkup konsep: Karakteristik serat optik plastik (PMMA) berinti besar.</li><li>Alur verifikasi teknis: Hitung $NA$ tinggi khas POF; dilanjutkan Gunakan sumber LED merah ($650\text{ nm}$) murah.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengira POF berinti $1\text{ mm}$ dapat dipakai untuk jaringan jarak kilometer antar-gedung.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>POF berbahan PMMA ($n_1 \approx 1{,}49, n_2 \approx 1{,}41$) berdiameter sangat besar ($1\text{ mm}$), lentur, mudah dipotong tanpa splicer mahal, namun memiliki atenuasi sangat tinggi ($\sim 100\text{–}200\text{ dB/km}$ di cahaya tampak).</p>
@@ -2757,7 +2757,7 @@
   <p>Pembaca mampu menilai kapasitas daya tinggi dan pencegahan kerusakan termal pada ujung serat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Serat silika berinti lebar untuk pengiriman daya laser industri.</li><li>Alur verifikasi teknis: Periksa batas kerapatan daya ambang rusak permukaan silika; kemudian Hindari debu sedikit pun di ujung serat berdaya tinggi.</li><li>Langkah penentuan akhir: Hindari debu sedikit pun di ujung serat berdaya tinggi.</li></ul>
+  <ul><li>Ruang lingkup konsep: Serat silika berinti lebar untuk pengiriman daya laser industri.</li><li>Alur verifikasi teknis: Periksa batas kerapatan daya ambang rusak permukaan silika; dilanjutkan Gunakan konektor berpendingin air (QBH) pada laser kilowatt.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menghubungkan laser daya tinggi pada konektor yang berdebu sehingga partikel membakar ujung kaca seketika.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Laser pemotong dan pengelasan menggunakan serat step-index silika berdiameter inti $100\text{–}600\,\mu\text{m}$ dengan ujung endcap kuarsa tanpa jaket guna menekan intensitas permukaan agar tak meledak.</p>
@@ -2789,7 +2789,7 @@
   <p>Pembaca mampu mengenal material non-silika untuk panjang gelombang di atas $2\,\mu\text{m}$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Serat optik untuk spektrum inframerah tengah (chalcogenide & ZBLAN).</li><li>Alur verifikasi teknis: Periksa batas jendela transparansi material kaca; kemudian Gunakan perlindungan tabung baja atau hermetik.</li><li>Titik kendali utama: serat ZBLAN (fluorida) dan kalkogenida memperluas transmisi hingga $5\text{–}12\,\mu\text{m}$ untuk spektroskopi dan bedah laser.</li></ul>
+  <ul><li>Ruang lingkup konsep: Serat optik untuk spektrum inframerah tengah (chalcogenide & ZBLAN).</li><li>Alur verifikasi teknis: Periksa batas jendela transparansi material kaca; dilanjutkan Antisipasi sifat mekanis yang lebih rapuh dan sensitif kelembapan.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana memesan patch cord silika standar untuk eksperimen spektroskopi laser $\text{CO}_2$ ($10{,}6\,\mu\text{m}$).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Silika menjadi buram di atas $\sim 2{,}2\,\mu\text{m}$ akibat serapan getaran ikatan Si-O; serat ZBLAN (fluorida) dan kalkogenida memperluas transmisi hingga $5\text{–}12\,\mu\text{m}$ untuk spektroskopi dan bedah laser.</p>
@@ -2821,7 +2821,7 @@
   <p>Pembaca mampu memahami bagaimana mengecilkan serat hingga sub-panjang gelombang memaksimalkan medan evanescent.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Serat tapered (tirus) dan nanokawat optik (optical nanofibers).</li><li>Alur verifikasi teknis: Pastikan rasio panjang tirus cukup landai (adiabatik); kemudian Evaluasi interaksi kuat dengan medium sekitar.</li><li>Langkah penentuan akhir: Evaluasi interaksi kuat dengan medium sekitar.</li></ul>
+  <ul><li>Ruang lingkup konsep: Serat tapered (tirus) dan nanokawat optik (optical nanofibers).</li><li>Alur verifikasi teknis: Pastikan rasio panjang tirus cukup landai (adiabatik); dilanjutkan Lindungi daerah tirus ultra-rapuh di dalam wadah bebas debu.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menarik serat tirus terlalu cepat dan curam sehingga mode fundamental langsung terpancar hilang.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ketika serat ditarik memanjang hingga berdiameter ratusan nanometer, sebagian besar daya cahaya merambat di luar dinding kaca sebagai gelombang evanescent sehingga sangat peka untuk sensor kimia dan optik kuantum.</p>
@@ -2853,7 +2853,7 @@
   <p>Pembaca mampu memetakan kebutuhan spektrum, jarak, daya, dan lingkungan terhadap kelas serat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Ringkasan panduan memilih jenis serat khusus.</li><li>Alur verifikasi teknis: Tentukan panjang gelombang dan jarak operasi; kemudian Validasi ketersediaan konektor dan peralatan sambung.</li><li>Langkah penentuan akhir: Validasi ketersediaan konektor dan peralatan sambung.</li></ul>
+  <ul><li>Ruang lingkup konsep: Ringkasan panduan memilih jenis serat khusus.</li><li>Alur verifikasi teknis: Tentukan panjang gelombang dan jarak operasi; dilanjutkan Cek sensitivitas polarisasi, daya, serta lingkungan suhu/tekuk.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana memilih serat eksotis mahal ketika serat standar telekomunikasi sudah memenuhi seluruh persyaratan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Gunakan G.652/G.657 untuk telekomunikasi, OM3–OM5 untuk pusat data pendek, PMF untuk interferometri, POF untuk tautan sangat pendek murah, dan kalkogenida/ZBLAN untuk inframerah tengah.</p>
@@ -2880,7 +2880,7 @@
 <details>
 <summary><h2>Bab 18: Integrasi Akhir Pandu Gelombang dan Persiapan Buku 20</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini membahas Integrasi Akhir Pandu Gelombang dan Persiapan Buku 20 melalui rangkaian materi: Peta besar seluruh arsitektur pandu gelombang serat optik, Evaluasi mandiri rumus utama pandu gelombang (checklist), Jembatan dari mode transmisi menuju mekanisme atenuasi (Buku 20), Jembatan dari kecepatan grup mode menuju dispersi (Buku 20), Penutup Buku 19 dan kesiapan masuk Buku 20 (*Atenuasi dan Dispersi*).</p>
+<p><strong>Catatan:</strong> Bab ini membahas Integrasi Akhir Pandu Gelombang dan Persiapan Buku 20 melalui rangkaian materi: Peta besar seluruh arsitektur pandu gelombang serat optik, Evaluasi mandiri rumus utama pandu gelombang (checklist), Jembatan dari mode transmisi menuju mekanisme atenuasi (Buku 20), Jembatan dari kecepatan grup mode menuju dispersi (Buku 20), Penutup Buku 19 dan kesiapan masuk Buku 20 (Atenuasi dan Dispersi).</p>
 
   <details>
   <summary><h3>A. Peta besar seluruh arsitektur pandu gelombang serat optik</h3></summary>
@@ -2892,7 +2892,7 @@
   <p>Pembaca mampu menyatukan teori sinar, gelombang, polarisasi, dan fabrikasi dalam satu kerangka.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Peta besar seluruh arsitektur pandu gelombang serat optik.</li><li>Alur verifikasi teknis: Tinjau kembali keterkaitan antara $n_1, n_2, a, \lambda$, dan bilangan $V$; kemudian Siapkan parameter dasar ini untuk studi atenuasi dan dispersi.</li><li>Langkah penentuan akhir: Siapkan parameter dasar ini untuk studi atenuasi dan dispersi.</li></ul>
+  <ul><li>Ruang lingkup konsep: Peta besar seluruh arsitektur pandu gelombang serat optik.</li><li>Alur verifikasi teknis: Tinjau kembali keterkaitan antara $n_1, n_2, a, \lambda$, dan bilangan $V$; dilanjutkan Hubungkan setiap teori dengan tolok ukur laboratorium ($\lambda_c, MFD, NA$).</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mempelajari persamaan mode terpisah tanpa menghubungkannya ke keputusan perancangan kabel nyata.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dari sudut kritis Snellius hingga mode vektor $HE/EH$, profil $GRIN$, dan teknologi $MCF/FMF$, seluruh topik Buku 19 membangun model fisik lengkap tentang bagaimana cahaya terkurung di dalam serat.</p>
@@ -2924,7 +2924,7 @@
   <p>Pembaca mampu memastikan penguasaan satuan dan makna fisik seluruh persamaan inti Buku 19.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Evaluasi mandiri rumus utama pandu gelombang (checklist).</li><li>Alur verifikasi teknis: Uji setiap rumus memakai kasus standar serat G.652D; kemudian Verifikasi konversi daya linier ke dB.</li><li>Langkah penentuan akhir: Verifikasi konversi daya linier ke dB.</li></ul>
+  <ul><li>Ruang lingkup konsep: Evaluasi mandiri rumus utama pandu gelombang (checklist).</li><li>Alur verifikasi teknis: Uji setiap rumus memakai kasus standar serat G.652D; dilanjutkan Pastikan seluruh besaran tak bersatuan seperti $V$ dan $\Delta$ dihitung benar.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana menggunakan nilai $\log$ basis natural ($\ln$) alih-alih basis 10 ($\log_{10}$) pada rumus dB.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pastikan mahir menghitung $\Delta$, $\theta_c$, $NA$, $V$, $\lambda_c$, $M$, $MFD$, rugi lateral $\alpha_{lat}$, serta frekuensi optik $\nu = c/\lambda$ tanpa tertukar radius dan diameter.</p>
@@ -2956,7 +2956,7 @@
   <p>Pembaca mampu menghubungkan keterkurungan mode dengan kehilangan daya hamburan dan tekukan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Jembatan dari mode transmisi menuju mekanisme atenuasi (Buku 20).</li><li>Alur verifikasi teknis: Tandai parameter serat yang paling sensitif terhadap redaman; kemudian Gunakan nilai dB/km sebagai masukan anggaran daya.</li><li>Langkah penentuan akhir: Gunakan nilai dB/km sebagai masukan anggaran daya.</li></ul>
+  <ul><li>Ruang lingkup konsep: Jembatan dari mode transmisi menuju mekanisme atenuasi (Buku 20).</li><li>Alur verifikasi teknis: Tandai parameter serat yang paling sensitif terhadap redaman; dilanjutkan Catat bagaimana $\lambda$ panjang menurunkan hamburan Rayleigh namun menaikkan sensitivitas tekuk.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengira atenuasi serat sama konstan di semua panjang gelombang.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Struktur kaca silika dan sebaran medan evanescent yang dibahas di sini menentukan langsung besaran hamburan Rayleigh ($\propto \lambda^{-4}$), serapan $\text{OH}^-$, serta rugi tekuk makro dan mikro di Buku 20.</p>
@@ -2965,7 +2965,7 @@
   <p>1. Tandai parameter serat yang paling sensitif terhadap redaman; 2. Catat bagaimana $\lambda$ panjang menurunkan hamburan Rayleigh namun menaikkan sensitivitas tekuk; 3. Gunakan nilai dB/km sebagai masukan anggaran daya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Hamburan Rayleigh berbanding terbalik dengan $\lambda^4$. Berapa kali lebih kecil hamburan pada $1.550\text{ nm}$ dibanding $850\text{ nm}$? <em>Kunci singkat:</em> $(1550 / 850)^4 \approx (1{,}82)^4 \approx 11{,}0$ kali lebih kecil! <em>Latihan:</em> Bandingkan nilai hamburan di $1.550\text{ nm}$ terhadap $1.310\text{ nm}$.</p>
+  <p>Hamburan Rayleigh berbanding terbalik dengan $\lambda^4$. Berapa kali lebih kecil hamburan pada $1.550\text{ nm}$ dibanding $850\text{ nm}$? <em>Kunci singkat:</em> $(1550 / 850)^4 \approx (1{,}82)^4 \approx 11{,}1$ kali lebih kecil! <em>Latihan:</em> Bandingkan nilai hamburan di $1.550\text{ nm}$ terhadap $1.310\text{ nm}$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menjembatani teori pandu gelombang ke topik utama atenuasi Buku 20.</p>
@@ -2988,7 +2988,7 @@
   <p>Pembaca mampu menghubungkan perbedaan kecepatan antar-mode dengan pelebaran pulsa digital.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Jembatan dari kecepatan grup mode menuju dispersi (Buku 20).</li><li>Alur verifikasi teknis: Tinjau kembali selisih waktu tiba antar-mode tertinggi dan terendah; kemudian Catat bahwa single-mode tetap mengalami dispersi kromatik dan PMD.</li><li>Langkah penentuan akhir: Catat bahwa single-mode tetap mengalami dispersi kromatik dan PMD.</li></ul>
+  <ul><li>Ruang lingkup konsep: Jembatan dari kecepatan grup mode menuju dispersi (Buku 20).</li><li>Alur verifikasi teknis: Tinjau kembali selisih waktu tiba antar-mode tertinggi dan terendah; dilanjutkan Hubungkan dengan profil indeks step vs graded.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana mengira menghilangkan mode ganda (memakai SMF) otomatis menghapus seluruh pelebaran pulsa.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Karena setiap mode ($LP_{lm}$) memiliki konstanta propagasi $\beta$ dan kecepatan grup $v_g$ berbeda, pulsa cahaya yang masuk bersamaan di multimode menyebar melebar di ujung penerima (dispersi intermodal).</p>
@@ -3003,7 +3003,7 @@
   <p>Subbab ini menyiapkan intuisi fisik menuju analisis dispersi penuh di Buku 20.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Analisis teknis di subbab ini melengkapi <em>Jembatan dari mode transmisi menuju mekanisme atenuasi (Buku 20)</em> dan mendasari keputusan pada <em>Penutup Buku 19 dan kesiapan masuk Buku 20 (*Atenuasi dan Dispersi*)</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Jembatan dari mode transmisi menuju mekanisme atenuasi (Buku 20)</em> dan mendasari keputusan pada <em>Penutup Buku 19 dan kesiapan masuk Buku 20 (Atenuasi dan Dispersi)</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira menghilangkan mode ganda (memakai SMF) otomatis menghapus seluruh pelebaran pulsa.</p>
@@ -3011,7 +3011,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Penutup Buku 19 dan kesiapan masuk Buku 20 (*Atenuasi dan Dispersi*)</h3></summary>
+  <summary><h3>E. Penutup Buku 19 dan kesiapan masuk Buku 20 (Atenuasi dan Dispersi)</h3></summary>
 
   <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu merangkum pencapaian belajar Buku 19 dan menentukan target lanjut.</p>
   <p><strong>Brief:</strong></p>
@@ -3020,7 +3020,7 @@
   <p>Pembaca mampu merangkum pencapaian belajar Buku 19 dan menentukan target lanjut.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep: Penutup Buku 19 dan kesiapan masuk Buku 20 (*Atenuasi dan Dispersi*).</li><li>Alur verifikasi teknis: Lakukan evaluasi mandiri pada soal komprehensif Bab 12F; kemudian Lanjutkan langsung ke Buku 20.</li><li>Langkah penentuan akhir: Lanjutkan langsung ke Buku 20.</li></ul>
+  <ul><li>Ruang lingkup konsep: Penutup Buku 19 dan kesiapan masuk Buku 20 (Atenuasi dan Dispersi).</li><li>Alur verifikasi teknis: Lakukan evaluasi mandiri pada soal komprehensif Bab 12F; dilanjutkan Pastikan seluruh istilah inti ($\theta_c, NA, V, MFD, LP_{lm}$) dipahami intuitif.</li><li>Kesiapan desain dan pencegahan kekeliruan: menghindari kondisi di mana melanjutkan ke topik komponen aktif (Buku 21) sebelum menguasai sifat propagasi pasif serat.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pembaca kini menguasai mekanisme pandu gelombang, syarat mode, polarisasi, kopel, dan struktur serat khusus sebagai landasan kokoh untuk mendalami batasan jarak dan laju bit di Buku 20.</p>
