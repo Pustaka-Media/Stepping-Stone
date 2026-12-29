@@ -45,7 +45,7 @@
   <p>Tidak membahas spektroskopi rotasi dan vibrasi (dibahas di Buku 12 dan 13).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dasar penentuan seluruh geometri molekul pada Bab 2 sampai Bab 8.</p>
+  <p>Dasar penentuan seluruh geometri molekul pada Bab 2 sampai Bab 8. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -77,7 +77,7 @@
   <p>Hanya mencakup atom pusat tunggal sederhana.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ditingkatkan menjadi bentuk molekul nyata pada Bab 2.</p>
+  <p>Ditingkatkan menjadi bentuk molekul nyata pada Bab 2. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -109,7 +109,7 @@
   <p>Pendekatan kualitatif tanpa perhitungan energi potensial penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan secara langsung anomali sudut air dan amonia di Bab 9.</p>
+  <p>Menjelaskan secara langsung anomali sudut air dan amonia di Bab 9. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -141,7 +141,7 @@
   <p>Tinjauan molekul kecil dengan satu atom pusat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi koreksi tolakan selain pasangan elektron bebas.</p>
+  <p>Melengkapi koreksi tolakan selain pasangan elektron bebas. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -173,7 +173,7 @@
   <p>Efek berbeda bila efek sterik ukuran atom besar (mis. Cl atau Br) ikut mendominasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Membantu memahami penyimpangan halus di Bab 9.</p>
+  <p>Membantu memahami penyimpangan halus di Bab 9. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -205,7 +205,7 @@
   <p>Tidak membahas teori medan kristal logam transisi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup fondasi Bab 1 sebelum masuk rincian bentuk geometri SN=2 sampai SN=6.</p>
+  <p>Menutup fondasi Bab 1 sebelum masuk rincian bentuk geometri SN=2 sampai SN=6. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -244,7 +244,7 @@
   <p>Tinjauan molekul fasa gas terisolasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi titik awal kajian hibridisasi sp di Bab 5.</p>
+  <p>Menjadi titik awal kajian hibridisasi sp di Bab 5. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -276,7 +276,7 @@
   <p>Abaikan getaran keluar bidang sesaat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Terhubung langsung dengan hibridisasi sp² di Bab 6.</p>
+  <p>Terhubung langsung dengan hibridisasi sp² di Bab 6. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -308,7 +308,7 @@
   <p>Hanya berlaku untuk empat substituen identik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan perbandingan dengan NH_3 dan H_2O.</p>
+  <p>Menyiapkan perbandingan dengan NH_3 dan H_2O. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -340,7 +340,7 @@
   <p>Tidak membahas inversi payung vibrasi terowongan amonia (Buku 12-13).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dasar analisis kepolaran NH_3 di Bab 12.</p>
+  <p>Dasar analisis kepolaran NH_3 di Bab 12. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -372,7 +372,7 @@
   <p>Fokus pada molekul fasa gas terisolasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Kunci pemahaman momen dipol besar air di Bab 13.</p>
+  <p>Kunci pemahaman momen dipol besar air di Bab 13. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -404,7 +404,7 @@
   <p>Data merujuk pada fase gas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup SN=2-4 sebelum melangkah ke hipervalen SN=5 dan 6.</p>
+  <p>Menutup SN=2-4 sebelum melangkah ke hipervalen SN=5 dan 6. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -443,7 +443,7 @@
   <p>Berlaku untuk fasa gas; PCl_5 padat membentuk ion PCl_4⁺ dan PCl_6⁻.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dasar penempatan PEB pada subbab B.</p>
+  <p>Dasar penempatan PEB pada subbab B. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -475,7 +475,7 @@
   <p>Aturan khusus bilangan sterik 5.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mencegah kesalahan umum menggambar XeF_2 bengkok.</p>
+  <p>Mencegah kesalahan umum menggambar XeF_2 bengkok. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -507,7 +507,7 @@
   <p>Hanya molekul fasa gas terisolasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Persiapan menilai polaritas molekul SN=5.</p>
+  <p>Persiapan menilai polaritas molekul SN=5. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -539,7 +539,7 @@
   <p>Tinjauan sudut tanpa dinamika pseudorotasi Berry.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi peta AX_nE_m untuk SN=5.</p>
+  <p>Melengkapi peta AX_nE_m untuk SN=5. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -571,7 +571,7 @@
   <p>Tinjauan fasa gas dan kristal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup kajian SN=5 dan melangkah ke SN=6.</p>
+  <p>Menutup kajian SN=5 dan melangkah ke SN=6. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -610,7 +610,7 @@
   <p>Berlaku untuk kompleks unsur utama non-Jahn-Teller.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Landasan struktur turunan SN=6.</p>
+  <p>Landasan struktur turunan SN=6. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -642,7 +642,7 @@
   <p>Tinjauan gas terisolasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan sifat polaritas kuat senyawa antarhalogen ini.</p>
+  <p>Menjelaskan sifat polaritas kuat senyawa antarhalogen ini. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -674,7 +674,7 @@
   <p>Tinjauan fasa gas dan padatan molekuler.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan hubungan simetri dengan kepolaran nol.</p>
+  <p>Menunjukkan hubungan simetri dengan kepolaran nol. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -706,7 +706,7 @@
   <p>Tidak membahas bilangan sterik 7 (IF_7).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup bagian murni VSEPR.</p>
+  <p>Menutup bagian murni VSEPR. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -738,7 +738,7 @@
   <p>Terbatas pada molekul berpusat tunggal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Siap melangkah menuju teori kuantum hibridisasi orbital pada Bab 5.</p>
+  <p>Siap melangkah menuju teori kuantum hibridisasi orbital pada Bab 5. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -777,7 +777,7 @@
   <p>Tidak membahas teori orbital molekul penuh (Buku 10).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dasar Bab 5 hingga Bab 8.</p>
+  <p>Dasar Bab 5 hingga Bab 8. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -809,7 +809,7 @@
   <p>Dua orbital p sisa (p_x, p_y) tetap tidak terhibridisasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi fondasi ikatan rangkap tiga asetilena.</p>
+  <p>Menjadi fondasi ikatan rangkap tiga asetilena. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -841,7 +841,7 @@
   <p>Data rata-rata molekul organik sederhana.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Penting untuk memahami keasaman hidrokarbon terminal.</p>
+  <p>Penting untuk memahami keasaman hidrokarbon terminal. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -873,7 +873,7 @@
   <p>Tinjauan hibridisasi lokal atom karbon.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Lanjut ke hibridisasi sp² pada Bab 6.</p>
+  <p>Lanjut ke hibridisasi sp² pada Bab 6. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -905,7 +905,7 @@
   <p>Tidak membahas dimerisasi BeCl_2 pada fasa padat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup kajian sp dan membuka sp² pada Bab 6.</p>
+  <p>Menutup kajian sp dan membuka sp² pada Bab 6. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -944,7 +944,7 @@
   <p>Orbital p_z tetap murni tegak lurus bidang xy.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi kerangka dasar alkena dan cincin aromatik.</p>
+  <p>Menjadi kerangka dasar alkena dan cincin aromatik. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -976,7 +976,7 @@
   <p>Abaikan distorsi vibrasi suhu tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mendasari sistem konjugasi dan benzena.</p>
+  <p>Mendasari sistem konjugasi dan benzena. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1008,7 +1008,7 @@
   <p>Hanya meninjau geometri; teori Hückel dibahas di Buku 10.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh sempurna keselarasan sp² dengan geometri.</p>
+  <p>Contoh sempurna keselarasan sp² dengan geometri. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1040,7 +1040,7 @@
   <p>Abaikan kontribusi ikatan balik π F→B ringan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan dinamika perubahan hibridisasi saat bereaksi.</p>
+  <p>Menunjukkan dinamika perubahan hibridisasi saat bereaksi. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1072,7 +1072,7 @@
   <p>Hanya pengantar delokalisasi lokal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 6 dan mengarah ke sp³ di Bab 7.</p>
+  <p>Menutup Bab 6 dan mengarah ke sp³ di Bab 7. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1111,7 +1111,7 @@
   <p>Berlaku untuk empat orbital setara.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Fondasi seluruh kimia organik jenuh dan air.</p>
+  <p>Fondasi seluruh kimia organik jenuh dan air. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1143,7 +1143,7 @@
   <p>Tidak membahas tegangan cincin kecil siklopropana secara mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh ideal hibridisasi sp³ simetris.</p>
+  <p>Contoh ideal hibridisasi sp³ simetris. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1175,7 +1175,7 @@
   <p>Tinjauan hibridisasi tak setara ringan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Koneksi kuantitatif penting menuju Bab 9.</p>
+  <p>Koneksi kuantitatif penting menuju Bab 9. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1207,7 +1207,7 @@
   <p>Rumus Coulson berlaku ideal untuk ikatan antar atom serupa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Membuka jalan analisis sudut H_2O lebih dalam di Bab 9.</p>
+  <p>Membuka jalan analisis sudut H_2O lebih dalam di Bab 9. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1239,7 +1239,7 @@
   <p>Hanya berlaku untuk atom pusat simetris tanpa tolakan sterik ekstrem.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 7 dengan alat hitung kuantitatif elegan.</p>
+  <p>Menutup Bab 7 dengan alat hitung kuantitatif elegan. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1278,7 +1278,7 @@
   <p>Model sederhana dengan batasan fisis (dibahas subbab C).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi pengetahuan klasik sebelum koreksi modern.</p>
+  <p>Melengkapi pengetahuan klasik sebelum koreksi modern. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1310,7 +1310,7 @@
   <p>Tidak membahas pemisahan medan kristal t_2g dan e_g.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Pasangan klasik untuk SF_6 dan XeF_4.</p>
+  <p>Pasangan klasik untuk SF_6 dan XeF_4. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1342,7 +1342,7 @@
   <p>Tinjauan kritis modern.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjembatani buku teks lama dengan fisika molekul terkini.</p>
+  <p>Menjembatani buku teks lama dengan fisika molekul terkini. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1374,7 +1374,7 @@
   <p>Tidak menurunkan diagram MO oktahedral penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Koneksi eksplisit kembali ke Buku 10.</p>
+  <p>Koneksi eksplisit kembali ke Buku 10. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1406,7 +1406,7 @@
   <p>Pedoman praktis lintas buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 8 dan masuk studi kasus H_2O dan NH_3.</p>
+  <p>Menutup Bab 8 dan masuk studi kasus H_2O dan NH_3. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1445,7 +1445,7 @@
   <p>Data gas bebas; di fase cair sudut sedikit berubah akibat ikatan hidrogen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi tolok ukur teori pada subbab B dan C.</p>
+  <p>Menjadi tolok ukur teori pada subbab B dan C. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1477,7 +1477,7 @@
   <p>Model orbital hibrida terlokalisasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi pemahaman VSEPR di Bab 2.</p>
+  <p>Melengkapi pemahaman VSEPR di Bab 2. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1509,7 +1509,7 @@
   <p>Data gas fasa dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi pijakan perbandingan dengan PH_3 di subbab D.</p>
+  <p>Menjadi pijakan perbandingan dengan PH_3 di subbab D. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1541,7 +1541,7 @@
   <p>Batas bawah teori VSEPR sederhana pada periode tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Bukti perlunya sudut pandang hibridisasi dan energi orbital.</p>
+  <p>Bukti perlunya sudut pandang hibridisasi dan energi orbital. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1573,7 +1573,7 @@
   <p>Analisis kualitatif kurva korelasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan VSEPR kembali ke fisika orbital molekul.</p>
+  <p>Menghubungkan VSEPR kembali ke fisika orbital molekul. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1612,7 +1612,7 @@
   <p>Pastikan konsistensi konvensi tanda saat menjumlahkan vektor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dasar evaluasi seluruh bab kepolaran 10-13.</p>
+  <p>Dasar evaluasi seluruh bab kepolaran 10-13. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1644,7 +1644,7 @@
   <p>Abaikan momen dipol kecil akibat polarisasi awan elektron atom.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Verifikasi eksperimental skala Pauling di Buku 10.</p>
+  <p>Verifikasi eksperimental skala Pauling di Buku 10. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1676,7 +1676,7 @@
   <p>Tinjauan aditif sederhana; PEB juga menyumbang dipol kecil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Kunci pembeda antara ikatan polar dan molekul polar.</p>
+  <p>Kunci pembeda antara ikatan polar dan molekul polar. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1708,7 +1708,7 @@
   <p>Menjadi alasan perlunya selalu mengecek arah vektor dipol.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh klasik kejutan kepolaran.</p>
+  <p>Contoh klasik kejutan kepolaran. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1740,7 +1740,7 @@
   <p>Khusus konfigurasi geometri dasar tanpa distorsi luar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 10 dan menyiapkan evaluasi gaya antar molekul.</p>
+  <p>Menutup Bab 10 dan menyiapkan evaluasi gaya antar molekul. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1779,7 +1779,7 @@
   <p>Khusus isomer alkena kaku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Aplikasi langsung vektor dipol pada kimia organik.</p>
+  <p>Aplikasi langsung vektor dipol pada kimia organik. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1811,7 +1811,7 @@
   <p>Deviasi kecil pada orto akibat tolakan sterik antar gugus Cl berdekatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh elegan trigonometri pada kimia.</p>
+  <p>Contoh elegan trigonometri pada kimia. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1843,7 +1843,7 @@
   <p>Abaikan efek ikatan hidrogen alkohol di sini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjembatani struktur ruang ke kelarutan makroskopik.</p>
+  <p>Menjembatani struktur ruang ke kelarutan makroskopik. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1875,7 +1875,7 @@
   <p>Tinjauan makroskopik tanpa entropi pencampuran rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan besaran vektor mikroskopik ke laboratorium kimia.</p>
+  <p>Menghubungkan besaran vektor mikroskopik ke laboratorium kimia. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1907,7 +1907,7 @@
   <p>Tidak mencakup teori ikatan hidrogen kuat secara khusus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup kajian dampak kepolaran pada fase materi.</p>
+  <p>Menutup kajian dampak kepolaran pada fase materi. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1946,7 +1946,7 @@
   <p>Hanya membahas elemen simetri dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dasar penentuan grup titik di Bab 13.</p>
+  <p>Dasar penentuan grup titik di Bab 13. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -1978,7 +1978,7 @@
   <p>Tinjauan visual dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Kunci identifikasi kiralitas dan polaritas.</p>
+  <p>Kunci identifikasi kiralitas dan polaritas. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2010,7 +2010,7 @@
   <p>Tinjauan tanpa sumbu rotasi tak sejati S_n penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Syarat seleksi spektroskopi (mutual exclusion rule).</p>
+  <p>Syarat seleksi spektroskopi (mutual exclusion rule). Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2042,7 +2042,7 @@
   <p>Alat cepat tanpa perlu hitung sudut atau vektor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ringkasan elegan dari Bab 10.</p>
+  <p>Ringkasan elegan dari Bab 10. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2074,7 +2074,7 @@
   <p>Tinjauan pengantar stereokimia dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Penerapan lanjut bentuk 3D tetrahedral.</p>
+  <p>Penerapan lanjut bentuk 3D tetrahedral. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2113,7 +2113,7 @@
   <p>Tidak membahas tabel karakter.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Klasifikasi cepat untuk Bab 14.</p>
+  <p>Klasifikasi cepat untuk Bab 14. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2145,7 +2145,7 @@
   <p>Berlaku untuk geometri setimbang dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Standar penulisan di literatur fisika molekul.</p>
+  <p>Standar penulisan di literatur fisika molekul. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2177,7 +2177,7 @@
   <p>Tidak membahas penurunan simetri akibat getaran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mempermudah klasifikasi sifat optik molekul.</p>
+  <p>Mempermudah klasifikasi sifat optik molekul. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2209,7 +2209,7 @@
   <p>Khusus geometri simetri sempurna.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan geometri ke aturan seleksi spektroskopi.</p>
+  <p>Menghubungkan geometri ke aturan seleksi spektroskopi. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2241,7 +2241,7 @@
   <p>Mencakup grup utama yang muncul di kimia fisika dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup bagian simetri sebelum metode penentuan eksperimen.</p>
+  <p>Menutup bagian simetri sebelum metode penentuan eksperimen. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2280,7 +2280,7 @@
   <p>Terbatas pada zat yang dapat dikristalkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memverifikasi prediksi sudut VSEPR pada fasa padat.</p>
+  <p>Memverifikasi prediksi sudut VSEPR pada fasa padat. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2312,7 +2312,7 @@
   <p>Membutuhkan data kurva hamburan teoretis untuk ekstraksi sudut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menegaskan kesesuaian data eksperimen Bab 9.</p>
+  <p>Menegaskan kesesuaian data eksperimen Bab 9. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2344,7 +2344,7 @@
   <p>Memerlukan fasilitas reaktor riset atau sumber spallation.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Verifikasi presisi tinggi geometri hidrida.</p>
+  <p>Verifikasi presisi tinggi geometri hidrida. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2376,7 +2376,7 @@
   <p>Khusus validasi konteks pengukuran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghindari salah tafsir data difraksi.</p>
+  <p>Menghindari salah tafsir data difraksi. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2408,7 +2408,7 @@
   <p>Mematuhi batas cakupan resmi buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Jembatan ke buku selanjutnya.</p>
+  <p>Jembatan ke buku selanjutnya. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2447,7 +2447,7 @@
   <p>Tinjauan datar sebelum konformasi menekuk.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperlihatkan keterbatasan sudut kaku sp³.</p>
+  <p>Memperlihatkan keterbatasan sudut kaku sp³. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2479,7 +2479,7 @@
   <p>Model kualitatif Coulson-Moffitt.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Koneksi menarik ke rumus karakter s Bab 7.</p>
+  <p>Koneksi menarik ke rumus karakter s Bab 7. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2511,7 +2511,7 @@
   <p>Tidak membahas konformasi kapal (boat) secara mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh sukses fleksibilitas geometri sp³.</p>
+  <p>Contoh sukses fleksibilitas geometri sp³. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2543,7 +2543,7 @@
   <p>Data entalpi pembakaran fase gas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Verifikasi kuantitatif model VSEPR siklik.</p>
+  <p>Verifikasi kuantitatif model VSEPR siklik. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2575,7 +2575,7 @@
   <p>Tinjauan singkat struktur cincin.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 15 dan masuk topik delokalisasi sudut.</p>
+  <p>Menutup Bab 15 dan masuk topik delokalisasi sudut. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2614,7 +2614,7 @@
   <p>Hanya meninjau aspek geometri lokal peptida.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Jembatan menarik ke biofisika molekuler.</p>
+  <p>Jembatan menarik ke biofisika molekuler. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2646,7 +2646,7 @@
   <p>Tinjauan singkat tanpa biokimia rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh nyata kekuatan konsep hibridisasi.</p>
+  <p>Contoh nyata kekuatan konsep hibridisasi. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2678,7 +2678,7 @@
   <p>Tidak membahas mekanisme replikasi DNA.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menegaskan keseragaman prinsip fisika molekul.</p>
+  <p>Menegaskan keseragaman prinsip fisika molekul. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2710,7 +2710,7 @@
   <p>Tinjauan polimer linier ideal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Penerapan langsung geometri alkana Bab 7.</p>
+  <p>Penerapan langsung geometri alkana Bab 7. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2742,7 +2742,7 @@
   <p>Hanya pengantar; mekanisme pita dibahas di fisika zat padat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 16 dengan contoh modern.</p>
+  <p>Menutup Bab 16 dengan contoh modern. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2781,7 +2781,7 @@
   <p>Abaikan rotasi bebas sumbu C-C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Keterampilan dasar wajib analisis organik.</p>
+  <p>Keterampilan dasar wajib analisis organik. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2813,7 +2813,7 @@
   <p>Tinjauan gas terisolasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menerangkan kejelasan korelasi SN → hibridisasi.</p>
+  <p>Menerangkan kejelasan korelasi SN → hibridisasi. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2845,7 +2845,7 @@
   <p>Penjelasan ringkas resonansi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mencegah jebakan melabeli oksigen resonansi sebagai sp³.</p>
+  <p>Mencegah jebakan melabeli oksigen resonansi sebagai sp³. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2877,7 +2877,7 @@
   <p>Abaikan struktur kristal es peroksida.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh penting peran sudut dihedral.</p>
+  <p>Contoh penting peran sudut dihedral. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2909,7 +2909,7 @@
   <p>Berlaku untuk seluruh molekul kovalen biasa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat verifikasi praktis yang sangat berguna.</p>
+  <p>Alat verifikasi praktis yang sangat berguna. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2948,7 +2948,7 @@
   <p>Pengantar konseptual tanpa penurunan algoritma BFGS.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan VSEPR ke dunia riset modern.</p>
+  <p>Menghubungkan VSEPR ke dunia riset modern. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -2980,7 +2980,7 @@
   <p>Alternatif populer terhadap koordinat Kartesius (x,y,z).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Keterampilan dasar pemodelan molekul.</p>
+  <p>Keterampilan dasar pemodelan molekul. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -3012,7 +3012,7 @@
   <p>Hanya perbandingan tingkat akurasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan kesinambungan teori klasik dan modern.</p>
+  <p>Menunjukkan kesinambungan teori klasik dan modern. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -3044,7 +3044,7 @@
   <p>Sensitif terhadap pilihan basis set.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi pembahasan dipol Bab 10.</p>
+  <p>Melengkapi pembahasan dipol Bab 10. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -3076,7 +3076,7 @@
   <p>Pemindaian 1D kaku tanpa relaksasi penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Penutup bagian metode komputasi.</p>
+  <p>Penutup bagian metode komputasi. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -3115,7 +3115,7 @@
   <p>Klarifikasi terminologi baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghindari pengurangan nilai pada evaluasi.</p>
+  <p>Menghindari pengurangan nilai pada evaluasi. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -3147,7 +3147,7 @@
   <p>Langkah wajib sebelum menerapkan VSEPR.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Penyelamat akurasi struktur Lewis.</p>
+  <p>Penyelamat akurasi struktur Lewis. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -3179,7 +3179,7 @@
   <p>Khusus bilangan sterik 5.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mencegah galat berulang pada soal hipervalen.</p>
+  <p>Mencegah galat berulang pada soal hipervalen. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -3211,7 +3211,7 @@
   <p>Validasi konseptual penting.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengunci pemahaman Bab 10.</p>
+  <p>Mengunci pemahaman Bab 10. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -3243,7 +3243,7 @@
   <p>Kaidah lanjutan hibridisasi organik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup daftar jebakan tersering.</p>
+  <p>Menutup daftar jebakan tersering. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -3282,7 +3282,7 @@
   <p>Rangkuman operasional utama buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyusun kerangka berpikir lengkap bagi siswa.</p>
+  <p>Menyusun kerangka berpikir lengkap bagi siswa. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -3314,7 +3314,7 @@
   <p>Data pada fasa gas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sintesis komparatif lintas bab.</p>
+  <p>Sintesis komparatif lintas bab. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -3346,7 +3346,7 @@
   <p>Kajian struktur fasa gas/kristal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi penguasaan senyawa anorganik.</p>
+  <p>Melengkapi penguasaan senyawa anorganik. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -3378,7 +3378,7 @@
   <p>Menghindari tumpang tindih dengan spektroskopi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Integrasi solid menuju buku berikutnya.</p>
+  <p>Integrasi solid menuju buku berikutnya. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
@@ -3410,7 +3410,7 @@
   <p>Tidak menambah bahasan spektroskopi di sini sesuai batas cakupan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Penutup resmi Blueprint Buku 11.</p>
+  <p>Penutup resmi Blueprint Buku 11. Sumber rujukan: Atkins, de Paula, &amp; Keeler (2022/2023), Atkins' Physical Chemistry, 12th ed. (ISBN 978-0-19-884781-6).</p>
 
   </details>
 
