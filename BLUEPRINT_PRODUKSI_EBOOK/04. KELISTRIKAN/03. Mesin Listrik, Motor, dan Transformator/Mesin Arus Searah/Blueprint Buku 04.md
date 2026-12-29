@@ -60,7 +60,7 @@
   <h4>Poin bahasan</h4><p>Teori kontak listrik geser (sliding electrical contact) dan jembatan konduksi mikroskopis [S3]; peran kelembapan udara dan film oksida dalam mencegah pengelasan mikro (micro-welding) dan keausan abrasif [S2]; distribusi arus antar-sikat paralel [S4].</p>
   <h4>Definisi &amp; notasi</h4><p>A_nom = luas muka nominal sikat (cm²); A_eff = luas kontak nyata (mm²); J_b = rapat arus sikat (A/cm²).</p>
   <h4>Rumus &amp; prosedur</h4><p>J_b = I_a / (jumlah jalur sikat satu polaritas × A_nom).</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor DC dengan arus jangkar I_a = 120 A memiliki 4 sikat positif paralel; tiap sikat berukuran 25 mm × 32 mm (A_nom = 8,0 cm²). Rapat arus nominal J_b = 120 / (4 × 8,0) = 3,75 A/cm² (dalam rentang aman sikat elektrografit 8–12 A/cm²). Latihan: hitung J_b jika salah satu dari 4 sikat macet di dudukannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC dengan arus jangkar I_a = 120 A memiliki 4 sikat positif paralel; tiap sikat berukuran 25 mm × 32 mm (A_nom = 8,0 cm²). Rapat arus nominal J_b = 120 / (4 × 8,0) = 3,75 A/cm² (berada di batas bawah operasi aman untuk mempertahankan patina, sedangkan rentang beban nominal sikat elektrografit umumnya 5–12 A/cm²). Latihan: hitung J_b jika salah satu dari 4 sikat macet di dudukannya.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas detail struktur kristal atomik grafit.</p>
   <h4>Keterkaitan</h4><p>Dasar bagi Bab 4 (patina) dan Bab 5 (rugi kontak).</p>
   <h4>Kesalahan umum</h4><p>Menganggap seluruh luas penampang sikat bersentuhan rata 100% dengan tembaga setiap saat.</p>
@@ -283,7 +283,7 @@
   <h4>Poin bahasan</h4><p>Rentang rapat arus ideal sikat elektrografit (umumnya 5–12 A/cm², batas bawah sekitar 3–4 A/cm² untuk mempertahankan patina) [S2]; dampak underloading (patina tipis lalu tergores) vs overloading (suhu melonjak dan patina pecah) [S3]; praktik sementara mengangkat sebagian sikat (de-brushing) secara simetris [S4].</p>
   <h4>Definisi &amp; notasi</h4><p>J_b = I_a / A_total_positif (A/cm²).</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan de-brushing sementara: hanya diperbolehkan dengan melepas pasangan positif dan negatif secara seimbang untuk menaikkan J_b kembali ke atas 4 A/cm².</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor DC 200 A memiliki 4 sikat positif paralel (masing-masing 10 cm², total 40 cm²). Saat pabrik beroperasi lambat selama 6 bulan, arus motor rata-rata hanya 80 A (J_b = 2,0 A/cm² — terlalu rendah sehingga patina hilang dan komutator berderit). Dengan melepas 2 sikat secara simetris (1 positif, 1 negatif? Tidak—harus simetris per kutub!), J_b kembali naik ke 4,0 A/cm². Latihan: sebutkan risiko jika hanya melepas sikat di kutub positif saja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC 200 A memiliki 4 sikat positif paralel (masing-masing 10 cm², total 40 cm²). Saat pabrik beroperasi lambat selama 6 bulan, arus motor rata-rata hanya 80 A (J_b = 2,0 A/cm² — terlalu rendah sehingga patina hilang dan komutator berderit). Dengan melepas 2 sikat secara simetris per kutub (menyisakan 2 sikat positif berluas total 20 cm²), rapat arus J_b kembali naik ke 4,0 A/cm². Latihan: sebutkan risiko jika hanya melepas sikat di kutub positif saja.</p>
   <h4>Batas Cakupan</h4><p>Tindakan mengangkat sikat hanya solusi operasional sementara dan harus dikembalikan sebelum beban penuh.</p>
   <h4>Keterkaitan</h4><p>Mengaitkan Bab 1.C dengan pengelolaan beban aktual di pabrik.</p>
   <h4>Kesalahan umum</h4><p>Membiarkan motor DC berukuran terlalu besar (oversized) berjalan pada arus 10% terus-menerus selama bertahun-tahun.</p>
@@ -422,7 +422,7 @@
   <h4>Tujuan</h4><p>Melakukan pengukuran gaya pegas dengan pita kertas tipis dan membaca skala tepat saat kertas mulai lepas.</p>
   <h4>Poin bahasan</h4><p>Teknik strip kertas tipis di bawah sikat untuk menentukan titik pelepasan gaya normal [S2]; posisi tarik sejajar arah gerak sikat di dalam kotak holder [S5]; pencatatan hasil seluruh sikat dalam tabel pembandingan [S4].</p>
   <h4>Definisi &amp; notasi</h4><p>F_pull = gaya tarik pada spring scale (N atau kgf); 1 kgf ≈ 9,81 N.</p>
-  <h4>Rumus &amp; prosedur</h4><p>P_b = F_pull / A_nom (periksa agar arah tarik sejajar sumbu sikat, tidak miring menimbulkan gesekan dinding kotak).</p>
+  <h4>Rumus &amp; prosedur</h4><p>P_b = (F_pull / A_nom) × 10 (dengan F_pull dalam Newton, A_nom dalam cm², dan P_b dalam kPa; periksa agar arah tarik sejajar sumbu sikat, tidak miring menimbulkan gesekan dinding kotak).</p>
   <h4>Contoh &amp; latihan</h4><p>Teknisi menyelipkan pita kertas kalkir di antara komutator dan sikat, lalu menarik spring scale perlahan tegak lurus ke atas sampai kertas tepat bisa digeser. Terbaca 1,15 kgf (11,3 N) untuk sikat 6,0 cm², sehingga P_b = 18,8 kPa. Latihan: sebutkan kesalahan umum jika menarik pegas dari posisi terlalu jauh ke luar tanpa sikat terpasang.</p>
   <h4>Batas Cakupan</h4><p>Pengukuran selalu dilakukan dalam kondisi motor mati dan terkunci LOTO.</p>
   <h4>Keterkaitan</h4><p>Prosedur operasional untuk memastikan keseragaman Bab 6.D.</p>
@@ -1162,7 +1162,7 @@
   <h4>Poin bahasan</h4><p>Penggunaan clamp meter DC (Hall-effect) skala rendah-menengah pada masing-masing kabel pigtail [S2]; kehati-hatian agar penjepit tidak menyentuh bagian bertegangan lain atau komponen berputar [S4]; evaluasi korelasi antara arus pigtail dan tekanan pegas [S5].</p>
   <h4>Definisi &amp; notasi</h4><p>I_avg = I_total_lengan / jumlah sikat paralel; %dev = |I_i - I_avg| / I_avg × 100%.</p>
   <h4>Rumus &amp; prosedur</h4><p>Batas penerimaan sehat: deviasi arus antar-sikat pada satu lengan maksimal ±15%–20%.</p>
-  <h4>Contoh &amp; latihan</h4><p>Lengan sikat positif berarus 160 A dengan 4 sikat paralel (I_avg = 40 A) terbaca: 38 A, 42 A, 44 A, dan 36 A. Deviasi maksimum hanya +10% (sangat sehat!). Sebaliknya bila terbaca 58 A dan 22 A, perlu segera memeriksa tekanan pegas dan kebersihan holder. Latihan: sebutkan syarat keselamatan utama sebelum membuka jendela inspeksi untuk pengukuran clamp meter.</p>
+  <h4>Contoh &amp; latihan</h4><p>Lengan sikat negatif berarus 210 A dengan 6 sikat paralel (I_avg = 35 A) terbaca: 33 A, 36 A, 38 A, 34 A, 35 A, dan 34 A. Deviasi maksimum hanya +8,6% (sangat sehat). Sebaliknya bila dua sikat terbaca 48 A dan 22 A (deviasi ±37,1%), perlu segera memeriksa tekanan pegas dan kebersihan holder. Latihan: sebutkan syarat keselamatan utama sebelum membuka jendela inspeksi untuk pengukuran clamp meter.</p>
   <h4>Batas Cakupan</h4><p>Hanya dilakukan oleh teknisi terlatih dengan APD tahan busur api (arc-flash).</p>
   <h4>Keterkaitan</h4><p>Memverifikasi keseragaman mekanis Bab 6 dan Bab 7 dalam kondisi dinamis.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan tang ampere AC biasa untuk mengukur arus pigtail DC sehingga selalu membaca nol.</p>
