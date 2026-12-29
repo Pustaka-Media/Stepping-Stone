@@ -26,6 +26,7 @@
 
 
 
+
 <details>
 <summary><h2>Bab 1: Prinsip Kerja Motor DC dan Gaya Lorentz</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membangun landasan konversi energi listrik arus searah menjadi torsi mekanis pada konduktor jangkar serta peran GGL lawan.</p>
@@ -273,7 +274,7 @@
   <h4>Poin bahasan</h4><p>Persamaan fluks resultan <em>Φ<sub>net</sub></em> = <em>Φ<sub>sh</sub></em> − <em>Φ<sub>se</sub></em> [S1]; fenomena kenaikan kecepatan seiring pertambahan beban hingga titik kritis [S6]; risiko pembalikan arah putar mendadak saat start jika belitan seri tidak di-bypass [S4]; alasan motor diferensial hampir tidak pernah dipakai di industri modern [S2].</p>
   <h4>Definisi &amp; notasi</h4><p>Selisih fluks <em>Φ<sub>net</sub></em> = <em>Φ<sub>sh</sub></em> − <em>Φ<sub>se</sub></em> (Wb); batas arus ketidakstabilan <em>I<sub>crit</sub></em> (A).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika <em>Φ<sub>se</sub></em> mendekati <em>Φ<sub>sh</sub></em> saat arus start tinggi, fluks bersih mendekati nol sehingga torsi runtuh dan kecepatan berusaha melompat ekstrem.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor memiliki <em>Φ<sub>sh</sub></em> = 0,020 Wb dan pada beban penuh <em>Φ<sub>se</sub></em> = 0,004 Wb (tersisa 0,016 Wb). Jika terjadi beban lebih 3× arus nominal, <em>Φ<sub>se</sub></em> mencapai 0,012 Wb sehingga <em>Φ<sub>net</sub></em> menyusut tinggal 0,008 Wb (40% nominal), memicu lonjakan kecepatan dan arus berbahaya. Latihan: Sebutkan satu prosedur uji arah putaran sederhana untuk memastikan motor kompon terpasang kumulatif bukan diferensial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor memiliki <em>Φ<sub>sh</sub></em> = 0,020 Wb dan pada beban penuh <em>Φ<sub>se</sub></em> = 0,004 Wb (tersisa 0,016 Wb). Jika terjadi beban lebih 3× arus nominal, <em>Φ<sub>se</sub></em> mencapai 0,012 Wb sehingga <em>Φ<sub>net</sub></em> menyusut tinggal 0,008 Wb (50% dari fluks beban penuh atau 40% dari fluks shunt tanpa beban), memicu lonjakan kecepatan dan arus berbahaya. Latihan: Sebutkan satu prosedur uji arah putaran sederhana untuk memastikan motor kompon terpasang kumulatif bukan diferensial.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup perancangan sistem kontrol kompensasi diferensial laboratorium.</p>
   <h4>Keterkaitan</h4><p>Menjadi peringatan teknis langsung saat membandingkan kurva <em>T</em>–<em>n</em> di Bab 4.D.</p>
   <h4>Kesalahan umum</h4><p>Mengira kenaikan kecepatan saat beban naik adalah tanda efisiensi tinggi padahal gejala bahaya diferensial.</p>
@@ -1069,7 +1070,7 @@
   <h4>Poin bahasan</h4><p>Fungsi compensating winding menghilangkan distorsi fluks tepat di bawah sepatu kutub [S1]; aplikasi wajib pada motor DC rolling mill, derek besar, dan motor traksi dengan perubahan beban cepat [S4]; pencegahan flashover antar-segmen komutator [S6].</p>
   <h4>Definisi &amp; notasi</h4><p>Z_cw = jumlah konduktor belitan kompensasi per kutub; <em>I<sub>a</sub></em> = arus jangkar (A); A = jumlah jalur paralel; Z = konduktor jangkar total; P = jumlah kutub.</p>
   <h4>Rumus &amp; prosedur</h4><p>N_cw = (rasio busur kutub / kisar kutub) × (Z / (2 A P)) (lilitan seri dengan jangkar per kutub).</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor DC 6-kutub, belitan lap (A = 6), memiliki Z = 720 konduktor jangkar dengan rasio busur kutub terhadap kisar kutub sebesar 0,70. Jumlah konduktor kompensasi per kutub ≈ 0,70 × (720 / (2×6)) = 42 konduktor (atau 21 lilitan penuh). Latihan: jelaskan mengapa belitan kompensasi tidak diperlukan pada motor DC kecil 1 kW.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC 6-kutub, belitan lap (A = 6), memiliki Z = 720 konduktor jangkar dengan rasio busur kutub terhadap kisar kutub sebesar 0,70. Jumlah konduktor kompensasi per kutub ≈ 0,70 × (720 / (6 × 6)) = 14 konduktor (atau 7 lilitan penuh per kutub, sesuai rumus <em>N<sub>cw</sub></em> = 0,70 × 720 / (2 × 6 × 6) = 7). Latihan: jelaskan mengapa belitan kompensasi tidak diperlukan pada motor DC kecil 1 kW.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan fokus pada konsep elektromagnetik dan estimasi lilitan; manufaktur alur sepatu kutub di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 15.B untuk motor DC berdaya besar dan dinamika tinggi.</p>
   <h4>Kesalahan umum</h4><p>Menganggap interpole saja sudah cukup untuk mencegah flashover pada motor DC rolling mill berbeban kejut ekstrem.</p>
