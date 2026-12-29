@@ -6,21 +6,22 @@
 <strong>Identitas Buku:</strong> Buku 03 (No. 96 Master Tracker)<br>
 <strong>Judul Buku:</strong> Motor DC: Karakteristik dan Kecepatan<br>
 <strong>Cakupan Utama:</strong> Motor seri (kecepatan tinggi, torsi awal besar); shunt (kecepatan konstan); kompon; speed regulation; torque-speed curve.<br>
-<strong>Batas Cakupan Lintas Buku:</strong> Buku ini membahas prinsip kerja, karakteristik torsi-kecepatan, regulasi kecepatan, pengendalian kecepatan klasik (tahanan jangkar, fluks medan, tegangan jangkar), starting, pengereman listrik, pembalikan arah putar, pengujian, proteksi, dan pemilihan motor DC. <strong>TIDAK</strong> membahas VFD dan kendali elektronika daya modern (dibahas di rumpun Penggerak Elektrik dan Kontrol Motor), <strong>TIDAK</strong> membahas perancangan generator DC secara mendalam (dibahas pada Buku 02), dan <strong>TIDAK</strong> membahas pemeliharaan fisik komutator serta sikat karbon secara mendalam (dibahas pada Buku 04).</p>
+<strong>Batas Cakupan Lintas Buku:</strong> Buku ini membahas prinsip kerja, karakteristik torsi-kecepatan, pemodelan dinamis dasar, regulasi kecepatan, pengendalian kecepatan klasik (tahanan jangkar, fluks medan, tegangan jangkar), starting, pengereman listrik, pembalikan arah putar, pengujian, proteksi, dan pemilihan motor DC. <strong>TIDAK</strong> membahas VFD dan kendali elektronika daya modern (dibahas di rumpun Penggerak Elektrik dan Kontrol Motor), <strong>TIDAK</strong> membahas perancangan generator DC secara mendalam (dibahas pada Buku 02), dan <strong>TIDAK</strong> membahas pemeliharaan fisik komutator serta sikat karbon secara mendalam (dibahas pada Buku 04).</p>
 
 <details>
 <summary><h2>Daftar Sumber Acuan Utama ([S1]–[S6])</h2></summary>
 <ul>
-<li><strong>[S1]</strong> Chapman, S. J. (2012). <em>Electric Machinery Fundamentals</em> (5th ed.). McGraw-Hill Education. (Rujukan utama teori motor DC, karakteristik torsi-kecepatan, reaksi jangkar, dan rugi-rugi).</li>
-<li><strong>[S2]</strong> IEEE Std 113-1985. <em>IEEE Guide: Test Procedures for Direct-Current Machines</em>. Tersedia di: https://www.scribd.com/document/799752277/IEEE-std-113-1985</li>
+<li><strong>[S1]</strong> Chapman, S. J. (2012). <em>Electric Machinery Fundamentals</em> (5th ed.). McGraw-Hill Education. (Rujukan utama teori motor DC, karakteristik torsi-kecepatan, pemodelan dinamis, reaksi jangkar, dan rugi-rugi).</li>
+<li><strong>[S2]</strong> IEEE Std 113-1985 (R1991). <em>IEEE Guide: Test Procedures for Direct-Current Machines</em>. IEEE (DOI: 10.1109/IEEESTD.1985.82265; salinan referensi: https://www.scribd.com/document/799752277/IEEE-std-113-1985).</li>
 <li><strong>[S3]</strong> IEC 60034-1:2017. <em>Rotating Electrical Machines — Part 1: Rating and Performance</em>. International Electrotechnical Commission. (Standar siklus kerja S1–S5, kelas isolasi termal B/F/H, pendinginan IC, dan batas kenaikan suhu).</li>
 <li><strong>[S4]</strong> ElectricalEasy. (2014). <em>Speed Control Methods of DC Motor</em>. Tersedia di: https://www.electricaleasy.com/2014/01/speed-control-methods-of-dc-motor.html</li>
-<li><strong>[S5]</strong> Megger. <em>Guide to Low Voltage Motor Testing</em> (Application Note). Tersedia di: https://www.tunasdielektrika.com/v2/Pdfs/megger/application_note/Guide%20to%20low%20voltage%20Motor%20Testing.pdf</li>
+<li><strong>[S5]</strong> Megger. <em>Guide to Low Voltage Motor Testing</em> (Application Note). Salinan distribusi teknis: https://www.tunasdielektrika.com/v2/Pdfs/megger/application_note/Guide%20to%20low%20voltage%20Motor%20Testing.pdf</li>
 <li><strong>[S6]</strong> NIT-EDU. (2021). <em>Chapter 30: Speed Control of DC Motors</em>. Tersedia di: https://nit-edu.org/wp-content/uploads/2021/09/ch-30-Speed-control-of-dc-motors.pdf (pendamping: Tanzania Journal of Engineering and Technology, https://commons.udsm.ac.tz/cgi/viewcontent.cgi?article=1002&amp;context=tjet).</li>
 </ul>
 </details>
 
 <h2>Daftar Bab Buku 03</h2>
+
 
 
 <details>
@@ -47,7 +48,7 @@
   <h4>Poin bahasan</h4><p>Hukum Faraday-Lenz pada konduktor jangkar berputar [S1]; persamaan konstanta mesin <em>K<sub>a</sub></em> = (<em>P</em> × <em>Z</em>) / (2π × <em>a</em>) [S6]; hubungan proporsional antara <em>E<sub>b</sub></em>, fluks per kutub, dan kecepatan sudut [S2]; kondisi saat start ketika <em>n</em> = 0 sehingga <em>E<sub>b</sub></em> = 0 [S4].</p>
   <h4>Definisi &amp; notasi</h4><p>GGL lawan <em>E<sub>b</sub></em> (V); fluks per kutub <em>Φ</em> (Wb); kecepatan sudut <em>ω</em> (rad/s); kecepatan putar <em>n</em> (rpm); jumlah jalur paralel <em>a</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p><em>E<sub>b</sub></em> = <em>K<sub>a</sub></em> × <em>Φ</em> × <em>ω</em> = (<em>P</em> × <em>Φ</em> × <em>Z</em> × <em>n</em>) / (60 × <em>a</em>). Arus jangkar kondisi mantap: <em>I<sub>a</sub></em> = (<em>V<sub>t</sub></em> − <em>E<sub>b</sub></em>) / <em>R<sub>a</sub></em>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor 4 kutub berbelitan gelombang (<em>a</em> = 2) dengan <em>Z</em> = 480 konduktor, <em>Φ</em> = 0,025 Wb, berputar pada <em>n</em> = 1.200 rpm menghasilkan <em>E<sub>b</sub></em> = (4 × 0,025 × 480 × 1.200) / (60 × 2) = 480 V.200 / 120 = 480 V. Jika diberi <em>V<sub>t</sub></em> = 500 V dan <em>R<sub>a</sub></em> = 0,5 Ω, maka <em>I<sub>a</sub></em> = (500 − 480) / 0,5 = 40 A. Latihan: Hitung <em>E<sub>b</sub></em> jika kecepatan turun ke 1.000 rpm pada fluks tetap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor 4 kutub berbelitan gelombang (<em>a</em> = 2) dengan <em>Z</em> = 480 konduktor, <em>Φ</em> = 0,025 Wb, berputar pada <em>n</em> = 1.200 rpm menghasilkan <em>E<sub>b</sub></em> = (4 × 0,025 × 480 × 1.200) / (60 × 2) = 57.600 / 120 = 480 V. Jika diberi <em>V<sub>t</sub></em> = 500 V dan <em>R<sub>a</sub></em> = 0,5 Ω, maka <em>I<sub>a</sub></em> = (500 − 480) / 0,5 = 40 A. Latihan: Hitung <em>E<sub>b</sub></em> jika kecepatan turun ke 1.000 rpm pada fluks tetap.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas desain fisik alur jangkar dan isolasi slot (dibahas pada rumpun desain mesin).</p>
   <h4>Keterkaitan</h4><p>Melanjutkan hukum induksi Bab 1.A menuju rangkaian ekivalen motor pada Bab 1.C.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan tanda minus pada <em>V<sub>t</sub></em> − <em>E<sub>b</sub></em> sehingga menyimpulkan arus jangkar selalu naik saat rotor berputar makin cepat.</p>
@@ -136,17 +137,17 @@
   <h4>Kesalahan umum</h4><p>Menggambar kurva torsi-kecepatan motor shunt melengkung hiperbolis seperti karakteristik motor seri.</p>
   </details>
   <details>
-  <summary><h3>D. Bahaya pemutusan rangkaian medan shunt saat beroperasi (runaway)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada risiko lonjakan kecepatan ekstrem apabila arus medan hilang ketika jangkar masih bertegangan.</p>
+  <summary><h3>D. Konsekuensi mekanis kehilangan eksitasi medan pada motor shunt</h3></summary>
+  <p><strong>Catatan:</strong> Membahas dampak mekanis dasar pada rotor ketika arus medan shunt terputus saat motor berputar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan mekanisme runaway motor shunt dan menentukan proteksi minimum yang wajib dipasang.</p>
-  <h4>Poin bahasan</h4><p>Persamaan kecepatan <em>n</em> berbanding terbalik dengan fluks <em>Φ</em> [S1]; bahaya gaya sentrifugal merusak lilitan jangkar saat <em>Φ</em> mendekati nol (fluks sisa saja) [S2]; fungsi relai kehilangan medan (<em>field failure relay</em>) dan koil penahan NVC pada starter [S5]; larangan memasang sakelar atau sekring biasa tunggal pada jalur medan tanpa interlock [S3].</p>
-  <h4>Definisi &amp; notasi</h4><p>Kecepatan runaway teoritis <em>n<sub>run</sub></em> (rpm); fluks sisa <em>Φ<sub>res</sub></em> (% dari nominal); batas kecepatan lebih mekanis (overspeed).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika fluks turun dari 100% menjadi fluks sisa 5% tanpa beban mekanis, kecepatan teoritis berusaha melonjak mendekati 20× kecepatan nominal sebelum dibatasi gesekan atau kegagalan mekanis rotor.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor shunt 1.200 rpm bekerja pada beban ringan dengan <em>E<sub>b</sub></em> hampir sama dengan <em>V<sub>t</sub></em>. Putusnya kabel reostat medan menurunkan fluks efektif menjadi 10% nominal; sebelum arus melampaui batas proteksi, kecepatan berpotensi melonjak di atas 6.000 rpm. Latihan: Sebutkan dua metode pengamanan listrik agar rangkaian medan shunt tidak pernah terputus saat jangkar masih terhubung.</p>
-  <h4>Batas Cakupan</h4><p>Analisis kekuatan mekanis cincin penahan komutator berada di bidang teknik mesin.</p>
-  <h4>Keterkaitan</h4><p>Berhubungan dengan aturan proteksi Bab 14 dan prosedur pengoperasian aman Bab 16.</p>
-  <h4>Kesalahan umum</h4><p>Memasang tombol stop atau sekring cepat hanya pada kawat medan shunt saat melakukan pemeliharaan.</p>
+  <h4>Tujuan</h4><p>Menjelaskan secara kualitatif dan mekanis mengapa putusnya rangkaian medan shunt membahayakan integritas mekanis rotor dan komutator.</p>
+  <h4>Poin bahasan</h4><p>Hilangnya gaya tarik fluks utama yang memaksa rotor mengejar keseimbangan GGL balik pada kecepatan berlebih [S1]; peningkatan gaya sentrifugal kuadratik terhadap kecepatan (<em>F<sub>c</sub></em> ∝ <em>n</em><sup>2</sup>) pada segmen komutator dan ikatan jangkar [S5]; keterkaitan menuju batas aman pelemahan fluks aktif (Bab 8.C) dan perangkat proteksi (Bab 17.B) [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>F<sub>c</sub></em> = gaya sentrifugal rotor (N); <em>m</em> = massa elemen berputar (kg); <em>r</em> = jari-jari efektif (m); <em>ω</em> = kecepatan sudut (rad/s).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>F<sub>c</sub></em> = <em>m</em> × <em>r</em> × <em>ω</em><sup>2</sup>. Kenaikan kecepatan menjadi 2× lipat meningkatkan gaya tarik sentrifugal pada segmen komutator menjadi 4× lipat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah motor shunt berputar nominal 1.200 rpm mengalami putusnya kabel medan saat beban mekanis dilepas. Jika kecepatan sempat naik 2,5× menjadi 3.000 rpm sebelum catu diputus, gaya sentrifugal pada setiap lilitan dan segmen komutator melonjak 2,5<sup>2</sup> = 6,25× lipat dari batas desain normalnya. Latihan: jelaskan secara ringkas mengapa motor shunt yang akan dipasang di ruang pompa selalu dipasangi pengaman terhadap putusnya kabel medan.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada risiko mekanis dasar motor shunt; batas aman pelemahan fluks aktif <em>R<sub>f,ext</sub></em> dan skema <em>interlock</em> relai kehilangan medan (FLR) dibahas terpisah pada Bab 8.C dan Bab 17.B.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi karakteristik dasar motor shunt Bab 2.A–C; dirujuk oleh Bab 8.C dan Bab 17.B.</p>
+  <h4>Kesalahan umum</h4><p>Melepaskan beban mekanis terlebih dahulu sambil membiarkan sakelar medan shunt berisiko terbuka saat pemeriksaan.</p>
   </details>
   <details>
   <summary><h3>E. Aplikasi industri motor DC shunt dan batas pengoperasiannya</h3></summary>
@@ -304,85 +305,85 @@
 </details>
 
 <details>
-<summary><h2>Bab 5: Pengaturan Kecepatan Motor DC (Armature, Field, dan Tegangan)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan tiga metode klasik pengendalian kecepatan motor DC beserta batas daya, torsi, dan efisiensinya tanpa membahas VFD AC.</p>
+<summary><h2>Bab 5: Pemodelan Dinamis, Transien, dan Karakteristik Komparatif Dasar Motor DC</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas persamaan tegangan dinamis jangkar, konstanta waktu listrik-mekanis, respons transien langkah beban, fungsi alih orde dua, perbandingan alami motor seri/shunt/kompon, serta peta dua zona batas operasi dasar.</p>
   <details>
-  <summary><h3>A. Persamaan dasar kendali kecepatan dan klasifikasi tiga metode</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pembedahan tiga variabel pengendali dalam persamaan kecepatan motor DC.</p>
+  <summary><h3>A. Persamaan tegangan dinamis jangkar dan peran induktansi <em>L<sub>a</sub></em></h3></summary>
+  <p><strong>Catatan:</strong> Memperluas model keadaan tunak menjadi persamaan diferensial listrik untuk menganalisis perubahan arus cepat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi cara mengubah kecepatan di bawah maupun di atas kecepatan dasar (base speed) dengan tepat.</p>
-  <h4>Poin bahasan</h4><p>Tiga variabel kendali: tegangan terminal <em>V<sub>t</sub></em>, resistansi jangkar <em>R<sub>a</sub></em>, dan fluks medan <em>Φ</em> [S1]; pemisahan zona torsi konstan (di bawah base speed) versus zona daya konstan (di atas base speed) [S4]; perbandingan efisiensi masing-masing metode [S6]; batasan cakupan tanpa VFD AC [S2].</p>
-  <h4>Definisi &amp; notasi</h4><p>Kecepatan dasar <em>n<sub>base</sub></em> (rpm); tegangan dasar <em>V<sub>base</sub></em> (V); zona torsi konstan vs daya konstan.</p>
-  <h4>Rumus &amp; prosedur</h4><p><em>n</em> = (<em>V<sub>t</sub></em> − <em>I<sub>a</sub></em> × (<em>R<sub>a</sub></em> + <em>R<sub>ext</sub></em>)) / (<em>K</em> × <em>Φ</em>). Menurunkan <em>V<sub>t</sub></em> atau menambah <em>R<sub>ext</sub></em> menurunkan kecepatan di bawah <em>n<sub>base</sub></em>; menurunkan <em>Φ</em> menaikkan kecepatan di atas <em>n<sub>base</sub></em>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor berkecepatan dasar 1.500 rpm pada 240 V membutuhkan operasi 900 rpm dan 2.100 rpm. Rentang 900 rpm dicapai di zona torsi konstan (turunkan <em>V<sub>t</sub></em> atau tambah <em>R<sub>ext</sub></em>), sedangkan 2.100 rpm dicapai di zona daya konstan dengan melemahkan fluks medan. Latihan: Kelompokkan tiga metode pengaturan kecepatan ke dalam zona torsi konstan atau zona daya konstan.</p>
-  <h4>Batas Cakupan</h4><p>TIDAK membahas inverter VFD untuk motor AC karena berada pada rumpun Penggerak Elektrik dan Kontrol Motor.</p>
-  <h4>Keterkaitan</h4><p>Menjadi kerangka payung bagi subbab teknis Bab 5.B hingga Bab 5.F.</p>
-  <h4>Kesalahan umum</h4><p>Mencoba menaikkan kecepatan di atas base speed dengan memaksa tegangan jangkar melampaui rating isolasi nominal.</p>
+  <h4>Tujuan</h4><p>Menuliskan persamaan tegangan dinamis rangkaian jangkar motor DC beserta kontribusi induktansi <em>L<sub>a</sub></em>.</p>
+  <h4>Poin bahasan</h4><p>Persamaan Kirchhoff dinamis rangkaian jangkar saat terjadi perubahan tegangan atau beban mendadak [S1]; pengaruh induktansi belitan jangkar dan kutub bantu terhadap laju kenaikan arus <em>di<sub>a</sub>/dt</em> [S2]; perbedaan kondisi transien vs keadaan tunak [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>L<sub>a</sub></em> = induktansi jangkar (H); <em>i<sub>a</sub>(t)</em> = arus jangkar sesaat (A); <em>e<sub>b</sub>(t)</em> = GGL lawan sesaat (V).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>v<sub>t</sub>(t)</em> = <em>R<sub>a</sub>i<sub>a</sub>(t)</em> + <em>L<sub>a</sub>(di<sub>a</sub>/dt)</em> + <em>e<sub>b</sub>(t)</em> + <em>V<sub>b</sub></em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC 220 V (<em>R<sub>a</sub></em> = 0,5 Ω, <em>L<sub>a</sub></em> = 0,01 H) mengalami lonjakan tegangan terminal mendadak dari 220 V ke 235 V saat <em>e<sub>b</sub></em> = 210 V dan arus sesaat masih 16 A (<em>V<sub>b</sub></em> = 2 V). Laju kenaikan arus awal adalah <em>di<sub>a</sub>/dt</em> = (235 − 210 − 8 − 2) / 0,01 = 1.500 A/s. Latihan: hitung <em>di<sub>a</sub>/dt</em> jika <em>L<sub>a</sub></em> diperbesar dua kali menjadi 0,02 H.</p>
+  <h4>Batas Cakupan</h4><p>Menganggap fluks medan <em>Φ</em> konstan dan mengabaikan rugi besi transien.</p>
+  <h4>Keterkaitan</h4><p>Memperluas persamaan keadaan tunak Bab 1; menjadi dasar konstanta waktu Bab 5.B.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan rumus statis <em>I<sub>a</sub> = (V<sub>t</sub> − E<sub>b</sub>)/R<sub>a</sub></em> untuk menghitung puncak arus sesaat dalam beberapa milidetik pertama.</p>
   </details>
   <details>
-  <summary><h3>B. Kontrol resistansi jangkar (armature resistance control) dan rugi daya</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pemasangan resistor variabel seri jangkar untuk menurunkan kecepatan di bawah nilai dasar.</p>
+  <summary><h3>B. Konstanta waktu listrik (<em>τ<sub>e</sub></em>) versus konstanta waktu mekanis (<em>τ<sub>m</sub></em>)</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan kecepatan respons arus jangkar terhadap kecepatan respons putaran poros motor DC.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung nilai resistor seri yang dibutuhkan serta besar disipasi panas yang terbuang pada efisiensi rendah.</p>
-  <h4>Poin bahasan</h4><p>Mekanisme penurunan <em>E<sub>b</sub></em> dengan menambah jatuh tegangan <em>I<sub>a</sub>R<sub>ext</sub></em> [S1]; penurunan efisiensi drastis pada kecepatan rendah akibat rugi panas <em>I<sub>a</sub></em>²<em>R<sub>ext</sub></em> [S4]; penurunan regulasi kecepatan yang tajam terhadap fluktuasi beban [S6]; kebutuhan bank resistor berpendingin udara [S2].</p>
-  <h4>Definisi &amp; notasi</h4><p>Resistor seri tambahan <em>R<sub>ext</sub></em> (Ω); rugi daya resistor <em>P<sub>ext</sub></em> (W); efisiensi sistem <em>η</em> (%).</p>
-  <h4>Rumus &amp; prosedur</h4><p><em>R<sub>ext</sub></em> = (<em>V<sub>t</sub></em> − <em>E<sub>b,baru</sub></em> − <em>I<sub>a</sub>R<sub>a</sub></em>) / <em>I<sub>a</sub></em>. Rugi daya terbuang: <em>P<sub>ext</sub></em> = <em>I<sub>a</sub></em>² × <em>R<sub>ext</sub></em>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor shunt 220 V (<em>R<sub>a</sub></em> = 0,5 Ω, <em>I<sub>a</sub></em> = 20 A) berputar 1.200 rpm (<em>E<sub>b1</sub></em> = 210 V). Untuk turun ke 600 rpm pada torsi konstan (<em>I<sub>a</sub></em> tetap 20 A), dibutuhkan <em>E<sub>b2</sub></em> = 105 V. Maka <em>R<sub>ext</sub></em> = (220 − 105 − 10) / 20 = 5,25 Ω, dengan panas terbuang <em>P<sub>ext</sub></em> = 400 × 5,25 = 2.100 W. Latihan: Hitung persentase daya masukan jangkar yang terbuang sebagai panas di resistor pada contoh tersebut.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan konverter buck chopper elektronika daya.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan persamaan Bab 5.A pada metode paling sederhana untuk beban singkat.</p>
-  <h4>Kesalahan umum</h4><p>Memakai metode resistor seri untuk operasi kontinyu berkecepatan sangat rendah sehingga boros energi listrik.</p>
+  <h4>Tujuan</h4><p>Menghitung <em>τ<sub>e</sub></em> dan <em>τ<sub>m</sub></em> serta menafsirkan dominasi inersia dalam dinamika motor DC.</p>
+  <h4>Poin bahasan</h4><p>Definisi konstanta waktu listrik rangkaian jangkar <em>τ<sub>e</sub> = L<sub>a</sub>/R<sub>a</sub></em> [S1]; definisi konstanta waktu mekanis <em>τ<sub>m</sub> = (J R<sub>a</sub>)/(K<sub>e</sub>K<sub>t</sub>)</em> [S6]; kondisi praktis <em>τ<sub>m</sub></em> umumnya 5–20 kali lebih besar dari <em>τ<sub>e</sub></em> [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>τ<sub>e</sub></em> = konstanta waktu listrik (s); <em>τ<sub>m</sub></em> = konstanta waktu mekanis (s); <em>J</em> = momen inersia total (kg·m<sup>2</sup>); <em>K<sub>e</sub>, K<sub>t</sub></em> = konstanta motor (SI).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>τ<sub>e</sub> = L<sub>a</sub> / R<sub>a</sub></em>; <em>τ<sub>m</sub> = (J × R<sub>a</sub>) / (K<sub>e</sub> × K<sub>t</sub>)</em> (dalam satuan SI, <em>K<sub>e</sub> = K<sub>t</sub> = kΦ</em>).</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC memiliki <em>R<sub>a</sub></em> = 0,4 Ω, <em>L<sub>a</sub></em> = 0,008 H, <em>J</em> = 0,5 kg·m<sup>2</sup>, dan <em>kΦ</em> = 1,2 V·s/rad. Konstanta waktu listriknya <em>τ<sub>e</sub></em> = 0,008 / 0,4 = 0,020 s (20 ms), sedangkan konstanta waktu mekanisnya <em>τ<sub>m</sub></em> = (0,5 × 0,4) / 1,44 = 0,139 s (139 ms — sekitar 7× lebih lambat dari respons listrik!). Latihan: hitung <em>τ<sub>m</sub></em> jika inersia beban ditambahkan sehingga <em>J<sub>total</sub></em> = 1,5 kg·m<sup>2</sup>.</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk model linear tanpa kejenuhan magnetik maupun redaman gesek non-linear.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan parameter Bab 5.A dengan respons transien langkah beban Bab 5.C.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan kecepatan tanggapan arus listrik dengan kecepatan perubahan RPM poros mekanis.</p>
   </details>
   <details>
-  <summary><h3>C. Kontrol fluks medan (field weakening) dan batas daya konstan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada penambahan reostat pada rangkaian medan shunt untuk menaikkan kecepatan di atas nilai nominal.</p>
+  <summary><h3>C. Respons transien arus dan kecepatan terhadap perubahan beban mendadak</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis apa yang terjadi pada GGL balik, arus jangkar, dan kecepatan ketika torsi beban tiba-tiba melonjak.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung persentase pelemahan fluks guna mencapai kecepatan target tanpa melampaui batas arus jangkar.</p>
-  <h4>Poin bahasan</h4><p>Penurunan <em>I<sub>f</sub></em> meningkatkan kecepatan karena <em>n</em> ∝ 1/<em>Φ</em> [S1]; batas praktis kenaikan kecepatan (umumnya hingga 1,5–2× atau desain khusus 3–4× base speed) akibat reaksi jangkar dan masalah komutasi [S2]; sifat daya konstan karena torsi maksimum ikut turun sebanding dengan <em>Φ</em> [S4]; efisiensi tinggi karena daya rangkaian medan sangat kecil [S6].</p>
-  <h4>Definisi &amp; notasi</h4><p>Rasio pelemahan fluks <em>Φ<sub>2</sub>/Φ<sub>1</sub></em>; torsi tersedia maksimum <em>T<sub>maks</sub></em> (N·m); batas kecepatan mekanis maksimum.</p>
-  <h4>Rumus &amp; prosedur</h4><p><em>Φ<sub>2</sub></em> / <em>Φ<sub>1</sub></em> = (<em>E<sub>b2</sub></em> / <em>E<sub>b1</sub></em>) × (<em>n<sub>1</sub></em> / <em>n<sub>2</sub></em>). Pada beban daya konstan (<em>I<sub>a</sub></em> tetap), <em>T<sub>2</sub></em> = <em>T<sub>1</sub></em> × (<em>Φ<sub>2</sub></em> / <em>Φ<sub>1</sub></em>).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor shunt 240 V (<em>R<sub>a</sub></em> = 0,4 Ω, <em>I<sub>a</sub></em> = 25 A) berputar pada base speed 1.000 rpm dengan <em>T<sub>1</sub></em> = 50 N·m (<em>E<sub>b1</sub></em> = 230 V). Untuk naik ke 1.500 rpm pada arus sama, dibutuhkan <em>Φ<sub>2</sub>/Φ<sub>1</sub></em> = 1.000 / 1.500 = 0,667 (pelemahan 33,3%), dan torsi tersedia turun menjadi 50 × 0,667 = 33,35 N·m. Latihan: Tentukan berapa persen fluks harus dikurangi untuk mencapai 1.250 rpm pada arus tetap.</p>
-  <h4>Batas Cakupan</h4><p>Kontrol pelemahan medan otomatis berbasis mikroprosesor hanya disebut sebagai rujukan lanjutan.</p>
-  <h4>Keterkaitan</h4><p>Menyeimbangkan metode Bab 5.B dengan zona kecepatan tinggi.</p>
-  <h4>Kesalahan umum</h4><p>Mengharapkan motor mampu mempertahankan torsi beban penuh saat dipaksa berjalan jauh di atas kecepatan dasar melalui pelemahan medan.</p>
+  <h4>Tujuan</h4><p>Mengestimasi penurunan kecepatan sesaat dan lonjakan arus baru saat terjadi beban langkah (step load).</p>
+  <h4>Poin bahasan</h4><p>Urutan fisis: beban naik → poros melambat → <em>e<sub>b</sub></em> turun → <em>i<sub>a</sub></em> naik → torsi elektromagnetik kembali mengejar torsi beban [S1]; sifat teredam (overdamped vs underdamped) berdasarkan rasio <em>τ<sub>m</sub>/τ<sub>e</sub></em> [S6]; dampak pada kestabilan tegangan catu DC [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p>Δ<em>T<sub>L</sub></em> = perubahan torsi beban (N·m); Δ<em>ω</em> = penurunan kecepatan keadaan tunak (rad/s); <em>ζ</em> = rasio redaman.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Δ<em>ω<sub>ss</sub></em> = (<em>R<sub>a</sub></em> / (<em>kΦ</em>)<sup>2</sup>) × Δ<em>T<sub>L</sub></em>; kriteria respons tanpa osilasi (overdamped): <em>τ<sub>m</sub></em> ≥ 4 <em>τ<sub>e</sub></em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan data motor Bab 5.B (<em>τ<sub>e</sub></em> = 20 ms, <em>τ<sub>m</sub></em> = 139 ms), rasio <em>τ<sub>m</sub>/τ<sub>e</sub></em> = 6,95 (di atas 4, sehingga respons kecepatan teredam halus tanpa overshoot!). Ketika torsi beban melonjak mendadak sebesar Δ<em>T<sub>L</sub></em> = 36 N·m, kecepatan tunak turun sebesar Δ<em>ω</em> = (0,4 / 1,44) × 36 = 10,0 rad/s (95,5 rpm) dan arus naik sebesar Δ<em>I<sub>a</sub></em> = 36 / 1,2 = 30 A. Latihan: hitung rasio <em>τ<sub>m</sub>/τ<sub>e</sub></em> jika <em>J</em> turun menjadi 0,15 kg·m<sup>2</sup>.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pengendali umpan-balik PID otomatis (berada di rumpun Penggerak Elektrik).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 5.B dan mendasari pembacaan fungsi alih Bab 5.D.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan motor DC selalu berosilasi hebat setiap kali menerima perubahan beban kecil.</p>
   </details>
   <details>
-  <summary><h3>D. Kontrol tegangan jangkar (armature voltage control) dan sistem Ward-Leonard</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pengaturan kecepatan presisi dengan mengubah tegangan suplai jangkar sementara fluks medan dipertahankan maksimum.</p>
+  <summary><h3>D. Model blok elektromekanis sederhana dan fungsi alih orde dua</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun representasi diagram blok hubungan antara masukan tegangan jangkar <em>V<sub>a</sub>(s)</em> dan keluaran kecepatan <em>Ω(s)</em>.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan prinsip kerja dan keunggulan metode Ward-Leonard dalam mengontrol kecepatan halus hingga membalik putaran.</p>
-  <h4>Poin bahasan</h4><p>Kestabilan regulasi kecepatan pada seluruh rentang di bawah base speed [S1]; kemampuan mempertahankan torsi penuh karena <em>Φ</em> selalu 100% [S2]; topologi klasik set motor-generator Ward-Leonard untuk pengereman regeneratif dan pembalikan arah [S4]; efisiensi lebih baik dari kontrol resistor seri meski membutuhkan perangkat tambahan [S6].</p>
-  <h4>Definisi &amp; notasi</h4><p>Tegangan jangkar terkendali <em>V<sub>a</sub></em> (V); arus beban konstan <em>I<sub>a</sub></em> (A); efisiensi keseluruhan sistem <em>η<sub>WL</sub></em>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Dengan fluks konstan, <em>n</em> = (<em>V<sub>a</sub></em> − <em>I<sub>a</sub>R<sub>a</sub></em>) / (<em>K</em> × <em>Φ</em>). Perubahan <em>V<sub>a</sub></em> dari 0 hingga <em>V<sub>nom</sub></em> menggeser kurva <em>T</em>–<em>n</em> secara paralel ke atas/bawah tanpa mengubah kemiringan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor DC 250 V (<em>R<sub>a</sub></em> = 0,5 Ω, <em>I<sub>a</sub></em> = 40 A) berputar 1.500 rpm (<em>E<sub>b1</sub></em> = 230 V). Bila <em>V<sub>a</sub></em> diturunkan ke 140 V pada torsi konstan (<em>I<sub>a</sub></em> = 40 A), maka <em>E<sub>b2</sub></em> = 120 V dan kecepatan menjadi 1.500 × (120 / 230) = 783 rpm dengan rugi resistor tambahan nol. Latihan: Tentukan tegangan <em>V<sub>a</sub></em> yang diperlukan untuk mencapai 1.000 rpm pada arus sama.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas penyearah thyristor 6-pulsa atau pengendali PWM modern secara mendalam.</p>
-  <h4>Keterkaitan</h4><p>Menjadi puncak efisiensi kendali klasik di bawah kecepatan dasar.</p>
-  <h4>Kesalahan umum</h4><p>Mengira sistem Ward-Leonard hanya dapat menurunkan kecepatan tanpa bisa melakukan pengereman regeneratif.</p>
+  <h4>Tujuan</h4><p>Menurunkan fungsi alih dasar motor DC penguatan terpisah dengan mengabaikan atau memasukkan gesekan viskos <em>B</em>.</p>
+  <h4>Poin bahasan</h4><p>Transformasi Laplace sederhana dari persamaan tegangan listrik dan persamaan gerak rotasi <em>J dω/dt + Bω = T<sub>m</sub> − T<sub>L</sub></em> [S1]; struktur dua blok berumpan balik GGL lawan [S6]; penggunaan praktis untuk simulasi respons motor DC [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>B</em> = koefisien gesekan viskos (N·m·s/rad); <em>s</em> = variabel Laplace; <em>G(s) = Ω(s) / V<sub>a</sub>(s)</em>.</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>Ω(s)/V<sub>a</sub>(s)</em> = <em>K<sub>t</sub></em> / [(<em>L<sub>a</sub>s + R<sub>a</sub></em>)(<em>Js + B</em>) + <em>K<sub>e</sub>K<sub>t</sub></em>].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada motor DC penguatan terpisah tanpa gesekan (<em>B</em> = 0), dengan <em>R<sub>a</sub></em> = 0,4 Ω, <em>L<sub>a</sub></em> = 0,008 H, <em>J</em> = 0,5 kg·m<sup>2</sup>, <em>K<sub>e</sub> = K<sub>t</sub></em> = 1,2, fungsi alihnya adalah <em>Ω(s)/V<sub>a</sub>(s)</em> = 1,2 / (0,004<em>s</em><sup>2</sup> + 0,2<em>s</em> + 1,44). Penguatan statis (<em>s</em> = 0) adalah 1,2/1,44 = 0,833 rad/(s·V). Latihan: hitung kecepatan sudut tanpa beban jika <em>V<sub>a</sub></em> = 200 V.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pengenalan model blok fisik orde dua; perancangan kontroler digital berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Menyederhanakan interaksi listrik-mekanis Bab 5.A–C dalam satu rumus terpadu.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memasukkan umpan balik negatif GGL lawan <em>K<sub>e</sub></em> ke dalam fungsi alih motor DC.</p>
   </details>
   <details>
-  <summary><h3>E. Metode khusus pengaturan kecepatan pada motor DC seri (diverter & tapping)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada teknik pengendalian kecepatan yang dirancang khusus untuk motor DC seri.</p>
+  <summary><h3>E. Perbandingan kurva dasar torsi-kecepatan motor seri, shunt, dan kompon</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum secara komparatif perilaku alami ketiga jenis motor DC sebelum menerapkan metode pengaturan kecepatan luar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan metode field diverter, armature diverter, dan field tapping beserta pengaruhnya terhadap torsi dan arus.</p>
-  <h4>Poin bahasan</h4><p>Field diverter (resistor paralel medan seri) untuk melemahkan fluks dan menaikkan kecepatan [S1]; armature diverter (resistor paralel jangkar) untuk kecepatan rendah stabil pada torsi kecil [S4]; metode tapped field coil yang umum dipakai pada bor/kipas seri [S6]; konfigurasi seri-paralel dua motor traksi [S2].</p>
-  <h4>Definisi &amp; notasi</h4><p>Resistor diverter medan <em>R<sub>d</sub></em> (Ω); arus medan efektif <em>I<sub>s</sub></em> = <em>I<sub>L</sub></em> × (<em>R<sub>d</sub></em> / (<em>R<sub>d</sub></em> + <em>R<sub>s</sub></em>)).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pada field diverter: memasang <em>R<sub>d</sub></em> sejajar dengan <em>R<sub>s</sub></em> membagi arus sehingga fluks berkurang dan kecepatan naik; sebaliknya, pada field tapping jumlah lilitan aktif <em>N<sub>s</sub></em> dikurangi atau ditambah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor seri memiliki <em>R<sub>s</sub></em> = 0,4 Ω dan arus saluran 50 A. Jika dipasang diverter <em>R<sub>d</sub></em> = 1,2 Ω paralel medan seri, arus melewati belitan seri turun menjadi 50 × (1,2 / 1,6) = 37,5 A (turun 25%), meningkatkan kecepatan operasi motor di atas kurva normal. Latihan: Hitung arus medan seri jika <em>R<sub>d</sub></em> diperkecil menjadi 0,4 Ω.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup rangkaian chopper DC-DC pada kereta rel listrik modern.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi Bab 3 tentang motor seri dengan teknik kontrol Bab 5.</p>
-  <h4>Kesalahan umum</h4><p>Memasang armature diverter untuk operasi beban penuh terus-menerus padahal efisiensi sangat rendah akibat arus terbuang.</p>
+  <h4>Tujuan</h4><p>Membandingkan rasio torsi awal, penurunan kecepatan akibat beban, dan profil daya alami ketiga tipe motor.</p>
+  <h4>Poin bahasan</h4><p>Overlay tiga kurva alami <em>n(T)</em> untuk motor shunt (hampir datar), kompon kumulatif (menurun sedang), dan seri (hiperbolik curam) pada daya dan kecepatan dasar yang sama [S1]; ringkasan perbedaan keunggulan alami masing-masing tipe [S4]; rujukan prasyarat menuju pencocokan beban Bab 13 [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>n<sub>0</sub></em> = kecepatan tanpa beban; <em>n<sub>rated</sub></em> = kecepatan nominal; <em>T<sub>start</sub></em> = torsi starting relatif.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perbandingan tipikal pada arus sama 150% nominal: torsi seri ≈ 2,25× nominal (daerah linear), kompon kumulatif ≈ 1,75×, dan shunt ≈ 1,50×.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tiga motor DC 15 kW, 1.200 rpm dibandingkan ketika beban melompat ke 1,4× arus nominal (di bawah saturasi): motor shunt naik torsinya sekitar 1,40× dengan kecepatan turun tipis (sekitar 5%); motor kompon naik sekitar 1,65× dengan kecepatan turun sedang (sekitar 15%); motor seri naik hampir 1,96× dengan kecepatan anjlok tajam (lebih dari 30%). Latihan: susun urutan ketiga motor dari yang paling kaku hingga paling lentur kecepatannya.</p>
+  <h4>Batas Cakupan</h4><p>Hanya membandingkan kurva alami tanpa resistor atau pengaturan tegangan eksternal.</p>
+  <h4>Keterkaitan</h4><p>Merangkum Bab 2, Bab 3, dan Bab 4 sebagai satu peta perbandingan sebelum masuk ke regulasi (Bab 6) dan kendali kecepatan (Bab 7–9).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap motor kompon kumulatif memiliki kecepatan lebih kaku dibandingkan motor shunt.</p>
   </details>
   <details>
-  <summary><h3>F. Matriks perbandingan rentang kecepatan, torsi, dan efisiensi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada panduan sintesis pemilihan metode kontrol kecepatan berdasarkan kebutuhan proses industri.</p>
+  <summary><h3>F. Peta dua zona batas operasi dasar: torsi konstan vs daya konstan</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan secara konseptual batas kemampuan tegangan dan fluks sebagai pengantar menuju Bab 7, Bab 8, dan Bab 9.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan resistansi jangkar, pelemahan medan, dan tegangan jangkar dalam kriteria kuantitatif.</p>
-  <h4>Poin bahasan</h4><p>Kriteria perbandingan: rentang kecepatan terhadap <em>n<sub>base</sub></em>, efisiensi, kemampuan torsi, biaya investasi awal, dan kualitas regulasi [S1], [S4]; kombinasi kontrol tegangan jangkar (bawah dasar) + pelemahan medan (atas dasar) untuk rentang lebar hingga 1:10 atau lebih [S2]; batasan termal motor pada kecepatan rendah (penurunan pendinginan kipas poros) [S3].</p>
-  <h4>Definisi &amp; notasi</h4><p>Rasio rentang kecepatan (<em>n<sub>maks</sub> : n<sub>min</sub></em>); faktor penurunan kapasitas termal (derating).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah seleksi: tentukan apakah proses berada di zona bawah dasar (torsi konstan), atas dasar (daya konstan), atau gabungan keduanya; pilih metode dengan rugi energi tahunan terendah untuk operasi kontinyu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Mesin bubut memerlukan rentang kecepatan 300–2.400 rpm (8:1) dengan <em>n<sub>base</sub></em> = 1.200 rpm. Kombinasi kontrol tegangan jangkar (300–1.200 rpm) dan pelemahan medan (1.200–2.400 rpm) menghasilkan torsi penuh saat bubut kasar lambat dan efisiensi tinggi saat bubut halus cepat. Latihan: Jelaskan alasan motor berpendingin kipas menyatu poros memerlukan derating torsi bila dijalankan kontinyu di kecepatan 20% nominal.</p>
-  <h4>Batas Cakupan</h4><p>Perbandingan dengan sistem AC VFD hanya disebutkan sebagai batasan lintas rumpun.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 5 dan menyiapkan pemahaman untuk Bab 6 (Speed Regulation).</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan masalah pemanasan berlebih saat motor dijalankan lambat dalam waktu lama dengan kipas internal lambat.</p>
+  <h4>Tujuan</h4><p>Mengidentifikasi zona operasi di bawah kecepatan dasar dan di atas kecepatan dasar tanpa menduplikasi rumus detail metode kendali.</p>
+  <h4>Poin bahasan</h4><p>Definisi kecepatan dasar (<em>base speed</em>) pada tegangan dan fluks nominal [S1]; pengenalan konsep zona torsi konstan (0 hingga <em>n<sub>base</sub></em>, dibahas detail di Bab 7 dan Bab 9) serta zona daya konstan (<em>n<sub>base</sub></em> hingga <em>n<sub>max</sub></em>, dibahas detail di Bab 8) [S4]; penegasan batas komutasi dan batas termal sebagai amplop aman [S3].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>n<sub>base</sub></em> = kecepatan dasar (rpm); <em>n<sub>max</sub></em> = kecepatan maksimum mekanis/komutasi (rpm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Batas amplop kerja: <em>P ≤ P<sub>rated</sub></em> dan <em>I<sub>a</sub> ≤ I<sub>rated</sub></em> sepanjang rentang <em>n<sub>min</sub></em> hingga <em>n<sub>max</sub></em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC 10 kW memiliki kecepatan dasar 1.000 rpm dan kecepatan maksimum 2.000 rpm. Amplop aman menetapkan torsi nominal 95,5 N·m dari 0–1.000 rpm dan daya konstan 10 kW (torsi maksimum turun bertahap ke 47,7 N·m) pada 1.000–2.000 rpm. Latihan: sebutkan nomor bab di buku ini yang secara khusus membahas metode untuk bekerja di atas 1.000 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Hanya memetakan konsep amplop kerja; seluruh perhitungan resistor jangkar, <em>field weakening</em>, Ward-Leonard, dan matriks perbandingan metode dibahas eksklusif di Bab 7, Bab 8, dan Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 5; menjadi jembatan konseptual menuju regulasi kecepatan (Bab 6) dan tiga metode kendali kecepatan (Bab 7–9).</p>
+  <h4>Kesalahan umum</h4><p>Mengoperasikan motor pada torsi penuh di atas kecepatan dasar sehingga melampaui rating daya kW pelat nama.</p>
   </details>
 </details>
 
@@ -464,24 +465,24 @@
   <p><strong>Catatan:</strong> Fokus pada pengaruh penambahan tahanan luar pada rangkaian jangkar terhadap GGL balik dan kecepatan motor DC.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan secara kuantitatif mengapa penambahan tahanan jangkar hanya mampu menurunkan kecepatan di bawah kecepatan dasar.</p>
-  <h4>Poin bahasan</h4><p>Penambahan rheostat seri R_ext pada jangkar motor shunt atau kompon untuk menurunkan tegangan efektif jangkar [S1]; sifat operasi di bawah kecepatan dasar (base speed) [S4]; penurunan garis lurus kurva kecepatan terhadap arus jangkar [S6].</p>
-  <h4>Definisi &amp; notasi</h4><p>R_ext = tahanan tambahan seri jangkar (ohm); V_t = tegangan terminal (V); I_a = arus jangkar (A); E_b = GGL balik (V); n = kecepatan putar (rpm); k = konstanta motor.</p>
-  <h4>Rumus &amp; prosedur</h4><p>E_b = V_t - I_a (R_a + R_ext); n = (V_t - I_a (R_a + R_ext)) / (k Phi). Pada fluks tetap, kenaikan R_ext memperbesar kemiringan kurva n(I_a) secara proporsional.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V, R_a = 0,4 ohm, I_a = 30 A berputar 1.200 rpm (E_b1 = 220 - 12 = 208 V). Jika ditambah R_ext = 2,6 ohm pada I_a tetap 30 A, E_b2 = 220 - 30×3,0 = 130 V, sehingga n_2 = 1.200 × (130/208) = 750 rpm. Latihan: hitung R_ext untuk menurunkan kecepatan menjadi 900 rpm pada I_a = 25 A.</p>
+  <h4>Poin bahasan</h4><p>Penambahan rheostat seri <em>R<sub>ext</sub></em> pada jangkar motor shunt atau kompon untuk menurunkan tegangan efektif jangkar [S1]; sifat operasi di bawah kecepatan dasar (base speed) [S4]; penurunan garis lurus kurva kecepatan terhadap arus jangkar [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>R<sub>ext</sub></em> = tahanan tambahan seri jangkar (ohm); <em>V<sub>t</sub></em> = tegangan terminal (V); <em>I<sub>a</sub></em> = arus jangkar (A); <em>E<sub>b</sub></em> = GGL balik (V); n = kecepatan putar (rpm); k = konstanta motor.</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>E<sub>b</sub></em> = <em>V<sub>t</sub></em> - <em>I<sub>a</sub></em> (<em>R<sub>a</sub></em> + <em>R<sub>ext</sub></em>); n = (<em>V<sub>t</sub></em> - <em>I<sub>a</sub></em> (<em>R<sub>a</sub></em> + <em>R<sub>ext</sub></em>)) / (k Φ). Pada fluks tηp, kenaikan <em>R<sub>ext</sub></em> memperbesar kemiringan kurva n(<em>I<sub>a</sub></em>) secara proporsional.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V, <em>R<sub>a</sub></em> = 0,4 Ω, <em>I<sub>a</sub></em> = 30 A berputar 1.200 rpm (<em>E<sub>b</sub></em>1 = 220 - 12 = 208 V). Jika ditambah <em>R<sub>ext</sub></em> = 2,6 Ω pada <em>I<sub>a</sub></em> tηp 30 A, <em>E<sub>b</sub></em>2 = 220 - 30×3,0 = 130 V, sehingga <em>n<sub>2</sub></em> = 1.200 × (130/208) = 750 rpm. Latihan: hitung <em>R<sub>ext</sub></em> untuk menurunkan kecepatan menjadi 900 rpm pada <em>I<sub>a</sub></em> = 25 A.</p>
   <h4>Batas Cakupan</h4><p>Membahas metode tahanan jangkar pada fluks konstan; kendali tegangan elektronik VFD dibahas di rumpun Penggerak Elektrik dan Kontrol Motor.</p>
   <h4>Keterkaitan</h4><p>Melanjutkan analisis kurva kecepatan Bab 6; menjadi dasar perbandingan dengan kendali fluks pada Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Mengira resistor seri jangkar dapat menaikkan kecepatan di atas kecepatan nominal.</p>
   </details>
   <details>
   <summary><h3>B. Karakteristik torsi-kecepatan dan perubahan kemiringan kurva</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis bagaimana kemiringan kurva omega-T bertambah curam akibat tahanan tambahan R_ext.</p>
+  <p><strong>Catatan:</strong> Menganalisis bagaimana kemiringan kurva ω-T bertambah curam akibat tahanan tambahan <em>R<sub>ext</sub></em>.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung perubahan kemiringan garis torsi-kecepatan dan dampak penurunan regulasi kecepatan saat R_ext dipasang.</p>
-  <h4>Poin bahasan</h4><p>Persamaan garis lurus omega sebagai fungsi torsi elektromagnetik T [S1]; pergeseran titik potong tanpa beban yang tetap sama sementara kecepatan beban penuh anjlok [S4]; penurunan kekakuan regulasi kecepatan pada beban fluktuatif [S6].</p>
-  <h4>Definisi &amp; notasi</h4><p>omega = kecepatan sudut (rad/s); omega_0 = V_t / (k Phi) (kecepatan tanpa beban ideal); T = torsi (N·m); m = kemiringan kurva = (R_a + R_ext) / (k Phi)^2.</p>
-  <h4>Rumus &amp; prosedur</h4><p>omega = V_t / (k Phi) - ((R_a + R_ext) / (k Phi)^2) × T. Contoh evaluasi kemiringan dilakukan dengan membandingkan rasio (R_a + R_ext) / R_a.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor shunt dengan k Phi = 1,4 V·s/rad, V_t = 240 V, R_a = 0,5 ohm memiliki kemiringan awal 0,5 / 1,96 = 0,255 rad/(s·N·m). Dengan R_ext = 1,5 ohm, kemiringan meningkat 4 kali menjadi 1,02 rad/(s·N·m); pada T = 40 N·m kecepatan turun dari 161,2 rad/s menjadi 130,6 rad/s. Latihan: hitung kecepatan saat T = 25 N·m.</p>
-  <h4>Batas Cakupan</h4><p>Fluks Phi dianggap tetap (reaksi jangkar diabaikan dalam perhitungan kemiringan linier).</p>
+  <h4>Tujuan</h4><p>Menghitung perubahan kemiringan garis torsi-kecepatan dan dampak penurunan regulasi kecepatan saat <em>R<sub>ext</sub></em> dipasang.</p>
+  <h4>Poin bahasan</h4><p>Persamaan garis lurus ω sebagai fungsi torsi elektromagnetik T [S1]; pergeseran titik potong tanpa beban yang tηp sama sementara kecepatan beban penuh anjlok [S4]; penurunan kekakuan regulasi kecepatan pada beban fluktuatif [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>ω = kecepatan sudut (rad/s); ω_0 = <em>V<sub>t</sub></em> / (k Φ) (kecepatan tanpa beban ideal); T = torsi (N·m); m = kemiringan kurva = (<em>R<sub>a</sub></em> + <em>R<sub>ext</sub></em>) / (k Φ)<sup>2</sup>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>ω = <em>V<sub>t</sub></em> / (k Φ) - ((<em>R<sub>a</sub></em> + <em>R<sub>ext</sub></em>) / (k Φ)<sup>2</sup>) × T. Contoh evaluasi kemiringan dilakukan dengan membandingkan rasio (<em>R<sub>a</sub></em> + <em>R<sub>ext</sub></em>) / <em>R<sub>a</sub></em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt dengan k Φ = 1,4 V·s/rad, <em>V<sub>t</sub></em> = 240 V, <em>R<sub>a</sub></em> = 0,5 Ω memiliki kemiringan awal 0,5 / 1,96 = 0,255 rad/(s·N·m). Dengan <em>R<sub>ext</sub></em> = 1,5 Ω, kemiringan meningkat 4 kali menjadi 1,02 rad/(s·N·m); pada T = 40 N·m kecepatan turun dari 161,2 rad/s menjadi 130,6 rad/s. Latihan: hitung kecepatan saat T = 25 N·m.</p>
+  <h4>Batas Cakupan</h4><p>Fluks Φ dianggap tηp (reaksi jangkar diabaikan dalam perhitungan kemiringan linier).</p>
   <h4>Keterkaitan</h4><p>Menggunakan konsep regulasi kecepatan Bab 6; mendasari evaluasi efisiensi Bab 7.C.</p>
   <h4>Kesalahan umum</h4><p>Menganggap kecepatan tanpa beban turun ketika resistor seri jangkar ditambahkan.</p>
   </details>
@@ -490,11 +491,11 @@
   <p><strong>Catatan:</strong> Mengevaluasi pemborosan daya sebagai panas pada rheostat eksternal dan penurunan efisiensi sistem.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung rugi daya pada resistor tambahan serta rasio efisiensi teoritis akibat penurunan kecepatan.</p>
-  <h4>Poin bahasan</h4><p>Disipasi daya P_ext = I_a² R_ext sebagai panas Joule [S1]; proporsionalitas efisiensi terhadap rasio kecepatan n_2 / n_1 pada torsi konstan [S4]; kebutuhan pendinginan resistor grid atau wire-wound pada operasi kontinu [S6].</p>
-  <h4>Definisi &amp; notasi</h4><p>P_ext = rugi daya resistor eksternal (W); P_in = daya masukan jangkar (W); eta_j = efisiensi rangkaian jangkar (%); n_1, n_2 = kecepatan awal dan kecepatan tertahan (rpm).</p>
-  <h4>Rumus &amp; prosedur</h4><p>P_ext = I_a^2 × R_ext; pada torsi dan arus konstan, P_in = V_t I_a tetap sedangkan daya mekanis P_m ≈ E_b I_a turun sebanding dengan n_2 / n_1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor shunt 250 V, I_a = 40 A, R_a = 0,5 ohm bekerja pada kecepatan awal 1.000 rpm (E_b1 = 230 V, P_m1 = 9.200 W). Dengan R_ext = 2,3 ohm, E_b2 = 250 - 40×2,8 = 138 V, sehingga n_2 = 600 rpm, P_ext = 1.600 × 2,3 = 3.680 W, dan daya mekanis turun menjadi 5.520 W. Latihan: hitung efisiensi jangkar sebelum dan sesudah R_ext dipasang.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung rugi besi, rugi gesek, atau rugi eksitasi medan shunt; fokus pada rugi tembaga jangkar dan R_ext.</p>
+  <h4>Poin bahasan</h4><p>Disipasi daya <em>P<sub>ext</sub></em> = <em>I<sub>a</sub></em>² <em>R<sub>ext</sub></em> sebagai panas Joule [S1]; proporsionalitas efisiensi terhadap rasio kecepatan <em>n<sub>2</sub></em> / <em>n<sub>1</sub></em> pada torsi konstan [S4]; kebutuhan pendinginan resistor grid atau wire-wound pada operasi kontinu [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>P<sub>ext</sub></em> = rugi daya resistor eksternal (W); <em>P<sub>in</sub></em> = daya masukan jangkar (W); η_j = efisiensi rangkaian jangkar (%); <em>n<sub>1</sub></em>, <em>n<sub>2</sub></em> = kecepatan awal dan kecepatan tertahan (rpm).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>P<sub>ext</sub></em> = <em>I<sub>a</sub></em><sup>2</sup> × <em>R<sub>ext</sub></em>; pada torsi dan arus konstan, <em>P<sub>in</sub></em> = <em>V<sub>t</sub></em> <em>I<sub>a</sub></em> tηp sedangkan daya mekanis P_m ≈ <em>E<sub>b</sub></em> <em>I<sub>a</sub></em> turun sebanding dengan <em>n<sub>2</sub></em> / <em>n<sub>1</sub></em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt 250 V, <em>I<sub>a</sub></em> = 40 A, <em>R<sub>a</sub></em> = 0,5 Ω bekerja pada kecepatan awal 1.000 rpm (<em>E<sub>b</sub></em>1 = 230 V, P_m1 = 9.200 W). Dengan <em>R<sub>ext</sub></em> = 2,3 Ω, <em>E<sub>b</sub></em>2 = 250 - 40×2,8 = 138 V, sehingga <em>n<sub>2</sub></em> = 600 rpm, <em>P<sub>ext</sub></em> = 1.600 × 2,3 = 3.680 W, dan daya mekanis turun menjadi 5.520 W. Latihan: hitung efisiensi jangkar sebelum dan sesudah <em>R<sub>ext</sub></em> dipasang.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menghitung rugi besi, rugi gesek, atau rugi eksitasi medan shunt; fokus pada rugi tembaga jangkar dan <em>R<sub>ext</sub></em>.</p>
   <h4>Keterkaitan</h4><p>Melanjutkan Bab 7.A; membandingkan rugi daya terhadap kendali fluks (Bab 8) dan kendali tegangan (Bab 9).</p>
   <h4>Kesalahan umum</h4><p>Memakai resistor berdaya watt kecil yang hanya cukup untuk uji laboratorium sesaat pada motor industri.</p>
   </details>
@@ -504,10 +505,10 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung nilai tahanan seri dan diverter untuk mencapai kecepatan target pada motor seri.</p>
   <h4>Poin bahasan</h4><p>Rangkaian resistor seri untuk menurunkan kecepatan motor seri di bawah karakteristik dasar [S1]; rangkaian diverter jangkar untuk beban ringan agar kecepatan dapat diturunkan lebih stabil [S6]; perbedaan diverter jangkar vs diverter medan [S4].</p>
-  <h4>Definisi &amp; notasi</h4><p>R_s = tahanan belitan medan seri (ohm); R_d = tahanan diverter paralel (ohm); I_a = arus jangkar (A); I_L = arus saluran (A).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Mode seri: E_b = V_t - I_a (R_a + R_s + R_ext). Mode diverter jangkar: I_L = I_a + I_d dengan I_d = (V_t - E_b - I_a R_a) / R_d dan fluks sebanding dengan I_L.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor seri 230 V, R_a + R_s = 0,8 ohm, I_a = 20 A berputar 900 rpm (E_b1 = 214 V). Bila ingin diturunkan ke 600 rpm pada torsi konstan (I_a tetap 20 A), E_b2 = 214 × (600/900) = 142,7 V, sehingga R_ext = (230 - 142,7)/20 - 0,8 = 3,57 ohm. Latihan: hitung daya yang didisipasikan pada R_ext tersebut.</p>
-  <h4>Batas Cakupan</h4><p>Asumsi fluks linear terhadap arus saluran I_L untuk penyederhanaan analisis daerah tak jenuh.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>R<sub>s</sub></em> = tahanan belitan medan seri (ohm); <em>R<sub>d</sub></em> = tahanan diverter paralel (ohm); <em>I<sub>a</sub></em> = arus jangkar (A); <em>I<sub>L</sub></em> = arus saluran (A).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Mode seri: <em>E<sub>b</sub></em> = <em>V<sub>t</sub></em> - <em>I<sub>a</sub></em> (<em>R<sub>a</sub></em> + <em>R<sub>s</sub></em> + <em>R<sub>ext</sub></em>). Mode diverter jangkar: <em>I<sub>L</sub></em> = <em>I<sub>a</sub></em> + I_d dengan I_d = (<em>V<sub>t</sub></em> - <em>E<sub>b</sub></em> - <em>I<sub>a</sub></em> <em>R<sub>a</sub></em>) / <em>R<sub>d</sub></em> dan fluks sebanding dengan <em>I<sub>L</sub></em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor seri 230 V, <em>R<sub>a</sub></em> + <em>R<sub>s</sub></em> = 0,8 Ω, <em>I<sub>a</sub></em> = 20 A berputar 900 rpm (<em>E<sub>b</sub></em>1 = 214 V). Bila ingin diturunkan ke 600 rpm pada torsi konstan (<em>I<sub>a</sub></em> tηp 20 A), <em>E<sub>b</sub></em>2 = 214 × (600/900) = 142,7 V, sehingga <em>R<sub>ext</sub></em> = (230 - 142,7)/20 - 0,8 = 3,57 Ω. Latihan: hitung daya yang didisipasikan pada <em>R<sub>ext</sub></em> tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Asumsi fluks linear terhadap arus saluran <em>I<sub>L</sub></em> untuk penyederhanaan analisis daerah tak jenuh.</p>
   <h4>Keterkaitan</h4><p>Melanjutkan karakteristik motor seri Bab 3; relevan untuk analisis starting motor seri Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Menukar perhitungan diverter medan (untuk menaikkan kecepatan) dengan diverter jangkar.</p>
   </details>
@@ -517,9 +518,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan rating arus, resistansi, dan daya termal resistor kendali untuk operasi intermiten.</p>
   <h4>Poin bahasan</h4><p>Pemakaian praktis pada derek kecil, hoist, dan penggerak intermiten berbiaya rendah [S4]; standar siklus kerja motor dan perangkat bantu menurut IEC 60034-1 (S1, S2, S3) [S3]; batasan tidak cocok untuk beban yang menuntut kecepatan konstan saat torsi berubah [S1].</p>
-  <h4>Definisi &amp; notasi</h4><p>S3 = siklus kerja periodik intermiten; D = faktor durasi (%); P_rat = daya rating kontinu resistor (W); I_rms = arus efektif termal (A).</p>
-  <h4>Rumus &amp; prosedur</h4><p>I_rms = I_a × sqrt(t_on / T_siklus); P_rat ≥ I_rms^2 × R_ext × k_aman (dengan faktor keamanan termal tipikal 1,25).</p>
-  <h4>Contoh &amp; latihan</h4><p>Resistor R_ext = 2,0 ohm dilewati arus 30 A selama 15 detik setiap siklus 60 detik (D = 25%). Maka I_rms = 30 × sqrt(0,25) = 15 A, daya efektif termal 15^2 × 2 = 450 W; dengan faktor keamanan 1,25 dipilih resistor rating minimal 563 W (600 W). Latihan: hitung rating daya jika duty cycle naik menjadi 50%.</p>
+  <h4>Definisi &amp; notasi</h4><p>S3 = siklus kerja periodik intermiten; D = faktor durasi (%); P_rat = daya rating kontinu resistor (W); <em>I<sub>rms</sub></em> = arus efektif termal (A).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>I<sub>rms</sub></em> = <em>I<sub>a</sub></em> × √(t_on / T_siklus); P_rat ≥ <em>I<sub>rms</sub></em><sup>2</sup> × <em>R<sub>ext</sub></em> × k_aman (dengan faktor keamanan termal tipikal 1,25).</p>
+  <h4>Contoh &amp; latihan</h4><p>Resistor <em>R<sub>ext</sub></em> = 2,0 Ω dilewati arus 30 A selama 15 detik setiap siklus 60 detik (D = 25%). Maka <em>I<sub>rms</sub></em> = 30 × √(0,25) = 15 A, daya efektif termal 15<sup>2</sup> × 2 = 450 W; dengan faktor keamanan 1,25 dipilih resistor rating minimal 563 W (600 W). Latihan: hitung rating daya jika duty cycle naik menjadi 50%.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pendinginan ruang panel HVAC atau proteksi termistor khusus pada lemari kontrol VFD.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 7; menjadi tolok ukur mengapa kendali tegangan (Bab 9) lebih unggul untuk operasi kontinu.</p>
   <h4>Kesalahan umum</h4><p>Memilih rating resistor hanya berdasarkan arus rata-rata alih-alih arus RMS siklus kerja.</p>
@@ -533,12 +534,12 @@
   <summary><h3>A. Prinsip pelemahan fluks (field weakening) untuk kecepatan di atas dasar</h3></summary>
   <p><strong>Catatan:</strong> Fokus pada penurunan arus medan shunt untuk menaikkan kecepatan motor DC melampaui kecepatan nominal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung kecepatan baru dan perubahan torsi ketika tahanan medan R_f dinaikkan.</p>
-  <h4>Poin bahasan</h4><p>Pengaturan rheostat seri pada rangkaian medan shunt untuk menurunkan I_f dan Phi [S1]; sifat metode field weakening yang hanya dapat menaikkan kecepatan di atas base speed [S4]; rentang daya konstan (constant power region) [S6].</p>
-  <h4>Definisi &amp; notasi</h4><p>R_f = tahanan belitan medan shunt (ohm); R_f,ext = tahanan tambahan medan (ohm); I_f = arus medan (A); Phi = fluks magnet per kutub (Wb); T_max = torsi maksimum pada arus nominal.</p>
-  <h4>Rumus &amp; prosedur</h4><p>I_f = V_t / (R_f + R_f,ext); n_2 / n_1 = (E_b2 / E_b1) × (Phi_1 / Phi_2). Pada I_a konstan, daya mekanis P_m ≈ E_b I_a hampir konstan sementara torsi T turun sebanding dengan Phi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V, R_f = 110 ohm (I_f1 = 2,0 A), R_a = 0,4 ohm, I_a = 20 A berputar 1.000 rpm (E_b1 = 212 V). Dengan R_f,ext = 55 ohm (I_f2 = 1,33 A, fluks linear turun menjadi 66,7%), bila E_b2 ≈ 212 V maka n_2 ≈ 1.000 / 0,667 = 1.500 rpm. Latihan: hitung kecepatan tepat jika pada kecepatan baru I_a meningkat menjadi 30 A.</p>
-  <h4>Batas Cakupan</h4><p>Mengasumsikan tegangan terminal tetap dan kurva magnetisasi belum terlalu jenuh pada rentang hitung linear.</p>
+  <h4>Tujuan</h4><p>Menghitung kecepatan baru dan perubahan torsi ketika tahanan medan <em>R<sub>f</sub></em> dinaikkan.</p>
+  <h4>Poin bahasan</h4><p>Pengaturan rheostat seri pada rangkaian medan shunt untuk menurunkan <em>I<sub>f</sub></em> dan Φ [S1]; sifat metode field weakening yang hanya dapat menaikkan kecepatan di atas base speed [S4]; rentang daya konstan (constant power region) [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>R<sub>f</sub></em> = tahanan belitan medan shunt (ohm); <em>R<sub>f</sub></em>,ext = tahanan tambahan medan (ohm); <em>I<sub>f</sub></em> = arus medan (A); Φ = fluks magnet per kutub (Wb); <em>T<sub>m</sub></em>ax = torsi maksimum pada arus nominal.</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>I<sub>f</sub></em> = <em>V<sub>t</sub></em> / (<em>R<sub>f</sub></em> + <em>R<sub>f</sub></em>,ext); <em>n<sub>2</sub></em> / <em>n<sub>1</sub></em> = (<em>E<sub>b</sub></em>2 / <em>E<sub>b</sub></em>1) × (Φ_1 / Φ_2). Pada <em>I<sub>a</sub></em> konstan, daya mekanis P_m ≈ <em>E<sub>b</sub></em> <em>I<sub>a</sub></em> hampir konstan sementara torsi T turun sebanding dengan Φ.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V, <em>R<sub>f</sub></em> = 110 Ω (<em>I<sub>f</sub></em>1 = 2,0 A), <em>R<sub>a</sub></em> = 0,4 Ω, <em>I<sub>a</sub></em> = 20 A berputar 1.000 rpm (<em>E<sub>b</sub></em>1 = 212 V). Dengan <em>R<sub>f</sub></em>,ext = 55 Ω (<em>I<sub>f</sub></em>2 = 1,33 A, fluks linear turun menjadi 66,7%), bila <em>E<sub>b</sub></em>2 ≈ 212 V maka <em>n<sub>2</sub></em> ≈ 1.000 / 0,667 = 1.500 rpm. Latihan: hitung kecepatan tepat jika pada kecepatan baru <em>I<sub>a</sub></em> meningkat menjadi 30 A.</p>
+  <h4>Batas Cakupan</h4><p>Mengasumsikan tegangan terminal tηp dan kurva magnetisasi belum terlalu jenuh pada rentang hitung linear.</p>
   <h4>Keterkaitan</h4><p>Melengkapi metode di bawah base speed (Bab 7); menjadi bagian dari profil daya konstan bersama Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Menganggap motor shunt dapat dipercepat di bawah kecepatan dasar hanya dengan menambah tahanan medan.</p>
   </details>
@@ -547,10 +548,10 @@
   <p><strong>Catatan:</strong> Menjelaskan mengapa pengendalian fluks sangat efisien dibandingkan tahanan jangkar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan daya yang hilang pada rheostat medan terhadap daya total masukan motor.</p>
-  <h4>Poin bahasan</h4><p>Proporsi kecil arus medan shunt (biasanya 1%–5% dari arus nominal) [S1]; ukuran fisik rheostat medan yang ringkas dan murah [S4]; perbandingan efisiensi terhadap kendali tahanan jangkar pada daya beban tetap [S6].</p>
-  <h4>Definisi &amp; notasi</h4><p>P_f = daya total rangkaian medan (W); P_rf,ext = rugi daya pada rheostat medan (W); eta = efisiensi keseluruhan (%).</p>
-  <h4>Rumus &amp; prosedur</h4><p>P_rf,ext = I_f^2 × R_f,ext; rasio rugi kendali terhadap daya motor = P_rf,ext / (V_t × (I_a + I_f)).</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor 220 V dengan I_a = 40 A dan R_f = 110 ohm ditambah R_f,ext = 55 ohm: I_f = 220/165 = 1,333 A, sehingga P_rf,ext = (1,333)^2 × 55 = 97,8 W. Dibandingkan daya masukan total 220 × 41,33 = 9.093 W, rugi tambahan pada rheostat hanya 1,07%. Latihan: bandingkan dengan rugi 3.680 W pada rheostat jangkar di Bab 7.C.</p>
+  <h4>Poin bahasan</h4><p>Proporsi kecil arus medan shunt (biasanya 1%–5% dari arus nominal) [S1]; ukuran fisik rheostat medan yang ringkas dan murah [S4]; perbandingan efisiensi terhadap kendali tahanan jangkar pada daya beban tηp [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>P_f = daya total rangkaian medan (W); P_rf,ext = rugi daya pada rheostat medan (W); η = efisiensi keseluruhan (%).</p>
+  <h4>Rumus &amp; prosedur</h4><p>P_rf,ext = <em>I<sub>f</sub></em><sup>2</sup> × <em>R<sub>f</sub></em>,ext; rasio rugi kendali terhadap daya motor = P_rf,ext / (<em>V<sub>t</sub></em> × (<em>I<sub>a</sub></em> + <em>I<sub>f</sub></em>)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor 220 V dengan <em>I<sub>a</sub></em> = 40 A dan <em>R<sub>f</sub></em> = 110 Ω ditambah <em>R<sub>f</sub></em>,ext = 55 Ω: <em>I<sub>f</sub></em> = 220/165 = 1,333 A, sehingga P_rf,ext = (1,333)<sup>2</sup> × 55 = 97,8 W. Dibandingkan daya masukan total 220 × 41,33 = 9.093 W, rugi tambahan pada rheostat hanya 1,07%. Latihan: bandingkan dengan rugi 3.680 W pada rheostat jangkar di Bab 7.C.</p>
   <h4>Batas Cakupan</h4><p>Hanya mengevaluasi rugi resistif rangkaian eksitasi; rugi besi dan gesek dibahas terpisah pada Bab 14.</p>
   <h4>Keterkaitan</h4><p>Berkaitan langsung dengan Bab 7.C; menguatkan alasan adopsi kendali fluks untuk operasi kontinu.</p>
   <h4>Kesalahan umum</h4><p>Memasang rheostat jangkar berdaya besar pada rangkaian medan atau sebaliknya.</p>
@@ -559,10 +560,10 @@
   <summary><h3>C. Risiko kecepatan lebih (runaway speed) saat rangkaian medan terbuka</h3></summary>
   <p><strong>Catatan:</strong> Menganalisis bahaya mekanis fatal akibat hilangnya fluks medan pada motor DC shunt.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan mekanisme lonjakan kecepatan eksponensial saat Phi mendekati fluks residu dan merancang proteksi dasarnya.</p>
-  <h4>Poin bahasan</h4><p>Konsekuensi persamaan n = E_b / (k Phi) ketika I_f = 0 dan hanya tersisa fluks magnet sisa (residual flux) sekitar 2%–5% [S1]; risiko kerusakan sentrifugal pada komutator dan jangkar [S5]; kewajiban interlock/relay kehilangan medan (field-loss relay) [S2].</p>
-  <h4>Definisi &amp; notasi</h4><p>Phi_res = fluks magnet residu (Wb); n_run = kecepatan teoritis tanpa medan (rpm); FLR = field-loss relay (relai kehilangan medan).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Saat I_f = 0, Phi → Phi_res; jika beban mekanis kecil, kecepatan melonjak ke n_run ≈ E_b / (k Phi_res) yang dapat mencapai 5–10 kali kecepatan nominal.</p>
+  <h4>Tujuan</h4><p>Menjelaskan mekanisme lonjakan kecepatan eksponensial saat Φ mendekati fluks residu dan merancang proteksi dasarnya.</p>
+  <h4>Poin bahasan</h4><p>Konsekuensi persamaan n = <em>E<sub>b</sub></em> / (k Φ) ketika <em>I<sub>f</sub></em> = 0 dan hanya tersisa fluks magnet sisa (residual flux) sekitar 2%–5% [S1]; risiko kerusakan sentrifugal pada komutator dan jangkar [S5]; kewajiban interlock/relay kehilangan medan (field-loss relay) [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Φ_res = fluks magnet residu (Wb); n_run = kecepatan teoritis tanpa medan (rpm); FLR = field-loss relay (relai kehilangan medan).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Saat <em>I<sub>f</sub></em> = 0, Φ → Φ_res; jika beban mekanis kecil, kecepatan melonjak ke n_run ≈ <em>E<sub>b</sub></em> / (k Φ_res) yang dapat mencapai 5–10 kali kecepatan nominal.</p>
   <h4>Contoh &amp; latihan</h4><p>Motor shunt berputar 1.200 rpm pada fluks penuh. Jika sambungan medan putus saat beban ringan dan fluks residu tersisa 4% dari fluks nominal, kecepatan teoritis menuju 1.200 / 0,04 = 30.000 rpm sebelum jangkar hancur akibat gaya sentrifugal. Latihan: sebutkan 2 tindakan proteksi perangkat keras wajib untuk mencegah kondisi ini.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada mekanisme fisis dan mitigasi dasar; skema relai proteksi lengkap dibahas pada Bab 17.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan batas keselamatan paling kritis dari Bab 8.A.</p>
@@ -574,12 +575,12 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan rasio kecepatan maksimum yang masih aman terhadap batas komutasi dan kekuatan mekanis rotor.</p>
   <h4>Poin bahasan</h4><p>Pengaruh fluks lemah terhadap dominasi reaksi jangkar (armature reaction) yang menggeser sumbu netral dan memicu bunga api [S1]; rasio pelemahan fluks tipikal 1:2 hingga 1:4 pada motor shunt industri standar [S4]; batas kecepatan maksimum mekanis pada nameplate sesuai IEC 60034-1 [S3].</p>
-  <h4>Definisi &amp; notasi</h4><p>FWR = field-weakening ratio (n_max / n_base); n_base = kecepatan dasar (rpm); n_max = kecepatan maksimum aman (rpm).</p>
-  <h4>Rumus &amp; prosedur</h4><p>FWR = n_max / n_base. Pada daerah daya konstan, torsi maksimum yang diizinkan pada arus nominal adalah T_max = P_rated / omega.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor DC 15 kW, kecepatan dasar 1.200 rpm, memiliki rasio FWR 1:3 sehingga n_max = 3.600 rpm. Torsi pada kecepatan dasar adalah 15.000 / (2π×1200/60) = 119,4 N·m, tetapi pada 3.600 rpm torsi maksimum turun menjadi 39,8 N·m. Latihan: hitung kecepatan maksimum bila beban membutuhkan torsi konstan 60 N·m pada 15 kW.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas detail perbaikan permukaan komutator dan penyetelan sikat (dibahas di Buku 04).</p>
+  <h4>Definisi &amp; notasi</h4><p>FWR = field-weakening ratio (<em>n<sub>max</sub></em> / <em>n<sub>base</sub></em>); <em>n<sub>base</sub></em> = kecepatan dasar (rpm); <em>n<sub>max</sub></em> = kecepatan maksimum aman (rpm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>FWR = <em>n<sub>max</sub></em> / <em>n<sub>base</sub></em>. Pada daerah daya konstan, torsi maksimum yang diizinkan pada arus nominal adalah <em>T<sub>m</sub></em>ax = <em>P<sub>rated</sub></em> / ω.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC 15 kW, kecepatan dasar 1.200 rpm, memiliki rasio FWR 1:3 sehingga <em>n<sub>max</sub></em> = 3.600 rpm. Torsi pada kecepatan dasar adalah 15.000 / (2π×1200/60) = 119,4 N·m, tηpi pada 3.600 rpm torsi maksimum turun menjadi 39,8 N·m. Latihan: hitung kecepatan maksimum bila beban membutuhkan torsi konstan 60 N·m pada 15 kW.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas dηil perbaikan permukaan komutator dan penyetelan sikat (dibahas di Buku 04).</p>
   <h4>Keterkaitan</h4><p>Mengaitkan Bab 8.A dengan kendala komutasi yang diperdalam di Bab 15.</p>
-  <h4>Kesalahan umum</h4><p>Memaksakan pelemahan fluks melebihi rating n_max mekanis yang tertera pada pelat nama.</p>
+  <h4>Kesalahan umum</h4><p>Memaksakan pelemahan fluks melebihi rating <em>n<sub>max</sub></em> mekanis yang tertera pada pelat nama.</p>
   </details>
   <details>
   <summary><h3>E. Pengendalian fluks pada motor seri: field diverter dan tapping medan</h3></summary>
@@ -587,9 +588,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung pembagian arus pada resistor diverter medan paralel untuk menaikkan kecepatan motor seri.</p>
   <h4>Poin bahasan</h4><p>Rangkaian field diverter paralel terhadap belitan seri [S1]; metode tapped field (pemilihan sadapan belitan medan) yang umum pada motor traksi dan perkakas listrik [S4]; perubahan karakteristik tanpa resistor jangkar berdaya besar [S6].</p>
-  <h4>Definisi &amp; notasi</h4><p>R_s = tahanan belitan medan seri (ohm); R_df = tahanan diverter medan (ohm); I_s = arus yang melewati belitan seri (A); I_a = arus jangkar total (A).</p>
-  <h4>Rumus &amp; prosedur</h4><p>I_s = I_a × (R_df / (R_s + R_df)). Pada daerah tak jenuh, torsi sebanding dengan I_a × I_s sehingga arus jangkar akan meningkat untuk menjaga torsi beban yang sama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor seri 230 V, R_s = 0,4 ohm, R_a = 0,3 ohm menarik 30 A pada 800 rpm. Jika dipasang field diverter R_df = 0,4 ohm, maka arus medan seri menjadi 50% dari arus jangkar. Untuk torsi konstan (I_a × I_s = 900), I_a baru harus 42,4 A (I_s = 21,2 A), sehingga E_b2 = 230 - 42,4×0,5 = 208,8 V dan kecepatan naik menjadi ≈ 800 × (208,8/209) × (30/21,2) = 1.131 rpm. Latihan: hitung nilai R_df untuk menyalurkan 75% arus melalui medan seri.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>R<sub>s</sub></em> = tahanan belitan medan seri (ohm); <em>R<sub>d</sub></em>f = tahanan diverter medan (ohm); <em>I<sub>s</sub></em> = arus yang melewati belitan seri (A); <em>I<sub>a</sub></em> = arus jangkar total (A).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>I<sub>s</sub></em> = <em>I<sub>a</sub></em> × (<em>R<sub>d</sub></em>f / (<em>R<sub>s</sub></em> + <em>R<sub>d</sub></em>f)). Pada daerah tak jenuh, torsi sebanding dengan <em>I<sub>a</sub></em> × <em>I<sub>s</sub></em> sehingga arus jangkar akan meningkat untuk menjaga torsi beban yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor seri 230 V, <em>R<sub>s</sub></em> = 0,4 Ω, <em>R<sub>a</sub></em> = 0,3 Ω menarik 30 A pada 800 rpm. Jika dipasang field diverter <em>R<sub>d</sub></em>f = 0,4 Ω, maka arus medan seri menjadi 50% dari arus jangkar. Untuk torsi konstan (<em>I<sub>a</sub></em> × <em>I<sub>s</sub></em> = 900), <em>I<sub>a</sub></em> baru harus 42,4 A (<em>I<sub>s</sub></em> = 21,2 A), sehingga <em>E<sub>b</sub></em>2 = 230 - 42,4×0,5 = 208,8 V dan kecepatan naik menjadi ≈ 800 × (208,8/209) × (30/21,2) = 1.131 rpm. Latihan: hitung nilai <em>R<sub>d</sub></em>f untuk menyalurkan 75% arus melalui medan seri.</p>
   <h4>Batas Cakupan</h4><p>Menggunakan asumsi linearitas magnetik sebagai pendekatan pertama sebelum membaca kurva saturasi pabrikan.</p>
   <h4>Keterkaitan</h4><p>Melengkapi metode tahanan jangkar motor seri pada Bab 7.D.</p>
   <h4>Kesalahan umum</h4><p>Melupakan kenaikan arus jangkar saat melemahkan medan seri pada beban bertorsi konstan.</p>
@@ -601,14 +602,14 @@
 <p><strong>Catatan:</strong> Bab ini membahas pengaturan kecepatan ber-efisiensi tinggi melalui tegangan terminal jangkar, sistem Ward-Leonard, gabungan daerah torsi-konstan dan daya-konstan, kendala pendinginan kecepatan rendah, serta perbandingan metode.</p>
   <details>
   <summary><h3>A. Prinsip kendali tegangan jangkar (constant torque region)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pengaturan tegangan terminal jangkar V_t dengan fluks medan tetap untuk menghasilkan kecepatan halus di bawah kecepatan dasar.</p>
+  <p><strong>Catatan:</strong> Fokus pada pengaturan tegangan terminal jangkar <em>V<sub>t</sub></em> dengan fluks medan tηp untuk menghasilkan kecepatan halus di bawah kecepatan dasar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung hubungan linier kecepatan terhadap tegangan jangkar pada torsi beban konstan.</p>
-  <h4>Poin bahasan</h4><p>Pengaturan V_t pada motor DC penguatan terpisah (separately excited) dengan I_f konstan [S1]; sifat kurva torsi-kecepatan sejajar tanpa kehilangan regulasi [S4]; rentang operasi torsi konstan dari 0 rpm hingga kecepatan dasar [S6].</p>
-  <h4>Definisi &amp; notasi</h4><p>V_t = tegangan jangkar terkendali (V); V_base = tegangan nominal jangkar (V); T_rated = torsi nominal (N·m); n_base = kecepatan dasar (rpm).</p>
-  <h4>Rumus &amp; prosedur</h4><p>omega = V_t / (k Phi) - (R_a / (k Phi)^2) × T. Karena Phi dan R_a konstan, perubahan V_t menggeser kurva secara sejajar vertikal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor DC penguatan terpisah 240 V, R_a = 0,5 ohm, I_a = 20 A berputar 1.500 rpm (E_b1 = 230 V). Bila V_t diturunkan menjadi 120 V pada torsi konstan (I_a = 20 A), E_b2 = 120 - 10 = 110 V, sehingga n_2 = 1.500 × (110/230) = 717 rpm. Latihan: hitung V_t yang dibutuhkan agar motor berputar tepat 1.000 rpm pada arus jangkar 25 A.</p>
-  <h4>Batas Cakupan</h4><p>Membahas prinsip tegangan terkendali; detail rangkaian elektronika daya penyearah/chopper berada di rumpun Penggerak Elektrik dan Kontrol Motor.</p>
+  <h4>Poin bahasan</h4><p>Pengaturan <em>V<sub>t</sub></em> pada motor DC penguatan terpisah (separately excited) dengan <em>I<sub>f</sub></em> konstan [S1]; sifat kurva torsi-kecepatan sejajar tanpa kehilangan regulasi [S4]; rentang operasi torsi konstan dari 0 rpm hingga kecepatan dasar [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>V<sub>t</sub></em> = tegangan jangkar terkendali (V); <em>V<sub>b</sub></em>ase = tegangan nominal jangkar (V); <em>T<sub>rated</sub></em> = torsi nominal (N·m); <em>n<sub>base</sub></em> = kecepatan dasar (rpm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>ω = <em>V<sub>t</sub></em> / (k Φ) - (<em>R<sub>a</sub></em> / (k Φ)<sup>2</sup>) × T. Karena Φ dan <em>R<sub>a</sub></em> konstan, perubahan <em>V<sub>t</sub></em> menggeser kurva secara sejajar vertikal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC penguatan terpisah 240 V, <em>R<sub>a</sub></em> = 0,5 Ω, <em>I<sub>a</sub></em> = 20 A berputar 1.500 rpm (<em>E<sub>b</sub></em>1 = 230 V). Bila <em>V<sub>t</sub></em> diturunkan menjadi 120 V pada torsi konstan (<em>I<sub>a</sub></em> = 20 A), <em>E<sub>b</sub></em>2 = 120 - 10 = 110 V, sehingga <em>n<sub>2</sub></em> = 1.500 × (110/230) = 717 rpm. Latihan: hitung <em>V<sub>t</sub></em> yang dibutuhkan agar motor berputar tepat 1.000 rpm pada arus jangkar 25 A.</p>
+  <h4>Batas Cakupan</h4><p>Membahas prinsip tegangan terkendali; dηil rangkaian elektronika daya penyearah/chopper berada di rumpun Penggerak Elektrik dan Kontrol Motor.</p>
   <h4>Keterkaitan</h4><p>Menjadi alternatif ber-efisiensi tinggi menggantikan tahanan jangkar (Bab 7).</p>
   <h4>Kesalahan umum</h4><p>Menurunkan tegangan terminal bersama-sama dengan tegangan medan pada motor shunt standar sehingga torsi ikut melemah.</p>
   </details>
@@ -618,23 +619,23 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan peran motor penggerak AC, generator DC bervariasi, dan motor DC beban beserta aliran daya dua arahnya.</p>
   <h4>Poin bahasan</h4><p>Skema tiga mesin dalam sistem Ward-Leonard [S1]; pengendalian kecepatan sangat lebar dari nol hingga maksimum dan dua arah putar melalui pembalikan arus medan generator [S4]; kemampuan pengereman regeneratif alami [S6].</p>
-  <h4>Definisi &amp; notasi</h4><p>M-G set = pasangan motor-generator; E_g = GGL generator DC (V); E_m = GGL balik motor DC (V); I_a = (E_g - E_m) / (R_ag + R_am).</p>
-  <h4>Rumus &amp; prosedur</h4><p>I_a = (E_g - E_m) / (R_ag + R_am). Saat E_g diturunkan di bawah E_m, arah I_a berbalik sehingga motor bekerja sebagai generator yang mengembalikan energi ke jaringan AC.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sistem Ward-Leonard memiliki R_ag + R_am = 0,6 ohm, E_g = 220 V, E_m = 205 V sehingga I_a = 25 A (mode motor). Ketika E_g diturunkan cepat menjadi 190 V saat inersia menjaga E_m = 205 V, arus berbalik menjadi I_a = -25 A (pengereman regeneratif, daya dikembalikan sekitar 205 × 25 = 5.125 W). Latihan: hitung arus saat E_g = 200 V dan E_m = 208 V.</p>
+  <h4>Definisi &amp; notasi</h4><p>M-G set = pasangan motor-generator; <em>E<sub>g</sub></em> = GGL generator DC (V); <em>E<sub>m</sub></em> = GGL balik motor DC (V); <em>I<sub>a</sub></em> = (<em>E<sub>g</sub></em> - <em>E<sub>m</sub></em>) / (<em>R<sub>a</sub></em>g + <em>R<sub>a</sub></em>m).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>I<sub>a</sub></em> = (<em>E<sub>g</sub></em> - <em>E<sub>m</sub></em>) / (<em>R<sub>a</sub></em>g + <em>R<sub>a</sub></em>m). Saat <em>E<sub>g</sub></em> diturunkan di bawah <em>E<sub>m</sub></em>, arah <em>I<sub>a</sub></em> berbalik sehingga motor bekerja sebagai generator yang mengembalikan energi ke jaringan AC.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sistem Ward-Leonard memiliki <em>R<sub>a</sub></em>g + <em>R<sub>a</sub></em>m = 0,6 Ω, <em>E<sub>g</sub></em> = 220 V, <em>E<sub>m</sub></em> = 205 V sehingga <em>I<sub>a</sub></em> = 25 A (mode motor). Ketika <em>E<sub>g</sub></em> diturunkan cepat menjadi 190 V saat inersia menjaga <em>E<sub>m</sub></em> = 205 V, arus berbalik menjadi <em>I<sub>a</sub></em> = -25 A (pengereman regeneratif, daya dikembalikan sekitar 205 × 25 = 5.125 W). Latihan: hitung arus saat <em>E<sub>g</sub></em> = 200 V dan <em>E<sub>m</sub></em> = 208 V.</p>
   <h4>Batas Cakupan</h4><p>Hanya membahas arsitektur dan aliran daya; kendali generator DC rinci dibahas pada Buku 02.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Buku 02 (generator DC) dengan kendali motor DC dan pengereman regeneratif (Bab 11).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap sistem Ward-Leonard tidak membutuhkan proteksi arus lebih saat E_g dibalik mendadak.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap sistem Ward-Leonard tidak membutuhkan proteksi arus lebih saat <em>E<sub>g</sub></em> dibalik mendadak.</p>
   </details>
   <details>
   <summary><h3>C. Kombinasi kendali tegangan jangkar dan pelemahan fluks</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan kurva kemampuan penuh motor DC: torsi konstan di bawah base speed dan daya konstan di atas base speed.</p>
+  <p><strong>Catatan:</strong> Memηkan kurva kemampuan penuh motor DC: torsi konstan di bawah base speed dan daya konstan di atas base speed.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggabungkan kedua metode kendali untuk menghasilkan rentang kecepatan lebar dari mendekati nol hingga beberapa kali kecepatan dasar.</p>
-  <h4>Poin bahasan</h4><p>Peta dua daerah operasi: daerah torsi konstan (0 hingga n_base) dengan V_t bervariasi dan Phi penuh, serta daerah daya konstan (n_base hingga n_max) dengan V_t nominal dan Phi melemah [S1]; penerapan standar pada mesin perkakas, penggulung baja, dan elevator [S4].</p>
-  <h4>Definisi &amp; notasi</h4><p>P_rated = daya nominal (W); T_rated = torsi nominal (N·m); n_base = kecepatan dasar (rpm); n_max = kecepatan maksimum (rpm).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk 0 ≤ n ≤ n_base: T ≤ T_rated dan P = T × omega. Untuk n_base ≤ n ≤ n_max: P ≤ P_rated dan T = P_rated / omega.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor DC 30 kW memiliki kecepatan dasar 1.000 rpm dan kecepatan maksimum 2.500 rpm. Di rentang 0–1.000 rpm torsi kontinu penuh = 30.000 / (2π×1000/60) = 286,5 N·m (pada 500 rpm daya output 15 kW). Pada 2.000 rpm daya tetap 30 kW sehingga torsi maksimum = 143,2 N·m. Latihan: tentukan daya dan torsi tersedia pada 250 rpm dan 2.500 rpm.</p>
-  <h4>Batas Cakupan</h4><p>Pendinginan motor diasumsikan tetap memadai (misal blower eksternal) saat beroperasi lama pada kecepatan rendah.</p>
+  <h4>Poin bahasan</h4><p>Pη dua daerah operasi: daerah torsi konstan (0 hingga <em>n<sub>base</sub></em>) dengan <em>V<sub>t</sub></em> bervariasi dan Φ penuh, serta daerah daya konstan (<em>n<sub>base</sub></em> hingga <em>n<sub>max</sub></em>) dengan <em>V<sub>t</sub></em> nominal dan Φ melemah [S1]; penerapan standar pada mesin perkakas, penggulung baja, dan elevator [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>P<sub>rated</sub></em> = daya nominal (W); <em>T<sub>rated</sub></em> = torsi nominal (N·m); <em>n<sub>base</sub></em> = kecepatan dasar (rpm); <em>n<sub>max</sub></em> = kecepatan maksimum (rpm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk 0 ≤ n ≤ <em>n<sub>base</sub></em>: T ≤ <em>T<sub>rated</sub></em> dan P = T × ω. Untuk <em>n<sub>base</sub></em> ≤ n ≤ <em>n<sub>max</sub></em>: P ≤ <em>P<sub>rated</sub></em> dan T = <em>P<sub>rated</sub></em> / ω.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC 30 kW memiliki kecepatan dasar 1.000 rpm dan kecepatan maksimum 2.500 rpm. Di rentang 0–1.000 rpm torsi kontinu penuh = 30.000 / (2π×1000/60) = 286,5 N·m (pada 500 rpm daya output 15 kW). Pada 2.000 rpm daya tηp 30 kW sehingga torsi maksimum = 143,2 N·m. Latihan: tentukan daya dan torsi tersedia pada 250 rpm dan 2.500 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Pendinginan motor diasumsikan tηp memadai (misal blower eksternal) saat beroperasi lama pada kecepatan rendah.</p>
   <h4>Keterkaitan</h4><p>Menyatukan Bab 8 dan Bab 9 menjadi profil operasi standar penggerak DC industri.</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan motor berpendingin kipas poros sendiri dapat dibebani torsi penuh 100% terus-menerus pada 10% kecepatan dasar.</p>
   </details>
@@ -644,9 +645,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan perlunya blower terpisah atau derating torsi ketika motor dioperasikan pada kecepatan rendah jangka panjang.</p>
   <h4>Poin bahasan</h4><p>Pengaruh berkurangnya aliran udara pendingin pada motor self-ventilated (IC411) ketika kecepatan turun [S3]; konsep derating torsi versus forced ventilation (IC416) [S5]; pemantauan temperatur belitan sesuai kelas isolasi IEC 60034-1 [S3].</p>
-  <h4>Definisi &amp; notasi</h4><p>IC411 = pendinginan kipas terpasang pada poros; IC416 = pendinginan blower eksternal kecepatan konstan; Delta T = kenaikan suhu (K).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Daya disipasi panas motor kira-kira sebanding dengan aliran udara pendingin; pada motor IC411 aliran turun tajam saat n menurun sehingga I_a kontinu harus diturunkan bila tanpa blower eksternal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor DC kelas F (kenaikan suhu izin 105 K) self-ventilated bekerja pada 30% kecepatan dasar dalam siklus kontinu. Jika tanpa blower kapasitas pendinginan turun menjadi 55% dari nilai nominal, maka rugi tembaga I_a^2 R_a yang boleh dihasilkan turun ke sekitar 0,55× nominal, sehingga arus jangkar kontinu maksimum ≈ sqrt(0,55) = 74% dari I_rated. Latihan: hitung persen torsi kontinu maksimum bila fluks tetap 100%.</p>
+  <h4>Definisi &amp; notasi</h4><p>IC411 = pendinginan kipas terpasang pada poros; IC416 = pendinginan blower eksternal kecepatan konstan; ΔT = kenaikan suhu (K).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Daya disipasi panas motor kira-kira sebanding dengan aliran udara pendingin; pada motor IC411 aliran turun tajam saat n menurun sehingga <em>I<sub>a</sub></em> kontinu harus diturunkan bila tanpa blower eksternal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC kelas F (kenaikan suhu izin 105 K) self-ventilated bekerja pada 30% kecepatan dasar dalam siklus kontinu. Jika tanpa blower kapasitas pendinginan turun menjadi 55% dari nilai nominal, maka rugi tembaga <em>I<sub>a</sub></em><sup>2</sup> <em>R<sub>a</sub></em> yang boleh dihasilkan turun ke sekitar 0,55× nominal, sehingga arus jangkar kontinu maksimum ≈ √(0,55) = 74% dari <em>I<sub>rated</sub></em>. Latihan: hitung persen torsi kontinu maksimum bila fluks tηp 100%.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas desain fluida saluran udara mekanis; fokus pada implikasi derating kelistrikan.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 9.C; terkait dengan pemanasan dan efisiensi motor di Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Menjalankan motor DC self-ventilated pada torsi 100% di kecepatan 150 rpm selama berjam-jam.</p>
@@ -657,8 +658,8 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih metode pengendalian kecepatan paling tepat berdasarkan rentang kecepatan, efisiensi, regulasi, dan biaya awal.</p>
   <h4>Poin bahasan</h4><p>Matriks perbandingan arah perubahan kecepatan (di bawah/di atas base speed), efisiensi, kekakuan regulasi, kemampuan torsi/daya, serta biaya investasi antara ketiga metode klasik [S1]; panduan seleksi berbasis profil beban industri [S4].</p>
-  <h4>Definisi &amp; notasi</h4><p>SR% = regulasi kecepatan; CAPEX = biaya modal awal; OPEX = biaya energi operasi; R_ext = resistor luar.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kriteria keputusan: efisiensi relatif, rentang n_min : n_max, kebutuhan torsi konstan vs daya konstan, serta rugi daya tahunan Delta E = Delta P × t_operasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>SR% = regulasi kecepatan; CAPEX = biaya modal awal; OPEX = biaya energi operasi; <em>R<sub>ext</sub></em> = resistor luar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kriteria keputusan: efisiensi relatif, rentang n_min : <em>n<sub>max</sub></em>, kebutuhan torsi konstan vs daya konstan, serta rugi daya tahunan ΔE = ΔP × t_operasi.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk motor 10 kW yang berjalan 3.000 jam/tahun pada 60% kecepatan dasar dengan torsi penuh, metode tahanan jangkar membuang sekitar 4 kW terus-menerus (12.000 kWh/tahun). Dengan tarif Rp1.445/kWh, pemborosan energi mencapai Rp17,34 juta/tahun—jauh melampaui biaya perangkat kendali tegangan. Latihan: buat rekomendasi metode untuk kipas kecil berdaya 0,5 kW yang jarang diatur kecepatannya.</p>
   <h4>Batas Cakupan</h4><p>Tidak membandingkan inverter AC modern atau VFD; fokus terbatas pada metode klasik motor DC.</p>
   <h4>Keterkaitan</h4><p>Menutup rangkaian Bab 7–9 sebagai penuntun menuju analisis starting (Bab 10).</p>
@@ -674,10 +675,10 @@
   <p><strong>Catatan:</strong> Menganalisis mengapa motor DC tidak boleh dihubungkan langsung ke tegangan nominal pada kondisi diam (n = 0).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung arus starting langsung pada motor DC berdaya menengah hingga besar dan mengidentifikasi risikonya.</p>
-  <h4>Poin bahasan</h4><p>Nilai E_b = 0 saat start membuat arus hanya dibatasi tahanan jangkar R_a yang sangat kecil [S1]; lonjakan arus mencapai 10–20 kali arus nominal [S4]; dampak percikan hebat pada komutator, torsi kejut mekanis, dan trip pengaman [S5].</p>
-  <h4>Definisi &amp; notasi</h4><p>I_st = arus starting (A); I_rated = arus nominal (A); R_a = tahanan jangkar (ohm); V_t = tegangan terminal (V).</p>
-  <h4>Rumus &amp; prosedur</h4><p>I_st = V_t / R_a (saat n = 0, E_b = 0); rasio arus lebih = I_st / I_rated.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V, I_rated = 25 A, memiliki R_a = 0,5 ohm. Bila distart langsung (DOL), I_st = 220 / 0,5 = 440 A, yaitu 17,6 kali arus nominal! Lonjakan ini dapat membakar sikat dan memicu bunga api flashover pada komutator. Latihan: hitung tahanan total minimum yang diperlukan untuk membatasi arus start menjadi 2× arus nominal.</p>
+  <h4>Poin bahasan</h4><p>Nilai <em>E<sub>b</sub></em> = 0 saat start membuat arus hanya dibatasi tahanan jangkar <em>R<sub>a</sub></em> yang sangat kecil [S1]; lonjakan arus mencapai 10–20 kali arus nominal [S4]; dampak percikan hebat pada komutator, torsi kejut mekanis, dan trip pengaman [S5].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>I<sub>s</sub></em>t = arus starting (A); <em>I<sub>rated</sub></em> = arus nominal (A); <em>R<sub>a</sub></em> = tahanan jangkar (ohm); <em>V<sub>t</sub></em> = tegangan terminal (V).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>I<sub>s</sub></em>t = <em>V<sub>t</sub></em> / <em>R<sub>a</sub></em> (saat n = 0, <em>E<sub>b</sub></em> = 0); rasio arus lebih = <em>I<sub>s</sub></em>t / <em>I<sub>rated</sub></em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V, <em>I<sub>rated</sub></em> = 25 A, memiliki <em>R<sub>a</sub></em> = 0,5 Ω. Bila distart langsung (DOL), <em>I<sub>s</sub></em>t = 220 / 0,5 = 440 A, yaitu 17,6 kali arus nominal! Lonjakan ini dapat membakar sikat dan memicu bunga api flashover pada komutator. Latihan: hitung tahanan total minimum yang diperlukan untuk membatasi arus start menjadi 2× arus nominal.</p>
   <h4>Batas Cakupan</h4><p>Hanya menganalisis kondisi sesaat t = 0 dengan induktansi jangkar diabaikan untuk nilai puncak arus tunak semu.</p>
   <h4>Keterkaitan</h4><p>Mengawali seluruh metode starting di Bab 10; prasyarat bagi perancangan proteksi Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Menghubungkan motor DC industri di atas beberapa kilowatt langsung ke rel daya tanpa pembatas arus.</p>
@@ -686,13 +687,13 @@
   <summary><h3>B. Perancangan resistor starter bertahap (stepped starter) motor shunt</h3></summary>
   <p><strong>Catatan:</strong> Menghitung jumlah tahap dan nilai masing-masing anak tahanan pada starter manual atau kontaktor otomatis.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merancang rangkaian resistor starter N-tahap agar arus start berosilasi di antara batas atas I_max dan batas bawah I_min.</p>
-  <h4>Poin bahasan</h4><p>Prinsip rasio geometris tahanan pada starter bertahap motor shunt [S1]; penentuan batas I_max (biasanya 1,5–2,0 I_rated) dan I_min [S6]; proses pemendekan tahap demi tahap saat GGL balik E_b bertambah seiring kenaikan kecepatan [S4].</p>
-  <h4>Definisi &amp; notasi</h4><p>R_1, R_2, ..., R_n = tahanan total pada tiap tahap (ohm); r_i = elemen resistor di antara ketukan i dan i+1; alpha = rasio arus I_max / I_min.</p>
-  <h4>Rumus &amp; prosedur</h4><p>alpha = I_max / I_min; R_1 = V_t / I_max; R_k = R_1 / alpha^(k-1); jumlah tahap n memenuhi R_a / R_1 = (1 / alpha)^n atau n = log(R_1/R_a) / log(alpha).</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V, R_a = 0,4 ohm, I_max = 50 A, ingin memakai 4 tahap resistor (5 ketukan). Maka R_1 = 220/50 = 4,4 ohm; (R_a/R_1) = 0,0909 = (1/alpha)^4 sehingga alpha = 1,821 dan I_min = 27,5 A. Tahanan total tahap: R_1 = 4,40 ohm, R_2 = 2,42 ohm, R_3 = 1,33 ohm, R_4 = 0,73 ohm, R_5 = 0,40 ohm. Latihan: hitung nilai masing-masing elemen resistor r_1 sampai r_4.</p>
+  <h4>Tujuan</h4><p>Merancang rangkaian resistor starter N-tahap agar arus start berosilasi di antara batas atas <em>I<sub>max</sub></em> dan batas bawah <em>I<sub>min</sub></em>.</p>
+  <h4>Poin bahasan</h4><p>Prinsip rasio geometris tahanan pada starter bertahap motor shunt [S1]; penentuan batas <em>I<sub>max</sub></em> (biasanya 1,5–2,0 <em>I<sub>rated</sub></em>) dan <em>I<sub>min</sub></em> [S6]; proses pemendekan tahap demi tahap saat GGL balik <em>E<sub>b</sub></em> bertambah seiring kenaikan kecepatan [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>R<sub>1</sub></em>, <em>R<sub>2</sub></em>, ..., R_n = tahanan total pada tiap tahap (ohm); r_i = elemen resistor di antara ketukan i dan i+1; α = rasio arus <em>I<sub>max</sub></em> / <em>I<sub>min</sub></em>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>α = <em>I<sub>max</sub></em> / <em>I<sub>min</sub></em>; <em>R<sub>1</sub></em> = <em>V<sub>t</sub></em> / <em>I<sub>max</sub></em>; R_k = <em>R<sub>1</sub></em> / α^(k-1); jumlah tahap n memenuhi <em>R<sub>a</sub></em> / <em>R<sub>1</sub></em> = (1 / α)^n atau n = log(<em>R<sub>1</sub></em>/<em>R<sub>a</sub></em>) / log(α).</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V, <em>R<sub>a</sub></em> = 0,4 Ω, <em>I<sub>max</sub></em> = 50 A, ingin memakai 4 tahap resistor (5 ketukan). Maka <em>R<sub>1</sub></em> = 220/50 = 4,4 Ω; (<em>R<sub>a</sub></em>/<em>R<sub>1</sub></em>) = 0,0909 = (1/α)^4 sehingga α = 1,821 dan <em>I<sub>min</sub></em> = 27,5 A. Tahanan total tahap: <em>R<sub>1</sub></em> = 4,40 Ω, <em>R<sub>2</sub></em> = 2,42 Ω, <em>R<sub>3</sub></em> = 1,33 Ω, <em>R<sub>4</sub></em> = 0,73 Ω, <em>R<sub>5</sub></em> = 0,40 Ω. Latihan: hitung nilai masing-masing elemen resistor <em>r<sub>1</sub></em> sampai <em>r<sub>4</sub></em>.</p>
   <h4>Batas Cakupan</h4><p>Fluks medan diasumsikan penuh dan konstan sepanjang proses percepatan start.</p>
-  <h4>Keterkaitan</h4><p>Menggunakan nilai R_a dan E_b dari Bab 1; diterapkan pada starter tiga-titik dan empat-titik di Bab 10.C.</p>
+  <h4>Keterkaitan</h4><p>Menggunakan nilai <em>R<sub>a</sub></em> dan <em>E<sub>b</sub></em> dari Bab 1; diterapkan pada starter tiga-titik dan empat-titik di Bab 10.C.</p>
   <h4>Kesalahan umum</h4><p>Membagi resistor starter menjadi nilai elemen yang sama rata tanpa mengikuti deret geometris.</p>
   </details>
   <details>
@@ -702,8 +703,8 @@
   <h4>Tujuan</h4><p>Membandingkan kelebihan dan kelemahan starter 3-titik vs 4-titik saat motor dioperasikan dengan pelemahan fluks.</p>
   <h4>Poin bahasan</h4><p>Wiring terminal L, A, F pada starter 3-titik (NVC seri dengan medan shunt) [S1]; masalah lepasnya tuas starter 3-titik pada pelemahan fluks tinggi [S4]; modifikasi starter 4-point yang menghubungkan NVC paralel terpisah dengan tahanan pembatas [S6].</p>
   <h4>Definisi &amp; notasi</h4><p>NVC = no-volt coil (kumparan pelepas tanpa tegangan); OLR = overload release (pelepas beban lebih); L = line, A = armature, F = field.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pada starter 3-titik, arus pengunci NVC = I_f; bila I_f turun tajam karena rheostat medan diperbesar, gaya tarik elektromagnetik NVC gagal menahan pegas tuas sehingga motor mati sendiri.</p>
-  <h4>Contoh &amp; latihan</h4><p>Starter 3-titik dirancang agar NVC tetap mengunci selama I_f ≥ 1,1 A. Jika motor 220 V (R_f = 120 ohm) dipercepat dengan menambah R_f,ext = 100 ohm, maka I_f = 220/220 = 1,0 A sehingga tuas akan langsung terlepas. Starter 4-titik mengatasi hal ini karena cabang NVC terpisah dari R_f,ext. Latihan: gambarkan secara naratif perbedaan koneksi NVC pada kedua starter.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada starter 3-titik, arus pengunci NVC = <em>I<sub>f</sub></em>; bila <em>I<sub>f</sub></em> turun tajam karena rheostat medan diperbesar, gaya tarik elektromagnetik NVC gagal menahan pegas tuas sehingga motor mati sendiri.</p>
+  <h4>Contoh &amp; latihan</h4><p>Starter 3-titik dirancang agar NVC tηp mengunci selama <em>I<sub>f</sub></em> ≥ 1,1 A. Jika motor 220 V (<em>R<sub>f</sub></em> = 120 Ω) dipercepat dengan menambah <em>R<sub>f</sub></em>,ext = 100 Ω, maka <em>I<sub>f</sub></em> = 220/220 = 1,0 A sehingga tuas akan langsung terlepas. Starter 4-titik mengatasi hal ini karena cabang NVC terpisah dari <em>R<sub>f</sub></em>,ext. Latihan: gambarkan secara naratif perbedaan koneksi NVC pada kedua starter.</p>
   <h4>Batas Cakupan</h4><p>Berfokus pada konsep starter klasik dan logika proteksi mekanis; rangkaian PLC/soft-starter modern berada di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 10.B dengan aspek keamanan pelepasan otomatis saat catu daya padam.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan starter 3-titik untuk motor shunt yang memerlukan rentang pelemahan fluks lebar.</p>
@@ -713,10 +714,10 @@
   <p><strong>Catatan:</strong> Menganalisis perbedaan perhitungan resistor starter motor seri akibat fluks yang berubah bersama arus jangkar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan tahanan tiap tahap starter motor seri saat rasio arus dan fluks diperhitungkan melalui kurva magnetisasi.</p>
-  <h4>Poin bahasan</h4><p>Pengaruh berkurangnya fluks saat arus turun dari I_max ke I_min pada motor DC seri [S1]; metode grafis dan perhitungan bertahap berbasis kurva E_b(I_a) pada kecepatan tetap [S6]; kewajiban beban minimum saat start motor seri [S4].</p>
-  <h4>Definisi &amp; notasi</h4><p>Phi_max, Phi_min = fluks pada arus I_max dan I_min; k_Phi = rasio fluks Phi_min / Phi_max; R_total = R_a + R_s + R_ext.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pada setiap transisi perpindahan ketukan (kecepatan sesaat konstan): (V_t - I_min R_k) / (V_t - I_max R_{k+1}) = Phi_min / Phi_max.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor seri 250 V, R_a + R_s = 0,5 ohm, I_max = 60 A, I_min = 40 A dengan rasio fluks Phi_min/Phi_max = 0,78 (tidak sepenuhnya linear akibat saturasi). Tahap awal R_1 = 250/60 = 4,17 ohm. Saat I turun ke 40 A, E_b1 = 250 - 40×4,17 = 83,2 V; setelah pindah tahap ke I_max = 60 A, E_b2 = 83,2/0,78 = 106,7 V, maka R_2 = (250 - 106,7)/60 = 2,39 ohm. Latihan: hitung nilai R_3 pada tahap berikutnya.</p>
+  <h4>Poin bahasan</h4><p>Pengaruh berkurangnya fluks saat arus turun dari <em>I<sub>max</sub></em> ke <em>I<sub>min</sub></em> pada motor DC seri [S1]; metode grafis dan perhitungan bertahap berbasis kurva <em>E<sub>b</sub></em>(<em>I<sub>a</sub></em>) pada kecepatan tηp [S6]; kewajiban beban minimum saat start motor seri [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p>Φ_max, Φ_min = fluks pada arus <em>I<sub>max</sub></em> dan <em>I<sub>min</sub></em>; k_Φ = rasio fluks Φ_min / Φ_max; R_total = <em>R<sub>a</sub></em> + <em>R<sub>s</sub></em> + <em>R<sub>ext</sub></em>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada setiap transisi perpindahan ketukan (kecepatan sesaat konstan): (<em>V<sub>t</sub></em> - <em>I<sub>min</sub></em> R_k) / (<em>V<sub>t</sub></em> - <em>I<sub>max</sub></em> R_{k+1}) = Φ_min / Φ_max.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor seri 250 V, <em>R<sub>a</sub></em> + <em>R<sub>s</sub></em> = 0,5 Ω, <em>I<sub>max</sub></em> = 60 A, <em>I<sub>min</sub></em> = 40 A dengan rasio fluks Φ_min/Φ_max = 0,78 (tidak sepenuhnya linear akibat saturasi). Tahap awal <em>R<sub>1</sub></em> = 250/60 = 4,17 Ω. Saat I turun ke 40 A, <em>E<sub>b</sub></em>1 = 250 - 40×4,17 = 83,2 V; setelah pindah tahap ke <em>I<sub>max</sub></em> = 60 A, <em>E<sub>b</sub></em>2 = 83,2/0,78 = 106,7 V, maka <em>R<sub>2</sub></em> = (250 - 106,7)/60 = 2,39 Ω. Latihan: hitung nilai <em>R<sub>3</sub></em> pada tahap berikutnya.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan membutuhkan kurva magnetisasi aktual mesin untuk hasil akurat di daerah jenuh.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 10.B (shunt) dengan kasus khusus motor seri.</p>
   <h4>Kesalahan umum</h4><p>Memakai rumus deret geometris shunt secara mentah pada motor seri yang sudah mengalami saturasi magnet.</p>
@@ -725,11 +726,11 @@
   <summary><h3>E. Starting tegangan rendah dan evaluasi waktu percepatan (run-up time)</h3></summary>
   <p><strong>Catatan:</strong> Menghitung lama waktu akselerasi rotor dari diam ke kecepatan operasi dengan mempertimbangkan inersia beban.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan waktu start t_s berdasarkan momen inersia gabungan motor-beban dan torsi percepatan rata-rata.</p>
-  <h4>Poin bahasan</h4><p>Starting lunak menggunakan peningkatan tegangan jangkar bertahap (ramp) [S4]; persamaan dinamika rotasi J d(omega)/dt = T_m - T_L [S1]; verifikasi agar waktu start tidak melebihi batas termal motor maupun resistor starter [S3].</p>
-  <h4>Definisi &amp; notasi</h4><p>J = momen inersia total motor dan beban (kg·m²); T_acc = torsi percepatan rata-rata (N·m); omega_n = kecepatan sudut akhir (rad/s); t_s = waktu start (detik).</p>
-  <h4>Rumus &amp; prosedur</h4><p>t_s = (J × omega_n) / (T_m,avg - T_L,avg).</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor DC dengan inersia rotor dan beban total J = 1,8 kg·m² diakselerasi dari diam ke 1.200 rpm (125,7 rad/s). Jika torsi motor rata-rata selama start adalah 85 N·m dan torsi beban konstan 40 N·m, maka T_acc = 45 N·m dan waktu percepatan t_s = (1,8 × 125,7) / 45 = 5,03 detik. Latihan: hitung waktu start jika T_L meningkat menjadi 65 N·m.</p>
+  <h4>Tujuan</h4><p>Menentukan waktu start <em>t<sub>s</sub></em> berdasarkan momen inersia gabungan motor-beban dan torsi percepatan rata-rata.</p>
+  <h4>Poin bahasan</h4><p>Starting lunak menggunakan peningkatan tegangan jangkar bertahap (ramp) [S4]; persamaan dinamika rotasi J d(ω)/dt = <em>T<sub>m</sub></em> - <em>T<sub>L</sub></em> [S1]; verifikasi agar waktu start tidak melebihi batas termal motor maupun resistor starter [S3].</p>
+  <h4>Definisi &amp; notasi</h4><p>J = momen inersia total motor dan beban (kg·m²); T_acc = torsi percepatan rata-rata (N·m); ω_n = kecepatan sudut akhir (rad/s); <em>t<sub>s</sub></em> = waktu start (detik).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>t<sub>s</sub></em> = (J × ω_n) / (<em>T<sub>m</sub></em>,avg - <em>T<sub>L</sub></em>,avg).</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC dengan inersia rotor dan beban total J = 1,8 kg·m² diakselerasi dari diam ke 1.200 rpm (125,7 rad/s). Jika torsi motor rata-rata selama start adalah 85 N·m dan torsi beban konstan 40 N·m, maka T_acc = 45 N·m dan waktu percepatan <em>t<sub>s</sub></em> = (1,8 × 125,7) / 45 = 5,03 detik. Latihan: hitung waktu start jika <em>T<sub>L</sub></em> meningkat menjadi 65 N·m.</p>
   <h4>Batas Cakupan</h4><p>Asumsi torsi percepatan diwakili oleh nilai rata-rata selama interval start.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 10; menghubungkan dinamika inersia ke pengereman dinamis di Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan momen inersia beban besar (seperti roda gila atau sentrifugal) sehingga resistor starter kepanasan.</p>
@@ -741,39 +742,39 @@
 <p><strong>Catatan:</strong> Bab ini membahas tiga metode utama pengereman listrik pada motor DC beserta kasus khusus motor seri, perhitungan energi kinetik dan termal resistor, serta panduan pemilihan metode.</p>
   <details>
   <summary><h3>A. Prinsip pengereman dinamis (rheostatic braking) pada motor shunt</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pelepasan jangkar dari sumber daya lalu penyambungannya ke resistor pembuang dengan eksitasi medan tetap aktif.</p>
+  <p><strong>Catatan:</strong> Fokus pada pelepasan jangkar dari sumber daya lalu penyambungannya ke resistor pembuang dengan eksitasi medan tηp aktif.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung arus pengereman awal dan torsi perlambatan sesaat saat motor shunt dialihkan ke resistor pengereman.</p>
-  <h4>Poin bahasan</h4><p>Peralihan mode motor menjadi generator yang membuang energi kinetik rotor sebagai panas pada R_b [S1]; sifat torsi pengereman yang berkurang linear menuju nol saat kecepatan turun [S4]; keunggulan bebas risiko membalik arah putar [S6].</p>
-  <h4>Definisi &amp; notasi</h4><p>R_b = tahanan resistor pengereman (ohm); I_b = arus pengereman (A); T_b = torsi pengereman (N·m); E_b = GGL balik sesaat (V).</p>
-  <h4>Rumus &amp; prosedur</h4><p>I_b = E_b / (R_a + R_b); T_b = k Phi × I_b = ((k Phi)^2 / (R_a + R_b)) × omega.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V, R_a = 0,4 ohm, I_a = 30 A berputar 1.200 rpm (E_b = 208 V). Jika langsung direm dinamis untuk membatasi arus puncak pengereman menjadi 45 A (1,5× nominal), maka R_a + R_b = 208/45 = 4,62 ohm sehingga R_b = 4,22 ohm. Daya puncak yang diserap resistor adalah 45^2 × 4,22 = 8.546 W. Latihan: hitung arus pengereman ketika kecepatan turun separuh menjadi 600 rpm.</p>
-  <h4>Batas Cakupan</h4><p>Rangkaian medan shunt harus tetap tersambung ke catu daya DC selama pengereman dinamis.</p>
+  <h4>Poin bahasan</h4><p>Peralihan mode motor menjadi generator yang membuang energi kinetik rotor sebagai panas pada <em>R<sub>b</sub></em> [S1]; sifat torsi pengereman yang berkurang linear menuju nol saat kecepatan turun [S4]; keunggulan bebas risiko membalik arah putar [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>R<sub>b</sub></em> = tahanan resistor pengereman (ohm); <em>I<sub>b</sub></em> = arus pengereman (A); <em>T<sub>b</sub></em> = torsi pengereman (N·m); <em>E<sub>b</sub></em> = GGL balik sesaat (V).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>I<sub>b</sub></em> = <em>E<sub>b</sub></em> / (<em>R<sub>a</sub></em> + <em>R<sub>b</sub></em>); <em>T<sub>b</sub></em> = k Φ × <em>I<sub>b</sub></em> = ((k Φ)<sup>2</sup> / (<em>R<sub>a</sub></em> + <em>R<sub>b</sub></em>)) × ω.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V, <em>R<sub>a</sub></em> = 0,4 Ω, <em>I<sub>a</sub></em> = 30 A berputar 1.200 rpm (<em>E<sub>b</sub></em> = 208 V). Jika langsung direm dinamis untuk membatasi arus puncak pengereman menjadi 45 A (1,5× nominal), maka <em>R<sub>a</sub></em> + <em>R<sub>b</sub></em> = 208/45 = 4,62 Ω sehingga <em>R<sub>b</sub></em> = 4,22 Ω. Daya puncak yang diserap resistor adalah 45<sup>2</sup> × 4,22 = 8.546 W. Latihan: hitung arus pengereman ketika kecepatan turun separuh menjadi 600 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Rangkaian medan shunt harus tηp tersambung ke catu daya DC selama pengereman dinamis.</p>
   <h4>Keterkaitan</h4><p>Melanjutkan dinamika inersia Bab 10.E; dibandingkan dengan plugging pada Bab 11.B.</p>
   <h4>Kesalahan umum</h4><p>Memutus catu medan bersamaan dengan jangkar sehingga torsi pengereman dinamis hilang sama sekali.</p>
   </details>
   <details>
   <summary><h3>B. Pengereman plugging (counter-current braking) dan bahaya arus ganda</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis teknik penghentian cepat dengan membalik polaritas tegangan jangkar sementara medan tetap.</p>
+  <p><strong>Catatan:</strong> Menganalisis teknik penghentian cepat dengan membalik polaritas tegangan jangkar sementara medan tηp.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung nilai resistor pembatas plugging yang wajib dipasang agar arus tidak melampaui batas aman komutator.</p>
-  <h4>Poin bahasan</h4><p>Tegangan efektif jangkar menjadi V_t + E_b saat polaritas dibalik [S1]; potensi lonjakan arus mendekati dua kali arus starting langsung jika tanpa R_plug [S4]; kewajiban sakelar kecepatan nol (zero-speed switch) agar motor tidak berputar balik [S5].</p>
-  <h4>Definisi &amp; notasi</h4><p>R_plug = tahanan pembatas plugging (ohm); I_plug = arus pengereman awal (A); ZSS = zero-speed switch.</p>
-  <h4>Rumus &amp; prosedur</h4><p>I_plug = (V_t + E_b) / (R_a + R_plug); pada saat kecepatan tepat nol (E_b = 0), arus masih V_t / (R_a + R_plug) sehingga catu harus diputus otomatis.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V, R_a = 0,5 ohm, E_b = 205 V pada 1.200 rpm akan direm secara plugging dengan arus maksimum 50 A. Maka total tahanan R_a + R_plug = (220 + 205)/50 = 8,5 ohm, sehingga R_plug = 8,0 ohm. Bandingkan bila tanpa R_plug: arus akan mencapai 425 / 0,5 = 850 A! Latihan: hitung arus saat kecepatan turun ke 0 rpm bila ZSS gagal memutus catu.</p>
+  <h4>Poin bahasan</h4><p>Tegangan efektif jangkar menjadi <em>V<sub>t</sub></em> + <em>E<sub>b</sub></em> saat polaritas dibalik [S1]; potensi lonjakan arus mendekati dua kali arus starting langsung jika tanpa <em>R<sub>plug</sub></em> [S4]; kewajiban sakelar kecepatan nol (zero-speed switch) agar motor tidak berputar balik [S5].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>R<sub>plug</sub></em> = tahanan pembatas plugging (ohm); <em>I<sub>plug</sub></em> = arus pengereman awal (A); ZSS = zero-speed switch.</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>I<sub>plug</sub></em> = (<em>V<sub>t</sub></em> + <em>E<sub>b</sub></em>) / (<em>R<sub>a</sub></em> + <em>R<sub>plug</sub></em>); pada saat kecepatan tepat nol (<em>E<sub>b</sub></em> = 0), arus masih <em>V<sub>t</sub></em> / (<em>R<sub>a</sub></em> + <em>R<sub>plug</sub></em>) sehingga catu harus diputus otomatis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V, <em>R<sub>a</sub></em> = 0,5 Ω, <em>E<sub>b</sub></em> = 205 V pada 1.200 rpm akan direm secara plugging dengan arus maksimum 50 A. Maka total tahanan <em>R<sub>a</sub></em> + <em>R<sub>plug</sub></em> = (220 + 205)/50 = 8,5 Ω, sehingga <em>R<sub>plug</sub></em> = 8,0 Ω. Bandingkan bila tanpa <em>R<sub>plug</sub></em>: arus akan mencapai 425 / 0,5 = 850 A! Latihan: hitung arus saat kecepatan turun ke 0 rpm bila ZSS gagal memutus catu.</p>
   <h4>Batas Cakupan</h4><p>Hanya membahas mekanisme listrik; pemasangan mekanis ZSS pada poros motor dibahas pada standar instalasi.</p>
   <h4>Keterkaitan</h4><p>Melengkapi metode pengereman Bab 11.A dengan opsi perlambatan paling agresif.</p>
-  <h4>Kesalahan umum</h4><p>Memakai resistor starter biasa untuk operasi plugging tanpa menghitung penjumlahan tegangan V_t + E_b.</p>
+  <h4>Kesalahan umum</h4><p>Memakai resistor starter biasa untuk operasi plugging tanpa menghitung penjumlahan tegangan <em>V<sub>t</sub></em> + <em>E<sub>b</sub></em>.</p>
   </details>
   <details>
   <summary><h3>C. Pengereman regeneratif pada beban penurun dan sistem berenergi dua arah</h3></summary>
-  <p><strong>Catatan:</strong> Membahas pengembalian energi kinetik atau potensial beban ke rel daya listrik ketika E_b melebihi V_t.</p>
+  <p><strong>Catatan:</strong> Membahas pengembalian energi kinetik atau potensial beban ke rel daya listrik ketika <em>E<sub>b</sub></em> melebihi <em>V<sub>t</sub></em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan kondisi batas terjadinya regenerasi serta besar daya listrik yang dikembalikan ke sumber.</p>
-  <h4>Poin bahasan</h4><p>Kondisi E_b di atas V_t yang membalik arah arus jangkar menjadi generator [S1]; aplikasi umum pada lift penurun beban, derek tambang, dan lokomotif turunan [S4]; kebutuhan sumber daya DC yang mampu menyerap arus balik [S6].</p>
-  <h4>Definisi &amp; notasi</h4><p>I_reg = arus regeneratif (A); P_reg = daya listrik yang dikembalikan ke sumber (W); V_t = tegangan rel daya (V).</p>
-  <h4>Rumus &amp; prosedur</h4><p>I_reg = (E_b - V_t) / R_a; P_reg = V_t × I_reg.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor penguatan terpisah 240 V, R_a = 0,4 ohm beroperasi pada beban penurun sehingga kecepatan naik dan E_b mencapai 252 V. Arus balik regeneratif I_reg = (252 - 240)/0,4 = 30 A, menghasilkan daya yang dikembalikan ke rel daya sebesar 240 × 30 = 7.200 W (sementara rugi tembaga jangkar 360 W). Latihan: hitung kecepatan di mana regenerasi mulai terjadi jika motor pada 1.200 rpm menghasilkan E_b = 228 V.</p>
+  <h4>Poin bahasan</h4><p>Kondisi <em>E<sub>b</sub></em> di atas <em>V<sub>t</sub></em> yang membalik arah arus jangkar menjadi generator [S1]; aplikasi umum pada lift penurun beban, derek tambang, dan lokomotif turunan [S4]; kebutuhan sumber daya DC yang mampu menyerap arus balik [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>I<sub>reg</sub></em> = arus regeneratif (A); P_reg = daya listrik yang dikembalikan ke sumber (W); <em>V<sub>t</sub></em> = tegangan rel daya (V).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>I<sub>reg</sub></em> = (<em>E<sub>b</sub></em> - <em>V<sub>t</sub></em>) / <em>R<sub>a</sub></em>; P_reg = <em>V<sub>t</sub></em> × <em>I<sub>reg</sub></em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor penguatan terpisah 240 V, <em>R<sub>a</sub></em> = 0,4 Ω beroperasi pada beban penurun sehingga kecepatan naik dan <em>E<sub>b</sub></em> mencapai 252 V. Arus balik regeneratif <em>I<sub>reg</sub></em> = (252 - 240)/0,4 = 30 A, menghasilkan daya yang dikembalikan ke rel daya sebesar 240 × 30 = 7.200 W (sementara rugi tembaga jangkar 360 W). Latihan: hitung kecepatan di mana regenerasi mulai terjadi jika motor pada 1.200 rpm menghasilkan <em>E<sub>b</sub></em> = 228 V.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas topologi konverter AC-DC empat kuadran berbasis SCR/IGBT (di rumpun Penggerak Elektrik).</p>
   <h4>Keterkaitan</h4><p>Terhubung langsung dengan sistem Ward-Leonard Bab 9.B.</p>
   <h4>Kesalahan umum</h4><p>Mencoba pengereman regeneratif pada penyearah dioda satu arah tanpa resistor pembuang (dynamic brake chopper).</p>
@@ -783,10 +784,10 @@
   <p><strong>Catatan:</strong> Menjelaskan syarat khusus agar motor DC seri mampu membangkitkan arus sendiri saat direm dinamis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa polaritas belitan medan seri harus dibalik relatif terhadap jangkar saat peralihan ke resistor rem.</p>
-  <h4>Poin bahasan</h4><p>Kebutuhan membalik sambungan medan seri terhadap jangkar agar arus pengereman tidak mendemagnetisasi fluks residu [S1]; syarat tahanan total di bawah tahanan kritis (R_a + R_s + R_b kurang dari R_c) untuk self-excitation [S6]; penggunaan resistor silang pada motor traksi [S4].</p>
-  <h4>Definisi &amp; notasi</h4><p>R_c = tahanan kritis eksitasi sendiri (ohm); R_b = resistor pengereman seri (ohm).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Syarat self-excitation pengereman seri: arah arus di belitan medan tetap sama seperti saat mode motor, dan R_a + R_s + R_b wajib di bawah nilai tahanan kritis pada kecepatan bersangkutan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor seri pada 1.000 rpm memiliki tahanan kritis R_c = 6,5 ohm, sedangkan R_a + R_s = 0,7 ohm. Agar pengereman dinamis langsung aktif saat dialihkan ke resistor rem, nilai R_b harus dipilih di bawah 5,8 ohm (misal 3,3 ohm untuk memberikan torsi rem memadai). Latihan: jelaskan apa yang terjadi jika R_b dipasang 8,0 ohm.</p>
+  <h4>Poin bahasan</h4><p>Kebutuhan membalik sambungan medan seri terhadap jangkar agar arus pengereman tidak mendemagnetisasi fluks residu [S1]; syarat tahanan total di bawah tahanan kritis (<em>R<sub>a</sub></em> + <em>R<sub>s</sub></em> + <em>R<sub>b</sub></em> kurang dari <em>R<sub>c</sub></em>) untuk self-excitation [S6]; penggunaan resistor silang pada motor traksi [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>R<sub>c</sub></em> = tahanan kritis eksitasi sendiri (ohm); <em>R<sub>b</sub></em> = resistor pengereman seri (ohm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Syarat self-excitation pengereman seri: arah arus di belitan medan tηp sama seperti saat mode motor, dan <em>R<sub>a</sub></em> + <em>R<sub>s</sub></em> + <em>R<sub>b</sub></em> wajib di bawah nilai tahanan kritis pada kecepatan bersangkutan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor seri pada 1.000 rpm memiliki tahanan kritis <em>R<sub>c</sub></em> = 6,5 Ω, sedangkan <em>R<sub>a</sub></em> + <em>R<sub>s</sub></em> = 0,7 Ω. Agar pengereman dinamis langsung aktif saat dialihkan ke resistor rem, nilai <em>R<sub>b</sub></em> harus dipilih di bawah 5,8 Ω (misal 3,3 Ω untuk memberikan torsi rem memadai). Latihan: jelaskan apa yang terjadi jika <em>R<sub>b</sub></em> dipasang 8,0 Ω.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas konfigurasi rem elektromagnetik mekanis sepatu/cakram tambahan.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 11.A untuk kasus khusus motor seri.</p>
   <h4>Kesalahan umum</h4><p>Menghubungkan jangkar dan medan seri langsung ke resistor rem tanpa membalik sambungan salah satunya.</p>
@@ -796,24 +797,24 @@
   <p><strong>Catatan:</strong> Menghitung energi total yang harus diserap resistor pengereman selama perlambatan hingga berhenti.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan energi kinetik rotor-beban dalam Joule serta daya puncak dan rata-rata pada resistor rem.</p>
-  <h4>Poin bahasan</h4><p>Hubungan energi kinetik rotasi dengan disipasi panas pada R_b [S1]; pembagian energi antara rugi internal R_a dan resistor eksternal R_b [S4]; pengaruh frekuensi siklus pengereman per jam terhadap pemanasan resistor [S3].</p>
-  <h4>Definisi &amp; notasi</h4><p>E_k = energi kinetik total (J); J = momen inersia gabungan (kg·m²); omega_0 = kecepatan sudut awal (rad/s); E_Rb = energi yang diserap resistor rem (J).</p>
-  <h4>Rumus &amp; prosedur</h4><p>E_k = 0,5 × J × omega_0^2; pada pengereman dinamis murni tanpa torsi beban, bagian energi yang diserap R_b adalah E_Rb = E_k × (R_b / (R_a + R_b)).</p>
-  <h4>Contoh &amp; latihan</h4><p>Beban mesin dengan J = 4,0 kg·m² dihentikan dengan pengereman dinamis dari 1.200 rpm (125,7 rad/s). Energi kinetik total E_k = 0,5 × 4,0 × (125,7)^2 = 31.601 J. Bila R_a = 0,4 ohm dan R_b = 3,6 ohm, resistor R_b menyerap 31.601 × (3,6/4,0) = 28.441 J per pemberhentian. Jika pengereman terjadi 12 kali per jam, daya disipasi rata-rata = (28.441 × 12) / 3.600 = 94,8 W. Latihan: hitung energi panas yang diserap jika pengereman dilakukan dengan plugging.</p>
-  <h4>Batas Cakupan</h4><p>Pada plugging, energi yang dibuang jauh lebih besar (sekitar 3× E_k) karena ada tambahan energi dari sumber.</p>
+  <h4>Poin bahasan</h4><p>Hubungan energi kinetik rotasi dengan disipasi panas pada <em>R<sub>b</sub></em> [S1]; pembagian energi antara rugi internal <em>R<sub>a</sub></em> dan resistor eksternal <em>R<sub>b</sub></em> [S4]; pengaruh frekuensi siklus pengereman per jam terhadap pemanasan resistor [S3].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>E<sub>k</sub></em> = energi kinetik total (J); J = momen inersia gabungan (kg·m²); ω_0 = kecepatan sudut awal (rad/s); E_Rb = energi yang diserap resistor rem (J).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>E<sub>k</sub></em> = 0,5 × J × ω_0<sup>2</sup>; pada pengereman dinamis murni tanpa torsi beban, bagian energi yang diserap <em>R<sub>b</sub></em> adalah E_Rb = <em>E<sub>k</sub></em> × (<em>R<sub>b</sub></em> / (<em>R<sub>a</sub></em> + <em>R<sub>b</sub></em>)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Beban mesin dengan J = 4,0 kg·m² dihentikan dengan pengereman dinamis dari 1.200 rpm (125,7 rad/s). Energi kinetik total <em>E<sub>k</sub></em> = 0,5 × 4,0 × (125,7)<sup>2</sup> = 31.601 J. Bila <em>R<sub>a</sub></em> = 0,4 Ω dan <em>R<sub>b</sub></em> = 3,6 Ω, resistor <em>R<sub>b</sub></em> menyerap 31.601 × (3,6/4,0) = 28.441 J per pemberhentian. Jika pengereman terjadi 12 kali per jam, daya disipasi rata-rata = (28.441 × 12) / 3.600 = 94,8 W. Latihan: hitung energi panas yang diserap jika pengereman dilakukan dengan plugging.</p>
+  <h4>Batas Cakupan</h4><p>Pada plugging, energi yang dibuang jauh lebih besar (sekitar 3× <em>E<sub>k</sub></em>) karena ada tambahan energi dari sumber.</p>
   <h4>Keterkaitan</h4><p>Mengaitkan Bab 10.E (momen inersia) dengan spesifikasi komponen resistor pada Bab 7.E.</p>
-  <h4>Kesalahan umum</h4><p>Hanya menggunakan energi kinetik E_k untuk menilai disipasi panas plugging padahal sumber ikut menyuplai energi.</p>
+  <h4>Kesalahan umum</h4><p>Hanya menggunakan energi kinetik <em>E<sub>k</sub></em> untuk menilai disipasi panas plugging padahal sumber ikut menyuplai energi.</p>
   </details>
   <details>
   <summary><h3>F. Perbandingan waktu henti, keausan, dan pemilihan metode pengereman</h3></summary>
   <p><strong>Catatan:</strong> Menyajikan panduan perbandingan tiga metode pengereman listrik terhadap karakteristik beban.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih metode pengereman paling sesuai berdasarkan target waktu henti, kebutuhan efisiensi energi, dan biaya perawatan.</p>
-  <h4>Poin bahasan</h4><p>Perbandingan profil torsi-kecepatan pengereman dinamis, plugging, dan regeneratif [S1]; dampak termal dan beban komutasi pada masing-masing metode [S4]; studi aplikasi praktis pada lift, mesin cetak, dan derek industri [S6].</p>
-  <h4>Definisi &amp; notasi</h4><p>t_stop = waktu berhenti (detik); T_b = torsi rem (N·m); T_L = torsi beban penahan (N·m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>t_stop = (J × omega_0) / (T_b,avg + T_L).</p>
-  <h4>Contoh &amp; latihan</h4><p>Beban J = 2,0 kg·m², omega_0 = 100 rad/s memiliki torsi gesek/beban T_L = 10 N·m. Pengereman dinamis memberikan torsi rata-rata 40 N·m (t_stop = 200/50 = 4,0 detik), sedangkan plugging memberikan 90 N·m (t_stop = 200/100 = 2,0 detik). Latihan: susun tabel keputusan metode pengereman untuk konveyor botol kaca, lift barang, dan lokomotif tambang.</p>
-  <h4>Batas Cakupan</h4><p>Pemilihan akhir di pabrik tetap mempertimbangkan rem parkir mekanis failsafe untuk kondisi daya padam total.</p>
+  <h4>Poin bahasan</h4><p>Perbandingan profil torsi-kecepatan pengereman dinamis, plugging, dan regeneratif [S1]; dampak termal dan beban komutasi pada masing-masing metode [S4]; studi aplikasi praktis pada lift, mesin cηk, dan derek industri [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>t<sub>s</sub></em>top = waktu berhenti (detik); <em>T<sub>b</sub></em> = torsi rem (N·m); <em>T<sub>L</sub></em> = torsi beban penahan (N·m).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>t<sub>s</sub></em>top = (J × ω_0) / (<em>T<sub>b</sub></em>,avg + <em>T<sub>L</sub></em>).</p>
+  <h4>Contoh &amp; latihan</h4><p>Beban J = 2,0 kg·m², ω_0 = 100 rad/s memiliki torsi gesek/beban <em>T<sub>L</sub></em> = 10 N·m. Pengereman dinamis memberikan torsi rata-rata 40 N·m (<em>t<sub>s</sub></em>top = 200/50 = 4,0 detik), sedangkan plugging memberikan 90 N·m (<em>t<sub>s</sub></em>top = 200/100 = 2,0 detik). Latihan: susun tabel keputusan metode pengereman untuk konveyor botol kaca, lift barang, dan lokomotif tambang.</p>
+  <h4>Batas Cakupan</h4><p>Pemilihan akhir di pabrik tηp mempertimbangkan rem parkir mekanis failsafe untuk kondisi daya padam total.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 11; menyiapkan pemahaman aliran daya balik untuk operasi empat kuadran di Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Mengandalkan pengereman listrik semata sebagai rem penahan posisi diam (holding brake) pada derek atau lift.</p>
   </details>
@@ -821,30 +822,30 @@
 
 <details>
 <summary><h2>Bab 12: Pembalikan Arah Putar dan Operasi Empat Kuadran</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas aturan pembalikan arah putar motor DC, pemetaan operasi empat kuadran, interlock kontaktor aman, kekhususan motor kompon, serta perhitungan arus RMS siklus bolak-balik.</p>
+<p><strong>Catatan:</strong> Bab ini membahas aturan pembalikan arah putar motor DC, pemηan operasi empat kuadran, interlock kontaktor aman, kekhususan motor kompon, serta perhitungan arus RMS siklus bolak-balik.</p>
   <details>
   <summary><h3>A. Aturan pembalikan arah putar motor DC (medan vs jangkar)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pada prinsip fisis gaya Lorentz F = B I l untuk membalik arah torsi motor DC.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan terminal mana yang harus dibalik agar arah putar berubah tanpa merusak fungsi motor.</p>
-  <h4>Poin bahasan</h4><p>Aturan membalik polaritas jangkar ATAU medan (bukan keduanya sekaligus) [S1]; konsekuensi jika polaritas catu utama dibalik pada motor shunt atau seri (arah putar tetap sama) [S4]; keunggulan praktis membalik jangkar vs membalik medan [S6].</p>
-  <h4>Definisi &amp; notasi</h4><p>T = k Phi I_a; tanda negatif pada salah satu faktor (Phi atau I_a) membalik arah torsi elektromagnetik.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pembalikan arah putar sah: (I_a → -I_a, Phi tetap) atau (Phi → -Phi, I_a tetap). Jika keduanya dibalik (-I_a dan -Phi), hasil kali torsi tetap positif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Teknisi menukar kabel positif dan negatif utama pada kotak terminal motor DC shunt 220 V. Karena tegangan jangkar dan medan sama-sama berbalik, kedua arus berbalik serentak sehingga motor tetap berputar ke arah semula. Untuk membalik arah putar, cukup tukar kabel A1 dan A2 (jangkar). Latihan: jelaskan efek yang terjadi pada motor kompon kumulatif jika hanya kabel medan shunt yang dibalik.</p>
+  <h4>Poin bahasan</h4><p>Aturan membalik polaritas jangkar ATAU medan (bukan keduanya sekaligus) [S1]; konsekuensi jika polaritas catu utama dibalik pada motor shunt atau seri (arah putar tηp sama) [S4]; keunggulan praktis membalik jangkar vs membalik medan [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>T = k Φ <em>I<sub>a</sub></em>; tanda negatif pada salah satu faktor (Φ atau <em>I<sub>a</sub></em>) membalik arah torsi elektromagnetik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pembalikan arah putar sah: (<em>I<sub>a</sub></em> → -<em>I<sub>a</sub></em>, Φ tηp) atau (Φ → -Φ, <em>I<sub>a</sub></em> tηp). Jika keduanya dibalik (-<em>I<sub>a</sub></em> dan -Φ), hasil kali torsi tηp positif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Teknisi menukar kabel positif dan negatif utama pada kotak terminal motor DC shunt 220 V. Karena tegangan jangkar dan medan sama-sama berbalik, kedua arus berbalik serentak sehingga motor tηp berputar ke arah semula. Untuk membalik arah putar, cukup tukar kabel A1 dan A2 (jangkar). Latihan: jelaskan efek yang terjadi pada motor kompon kumulatif jika hanya kabel medan shunt yang dibalik.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada prinsip koneksi rangkaian daya; urutan interlock kontaktor dibahas pada Bab 12.C.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar operasional untuk pemetaan empat kuadran pada Bab 12.B.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar operasional untuk pemηan empat kuadran pada Bab 12.B.</p>
   <h4>Kesalahan umum</h4><p>Menukar kabel suplai utama (+ dan -) lalu heran mengapa arah putar motor DC tidak berubah.</p>
   </details>
   <details>
   <summary><h3>B. Konsep operasi empat kuadran pada bidang torsi-kecepatan</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan hubungan antara arah putar (kecepatan omega) dan arah torsi (T) ke dalam empat kuadran operasi.</p>
+  <p><strong>Catatan:</strong> Memηkan hubungan antara arah putar (kecepatan ω) dan arah torsi (T) ke dalam empat kuadran operasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi mode motoring dan mode generating/braking pada masing-masing kuadran I sampai IV.</p>
-  <h4>Poin bahasan</h4><p>Definisi Kuadran I (maju motoring), Kuadran II (maju pengereman/regenerasi), Kuadran III (mundur motoring), dan Kuadran IV (mundur pengereman/regenerasi) [S1]; hubungan tanda daya mekanis P = T × omega [S4]; contoh nyata perjalanan naik-turun lift atau kereta [S6].</p>
-  <h4>Definisi &amp; notasi</h4><p>Q1, Q2, Q3, Q4 = kuadran operasi; omega = kecepatan sudut (+/-); T = torsi elektromagnetik (+/-); P = T × omega.</p>
-  <h4>Rumus &amp; prosedur</h4><p>P = T × omega. Saat P positif (Q1 dan Q3) mesin bekerja sebagai motor; saat P negatif (Q2 dan Q4) mesin menyerap energi mekanis (pengereman regeneratif).</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah hoist mengangkat beban penuh ke atas (omega positif, T positif → Q1, motoring). Saat menurunkan beban penuh dengan kecepatan terkendali, gravitasi memutar poros searah turun (omega negatif) sementara motor menahan ke atas (T positif) sehingga beroperasi di Kuadran IV (P negatif, regeneratif). Latihan: tentukan kuadran saat hoist kosong bergerak turun dan saat mengerem ke atas.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas skema rangkaian jembatan-H atau dual converter SCR empat kuadran secara detail.</p>
+  <h4>Poin bahasan</h4><p>Definisi Kuadran I (maju motoring), Kuadran II (maju pengereman/regenerasi), Kuadran III (mundur motoring), dan Kuadran IV (mundur pengereman/regenerasi) [S1]; hubungan tanda daya mekanis P = T × ω [S4]; contoh nyata perjalanan naik-turun lift atau kerη [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>Q1, Q2, Q3, Q4 = kuadran operasi; ω = kecepatan sudut (+/-); T = torsi elektromagnetik (+/-); P = T × ω.</p>
+  <h4>Rumus &amp; prosedur</h4><p>P = T × ω. Saat P positif (Q1 dan Q3) mesin bekerja sebagai motor; saat P negatif (Q2 dan Q4) mesin menyerap energi mekanis (pengereman regeneratif).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah hoist mengangkat beban penuh ke atas (ω positif, T positif → Q1, motoring). Saat menurunkan beban penuh dengan kecepatan terkendali, gravitasi memutar poros searah turun (ω negatif) sementara motor menahan ke atas (T positif) sehingga beroperasi di Kuadran IV (P negatif, regeneratif). Latihan: tentukan kuadran saat hoist kosong bergerak turun dan saat mengerem ke atas.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas skema rangkaian jembatan-H atau dual converter SCR empat kuadran secara dηil.</p>
   <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 9 (kendali tegangan) dan Bab 11 (pengereman regeneratif).</p>
   <h4>Kesalahan umum</h4><p>Menganggap arah torsi selalu sama dengan arah kecepatan putar pada semua kondisi beban.</p>
   </details>
@@ -855,7 +856,7 @@
   <h4>Tujuan</h4><p>Menyusun prosedur urutan pelepasan beban, pengereman, dan pembalikan polaritas agar tidak terjadi hubung singkat atau lonjakan torsi.</p>
   <h4>Poin bahasan</h4><p>Bahaya hubung singkat antar-rel jika kontaktor maju (F) dan mundur (R) aktif bersamaan [S4]; penggunaan mechanical interlock dan normally-closed auxiliary contact [S5]; praktik jeda waktu (dead-time) sebelum pembalikan arah [S2].</p>
   <h4>Definisi &amp; notasi</h4><p>F = kontaktor forward; R = kontaktor reverse; NC = normally closed; dead-time = jeda peralihan aman (s).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Syarat aman logika kontaktor: F_coil hanya boleh berenergi bila R_NC tertutup dan sensor kecepatan memastikan omega berada dalam ambang aman untuk pembalikan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Syarat aman logika kontaktor: F_coil hanya boleh berenergi bila R_NC tertutup dan sensor kecepatan memastikan ω berada dalam ambang aman untuk pembalikan.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada derek overhead dengan motor DC 220 V, pembalikan langsung dari maju penuh ke mundur memicu tegangan jangkar efektif 2×220 = 440 V. Memasang jeda 2 detik pengereman dinamis hingga kecepatan turun di bawah 20% nominal memangkas arus transien lebih dari 60%. Latihan: identifikasi 2 titik kontak interlock minimum pada rangkaian kendali F-R.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan difokuskan pada prinsip proteksi rangkaian; diagram ladder PLC rinci berada di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 12.A dengan aspek keselamatan pensaklaran industri.</p>
@@ -868,7 +869,7 @@
   <h4>Tujuan</h4><p>Memverifikasi polaritas relatif belitan seri dan shunt setelah perubahan sambungan terminal.</p>
   <h4>Poin bahasan</h4><p>Risiko perubahan motor kompon kumulatif menjadi kompon diferensial jika hanya salah satu belitan medan yang dibalik [S1]; mengapa membalik rangkaian jangkar (bersama interpole/kutub bantu) menjadi standar industri [S4]; verifikasi arah medan dengan tes arus rendah [S2].</p>
   <h4>Definisi &amp; notasi</h4><p>F1–F2 = terminal medan shunt; S1–S2 = terminal medan seri; A1–A2 = terminal jangkar; B1–B2 = terminal interpole.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pembalikan aman motor kompon: balik sambungan jangkar beserta kutub bantunya secara satu kesatuan, sementara pasangan F1–F2 dan S1–S2 dibiarkan tetap.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pembalikan aman motor kompon: balik sambungan jangkar beserta kutub bantunya secara satu kesatuan, sementara pasangan F1–F2 dan S1–S2 dibiarkan tηp.</p>
   <h4>Contoh &amp; latihan</h4><p>Saat perawatan, teknisi menukar S1 dan S2 saja untuk membalik motor kompon. Akibatnya fluks seri melawan fluks shunt (kompon diferensial), sehingga saat dibebani kecepatan bukannya turun malah melonjak tak terkendali! Latihan: tuliskan pasangan terminal yang tepat untuk membalik putaran motor kompon kumulatif dengan aman.</p>
   <h4>Batas Cakupan</h4><p>Pengaturan posisi fisik sikat pada komutator untuk motor reversibel dibahas lebih dalam di Buku 04.</p>
   <h4>Keterkaitan</h4><p>Menerapkan pemahaman Bab 4 (motor kompon) pada kasus pembalikan arah.</p>
@@ -880,12 +881,12 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung arus efektif RMS siklus bolak-balik untuk memverifikasi apakah motor mengalami pemanasan berlebih.</p>
   <h4>Poin bahasan</h4><p>Karakteristik siklus kerja intermiten dengan pengereman listrik dan pembalikan arah (S5) menurut IEC 60034-1 [S3]; kenaikan rugi tembaga akibat lonjakan arus saat akselerasi dan pengereman [S1]; konsekuensi keausan mekanis kopling dan sikat [S5].</p>
-  <h4>Definisi &amp; notasi</h4><p>S5 = siklus kerja periodik intermiten dengan pengereman listrik; I_rms = arus RMS siklus (A); t_i = durasi tiap segmen siklus (s).</p>
-  <h4>Rumus &amp; prosedur</h4><p>I_rms = sqrt( sum(I_i^2 × t_i) / sum(t_i) ).</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor DC meja mesin bekerja berulang setiap 30 detik: akselerasi 45 A selama 3 s, jalan stabil 20 A selama 10 s, rem/balik 40 A selama 2 s, lalu diam 15 s. Nilai I_rms = sqrt((45^2×3 + 20^2×10 + 40^2×2 + 0)/30) = sqrt((6.075+4.000+3.200)/30) = sqrt(442,5) = 21,0 A. Karena melebihi 20 A nominal, perlu verifikasi kenaikan suhu. Latihan: hitung I_rms jika waktu diam dipangkas menjadi 5 detik.</p>
+  <h4>Definisi &amp; notasi</h4><p>S5 = siklus kerja periodik intermiten dengan pengereman listrik; <em>I<sub>rms</sub></em> = arus RMS siklus (A); t_i = durasi tiap segmen siklus (s).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>I<sub>rms</sub></em> = √( sum(I_i<sup>2</sup> × t_i) / sum(t_i) ).</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC meja mesin bekerja berulang setiap 30 detik: akselerasi 45 A selama 3 s, jalan stabil 20 A selama 10 s, rem/balik 40 A selama 2 s, lalu diam 15 s. Nilai <em>I<sub>rms</sub></em> = √((45<sup>2</sup>×3 + 20<sup>2</sup>×10 + 40<sup>2</sup>×2 + 0)/30) = √((6.075+4.000+3.200)/30) = √(442,5) = 21,0 A. Karena melebihi 20 A nominal, perlu verifikasi kenaikan suhu. Latihan: hitung <em>I<sub>rms</sub></em> jika waktu diam dipangkas menjadi 5 detik.</p>
   <h4>Batas Cakupan</h4><p>Rumus mengasumsikan pendinginan sama rata sepanjang siklus; untuk motor IC411 diperlukan koreksi waktu diam.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 12; mengantar ke analisis profil beban mekanis pada Bab 13.</p>
-  <h4>Kesalahan umum</h4><p>Memilih motor hanya berdasarkan arus kerja stabil (20 A) tanpa menghitung I_rms akselerasi dan pengereman.</p>
+  <h4>Kesalahan umum</h4><p>Memilih motor hanya berdasarkan arus kerja stabil (20 A) tanpa menghitung <em>I<sub>rms</sub></em> akselerasi dan pengereman.</p>
   </details>
 </details>
 
@@ -894,26 +895,26 @@
 <p><strong>Catatan:</strong> Bab ini membahas klasifikasi beban mekanis, penentuan titik kerja stabil, pencocokan tipe motor DC terhadap beban, sinergi roda gila, serta margin torsi breakaway.</p>
   <details>
   <summary><h3>A. Klasifikasi beban mekanis: torsi konstan, linier, kuadratik, dan daya konstan</h3></summary>
-  <p><strong>Catatan:</strong> Mengenali empat pola hubungan torsi beban T_L terhadap kecepatan sudut omega di industri.</p>
+  <p><strong>Catatan:</strong> Mengenali empat pola hubungan torsi beban <em>T<sub>L</sub></em> terhadap kecepatan sudut ω di industri.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengklasifikasikan peralatan industri nyata ke dalam kurva beban mekanis yang tepat dan memformulasikan persamaannya.</p>
-  <h4>Poin bahasan</h4><p>Karakteristik beban torsi konstan (konveyor, hoist, kompresor piston), torsi linier (rol gesek/calender), torsi kuadratik (pompa sentrifugal, kipas/blower), dan daya konstan (penggulung/winder, bubut) [S1]; pentingnya memetakan T_L(omega) sebelum memilih jenis motor DC [S4].</p>
-  <h4>Definisi &amp; notasi</h4><p>T_L = torsi beban (N·m); omega = kecepatan sudut (rad/s); k_L = konstanta beban; p = eksponen kecepatan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Rumus umum: T_L = T_0 + k_L × omega^p, dengan p = 0 (torsi konstan), p = 1 (linier), p = 2 (kuadratik), dan p = -1 (daya konstan).</p>
-  <h4>Contoh &amp; latihan</h4><p>Kipas sentrifugal membutuhkan torsi 40 N·m pada kecepatan 1.000 rpm (daya ≈ 4,19 kW). Karena beban bersifat kuadratik (p = 2), saat kecepatan diturunkan ke 500 rpm (setengahnya), torsi yang dibutuhkan turun menjadi 40 × (0,5)^2 = 10 N·m dan daya turun menjadi 0,52 kW (1/8 daya awal!). Latihan: hitung torsi dan daya jika kecepatan kipas dinaikkan menjadi 1.200 rpm.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada model torsi tunak beban; dinamika getaran torsi elastis berada di luar cakupan.</p>
+  <h4>Poin bahasan</h4><p>Karakteristik beban torsi konstan (konveyor, hoist, kompresor piston), torsi linier (rol gesek/calender), torsi kuadratik (pompa sentrifugal, kipas/blower), dan daya konstan (penggulung/winder, bubut) [S1]; pentingnya memηkan <em>T<sub>L</sub></em>(ω) sebelum memilih jenis motor DC [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>T<sub>L</sub></em> = torsi beban (N·m); ω = kecepatan sudut (rad/s); k_L = konstanta beban; p = eksponen kecepatan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rumus umum: <em>T<sub>L</sub></em> = T_0 + k_L × ω^p, dengan p = 0 (torsi konstan), p = 1 (linier), p = 2 (kuadratik), dan p = -1 (daya konstan).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kipas sentrifugal membutuhkan torsi 40 N·m pada kecepatan 1.000 rpm (daya ≈ 4,19 kW). Karena beban bersifat kuadratik (p = 2), saat kecepatan diturunkan ke 500 rpm (setengahnya), torsi yang dibutuhkan turun menjadi 40 × (0,5)<sup>2</sup> = 10 N·m dan daya turun menjadi 0,52 kW (1/8 daya awal!). Latihan: hitung torsi dan daya jika kecepatan kipas dinaikkan menjadi 1.200 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada model torsi tunak beban; dinamika gηran torsi elastis berada di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan seluruh kurva torsi-kecepatan motor (Bab 3–5) dengan beban dunia nyata.</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan beban pompa sentrifugal membutuhkan daya linier terhadap kecepatan padahal proporsional pangkat tiga.</p>
   </details>
   <details>
   <summary><h3>B. Penentuan titik kerja stabil dan perpotongan kurva motor-beban</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis keseimbangan torsi elektromagnetik motor T_m dengan torsi beban T_L serta uji kestabilan titik potong.</p>
+  <p><strong>Catatan:</strong> Menganalisis keseimbangan torsi elektromagnetik motor <em>T<sub>m</sub></em> dengan torsi beban <em>T<sub>L</sub></em> serta uji kestabilan titik potong.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan kecepatan kerja tunak dan menguji kestabilan lokal titik operasi dari kemiringan kedua kurva.</p>
-  <h4>Poin bahasan</h4><p>Syarat kesetimbangan tunak T_m = T_L [S1]; kriteria kestabilan dinamis dT_L/d(omega) lebih besar dari dT_m/d(omega) [S6]; analisis dua titik potong atau gangguan torsi sesaat [S4].</p>
-  <h4>Definisi &amp; notasi</h4><p>T_m = torsi motor (N·m); T_L = torsi beban (N·m); omega_eq = kecepatan setimbang (rad/s).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kesetimbangan: T_m(omega_eq) = T_L(omega_eq). Syarat stabil terhadap gangguan kecil: dT_L/d(omega) - dT_m/d(omega) positif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor DC memiliki kurva T_m = 200 - 1,2 omega (N·m) dan memutar beban pompa T_L = 0,01 omega^2 (N·m). Titik kerja: 0,01 omega^2 + 1,2 omega - 200 = 0 → omega_eq = (-1,2 + sqrt(1,44 + 8)) / 0,02 = 93,6 rad/s (894 rpm). Uji kestabilan: dT_L/d(omega) = +1,872 sedangkan dT_m/d(omega) = -1,2, selisihnya +3,072 (stabil). Latihan: hitung torsi kerja pada titik setimbang tersebut.</p>
+  <h4>Poin bahasan</h4><p>Syarat kesetimbangan tunak <em>T<sub>m</sub></em> = <em>T<sub>L</sub></em> [S1]; kriteria kestabilan dinamis d<em>T<sub>L</sub></em>/d(ω) lebih besar dari d<em>T<sub>m</sub></em>/d(ω) [S6]; analisis dua titik potong atau gangguan torsi sesaat [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>T<sub>m</sub></em> = torsi motor (N·m); <em>T<sub>L</sub></em> = torsi beban (N·m); ω_eq = kecepatan setimbang (rad/s).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kesetimbangan: <em>T<sub>m</sub></em>(ω_eq) = <em>T<sub>L</sub></em>(ω_eq). Syarat stabil terhadap gangguan kecil: d<em>T<sub>L</sub></em>/d(ω) - d<em>T<sub>m</sub></em>/d(ω) positif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC memiliki kurva <em>T<sub>m</sub></em> = 200 - 1,2 ω (N·m) dan memutar beban pompa <em>T<sub>L</sub></em> = 0,01 ω<sup>2</sup> (N·m). Titik kerja: 0,01 ω<sup>2</sup> + 1,2 ω - 200 = 0 → ω_eq = (-1,2 + √(1,44 + 8)) / 0,02 = 93,6 rad/s (894 rpm). Uji kestabilan: d<em>T<sub>L</sub></em>/d(ω) = +1,872 sedangkan d<em>T<sub>m</sub></em>/d(ω) = -1,2, selisihnya +3,072 (stabil). Latihan: hitung torsi kerja pada titik setimbang tersebut.</p>
   <h4>Batas Cakupan</h4><p>Analisis berlaku pada kondisi kestabilan statis/lambat dengan mengabaikan efek transien listrik cepat.</p>
   <h4>Keterkaitan</h4><p>Menerapkan matematika kurva kecepatan dari Bab 5 dan Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan uji kemiringan stabilitas saat menganalisis motor kompon diferensial pada beban berat.</p>
@@ -923,12 +924,12 @@
   <p><strong>Catatan:</strong> Menjelaskan pasangan ideal antara jenis eksitasi motor DC dan kebutuhan karakteristik mekanis mesin.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih tipe motor DC paling tepat berdasarkan torsi start, toleransi penurunan kecepatan, dan risiko beban ringan.</p>
-  <h4>Poin bahasan</h4><p>Motor seri untuk traksi, derek, dan starter mesin (torsi start sangat tinggi, beban tak pernah lepas) [S1]; motor shunt untuk bubut, bor, dan mesin cetak (kecepatan hampir tetap) [S4]; motor kompon kumulatif untuk press, shear, dan konveyor berat (kombinasi torsi start kuat dan batas kecepatan aman) [S6].</p>
-  <h4>Definisi &amp; notasi</h4><p>T_st = torsi starting; T_rated = torsi nominal; SR% = regulasi kecepatan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pemilihan berbasis indeks kinerja: rasio T_st/T_rated, toleransi SR%, serta keberadaan kondisi beban nol (no-load).</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah mesin press pelat baja memerlukan torsi kejut tinggi saat pukulan tetapi tetap memakai roda gila dan sesekali berputar tanpa benda kerja. Motor seri berisiko runaway saat idle, motor shunt kurang kuat torsi puncaknya, sehingga motor kompon kumulatif menjadi pilihan terbaik. Latihan: tentukan jenis motor DC yang paling cocok untuk elevator, kipas terowongan, dan lokomotif tambang.</p>
+  <h4>Poin bahasan</h4><p>Motor seri untuk traksi, derek, dan starter mesin (torsi start sangat tinggi, beban tak pernah lepas) [S1]; motor shunt untuk bubut, bor, dan mesin cηk (kecepatan hampir tηp) [S4]; motor kompon kumulatif untuk press, shear, dan konveyor berat (kombinasi torsi start kuat dan batas kecepatan aman) [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>T<sub>st</sub></em> = torsi starting; <em>T<sub>rated</sub></em> = torsi nominal; SR% = regulasi kecepatan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pemilihan berbasis indeks kinerja: rasio <em>T<sub>st</sub></em>/<em>T<sub>rated</sub></em>, toleransi SR%, serta keberadaan kondisi beban nol (no-load).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah mesin press pelat baja memerlukan torsi kejut tinggi saat pukulan tηpi tηp memakai roda gila dan sesekali berputar tanpa benda kerja. Motor seri berisiko runaway saat idle, motor shunt kurang kuat torsi puncaknya, sehingga motor kompon kumulatif menjadi pilihan terbaik. Latihan: tentukan jenis motor DC yang paling cocok untuk elevator, kipas terowongan, dan lokomotif tambang.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas motor magnet permanen brushless (BLDC) atau motor induksi AC.</p>
-  <h4>Keterkaitan</h4><p>Menyatukan pengetahuan komparatif Bab 3, Bab 4, dan Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan pengηhuan komparatif Bab 3, Bab 4, dan Bab 5.</p>
   <h4>Kesalahan umum</h4><p>Memasang motor DC seri dengan penggerak sabuk (belt drive) pada beban berisiko sabuk putus.</p>
   </details>
   <details>
@@ -937,9 +938,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan peran penurunan kecepatan (speed droop) motor kompon kumulatif agar roda gila dapat melepas energi kinetiknya.</p>
   <h4>Poin bahasan</h4><p>Sinergi motor kompon kumulatif dan roda gila pada mesin punch/press [S1]; pelepasan energi kinetik saat kecepatan turun 10%–20% [S6]; pengurangan ukuran daya nominal motor dibanding beban puncak sesaat [S4].</p>
-  <h4>Definisi &amp; notasi</h4><p>Delta E_f = energi dilepas roda gila (J); J_f = momen inersia roda gila (kg·m²); s = slip/penurunan kecepatan relatif.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Delta E_f = 0,5 × J_f × (omega_1^2 - omega_2^2) ≈ J_f × omega_avg^2 × s.</p>
-  <h4>Contoh &amp; latihan</h4><p>Roda gila J_f = 15 kg·m² berputar pada 600 rpm (62,8 rad/s). Saat beban impak terjadi, kecepatan turun 10% menjadi 540 rpm (56,5 rad/s). Energi yang dilepas roda gila = 0,5 × 15 × (62,8^2 - 56,5^2) = 7,5 × (3.944 - 3.192) = 5.640 J dalam 0,5 detik, setara daya puncak tambahan 11,3 kW yang tidak perlu dipasok motor! Latihan: hitung energi lepas jika penurunan kecepatan hanya 5%.</p>
+  <h4>Definisi &amp; notasi</h4><p>ΔE_f = energi dilepas roda gila (J); J_f = momen inersia roda gila (kg·m²); s = slip/penurunan kecepatan relatif.</p>
+  <h4>Rumus &amp; prosedur</h4><p>ΔE_f = 0,5 × J_f × (ω_1<sup>2</sup> - ω_2<sup>2</sup>) ≈ J_f × ω_avg<sup>2</sup> × s.</p>
+  <h4>Contoh &amp; latihan</h4><p>Roda gila J_f = 15 kg·m² berputar pada 600 rpm (62,8 rad/s). Saat beban impak terjadi, kecepatan turun 10% menjadi 540 rpm (56,5 rad/s). Energi yang dilepas roda gila = 0,5 × 15 × (62,8<sup>2</sup> - 56,5<sup>2</sup>) = 7,5 × (3.944 - 3.192) = 5.640 J dalam 0,5 detik, sηra daya puncak tambahan 11,3 kW yang tidak perlu dipasok motor! Latihan: hitung energi lepas jika penurunan kecepatan hanya 5%.</p>
   <h4>Batas Cakupan</h4><p>Asumsi perubahan kecepatan berlangsung tanpa slip sabuk berlebih.</p>
   <h4>Keterkaitan</h4><p>Memperlihatkan alasan praktis di balik regulasi kecepatan motor kompon yang lebih besar dari shunt.</p>
   <h4>Kesalahan umum</h4><p>Memasang motor shunt yang terlalu kaku dengan roda gila sehingga motor menyerap seluruh torsi impak.</p>
@@ -950,9 +951,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung margin torsi start dan faktor layanan (service factor) yang aman pada suhu rendah atau beban awal penuh.</p>
   <h4>Poin bahasan</h4><p>Perbedaan torsi gesek statis (breakaway torque) dan torsi jalan kontinu [S4]; pengaruh suhu pelumas dingin terhadap kenaikan torsi awal [S5]; definisi dan penerapan Service Factor menurut praktik industri & IEC 60034-1 [S3].</p>
-  <h4>Definisi &amp; notasi</h4><p>T_brk = torsi breakaway beban (N·m); SF = service factor; k_m = margin torsi start (T_st / T_brk).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Syarat aman start: T_st ≥ 1,25 × T_brk (margin minimum 25% di atas beban gesek statis maksimum).</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah konveyor pasir berbeban penuh membutuhkan torsi jalan 110 N·m dan torsi breakaway saat pelumas dingin sebesar 190 N·m. Dengan margin minimum 1,25×, torsi start motor minimal harus 237,5 N·m (sekitar 2,16× torsi jalan nominal). Latihan: nilai apakah motor shunt dengan T_st = 1,8× T_rated memadai atau perlu motor kompon kumulatif.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>T<sub>b</sub></em>rk = torsi breakaway beban (N·m); SF = service factor; k_m = margin torsi start (<em>T<sub>st</sub></em> / <em>T<sub>b</sub></em>rk).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Syarat aman start: <em>T<sub>st</sub></em> ≥ 1,25 × <em>T<sub>b</sub></em>rk (margin minimum 25% di atas beban gesek statis maksimum).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah konveyor pasir berbeban penuh membutuhkan torsi jalan 110 N·m dan torsi breakaway saat pelumas dingin sebesar 190 N·m. Dengan margin minimum 1,25×, torsi start motor minimal harus 237,5 N·m (sekitar 2,16× torsi jalan nominal). Latihan: nilai apakah motor shunt dengan <em>T<sub>st</sub></em> = 1,8× <em>T<sub>rated</sub></em> memadai atau perlu motor kompon kumulatif.</p>
   <h4>Batas Cakupan</h4><p>Nilai koefisien gesek spesifik komponen mekanis merujuk ke bidang Teknik Mesin.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 13 dan mengantar ke evaluasi rugi-rugi serta efisiensi Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan lonjakan torsi breakaway saat mesin distart ulang setelah berhenti lama dalam kondisi berbeban penuh.</p>
@@ -964,13 +965,13 @@
 <p><strong>Catatan:</strong> Bab ini membahas rincian rugi-rugi motor DC, syarat efisiensi maksimum, koreksi tahanan terhadap suhu, kelas isolasi termal IEC 60034-1, serta neraca aliran daya lengkap.</p>
   <details>
   <summary><h3>A. Klasifikasi lengkap rugi-rugi pada motor DC</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan seluruh sumber kehilangan daya listrik menjadi panas di dalam motor DC.</p>
+  <p><strong>Catatan:</strong> Memηkan seluruh sumber kehilangan daya listrik menjadi panas di dalam motor DC.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan rugi tetap (constant losses) dan rugi variabel (variable losses) serta menghitung besar masing-masing komponen.</p>
-  <h4>Poin bahasan</h4><p>Rugi tembaga jangkar dan medan (I^2 R), rugi kontak sikat (V_b × I_a), rugi inti besi (histeresis & arus eddy), rugi mekanis (gesekan & angin/windage), serta rugi beban liar (stray load loss) [S1]; pengelompokan sesuai standar uji IEEE Std 113-1985 [S2].</p>
+  <h4>Tujuan</h4><p>Membedakan rugi tηp (constant losses) dan rugi variabel (variable losses) serta menghitung besar masing-masing komponen.</p>
+  <h4>Poin bahasan</h4><p>Rugi tembaga jangkar dan medan (I<sup>2</sup> R), rugi kontak sikat (<em>V<sub>b</sub></em> × <em>I<sub>a</sub></em>), rugi inti besi (histeresis & arus eddy), rugi mekanis (gesekan & angin/windage), serta rugi beban liar (stray load loss) [S1]; pengelompokan sesuai standar uji IEEE Std 113-1985 [S2].</p>
   <h4>Definisi &amp; notasi</h4><p>P_cu = rugi tembaga (W); P_b = rugi sikat (W); P_c = rugi rotasi/inti & mekanis (W); P_stray = rugi beban liar (W).</p>
-  <h4>Rumus &amp; prosedur</h4><p>P_loss = P_c + I_a^2 R_a + V_b I_a + I_f^2 R_f + P_stray.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V, I_a = 40 A, I_f = 1,5 A, R_a = 0,35 ohm, V_b = 2 V total, rugi rotasi P_c = 380 W, stray loss 1% daya output (≈ 75 W). Maka rugi jangkar = 560 W, rugi sikat = 80 W, rugi medan = 330 W, sehingga total rugi = 1.425 W. Latihan: kelompokkan rugi-rugi di atas menjadi rugi tetap dan rugi variabel.</p>
+  <h4>Rumus &amp; prosedur</h4><p>P_loss = P_c + <em>I<sub>a</sub></em><sup>2</sup> <em>R<sub>a</sub></em> + <em>V<sub>b</sub></em> <em>I<sub>a</sub></em> + <em>I<sub>f</sub></em><sup>2</sup> <em>R<sub>f</sub></em> + P_stray.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V, <em>I<sub>a</sub></em> = 40 A, <em>I<sub>f</sub></em> = 1,5 A, <em>R<sub>a</sub></em> = 0,35 Ω, <em>V<sub>b</sub></em> = 2 V total, rugi rotasi P_c = 380 W, stray loss 1% daya output (≈ 75 W). Maka rugi jangkar = 560 W, rugi sikat = 80 W, rugi medan = 330 W, sehingga total rugi = 1.425 W. Latihan: kelompokkan rugi-rugi di atas menjadi rugi tηp dan rugi variabel.</p>
   <h4>Batas Cakupan</h4><p>Koefisien kerugian besi spesifik material baja silikon tidak diturunkan dari persamaan Maxwell di sini.</p>
   <h4>Keterkaitan</h4><p>Dasar untuk analisis efisiensi maksimum (Bab 14.B) dan koreksi suhu (Bab 14.C).</p>
   <h4>Kesalahan umum</h4><p>Melupakan rugi jatuh tegangan sikat (biasanya 2 V untuk pasangan sikat karbon) pada motor bertegangan rendah.</p>
@@ -980,10 +981,10 @@
   <p><strong>Catatan:</strong> Menurunkan syarat matematis tercapainya efisiensi puncak pada motor DC shunt atau penguatan terpisah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung arus jangkar dan daya keluaran pada saat efisiensi motor mencapai nilai maksimum.</p>
-  <h4>Poin bahasan</h4><p>Bukti sederhana turunan d(eta)/d(I_a) = 0 yang menghasilkan kondisi rugi variabel sama dengan rugi tetap [S1]; karakteristik efisiensi yang relatif datar di kisaran 70%–100% beban nominal [S4]; pengaruh rugi besi tinggi pada beban ringan [S2].</p>
-  <h4>Definisi &amp; notasi</h4><p>P_const = total rugi tetap (W); I_a,opt = arus jangkar pada efisiensi maksimum (A); eta_max = efisiensi puncak (%).</p>
-  <h4>Rumus &amp; prosedur</h4><p>I_a^2 R_a = P_const → I_a,opt = sqrt(P_const / R_a).</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor shunt 240 V memiliki R_a = 0,4 ohm dan total rugi tetap (rugi medan + inti + gesek) P_const = 640 W. Efisiensi maksimum tercapai pada I_a,opt = sqrt(640 / 0,4) = 40 A. Dengan rugi total 1.280 W dan daya masukan 240 × 40 + P_f (asumsi P_f = 240 W di dalam P_const), daya keluaran ≈ 8.560 W dan efisiensi ≈ 87,0%. Latihan: hitung efisiensi saat I_a = 20 A dan 60 A.</p>
+  <h4>Poin bahasan</h4><p>Bukti sederhana turunan d(η)/d(<em>I<sub>a</sub></em>) = 0 yang menghasilkan kondisi rugi variabel sama dengan rugi tηp [S1]; karakteristik efisiensi yang relatif datar di kisaran 70%–100% beban nominal [S4]; pengaruh rugi besi tinggi pada beban ringan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>P<sub>const</sub></em> = total rugi tηp (W); <em>I<sub>a</sub></em>,opt = arus jangkar pada efisiensi maksimum (A); η_max = efisiensi puncak (%).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>I<sub>a</sub></em><sup>2</sup> <em>R<sub>a</sub></em> = <em>P<sub>const</sub></em> → <em>I<sub>a</sub></em>,opt = √(<em>P<sub>const</sub></em> / <em>R<sub>a</sub></em>).</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt 240 V memiliki <em>R<sub>a</sub></em> = 0,4 Ω dan total rugi tηp (rugi medan + inti + gesek) <em>P<sub>const</sub></em> = 640 W. Efisiensi maksimum tercapai pada <em>I<sub>a</sub></em>,opt = √(640 / 0,4) = 40 A. Dengan rugi total 1.280 W dan daya masukan 240 × 40 + P_f (asumsi P_f = 240 W di dalam <em>P<sub>const</sub></em>), daya keluaran ≈ 8.560 W dan efisiensi ≈ 87,0%. Latihan: hitung efisiensi saat <em>I<sub>a</sub></em> = 20 A dan 60 A.</p>
   <h4>Batas Cakupan</h4><p>Pendekatan mengasumsikan penurunan tegangan terminal dan rugi sikat diabaikan dalam turunan sederhana.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Bab 14.A dengan praktik pemilihan daya motor agar bekerja di area efisiensi puncak.</p>
   <h4>Kesalahan umum</h4><p>Memilih motor berukuran terlalu besar (oversizing) sehingga selalu berjalan pada beban 25% di area efisiensi buruk.</p>
@@ -994,12 +995,12 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengonversi nilai tahanan dingin dari pengukuran uji menjadi tahanan panas pada suhu referensi isolasi.</p>
   <h4>Poin bahasan</h4><p>Konstanta suhu tembaga 234,5 °C [S1]; pengaruh kenaikan suhu terhadap meningkatnya rugi tembaga dan turunnya sedikit kecepatan motor shunt [S2]; suhu referensi perhitungan efisiensi sesuai IEC 60034-1 [S3].</p>
-  <h4>Definisi &amp; notasi</h4><p>R_1, R_2 = tahanan pada suhu T_1 dan T_2 (ohm); T_k = konstanta suhu (234,5 °C untuk tembaga).</p>
-  <h4>Rumus &amp; prosedur</h4><p>R_2 = R_1 × (234,5 + T_2) / (234,5 + T_1).</p>
-  <h4>Contoh &amp; latihan</h4><p>Tahanan jangkar tembaga terukur dingin 0,32 ohm pada T_1 = 25 °C. Saat beroperasi panas di kelas B (T_2 = 75 °C), tahanan meningkat menjadi R_2 = 0,32 × (309,5 / 259,5) = 0,382 ohm (+19,3%). Jika arus jangkar 50 A, rugi tembaga naik dari 800 W menjadi 954 W. Latihan: hitung kenaikan tegangan jatuh I_a R_a akibat pemanasan tersebut.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>R<sub>1</sub></em>, <em>R<sub>2</sub></em> = tahanan pada suhu T_1 dan T_2 (ohm); T_k = konstanta suhu (234,5 °C untuk tembaga).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>R<sub>2</sub></em> = <em>R<sub>1</sub></em> × (234,5 + T_2) / (234,5 + T_1).</p>
+  <h4>Contoh &amp; latihan</h4><p>Tahanan jangkar tembaga terukur dingin 0,32 Ω pada T_1 = 25 °C. Saat beroperasi panas di kelas B (T_2 = 75 °C), tahanan meningkat menjadi <em>R<sub>2</sub></em> = 0,32 × (309,5 / 259,5) = 0,382 Ω (+19,3%). Jika arus jangkar 50 A, rugi tembaga naik dari 800 W menjadi 954 W. Latihan: hitung kenaikan tegangan jatuh <em>I<sub>a</sub></em> <em>R<sub>a</sub></em> akibat pemanasan tersebut.</p>
   <h4>Batas Cakupan</h4><p>Hanya menggunakan konstanta tembaga murni; aluminium memiliki konstanta berbeda (225 °C).</p>
   <h4>Keterkaitan</h4><p>Menjadi prasyarat bagi uji kenaikan suhu di Bab 16.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan nilai ohmmeter ruang dingin langsung untuk perhitungan rugi tembaga beban penuh panas.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan nilai Ωmeter ruang dingin langsung untuk perhitungan rugi tembaga beban penuh panas.</p>
   </details>
   <details>
   <summary><h3>D. Kelas isolasi termal dan batas kenaikan suhu IEC 60034-1</h3></summary>
@@ -1007,8 +1008,8 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan batas suhu maksimum titik terpanas (hot-spot) serta margin suhu aman untuk operasi kontinu.</p>
   <h4>Poin bahasan</h4><p>Batas temperatur kelas A (105 °C), B (130 °C), F (155 °C), dan H (180 °C) berdasarkan IEC 60034-1 [S3]; konsep suhu ambien standar 40 °C dan batas kenaikan suhu (temperature rise) [S5]; aturan Arrhenius tentang penurunan umur isolasi tiap kenaikan 10 °C [S1].</p>
-  <h4>Definisi &amp; notasi</h4><p>T_amb = suhu lingkungan acuan (40 °C); Delta T = kenaikan suhu izin (K); T_hs = suhu hot-spot (°C).</p>
-  <h4>Rumus &amp; prosedur</h4><p>T_max = T_amb + Delta T_izin + margin hot-spot (umumnya 5–15 K tergantung kelas isolasi).</p>
+  <h4>Definisi &amp; notasi</h4><p>T_amb = suhu lingkungan acuan (40 °C); ΔT = kenaikan suhu izin (K); T_hs = suhu hot-spot (°C).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>T<sub>m</sub></em>ax = T_amb + ΔT_izin + margin hot-spot (umumnya 5–15 K tergantung kelas isolasi).</p>
   <h4>Contoh &amp; latihan</h4><p>Motor DC berisolasi Kelas F dioperasikan di ruang mesin bersuhu ambien 50 °C (10 K di atas standar 40 °C). Agar tidak melewati batas 155 °C, kenaikan suhu maksimum belitan harus diturunkan dari 105 K menjadi 95 K, yang menuntut derating arus beban. Latihan: jelaskan efek mengoperasikan motor kelas B terus-menerus pada suhu 140 °C.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas kimia polimer resin vernis isolasi.</p>
   <h4>Keterkaitan</h4><p>Berhubungan erat dengan derating pendinginan kecepatan rendah pada Bab 9.D.</p>
@@ -1019,13 +1020,13 @@
   <p><strong>Catatan:</strong> Menyusun neraca daya lengkap dari terminal listrik masuk hingga poros mekanis keluar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung efisiensi menyeluruh dan mengidentifikasi komponen rugi terbesar yang paling ekonomis untuk diperbaiki.</p>
-  <h4>Poin bahasan</h4><p>Penelusuran tahap demi tahap daya masuk P_in, daya elektromagnetik (air-gap power) P_em, hingga daya poros P_out [S1]; peran audit beban pada penghematan energi industri [S4]; perbandingan efisiensi motor DC kecil vs besar [S3].</p>
-  <h4>Definisi &amp; notasi</h4><p>P_in = V_t × I_L (W); P_em = E_b × I_a (W); P_out = T_out × omega (W); eta = (P_out / P_in) × 100%.</p>
-  <h4>Rumus &amp; prosedur</h4><p>P_out = P_em - P_rot; eta = P_out / (V_t × (I_a + I_f)).</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor DC 220 V menarik arus saluran 46 A (I_f = 1,5 A, I_a = 44,5 A). P_in = 10.120 W. Rugi medan 330 W, rugi tembaga jangkar (R_a = 0,35 ohm) 693 W, rugi sikat (2 V) 89 W → P_em = 9.008 W. Jika rugi rotasi (inti + gesek) = 420 W dan stray loss = 86 W, maka P_out = 8.502 W dan efisiensi eta = 84,0%. Latihan: hitung efisiensi bila beban naik sehingga I_a = 60 A.</p>
+  <h4>Poin bahasan</h4><p>Penelusuran tahap demi tahap daya masuk <em>P<sub>in</sub></em>, daya elektromagnetik (air-gap power) <em>P<sub>em</sub></em>, hingga daya poros <em>P<sub>out</sub></em> [S1]; peran audit beban pada penghematan energi industri [S4]; perbandingan efisiensi motor DC kecil vs besar [S3].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>P<sub>in</sub></em> = <em>V<sub>t</sub></em> × <em>I<sub>L</sub></em> (W); <em>P<sub>em</sub></em> = <em>E<sub>b</sub></em> × <em>I<sub>a</sub></em> (W); <em>P<sub>out</sub></em> = T_out × ω (W); η = (<em>P<sub>out</sub></em> / <em>P<sub>in</sub></em>) × 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>P<sub>out</sub></em> = <em>P<sub>em</sub></em> - P_rot; η = <em>P<sub>out</sub></em> / (<em>V<sub>t</sub></em> × (<em>I<sub>a</sub></em> + <em>I<sub>f</sub></em>)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC 220 V menarik arus saluran 46 A (<em>I<sub>f</sub></em> = 1,5 A, <em>I<sub>a</sub></em> = 44,5 A). <em>P<sub>in</sub></em> = 10.120 W. Rugi medan 330 W, rugi tembaga jangkar (<em>R<sub>a</sub></em> = 0,35 Ω) 693 W, rugi sikat (2 V) 89 W → <em>P<sub>em</sub></em> = 9.008 W. Jika rugi rotasi (inti + gesek) = 420 W dan stray loss = 86 W, maka <em>P<sub>out</sub></em> = 8.502 W dan efisiensi η = 84,0%. Latihan: hitung efisiensi bila beban naik sehingga <em>I<sub>a</sub></em> = 60 A.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup audit tarif listrik atau faktor daya penyearah AC di sisi hulu.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 14; menjadi dasar pengujian efisiensi pada Bab 16.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan daya elektromagnetik E_b I_a dengan daya mekanis keluaran poros tanpa mengurangkan rugi rotasi.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan daya elektromagnetik <em>E<sub>b</sub></em> <em>I<sub>a</sub></em> dengan daya mekanis keluaran poros tanpa mengurangkan rugi rotasi.</p>
   </details>
 </details>
 
@@ -1038,9 +1039,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi arah pergeseran MNA pada motor DC serta efek melemahnya fluks bersih akibat kejenuhan ujung kutub.</p>
   <h4>Poin bahasan</h4><p>Distorsi fluks utama oleh MMF jangkar (cross-magnetizing effect) [S1]; pergeseran sumbu netral magnetik berlawanan arah putaran pada motor DC (berkebalikan dari generator) [S4]; efek demagnetisasi akibat kejenuhan ujung kutub (trailing/leading pole tip) [S6].</p>
-  <h4>Definisi &amp; notasi</h4><p>MNA = magnetic neutral axis; GNA = geometrical neutral axis; F_a = MMF jangkar (A-turn/kutub).</p>
+  <h4>Definisi &amp; notasi</h4><p>MNA = magnetic neutral axis; GNA = geometrical neutral axis; <em>F<sub>a</sub></em> = MMF jangkar (A-turn/kutub).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada motor DC, MMF jangkar memperkuat ujung kutub masuk (leading tip) dan melemahkan ujung kutub keluar (trailing tip), menggeser MNA berlawanan arah putaran rotor.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor DC 4-kutub memiliki arus konduktor jangkar yang menghasilkan MMF 1.200 A-turn per kutub sedangkan MMF medan shunt 3.000 A-turn. Saat beban naik dari nol ke beban penuh, distorsi cross-magnetizing membuat MNA bergeser sekitar 8° listrik berlawanan arah putaran. Jika sikat tetap di GNA, timbul percikan akibat induksi tegangan sisa. Latihan: bandingkan arah pergeseran MNA pada motor versus generator DC.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC 4-kutub memiliki arus konduktor jangkar yang menghasilkan MMF 1.200 A-turn per kutub sedangkan MMF medan shunt 3.000 A-turn. Saat beban naik dari nol ke beban penuh, distorsi cross-magnetizing membuat MNA bergeser sekitar 8° listrik berlawanan arah putaran. Jika sikat tηp di GNA, timbul percikan akibat induksi tegangan sisa. Latihan: bandingkan arah pergeseran MNA pada motor versus generator DC.</p>
   <h4>Batas Cakupan</h4><p>Hanya membahas pengaruh elektromagnetik reaksi jangkar terhadap karakteristik kecepatan; geometri komutator dibahas di Buku 04.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan penurunan kecepatan motor shunt Bab 2 dengan fenomena fisik pelemahan fluks.</p>
   <h4>Kesalahan umum</h4><p>Menggeser sikat searah putaran motor DC mengikuti aturan generator sehingga percikan justru memburuk.</p>
@@ -1051,9 +1052,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan aturan polaritas kutub bantu pada motor DC agar selalu menghasilkan komutasi bebas bunga api pada seluruh beban.</p>
   <h4>Poin bahasan</h4><p>Pemasangan interpole di antara kutub utama yang terhubung seri dengan jangkar [S1]; aturan polaritas interpole motor DC (sama dengan polaritas kutub utama di belakang arah putar) [S4]; keuntungan otomatis menyesuaikan kompensasi saat arus beban berubah [S6].</p>
-  <h4>Definisi &amp; notasi</h4><p>L_c = induktansi kumparan jangkar yang mengalami komutasi (H); t_c = waktu komutasi (s); E_r = tegangan reaktansi (V).</p>
-  <h4>Rumus &amp; prosedur</h4><p>E_r = L_c × (2 I_c / t_c). Agar komutasi bersih, MMF interpole wajib menetralkan MMF jangkar dan membangkitkan GGL lawan sebesar E_r.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kumparan jangkar motor DC membawa arus jalur paralel I_c = 15 A dengan induktansi efektif L_c = 0,25 mH. Jika waktu komutasi di bawah sikat adalah t_c = 1,2 ms, tegangan reaktansi mencapai E_r = 0,00025 × (30 / 0,0012) = 6,25 V. Tanpa kutub bantu, tegangan ini akan memicu busur api kontinu di tepi sikat. Latihan: tentukan polaritas kutub bantu untuk motor DC berputar searah jarum jam jika kutub atas adalah Utara.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>L<sub>c</sub></em> = induktansi kumparan jangkar yang mengalami komutasi (H); <em>t<sub>c</sub></em> = waktu komutasi (s); <em>E<sub>r</sub></em> = tegangan reaktansi (V).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>E<sub>r</sub></em> = <em>L<sub>c</sub></em> × (2 I_c / <em>t<sub>c</sub></em>). Agar komutasi bersih, MMF interpole wajib menetralkan MMF jangkar dan membangkitkan GGL lawan sebesar <em>E<sub>r</sub></em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kumparan jangkar motor DC membawa arus jalur paralel I_c = 15 A dengan induktansi efektif <em>L<sub>c</sub></em> = 0,25 mH. Jika waktu komutasi di bawah sikat adalah <em>t<sub>c</sub></em> = 1,2 ms, tegangan reaktansi mencapai <em>E<sub>r</sub></em> = 0,00025 × (30 / 0,0012) = 6,25 V. Tanpa kutub bantu, tegangan ini akan memicu busur api kontinu di tepi sikat. Latihan: tentukan polaritas kutub bantu untuk motor DC berputar searah jarum jam jika kutub atas adalah Utara.</p>
   <h4>Batas Cakupan</h4><p>Pemeliharaan permukaan sikat dan penyetelan mekanis dudukan sikat berada di Buku 04.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan solusi perangkat keras terhadap gejala Bab 15.A.</p>
   <h4>Kesalahan umum</h4><p>Memasang polaritas interpole terbalik setelah penggantian kabel sehingga komutator memercik hebat saat beban naik.</p>
@@ -1064,7 +1065,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung jumlah lilitan belitan kompensasi per kutub berdasarkan perbandingan lebar sepatu kutub terhadap kisar kutub.</p>
   <h4>Poin bahasan</h4><p>Fungsi compensating winding menghilangkan distorsi fluks tepat di bawah sepatu kutub [S1]; aplikasi wajib pada motor DC rolling mill, derek besar, dan motor traksi dengan perubahan beban cepat [S4]; pencegahan flashover antar-segmen komutator [S6].</p>
-  <h4>Definisi &amp; notasi</h4><p>Z_cw = jumlah konduktor belitan kompensasi per kutub; I_a = arus jangkar (A); A = jumlah jalur paralel; Z = konduktor jangkar total; P = jumlah kutub.</p>
+  <h4>Definisi &amp; notasi</h4><p>Z_cw = jumlah konduktor belitan kompensasi per kutub; <em>I<sub>a</sub></em> = arus jangkar (A); A = jumlah jalur paralel; Z = konduktor jangkar total; P = jumlah kutub.</p>
   <h4>Rumus &amp; prosedur</h4><p>N_cw = (rasio busur kutub / kisar kutub) × (Z / (2 A P)) (lilitan seri dengan jangkar per kutub).</p>
   <h4>Contoh &amp; latihan</h4><p>Motor DC 6-kutub, belitan lap (A = 6), memiliki Z = 720 konduktor jangkar dengan rasio busur kutub terhadap kisar kutub sebesar 0,70. Jumlah konduktor kompensasi per kutub ≈ 0,70 × (720 / (2×6)) = 42 konduktor (atau 21 lilitan penuh). Latihan: jelaskan mengapa belitan kompensasi tidak diperlukan pada motor DC kecil 1 kW.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan fokus pada konsep elektromagnetik dan estimasi lilitan; manufaktur alur sepatu kutub di luar cakupan.</p>
@@ -1077,22 +1078,22 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menilai hubungan antara gejala visual bunga api, fluktuasi arus, dan penurunan torsi efektif motor.</p>
   <h4>Poin bahasan</h4><p>Skala tingkat percikan bunga api standar industri (grade 1 sampai grade 6) [S5]; pengaruh resistansi kontak sikat yang tidak stabil terhadap riak torsi dan kecepatan [S1]; bahaya ring-fire (flashover keliling) pada beban puncak [S4].</p>
-  <h4>Definisi &amp; notasi</h4><p>V_b = jatuh tegangan sikat (V); R_contact = resistansi kontak dinamis sikat-komutator (ohm).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Peningkatan rugi kontak Delta P_b = Delta V_b × I_a menurunkan efisiensi dan memicu pemanasan lokal komutator.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V, I_a = 50 A bekerja normal dengan jatuh tegangan sikat 2,0 V (rugi 100 W). Jika getaran atau tekanan sikat lemah membuat V_b melonjak ke 4,5 V, rugi kontak meningkat lebih dari dua kali menjadi 225 W, memicu panas berlebih dan percikan grade 4. Latihan: sebutkan 2 penyebab listrik (bukan mekanis bearing) yang memicu kenaikan grade percikan.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>V<sub>b</sub></em> = jatuh tegangan sikat (V); <em>R<sub>c</sub></em>ontact = resistansi kontak dinamis sikat-komutator (ohm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Peningkatan rugi kontak ΔP_b = Δ<em>V<sub>b</sub></em> × <em>I<sub>a</sub></em> menurunkan efisiensi dan memicu pemanasan lokal komutator.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V, <em>I<sub>a</sub></em> = 50 A bekerja normal dengan jatuh tegangan sikat 2,0 V (rugi 100 W). Jika gηran atau tekanan sikat lemah membuat <em>V<sub>b</sub></em> melonjak ke 4,5 V, rugi kontak meningkat lebih dari dua kali menjadi 225 W, memicu panas berlebih dan percikan grade 4. Latihan: sebutkan 2 penyebab listrik (bukan mekanis bearing) yang memicu kenaikan grade percikan.</p>
   <h4>Batas Cakupan</h4><p>Tindakan perbaikan seperti sanding, undercutting, dan penyetelan pegas sikat dibahas lengkap pada Buku 04.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Buku 03 dengan fokus perawatan Buku 04.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan percikan grade 3–4 selama motor masih mampu berputar dengan kecepatan normal.</p>
   </details>
   <details>
   <summary><h3>E. Dampak pelemahan fluks ekstrem terhadap kestabilan komutasi</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis mengapa rasio F_a / F_f meningkat drastis ketika motor DC dioperasikan di atas kecepatan dasar.</p>
+  <p><strong>Catatan:</strong> Menganalisis mengapa rasio <em>F<sub>a</sub></em> / <em>F<sub>f</sub></em> meningkat drastis ketika motor DC dioperasikan di atas kecepatan dasar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung rasio MMF jangkar terhadap MMF medan pada berbagai tingkat pelemahan fluks untuk mencegah ketidakstabilan.</p>
-  <h4>Poin bahasan</h4><p>Peningkatan rasio MMF reaksi jangkar terhadap medan utama saat I_f dikurangi [S1]; risiko kecepatan motor justru menjadi tidak stabil (rising characteristic) akibat demagnetisasi berlebih [S4]; penggunaan compensating winding atau stabilizing winding pada motor speed-control lebar [S6].</p>
-  <h4>Definisi &amp; notasi</h4><p>F_a / F_f = rasio MMF jangkar terhadap MMF medan utama.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Saat I_f diturunkan menjadi faktor k (kurang dari 1), rasio distorsi meningkat sebesar 1/k pada arus jangkar yang sama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor shunt pada kecepatan dasar memiliki F_a = 800 A-turn dan F_f = 2.400 A-turn (rasio F_a/F_f = 0,33). Saat dilemahkan ke 3× kecepatan dasar (I_f menjadi 1/3, F_f = 800 A-turn), rasio F_a/F_f melonjak menjadi 1,00! Pada titik ini reaksi jangkar sangat dominan dan rawan memicu osilasi kecepatan atau flashover. Latihan: tentukan batas rasio F_a/F_f maksimum bila desain hanya mengizinkan 0,75.</p>
+  <h4>Poin bahasan</h4><p>Peningkatan rasio MMF reaksi jangkar terhadap medan utama saat <em>I<sub>f</sub></em> dikurangi [S1]; risiko kecepatan motor justru menjadi tidak stabil (rising characteristic) akibat demagnetisasi berlebih [S4]; penggunaan compensating winding atau stabilizing winding pada motor speed-control lebar [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>F<sub>a</sub></em> / <em>F<sub>f</sub></em> = rasio MMF jangkar terhadap MMF medan utama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Saat <em>I<sub>f</sub></em> diturunkan menjadi faktor k (kurang dari 1), rasio distorsi meningkat sebesar 1/k pada arus jangkar yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt pada kecepatan dasar memiliki <em>F<sub>a</sub></em> = 800 A-turn dan <em>F<sub>f</sub></em> = 2.400 A-turn (rasio <em>F<sub>a</sub></em>/<em>F<sub>f</sub></em> = 0,33). Saat dilemahkan ke 3× kecepatan dasar (<em>I<sub>f</sub></em> menjadi 1/3, <em>F<sub>f</sub></em> = 800 A-turn), rasio <em>F<sub>a</sub></em>/<em>F<sub>f</sub></em> melonjak menjadi 1,00! Pada titik ini reaksi jangkar sangat dominan dan rawan memicu osilasi kecepatan atau flashover. Latihan: tentukan batas rasio <em>F<sub>a</sub></em>/<em>F<sub>f</sub></em> maksimum bila desain hanya mengizinkan 0,75.</p>
   <h4>Batas Cakupan</h4><p>Analisis kuantitatif menggunakan rasio MMF satu dimensi sebagai pendekatan rekayasa.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 15; memperdalam aspek operasional Bab 8.D.</p>
   <h4>Kesalahan umum</h4><p>Menjalankan motor shunt standar tanpa belitan stabilisasi pada rasio pelemahan fluks 1:5.</p>
@@ -1107,10 +1108,10 @@
   <p><strong>Catatan:</strong> Menguraikan prosedur standar pengujian isolasi motor DC sebelum penyalaan awal maupun perawatan berkala.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih tegangan uji megohmmeter yang tepat dan menafsirkan nilai IR serta PI sesuai pedoman pengujian tegangan rendah.</p>
-  <h4>Poin bahasan</h4><p>Pemilihan tegangan uji DC (500 V atau 1.000 V untuk motor tegangan rendah) [S5]; perhitungan Polarization Index (PI = R_10min / R_1min) [S2]; koreksi suhu tahanan isolasi terhadap suhu acuan 40 °C [S5].</p>
-  <h4>Definisi &amp; notasi</h4><p>IR = insulation resistance (Mohm); PI = polarization index; R_1min, R_10min = pembacaan tahanan isolasi pada menit ke-1 dan ke-10.</p>
-  <h4>Rumus &amp; prosedur</h4><p>PI = R_10min / R_1min. Nilai PI di bawah 1,5 menandakan isolasi tercemar lembap/debu karbon; PI antara 2,0–4,0 menunjukkan isolasi dalam kondisi baik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor DC 220 V diuji megger 500 V: R_1min = 18 Mohm dan R_10min = 45 Mohm pada 30 °C. Maka PI = 45 / 18 = 2,5 (kondisi isolasi baik). Jika pembacaan lain menunjukkan R_1min = 4 Mohm dan R_10min = 5 Mohm (PI = 1,25), motor wajib dibersihkan dari debu karbon dan dikeringkan sebelum dioperasikan. Latihan: sebutkan mengapa debu karbon sikat sangat menurunkan IR motor DC dibanding motor induksi.</p>
+  <h4>Poin bahasan</h4><p>Pemilihan tegangan uji DC (500 V atau 1.000 V untuk motor tegangan rendah) [S5]; perhitungan Polarization Index (PI = <em>R<sub>1</sub></em>0min / <em>R<sub>1</sub></em>min) [S2]; koreksi suhu tahanan isolasi terhadap suhu acuan 40 °C [S5].</p>
+  <h4>Definisi &amp; notasi</h4><p>IR = insulation resistance (Mohm); PI = polarization index; <em>R<sub>1</sub></em>min, <em>R<sub>1</sub></em>0min = pembacaan tahanan isolasi pada menit ke-1 dan ke-10.</p>
+  <h4>Rumus &amp; prosedur</h4><p>PI = <em>R<sub>1</sub></em>0min / <em>R<sub>1</sub></em>min. Nilai PI di bawah 1,5 menandakan isolasi tercemar lembap/debu karbon; PI antara 2,0–4,0 menunjukkan isolasi dalam kondisi baik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC 220 V diuji megger 500 V: <em>R<sub>1</sub></em>min = 18 Mohm dan <em>R<sub>1</sub></em>0min = 45 Mohm pada 30 °C. Maka PI = 45 / 18 = 2,5 (kondisi isolasi baik). Jika pembacaan lain menunjukkan <em>R<sub>1</sub></em>min = 4 Mohm dan <em>R<sub>1</sub></em>0min = 5 Mohm (PI = 1,25), motor wajib dibersihkan dari debu karbon dan dikeringkan sebelum dioperasikan. Latihan: sebutkan mengapa debu karbon sikat sangat menurunkan IR motor DC dibanding motor induksi.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pengujian impuls lonjakan tegangan (surge comparison) atau tangent delta tegangan tinggi.</p>
   <h4>Keterkaitan</h4><p>Prosedur wajib sebelum menjalankan pengujian berbeban di Bab 16.B–E.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan isolasi baik hanya dari pembacaan 5 detik pertama tanpa memantau indeks polarisasi atau suhu.</p>
@@ -1120,11 +1121,11 @@
   <p><strong>Catatan:</strong> Membahas metode pengukuran tahanan DC presisi (4-wire / Kelvin bridge) untuk memverifikasi kondisi jangkar dan medan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung penyimpangan tahanan terhadap nilai spesifikasi pabrik setelah dikoreksi ke suhu standar.</p>
-  <h4>Poin bahasan</h4><p>Pengukuran tahanan belitan medan shunt, seri, interpole, dan jangkar menggunakan ohmmeter resolusi tinggi [S2]; teknik drop-of-potential (volt-ampere) sebagai alternatif lapangan [S5]; deteksi lilitan hubung singkat atau sambungan riser kendor [S4].</p>
-  <h4>Definisi &amp; notasi</h4><p>R_a = tahanan jangkar (ohm); R_f = tahanan medan (ohm); V_drop = jatuh tegangan terukur (V); I_test = arus uji DC (A).</p>
+  <h4>Poin bahasan</h4><p>Pengukuran tahanan belitan medan shunt, seri, interpole, dan jangkar menggunakan Ωmeter resolusi tinggi [S2]; teknik drop-of-potential (volt-ampere) sebagai alternatif lapangan [S5]; deteksi lilitan hubung singkat atau sambungan riser kendor [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>R<sub>a</sub></em> = tahanan jangkar (ohm); <em>R<sub>f</sub></em> = tahanan medan (ohm); V_drop = jatuh tegangan terukur (V); I_test = arus uji DC (A).</p>
   <h4>Rumus &amp; prosedur</h4><p>R = V_drop / I_test, lalu dikoreksi ke 25 °C atau 75 °C memakai rumus koreksi suhu tembaga.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pengujian drop-of-potential pada jangkar motor DC di suhu ruang 25 °C memberikan I_test = 10,0 A dan V_drop = 3,45 V (setelah sikat diangkat dan probe langsung pada segmen komutator berseberangan). Maka R_a = 0,345 ohm. Bila nilai pabrik pada 25 °C adalah 0,340 ohm, selisih hanya +1,5% (normal). Latihan: hitung nilai yang diharapkan jika pengukuran dilakukan di suhu 40 °C.</p>
-  <h4>Batas Cakupan</h4><p>Keterbatasan pembacaan ohmmeter biasa tidak mencakup uji hubung singkat antar-lilitan dinamis (growler test).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengujian drop-of-potential pada jangkar motor DC di suhu ruang 25 °C memberikan I_test = 10,0 A dan V_drop = 3,45 V (setelah sikat diangkat dan probe langsung pada segmen komutator berseberangan). Maka <em>R<sub>a</sub></em> = 0,345 Ω. Bila nilai pabrik pada 25 °C adalah 0,340 Ω, selisih hanya +1,5% (normal). Latihan: hitung nilai yang diharapkan jika pengukuran dilakukan di suhu 40 °C.</p>
+  <h4>Batas Cakupan</h4><p>Keterbatasan pembacaan Ωmeter biasa tidak mencakup uji hubung singkat antar-lilitan dinamis (growler test).</p>
   <h4>Keterkaitan</h4><p>Menerapkan koreksi suhu Bab 14.C ke dalam verifikasi lapangan.</p>
   <h4>Kesalahan umum</h4><p>Mengukur tahanan jangkar melalui sikat karbon sehingga resistansi kontak ikut tercampur ke hasil pengukuran.</p>
   </details>
@@ -1132,11 +1133,11 @@
   <summary><h3>C. Uji tanpa beban (no-load / Swinburne test) untuk rugi rotasi</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan prinsip uji tanpa beban menurut IEEE Std 113-1985 untuk memperkirakan efisiensi motor DC shunt tanpa membebani poros.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung rugi rotasi tetap dan memprediksi efisiensi motor pada sembarang arus beban.</p>
+  <h4>Tujuan</h4><p>Menghitung rugi rotasi tηp dan memprediksi efisiensi motor pada sembarang arus beban.</p>
   <h4>Poin bahasan</h4><p>Prosedur menjalankan motor shunt pada tegangan dan kecepatan nominal tanpa beban mekanis [S1]; pemisahan rugi konstan P_c dari daya masukan tanpa beban [S2]; batasan uji Swinburne yang tidak dapat diterapkan langsung pada motor seri [S6].</p>
-  <h4>Definisi &amp; notasi</h4><p>I_0 = arus saluran tanpa beban (A); I_a0 = arus jangkar tanpa beban (A); P_c = rugi konstan (W).</p>
-  <h4>Rumus &amp; prosedur</h4><p>P_c = V_t I_0 - I_a0^2 R_a - V_b I_a0 (mencakup rugi inti, gesek, angin, dan medan jika dihitung bersama).</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V (R_a = 0,4 ohm, R_f = 110 ohm) saat uji tanpa beban menarik I_0 = 4,5 A (I_f = 2,0 A, I_a0 = 2,5 A) dengan jatuh sikat 2 V. Maka P_in0 = 990 W, rugi tembaga jangkar 2,5 W, rugi sikat 5 W, rugi rotasi + medan = 982,5 W. Pada beban I_a = 30 A, total rugi ≈ 982,5 + 360 + 60 = 1.402,5 W, P_in = 7.040 W, prediksi efisiensi = 80,1%. Latihan: hitung efisiensi terprediksi pada I_a = 45 A.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>I<sub>0</sub></em> = arus saluran tanpa beban (A); <em>I<sub>a</sub></em>0 = arus jangkar tanpa beban (A); P_c = rugi konstan (W).</p>
+  <h4>Rumus &amp; prosedur</h4><p>P_c = <em>V<sub>t</sub></em> <em>I<sub>0</sub></em> - <em>I<sub>a</sub></em>0<sup>2</sup> <em>R<sub>a</sub></em> - <em>V<sub>b</sub></em> <em>I<sub>a</sub></em>0 (mencakup rugi inti, gesek, angin, dan medan jika dihitung bersama).</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V (<em>R<sub>a</sub></em> = 0,4 Ω, <em>R<sub>f</sub></em> = 110 Ω) saat uji tanpa beban menarik <em>I<sub>0</sub></em> = 4,5 A (<em>I<sub>f</sub></em> = 2,0 A, <em>I<sub>a</sub></em>0 = 2,5 A) dengan jatuh sikat 2 V. Maka <em>P<sub>in</sub></em>0 = 990 W, rugi tembaga jangkar 2,5 W, rugi sikat 5 W, rugi rotasi + medan = 982,5 W. Pada beban <em>I<sub>a</sub></em> = 30 A, total rugi ≈ 982,5 + 360 + 60 = 1.402,5 W, <em>P<sub>in</sub></em> = 7.040 W, prediksi efisiensi = 80,1%. Latihan: hitung efisiensi terprediksi pada <em>I<sub>a</sub></em> = 45 A.</p>
   <h4>Batas Cakupan</h4><p>Stray load loss sering diestimasi 1% dari output pada uji tidak langsung ini.</p>
   <h4>Keterkaitan</h4><p>Memvalidasi perhitungan neraca daya Bab 14 secara eksperimental.</p>
   <h4>Kesalahan umum</h4><p>Mencoba menjalankan uji tanpa beban Swinburne pada motor DC seri murni (risiko runaway!).</p>
@@ -1146,23 +1147,23 @@
   <p><strong>Catatan:</strong> Menguraikan metode pengukuran efisiensi langsung menggunakan dinamometer serta metode Hopkinson untuk motor besar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung torsi poros, daya keluaran, dan efisiensi nyata dari data pengukuran beban penuh.</p>
-  <h4>Poin bahasan</h4><p>Pengukuran langsung P_out menggunakan pronny brake atau dinamometer eddy-current/regeneratif [S1]; prinsip uji back-to-back (Hopkinson) dua motor identik untuk menghemat daya listrik pengujian [S2]; akurasi verifikasi kelas efisiensi IEC 60034-1 [S3].</p>
-  <h4>Definisi &amp; notasi</h4><p>T_out = torsi keluaran poros (N·m); n = kecepatan terukur (rpm); eta_dir = efisiensi langsung (%).</p>
-  <h4>Rumus &amp; prosedur</h4><p>P_out = (2 × pi × n × T_out) / 60; eta_dir = (P_out / (V_t × I_L)) × 100%.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dalam uji dinamometer, motor DC 240 V menarik arus total 42 A (P_in = 10.080 W) sambil menghasilkan torsi poros T_out = 55 N·m pada kecepatan 1.500 rpm. Maka P_out = (2 × 3,1416 × 1.500 × 55) / 60 = 8.639 W, sehingga efisiensi langsung terukur eta = 8.639 / 10.080 = 85,7%. Latihan: hitung rugi total motor dalam kondisi beban penuh tersebut.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas detail kalibrasi mekanis sel beban dinamometer.</p>
+  <h4>Poin bahasan</h4><p>Pengukuran langsung <em>P<sub>out</sub></em> menggunakan pronny brake atau dinamometer eddy-current/regeneratif [S1]; prinsip uji back-to-back (Hopkinson) dua motor identik untuk menghemat daya listrik pengujian [S2]; akurasi verifikasi kelas efisiensi IEC 60034-1 [S3].</p>
+  <h4>Definisi &amp; notasi</h4><p>T_out = torsi keluaran poros (N·m); n = kecepatan terukur (rpm); η_dir = efisiensi langsung (%).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>P<sub>out</sub></em> = (2 × π × n × T_out) / 60; η_dir = (<em>P<sub>out</sub></em> / (<em>V<sub>t</sub></em> × <em>I<sub>L</sub></em>)) × 100%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam uji dinamometer, motor DC 240 V menarik arus total 42 A (<em>P<sub>in</sub></em> = 10.080 W) sambil menghasilkan torsi poros T_out = 55 N·m pada kecepatan 1.500 rpm. Maka <em>P<sub>out</sub></em> = (2 × 3,1416 × 1.500 × 55) / 60 = 8.639 W, sehingga efisiensi langsung terukur η = 8.639 / 10.080 = 85,7%. Latihan: hitung rugi total motor dalam kondisi beban penuh tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas dηil kalibrasi mekanis sel beban dinamometer.</p>
   <h4>Keterkaitan</h4><p>Pembanding langsung terhadap uji tidak langsung Swinburne di Bab 16.C.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan faktor konversi rpm ke rad/s (2π/60) saat menghitung daya mekanis poros.</p>
   </details>
   <details>
   <summary><h3>E. Uji kenaikan suhu (temperature rise test) dan penentuan posisi netral sikat</h3></summary>
-  <p><strong>Catatan:</strong> Membahas pengujian ketahanan termal jangka panjang sampai kesetimbangan panas dan metode penyetelan sumbu netral listrik.</p>
+  <p><strong>Catatan:</strong> Membahas pengujian kηhanan termal jangka panjang sampai kesetimbangan panas dan metode penyetelan sumbu netral listrik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan kenaikan suhu rata-rata belitan melalui metode perubahan tahanan dan memastikan sumbu netral berada pada titik minimum percikan.</p>
   <h4>Poin bahasan</h4><p>Kriteria stabilitas uji panas kontinu (perubahan suhu di bawah 1 K per jam atau sesuai IEC 60034-1) [S3]; metode rise-by-resistance sesuai IEEE Std 113-1985 [S2]; teknik inductive kick untuk menyetel posisi sumbu netral sikat [S5].</p>
-  <h4>Definisi &amp; notasi</h4><p>R_cold = tahanan dingin (ohm); R_hot = tahanan akhir uji panas (ohm); T_cold, T_hot = suhu dingin dan panas (°C).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Delta T = ((R_hot - R_cold) / R_cold) × (234,5 + T_cold).</p>
-  <h4>Contoh &amp; latihan</h4><p>Belitan medan shunt memiliki R_cold = 100,0 ohm pada suhu ambien awal T_cold = 28 °C. Setelah uji beban penuh 4 jam hingga stabil, tahanan terukur panas adalah R_hot = 126,5 ohm. Maka kenaikan suhu belitan Delta T = (26,5 / 100,0) × (234,5 + 28) = 69,6 K (suhu akhir belitan 97,6 °C — sangat aman untuk kelas B maupun F). Latihan: hitung apakah kenaikan suhu masih aman bila R_hot mencapai 138 ohm.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>R<sub>c</sub></em>old = tahanan dingin (ohm); R_hot = tahanan akhir uji panas (ohm); T_cold, T_hot = suhu dingin dan panas (°C).</p>
+  <h4>Rumus &amp; prosedur</h4><p>ΔT = ((R_hot - <em>R<sub>c</sub></em>old) / <em>R<sub>c</sub></em>old) × (234,5 + T_cold).</p>
+  <h4>Contoh &amp; latihan</h4><p>Belitan medan shunt memiliki <em>R<sub>c</sub></em>old = 100,0 Ω pada suhu ambien awal T_cold = 28 °C. Setelah uji beban penuh 4 jam hingga stabil, tahanan terukur panas adalah R_hot = 126,5 Ω. Maka kenaikan suhu belitan ΔT = (26,5 / 100,0) × (234,5 + 28) = 69,6 K (suhu akhir belitan 97,6 °C — sangat aman untuk kelas B maupun F). Latihan: hitung apakah kenaikan suhu masih aman bila R_hot mencapai 138 Ω.</p>
   <h4>Batas Cakupan</h4><p>Metode rise-by-resistance mengukur suhu rata-rata; hot-spot biasanya 5–15 K lebih tinggi.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 16; menjadi bukti kelulusan uji sebelum motor dilepas ke produksi.</p>
   <h4>Kesalahan umum</h4><p>Menghentikan uji kenaikan suhu setelah 30 menit saat suhu belitan masih terus menanjak.</p>
@@ -1178,9 +1179,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan setting arus relai beban lebih (OLR) dan rating pemutus tenaga/sekering cepat sesuai kurva start motor.</p>
   <h4>Poin bahasan</h4><p>Perbedaan fungsi proteksi hubung singkat (sekering HRC/MCB/MCCB DC) dengan proteksi beban lebih termal (OLR) [S2]; kehati-hatian memutus arus searah yang tidak memiliki titik nol gelombang (zero-crossing) [S3]; nilai rating tipikal pengaman 115%–125% arus nominal kontinu [S4].</p>
-  <h4>Definisi &amp; notasi</h4><p>I_rated = arus nominal motor (A); I_OLR = setting relai beban lebih (A); V_dc = rating tegangan pemutus DC (V).</p>
-  <h4>Rumus &amp; prosedur</h4><p>I_OLR = 1,15 × I_rated (untuk SF = 1,0) atau hingga 1,25 × I_rated (untuk SF = 1,15); pemutus DC wajib memiliki rating DC khusus (bukan rating AC semata).</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor DC 220 V, I_rated = 40 A (SF = 1,0) menggunakan MCCB khusus DC dengan rating tegangan minimal 250 VDC. Setting thermal overload dipilih 1,15 × 40 = 46 A agar tidak salah trip saat fluktuasi beban ringan namun tetap melindungi isolasi bila motor tertahan beban lebih. Latihan: jelaskan bahaya memasang MCB khusus AC 230 VAC untuk memutus rangkaian motor DC 220 VDC.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>I<sub>rated</sub></em> = arus nominal motor (A); I_OLR = setting relai beban lebih (A); V_dc = rating tegangan pemutus DC (V).</p>
+  <h4>Rumus &amp; prosedur</h4><p>I_OLR = 1,15 × <em>I<sub>rated</sub></em> (untuk SF = 1,0) atau hingga 1,25 × <em>I<sub>rated</sub></em> (untuk SF = 1,15); pemutus DC wajib memiliki rating DC khusus (bukan rating AC semata).</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC 220 V, <em>I<sub>rated</sub></em> = 40 A (SF = 1,0) menggunakan MCCB khusus DC dengan rating tegangan minimal 250 VDC. Setting thermal overload dipilih 1,15 × 40 = 46 A agar tidak salah trip saat fluktuasi beban ringan namun tηp melindungi isolasi bila motor tertahan beban lebih. Latihan: jelaskan bahaya memasang MCB khusus AC 230 VAC untuk memutus rangkaian motor DC 220 VDC.</p>
   <h4>Batas Cakupan</h4><p>Koordinasi selektivitas panel distribusi induk dibahas pada rumpun PUIL dan Proteksi Kelistrikan.</p>
   <h4>Keterkaitan</h4><p>Melindungi perangkat yang telah dianalisis arus start-nya pada Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Memakai sekering atau kontaktor berating AC murni pada rangkaian motor DC berinduktansi tinggi.</p>
@@ -1189,11 +1190,11 @@
   <summary><h3>B. Proteksi kehilangan medan (field-loss relay) dan kecepatan lebih (overspeed)</h3></summary>
   <p><strong>Catatan:</strong> Menguraikan sistem pengaman wajib untuk mencegah kecelakaan sentrifugal akibat putusnya eksitasi medan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menetapkan ambang deteksi arus medan minimum dan menggabungkannya dengan sakelar sentrifugal poros.</p>
-  <h4>Poin bahasan</h4><p>Prinsip kerja field-loss relay (undercurrent relay) yang memutus suplai jangkar seketika saat I_f turun di bawah ambang [S1]; penggunaan overspeed switch mekanis atau tachometer feedback sebagai proteksi cadangan (backup) [S5]; keterkaitan dengan keselamatan personel [S3].</p>
-  <h4>Definisi &amp; notasi</h4><p>I_f,min = arus medan minimum kerja (A); I_f,trip = ambang trip relai kehilangan medan (A); n_trip = ambang kecepatan trip (rpm).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Setelan tipikal: I_f,trip ≈ 0,8 × I_f,min (pada kondisi pelemahan fluks maksimum); n_trip ≈ 1,15–1,20 × n_max nominal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor shunt beroperasi dengan arus medan 2,0 A pada kecepatan dasar dan diturunkan hingga minimum 0,8 A pada pelemahan fluks maksimum. Field-loss relay disetel pada 0,65 A (sekitar 81% dari I_f,min) sehingga jika kabel medan putus, kontaktor jangkar langsung trip sebelum rotor melonjak melewati batas aman. Latihan: hitung setelan n_trip jika n_max motor adalah 2.400 rpm.</p>
+  <h4>Tujuan</h4><p>Menηpkan ambang deteksi arus medan minimum dan menggabungkannya dengan sakelar sentrifugal poros.</p>
+  <h4>Poin bahasan</h4><p>Prinsip kerja field-loss relay (undercurrent relay) yang memutus suplai jangkar seketika saat <em>I<sub>f</sub></em> turun di bawah ambang [S1]; penggunaan overspeed switch mekanis atau tachometer feedback sebagai proteksi cadangan (backup) [S5]; keterkaitan dengan keselamatan personel [S3].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>I<sub>f</sub></em>,min = arus medan minimum kerja (A); <em>I<sub>f</sub></em>,trip = ambang trip relai kehilangan medan (A); n_trip = ambang kecepatan trip (rpm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Setelan tipikal: <em>I<sub>f</sub></em>,trip ≈ 0,8 × <em>I<sub>f</sub></em>,min (pada kondisi pelemahan fluks maksimum); n_trip ≈ 1,15–1,20 × <em>n<sub>max</sub></em> nominal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt beroperasi dengan arus medan 2,0 A pada kecepatan dasar dan diturunkan hingga minimum 0,8 A pada pelemahan fluks maksimum. Field-loss relay disetel pada 0,65 A (sekitar 81% dari <em>I<sub>f</sub></em>,min) sehingga jika kabel medan putus, kontaktor jangkar langsung trip sebelum rotor melonjak melewati batas aman. Latihan: hitung setelan n_trip jika <em>n<sub>max</sub></em> motor adalah 2.400 rpm.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas diagram pengkabelan relay terprogram digital.</p>
   <h4>Keterkaitan</h4><p>Mitigasi rekayasa langsung dari bahaya runaway yang dianalisis di Bab 8.C.</p>
   <h4>Kesalahan umum</h4><p>Menyetel ambang field-loss relay terlalu tinggi sehingga memicu trip palsu saat pelemahan fluks normal.</p>
@@ -1204,22 +1205,22 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan penyebab akar gangguan seperti motor gagal berputar, kecepatan terlalu tinggi/rendah, panas berlebih, dan arus berlebih.</p>
   <h4>Poin bahasan</h4><p>Alur diagnosis gejala: tidak mau start (suplai, starter, sikat macet, kumparan terbuka), kecepatan abnormal (posisi sikat, koneksi medan salah, tegangan turun), panas berlebih (beban lebih, ventilasi tersumbat, hubung singkat belitan), serta trip berulang [S4]; pentingnya pemeriksaan visual dan data instrumen [S5].</p>
-  <h4>Definisi &amp; notasi</h4><p>V_t = tegangan terminal (V); I_a = arus jangkar (A); I_f = arus medan (A); R_IR = tahanan isolasi (Mohm).</p>
+  <h4>Definisi &amp; notasi</h4><p><em>V<sub>t</sub></em> = tegangan terminal (V); <em>I<sub>a</sub></em> = arus jangkar (A); <em>I<sub>f</sub></em> = arus medan (A); R_IR = tahanan isolasi (Mohm).</p>
   <h4>Rumus &amp; prosedur</h4><p>Matriks langkah logis: Gejala → Pengukuran parameter kunci → Hipotesis akar masalah → Uji konfirmasi → Tindakan korektif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah motor DC shunt berjalan jauh lebih cepat dari normal saat beban ringan dan menarik arus medan hampir nol, padahal tegangan terminal V_t = 220 V normal. Pengukuran resistansi menunjukkan cabang medan terbuka (OL). Akar masalahnya adalah putusnya resistor rheostat medan atau kabel F1–F2. Latihan: buat 3 langkah diagnosis untuk motor DC yang macet dan mendengung saat tombol start ditekan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah motor DC shunt berjalan jauh lebih cepat dari normal saat beban ringan dan menarik arus medan hampir nol, padahal tegangan terminal <em>V<sub>t</sub></em> = 220 V normal. Pengukuran resistansi menunjukkan cabang medan terbuka (OL). Akar masalahnya adalah putusnya resistor rheostat medan atau kabel F1–F2. Latihan: buat 3 langkah diagnosis untuk motor DC yang macet dan mendengung saat tombol start ditekan.</p>
   <h4>Batas Cakupan</h4><p>Diagnosis kerusakan bantalan (bearing) dan pelumasan mekanis berada pada bidang Teknik Mesin.</p>
   <h4>Keterkaitan</h4><p>Menggabungkan seluruh konsep karakteristik (Bab 1–15) dan alat ukur (Bab 16).</p>
   <h4>Kesalahan umum</h4><p>Langsung mengganti motor utuh tanpa memeriksa sekering medan, posisi sikat, dan tahanan isolasi terlebih dahulu.</p>
   </details>
   <details>
   <summary><h3>D. Keselamatan kerja: LOTO, pelepasan muatan induktif, dan APD kelistrikan</h3></summary>
-  <p><strong>Catatan:</strong> Menetapkan prosedur kerja aman sebelum menyentuh terminal atau membuka penutup komutator motor DC.</p>
+  <p><strong>Catatan:</strong> Menηpkan prosedur kerja aman sebelum menyentuh terminal atau membuka penutup komutator motor DC.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjalankan urutan Lockout/Tagout (LOTO) dan verifikasi nol tegangan termasuk pada sumber eksitasi medan terpisah.</p>
-  <h4>Poin bahasan</h4><p>Prosedur isolasi energi ganda (suplai jangkar DAN suplai medan terpisah) [S3]; penggunaan discharge resistor untuk membuang energi tersimpan 0,5 L I^2 pada belitan medan besar [S1]; kewajiban APD tahan busur api saat pemeriksaan sikat bertegangan [S5].</p>
-  <h4>Definisi &amp; notasi</h4><p>LOTO = lockout/tagout; E_ind = energi magnetik tersimpan (J); L_f = induktansi medan (H).</p>
-  <h4>Rumus &amp; prosedur</h4><p>E_ind = 0,5 × L_f × I_f^2. Saat rangkaian medan berinduktansi tinggi diputus mendadak tanpa resistor pelepas, tegangan lonjakan V = L dI/dt dapat mencapai ribuan volt.</p>
-  <h4>Contoh &amp; latihan</h4><p>Belitan medan motor DC besar memiliki induktansi L_f = 12 H dan membawa arus 3,0 A. Energi magnetik yang tersimpan adalah E_ind = 0,5 × 12 × 9 = 54 J. Jika diputus dalam 5 ms tanpa field-discharge resistor, tegangan induksi sesaat dapat mencapai sekitar 7.200 V dan merusak isolasi maupun membahayakan teknisi. Latihan: jelaskan dua titik isolasi daya yang wajib digembok sebelum perawatan motor penguatan terpisah.</p>
+  <h4>Poin bahasan</h4><p>Prosedur isolasi energi ganda (suplai jangkar DAN suplai medan terpisah) [S3]; penggunaan discharge resistor untuk membuang energi tersimpan 0,5 L I<sup>2</sup> pada belitan medan besar [S1]; kewajiban APD tahan busur api saat pemeriksaan sikat bertegangan [S5].</p>
+  <h4>Definisi &amp; notasi</h4><p>LOTO = lockout/tagout; E_ind = energi magnetik tersimpan (J); <em>L<sub>f</sub></em> = induktansi medan (H).</p>
+  <h4>Rumus &amp; prosedur</h4><p>E_ind = 0,5 × <em>L<sub>f</sub></em> × <em>I<sub>f</sub></em><sup>2</sup>. Saat rangkaian medan berinduktansi tinggi diputus mendadak tanpa resistor pelepas, tegangan lonjakan V = L dI/dt dapat mencapai ribuan volt.</p>
+  <h4>Contoh &amp; latihan</h4><p>Belitan medan motor DC besar memiliki induktansi <em>L<sub>f</sub></em> = 12 H dan membawa arus 3,0 A. Energi magnetik yang tersimpan adalah E_ind = 0,5 × 12 × 9 = 54 J. Jika diputus dalam 5 ms tanpa field-discharge resistor, tegangan induksi sesaat dapat mencapai sekitar 7.200 V dan merusak isolasi maupun membahayakan teknisi. Latihan: jelaskan dua titik isolasi daya yang wajib digembok sebelum perawatan motor penguatan terpisah.</p>
   <h4>Batas Cakupan</h4><p>Mengacu pada prinsip keselamatan kelistrikan umum; regulasi K3 nasional lengkap berada pada rumpun PUIL dan Standar.</p>
   <h4>Keterkaitan</h4><p>Wajib diterapkan sebelum seluruh kegiatan uji dan pemeliharaan di Bab 16 dan Bab 17.C.</p>
   <h4>Kesalahan umum</h4><p>Mematikan MCB jangkar saja tanpa mengisolasi catu daya eksitasi medan terpisah sebelum memeriksa komutator.</p>
@@ -1229,11 +1230,11 @@
   <p><strong>Catatan:</strong> Menyusun checklist inspeksi periodik untuk mempertahankan keandalan operasional dan stabilitas kecepatan motor DC.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan interval pemantauan parameter elektrik (arus, tegangan, suhu, IR/PI) untuk deteksi dini degradasi.</p>
-  <h4>Poin bahasan</h4><p>Pemeriksaan berkala arus beban, suhu rangka/bantalan, kebersihan filter udara pendingin, serta tren nilai IR/PI [S5]; pencatatan logbook tren penurunan kinerja kecepatan dan peningkatan getaran atau bunga api [S4]; integrasi jadwal inspeksi listrik dengan jadwal perawatan sikat [S2].</p>
+  <h4>Poin bahasan</h4><p>Pemeriksaan berkala arus beban, suhu rangka/bantalan, kebersihan filter udara pendingin, serta tren nilai IR/PI [S5]; pencatatan logbook tren penurunan kinerja kecepatan dan peningkatan gηran atau bunga api [S4]; integrasi jadwal inspeksi listrik dengan jadwal perawatan sikat [S2].</p>
   <h4>Definisi &amp; notasi</h4><p>MTBF = mean time between failures; PM = preventive maintenance; IR = insulation resistance (Mohm).</p>
   <h4>Rumus &amp; prosedur</h4><p>Analisis tren: bila nilai IR turun lebih dari 30% antar-inspeksi atau suhu operasi naik lebih dari 10 K pada beban sama, jadwalkan inspeksi korektif sebelum gagal total.</p>
   <h4>Contoh &amp; latihan</h4><p>Motor DC 22 kW pada konveyor tambang mencatat tren IR dari 80 Mohm (Januari) → 55 Mohm (April) → 22 Mohm (Juli) pada suhu serupa. Penurunan drastis ini mengindikasikan penumpukan debu karbon konduktif di dudukan sikat. Pembersihan dan pengeringan terencana memulihkan IR ke 75 Mohm tanpa downtime mendadak. Latihan: susun daftar 5 item pemeriksaan bulanan khusus parameter elektrik motor DC.</p>
-  <h4>Batas Cakupan</h4><p>Detail teknis pembubutan, undercutting mika, dan pemilihan grade sikat karbon dibahas penuh di Buku 04.</p>
+  <h4>Batas Cakupan</h4><p>Dηil teknis pembubutan, undercutting mika, dan pemilihan grade sikat karbon dibahas penuh di Buku 04.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 17; menjembatani ke studi kasus desain menyeluruh di Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Menunggu motor mati atau terbakar (run-to-failure) tanpa mencatat tren tahanan isolasi.</p>
   </details>
@@ -1248,9 +1249,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung torsi nominal dan estimasi efisiensi langsung dari data pelat nama sebuah motor DC industri.</p>
   <h4>Poin bahasan</h4><p>Informasi standar nameplate motor DC (daya kW/HP, tegangan jangkar & medan, arus nominal, base/max speed, kelas isolasi, duty cycle, kode pendinginan IC, dan IP enclosure) [S3]; perbedaan konvensi penandaan terminal IEC (A1–A2, E1–E2, F1–F2) vs NEMA [S5].</p>
-  <h4>Definisi &amp; notasi</h4><p>P_rated = daya poros (W); n_base = kecepatan dasar (rpm); IP = ingress protection; IC = international cooling.</p>
-  <h4>Rumus &amp; prosedur</h4><p>T_rated = (P_rated × 60) / (2 × pi × n_base); eta_nameplate = P_rated / (V_a I_a + V_f I_f).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pelat nama motor DC mencantumkan: 18,5 kW, 400 V jangkar, 51 A, medan 200 V / 1,8 A, 1.500/3.000 rpm, Kelas F, S1, IC416, IP23. Torsi dasar nominal T_rated = (18.500 × 60)/(2π×1.500) = 117,8 N·m. Daya masukan total = 20.400 + 360 = 20.760 W, sehingga efisiensi nominal = 18.500/20.760 = 89,1%. Latihan: tentukan torsi maksimum yang tersedia saat motor berputar pada 3.000 rpm.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>P<sub>rated</sub></em> = daya poros (W); <em>n<sub>base</sub></em> = kecepatan dasar (rpm); IP = ingress protection; IC = international cooling.</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>T<sub>rated</sub></em> = (<em>P<sub>rated</sub></em> × 60) / (2 × π × <em>n<sub>base</sub></em>); η_nameplate = <em>P<sub>rated</sub></em> / (V_a <em>I<sub>a</sub></em> + V_f <em>I<sub>f</sub></em>).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pelat nama motor DC mencantumkan: 18,5 kW, 400 V jangkar, 51 A, medan 200 V / 1,8 A, 1.500/3.000 rpm, Kelas F, S1, IC416, IP23. Torsi dasar nominal <em>T<sub>rated</sub></em> = (18.500 × 60)/(2π×1.500) = 117,8 N·m. Daya masukan total = 20.400 + 360 = 20.760 W, sehingga efisiensi nominal = 18.500/20.760 = 89,1%. Latihan: tentukan torsi maksimum yang tersedia saat motor berputar pada 3.000 rpm.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas konversi desain fisik bingkai NEMA ke metrik IEC secara mekanis.</p>
   <h4>Keterkaitan</h4><p>Mengawali tahap seleksi praktis dan aplikasi industri pada Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan rating tegangan medan yang sering berbeda (misal setengahnya) dari tegangan jangkar pada pelat nama.</p>
@@ -1260,9 +1261,9 @@
   <p><strong>Catatan:</strong> Menyusun langkah sistematis memilih motor DC dari analisis kebutuhan beban hingga verifikasi sistem kendali dan proteksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung daya poros, kecepatan dasar, margin torsi, dan kebutuhan pendinginan untuk sebuah spesifikasi mesin.</p>
-  <h4>Poin bahasan</h4><p>Enam langkah seleksi: (1) pemetaan kurva beban T_L(omega), (2) penentuan rentang kecepatan n_min–n_max, (3) pemilihan tipe eksitasi (seri/shunt/kompon/penguatan terpisah), (4) verifikasi siklus kerja dan termal, (5) kecocokan catu daya, (6) proteksi dan keselamatan [S1]; panduan penerapan praktis [S4].</p>
-  <h4>Definisi &amp; notasi</h4><p>P_req = daya beban puncak/kontinu (kW); n_base, n_max = rentang kecepatan kerja; SF = service factor.</p>
-  <h4>Rumus &amp; prosedur</h4><p>P_motor ≥ (T_L × omega_max_torsi) / eta_transmisi × margin keamanan (biasanya 1,10–1,20).</p>
+  <h4>Poin bahasan</h4><p>Enam langkah seleksi: (1) pemηan kurva beban <em>T<sub>L</sub></em>(ω), (2) penentuan rentang kecepatan n_min–<em>n<sub>max</sub></em>, (3) pemilihan tipe eksitasi (seri/shunt/kompon/penguatan terpisah), (4) verifikasi siklus kerja dan termal, (5) kecocokan catu daya, (6) proteksi dan keselamatan [S1]; panduan penerapan praktis [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p>P_req = daya beban puncak/kontinu (kW); <em>n<sub>base</sub></em>, <em>n<sub>max</sub></em> = rentang kecepatan kerja; SF = service factor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>P_motor ≥ (<em>T<sub>L</sub></em> × ω_max_torsi) / η_transmisi × margin keamanan (biasanya 1,10–1,20).</p>
   <h4>Contoh &amp; latihan</h4><p>Konveyor pengumpan memerlukan kecepatan 300–1.500 rpm dengan torsi konstan 95 N·m (transmisi efisiensi 92%). Daya poros puncak pada 1.500 rpm = 95 × 157,1 = 14,9 kW; dibagi efisiensi transmisi = 16,2 kW. Dengan margin 1,15× dipilih motor DC penguatan terpisah 18,5 kW, kecepatan dasar 1.500 rpm, lengkap dengan blower eksternal IC416 untuk operasi lama di 300 rpm. Latihan: jelaskan mengapa motor tanpa blower tidak layak dipilih.</p>
   <h4>Batas Cakupan</h4><p>Pertimbangan biaya siklus hidup (TCO) dibandingkan motor AC VFD disinggung hanya sebagai konteks keputusan.</p>
   <h4>Keterkaitan</h4><p>Merangkum seluruh kaidah teknis Bab 1–17 ke dalam alur kerja insinyur.</p>
@@ -1274,21 +1275,21 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung kebutuhan daya angkat, arus jangkar saat menaikkan beban, dan nilai resistor pengereman dinamis saat menurunkan beban.</p>
   <h4>Poin bahasan</h4><p>Karakteristik beban gravitasi kuadran I & IV pada hoist [S1]; alasan historis penggunaan motor seri atau kompon kumulatif dengan batas kecepatan aman [S4]; verifikasi rem tahan mekanis failsafe dan proteksi batas atas [S3].</p>
-  <h4>Definisi &amp; notasi</h4><p>m = massa beban (kg); g = 9,81 m/s²; v = kecepatan angkat (m/s); eta_g = efisiensi mekanis gearbox dan katrol.</p>
-  <h4>Rumus &amp; prosedur</h4><p>P_mech = (m × g × v) / eta_g.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah derek mengangkat beban 2.500 kg dengan kecepatan v = 0,4 m/s dan efisiensi mekanis total eta_g = 0,80. Daya poros motor = (2.500 × 9,81 × 0,4) / 0,80 = 12.263 W. Bila digunakan motor DC 220 V dengan efisiensi listrik 86%, arus total ≈ 64,8 A. Saat menurunkan beban, pengereman dinamis + resistor rem menyerap energi potensial sehingga kecepatan terkendali stabil. Latihan: hitung arus motor bila beban dinaikkan menjadi 3.000 kg pada kecepatan sama.</p>
+  <h4>Definisi &amp; notasi</h4><p>m = massa beban (kg); g = 9,81 m/s²; v = kecepatan angkat (m/s); η_g = efisiensi mekanis gearbox dan katrol.</p>
+  <h4>Rumus &amp; prosedur</h4><p>P_mech = (m × g × v) / η_g.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah derek mengangkat beban 2.500 kg dengan kecepatan v = 0,4 m/s dan efisiensi mekanis total η_g = 0,80. Daya poros motor = (2.500 × 9,81 × 0,4) / 0,80 = 12.263 W. Bila digunakan motor DC 220 V dengan efisiensi listrik 86%, arus total ≈ 64,8 A. Saat menurunkan beban, pengereman dinamis + resistor rem menyerap energi potensial sehingga kecepatan terkendali stabil. Latihan: hitung arus motor bila beban dinaikkan menjadi 3.000 kg pada kecepatan sama.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan struktur tali baja, drum, dan gigi reduksi berada di luar cakupan kelistrikan.</p>
   <h4>Keterkaitan</h4><p>Menggabungkan materi Bab 4, Bab 10, Bab 11, dan Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan pengereman dinamis murni untuk menahan beban menggantung di udara saat mesin berhenti.</p>
   </details>
   <details>
   <summary><h3>D. Studi kasus 2: Penggerak mesin bubut/penggulung (winder) daya konstan</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan kombinasi kendali tegangan jangkar dan pelemahan fluks untuk menjaga tegangan tarik bahan tetap konstan.</p>
+  <p><strong>Catatan:</strong> Menerapkan kombinasi kendali tegangan jangkar dan pelemahan fluks untuk menjaga tegangan tarik bahan tηp konstan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan transisi antara rentang torsi konstan dan daya konstan seiring bertambahnya diameter gulungan.</p>
-  <h4>Poin bahasan</h4><p>Hubungan diameter gulungan D dengan kecepatan sudut omega dan torsi T pada kecepatan linier konstan v [S1]; pemanfaatan pelemahan fluks agar diameter besar memperoleh torsi besar pada kecepatan rendah [S4]; pembatasan rasio gulungan D_max/D_min oleh rasio field weakening [S6].</p>
+  <h4>Poin bahasan</h4><p>Hubungan diameter gulungan D dengan kecepatan sudut ω dan torsi T pada kecepatan linier konstan v [S1]; pemanfaatan pelemahan fluks agar diameter besar memperoleh torsi besar pada kecepatan rendah [S4]; pembatasan rasio gulungan D_max/D_min oleh rasio field weakening [S6].</p>
   <h4>Definisi &amp; notasi</h4><p>v = kecepatan linier lembaran (m/s); F = gaya tarik (N); D_min, D_max = diameter inti dan gulungan penuh (m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>P = F × v (konstan); omega = 2 v / D; T = F × (D / 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>P = F × v (konstan); ω = 2 v / D; T = F × (D / 2).</p>
   <h4>Contoh &amp; latihan</h4><p>Penggulung lembaran baja menarik material dengan gaya konstan F = 1.500 N pada kecepatan v = 4 m/s (daya konstan P = 6,0 kW). Saat diameter inti D_min = 0,25 m, kecepatan gulung adalah 32 rad/s (306 rpm) dan torsi 187,5 N·m. Saat gulungan penuh D_max = 0,75 m (rasio 3:1), kecepatan turun menjadi 102 rpm dan torsi naik menjadi 562,5 N·m. Rasio ini cocok dengan pelemahan fluks 1:3! Latihan: hitung kecepatan dan torsi saat diameter gulungan 0,50 m.</p>
   <h4>Batas Cakupan</h4><p>Akselerasi inersia gulungan yang berubah selama proses diabaikan dalam perhitungan tunak ini.</p>
   <h4>Keterkaitan</h4><p>Menerapkan konsep daerah daya konstan Bab 8 dan Bab 9.C pada industri manufaktur.</p>
@@ -1299,10 +1300,10 @@
   <p><strong>Catatan:</strong> Menempatkan peran motor DC klasik di era inverter modern sekaligus mengarahkan pembaca ke perawatan fisik komutator.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menilai kapan motor DC masih dipertahankan (retrofit/aplikasi khusus) serta merangkum ruang lingkup Buku 04.</p>
-  <h4>Poin bahasan</h4><p>Keunggulan historis dan alasan motor DC tetap bertahan di industri tertentu (traksi lama, rolling mill, aplikasi baterai 12–48 V, biaya retrofit rendah) [S4]; pengenalan singkat batas menuju VFD AC (dibahas di rumpun Penggerak Elektrik) [S1]; transisi langsung ke pemeliharaan komutator dan sikat di Buku 04 [S5].</p>
+  <h4>Poin bahasan</h4><p>Keunggulan historis dan alasan motor DC tηp bertahan di industri tertentu (traksi lama, rolling mill, aplikasi baterai 12–48 V, biaya retrofit rendah) [S4]; pengenalan singkat batas menuju VFD AC (dibahas di rumpun Penggerak Elektrik) [S1]; transisi langsung ke pemeliharaan komutator dan sikat di Buku 04 [S5].</p>
   <h4>Definisi &amp; notasi</h4><p>OPEX = biaya operasional & pemeliharaan; CAPEX = biaya modal investasi; TCO = total cost of ownership.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi retrofit membandingkan biaya energi + penggantian sikat berkala motor DC terhadap investasi penggantian ke sistem motor AC + VFD.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pabrik memiliki motor DC 55 kW yang masih sehat dengan panel lama; biaya perawatan sikat dan pembersihan komutator Rp6 juta/tahun. Penggantian penuh ke sistem AC+VFD beserta modifikasi mekanis memerlukan Rp220 juta. Apabila tidak ada masalah suku cadang atau efisiensi ekstrem, mempertahankan motor DC dengan perawatan preventif tetap ekonomis dalam jangka pendek. Latihan: rangkum 3 keuntungan utama mempertahankan motor DC di sistem bertenaga baterai 24–48 VDC.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pabrik memiliki motor DC 55 kW yang masih sehat dengan panel lama; biaya perawatan sikat dan pembersihan komutator Rp6 juta/tahun. Penggantian penuh ke sistem AC+VFD beserta modifikasi mekanis memerlukan Rp220 juta. Apabila tidak ada masalah suku cadang atau efisiensi ekstrem, mempertahankan motor DC dengan perawatan preventif tηp ekonomis dalam jangka pendek. Latihan: rangkum 3 keuntungan utama mempertahankan motor DC di sistem bertenaga baterai 24–48 VDC.</p>
   <h4>Batas Cakupan</h4><p>TIDAK membahas algoritma VFD, SVM, atau kendali vektor motor AC.</p>
   <h4>Keterkaitan</h4><p>Menutup seluruh rangkaian Buku 03 dan menjadi jembatan menuju Buku 04 (Komutator dan Permukaan Kontak).</p>
   <h4>Kesalahan umum</h4><p>Menganggap semua motor DC di industri sudah usang dan wajib segera dibuang tanpa analisis keekonomian retrofit.</p>
