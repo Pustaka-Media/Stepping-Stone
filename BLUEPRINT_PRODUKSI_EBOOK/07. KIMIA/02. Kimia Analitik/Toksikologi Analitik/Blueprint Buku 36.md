@@ -472,7 +472,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Rata-rata persen klorin Aroclor 1254 ≈ <code>54%</code> dari massa total molekul.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Aroclor 1260, dominasi kongener heksa- dan hepta-kloro (PCB-138, 153, 180) tampak jelas di bagian akhir kromatogram GC. Latihan: berapa perkiraan persen klorin pada Aroclor 1248?</p>
+<p>Pada Aroclor 1260 (60% klorin berdasarkan bobot), sampel minyak dengan total Aroclor 1260 sebesar <code>100 mg/kg</code> membawa sekitar <code>60 mg/kg</code> unsur klorin terikat (didominasi PCB-138, 153, 180). Latihan: berapa perkiraan persen klorin dan massa klorin per <code>100 mg/kg</code> pada Aroclor 1248?</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas sejarah produksi industri manufaktur AS.</p>
 <h4>Keterkaitan</h4>
@@ -705,9 +705,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Pengenceran isotop menjadikan kuantifikasi ultra-jejak sangat tahan terhadap kehilangan fisik selama tahapan preparasi panjang.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Konsentrasi analit: Konsentrasi teoretis spike standar internal: <code>C_spike = Q_s / m_sampel</code> (kuantifikasi akhir HRMS dibahas di Bab 11.A).</p>
+<p>Konsentrasi teoretis spike standar internal: <code>C_spike = Q_s / m_sampel</code> (rumus kuantifikasi akhir analit native pada HRMS dibahas di Bab 11.A).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika <code>A_n = 50.000</code>, <code>A_s = 100.000</code>, <code>Q_s = 100 pg</code>, <code>RRF = 1,0</code>, dan <code>m = 10 g</code>, maka <code>C_n = 5,0 pg/g</code>. Latihan: hitung <code>C_n</code> bila <code>A_n = 80.000</code>.</p>
+<p>Jika standar internal 13C12-TCDD sebanyak <code>Q_s = 100 pg</code> ditambahkan ke dalam <code>m_sampel = 10 g</code> tanah kering, maka konsentrasi spike teoretis adalah <code>C_spike = 100 / 10 = 10,0 pg/g</code>. Latihan: hitung <code>C_spike</code> bila massa sampel <code>25 g</code> dan spike tetap <code>100 pg</code>.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas teknik sintesis molekul berlabel 13C.</p>
 <h4>Keterkaitan</h4>
