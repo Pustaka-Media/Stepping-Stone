@@ -2,5449 +2,4475 @@
 
 <h2>Daftar Bab Buku 29</h2>
 
-<p><strong>Batas Cakupan:</strong> Mode-locking; pulsa femtosekon; CPA (chirped pulse amplification); laser fiber dan amplifier. TIDAK membahas aplikasi bedah medis secara detail (di luar 12 bidang: bidang 05 KEDOKTERAN DAN ILMU KESEHATAN)</p>
+<p><strong>Batas Cakupan:</strong> Pembahasan lengkap fisika dan rekayasa laser ultracepat serta laser fiber: pulsa femtosekon dan produk waktu–lebar pita; chirp dan manajemen dispersi (β₂, D, TOD, Sellmeier); kompresor serta peregang pulsa (prisma, grating Treacy/Martinez, cermin chirped, CFBG); efek nonlinier serat (SPM, XPM, FWM, SRS, dan soliton NLSE); mode-locking aktif dan pasif (KLM, SESAM, NPE, NOLM/Figure-9); <em>Chirped Pulse Amplification</em> (CPA) dan pengenalan OPCPA; laser padat (Ti:Sapphire, Yb:YAG, thin-disk, Cr:ZnSe); arsitektur laser fiber (single-mode, double-clad, Yb/Er/Tm) dan empat rezim evolusi pulsa (soliton, stretched-pulse, similariton, ANDi); penguat MOPA/LMA dan CBC; serat khusus (PCF, hollow-core, superkontinum); aplikasi fisika dan industri (ablasi dingin, 2PM, frequency comb, HHG attosekon); karakterisasi (autocorrelator, FROG, SPIDER) dan K3 laser; dua studi kasus desain lengkap; serta pemecahan masalah. TIDAK membahas aplikasi bedah medis secara detail (milik bidang 05 KEDOKTERAN DAN ILMU KESEHATAN).</p>
+
+<p><strong>Daftar Pustaka Utama Terverifikasi:</strong></p>
+<ul>
+
+  <li>Agrawal, G. P. (2019). <em>Nonlinear Fiber Optics</em> (6th ed.). Academic Press / Elsevier. ISBN 978-0-12-817042-7.</li>
+
+  <li>Saleh, B. E. A., &amp; Teich, M. C. (2019/2020). <em>Fundamentals of Photonics</em> (3rd ed.). Wiley. ISBN 978-1-119-50687-4 (cetak) / 978-1-119-75081-9 (e-book).</li>
+
+</ul>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber</h2></summary>
+<summary><h2>Bab 1: Fisika Pulsa Optik Ultracepat dan Domain Waktu–Frekuensi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Laser Ultracepat dan Laser Fiber" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Laser dan Optika Kuantum). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab pembuka ini mendefinisikan amplop kompleks pulsa, durasi FWHM, batas transformasi Fourier (transform-limited), serta hubungan daya puncak ekstrem terhadap daya rata-rata.</p>
 
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Representasi amplop kompleks dan durasi pulsa FWHM</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 1A mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Representasi amplop kompleks dan durasi pulsa FWHM</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memodelkan medan listrik pulsa optik sebagai gelombang pembawa berfrekuensi ω₀ yang dimodulasi amplop perlahan A(t) berbentuk Gaussian atau sech².</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Ruang lingkup teknis Bab 1A: Representasi amplop kompleks dan durasi pulsa FWHM.</li>
+
+    <li>Besaran dan konsep utama: Medan E, durasi penuh setengah maksimum, bentuk pulsa Gaussian vs sech²..</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Medan E(t) = Re[A(t)exp(−iω₀t)]; durasi penuh setengah maksimum (τ_FWHM); bentuk pulsa Gaussian vs sech².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Identifikasi fungsi amplop A(t) dan intensitas I(t) ∝ |A(t)|².</li>
+
+    <li>Cari nilai t di mana I(t) = ½·I_max.</li>
+
+    <li>Hitung selisihnya sebagai τ_FWHM untuk mengklasifikasikan rezim pikosekon atau femtosekon.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pulsa Gaussian dengan parameter lebar t₀ = 60 fs memiliki durasi FWHM τ_FWHM = 2√(ln 2)·t₀ ≈ 1,665 × 60 fs = 100 fs. Latihan: hitung τ_FWHM untuk pulsa sech² dengan parameter t₀ = 50 fs (faktor 1,763).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber. Ruang subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas teknik modulasi telekomunikasi serat optik panjang milik rumpun Fotonika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Menjadi dasar penghitungan produk waktu–lebar pita (Bab 1B) dan dispersi (Bab 2A) sesuai Saleh &amp; Teich (2019), Ch. 22. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan parameter lebar standar t₀ langsung dengan durasi FWHM tanpa faktor pengali 1,665 (Gaussian) atau 1,763 (sech²).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
+  <summary><h3>B. Produk waktu–lebar pita (time-bandwidth product / TBP)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 1B mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Produk waktu–lebar pita (time-bandwidth product / TBP)</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung batas minimum lebar spektrum Δν yang mutlak dibutuhkan untuk menopang pulsa ultracepat berdurasi τ_p.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Ruang lingkup teknis Bab 1B: Produk waktu–lebar pita (time-bandwidth product / TBP).</li>
+
+    <li>Besaran dan konsep utama: TBP, batas Gaussian, batas sech².</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>TBP = τ_FWHM · Δν_FWHM; batas Gaussian (0,441); batas sech² (0,315); pulsa transform-limited.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Tentukan τ_FWHM target.</li>
+
+    <li>Bagi konstanta TBP dengan τ_FWHM untuk memperoleh Δν_FWHM minimum.</li>
+
+    <li>Konversikan ke lebar panjang gelombang melalui Δλ = (λ₀²/c)·Δν.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem holografi merekam amplitudo dan fase sekaligus diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pulsa Gaussian 30 fs pada λ₀ = 800 nm membutuhkan lebar pita frekuensi minimum Δν = 0,441 / (30×10⁻¹⁵) = 14,7 THz, setara Δλ = (800×10⁻⁹)²/(3×10⁸) × 14,7×10¹² ≈ 31,4 nm. Latihan: hitung Δλ minimum untuk pulsa sech² 100 fs di λ₀ = 1030 nm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Efek chirp fase kuadratik dibahas khusus pada Bab 1D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengacu pada Saleh &amp; Teich (2019), Ch. 22 &amp; Agrawal (2019), Ch. 3. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira laser berlebar garis sangat sempit dapat dimodulasi menjadi pulsa femtosekon tanpa memperlebar spektrumnya.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
+  <summary><h3>C. Daya puncak vs daya rata-rata dan laju repetisi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 1C mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Daya puncak vs daya rata-rata dan laju repetisi</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan bagaimana pengemasan energi pulsa mikrojoule ke dalam durasi puluhan femtosekon menghasilkan daya puncak gigawatt meskipun daya rata-rata hanya beberapa watt.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Ruang lingkup teknis Bab 1C: Daya puncak vs daya rata-rata dan laju repetisi.</li>
+
+    <li>Besaran dan konsep utama: Daya rata-rata P_avg, laju repetisi f_rep, energi pulsa E_p.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Daya rata-rata P_avg (W); laju repetisi f_rep (Hz); energi pulsa E_p = P_avg / f_rep (J); daya puncak P_peak ≈ 0,94·E_p / τ_p (Gaussian).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: orde ikatan setengah kali (nb-na); He2 berorde nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung E_p = P_avg / f_rep.</li>
+
+    <li>Bagi E_p dengan τ_FWHM dikali faktor bentuk (0,94 Gaussian; 0,88 sech²) untuk memperoleh daya puncak sesaat P_peak.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Osilator Ti:Sapphire dengan P_avg = 1 W pada f_rep = 80 MHz memiliki E_p = 12,5 nJ; bila durasi τ_p = 50 fs, daya puncaknya mencapai P_peak ≈ 0,94 × 12,5×10⁻⁹ / 50×10⁻¹⁵ ≈ 235 kW! Latihan: hitung P_peak bila E_p = 1 mJ dan τ_p = 100 fs.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengukuran daya rata-rata menggunakan termopile standar dibahas pada Bab 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber dengan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjelaskan mengapa efek nonlinier dan bahaya kerusakan optik mudah tercapai pada laser ultracepat (Bab 4–5). <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan nilai daya rata-rata beberapa watt untuk menilai ambang kerusakan cermin tanpa menghitung daya puncak pulsa.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>D. Chirp frekuensi, fase spektral, dan ekspansi Taylor</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 1D mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Chirp frekuensi, fase spektral, dan ekspansi Taylor</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menguraikan bagaimana pergeseran frekuensi sesaat di dalam pulsa (up-chirp/down-chirp) memperlebar durasi pulsa tanpa mengubah spektrumnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Ruang lingkup teknis Bab 1D: Chirp frekuensi, fase spektral, dan ekspansi Taylor.</li>
+
+    <li>Besaran dan konsep utama: Fase spektral φ, tunda grup τ_g, Group Delay Dispersion GDD.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Fase spektral φ(ω); tunda grup τ_g = dφ/dω; Group Delay Dispersion GDD = d²φ/dω² (fs²); TOD = d³φ/dω³ (fs³).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Ekspansikan φ(ω) dalam deret Taylor di sekitar ω₀.</li>
+
+    <li>Identifikasi GDD sebagai pembuat chirp linier (peregangan simetris).</li>
+
+    <li>Identifikasi TOD sebagai pemicu pulsa satelit asimetris.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem holografi merekam amplitudo dan fase sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pulsa Gaussian transform-limited awal τ₀ = 30 fs yang melewati kaca tebal dengan GDD = 1000 fs² melebar menjadi τ = τ₀·√(1 + (4 ln 2 · GDD / τ₀²)²) ≈ 97 fs! Latihan: hitung panjang pulsa akhir bila GDD = 2000 fs².</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kompensasi GDD menggunakan pasangan prisma/grating dibahas di Bab 3A–3C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber dengan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi bahasa dasar bagi Chirped Pulse Amplification (CPA) pada Bab 7 sesuai Agrawal (2019), Ch. 3. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap pulsa yang melebar akibat GDD kehilangan spektrum frekuensinya secara permanen (faktanya fase tetap dapat dikompresi balik).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>E. Evolusi fase pembawa–amplop (CEO phase / φ_CEP)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 1E mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Evolusi fase pembawa–amplop (CEO phase / φ_CEP)</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber.</p>
+  <p>Menjelaskan perbedaan antara kecepatan fase pembawa dan kecepatan grup amplop yang menyebabkan pergeseran fasa φ_CEP dari satu pulsa ke pulsa berikutnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Ruang lingkup teknis Bab 1E: Evolusi fase pembawa–amplop (CEO phase / φ_CEP).</li>
+
+    <li>Besaran dan konsep utama: Carrier-Envelope Phase, frekuensi offset f_ceo, selisih Δφ_CEP.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Carrier-Envelope Phase (φ_CEP); frekuensi offset f_ceo; selisih Δφ_CEP = 2π·f_ceo/f_rep.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Bandingkan n_phase terhadap n_group pada medium rongga laser.</li>
+
+    <li>Hitung pergeseran fasa tiap putaran rongga.</li>
+
+    <li>Stabilkan f_ceo memakai interferometer f–2f untuk pulsa few-cycle.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk pulsa berdurasi hanya 5 fs pada λ = 800 nm (periode siklus optik T₀ = 2,67 fs), isi pulsa hanya memuat kurang dari dua siklus gelombang sehingga nilai φ_CEP langsung menentukan puncak medan listrik sesaat. Latihan: hitung T₀ pada λ = 1030 nm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rincian frekuensi comb optik metrologi dibahas pada buku spektroskopi presisi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada laser fiber dan amplifier". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: laser Ultracepat dan Laser Fiber dengan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan laser ultracepat dengan aplikasi generasi harmonik tinggi dan fisika attosekon. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap posisi puncak medan listrik selalu diam di tengah amplop pulsa dalam medium dispersif.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Besaran dan hubungan kunci pada laser fiber dan amplifier</h2></summary>
+<summary><h2>Bab 2: Dispersi Medium dan Manajemen Warna Gelombang</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Laser Ultracepat dan Laser Fiber" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Laser dan Optika Kuantum). Isi bab bergerak melalui pengertian laser fiber dan amplifier dan kedudukannya dalam bab ini; Mekanisme laser fiber dan amplifier langkah demi langkah; Bukti, data, dan contoh pendukung laser fiber dan amplifier; Penerapan laser fiber dan amplifier pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada laser fiber dan amplifier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas dispersi kecepatan grup (GVD), parameter β₂ dan D pada serat optik, dispersi normal vs anomal, serta persamaan Sellmeier pada kaca optik.</p>
 
   <details>
-  <summary><h3>A. Pengertian laser fiber dan amplifier dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Parameter dispersi β₂ dan D pada serat optik</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 2A mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Parameter dispersi β₂ dan D pada serat optik</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian besaran dan hubungan kunci pada laser fiber dan amplifier. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok laser fiber tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengonversi parameter dispersi material β₂ (ps²/km atau fs²/mm) ke parameter praktis teknik D (ps/(nm·km)) dan membedakan rezim normal vs anomal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian laser fiber dalam besaran dan hubungan kunci pada laser fiber dan amplifier</li>
-    <li>Pokok amplifier pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Ruang lingkup teknis Bab 2A: Parameter dispersi β₂ dan D pada serat optik.</li>
+
+    <li>Besaran dan konsep utama: β₂, D, dispersi normal.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: laser fiber dan amplifier dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — laser fiber; amplifier — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada laser fiber dan amplifier, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>β₂ = d²k/dω² (s²/m); D = −(2πc/λ²)·β₂; dispersi normal (β₂ &gt; 0, D &lt; 0) vs anomal (β₂ &lt; 0, D &gt; 0).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada laser fiber dan amplifier bertumpu pada pakem cabang ini: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal laser fiber dan amplifier dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Tentukan panjang gelombang operasi terhadap titik nol dispersi (ZDW).</li>
+
+    <li>Gunakan rumus D = −(2πc/λ²)·β₂.</li>
+
+    <li>Tetapkan apakah frekuensi merah bergerak lebih cepat (normal) atau lebih lambat (anomal).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada laser fiber dan amplifier diambil kasus yang memuat laser fiber, lalu laser fiber dan amplifier dikerjakan mengikuti pakem holografi merekam amplitudo dan fase sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data laser fiber dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga laser fiber dan amplifier harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Serat silika standar SMF-28 memiliki ZDW ≈ 1310 nm: pada λ = 1030 nm bekerja di dispersi normal (β₂ ≈ +23 fs²/mm), sedangkan pada λ = 1550 nm bekerja di dispersi anomal (β₂ ≈ −22 fs²/mm, D ≈ +17 ps/nm·km). Latihan: konversikan β₂ = −20 fs²/mm ke D pada 1550 nm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada laser fiber dan amplifier. Ruang subbab berikutnya ("Mekanisme laser fiber dan amplifier langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rekayasa profil serat photonic crystal (PCF) diulas pada Bab 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, laser fiber dan amplifier meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada laser fiber dan amplifier. Ke depan, hasilnya diteruskan ke "Mekanisme laser fiber dan amplifier langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada laser fiber dan amplifier dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme laser fiber dan amplifier langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian besaran dan hubungan kunci pada laser fiber dan amplifier. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil laser fiber dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme laser fiber dalam besaran dan hubungan kunci pada laser fiber dan amplifier</li>
-    <li>Pokok amplifier langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti laser fiber dan amplifier sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — laser fiber; amplifier — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada laser fiber dan amplifier. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur laser fiber dan amplifier diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi laser fiber dan amplifier pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus laser fiber dari awal sampai akhir: rumusan soal, penerapan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen pada laser fiber dan amplifier, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data laser fiber yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang laser fiber dan amplifier dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada laser fiber dan amplifier dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian laser fiber dan amplifier dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung laser fiber dan amplifier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian laser fiber dan amplifier dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, laser fiber dan amplifier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung laser fiber dan amplifier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil laser fiber dan amplifier sebagai bahan mentahnya.</p>
+  <p>Mengacu pada Agrawal (2019), Ch. 1.2 &amp; Ch. 3.2. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada laser fiber dan amplifier rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada laser fiber dan amplifier. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mencampuradukkan tanda β₂ (positif untuk normal) dengan tanda D (negatif untuk normal) saat merancang rongga laser fiber.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung laser fiber dan amplifier</h3></summary>
+  <summary><h3>B. Panjang dispersi (L_D) dan skala pelebaran pulsa</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 2B mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Panjang dispersi (L_D) dan skala pelebaran pulsa</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian besaran dan hubungan kunci pada laser fiber dan amplifier. Pada akhir subbab, pembaca sanggup membedakan laser fiber dari amplifier dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada laser fiber dan amplifier.</p>
+  <p>Menghitung jarak tempuh karakteristik L_D = T₀²/|β₂| tempat pulsa transform-limited awal melebar sebesar faktor √2.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada laser fiber dan amplifier</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung laser fiber pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Ruang lingkup teknis Bab 2B: Panjang dispersi (L_D) dan skala pelebaran pulsa.</li>
+
+    <li>Besaran dan konsep utama: L_D, T₀, evolusi lebar T.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: laser fiber dan amplifier dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — laser fiber; amplifier — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada laser fiber dan amplifier, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>L_D = T₀² / |β₂| (m); T₀ = τ_FWHM / 1,665 (Gaussian); evolusi lebar T(z) = T₀·√(1 + (z/L_D)²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada laser fiber dan amplifier bertumpu pada pakem cabang ini: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal laser fiber dan amplifier dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Konversi τ_FWHM menjadi T₀.</li>
+
+    <li>Hitung L_D = T₀²/|β₂|.</li>
+
+    <li>Bandingkan panjang serat aktual L terhadap L_D untuk menilai dominasi efek dispersi.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada laser fiber dan amplifier diambil kasus yang memuat laser fiber, lalu laser fiber dan amplifier dikerjakan mengikuti pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data laser fiber dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga laser fiber dan amplifier harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pulsa 100 fs (T₀ = 60 fs) pada λ = 1030 nm di dalam serat silika (β₂ = 23 fs²/mm) memiliki L_D = 3600 / 23 ≈ 156 mm (15,6 cm!). Setelah menempuh hanya 1 m serat, pulsa melebar &gt; 6 kali lipat. Latihan: hitung L_D untuk pulsa 10 ps pada β₂ sama.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada laser fiber dan amplifier dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme laser fiber dan amplifier langkah demi langkah") dan subbab berikutnya ("Penerapan laser fiber dan amplifier pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengaruh efek nonlinier Kerr (L_NL) dibahas pada Bab 4A.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme laser fiber dan amplifier langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, laser fiber dan amplifier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan laser fiber dan amplifier pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada laser fiber dan amplifier dengan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan laser fiber dan amplifier pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian besaran dan hubungan kunci pada laser fiber dan amplifier. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai laser fiber — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan laser fiber dalam besaran dan hubungan kunci pada laser fiber dan amplifier</li>
-    <li>Pokok amplifier pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti laser fiber dan amplifier sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (laser fiber; amplifier) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada laser fiber dan amplifier umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur laser fiber dan amplifier diringkas oleh pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi laser fiber dan amplifier pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus laser fiber dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada laser fiber dan amplifier, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data laser fiber yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang laser fiber dan amplifier dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada laser fiber dan amplifier. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung laser fiber dan amplifier") dan subbab berikutnya ("Salah tafsir yang lazim mengenai laser fiber dan amplifier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung laser fiber dan amplifier" sebagai bekal masuk; tanpa bekal itu, laser fiber dan amplifier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai laser fiber dan amplifier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil laser fiber dan amplifier sebagai bahan mentahnya.</p>
+  <p>Menyokong perancangan rongga laser fiber Yb dan Er pada Bab 9–10. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada laser fiber dan amplifier rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada laser fiber dan amplifier. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem orde ikatan setengah kali (nb-na); He2 berorde nol, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggunakan τ_FWHM langsung sebagai T₀ di dalam rumus L_D sehingga panjang dispersi terhitung hampir 3 kali lebih panjang.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai laser fiber dan amplifier</h3></summary>
+  <summary><h3>C. Persamaan Sellmeier dan dispersi material optik (BK7, FS, Safir)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 2C mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Persamaan Sellmeier dan dispersi material optik (BK7, FS, Safir)</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian besaran dan hubungan kunci pada laser fiber dan amplifier. Pada akhir subbab, pembaca sanggup membedakan laser fiber dari amplifier dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada laser fiber dan amplifier.</p>
+  <p>Menghitung indeks bias n(λ) serta turunan pertamanya dan keduanya pada kaca optik umum guna memprediksi GDD dari lensa dan kristal penguat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai laser fiber dalam besaran dan hubungan kunci pada laser fiber dan amplifier</li>
-    <li>Pokok amplifier pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Ruang lingkup teknis Bab 2C: Persamaan Sellmeier dan dispersi material optik (BK7, FS, Safir).</li>
+
+    <li>Besaran dan konsep utama: Persamaan Sellmeier n², GVD material, ketebalan optik d..</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: laser fiber dan amplifier dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (laser fiber; amplifier) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada laser fiber dan amplifier umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Persamaan Sellmeier n²(λ) = 1 + Σ B_j λ²/(λ² − C_j); GVD material; ketebalan optik d.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada laser fiber dan amplifier bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal laser fiber dan amplifier dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Pilih koefisien Sellmeier material yang sesuai.</li>
+
+    <li>Turunkan n(λ) dua kali terhadap λ.</li>
+
+    <li>Hitung GDD = d·(λ³/(2πc²))·d²n/dλ².</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada laser fiber dan amplifier diambil kasus yang memuat laser fiber, lalu laser fiber dan amplifier dikerjakan mengikuti pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data laser fiber dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga laser fiber dan amplifier harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Satu batang kristal safir (Ti:Sapphire) sepanjang 5 mm pada λ = 800 nm menyumbang GDD positif sebesar ~290 fs², cukup untuk menggandakan durasi pulsa 20 fs jika tidak dikompensasi cermin berkicau. Latihan: bandingkan GDD 10 mm kaca fused silica vs BK7 di 800 nm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada laser fiber dan amplifier dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan laser fiber dan amplifier pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang laser fiber dan amplifier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Data koefisien Sellmeier lengkap merujuk katalog pabrikan kaca optik (Schott/Corning).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan laser fiber dan amplifier pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, laser fiber dan amplifier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang laser fiber dan amplifier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada laser fiber dan amplifier dengan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi input langsung desain kompensator dispersi pada Bab 3. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada laser fiber dan amplifier, kekeliruan khas pembaca adalah tertukar antara laser fiber dan amplifier, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengasumsikan lensa tipis pembentuk berkas tidak memberikan efek peregangan GDD berarti pada pulsa di bawah 30 fs.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang laser fiber dan amplifier</h3></summary>
+  <summary><h3>D. Dispersi orde ketiga (TOD) dan ketidaksempurnaan kompresi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 2D mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Dispersi orde ketiga (TOD) dan ketidaksempurnaan kompresi</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian besaran dan hubungan kunci pada laser fiber dan amplifier. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai laser fiber — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menganalisis efek β₃ dan TOD yang muncul terutama di dekat ZDW atau saat mengompresi pulsa broadband di bawah 30 fs.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang laser fiber dalam besaran dan hubungan kunci pada laser fiber dan amplifier</li>
-    <li>Pokok amplifier pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Ruang lingkup teknis Bab 2D: Dispersi orde ketiga (TOD) dan ketidaksempurnaan kompresi.</li>
+
+    <li>Besaran dan konsep utama: β₃, rasio TOD/GDD, gelombang satelit.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah laser fiber dan amplifier, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — laser fiber; amplifier — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada laser fiber dan amplifier. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>β₃ = d³k/dω³ (fs³/mm); rasio TOD/GDD; gelombang satelit (Airy ripples) di sisi pulsa.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks laser fiber dan amplifier.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada laser fiber dan amplifier, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung GDD dan TOD total rongga.</li>
+
+    <li>Evaluasi apakah panjang dispersi orde ketiga L_D&#x27; = T₀³/|β₃| sebanding dengan panjang serat.</li>
+
+    <li>Gunakan kombinasi prisma + grisms atau Dazzler untuk mengoreksi TOD.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada laser fiber dan amplifier yang memuat laser fiber: diketahui dan ditanyakan ditulis lebih dulu, pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding diterapkan pada laser fiber dan amplifier baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada laser fiber diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada laser fiber dan amplifier, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pulsa 15 fs yang diregangkan lalu dikompresi oleh grating saja tetap meninggalkan sisa TOD sebesar ribuan fs³, menciptakan ekor riak energi hingga 15% di samping pulsa utama. Latihan: sebutkan dua cara menekan TOD pada sistem CPA.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada laser fiber dan amplifier. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai laser fiber dan amplifier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengendalian fase spektral aktif (pulse shaper 4f) dibahas ringkas pada Bab 14C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai laser fiber dan amplifier" sebagai bekal masuk; tanpa bekal itu, laser fiber dan amplifier kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada laser fiber dan amplifier untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada CPA (chirped pulse amplification)". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi ekspansi Taylor Bab 1A sesuai Agrawal (2019), Ch. 3.3. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyetel hanya jarak pasangan grating tanpa memperhatikan ketidaksesuaian tanda TOD antara stretcher dan compressor.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Strategi manajemen dispersi intrarongga (DM)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 2E mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Strategi manajemen dispersi intrarongga (DM)</em>.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merancang keseimbangan total GDD bersih satu putaran rongga (net cavity GDD) guna menentukan rezim operasi soliton, stretched-pulse, atau similariton.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Ruang lingkup teknis Bab 2E: Strategi manajemen dispersi intrarongga (DM).</li>
+
+    <li>Besaran dan konsep utama: Net GDD, GDD bersih negatif.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Net GDD = Σ GDD_i; GDD bersih negatif (soliton), mendekati nol (stretched-pulse), atau positif (ANDi).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Jumlahkan GDD positif semua elemen kaca/serat normal.</li>
+
+    <li>Tambahkan elemen dispersi negatif (prisma, grating, cermin chirped, serat anomal).</li>
+
+    <li>Sesuaikan nilai bersih sesuai target energi pulsa.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada osilator fiber Yb (1030 nm), semua serat standar memiliki β₂ positif; penambahan pasangan grating transmisi ber-GDD negatif tepat mengatur net GDD menjadi −0,02 ps² untuk operasi soliton stabil. Latihan: rangkum perbedaan output antara net GDD negatif vs positif.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Rincian tiga rezim mode-locking serat optik dibahas pada Bab 10.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 2 dan menjadi prasyarat teknis Bab 3. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan dispersi positif udara sepanjang lintasan bebas beberapa meter di dalam rongga osilator berdurasi &lt; 15 fs.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Besaran dan hubungan kunci pada CPA (chirped pulse amplification)</h2></summary>
+<summary><h2>Bab 3: Kompresor dan Peregang Pulsa: Prisma, Grating, dan Cermin Chirped</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Laser Ultracepat dan Laser Fiber" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Laser dan Optika Kuantum). Isi bab bergerak melalui bukti, data, dan contoh pendukung CPA (chirped pulse amplification); Penerapan CPA (chirped pulse amplification) pada kasus nyata; Batas keabsahan dan kegagalan model CPA (chirped pulse amplification); Pertanyaan terbuka terkait CPA (chirped pulse amplification). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada CPA (chirped pulse amplification) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas perangkat optik pengontrol dispersi sudut dan reflektif yang mampu memberikan GDD negatif besar tanpa memerlukan medium panjang.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung CPA (chirped pulse amplification)</h3></summary>
+  <summary><h3>A. Pasangan prisma (Brewster prism pair) untuk GDD negatif</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 3A mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Pasangan prisma (Brewster prism pair) untuk GDD negatif</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian besaran dan hubungan kunci pada CPA (chirped pulse amplification). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok CPA (chirped pulse amplification) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan bagaimana dispersi sudut dua prisma segitiga menyusun lintasan optik komponen merah lebih panjang dari biru untuk menghasilkan GDD negatif.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada CPA (chirped pulse amplification)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung CPA (chirped pulse amplification) pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Ruang lingkup teknis Bab 3A: Pasangan prisma (Brewster prism pair) untuk GDD negatif.</li>
+
+    <li>Besaran dan konsep utama: Jarak puncak prisma L_p, sudut Brewster, penyisipan kaca prisma.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: CPA (chirped pulse amplification) dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Unsur istilah yang menyusunnya (CPA (chirped pulse amplification)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada CPA (chirped pulse amplification) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jarak puncak prisma L_p (cm); sudut Brewster (θ_B ≈ arctan n); penyisipan kaca prisma; GDD bersih.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada CPA (chirped pulse amplification) bertumpu pada pakem cabang ini: orde ikatan setengah kali (nb-na); He2 berorde nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal CPA (chirped pulse amplification) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Atur kedua prisma pada sudut deviasi minimum / Brewster untuk menekan rugi pantul.</li>
+
+    <li>Sesuaikan jarak pisah L_p untuk mengatur GDD negatif.</li>
+
+    <li>Geser kedalaman kaca prisma untuk penyetelan halus mendekati nol.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada CPA (chirped pulse amplification) diambil kasus yang memuat CPA (chirped pulse amplification), lalu CPA (chirped pulse amplification) dikerjakan mengikuti pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data CPA (chirped pulse amplification) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga CPA (chirped pulse amplification) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sepasang prisma fused silica berjarak L_p = 40 cm pada λ = 800 nm sanggup memberikan GDD negatif hingga ratusan fs², cukup untuk menyeimbangkan dispersi kristal Ti:Sapphire. Latihan: jelaskan keuntungan prisma dibanding grating dari segi efisiensi daya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada CPA (chirped pulse amplification). Ruang subbab berikutnya ("Penerapan CPA (chirped pulse amplification) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Koreksi beam pointing menggunakan cermin pengembali dua lintasan (double-pass).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, CPA (chirped pulse amplification) meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada CPA (chirped pulse amplification). Ke depan, hasilnya diteruskan ke "Penerapan CPA (chirped pulse amplification) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada CPA (chirped pulse amplification) dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan CPA (chirped pulse amplification) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian besaran dan hubungan kunci pada CPA (chirped pulse amplification). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil CPA (chirped pulse amplification) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan CPA (chirped pulse amplification) pada kasus nyata dalam besaran dan hubungan kunci pada CPA (chirped pulse amplification)</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah CPA (chirped pulse amplification), dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Pembaca dikenalkan pada kosakata pokoknya — CPA (chirped pulse amplification) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada CPA (chirped pulse amplification), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks CPA (chirped pulse amplification).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada CPA (chirped pulse amplification), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada CPA (chirped pulse amplification) yang memuat CPA (chirped pulse amplification): diketahui dan ditanyakan ditulis lebih dulu, pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 diterapkan pada CPA (chirped pulse amplification) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada CPA (chirped pulse amplification) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada CPA (chirped pulse amplification), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada CPA (chirped pulse amplification). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung CPA (chirped pulse amplification)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung CPA (chirped pulse amplification)" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model CPA (chirped pulse amplification)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengacu pada Saleh &amp; Teich (2019), Ch. 22 &amp; praktik standar osilator femtosekon. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada CPA (chirped pulse amplification) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga bilangan kuantum n, l, m dari Schrödinger hidrogen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menempatkan prisma pada sudut selain Brewster sehingga rugi pantul Fresnel melumpuhkan daya ambang osilator.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model CPA (chirped pulse amplification)</h3></summary>
+  <summary><h3>B. Kompresor pasangan grating (Treacy grating compressor)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 3B mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Kompresor pasangan grating (Treacy grating compressor)</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian besaran dan hubungan kunci pada CPA (chirped pulse amplification). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil CPA (chirped pulse amplification) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menganalisis daya peregangan/kompresi jauh lebih besar dari grating difraksi paralel (hingga jutaan fs²) untuk aplikasi penguatan CPA.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada CPA (chirped pulse amplification)</li>
-    <li>Pokok kegagalan model CPA (chirped pulse amplification) pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Ruang lingkup teknis Bab 3B: Kompresor pasangan grating (Treacy grating compressor).</li>
+
+    <li>Besaran dan konsep utama: Kerapatan alur N, jarak tegak lurus grating G, sudut datang θ_i..</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti CPA (chirped pulse amplification) sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — CPA (chirped pulse amplification) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada CPA (chirped pulse amplification). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kerapatan alur N (garis/mm, mis. 1200–1800 l/mm); jarak tegak lurus grating G (cm); sudut datang θ_i.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur CPA (chirped pulse amplification) diringkas oleh pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi CPA (chirped pulse amplification) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung sudut difraksi θ_d dari persamaan grating sin θ_i + sin θ_d = mλN.</li>
+
+    <li>Gunakan rumus Treacy untuk menghitung GDD negatif ∝ −G·λ³·N² / cos³θ_d.</li>
+
+    <li>Gunakan susunan double-pass agar berkas keluar tanpa spatial chirp.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus CPA (chirped pulse amplification) dari awal sampai akhir: rumusan soal, penerapan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen pada CPA (chirped pulse amplification), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data CPA (chirped pulse amplification) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang CPA (chirped pulse amplification) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sepasang grating 1200 garis/mm berjarak 50 cm pada λ = 800 nm mampu memberikan GDD negatif besar dalam orde −10⁶ fs² untuk mengompresi pulsa regangan 200 ps kembali menjadi &lt; 100 fs. Latihan: bagaimana perubahan N terhadap besar GDD?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada CPA (chirped pulse amplification). Ruang subbab sebelumnya ("Penerapan CPA (chirped pulse amplification) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Desain ruang vakum kompresor petawatt berada di luar cakupan pengantar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan CPA (chirped pulse amplification) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait CPA (chirped pulse amplification)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil CPA (chirped pulse amplification) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait CPA (chirped pulse amplification)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian besaran dan hubungan kunci pada CPA (chirped pulse amplification). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok CPA (chirped pulse amplification) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait CPA (chirped pulse amplification) dalam besaran dan hubungan kunci pada CPA (chirped pulse amplification)</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: CPA (chirped pulse amplification) dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — CPA (chirped pulse amplification) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada CPA (chirped pulse amplification). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada CPA (chirped pulse amplification) bertumpu pada pakem cabang ini: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal CPA (chirped pulse amplification) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada CPA (chirped pulse amplification) diambil kasus yang memuat CPA (chirped pulse amplification), lalu CPA (chirped pulse amplification) dikerjakan mengikuti pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data CPA (chirped pulse amplification) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga CPA (chirped pulse amplification) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada CPA (chirped pulse amplification). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model CPA (chirped pulse amplification)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model CPA (chirped pulse amplification)" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang CPA (chirped pulse amplification)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada CPA (chirped pulse amplification) dengan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang CPA (chirped pulse amplification)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian besaran dan hubungan kunci pada CPA (chirped pulse amplification). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil CPA (chirped pulse amplification) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang CPA (chirped pulse amplification) dalam besaran dan hubungan kunci pada CPA (chirped pulse amplification)</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah CPA (chirped pulse amplification), dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Pembaca dikenalkan pada kosakata pokoknya — CPA (chirped pulse amplification) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada CPA (chirped pulse amplification), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks CPA (chirped pulse amplification).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada CPA (chirped pulse amplification), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada CPA (chirped pulse amplification) yang memuat CPA (chirped pulse amplification): diketahui dan ditanyakan ditulis lebih dulu, pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis diterapkan pada CPA (chirped pulse amplification) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada CPA (chirped pulse amplification) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada CPA (chirped pulse amplification), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada CPA (chirped pulse amplification) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait CPA (chirped pulse amplification)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait CPA (chirped pulse amplification)" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan CPA (chirped pulse amplification)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan CPA (chirped pulse amplification)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian besaran dan hubungan kunci pada CPA (chirped pulse amplification). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok CPA (chirped pulse amplification) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan CPA (chirped pulse amplification) dalam besaran dan hubungan kunci pada CPA (chirped pulse amplification)</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti CPA (chirped pulse amplification) sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Pembaca dikenalkan pada kosakata pokoknya — CPA (chirped pulse amplification) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada CPA (chirped pulse amplification), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur CPA (chirped pulse amplification) diringkas oleh pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi CPA (chirped pulse amplification) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus CPA (chirped pulse amplification) dari awal sampai akhir: rumusan soal, penerapan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis pada CPA (chirped pulse amplification), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data CPA (chirped pulse amplification) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang CPA (chirped pulse amplification) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada CPA (chirped pulse amplification). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang CPA (chirped pulse amplification)") dan subbab berikutnya ("Sintesis sementara mengenai CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang CPA (chirped pulse amplification)" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai CPA (chirped pulse amplification)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil CPA (chirped pulse amplification) sebagai bahan mentahnya.</p>
+  <p>Menjadi komponen inti sistem CPA pada Bab 7 sesuai Strickland &amp; Mourou (1985). <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada CPA (chirped pulse amplification) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada CPA (chirped pulse amplification). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memakai hanya satu lintasan tunggal grating sehingga menyisakan penyebaran spasial warna (spatial chirp) parah pada berkas keluar.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai CPA (chirped pulse amplification)</h3></summary>
+  <summary><h3>C. Peregangan pulsa (Martinez stretcher) dengan teleskop</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 3C mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Peregangan pulsa (Martinez stretcher) dengan teleskop</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian besaran dan hubungan kunci pada CPA (chirped pulse amplification). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok CPA (chirped pulse amplification) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan bagaimana penyisipan teleskop pembalik berperbesaran 1:1 di antara dua grating mengubah tanda GDD dari negatif menjadi positif.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai CPA (chirped pulse amplification) dalam besaran dan hubungan kunci pada CPA (chirped pulse amplification)</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Ruang lingkup teknis Bab 3C: Peregangan pulsa (Martinez stretcher) dengan teleskop.</li>
+
+    <li>Besaran dan konsep utama: Teleskop pencitraan, GDD positif besar, pencocokan sudut terhadap kompresor..</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah CPA (chirped pulse amplification), dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Istilah penyusunnya — CPA (chirped pulse amplification) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada CPA (chirped pulse amplification). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Teleskop pencitraan (lensa/cermin sferis); GDD positif besar (+10⁶–10⁷ fs²); pencocokan sudut terhadap kompresor.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks CPA (chirped pulse amplification).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada CPA (chirped pulse amplification), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Tempatkan kedua grating lebih dekat dari jarak fokus teleskop.</li>
+
+    <li>Pastikan pencitraan bebas aberasi kromatik dengan cermin lengkung (Öffner triplet).</li>
+
+    <li>Cocokkan sudut datang θ_i agar memaksimalkan pembatalan TOD.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada CPA (chirped pulse amplification) yang memuat CPA (chirped pulse amplification): diketahui dan ditanyakan ditulis lebih dulu, pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen diterapkan pada CPA (chirped pulse amplification) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada CPA (chirped pulse amplification) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada CPA (chirped pulse amplification), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada penguat CPA modern, Martinez stretcher meregangkan pulsa benih 50 fs menjadi ~300 ps (faktor 6.000×!) sehingga intensitas puncak jatuh drastis dan aman diperkuat di dalam kristal/serat. Latihan: mengapa stretcher memakai cermin ketimbang lensa untuk pulsa broadband?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada CPA (chirped pulse amplification). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kesesuaian rasio peregangan terhadap ambang kerusakan optik dibahas pada Bab 7B.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan CPA (chirped pulse amplification)" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada CPA (chirped pulse amplification) untuk dipakai pada bab berikutnya, "Teknik analisis terkait mode-locking". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem holografi merekam amplitudo dan fase sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Berpasangan langsung dengan kompresor Treacy Bab 3B. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan lensa kaca standar di dalam stretcher sehingga menimbulkan aberasi kromatik dan TOD besar tak terkoreksi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Cermin chirped (Chirped Mirrors / DCM) untuk pulsa ultra-lebar</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 3D mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Cermin chirped (Chirped Mirrors / DCM) untuk pulsa ultra-lebar</em>.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengulas struktur ratusan lapisan tipis dielektrik berbeda ketebalan sehingga panjang gelombang panjang menembus lebih dalam sebelum dipantulkan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Ruang lingkup teknis Bab 3D: Cermin chirped (Chirped Mirrors / DCM) untuk pulsa ultra-lebar.</li>
+
+    <li>Besaran dan konsep utama: Lapisan Bragg bertingkat, GDD per pantulan, double-chirped mirror.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Lapisan Bragg bertingkat; GDD per pantulan (−40 hingga −200 fs²); double-chirped mirror (penekan osilasi GDD).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Hitung total GDD negatif yang dibutuhkan rongga.</li>
+
+    <li>Tentukan jumlah pantulan berpasangan pada cermin chirped.</li>
+
+    <li>Pastikan lebar pita pantulan melampaui penuh spektrum pulsa.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Cermin chirped modern memungkinkan osilator Ti:Sapphire menghasilkan pulsa super-pendek &lt; 6 fs tanpa prisma besar karena dapat mengompensasi baik GDD maupun TOD di spektrum lebih dari 300 nm. Latihan: sebutkan satu keunggulan mekanis cermin chirped dibanding pasangan prisma.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Optimasi numerik lapisan tipis optik (needle optimization) berada di bidang rekayasa pelapisan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyokong osilator kompak generasi baru (Bab 8B). <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan satu cermin chirped tunggal alih-alih berpasangan (matched pair) sehingga menyisakan riak fase spektral tajam.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Chirped Fiber Bragg Grating (CFBG) dan serat kompensasi dispersi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 3E mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Chirped Fiber Bragg Grating (CFBG) dan serat kompensasi dispersi</em>.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan solusi manajemen dispersi serba-serat (all-fiber) yang sangat kompak tanpa komponen udara bebas.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Ruang lingkup teknis Bab 3E: Chirped Fiber Bragg Grating (CFBG) dan serat kompensasi dispersi.</li>
+
+    <li>Besaran dan konsep utama: CFBG, DCF, batas energi puncak..</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>CFBG (periode kisi berubah sepanjang sumbu serat); DCF (dispersion compensating fiber); batas energi puncak.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Pilih panjang CFBG sesuai lebar pulsa regangan target.</li>
+
+    <li>Pasang dengan sirkulator optik.</li>
+
+    <li>Periksa ambang energi nonlinier agar serat sempit tidak merusak profil pulsa.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Laser fiber industri kompak memakai CFBG untuk menggantikan stretcher grating besar sehingga seluruh sumber benih muat dalam kotak rak 19 inci bebas penyelarasan optik ulang. Latihan: bandingkan keunggulan ruang bebas vs CFBG untuk laser berenergi mJ.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembuatan topeng fase UV untuk pencetakan FBG dibahas pada manufaktur serat.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 3 dan menyambung langsung ke optika nonlinier serat pada Bab 4. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengalirkan daya puncak ratusan kW masuk ke CFBG berdiameter inti kecil tanpa memperhatikan peregangan awal.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Teknik analisis terkait mode-locking</h2></summary>
+<summary><h2>Bab 4: Efek Nonlinier Serat: SPM, XPM, dan Soliton Optik</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Laser Ultracepat dan Laser Fiber" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Laser dan Optika Kuantum). Isi bab bergerak melalui mekanisme mode-locking langkah demi langkah; Batas keabsahan dan kegagalan model mode-locking; Sejarah singkat pemahaman tentang mode-locking; Teknik pengukuran yang terkait dengan mode-locking. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait mode-locking sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merangkum dasar efek Kerr (n₂) pada pulsa ultracepat di dalam serat optik: Self-Phase Modulation (SPM), Nonlinear Schrödinger Equation (NLSE), dan soliton fundamental.</p>
 
   <details>
-  <summary><h3>A. Mekanisme mode-locking langkah demi langkah</h3></summary>
+  <summary><h3>A. Efek Kerr optik, parameter γ, dan panjang nonlinier L_NL</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 4A mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Efek Kerr optik, parameter γ, dan panjang nonlinier L_NL</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mode-locking secara tepat dalam rangkaian teknik analisis terkait mode-locking. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mode-locking tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan perubahan indeks bias lokal bergantung intensitas (n = n₀ + n₂I) dan definisi parameter nonlinier serat γ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme mode-locking langkah demi langkah dalam teknik analisis terkait mode-locking</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Ruang lingkup teknis Bab 4A: Efek Kerr optik, parameter γ, dan panjang nonlinier L_NL.</li>
+
+    <li>Besaran dan konsep utama: n₂ silika ≈ 2,6×10⁻²⁰ m²/W, luas mode efektif A_eff, γ.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mode-locking sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (mode-locking) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait mode-locking umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>n₂ silika ≈ 2,6×10⁻²⁰ m²/W; luas mode efektif A_eff; γ = 2πn₂/(λA_eff); L_NL = 1/(γ·P₀).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mode-locking diringkas oleh pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mode-locking pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung luas mode efektif A_eff dari jari-jari mode serat.</li>
+
+    <li>Hitung γ.</li>
+
+    <li>Bandingkan panjang serat L terhadap L_NL = 1/(γP₀) untuk menilai kekuatan efek nonlinier.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mode-locking dari awal sampai akhir: rumusan soal, penerapan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm pada mode-locking, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mode-locking yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mode-locking dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Serat standar pada λ = 1030 nm dengan A_eff = 30 μm² memiliki γ ≈ 5,3 W⁻¹·km⁻¹. Pulsa berdaya puncak P₀ = 1 kW memberikan L_NL = 188 mm—sebanding dengan panjang dispersi L_D! Latihan: hitung γ bila A_eff diperbesar 4× (Large Mode Area fiber).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait mode-locking. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model mode-locking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rincian optika nonlinier kristal bulk χ⁽²⁾/χ⁽³⁾ (SHG, THG) dibahas penuh pada Blueprint Buku 30.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mode-locking meletakkan bekal bagi seluruh rangkaian teknik analisis terkait mode-locking. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model mode-locking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mode-locking sebagai bahan mentahnya.</p>
+  <p>Mengacu langsung pada Agrawal (2019), Ch. 2.3 &amp; Ch. 4.1. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mode-locking rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait mode-locking. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggunakan luas geometris inti fisik serat ketimbang luas mode efektif A_eff ketika menghitung γ.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model mode-locking</h3></summary>
+  <summary><h3>B. Self-Phase Modulation (SPM) dan pelebaran spektrum pulsa</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 4B mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Self-Phase Modulation (SPM) dan pelebaran spektrum pulsa</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mode-locking secara tepat dalam rangkaian teknik analisis terkait mode-locking. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mode-locking — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menganalisis bagaimana pergeseran fase nonlinier φ_NL(t) = γ·P(t)·L melahirkan frekuensi warna baru (merah di depan, biru di belakang pulsa).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait mode-locking</li>
-    <li>Pokok kegagalan model mode-locking pada subbab ini</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dimensi hitung terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Ruang lingkup teknis Bab 4B: Self-Phase Modulation (SPM) dan pelebaran spektrum pulsa.</li>
+
+    <li>Besaran dan konsep utama: B-integral, pergeseran frekuensi instan δω, osilasi puncak spektrum..</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mode-locking sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Unsur istilah yang menyusunnya (mode-locking) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait mode-locking umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>B-integral = ∫ γ P(z) dz; pergeseran frekuensi instan δω(t) = −∂φ_NL/∂t; osilasi puncak spektrum.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mode-locking diringkas oleh pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mode-locking pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung nilai B-integral kumulatif sepanjang penguat/serat.</li>
+
+    <li>Evaluasi apakah puncak spektrum mulai terpecah (B &gt; π).</li>
+
+    <li>Jaga B &lt; 1–3 rad pada sistem CPA agar kompresi tetap bersih.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mode-locking dari awal sampai akhir: rumusan soal, penerapan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis pada mode-locking, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mode-locking yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mode-locking dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Ketika sebuah pulsa melampaui pergeseran fasa puncak φ_max = 1,5π rad, spektrum awalnya yang mulus terbelah menjadi dua puncak simetris dengan ekor frekuensi merah dan biru jauh lebih lebar. Latihan: hitung nilai daya puncak yang memberi B = 1 rad pada serat sepanjang 1 m (γ = 3 W⁻¹·km⁻¹).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait mode-locking. Ruang subbab sebelumnya ("Mekanisme mode-locking langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang mode-locking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Efek modulasi fasa silang (XPM) antar dua kanal warna dibahas ringkas pada Bab 4E.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme mode-locking langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, mode-locking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang mode-locking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mode-locking sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang mode-locking</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mode-locking secara tepat dalam rangkaian teknik analisis terkait mode-locking. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mode-locking tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang mode-locking dalam teknik analisis terkait mode-locking</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mode-locking sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — mode-locking — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait mode-locking. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mode-locking diringkas oleh pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mode-locking pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mode-locking dari awal sampai akhir: rumusan soal, penerapan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding pada mode-locking, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mode-locking yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mode-locking dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait mode-locking. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model mode-locking") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan mode-locking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model mode-locking" sebagai bekal masuk; tanpa bekal itu, mode-locking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan mode-locking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mode-locking sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan mode-locking</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mode-locking secara tepat dalam rangkaian teknik analisis terkait mode-locking. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mode-locking dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan mode-locking dalam teknik analisis terkait mode-locking</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mode-locking dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Istilah penyusunnya — mode-locking — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait mode-locking. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mode-locking bertumpu pada pakem cabang ini: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mode-locking dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait mode-locking diambil kasus yang memuat mode-locking, lalu mode-locking dikerjakan mengikuti pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mode-locking dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mode-locking harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait mode-locking. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang mode-locking") dan subbab berikutnya ("Sintesis sementara mengenai mode-locking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang mode-locking" sebagai bekal masuk; tanpa bekal itu, mode-locking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai mode-locking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait mode-locking dengan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjelaskan batas energi utama penguat laser fiber (Bab 7B &amp; Bab 11). <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada mode-locking, kekeliruan khas pembaca adalah tertukar antara mode-locking dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menaikkan panjang serat penguat tanpa memperhitungkan B-integral hingga spektrum rusak dan muncul sayap pulsa raksasa.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai mode-locking</h3></summary>
+  <summary><h3>C. Persamaan Nonlinear Schrödinger (NLSE) dan bilangan soliton N</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 4C mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Persamaan Nonlinear Schrödinger (NLSE) dan bilangan soliton N</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mode-locking secara tepat dalam rangkaian teknik analisis terkait mode-locking. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mode-locking — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menuliskan persamaan evolusi amplop terpadu yang menggabungkan dispersi GVD (β₂) dan nonlinieritas Kerr (γ).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai mode-locking dalam teknik analisis terkait mode-locking</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dimensi hitung terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Ruang lingkup teknis Bab 4C: Persamaan Nonlinear Schrödinger (NLSE) dan bilangan soliton N.</li>
+
+    <li>Besaran dan konsep utama: i, bilangan soliton N.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mode-locking dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — holografi merekam amplitudo dan fase sekaligus. Istilah penyusunnya — mode-locking — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait mode-locking. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>i(∂A/∂z) − (β₂/2)(∂²A/∂t²) + γ|A|²A = 0; bilangan soliton N = √(L_D / L_NL) = √(γ P₀ T₀² / |β₂|).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mode-locking bertumpu pada pakem cabang ini: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mode-locking dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung L_D dan L_NL.</li>
+
+    <li>Evaluasi bilangan soliton N = √(L_D/L_NL).</li>
+
+    <li>Bila β₂ &lt; 0 dan N = 1, pulsa berbentuk sech² merambat utuh tanpa berubah bentuk!.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait mode-locking diambil kasus yang memuat mode-locking, lalu mode-locking dikerjakan mengikuti pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mode-locking dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mode-locking harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada serat anomal 1550 nm (β₂ = −22 ps²/km, γ = 1,3 W⁻¹·km⁻¹), pulsa sech² dengan T₀ = 10 ps membentuk soliton fundamental (N = 1) tepat pada daya puncak P₀ = 169 mW. Latihan: hitung P₀ untuk soliton N = 1 bila durasi diperpendek ke 1 ps.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait mode-locking. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan mode-locking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metode inverse scattering transform (IST) untuk soliton orde tinggi di luar lingkup pengantar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan mode-locking" sebagai bekal masuk; tanpa bekal itu, mode-locking kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait mode-locking untuk dipakai pada bab berikutnya, "Mekanisme di balik laser fiber dan amplifier". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait mode-locking dengan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengacu pada Agrawal (2019), Ch. 5.1–5.2. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengharapkan terbentuknya soliton terang stabil di dalam serat berdispersi normal (β₂ &gt; 0; di sana hanya ada soliton gelap).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Hamburan Raman terstimulasi (SRS) dan self-frequency shift</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 4D mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Hamburan Raman terstimulasi (SRS) dan self-frequency shift</em>.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menguraikan transfer energi nonlinier dari frekuensi pendek ke frekuensi lebih panjang (Stokes shift ~13,2 THz di silika) pada intensitas puncak ekstrem.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Ruang lingkup teknis Bab 4D: Hamburan Raman terstimulasi (SRS) dan self-frequency shift.</li>
+
+    <li>Besaran dan konsep utama: Penguatan Raman g_R, ambang daya SRS, soliton self-frequency shift.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penguatan Raman g_R; ambang daya SRS; soliton self-frequency shift (SSFS) pada pulsa sub-ps.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Perkirakan daya puncak kritis P_cr ≈ 16·A_eff / (g_R·L_eff).</li>
+
+    <li>Pantau kemunculan puncak spektrum baru tergeser ~13 THz ke arah merah.</li>
+
+    <li>Perbesar A_eff atau pendekkan serat untuk menekan SRS.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada penguat laser fiber Yb berdaya tinggi 1030 nm, SRS memunculkan komponen cahaya parasit di sekitar 1080 nm yang menguras energi sinyal utama dan dapat merusak komponen optik belakang. Latihan: mengapa SSFS sangat kuat pada pulsa femtosekon?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Laser Raman fiber sengaja didesain memanfaatkan efek ini (dibahas singkat di Bab 12).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi batasan nonlinier penguat fiber Bab 11C sesuai Agrawal (2019), Ch. 8. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira hanya efek Kerr SPM yang membatasi daya puncak di serat silika panjang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Cross-Phase Modulation (XPM) dan Four-Wave Mixing (FWM)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 4E mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Cross-Phase Modulation (XPM) dan Four-Wave Mixing (FWM)</em>.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membedakan interaksi tidak langsung antar-pulsa berbeda panjang gelombang (XPM) dari penciptaan panjang gelombang baru berbasis pencocokan fasa (FWM).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Ruang lingkup teknis Bab 4E: Cross-Phase Modulation (XPM) dan Four-Wave Mixing (FWM).</li>
+
+    <li>Besaran dan konsep utama: XPM, FWM, pencocokan fasa Δβ.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>XPM (faktor 2× lebih kuat dari SPM); FWM (ω₁ + ω₂ = ω₃ + ω₄); pencocokan fasa Δβ = 0.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Gunakan XPM untuk sinkronisasi dua laser warna berbeda secara optik penuh; hindari FWM pada transmisi rapat dengan menjaga dispersi sedikit tidak nol.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Konfigurasi FWM dalam serat fotonik nonlinear tinggi (HNLF) dimanfaatkan untuk menghasilkan pasangan foton terbelit bagi komunikasi kuantum serta konversi panjang gelombang supercepat. Latihan: sebutkan syarat kekekalan energi FWM degenerasi.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Konversi frekuensi χ⁽²⁾ di kristal dibahas penuh pada Blueprint Buku 30.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 4 dan menjadi jembatan menuju generasi superkontinum Bab 12D. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan kekuatan XPM terhadap SPM (lupa faktor pengali 2 pada suku XPM).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Mekanisme di balik laser fiber dan amplifier</h2></summary>
+<summary><h2>Bab 5: Prinsip Dasar Mode-Locking untuk Pembangkit Pulsa</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Laser Ultracepat dan Laser Fiber" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Laser dan Optika Kuantum). Isi bab bergerak melalui pengertian laser fiber dan amplifier dan kedudukannya dalam bab ini; Mekanisme laser fiber dan amplifier langkah demi langkah; Penerapan laser fiber dan amplifier pada kasus nyata; Sejarah singkat pemahaman tentang laser fiber dan amplifier. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik laser fiber dan amplifier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan mekanisme mengunci ratusan hingga jutaan mode longitudinal rongga laser agar berinterferensi konstruktif menjadi deretan pulsa ultracepat.</p>
 
   <details>
-  <summary><h3>A. Pengertian laser fiber dan amplifier dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Superposisi mode longitudinal dan periode putaran rongga</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 5A mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Superposisi mode longitudinal dan periode putaran rongga</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian mekanisme di balik laser fiber dan amplifier. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai laser fiber — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membuktikan bahwa penguncian fasa N mode berjarak Δν = c/(2L) menghasilkan deretan pulsa periodik berdurasi ~1/(N·Δν) dan daya puncak N× lipat mode acak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian laser fiber dalam mekanisme di balik laser fiber dan amplifier</li>
-    <li>Pokok amplifier pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Ruang lingkup teknis Bab 5A: Superposisi mode longitudinal dan periode putaran rongga.</li>
+
+    <li>Besaran dan konsep utama: Jarak mode FSR, waktu putaran T_R, f_rep.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: laser fiber dan amplifier dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (laser fiber; amplifier) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik laser fiber dan amplifier umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jarak mode FSR = c / (2nL); waktu putaran T_R = 1 / FSR; f_rep = FSR; daya puncak ∝ N².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada laser fiber dan amplifier bertumpu pada pakem cabang ini: orde ikatan setengah kali (nb-na); He2 berorde nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal laser fiber dan amplifier dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung panjang optik efektif rongga nL.</li>
+
+    <li>Tentukan f_rep = c/(2nL).</li>
+
+    <li>Perkirakan lebar pulsa dari kebalikan total lebar pita mode yang terkunci (N·FSR).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik laser fiber dan amplifier diambil kasus yang memuat laser fiber, lalu laser fiber dan amplifier dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data laser fiber dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga laser fiber dan amplifier harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Osilator rongga linear sepanjang L = 1,5 m (di udara) memiliki jarak antar mode Δν = 100 MHz (T_R = 10 ns). Mengunci N = 100.000 mode menghasilkan lebar pita 10 THz dan pulsa ~44 fs! Latihan: hitung panjang serat silika (n = 1,45) untuk rongga cincin berfrekuensi 50 MHz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik laser fiber dan amplifier. Ruang subbab berikutnya ("Mekanisme laser fiber dan amplifier langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rongga Q-switching (pulsa nanosekon) berbeda mekanismenya dari mode-locking.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, laser fiber dan amplifier meletakkan bekal bagi seluruh rangkaian mekanisme di balik laser fiber dan amplifier. Ke depan, hasilnya diteruskan ke "Mekanisme laser fiber dan amplifier langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan mekanisme di balik laser fiber dan amplifier dengan pakem holografi merekam amplitudo dan fase sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme laser fiber dan amplifier langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian mekanisme di balik laser fiber dan amplifier. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok laser fiber tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme laser fiber dalam mekanisme di balik laser fiber dan amplifier</li>
-    <li>Pokok amplifier langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti laser fiber dan amplifier sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — laser fiber; amplifier — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik laser fiber dan amplifier. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur laser fiber dan amplifier diringkas oleh pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi laser fiber dan amplifier pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus laser fiber dari awal sampai akhir: rumusan soal, penerapan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat pada laser fiber dan amplifier, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data laser fiber yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang laser fiber dan amplifier dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik laser fiber dan amplifier. Ruang subbab sebelumnya ("Pengertian laser fiber dan amplifier dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan laser fiber dan amplifier pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian laser fiber dan amplifier dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, laser fiber dan amplifier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan laser fiber dan amplifier pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil laser fiber dan amplifier sebagai bahan mentahnya.</p>
+  <p>Mengacu pada Saleh &amp; Teich (2019), Ch. 15 &amp; Agrawal (2019). <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada laser fiber dan amplifier rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik laser fiber dan amplifier. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem holografi merekam amplitudo dan fase sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira f_rep laser mode-locked ditentukan oleh kecepatan sakelar elektronik semata tanpa bergantung panjang rongga L.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan laser fiber dan amplifier pada kasus nyata</h3></summary>
+  <summary><h3>B. Active Mode-Locking (AML) menggunakan modulator AOM/EOM</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 5B mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Active Mode-Locking (AML) menggunakan modulator AOM/EOM</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian mekanisme di balik laser fiber dan amplifier. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil laser fiber dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan modulasi rugi/fasa eksternal yang digerakkan tepat pada frekuensi f_rep rongga untuk membentuk pulsa pikosekon stabil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan laser fiber dalam mekanisme di balik laser fiber dan amplifier</li>
-    <li>Pokok amplifier pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Ruang lingkup teknis Bab 5B: Active Mode-Locking (AML) menggunakan modulator AOM/EOM.</li>
+
+    <li>Besaran dan konsep utama: Acousto-Optic Modulator, Electro-Optic Modulator, teori Kuizenga–Siegman.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah laser fiber dan amplifier, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — laser fiber; amplifier — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik laser fiber dan amplifier. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Acousto-Optic Modulator (AOM); Electro-Optic Modulator (EOM); teori Kuizenga–Siegman; durasi khas ps.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks laser fiber dan amplifier.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada laser fiber dan amplifier, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Kunci frekuensi generator RF tepat ke harmonisa FSR rongga.</li>
+
+    <li>Maksimalkan kedalaman modulasi.</li>
+
+    <li>Perhatikan bahwa durasi pulsa dibatasi oleh kecepatan respons elektronik modulator.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik laser fiber dan amplifier yang memuat laser fiber: diketahui dan ditanyakan ditulis lebih dulu, pakem holografi merekam amplitudo dan fase sekaligus diterapkan pada laser fiber dan amplifier baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada laser fiber diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada laser fiber dan amplifier, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Active mode-locking pada laser Nd:YAG mampu menghasilkan deretan pulsa 50–100 ps yang sangat tersinkronisasi dengan jam atom eksternal, namun sulit menembus bawah 1 ps. Latihan: mengapa passive mode-locking jauh lebih efektif menghasilkan pulsa femtosekon?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik laser fiber dan amplifier dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme laser fiber dan amplifier langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang laser fiber dan amplifier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Desain penguat RF driver modulator berada di ranah Teknik Elektronika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme laser fiber dan amplifier langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, laser fiber dan amplifier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang laser fiber dan amplifier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi pembanding awal sebelum membahas passive mode-locking Bab 6. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada laser fiber dan amplifier ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memakai active mode-locking tanpa kunci sinkronisasi panjang rongga terhadap perubahan suhu sehingga pulsa memudar.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang laser fiber dan amplifier</h3></summary>
+  <summary><h3>C. Harmonic mode-locking untuk laju repetisi gigahertz</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 5C mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Harmonic mode-locking untuk laju repetisi gigahertz</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian mekanisme di balik laser fiber dan amplifier. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil laser fiber dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menguraikan kondisi saat beberapa pulsa beredar serentak dengan jarak merata di dalam satu putaran rongga sehingga f_rep = m × FSR.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang laser fiber dalam mekanisme di balik laser fiber dan amplifier</li>
-    <li>Pokok amplifier pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Ruang lingkup teknis Bab 5C: Harmonic mode-locking untuk laju repetisi gigahertz.</li>
+
+    <li>Besaran dan konsep utama: Bilangan harmonisa m, frekuensi multi-GHz, tantangan supermode noise.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah laser fiber dan amplifier, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — laser fiber; amplifier — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik laser fiber dan amplifier. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Bilangan harmonisa m; frekuensi multi-GHz; tantangan supermode noise (fluktuasi amplitudo antar pulsa).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks laser fiber dan amplifier.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada laser fiber dan amplifier, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Atur modulator pada m × FSR atau gunakan daya pompa tinggi pada rongga pasif.</li>
+
+    <li>Tambahkan etalon Fabry–Perot pendek untuk menekan kompetisi supermode.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik laser fiber dan amplifier yang memuat laser fiber: diketahui dan ditanyakan ditulis lebih dulu, pakem holografi merekam amplitudo dan fase sekaligus diterapkan pada laser fiber dan amplifier baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada laser fiber diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada laser fiber dan amplifier, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sebuah rongga fiber sepanjang 20 m (FSR = 10 MHz) yang digerakkan pada harmonisa ke-100 sanggup memancarkan deretan pulsa berfrekuensi 1 GHz tanpa harus memendekkan serat menjadi beberapa sentimeter. Latihan: sebutkan satu risiko utama harmonic mode-locking.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik laser fiber dan amplifier dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan laser fiber dan amplifier pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan laser fiber dan amplifier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penerapan cavity optik pendek ultra-kompak dibahas ringkas di Bab 8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan laser fiber dan amplifier pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, laser fiber dan amplifier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan laser fiber dan amplifier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan laser fiber dan amplifier</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian mekanisme di balik laser fiber dan amplifier. Pada akhir subbab, pembaca sanggup membedakan laser fiber dari amplifier dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik laser fiber dan amplifier.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan laser fiber dalam mekanisme di balik laser fiber dan amplifier</li>
-    <li>Pokok amplifier pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: laser fiber dan amplifier dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (laser fiber; amplifier) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik laser fiber dan amplifier umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada laser fiber dan amplifier bertumpu pada pakem cabang ini: orde ikatan setengah kali (nb-na); He2 berorde nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal laser fiber dan amplifier dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik laser fiber dan amplifier diambil kasus yang memuat laser fiber, lalu laser fiber dan amplifier dikerjakan mengikuti pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data laser fiber dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga laser fiber dan amplifier harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik laser fiber dan amplifier. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang laser fiber dan amplifier") dan subbab berikutnya ("Sintesis sementara mengenai laser fiber dan amplifier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang laser fiber dan amplifier" sebagai bekal masuk; tanpa bekal itu, laser fiber dan amplifier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai laser fiber dan amplifier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan mekanisme di balik laser fiber dan amplifier dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi Bab 5B sesuai kebutuhan telekomunikasi optik berkecepatan tinggi. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada laser fiber dan amplifier, kekeliruan khas pembaca adalah tertukar antara laser fiber dan amplifier, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap energi tiap pulsa sama persis pada harmonic mode-locking tanpa memantau ketidakstabilan supermode.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai laser fiber dan amplifier</h3></summary>
+  <summary><h3>D. Teori Haus Master Equation untuk stabilitas pulsa</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 5D mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Teori Haus Master Equation untuk stabilitas pulsa</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian mekanisme di balik laser fiber dan amplifier. Pada akhir subbab, pembaca sanggup membedakan laser fiber dari amplifier dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik laser fiber dan amplifier.</p>
+  <p>Memperkenalkan kerangka matematis gabungan penguatan terbatas pita, rugi, dispersi (GDD), SPM, dan saturable absorber dalam satu persamaan tunak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai laser fiber dalam mekanisme di balik laser fiber dan amplifier</li>
-    <li>Pokok amplifier pada subbab ini</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Ruang lingkup teknis Bab 5D: Teori Haus Master Equation untuk stabilitas pulsa.</li>
+
+    <li>Besaran dan konsep utama: Haus master equation, penguatan bersih g − l, gain filtering.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti laser fiber dan amplifier sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (laser fiber; amplifier) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik laser fiber dan amplifier umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Haus master equation; penguatan bersih g − l; gain filtering (D_g); SPM (γ); self-amplitude modulation (SAM).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur laser fiber dan amplifier diringkas oleh pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi laser fiber dan amplifier pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Identifikasi empat pelaku utama tiap putaran rongga: gain/loss, GDD, SPM, dan saturable absorber.</li>
+
+    <li>Seimbangkan pemendekan pulsa oleh SAM terhadap pelebaran oleh gain filtering.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus laser fiber dari awal sampai akhir: rumusan soal, penerapan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding pada laser fiber dan amplifier, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data laser fiber yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang laser fiber dan amplifier dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Haus master equation membuktikan bahwa solusi pulsa stasioner sech² muncul secara alami pada mode-locked laser ketika dispersi anomal diseimbangkan dengan SPM dan saturable absorber cepat. Latihan: jelaskan efek bila lebar pita media penguat dipersempit.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik laser fiber dan amplifier. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan laser fiber dan amplifier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Solusi analitis penuh pulsa kicau Haus tidak diturunkan seluruhnya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan laser fiber dan amplifier" sebagai bekal masuk; tanpa bekal itu, laser fiber dan amplifier kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik laser fiber dan amplifier untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang CPA (chirped pulse amplification)". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil laser fiber dan amplifier sebagai bahan mentahnya.</p>
+  <p>Menjadi payung teori bagi semua teknik passive mode-locking Bab 6 dan Bab 10. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganalisis stabilitas rongga hanya dari penguatan rata-rata tanpa memasukkan interaksi dispersi dan efek nonlinier.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ketidakstabilan Q-switching (Q-switched mode-locking / QML)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 5E mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Ketidakstabilan Q-switching (Q-switched mode-locking / QML)</em>.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mendiagnosis kondisi berbahaya saat amplop deretan pulsa membesar-mengecil berosilasi lambat akibat energi intrarongga belum melampaui ambang CW mode-locking.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Ruang lingkup teknis Bab 5E: Ketidakstabilan Q-switching (Q-switched mode-locking / QML).</li>
+
+    <li>Besaran dan konsep utama: Ambang energi intrarongga E_p,c, risiko kerusakan optik, mitigasi GDD dan pompa..</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ambang energi intrarongga E_p,c = √(E_sat,L · E_sat,A · ΔR); risiko kerusakan optik; mitigasi GDD dan pompa.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Amati sinyal fotodioda lambat di osiloskop untuk memastikan amplop puncak pulsa rata 100%.</li>
+
+    <li>Bila terjadi QML, naikkan daya pompa, perbesar spot pada saturable absorber, atau kurangi modulasi kedalaman ΔR.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Banyak laser padat baru terjebak pada rezim QML di dekat ambang lase, melontarkan pulsa puncak raksasa berulang ratusan kHz yang langsung membakar cermin rongga. Latihan: sebutkan dua cara praktis mengatasi QML.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pemanfaatan sengaja Q-switched mode-locking untuk daya puncak sedang diulas singkat di literatur laser.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 5 dan menyiapkan keandalan operasional passive mode-locking Bab 6. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mengecek spektrum optik rata-rata tanpa memeriksa stabilitas deretan pulsa pada osiloskop rentang milidetik.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Salah tafsir yang lazim tentang CPA (chirped pulse amplification)</h2></summary>
+<summary><h2>Bab 6: Passive Mode-Locking: KLM, SESAM, dan NOLM</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Laser Ultracepat dan Laser Fiber" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Laser dan Optika Kuantum). Isi bab bergerak melalui pertanyaan terbuka terkait CPA (chirped pulse amplification); Sejarah singkat pemahaman tentang CPA (chirped pulse amplification); Teknik pengukuran yang terkait dengan CPA (chirped pulse amplification); Perbandingan dengan pendekatan lain dalam CPA (chirped pulse amplification). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang CPA (chirped pulse amplification) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas empat mekanisme penguncian mode pasif terpenting yang memungkinkan pembangkitan pulsa 5 fs hingga beberapa pikosekon secara otomatis.</p>
 
   <details>
-  <summary><h3>A. Pertanyaan terbuka terkait CPA (chirped pulse amplification)</h3></summary>
+  <summary><h3>A. Kerr-Lens Mode-Locking (KLM) dan celah aperture</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 6A mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Kerr-Lens Mode-Locking (KLM) dan celah aperture</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian salah tafsir yang lazim tentang CPA (chirped pulse amplification). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok CPA (chirped pulse amplification) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memanfaatkan efek pemfokusan mandiri (self-focusing) pada intensitas puncak tinggi agar bagian puncak pulsa lebih sedikit mengalami rugi dibanding sayap pulsa.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait CPA (chirped pulse amplification) dalam salah tafsir yang lazim tentang CPA (chirped pulse amplification)</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Ruang lingkup teknis Bab 6A: Kerr-Lens Mode-Locking (KLM) dan celah aperture.</li>
+
+    <li>Besaran dan konsep utama: Self-focusing Kerr, hard-aperture vs soft-aperture KLM, waktu respons femtosecond sesaat..</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti CPA (chirped pulse amplification) sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Unsur istilah yang menyusunnya (CPA (chirped pulse amplification)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang CPA (chirped pulse amplification) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Self-focusing Kerr (n = n₀ + n₂I); hard-aperture vs soft-aperture KLM; waktu respons femtosecond sesaat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur CPA (chirped pulse amplification) diringkas oleh pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi CPA (chirped pulse amplification) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Rancang rongga dekat batas kestabilan sehingga pemfokusan Kerr mengecilkan diameter berkas pada puncak pulsa.</li>
+
+    <li>Gunakan celah iris (hard) atau tumpang tindih berkas pompa (soft) sebagai penyaring.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus CPA (chirped pulse amplification) dari awal sampai akhir: rumusan soal, penerapan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan pada CPA (chirped pulse amplification), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data CPA (chirped pulse amplification) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang CPA (chirped pulse amplification) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>KLM pada kristal Ti:Sapphire memiliki waktu respons mendekati sesaat (&lt; 1 fs), menjadikannya metode juara dunia untuk menghasilkan pulsa ultra-pendek hingga ~5 fs langsung dari osilator! Latihan: sebutkan satu kelemahan operasional KLM (self-starting).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang CPA (chirped pulse amplification). Ruang subbab berikutnya ("Sejarah singkat pemahaman tentang CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail simulasi matriks ABCD Gaussian dengan lensa Kerr dibahas di buku laser lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, CPA (chirped pulse amplification) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang CPA (chirped pulse amplification). Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang CPA (chirped pulse amplification)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil CPA (chirped pulse amplification) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Sejarah singkat pemahaman tentang CPA (chirped pulse amplification)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian salah tafsir yang lazim tentang CPA (chirped pulse amplification). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok CPA (chirped pulse amplification) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang CPA (chirped pulse amplification) dalam salah tafsir yang lazim tentang CPA (chirped pulse amplification)</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dimensi hitung terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: CPA (chirped pulse amplification) dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — CPA (chirped pulse amplification) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang CPA (chirped pulse amplification). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada CPA (chirped pulse amplification) bertumpu pada pakem cabang ini: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal CPA (chirped pulse amplification) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang CPA (chirped pulse amplification) diambil kasus yang memuat CPA (chirped pulse amplification), lalu CPA (chirped pulse amplification) dikerjakan mengikuti pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data CPA (chirped pulse amplification) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga CPA (chirped pulse amplification) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang CPA (chirped pulse amplification). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait CPA (chirped pulse amplification)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait CPA (chirped pulse amplification)" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan CPA (chirped pulse amplification)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang CPA (chirped pulse amplification) dengan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Teknik pengukuran yang terkait dengan CPA (chirped pulse amplification)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian salah tafsir yang lazim tentang CPA (chirped pulse amplification). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil CPA (chirped pulse amplification) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan CPA (chirped pulse amplification) dalam salah tafsir yang lazim tentang CPA (chirped pulse amplification)</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dimensi hitung terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah CPA (chirped pulse amplification), dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Istilah penyusunnya — CPA (chirped pulse amplification) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang CPA (chirped pulse amplification). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks CPA (chirped pulse amplification).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada CPA (chirped pulse amplification), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang CPA (chirped pulse amplification) yang memuat CPA (chirped pulse amplification): diketahui dan ditanyakan ditulis lebih dulu, pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding diterapkan pada CPA (chirped pulse amplification) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada CPA (chirped pulse amplification) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada CPA (chirped pulse amplification), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang CPA (chirped pulse amplification) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang CPA (chirped pulse amplification)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang CPA (chirped pulse amplification)" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam CPA (chirped pulse amplification)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mendasari osilator Ti:Sapphire pada Bab 8A. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada CPA (chirped pulse amplification) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (holografi merekam amplitudo dan fase sekaligus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira KLM mudah menyala sendiri (self-starting) tanpa ketukan mekanis cermin atau bantuan cermin penggetar.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam CPA (chirped pulse amplification)</h3></summary>
+  <summary><h3>B. Semiconductor Saturable Absorber Mirror (SESAM)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 6B mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Semiconductor Saturable Absorber Mirror (SESAM)</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian salah tafsir yang lazim tentang CPA (chirped pulse amplification). Pada akhir subbab, pembaca sanggup membedakan CPA (chirped pulse amplification) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang CPA (chirped pulse amplification).</p>
+  <p>Menguraikan struktur cermin Bragg yang dilengkapi sumur kuantum semikonduktor penyerap cahaya lemah tetapi transparan (jenuh) pada intensitas puncak tinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam CPA (chirped pulse amplification) dalam salah tafsir yang lazim tentang CPA (chirped pulse amplification)</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Ruang lingkup teknis Bab 6B: Semiconductor Saturable Absorber Mirror (SESAM).</li>
+
+    <li>Besaran dan konsep utama: Modulation depth ΔR, saturation fluence F_sat, waktu pulih τ_rec.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah CPA (chirped pulse amplification), dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (CPA (chirped pulse amplification)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang CPA (chirped pulse amplification) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Modulation depth ΔR (0,5%–5%); saturation fluence F_sat (μJ/cm²); waktu pulih τ_rec; non-saturable loss.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks CPA (chirped pulse amplification).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada CPA (chirped pulse amplification), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Pilih F_sat sehingga pulsa intrarongga bekerja pada 3–5× F_sat.</li>
+
+    <li>Jaga ΔR moderat untuk mencegah QML.</li>
+
+    <li>Pastikan daya rata-rata tidak membakar permukaan semikonduktor.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang CPA (chirped pulse amplification) yang memuat CPA (chirped pulse amplification): diketahui dan ditanyakan ditulis lebih dulu, pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP diterapkan pada CPA (chirped pulse amplification) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada CPA (chirped pulse amplification) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada CPA (chirped pulse amplification), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Osilator serat Er/Yb industri memilih SESAM karena sangat handal menyala sendiri (self-starting) setiap kali sakelar listrik dihidupkan tanpa memerlukan penyetelan posisi cermin kritis. Latihan: bandingkan keunggulan SESAM vs KLM untuk penggunaan pabrik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang CPA (chirped pulse amplification). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan CPA (chirped pulse amplification)") dan subbab berikutnya ("Sintesis sementara mengenai CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fisika sumur kuantum InGaAs/GaAs dibahas di Fisika Zat Padat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan CPA (chirped pulse amplification)" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai CPA (chirped pulse amplification)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi mekanisme pemicu utama osilator fiber komersial (Bab 10A). <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai nilai fluence terlalu rendah (tidak jenuh) atau terlalu tinggi (&gt; 10× F_sat, memicu kerusakan optik dua-foton).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai CPA (chirped pulse amplification)</h3></summary>
+  <summary><h3>C. Nonlinear Polarization Evolution (NPE / NPR) pada laser fiber</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 6C mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Nonlinear Polarization Evolution (NPE / NPR) pada laser fiber</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian salah tafsir yang lazim tentang CPA (chirped pulse amplification). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai CPA (chirped pulse amplification) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memanfaatkan perbedaan pergeseran fasa nonlinier Kerr antara komponen polarisasi ortogonal di serat optik diikuti polarizer untuk bertindak sebagai saturable absorber buatan cepat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai CPA (chirped pulse amplification) dalam salah tafsir yang lazim tentang CPA (chirped pulse amplification)</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Ruang lingkup teknis Bab 6C: Nonlinear Polarization Evolution (NPE / NPR) pada laser fiber.</li>
+
+    <li>Besaran dan konsep utama: Waveplates, polarizer kubus/PBS, respons instan Kerr.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti CPA (chirped pulse amplification) sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Pembaca dikenalkan pada kosakata pokoknya — CPA (chirped pulse amplification) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang CPA (chirped pulse amplification), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Waveplates (QWP/HWP); polarizer kubus/PBS; respons instan Kerr; sensitivitas terhadap tekukan serat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur CPA (chirped pulse amplification) diringkas oleh pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi CPA (chirped pulse amplification) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Tempatkan waveplate sebelum dan sesudah serat penguat.</li>
+
+    <li>Putar sudut pelat hingga transmisi puncak pulsa tinggi melewati polarizer sementara latar CW dibuang.</li>
+
+    <li>Kunci mekanis serat dari getaran suhu.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus CPA (chirped pulse amplification) dari awal sampai akhir: rumusan soal, penerapan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 pada CPA (chirped pulse amplification), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data CPA (chirped pulse amplification) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang CPA (chirped pulse amplification) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>NPE mampu menghasilkan pulsa energi tinggi dan super-pendek (&lt; 50 fs) di laser fiber riset laboratorium, tetapi umumnya sensitif terhadap perubahan suhu dan tekukan mekanis kabel serat. Latihan: mengapa serat PM (polarization-maintaining) meniadakan NPE biasa?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang CPA (chirped pulse amplification) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis matriks Jones polarisasi penuh dibahas pada Optika Klasik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam CPA (chirped pulse amplification)" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang CPA (chirped pulse amplification) untuk dipakai pada bab berikutnya, "Teknik analisis terkait pulsa femtosekon". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil CPA (chirped pulse amplification) sebagai bahan mentahnya.</p>
+  <p>Menyokong desain osilator fiber berdaya tinggi pada Bab 10B. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan serat non-PM tertekuk bebas di udara terbuka sehingga pergeseran polarisasi lingkungan memutus kunci mode.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Nonlinear Optical Loop Mirror (NOLM) dan Figure-9 laser</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 6D mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Nonlinear Optical Loop Mirror (NOLM) dan Figure-9 laser</em>.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menguraikan interferometer Sagnac serat optik tak simetris (pembagi daya bukan 50:50) di mana pulsa berdaya tinggi mengalami selisih fase π dan dipantulkan menerobos maju.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Ruang lingkup teknis Bab 6D: Nonlinear Optical Loop Mirror (NOLM) dan Figure-9 laser.</li>
+
+    <li>Besaran dan konsep utama: Coupler tak simetris, NALM, kompatibilitas penuh serat PM..</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Coupler tak simetris (mis. 70:30); NALM (loop dengan penguat di dalam); kompatibilitas penuh serat PM.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Gunakan loop Sagnac berbahan serat PM agar kebal gangguan suhu dan getaran.</li>
+
+    <li>Sisipkan penguat asimetris (NALM) untuk memperkuat selisih fase antar arah rambat.</li>
+
+    <li>Dapatkan laser self-starting ultra-stabil.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Arsitektur laser Figure-9 modern menggabungkan stabilitas ekstrem serat PM dengan respons Kerr cepat NALM, menjadi tulang punggung frekuensi comb optik industri dan jam atom optik. Latihan: jelaskan perbedaan utama NOLM pasif vs NALM aktif.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Teori interferometer Sagnac metrologi dibahas mendalam pada Blueprint Buku 31.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan interferometri Sagnac dengan laser fiber generasi mutakhir. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan coupler tepat 50:50 pada NOLM pasif sehingga tidak ada selisih fasa nonlinier dan cahaya selalu terpantul balik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Penyerap jenuh material 2D (Graphene, CNT, MXene)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 6E mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Penyerap jenuh material 2D (Graphene, CNT, MXene)</em>.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Meninjau riset material karbon nano (graphene &amp; nanotube) sebagai saturable absorber pita sangat lebar berbiaya rendah dengan waktu pulih ultra-cepat.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Ruang lingkup teknis Bab 6E: Penyerap jenuh material 2D (Graphene, CNT, MXene).</li>
+
+    <li>Besaran dan konsep utama: Graphene monolapis, karbon nanotube, pita lebar UV–Mid-IR.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Graphene monolapis (absorpsi linier 2,3%); karbon nanotube (CNT); pita lebar UV–Mid-IR; ambang kerusakan termal.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Pilih jenis material sesuai panjang gelombang laser target.</li>
+
+    <li>Integrasikan di ujung konektor serat (fiber ferrule) atau evanescent field.</li>
+
+    <li>Uji batas daya agar tidak terbakar panas.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Graphene menawarkan absorpsi bebas panjang gelombang yang memungkinkannya dipakai serbaguna mulai dari laser 800 nm hingga laser mid-IR 2–3 μm. Latihan: sebutkan satu hambatan utama graphene dibanding SESAM untuk laser berdaya watt.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Sintesis kimia CVD graphene berada di ranah Teknik Material.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 6 dengan wawasan riset material modern. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menaikkan daya pompa tinggi pada sampel CNT di ujung konektor serat hingga lapisan polimer pembawa meleleh hangus.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Teknik analisis terkait pulsa femtosekon</h2></summary>
+<summary><h2>Bab 7: Chirped Pulse Amplification (CPA) — Terobosan Nobel Fisika 2018</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Laser Ultracepat dan Laser Fiber" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Laser dan Optika Kuantum). Isi bab bergerak melalui pengertian pulsa femtosekon dan kedudukannya dalam bab ini; Mekanisme pulsa femtosekon langkah demi langkah; Penerapan pulsa femtosekon pada kasus nyata; Salah tafsir yang lazim mengenai pulsa femtosekon. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait pulsa femtosekon sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas teknik revolusioner Strickland dan Mourou (1985) yang memungkinkan penguatan pulsa ultracepat hingga tingkat terawatt dan petawatt tanpa merusak penguat.</p>
 
   <details>
-  <summary><h3>A. Pengertian pulsa femtosekon dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Masalah kerusakan optik dan logika tiga langkah CPA</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 7A mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Masalah kerusakan optik dan logika tiga langkah CPA</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian teknik analisis terkait pulsa femtosekon. Pada akhir subbab, pembaca sanggup membedakan pulsa femtosekon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait pulsa femtosekon.</p>
+  <p>Menjelaskan bagaimana tiga tahap (Regang → Perkuat → Kompresi) memangkas intensitas puncak di dalam penguat sebesar 10³–10⁶ kali lipat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian pulsa femtosekon dalam teknik analisis terkait pulsa femtosekon</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Ruang lingkup teknis Bab 7A: Masalah kerusakan optik dan logika tiga langkah CPA.</li>
+
+    <li>Besaran dan konsep utama: Ambang kerusakan laser, faktor peregangan, energi mJ–J.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pulsa femtosekon, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Istilah penyusunnya — pulsa femtosekon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait pulsa femtosekon. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ambang kerusakan laser (LIDT, J/cm² atau W/cm²); faktor peregangan (10³–10⁶×); energi mJ–J; daya puncak TW–PW.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pulsa femtosekon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pulsa femtosekon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Regangkan pulsa femtosekon awal menjadi ratusan pikosekon–nanosekon memakai stretcher.</li>
+
+    <li>Perkuat energinya aman di bawah batas LIDT dan B-integral.</li>
+
+    <li>Kompresi balik ke durasi femtosekon semula.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait pulsa femtosekon yang memuat pulsa femtosekon: diketahui dan ditanyakan ditulis lebih dulu, pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm diterapkan pada pulsa femtosekon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pulsa femtosekon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pulsa femtosekon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pulsa 100 fs berenergi 1 J yang dilewatkan langsung tanpa CPA menghancurkan setiap kaca dalam hitungan detik; peregangan menjadi 1 ns menurunkan daya puncak 10.000× sehingga aman diperkuat! Latihan: hitung penurunan daya puncak untuk rasio peregangan 500 ps / 50 fs.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait pulsa femtosekon. Ruang subbab berikutnya ("Mekanisme pulsa femtosekon langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup aplikasi bedah mata femto-LASIK secara klinis (milik bidang 05 KEDOKTERAN).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pulsa femtosekon meletakkan bekal bagi seluruh rangkaian teknik analisis terkait pulsa femtosekon. Ke depan, hasilnya diteruskan ke "Mekanisme pulsa femtosekon langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme pulsa femtosekon langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian teknik analisis terkait pulsa femtosekon. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pulsa femtosekon dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pulsa femtosekon langkah demi langkah dalam teknik analisis terkait pulsa femtosekon</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pulsa femtosekon, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — pulsa femtosekon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait pulsa femtosekon, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pulsa femtosekon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pulsa femtosekon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait pulsa femtosekon yang memuat pulsa femtosekon: diketahui dan ditanyakan ditulis lebih dulu, pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen diterapkan pada pulsa femtosekon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pulsa femtosekon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pulsa femtosekon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait pulsa femtosekon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian pulsa femtosekon dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan pulsa femtosekon pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pulsa femtosekon dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pulsa femtosekon pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memadukan stretcher dan kompresor Bab 3B–3C dengan teori energi Bab 1C. <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pulsa femtosekon ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira CPA menurunkan energi total pulsa saat diregangkan (energi tetap sama; yang turun hanyalah daya puncak sesaat).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan pulsa femtosekon pada kasus nyata</h3></summary>
+  <summary><h3>B. Penguat regeneratif (Regenerative Amplifier) vs Multi-pass</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 7B mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Penguat regeneratif (Regenerative Amplifier) vs Multi-pass</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian teknik analisis terkait pulsa femtosekon. Pada akhir subbab, pembaca sanggup membedakan pulsa femtosekon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait pulsa femtosekon.</p>
+  <p>Membandingkan penguat rongga tertutup berulang (ratusan putaran, penguatan &gt; 10⁶×) dengan penguat lintasan ganda bebas rongga (4–8 lintasan, pulsa lebih bersih).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan pulsa femtosekon pada kasus nyata dalam teknik analisis terkait pulsa femtosekon</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Ruang lingkup teknis Bab 7B: Penguat regeneratif (Regenerative Amplifier) vs Multi-pass.</li>
+
+    <li>Besaran dan konsep utama: Pockels cell &amp; polarizer, penguatan ~10⁶×, laju repetisi kHz.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pulsa femtosekon, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — pulsa femtosekon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait pulsa femtosekon, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pockels cell &amp; polarizer (pemilih pulsa); penguatan ~10⁶×; laju repetisi kHz; kontras ASE pra-pulsa.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pulsa femtosekon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pulsa femtosekon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Pilih regenerative amplifier untuk penguatan maksimum dari osilator nJ ke energi mJ pada 1–10 kHz.</li>
+
+    <li>Gunakan penguat multi-pass untuk tahap energi tinggi selanjutnya (mJ → J) guna menekan B-integral.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait pulsa femtosekon yang memuat pulsa femtosekon: diketahui dan ditanyakan ditulis lebih dulu, pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR diterapkan pada pulsa femtosekon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pulsa femtosekon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pulsa femtosekon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sistem CPA Ti:Sapphire laboratorium standar mengumpan pulsa 5 nJ dari osilator ke penguat regeneratif yang mengunci pulsa untuk 15–25 putaran hingga mencapai energi 2 mJ pada laju 1 kHz. Latihan: sebutkan fungsi utama Pockels cell di dalam regen.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait pulsa femtosekon. Ruang subbab sebelumnya ("Mekanisme pulsa femtosekon langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Elektronika pulsa tegangan tinggi nanosekon driver Pockels cell berada di ranah Teknik Kelistrikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pulsa femtosekon langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pulsa femtosekon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyokong perancangan sistem laser berenergi tinggi pada Bab 8C. <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pulsa femtosekon ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan waktu bukaan Pockels cell lambat sehingga meloloskan pulsa bocor (pre-pulse) yang merusak eksperimen target.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai pulsa femtosekon</h3></summary>
+  <summary><h3>C. Pencocokan dispersi dan kontrol rasio kontras pulsa</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 7C mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Pencocokan dispersi dan kontrol rasio kontras pulsa</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian teknik analisis terkait pulsa femtosekon. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pulsa femtosekon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menganalisis mengapa pencocokan sempurna GDD, TOD, dan penekanan Amplified Spontaneous Emission (ASE) sangat krusial bagi daya puncak bersih.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pulsa femtosekon dalam teknik analisis terkait pulsa femtosekon</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Ruang lingkup teknis Bab 7C: Pencocokan dispersi dan kontrol rasio kontras pulsa.</li>
+
+    <li>Besaran dan konsep utama: Temporal contrast ratio, ASE pedestal, pra-pulsa bocor.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pulsa femtosekon dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Pembaca dikenalkan pada kosakata pokoknya — pulsa femtosekon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait pulsa femtosekon, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Temporal contrast ratio (10⁸–10¹²); ASE pedestal (ns); pra-pulsa bocor; kompensator fase acousto-optic (AOPDF).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pulsa femtosekon bertumpu pada pakem cabang ini: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pulsa femtosekon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Optimalkan sudut dan jarak kompresor untuk meminimalkan lebar pulsa akhir.</li>
+
+    <li>Gunakan pembersih pulsa nonlinier (XPW) atau cermin plasma bila eksperimen menuntut kontras &gt; 10¹⁰.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait pulsa femtosekon diambil kasus yang memuat pulsa femtosekon, lalu pulsa femtosekon dikerjakan mengikuti pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pulsa femtosekon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pulsa femtosekon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada eksperimen akselerator laser plasma (LWFA), pra-pulsa berenergi hanya 10⁻⁶ dari pulsa utama sudah cukup menguapkan target padat sebelum pulsa utama sempat tiba. Latihan: sebutkan dua penyebab utama munculnya pra-pulsa pada sistem CPA.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait pulsa femtosekon. Ruang subbab sebelumnya ("Penerapan pulsa femtosekon pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Desain cermin plasma petawatt dibahas di literatur fisika plasma intensitas tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pulsa femtosekon pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pulsa femtosekon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait pulsa femtosekon dengan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan pengelolaan TOD Bab 2D dengan kualitas akhir pulsa CPA. <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pulsa femtosekon, kekeliruan khas pembaca adalah tertukar antara pulsa femtosekon dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Hanya mengukur durasi pulsa FWHM sambil mengabaikan pedestal energi lebar yang menyerap 30% total energi.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai pulsa femtosekon</h3></summary>
+  <summary><h3>D. Penguatan gain narrowing dan batas lebar pita akhir</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 7D mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Penguatan gain narrowing dan batas lebar pita akhir</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian teknik analisis terkait pulsa femtosekon. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pulsa femtosekon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan bagaimana penguatan besar (~10⁶×) menyempitkan spektrum pulsa karena bagian tengah kurva gain selalu diperkuat lebih kuat dibanding sisi pinggir.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai pulsa femtosekon dalam teknik analisis terkait pulsa femtosekon</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Ruang lingkup teknis Bab 7D: Penguatan gain narrowing dan batas lebar pita akhir.</li>
+
+    <li>Besaran dan konsep utama: Gain bandwidth Δλ_g, gain narrowing, batas durasi pulsa pasca-kompresi.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pulsa femtosekon sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Istilah penyusunnya — pulsa femtosekon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait pulsa femtosekon. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Gain bandwidth Δλ_g; gain narrowing; batas durasi pulsa pasca-kompresi; filter pembentuk spektrum.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pulsa femtosekon diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pulsa femtosekon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung penyempitan lebar pita efektif untuk faktor penguatan total G.</li>
+
+    <li>Sisipkan filter spektral tipis atau gunakan penguatan multi-tahap berbeda material untuk mempertahankan spektrum lebar.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pulsa femtosekon dari awal sampai akhir: rumusan soal, penerapan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding pada pulsa femtosekon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pulsa femtosekon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pulsa femtosekon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Osilator Ti:Sapphire berlebar pita 100 nm yang diperkuat 10⁶× tanpa pembentukan spektrum menyempit menjadi ~35 nm, sehingga membatasi durasi pulsa terkompresi minimum sekitar ~25–30 fs. Latihan: mengapa serat Yb lebih rentan gain narrowing dibanding Ti:Sapphire?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait pulsa femtosekon. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembentukan spektrum aktif dengan SLM 4f dibahas ringkas di Bab 14C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pulsa femtosekon" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait pulsa femtosekon untuk dipakai pada bab berikutnya, "Bukti dan data mengenai CPA (chirped pulse amplification)". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pulsa femtosekon sebagai bahan mentahnya.</p>
+  <p>Melengkapi hukum TBP (Bab 1B) dalam sistem penguat nyata. <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengharapkan pulsa keluar penguat berdurasi sama persis dengan pulsa benih tanpa memperhitungkan penyempitan gain.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Batas energi CPA dan terobosan penguatan parametrik (OPCPA)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 7E mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Batas energi CPA dan terobosan penguatan parametrik (OPCPA)</em>.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan penguatan laser konvensional terhadap Optical Parametric Chirped Pulse Amplification (OPCPA) yang meniadakan penumpukan panas kristal.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Ruang lingkup teknis Bab 7E: Batas energi CPA dan terobosan penguatan parametrik (OPCPA).</li>
+
+    <li>Besaran dan konsep utama: Penguatan parametrik χ⁽²⁾, tanpa penyimpanan energi termal, lebar pita ultra-besar.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penguatan parametrik χ⁽²⁾; tanpa penyimpanan energi termal; lebar pita ultra-besar (&lt; 10 fs); efisiensi pompa.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Gunakan OPCPA untuk sistem daya puncak petawatt dan pulsa few-cycle energi besar yang mustahil dicapai oleh gain media konvensional karena panas dan gain narrowing.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Fasilitas laser generasi terbaru memanfaatkan OPCPA untuk membangkitkan pulsa multi-joule berdurasi &lt; 15 fs dengan kontras temporal jauh lebih bersih dibanding CPA Ti:Sapphire biasa. Latihan: sebutkan satu keunggulan termal OPCPA.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Derivasi persamaan kopling tiga-gelombang χ⁽²⁾ dibahas penuh pada Blueprint Buku 30.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 7 dan menghubungkan langsung ke Buku 30 (Optika Nonlinier). <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira kristal OPCPA menyimpan energi seperti penguat inversi populasi biasa (penguatan hanya terjadi saat pulsa pompa dan sinyal tumpang tindih).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Bukti dan data mengenai CPA (chirped pulse amplification)</h2></summary>
+<summary><h2>Bab 8: Laser Padat Ultracepat: Ti:Sapphire, Yb:YAG, dan Cr:ZnSe</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Laser Ultracepat dan Laser Fiber" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Laser dan Optika Kuantum). Isi bab bergerak melalui pengertian CPA (chirped pulse amplification) dan kedudukannya dalam bab ini; Batas keabsahan dan kegagalan model CPA (chirped pulse amplification); Salah tafsir yang lazim mengenai CPA (chirped pulse amplification); Perbandingan dengan pendekatan lain dalam CPA (chirped pulse amplification). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai CPA (chirped pulse amplification) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas karakteristik media penguat kristal padat ultracepat terpenting berdasarkan panjang gelombang, lebar pita emisi, dan efisiensi pemompaan termal.</p>
 
   <details>
-  <summary><h3>A. Pengertian CPA (chirped pulse amplification) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Ti:Sapphire: raja pita ultra-lebar 650–1100 nm</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 8A mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Ti:Sapphire: raja pita ultra-lebar 650–1100 nm</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian bukti dan data mengenai CPA (chirped pulse amplification). Pada akhir subbab, pembaca sanggup membedakan CPA (chirped pulse amplification) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai CPA (chirped pulse amplification).</p>
+  <p>Menganalisis mengapa kristal safir ter-doping titanium menjadi standar emas pulsa terpendek (&lt; 10 fs) meski memiliki efisiensi kuantum rendah dan butuh pompa hijau mahal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian CPA (chirped pulse amplification) dalam bukti dan data mengenai CPA (chirped pulse amplification)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Ruang lingkup teknis Bab 8A: Ti:Sapphire: raja pita ultra-lebar 650–1100 nm.</li>
+
+    <li>Besaran dan konsep utama: λ puncak ~800 nm, lebar pita ~300 nm, waktu hidup fluoresensi τ_f ≈ 3,2 μs.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: CPA (chirped pulse amplification) dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Unsur istilah yang menyusunnya (CPA (chirped pulse amplification)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai CPA (chirped pulse amplification) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>λ puncak ~800 nm; lebar pita ~300 nm; waktu hidup fluoresensi τ_f ≈ 3,2 μs; pompa hijau 532 nm.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada CPA (chirped pulse amplification) bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal CPA (chirped pulse amplification) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Cocokkan sumber pompa Nd:YVO₄/fiber hijau ke puncak serapan biru-hijau Ti:Sapphire.</li>
+
+    <li>Kelola lensa termal kristal dengan pendinginan air/kriogenik.</li>
+
+    <li>Gunakan cermin chirped untuk pulsa few-cycle.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai CPA (chirped pulse amplification) diambil kasus yang memuat CPA (chirped pulse amplification), lalu CPA (chirped pulse amplification) dikerjakan mengikuti pakem orde ikatan setengah kali (nb-na); He2 berorde nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data CPA (chirped pulse amplification) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga CPA (chirped pulse amplification) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Defek kuantum besar (532 nm → 800 nm berarti ~33% energi hilang sebagai panas langsung) membatasi efisiensi total Ti:Sapphire dan mendorong kebutuhan pendingin kuat di sistem kilohertz. Latihan: hitung defek kuantum antara pompa 532 nm dan keluaran 800 nm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai CPA (chirped pulse amplification) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak merinci proses pertumbuhan kristal Czochralski.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, CPA (chirped pulse amplification) meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai CPA (chirped pulse amplification). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model CPA (chirped pulse amplification)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai CPA (chirped pulse amplification) dengan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model CPA (chirped pulse amplification)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian bukti dan data mengenai CPA (chirped pulse amplification). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok CPA (chirped pulse amplification) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai CPA (chirped pulse amplification)</li>
-    <li>Pokok kegagalan model CPA (chirped pulse amplification) pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah CPA (chirped pulse amplification), dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Istilah penyusunnya — CPA (chirped pulse amplification) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai CPA (chirped pulse amplification). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks CPA (chirped pulse amplification).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada CPA (chirped pulse amplification), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai CPA (chirped pulse amplification) yang memuat CPA (chirped pulse amplification): diketahui dan ditanyakan ditulis lebih dulu, pakem holografi merekam amplitudo dan fase sekaligus diterapkan pada CPA (chirped pulse amplification) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada CPA (chirped pulse amplification) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada CPA (chirped pulse amplification), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai CPA (chirped pulse amplification). Ruang subbab sebelumnya ("Pengertian CPA (chirped pulse amplification) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian CPA (chirped pulse amplification) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai CPA (chirped pulse amplification)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai CPA (chirped pulse amplification)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian bukti dan data mengenai CPA (chirped pulse amplification). Pada akhir subbab, pembaca sanggup membedakan CPA (chirped pulse amplification) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai CPA (chirped pulse amplification).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai CPA (chirped pulse amplification) dalam bukti dan data mengenai CPA (chirped pulse amplification)</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah CPA (chirped pulse amplification), dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Istilah penyusunnya — CPA (chirped pulse amplification) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai CPA (chirped pulse amplification). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks CPA (chirped pulse amplification).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada CPA (chirped pulse amplification), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai CPA (chirped pulse amplification) yang memuat CPA (chirped pulse amplification): diketahui dan ditanyakan ditulis lebih dulu, pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm diterapkan pada CPA (chirped pulse amplification) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada CPA (chirped pulse amplification) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada CPA (chirped pulse amplification), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai CPA (chirped pulse amplification). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model CPA (chirped pulse amplification)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model CPA (chirped pulse amplification)" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam CPA (chirped pulse amplification)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem orde ikatan setengah kali (nb-na); He2 berorde nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi acuan pembanding utama terhadap laser fiber pada Bab 9–11. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada CPA (chirped pulse amplification) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga bilangan kuantum n, l, m dari Schrödinger hidrogen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira Ti:Sapphire dapat dipompa langsung memakai dioda laser inframerah murah 808 nm atau 980 nm.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam CPA (chirped pulse amplification)</h3></summary>
+  <summary><h3>B. Laser berbasis Ytterbium (Yb:YAG, Yb:KGW, Yb:KYW)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 8B mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Laser berbasis Ytterbium (Yb:YAG, Yb:KGW, Yb:KYW)</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian bukti dan data mengenai CPA (chirped pulse amplification). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil CPA (chirped pulse amplification) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan keunggulan besar ion Yb³⁺: defek kuantum kecil (&lt; 10%), dapat dipompa langsung oleh dioda 940/980 nm yang efisien, serta waktu hidup panjang (~1 ms).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam CPA (chirped pulse amplification) dalam bukti dan data mengenai CPA (chirped pulse amplification)</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Ruang lingkup teknis Bab 8B: Laser berbasis Ytterbium (Yb:YAG, Yb:KGW, Yb:KYW).</li>
+
+    <li>Besaran dan konsep utama: λ ≈ 1030 nm, pompa dioda 940–980 nm, defek kuantum rendah.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah CPA (chirped pulse amplification), dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Istilah penyusunnya — CPA (chirped pulse amplification) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai CPA (chirped pulse amplification). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>λ ≈ 1030 nm; pompa dioda 940–980 nm; defek kuantum rendah (~6%–9%); pulsa 150 fs–1 ps.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks CPA (chirped pulse amplification).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada CPA (chirped pulse amplification), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Pilih Yb:KGW/KYW untuk osilator dan penguat langsung berdurasi 150–300 fs berdaya tinggi industri; pilih Yb:YAG thin-disk untuk daya rata-rata kilowatt.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai CPA (chirped pulse amplification) yang memuat CPA (chirped pulse amplification): diketahui dan ditanyakan ditulis lebih dulu, pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P diterapkan pada CPA (chirped pulse amplification) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada CPA (chirped pulse amplification) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada CPA (chirped pulse amplification), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Peralihan pabrik pemrosesan mikro dari Ti:Sapphire (pompa hijau rumit) ke Yb:KGW/Yb:fiber (pompa dioda langsung) menaikkan efisiensi wall-plug hingga 5×–10× lipat dan memangkas perawatan. Latihan: hitung defek kuantum antara pompa 976 nm dan emisi 1030 nm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai CPA (chirped pulse amplification). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai CPA (chirped pulse amplification)") dan subbab berikutnya ("Sintesis sementara mengenai CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengembangan laser thin-disk multi-kilowatt dibahas singkat pada Bab 8C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai CPA (chirped pulse amplification)" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai CPA (chirped pulse amplification)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyambungkan sifat ion Yb³⁺ langsung ke laser fiber Yb pada Bab 9B. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengharapkan pulsa langsung &lt; 20 fs dari osilator Yb:YAG murni tanpa tahap kompresi spektrum eksternal.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai CPA (chirped pulse amplification)</h3></summary>
+  <summary><h3>C. Arsitektur Thin-Disk dan Innoslab untuk daya rata-rata kW</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 8C mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Arsitektur Thin-Disk dan Innoslab untuk daya rata-rata kW</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian bukti dan data mengenai CPA (chirped pulse amplification). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil CPA (chirped pulse amplification) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menguraikan rekayasa geometri kristal tipis (0,1–0,3 mm) dan pelat datar untuk membuang panas secara 1D serta menekan efek lensa termal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai CPA (chirped pulse amplification) dalam bukti dan data mengenai CPA (chirped pulse amplification)</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Ruang lingkup teknis Bab 8C: Arsitektur Thin-Disk dan Innoslab untuk daya rata-rata kW.</li>
+
+    <li>Besaran dan konsep utama: Pendinginan muka belakang, daya rata-rata &gt; 100 W–1 kW, kualitas berkas M² &lt; 1,2..</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah CPA (chirped pulse amplification), dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Unsur istilah yang menyusunnya (CPA (chirped pulse amplification)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai CPA (chirped pulse amplification) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pendinginan muka belakang (heat sink Cu/berlian); daya rata-rata &gt; 100 W–1 kW; kualitas berkas M² &lt; 1,2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks CPA (chirped pulse amplification).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada CPA (chirped pulse amplification), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Gunakan pantulan pompa ganda pada thin-disk agar penyerapan tetap tinggi walau tebal kristal hanya sepersepuluh milimeter.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai CPA (chirped pulse amplification) yang memuat CPA (chirped pulse amplification): diketahui dan ditanyakan ditulis lebih dulu, pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP diterapkan pada CPA (chirped pulse amplification) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada CPA (chirped pulse amplification) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada CPA (chirped pulse amplification), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Penguat Yb:YAG thin-disk modern sanggup memancarkan pulsa 1 ps berenergi ratusan mJ dengan daya rata-rata melampaui 1 kW—ideal untuk sumber pembangkit sinar-X EUV dan pemesinan cepat. Latihan: mengapa thin-disk tahan terhadap lensa termal dibanding batang silinder panjang?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai CPA (chirped pulse amplification). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Simulasi konduksi panas 3D dalam kristal berada di ranah Termofluida.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam CPA (chirped pulse amplification)" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai CPA (chirped pulse amplification) untuk dipakai pada bab berikutnya, "Bukti dan data mengenai pulsa femtosekon". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menunjukkan alternatif daya tinggi di samping laser fiber (Bab 11). <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan kerataan permukaan pemasangan heat sink thin-disk yang dapat memicu aberasi gelombang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Laser ultracepat Mid-IR: Cr:ZnSe, Cr:ZnS, dan Tm/Ho</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 8D mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Laser ultracepat Mid-IR: Cr:ZnSe, Cr:ZnS, dan Tm/Ho</em>.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengenalkan keluarga media penguat baru di jendela inframerah tengah (2–3 μm) untuk spektroskopi molekular, pemrosesan polimer, dan sumber sinar attosekon.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Ruang lingkup teknis Bab 8D: Laser ultracepat Mid-IR: Cr:ZnSe, Cr:ZnS, dan Tm/Ho.</li>
+
+    <li>Besaran dan konsep utama: λ, Cr²⁺:ZnSe, pompa fiber Tm/Er.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>λ = 2,0–3,0 μm; Cr²⁺:ZnSe (analogi Ti:Sapphire di mid-IR); pompa fiber Tm/Er (~1,55–1,9 μm).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Manfaatkan karakteristik penampang emisi sangat lebar Cr:ZnSe untuk membangkitkan pulsa few-cycle di atas 2 μm menggunakan pompa fiber kompak.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Kristal Cr:ZnSe yang dipompa oleh laser fiber Er/Tm mampu menyetel keluaran lebar dari 1,9 μm hingga 3,3 μm, cocok untuk mengidentifikasi sidik jari serapan gas rumah kaca. Latihan: sebutkan satu keunggulan panjang gelombang &gt; 2 μm untuk pemrosesan plastik bening.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Aplikasi medis pemotongan jaringan lunak mid-IR berada di bidang 05 KEDOKTERAN.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi peta panjang gelombang dari 800 nm hingga 3 μm. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai optik kaca silika standar biasa pada panjang gelombang &gt; 2,5 μm di mana serapan air dan kaca melonjak tinggi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan performa laser padat bulk vs laser fiber</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 8E mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Perbandingan performa laser padat bulk vs laser fiber</em>.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun matriks perbandingan lima kriteria: kesederhanaan pendinginan, daya puncak maksimum, ketahanan getaran lingkungan, M², dan biaya investasi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Ruang lingkup teknis Bab 8E: Perbandingan performa laser padat bulk vs laser fiber.</li>
+
+    <li>Besaran dan konsep utama: Fiber.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fiber (rasio luas/volume tinggi, bebas alignment, rentan nonlinier) vs Bulk (energi puncak ekstrem, butuh alignment).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Gunakan serat optik untuk daya rata-rata tinggi, ketangguhan industri, dan ukuran kompak; gunakan kristal padat bulk ketika energi pulsa &gt; 10 mJ dan nonlinieritas harus diminimalkan.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada industri elektronika konsumen (pemotongan kaca layar ponsel), laser fiber/hybrid Yb mendominasi berkat keandalan 24/7 tanpa penyetelan cermin ulang. Latihan: pilih jenis laser terbaik untuk 3 aplikasi industri/riset.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Detail fabrikasi serat optik dibahas pada Bab 9A.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 8 dan memulai fokus penuh pada Laser Fiber (Bab 9–12). <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap satu teknologi mutlak mengalahkan yang lain di seluruh rentang daya puncak dan energi.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Bukti dan data mengenai pulsa femtosekon</h2></summary>
+<summary><h2>Bab 9: Arsitektur dan Fisika Laser Fiber</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Laser Ultracepat dan Laser Fiber" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Laser dan Optika Kuantum). Isi bab bergerak melalui pengertian pulsa femtosekon dan kedudukannya dalam bab ini; Mekanisme pulsa femtosekon langkah demi langkah; Bukti, data, dan contoh pendukung pulsa femtosekon; Salah tafsir yang lazim mengenai pulsa femtosekon. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai pulsa femtosekon sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas dasar perambatan mode di dalam serat optik berdopant tanah jarang (Yb³⁺, Er³⁺, Tm³⁺), desain double-clad fiber, serta manajemen panas unggulnya.</p>
 
   <details>
-  <summary><h3>A. Pengertian pulsa femtosekon dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Struktur serat optik single-mode, bilangan V, dan luas mode A_eff</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 9A mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Struktur serat optik single-mode, bilangan V, dan luas mode A_eff</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian bukti dan data mengenai pulsa femtosekon. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pulsa femtosekon dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung frekuensi ternormalisasi V untuk menjamin operasi satu mode spasial murni (LP₀₁) guna mempertahankan kualitas berkas mendekati batas difraksi (M² ≈ 1,05).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian pulsa femtosekon dalam bukti dan data mengenai pulsa femtosekon</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Ruang lingkup teknis Bab 9A: Struktur serat optik single-mode, bilangan V, dan luas mode A_eff.</li>
+
+    <li>Besaran dan konsep utama: Jari-jari inti a, Numerical Aperture NA, V.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pulsa femtosekon, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Unsur istilah yang menyusunnya (pulsa femtosekon) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai pulsa femtosekon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jari-jari inti a; Numerical Aperture NA = √(n₁² − n₂²); V = (2πa/λ)·NA; batas single-mode V &lt; 2,405.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pulsa femtosekon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pulsa femtosekon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung NA dari selisih indeks bias inti dan cladding.</li>
+
+    <li>Hitung V.</li>
+
+    <li>Pastikan V &lt; 2,405 agar mode orde tinggi tidak merusak kestabilan pulsa.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai pulsa femtosekon yang memuat pulsa femtosekon: diketahui dan ditanyakan ditulis lebih dulu, pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan diterapkan pada pulsa femtosekon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pulsa femtosekon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pulsa femtosekon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Serat silika dengan a = 3,0 μm dan NA = 0,12 pada λ = 1030 nm memiliki V = 2,20 (&lt; 2,405, single-mode murni!). Latihan: hitung batas atas jari-jari inti agar tetap single-mode pada λ = 1550 nm dengan NA = 0,10.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai pulsa femtosekon. Ruang subbab berikutnya ("Mekanisme pulsa femtosekon langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis modal serat multimode kompleks diulas pada rumpun Fotonika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pulsa femtosekon meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai pulsa femtosekon. Ke depan, hasilnya diteruskan ke "Mekanisme pulsa femtosekon langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme pulsa femtosekon langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian bukti dan data mengenai pulsa femtosekon. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pulsa femtosekon dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pulsa femtosekon langkah demi langkah dalam bukti dan data mengenai pulsa femtosekon</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pulsa femtosekon, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — pulsa femtosekon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai pulsa femtosekon, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pulsa femtosekon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pulsa femtosekon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai pulsa femtosekon yang memuat pulsa femtosekon: diketahui dan ditanyakan ditulis lebih dulu, pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP diterapkan pada pulsa femtosekon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pulsa femtosekon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pulsa femtosekon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai pulsa femtosekon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian pulsa femtosekon dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pulsa femtosekon dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pulsa femtosekon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengacu pada Saleh &amp; Teich (2019), Ch. 9 &amp; Agrawal (2019), Ch. 1. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pulsa femtosekon ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memperbesar diameter inti sembarangan untuk menurunkan nonlinieritas tanpa mengecek pelanggaran batas single-mode V.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung pulsa femtosekon</h3></summary>
+  <summary><h3>B. Dopant tanah jarang utama: Yb³⁺, Er³⁺, dan Tm³⁺</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 9B mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Dopant tanah jarang utama: Yb³⁺, Er³⁺, dan Tm³⁺</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian bukti dan data mengenai pulsa femtosekon. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pulsa femtosekon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan tingkat energi kuasi-tiga-level, pita serapan pompa dioda, pita emisi, dan efisiensi masing-masing dopant utama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai pulsa femtosekon</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pulsa femtosekon pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Ruang lingkup teknis Bab 9B: Dopant tanah jarang utama: Yb³⁺, Er³⁺, dan Tm³⁺.</li>
+
+    <li>Besaran dan konsep utama: Yb³⁺, Er³⁺, Tm³⁺.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pulsa femtosekon sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Unsur istilah yang menyusunnya (pulsa femtosekon) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai pulsa femtosekon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Yb³⁺ (~1030–1080 nm, efisiensi &gt; 80%); Er³⁺ (~1550 nm, aman mata &amp; telekom); Tm³⁺ (~1900–2100 nm, serapan air).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pulsa femtosekon diringkas oleh pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pulsa femtosekon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Pilih ion dopant sesuai panjang gelombang target dan kompatibilitas dispersi silika (Yb = normal, Er/Tm = anomal).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pulsa femtosekon dari awal sampai akhir: rumusan soal, penerapan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan pada pulsa femtosekon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pulsa femtosekon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pulsa femtosekon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Yb³⁺ tidak memiliki tingkat energi parasit (excited-state absorption) sehingga mampu mencapai efisiensi slope konversi pompa ke sinyal di atas 80% dengan panas buang sangat kecil. Latihan: cocokkan panjang gelombang 1030, 1550, dan 2000 nm ke dopant masing-masing.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai pulsa femtosekon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme pulsa femtosekon langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kimia sintesis kaca fluorida/fosfat khusus berada di bidang Teknik Material.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pulsa femtosekon langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pulsa femtosekon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pulsa femtosekon sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai pulsa femtosekon</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian bukti dan data mengenai pulsa femtosekon. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pulsa femtosekon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pulsa femtosekon dalam bukti dan data mengenai pulsa femtosekon</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pulsa femtosekon dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — holografi merekam amplitudo dan fase sekaligus. Istilah penyusunnya — pulsa femtosekon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai pulsa femtosekon. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pulsa femtosekon bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pulsa femtosekon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai pulsa femtosekon diambil kasus yang memuat pulsa femtosekon, lalu pulsa femtosekon dikerjakan mengikuti pakem orde ikatan setengah kali (nb-na); He2 berorde nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pulsa femtosekon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pulsa femtosekon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai pulsa femtosekon. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pulsa femtosekon") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pulsa femtosekon" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pulsa femtosekon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai pulsa femtosekon dengan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi pembahasan kristal bulk Bab 8B. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pulsa femtosekon, kekeliruan khas pembaca adalah tertukar antara pulsa femtosekon dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan pompa dioda 976 nm untuk serat Er³⁺ tanpa memperhitungkan efisiensi kuantum yang jauh lebih rendah dibanding Yb³⁺.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang pulsa femtosekon</h3></summary>
+  <summary><h3>C. Serat Double-Clad (DCF) dan pompa cladding multimode</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 9C mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Serat Double-Clad (DCF) dan pompa cladding multimode</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian bukti dan data mengenai pulsa femtosekon. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pulsa femtosekon — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan terobosan yang memungkinkan pengumpanan dioda pompa berdaya ratusan watt ke cladding dalam yang luas sembari cahaya sinyal tetap terkurung di inti single-mode kecil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pulsa femtosekon dalam bukti dan data mengenai pulsa femtosekon</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Ruang lingkup teknis Bab 9C: Serat Double-Clad (DCF) dan pompa cladding multimode.</li>
+
+    <li>Besaran dan konsep utama: Inti aktif kecil.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pulsa femtosekon sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (pulsa femtosekon) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai pulsa femtosekon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Inti aktif kecil (single-mode) + cladding dalam besar (NA tinggi 0,46) + cladding luar polimer rendah indeks.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pulsa femtosekon diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pulsa femtosekon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Rancang penampang cladding dalam berbentuk non-lingkaran (D-shape/oktagonal) guna mengacaukan lintasan sinar pompa sehingga seluruh cahaya melintasi inti aktif secara merata.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pulsa femtosekon dari awal sampai akhir: rumusan soal, penerapan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm pada pulsa femtosekon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pulsa femtosekon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pulsa femtosekon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Teknologi double-clad fiber memungkinkan satu utas serat kaca setipis rambut memancarkan daya laser kontinu melampaui 1 kW dengan kualitas sinar sempurna M² &lt; 1,1. Latihan: mengapa bentuk cladding bulat sempurna kurang efisien menyerap cahaya pompa?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai pulsa femtosekon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pulsa femtosekon") dan subbab berikutnya ("Sintesis sementara mengenai pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teknik penggabungan pompa (pump combiner 7×1) diulas ringkas pada Bab 9E.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pulsa femtosekon" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pulsa femtosekon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pulsa femtosekon sebagai bahan mentahnya.</p>
+  <p>Menjadi dasar peningkatan daya laser fiber Bab 11. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memompa langsung inti kecil single-mode dengan dioda multimode ber-NA besar yang hampir seluruh cahayanya bocor keluar.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai pulsa femtosekon</h3></summary>
+  <summary><h3>D. Keunggulan termal rasio luas permukaan terhadap volume</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 9D mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Keunggulan termal rasio luas permukaan terhadap volume</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian bukti dan data mengenai pulsa femtosekon. Pada akhir subbab, pembaca sanggup membedakan pulsa femtosekon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai pulsa femtosekon.</p>
+  <p>Membuktikan mengapa geometri silinder panjang tipis serat optik membuang panas ratusan kali lebih efisien dibanding batang kristal bulk.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai pulsa femtosekon dalam bukti dan data mengenai pulsa femtosekon</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Ruang lingkup teknis Bab 9D: Keunggulan termal rasio luas permukaan terhadap volume.</li>
+
+    <li>Besaran dan konsep utama: Rasio A_s/V, pendinginan udara/air melingkar, ketiadaan lensa termal dominan pada daya sedang..</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pulsa femtosekon dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Unsur istilah yang menyusunnya (pulsa femtosekon) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai pulsa femtosekon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Rasio A_s/V = 2/r; pendinginan udara/air melingkar; ketiadaan lensa termal dominan pada daya sedang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pulsa femtosekon bertumpu pada pakem cabang ini: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pulsa femtosekon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Bandingkan nilai rasio A_s/V antara serat berjari-jari 0,2 mm dan batang kristal berjari-jari 5 mm untuk memahami kapasitas disipasi termalnya.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai pulsa femtosekon diambil kasus yang memuat pulsa femtosekon, lalu pulsa femtosekon dikerjakan mengikuti pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pulsa femtosekon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pulsa femtosekon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Serat kaca berdiameter 400 μm memiliki rasio permukaan-terhadap-volume 25× lebih besar dibanding batang kristal Ø 10 mm, sehingga cukup didinginkan lilitan pelat aluminium hingga ratusan watt. Latihan: sebutkan penyebab efek Transverse Mode Instability (TMI) pada daya multi-kW.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai pulsa femtosekon. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis numerik TMI daya ultra-tinggi dibahas pada literatur fusi/industri berat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pulsa femtosekon" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai pulsa femtosekon untuk dipakai pada bab berikutnya, "Studi kasus: mode-locking pada sistem nyata". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai pulsa femtosekon dengan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjelaskan perbedaan praktis serat vs bulk pada Bab 8E. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan gulungan serat aktif berdaya tinggi menumpuk bertindih tanpa kontak heat sink merata hingga terjadi panas lokal.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Komponen all-fiber: WDM, Isolator, Combiner, dan Splicing</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 9E mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Komponen all-fiber: WDM, Isolator, Combiner, dan Splicing</em>.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengenalkan blok penyusun sirkuit laser fiber tertutup: coupler pembagi, isolator pencegah pantulan balik, penggabung pompa (Tapered Fiber Bundle), dan sambungan lebur (fusion splice).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Ruang lingkup teknis Bab 9E: Komponen all-fiber: WDM, Isolator, Combiner, dan Splicing.</li>
+
+    <li>Besaran dan konsep utama: WDM, isolator optik, rugi splice.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>WDM (980/1030 atau 980/1550); isolator optik (30–50 dB); rugi splice (&lt; 0,05 dB); serat PM (Panda/Bow-tie).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Pastikan setiap titik sambungan (splice) antara dua jenis serat berbeda (mis. SMF ke LMA) memiliki pencocokan ukuran mode (mode-field matching) guna mencegah kebocoran panas.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pemasangan isolator optik tepat di ujung keluar osilator benih mencegah pantulan balik kecil sekalipun yang bisa memutus mode-locking atau membakar serat penguat. Latihan: sebutkan fungsi utama masing-masing dari 4 komponen all-fiber.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur penyetelan mesin fusion splicer otomatis tidak dirinci.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 9 dan menyiapkan arsitektur lengkap osilator fiber Bab 10. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan rating daya puncak (peak power handling) saat membeli isolator atau coupler untuk laser femtosekon.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Studi kasus: mode-locking pada sistem nyata</h2></summary>
+<summary><h2>Bab 10: Rezim Operasi Mode-Locking Laser Fiber</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Laser Ultracepat dan Laser Fiber" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Laser dan Optika Kuantum). Isi bab bergerak melalui besaran penentu dan hubungan dasar mode-locking; Bukti, data, dan contoh pendukung mode-locking; Penerapan mode-locking pada kasus nyata; Batas keabsahan dan kegagalan model mode-locking. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: mode-locking pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedah empat rezim evolusi pulsa di dalam osilator serat optik berdasarkan nilai dispersi bersih rongga (net GDD): soliton, stretched-pulse, similariton, dan ANDi.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar mode-locking</h3></summary>
+  <summary><h3>A. Laser Fiber Soliton (net GDD negatif, energi rendah)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 10A mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Laser Fiber Soliton (net GDD negatif, energi rendah)</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mode-locking secara tepat dalam rangkaian studi kasus: mode-locking pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mode-locking tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan kesetimbangan stabil β₂ &lt; 0 dan SPM yang menghasilkan pulsa bersih sech² namun dibatasi oleh munculnya pita samping Kelly (Kelly sidebands).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam studi kasus: mode-locking pada sistem nyata</li>
-    <li>Pokok hubungan dasar mode-locking pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Ruang lingkup teknis Bab 10A: Laser Fiber Soliton (net GDD negatif, energi rendah).</li>
+
+    <li>Besaran dan konsep utama: Net GDD &lt; 0, energi khas ~0,1–0,5 nJ, pita samping Kelly.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mode-locking sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Istilah penyusunnya — mode-locking — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: mode-locking pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Net GDD &lt; 0; energi khas ~0,1–0,5 nJ; pita samping Kelly (interferensi gelombang dispersif); batas pulsa ~200–500 fs.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mode-locking diringkas oleh pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mode-locking pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Gunakan serat Er (1550 nm, β₂ &lt; 0 alami) dalam rongga cincin.</li>
+
+    <li>Identifikasi puncak tajam simetris (Kelly sidebands) pada spektrum untuk memastikan operasi soliton.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mode-locking dari awal sampai akhir: rumusan soal, penerapan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm pada mode-locking, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mode-locking yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mode-locking dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada laser fiber Er soliton standar, upaya menaikkan energi pulsa melewati ~0,5 nJ segera memicu pemecahan pulsa menjadi dua pulsa kembar (multi-pulsing). Latihan: mengapa jarak pita samping Kelly melebar saat durasi pulsa memendek?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: mode-locking pada sistem nyata. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung mode-locking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Soliton orde tinggi tidak dibahas di sini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mode-locking meletakkan bekal bagi seluruh rangkaian studi kasus: mode-locking pada sistem nyata. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung mode-locking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem holografi merekam amplitudo dan fase sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mode-locking sebagai bahan mentahnya.</p>
+  <p>Mengacu pada teori soliton Bab 4C dan Agrawal (2019), Ch. 5. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mode-locking rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: mode-locking pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menaikkan daya pompa terus-menerus pada osilator soliton untuk menambah energi pulsa (hasilnya justru multi-pulsing).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung mode-locking</h3></summary>
+  <summary><h3>B. Stretched-Pulse (Dispersion-Managed Soliton)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 10B mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Stretched-Pulse (Dispersion-Managed Soliton)</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mode-locking secara tepat dalam rangkaian studi kasus: mode-locking pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mode-locking dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggabungkan segmen serat normal dan anomal berimbang (net GDD ≈ 0) sehingga pulsa bernapas (berkembang-menyusut) tiap putaran dan mampu menyimpan energi 5×–10× lebih besar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam studi kasus: mode-locking pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung mode-locking pada subbab ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Ruang lingkup teknis Bab 10B: Stretched-Pulse (Dispersion-Managed Soliton).</li>
+
+    <li>Besaran dan konsep utama: Net GDD ≈ 0, energi 1–5 nJ, pulsa Gaussian.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mode-locking sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (mode-locking) diurai lebih dulu, sebab kekeliruan pada studi kasus: mode-locking pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Net GDD ≈ 0 (sedikit positif atau negatif); energi 1–5 nJ; pulsa Gaussian; durasi terkompresi &lt; 100 fs.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mode-locking diringkas oleh pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mode-locking pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Rangkai segmen serat dispersi positif dan negatif yang seimbang.</li>
+
+    <li>Ambil keluaran di titik tepat saat pulsa masih berkicau lalu kompresi di luar rongga.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mode-locking dari awal sampai akhir: rumusan soal, penerapan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP pada mode-locking, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mode-locking yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mode-locking dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Stretched-pulse fiber laser menekan intensitas puncak rata-rata di sepanjang serat sehingga mampu melampaui batas multi-pulsing soliton dan mencapai pulsa bersih &lt; 70 fs. Latihan: bandingkan lebar spektrum stretched-pulse vs soliton.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: mode-locking pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar mode-locking") dan subbab berikutnya ("Penerapan mode-locking pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Simulasi breathing ratio penuh dibahas pada literatur riset laser lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar mode-locking" sebagai bekal masuk; tanpa bekal itu, mode-locking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan mode-locking pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mode-locking sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan mode-locking pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mode-locking secara tepat dalam rangkaian studi kasus: mode-locking pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mode-locking dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan mode-locking pada kasus nyata dalam studi kasus: mode-locking pada sistem nyata</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mode-locking, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Unsur istilah yang menyusunnya (mode-locking) diurai lebih dulu, sebab kekeliruan pada studi kasus: mode-locking pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mode-locking.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mode-locking, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: mode-locking pada sistem nyata yang memuat mode-locking: diketahui dan ditanyakan ditulis lebih dulu, pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P diterapkan pada mode-locking baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mode-locking diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mode-locking, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: mode-locking pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung mode-locking") dan subbab berikutnya ("Batas keabsahan dan kegagalan model mode-locking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung mode-locking" sebagai bekal masuk; tanpa bekal itu, mode-locking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model mode-locking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memanfaatkan manajemen dispersi Bab 2E. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mode-locking ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga bilangan kuantum n, l, m dari Schrödinger hidrogen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengambil keluaran di titik pulsa paling sempit di dalam rongga tanpa menyadari pulsa akan langsung melebar lagi di serat pengantar.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model mode-locking</h3></summary>
+  <summary><h3>C. Similariton (Self-Similar Pulse Evolution)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 10C mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Similariton (Self-Similar Pulse Evolution)</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mode-locking secara tepat dalam rangkaian studi kasus: mode-locking pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan mode-locking dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: mode-locking pada sistem nyata.</p>
+  <p>Menguraikan pulsa parabolik berkicau linier yang berkembang secara otomatis di dalam serat penguat berdispersi normal sehingga kebal terhadap pemecahan pulsa (wave breaking).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: mode-locking pada sistem nyata</li>
-    <li>Pokok kegagalan model mode-locking pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Ruang lingkup teknis Bab 10C: Similariton (Self-Similar Pulse Evolution).</li>
+
+    <li>Besaran dan konsep utama: Profil parabolik |A, chirp linier murni, net GDD &gt; 0 kecil.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mode-locking sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Istilah penyusunnya — mode-locking — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: mode-locking pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Profil parabolik |A(t)|²; chirp linier murni; net GDD &gt; 0 kecil; energi ~10 nJ; tahan wave breaking.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mode-locking diringkas oleh pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mode-locking pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Berikan serat penguat dispersi normal panjang.</li>
+
+    <li>Gunakan filter spektral sempit di dalam rongga untuk mengunci evolusi self-similar.</li>
+
+    <li>Kompresi chirp linier tinggi di luar rongga.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mode-locking dari awal sampai akhir: rumusan soal, penerapan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis pada mode-locking, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mode-locking yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mode-locking dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Amplifier similariton mampu memperbesar pulsa tanpa memunculkan riak tepi sehingga menghasilkan pulsa kompresi berkualitas sangat tinggi dan stabil. Latihan: sebutkan ciri pembeda chirp pulsa parabolik vs Gaussian.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: mode-locking pada sistem nyata. Ruang subbab sebelumnya ("Penerapan mode-locking pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan mode-locking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Solusi analitis asimtotik Kruglov–Harvey berada di tingkat lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan mode-locking pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, mode-locking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan mode-locking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mode-locking sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan mode-locking</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mode-locking secara tepat dalam rangkaian studi kasus: mode-locking pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mode-locking — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan mode-locking dalam studi kasus: mode-locking pada sistem nyata</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mode-locking, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Istilah penyusunnya — mode-locking — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: mode-locking pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mode-locking.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mode-locking, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: mode-locking pada sistem nyata yang memuat mode-locking: diketahui dan ditanyakan ditulis lebih dulu, pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat diterapkan pada mode-locking baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mode-locking diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mode-locking, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: mode-locking pada sistem nyata. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model mode-locking") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam mode-locking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model mode-locking" sebagai bekal masuk; tanpa bekal itu, mode-locking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam mode-locking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan rezim stretched-pulse Bab 10B. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mode-locking ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira bentuk spektrum bertelinga tajam menandakan kerusakan laser (itu karakteristik alami pulsa parabolik/dissipative).</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam mode-locking</h3></summary>
+  <summary><h3>D. All-Normal Dispersion (ANDi) / Dissipative Soliton</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 10D mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>All-Normal Dispersion (ANDi) / Dissipative Soliton</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mode-locking secara tepat dalam rangkaian studi kasus: mode-locking pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan mode-locking dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: mode-locking pada sistem nyata.</p>
+  <p>Menjelaskan arsitektur laser fiber Yb modern tanpa satu pun elemen dispersi negatif di dalam rongga yang menggunakan filter spektral untuk mencapai energi &gt; 10–30 nJ!</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam mode-locking dalam studi kasus: mode-locking pada sistem nyata</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Ruang lingkup teknis Bab 10D: All-Normal Dispersion (ANDi) / Dissipative Soliton.</li>
+
+    <li>Besaran dan konsep utama: Net GDD &gt; 0 penuh, spektrum berbentuk telinga kucing, energi puluhan nJ.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mode-locking dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Istilah penyusunnya — mode-locking — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: mode-locking pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Net GDD &gt; 0 penuh; spektrum berbentuk telinga kucing (cat-ears) tepi tajam; energi puluhan nJ; kompresi luar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mode-locking bertumpu pada pakem cabang ini: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mode-locking dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Susun seluruh serat dan elemen pada dispersi normal (1030 nm).</li>
+
+    <li>Tambahkan filter pita spektral (BPF ~8–15 nm) untuk memotong sayap frekuensi tinggi chirp positif.</li>
+
+    <li>Kompresi di luar rongga dengan grating.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: mode-locking pada sistem nyata diambil kasus yang memuat mode-locking, lalu mode-locking dikerjakan mengikuti pakem orde ikatan setengah kali (nb-na); He2 berorde nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mode-locking dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mode-locking harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Osilator ANDi sederhana berbasis serat Yb sanggup mengeluarkan pulsa energi &gt; 20 nJ (50× lebih besar dari soliton!) yang dikompresi bersih ke ~100 fs. Latihan: jelaskan fungsi filter spektral di dalam rongga ANDi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: mode-locking pada sistem nyata. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan mode-locking") dan subbab berikutnya ("Sintesis sementara mengenai mode-locking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pemodelan numerik Cubic-Quintic Ginzburg-Landau tidak diturunkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan mode-locking" sebagai bekal masuk; tanpa bekal itu, mode-locking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai mode-locking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan studi kasus: mode-locking pada sistem nyata dengan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup rangkaian empat rezim mode-locking serat optik sesuai riset modern. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan filter spektral pada rongga all-normal dengan asumsi tidak dibutuhkan (pulsa akan langsung kehilangan stabilitas).</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai mode-locking</h3></summary>
+  <summary><h3>E. Peta perbandingan empat rezim evolusi pulsa fiber</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 10E mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Peta perbandingan empat rezim evolusi pulsa fiber</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mode-locking secara tepat dalam rangkaian studi kasus: mode-locking pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mode-locking — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyajikan panduan cepat memilih rezim terbaik berdasarkan target energi pulsa, durasi akhir, kesederhanaan komponen, dan toleransi nonlinier.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai mode-locking dalam studi kasus: mode-locking pada sistem nyata</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Ruang lingkup teknis Bab 10E: Peta perbandingan empat rezim evolusi pulsa fiber.</li>
+
+    <li>Besaran dan konsep utama: Soliton.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mode-locking dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Istilah penyusunnya — mode-locking — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: mode-locking pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Soliton (nJ kecil, paling sederhana) → Stretched (beberapa nJ, &lt; 100 fs) → Similariton/ANDi (&gt; 10 nJ, energi maks.).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mode-locking bertumpu pada pakem cabang ini: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mode-locking dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Tentukan target energi benih dan panjang gelombang (1030 vs 1550 nm).</li>
+
+    <li>Cocokkan ke rezim paling sederhana yang memenuhi batas tanpa multi-pulsing.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: mode-locking pada sistem nyata diambil kasus yang memuat mode-locking, lalu mode-locking dikerjakan mengikuti pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mode-locking dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mode-locking harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sistem industri pemrosesan mikro 1030 nm hampir selalu memilih arsitektur ANDi/dissipative soliton karena tidak memerlukan grating pengoreksi dispersi di dalam osilator benih. Latihan: klasifikasikan 4 kebutuhan aplikasi ke rezim masing-masing.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: mode-locking pada sistem nyata. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam mode-locking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Integrasi penguat daya tinggi dibahas langsung pada Bab 11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam mode-locking" sebagai bekal masuk; tanpa bekal itu, mode-locking kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: mode-locking pada sistem nyata untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada laser fiber dan amplifier". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan studi kasus: mode-locking pada sistem nyata dengan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 10 secara terpadu. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan arsitektur soliton 1550 nm untuk mengejar energi pulsa &gt; 10 nJ langsung dari satu osilator.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Parameter penentu dan sensitivitasnya pada laser fiber dan amplifier</h2></summary>
+<summary><h2>Bab 11: Penguat Laser Fiber (MOPA), LMA, dan Daya Tinggi</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Laser Ultracepat dan Laser Fiber" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Laser dan Optika Kuantum). Isi bab bergerak melalui besaran penentu dan hubungan dasar laser fiber dan amplifier; Mekanisme laser fiber dan amplifier langkah demi langkah; Penerapan laser fiber dan amplifier pada kasus nyata; Batas keabsahan dan kegagalan model laser fiber dan amplifier. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada laser fiber dan amplifier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas teknik memperbesar daya rata-rata dan energi pulsa laser fiber dari miliwatt menjadi ratusan watt hingga kilowatt melalui konfigurasi MOPA dan serat LMA.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar laser fiber dan amplifier</h3></summary>
+  <summary><h3>A. Arsitektur Master Oscillator Power Amplifier (MOPA)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 11A mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Arsitektur Master Oscillator Power Amplifier (MOPA)</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada laser fiber dan amplifier. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai laser fiber — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memisahkan fungsi pembangkitan pulsa berkualitas bersih (osilator) dari fungsi penguatan daya besar (amplifier bertahap).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada laser fiber dan amplifier</li>
-    <li>Pokok hubungan dasar laser fiber pada subbab ini</li>
-    <li>Pokok amplifier pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Ruang lingkup teknis Bab 11A: Arsitektur Master Oscillator Power Amplifier (MOPA).</li>
+
+    <li>Besaran dan konsep utama: Seed oscillator → pulse picker, fleksibilitas f_rep..</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah laser fiber dan amplifier, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (laser fiber; amplifier) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada laser fiber dan amplifier umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Seed oscillator → pulse picker (AOM) → pre-amplifier → main power amplifier; fleksibilitas f_rep.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks laser fiber dan amplifier.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada laser fiber dan amplifier, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Pastikan isolasi optik antar-tahap kuat guna mencegah osilasi parasit.</li>
+
+    <li>Gunakan AOM pulse picker untuk menurunkan f_rep dari MHz ke kHz agar energi per pulsa melonjak.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada laser fiber dan amplifier yang memuat laser fiber: diketahui dan ditanyakan ditulis lebih dulu, pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP diterapkan pada laser fiber dan amplifier baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada laser fiber diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada laser fiber dan amplifier, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dengan menahan laju repetisi turun dari 40 MHz ke 200 kHz memakai AOM sebelum penguat utama, energi per pulsa melonjak 200× lipat tanpa menaikkan beban termal daya rata-rata! Latihan: hitung energi pulsa jika P_avg = 20 W pada f_rep = 200 kHz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada laser fiber dan amplifier. Ruang subbab berikutnya ("Mekanisme laser fiber dan amplifier langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Skema CPA penuh untuk energi mJ telah diulas pada Bab 7.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, laser fiber dan amplifier meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada laser fiber dan amplifier. Ke depan, hasilnya diteruskan ke "Mekanisme laser fiber dan amplifier langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem orde ikatan setengah kali (nb-na); He2 berorde nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan osilator Bab 10 dengan tahap daya tinggi industri. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada laser fiber dan amplifier ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga bilangan kuantum n, l, m dari Schrödinger hidrogen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menurunkan f_rep drastis tanpa memeriksa munculnya ASE (Amplified Spontaneous Emission) di sela-sela pulsa.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme laser fiber dan amplifier langkah demi langkah</h3></summary>
+  <summary><h3>B. Serat Large Mode Area (LMA) untuk menekan nonlinieritas</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 11B mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Serat Large Mode Area (LMA) untuk menekan nonlinieritas</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada laser fiber dan amplifier. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil laser fiber dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menganalisis pemakaian serat berinti besar (20–50 μm) dan NA sangat rendah agar luas mode A_eff membesar 10×–30× lipat dan B-integral tetap rendah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme laser fiber dalam parameter penentu dan sensitivitasnya pada laser fiber dan amplifier</li>
-    <li>Pokok amplifier langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Ruang lingkup teknis Bab 11B: Serat Large Mode Area (LMA) untuk menekan nonlinieritas.</li>
+
+    <li>Besaran dan konsep utama: Core diameter 20–50 μm, NA sangat kecil, coiling loss mode tinggi.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti laser fiber dan amplifier sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (laser fiber; amplifier) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada laser fiber dan amplifier umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Core diameter 20–50 μm; NA sangat kecil (0,06–0,07); coiling loss mode tinggi; bend-induced mode filtering.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur laser fiber dan amplifier diringkas oleh pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi laser fiber dan amplifier pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Lilit serat LMA pada diameter tertentu untuk membuang mode orde tinggi (LP₁₁) keluar cladding sementara mode utama LP₀₁ tetap utuh.</li>
+
+    <li>Sambungkan dengan penyesuai mode (MFA).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus laser fiber dari awal sampai akhir: rumusan soal, penerapan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P pada laser fiber dan amplifier, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data laser fiber yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang laser fiber dan amplifier dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Mengganti serat inti 6 μm ke serat LMA 30 μm memperbesar luas mode A_eff sebesar 25 kali lipat, memungkinkan daya puncak 25× lebih tinggi melewati serat tanpa merusak pulsa akibat SPM/SRS. Latihan: sebutkan satu risiko utama saat melilit serat LMA terlalu sempit.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada laser fiber dan amplifier dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar laser fiber dan amplifier") dan subbab berikutnya ("Penerapan laser fiber dan amplifier pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuatan serat fotonik rod-type kaku (rigid rod) disinggung di Bab 12A.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar laser fiber dan amplifier" sebagai bekal masuk; tanpa bekal itu, laser fiber dan amplifier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan laser fiber dan amplifier pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil laser fiber dan amplifier sebagai bahan mentahnya.</p>
+  <p>Mengaplikasikan rumus γ = 2πn₂/(λA_eff) dari Bab 4A sesuai Agrawal (2019), Ch. 11. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada laser fiber dan amplifier rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada laser fiber dan amplifier. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggulung serat LMA ber-NA sangat rendah dengan jari-jari kecil hingga mode fundamental ikut bocor rugi daya besar.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan laser fiber dan amplifier pada kasus nyata</h3></summary>
+  <summary><h3>C. Pengelolaan ASE, refleksi balik, dan bahaya self-pulsing</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 11C mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Pengelolaan ASE, refleksi balik, dan bahaya self-pulsing</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada laser fiber dan amplifier. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil laser fiber dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mencegah kerusakan permanen akibat pantulan balik dari benda kerja atau penumpukan fluoresensi spontan yang meletup sebagai pulsa raksasa.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan laser fiber dalam parameter penentu dan sensitivitasnya pada laser fiber dan amplifier</li>
-    <li>Pokok amplifier pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Ruang lingkup teknis Bab 11C: Pengelolaan ASE, refleksi balik, dan bahaya self-pulsing.</li>
+
+    <li>Besaran dan konsep utama: Rasio sinyal-terhadap-ASE, isolator daya tinggi, sudut potong ujung serat.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: laser fiber dan amplifier dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — laser fiber; amplifier — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada laser fiber dan amplifier. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Rasio sinyal-terhadap-ASE (OSNR); isolator daya tinggi; sudut potong ujung serat (8° APC angle-cleave).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada laser fiber dan amplifier bertumpu pada pakem cabang ini: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal laser fiber dan amplifier dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Potong ujung serat keluar pada sudut miring 8° (APC) agar pantulan Fresnel tidak masuk balik ke inti.</li>
+
+    <li>Pasang pemantau fotodioda deteksi lonjakan balik otomatis (interlock).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada laser fiber dan amplifier diambil kasus yang memuat laser fiber, lalu laser fiber dan amplifier dikerjakan mengikuti pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data laser fiber dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga laser fiber dan amplifier harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Satu pantulan cermin sebesar 4% dari permukaan kaca datar cukup membangkitkan lonjakan energi terbalik yang meleburkan ujung penguat fiber dalam hitungan mikrodetik. Latihan: hitung besar pantulan balik Fresnel pada antarmuka kaca–udara tegak lurus (n = 1,45).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada laser fiber dan amplifier dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme laser fiber dan amplifier langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model laser fiber dan amplifier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perlindungan mata/keselamatan radiasi laser industri dibahas pada Bab 14E.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme laser fiber dan amplifier langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, laser fiber dan amplifier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model laser fiber dan amplifier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada laser fiber dan amplifier dengan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi keandalan operasional sistem MOPA Bab 11A. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada laser fiber dan amplifier, kekeliruan khas pembaca adalah tertukar antara laser fiber dan amplifier, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memotong ujung serat penguat berdaya puluhan watt tegak lurus 0° tanpa end-cap kaca silika.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model laser fiber dan amplifier</h3></summary>
+  <summary><h3>D. Penggunaan end-cap kuarsa untuk menaikkan ambang kerusakan permukaan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 11D mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Penggunaan end-cap kuarsa untuk menaikkan ambang kerusakan permukaan</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada laser fiber dan amplifier. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil laser fiber dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan pemasangan balok kaca silika murni tanpa inti (coreless end-cap) di ujung keluar serat agar berkas sudah melebar saat menembus antarmuka kaca–udara.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada laser fiber dan amplifier</li>
-    <li>Pokok kegagalan model laser fiber pada subbab ini</li>
-    <li>Pokok amplifier pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Ruang lingkup teknis Bab 11D: Penggunaan end-cap kuarsa untuk menaikkan ambang kerusakan permukaan.</li>
+
+    <li>Besaran dan konsep utama: Panjang end-cap, pelebaran sudut difraksi, penurunan intensitas permukaan.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: laser fiber dan amplifier dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — laser fiber; amplifier — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada laser fiber dan amplifier. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Panjang end-cap (1–3 mm); pelebaran sudut difraksi; penurunan intensitas permukaan (&gt; 10×–100×).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada laser fiber dan amplifier bertumpu pada pakem cabang ini: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal laser fiber dan amplifier dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Sambung lebur potongan serat tanpa inti tepat di ujung inti aktif.</li>
+
+    <li>Potong sudut 8° dan lapisi anti-refleksi (AR coating).</li>
+
+    <li>Verifikasi bebas debu.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada laser fiber dan amplifier diambil kasus yang memuat laser fiber, lalu laser fiber dan amplifier dikerjakan mengikuti pakem holografi merekam amplitudo dan fase sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data laser fiber dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga laser fiber dan amplifier harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Penambahan end-cap sepanjang 1,5 mm pada serat LMA 25 μm memungkinkan berkas melebar sehingga kerapatan daya di permukaan udara anjlok lebih dari 20× lipat—melipatgandakan ketahanan terhadap kerusakan. Latihan: mengapa ambang kerusakan permukaan jauh lebih rendah dari kaca bagian dalam?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada laser fiber dan amplifier dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan laser fiber dan amplifier pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang laser fiber dan amplifier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teknik pemolesan optik akhir tidak dirinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan laser fiber dan amplifier pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, laser fiber dan amplifier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang laser fiber dan amplifier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada laser fiber dan amplifier dengan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi perlindungan ujung serat Bab 11C. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyentuh ujung end-cap AR-coated dengan tangan atau menempatkannya dekat percikan debu pemesinan.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang laser fiber dan amplifier</h3></summary>
+  <summary><h3>E. Penggabungan berkas koheren (Coherent Beam Combining / CBC)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 11E mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Penggabungan berkas koheren (Coherent Beam Combining / CBC)</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada laser fiber dan amplifier. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil laser fiber dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memperkenalkan teknik menggabungkan keluaran banyak serat penguat paralel secara sefase untuk menembus batas daya rata-rata dan energi satu utas serat tunggal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang laser fiber dalam parameter penentu dan sensitivitasnya pada laser fiber dan amplifier</li>
-    <li>Pokok amplifier pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Ruang lingkup teknis Bab 11E: Penggabungan berkas koheren (Coherent Beam Combining / CBC).</li>
+
+    <li>Besaran dan konsep utama: N saluran penguat paralel, penguncian fasa aktif, peningkatan daya puncak ∝ N².</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: laser fiber dan amplifier dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (laser fiber; amplifier) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada laser fiber dan amplifier umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>N saluran penguat paralel; penguncian fasa aktif (LOCSET); peningkatan daya puncak ∝ N²; efisiensi gabungan &gt; 80%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada laser fiber dan amplifier bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal laser fiber dan amplifier dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Bagi pulsa benih menjadi N jalur serat identik.</li>
+
+    <li>Perkuat tiap jalur di bawah batas TMI dan nonlinier.</li>
+
+    <li>Kunci fasa optik seluruh jalur sehingga bergabung menjadi satu berkas tunggal koheren.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada laser fiber dan amplifier diambil kasus yang memuat laser fiber, lalu laser fiber dan amplifier dikerjakan mengikuti pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data laser fiber dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga laser fiber dan amplifier harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sistem laser fiber ultracepat CBC modern berhasil menggabungkan 16 hingga 64 penguat paralel untuk mencapai daya rata-rata melampaui 10 kW dan energi pulsa ratusan mJ! Latihan: sebutkan perbedaan penggabungan koheren vs inkoheren.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada laser fiber dan amplifier dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model laser fiber dan amplifier") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam laser fiber dan amplifier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Algoritma elektronik kendali fasa FPGA berada di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model laser fiber dan amplifier" sebagai bekal masuk; tanpa bekal itu, laser fiber dan amplifier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam laser fiber dan amplifier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada laser fiber dan amplifier dengan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 11 dan memperlihatkan batas tertinggi teknologi laser fiber mutakhir. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam laser fiber dan amplifier</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada laser fiber dan amplifier. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil laser fiber dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam laser fiber dalam parameter penentu dan sensitivitasnya pada laser fiber dan amplifier</li>
-    <li>Pokok amplifier pada subbab ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: laser fiber dan amplifier dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — laser fiber; amplifier — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada laser fiber dan amplifier, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada laser fiber dan amplifier bertumpu pada pakem cabang ini: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal laser fiber dan amplifier dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada laser fiber dan amplifier diambil kasus yang memuat laser fiber, lalu laser fiber dan amplifier dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data laser fiber dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga laser fiber dan amplifier harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada laser fiber dan amplifier. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang laser fiber dan amplifier") dan subbab berikutnya ("Sintesis sementara mengenai laser fiber dan amplifier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang laser fiber dan amplifier" sebagai bekal masuk; tanpa bekal itu, laser fiber dan amplifier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai laser fiber dan amplifier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada laser fiber dan amplifier dengan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai laser fiber dan amplifier</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada laser fiber dan amplifier. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai laser fiber — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai laser fiber dalam parameter penentu dan sensitivitasnya pada laser fiber dan amplifier</li>
-    <li>Pokok amplifier pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti laser fiber dan amplifier sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — laser fiber; amplifier — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada laser fiber dan amplifier, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur laser fiber dan amplifier diringkas oleh pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi laser fiber dan amplifier pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus laser fiber dari awal sampai akhir: rumusan soal, penerapan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR pada laser fiber dan amplifier, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data laser fiber yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang laser fiber dan amplifier dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada laser fiber dan amplifier. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam laser fiber dan amplifier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam laser fiber dan amplifier" sebagai bekal masuk; tanpa bekal itu, laser fiber dan amplifier kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada laser fiber dan amplifier untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang mode-locking". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil laser fiber dan amplifier sebagai bahan mentahnya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira penggabungan daya tanpa kontrol fasa panjang jalur masih menghasilkan kualitas berkas M² ≈ 1.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Salah tafsir yang lazim tentang mode-locking</h2></summary>
+<summary><h2>Bab 12: Serat Nonlinier Khusus: PCF, Hollow-Core, dan Superkontinum</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Laser Ultracepat dan Laser Fiber" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Laser dan Optika Kuantum). Isi bab bergerak melalui mekanisme mode-locking langkah demi langkah; Bukti, data, dan contoh pendukung mode-locking; Salah tafsir yang lazim mengenai mode-locking; Sejarah singkat pemahaman tentang mode-locking. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang mode-locking sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas rekayasa struktur serat fotonik mikrostruktur (PCF), serat berinti udara (hollow-core), dan pembangkitan cahaya putih koheren (supercontinuum).</p>
 
   <details>
-  <summary><h3>A. Mekanisme mode-locking langkah demi langkah</h3></summary>
+  <summary><h3>A. Photonic Crystal Fiber (PCF) dan rekayasa dispersi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 12A mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Photonic Crystal Fiber (PCF) dan rekayasa dispersi</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mode-locking secara tepat dalam rangkaian salah tafsir yang lazim tentang mode-locking. Pada akhir subbab, pembaca sanggup membedakan mode-locking dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang mode-locking.</p>
+  <p>Menjelaskan bagaimana susunan lubang udara mikroskopis di sekeliling inti kaca memungkinkan pengendalian bebas titik nol dispersi (ZDW) dan ukuran mode.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme mode-locking langkah demi langkah dalam salah tafsir yang lazim tentang mode-locking</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Ruang lingkup teknis Bab 12A: Photonic Crystal Fiber (PCF) dan rekayasa dispersi.</li>
+
+    <li>Besaran dan konsep utama: Endlessly single-mode PCF, diameter lubang d dan jarak kisi Λ, pergeseran ZDW ke 800–1060 nm..</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mode-locking sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Unsur istilah yang menyusunnya (mode-locking) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang mode-locking umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Endlessly single-mode PCF; diameter lubang d dan jarak kisi Λ; pergeseran ZDW ke 800–1060 nm.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mode-locking diringkas oleh pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mode-locking pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Pilih rasio d/Λ &lt; 0,406 untuk mendapatkan operasi single-mode di seluruh panjang gelombang.</li>
+
+    <li>Gunakan struktur inti kecil untuk memaksimalkan γ atau inti besar untuk menekan nonlinieritas.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mode-locking dari awal sampai akhir: rumusan soal, penerapan pakem orde ikatan setengah kali (nb-na); He2 berorde nol pada mode-locking, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mode-locking yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mode-locking dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dengan serat PCF khusus, titik nol dispersi silika dapat digeser turun dari 1310 nm menjadi tepat di sekitar 800 nm atau 1030 nm sehingga cocok langsung dengan osilator Ti:Sapphire dan Yb. Latihan: sebutkan satu keunggulan rod-type PCF pada energi mJ.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang mode-locking. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung mode-locking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Proses penarikan menara serat kaca (fiber drawing tower) dibahas pada manufaktur serat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mode-locking meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang mode-locking. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung mode-locking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mode-locking sebagai bahan mentahnya.</p>
+  <p>Memperluas konsep dispersi Bab 2A sesuai Agrawal (2019), Ch. 12. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mode-locking rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang mode-locking. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem holografi merekam amplitudo dan fase sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira semua serat fotonik mikrostruktur otomatis memiliki nonlinieritas tinggi (sebagian dirancang justru untuk nonlinieritas ultra-rendah).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung mode-locking</h3></summary>
+  <summary><h3>B. Hollow-Core Fiber (HC-PCF / Anti-Resonant) untuk pulsa berenergi ekstrem</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 12B mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Hollow-Core Fiber (HC-PCF / Anti-Resonant) untuk pulsa berenergi ekstrem</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mode-locking secara tepat dalam rangkaian salah tafsir yang lazim tentang mode-locking. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mode-locking dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menguraikan pengiriman cahaya pulsa femtosekon di dalam inti udara/gas kosong sehingga efek nonlinier Kerr dan kerusakan kaca turun hingga 1.000× lipat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang mode-locking</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung mode-locking pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Ruang lingkup teknis Bab 12B: Hollow-Core Fiber (HC-PCF / Anti-Resonant) untuk pulsa berenergi ekstrem.</li>
+
+    <li>Besaran dan konsep utama: Pandu gelombang anti-resonansi, tumpang tindih dengan kaca &lt; 0,1%, dispersi anomal rendah..</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mode-locking dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Pembaca dikenalkan pada kosakata pokoknya — mode-locking — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang mode-locking, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pandu gelombang anti-resonansi (AR-HCF); tumpang tindih dengan kaca &lt; 0,1%; dispersi anomal rendah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mode-locking bertumpu pada pakem cabang ini: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mode-locking dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Pilih panjang gelombang sesuai pita transmisi anti-resonansi dinding kapiler tipis.</li>
+
+    <li>Isi inti dengan gas mulia bertekanan untuk kompresi pulsa berenergi mJ tanpa batas kaca padat.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang mode-locking diambil kasus yang memuat mode-locking, lalu mode-locking dikerjakan mengikuti pakem orde ikatan setengah kali (nb-na); He2 berorde nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mode-locking dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mode-locking harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pengiriman pulsa 100 fs berenergi beberapa mJ untuk pemesinan mikro industri kini sangat diandalkan oleh serat anti-resonansi berinti udara yang kebal terhadap SPM dan SRS kaca. Latihan: bandingkan ambang daya puncak serat inti padat vs berinti udara.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang mode-locking. Ruang subbab sebelumnya ("Mekanisme mode-locking langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai mode-locking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teori mode celah pita fotonik penuh (PBG) berada di tingkat lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme mode-locking langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, mode-locking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai mode-locking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang mode-locking dengan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai mode-locking</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mode-locking secara tepat dalam rangkaian salah tafsir yang lazim tentang mode-locking. Pada akhir subbab, pembaca sanggup membedakan mode-locking dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang mode-locking.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai mode-locking dalam salah tafsir yang lazim tentang mode-locking</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mode-locking, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Unsur istilah yang menyusunnya (mode-locking) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang mode-locking umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mode-locking.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mode-locking, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang mode-locking yang memuat mode-locking: diketahui dan ditanyakan ditulis lebih dulu, pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR diterapkan pada mode-locking baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mode-locking diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mode-locking, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang mode-locking. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung mode-locking") dan subbab berikutnya ("Sejarah singkat pemahaman tentang mode-locking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung mode-locking" sebagai bekal masuk; tanpa bekal itu, mode-locking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang mode-locking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem holografi merekam amplitudo dan fase sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi solusi pengiriman berkas praktis bagi laser CPA Bab 7. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mode-locking ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan konektor serat standar berpenutup gel pencocok indeks pada ujung serat berinti udara yang langsung menyedot gel masuk ke dalam inti.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang mode-locking</h3></summary>
+  <summary><h3>C. Kompresi pulsa pasca-penguatan (MPC &amp; Gas-Filled Capillary)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 12C mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Kompresi pulsa pasca-penguatan (MPC &amp; Gas-Filled Capillary)</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mode-locking secara tepat dalam rangkaian salah tafsir yang lazim tentang mode-locking. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mode-locking — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan teknik memperpendek pulsa picosekon/ratusan femtosekon berenergi tinggi menjadi pulsa ultra-pendek &lt; 10–30 fs melalui pelebaran spektrum SPM lalu kompresi cermin chirped.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang mode-locking dalam salah tafsir yang lazim tentang mode-locking</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Ruang lingkup teknis Bab 12C: Kompresi pulsa pasca-penguatan (MPC &amp; Gas-Filled Capillary).</li>
+
+    <li>Besaran dan konsep utama: Multi-Pass Cell, serat kapiler berisi Argon/Helium, rasio kompresi 5×–20×.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mode-locking sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Istilah penyusunnya — mode-locking — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang mode-locking. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Multi-Pass Cell (MPC); serat kapiler berisi Argon/Helium; rasio kompresi 5×–20×; efisiensi &gt; 85%–95%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mode-locking diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mode-locking pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Lepaskan pulsa ke dalam sel gas atau kaca bertahap agar SPM memperlebar spektrum secara homogen.</li>
+
+    <li>Kompresi ulang dengan cermin chirped negatif.</li>
+
+    <li>Dapatkan pulsa few-cycle energi besar.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mode-locking dari awal sampai akhir: rumusan soal, penerapan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen pada mode-locking, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mode-locking yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mode-locking dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Teknologi Multi-Pass Cell (MPC) mampu mengompresi pulsa Yb berdaya rata-rata ratusan watt dari 300 fs turun menjadi &lt; 30 fs dengan efisiensi transmisi di atas 90%! Latihan: mengapa pelebaran spektrum SPM perlu diikuti cermin GDD negatif?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang mode-locking. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai mode-locking") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan mode-locking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Desain mekanis cermin ruang vakum MPC tidak dirinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai mode-locking" sebagai bekal masuk; tanpa bekal itu, mode-locking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan mode-locking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mode-locking sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan mode-locking</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mode-locking secara tepat dalam rangkaian salah tafsir yang lazim tentang mode-locking. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mode-locking dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan mode-locking dalam salah tafsir yang lazim tentang mode-locking</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dimensi hitung terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mode-locking dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Unsur istilah yang menyusunnya (mode-locking) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang mode-locking umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mode-locking bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mode-locking dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang mode-locking diambil kasus yang memuat mode-locking, lalu mode-locking dikerjakan mengikuti pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mode-locking dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mode-locking harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang mode-locking. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang mode-locking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang mode-locking" sebagai bekal masuk; tanpa bekal itu, mode-locking kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang mode-locking untuk dipakai pada bab berikutnya, "Keterkaitan pulsa femtosekon dengan bahasan lain di buku ini". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang mode-locking dengan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan pelebaran spektrum SPM (Bab 4B) dengan pemampatan cermin chirped (Bab 3D). <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada mode-locking, kekeliruan khas pembaca adalah tertukar antara mode-locking dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melewatkan pulsa ke dalam sel gas tanpa mengatur tekanan tepat sehingga muncul ionisasi plasma dan kehilangan koherensi spasial.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pembangkitan Superkontinum (Supercontinuum Generation)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 12D mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Pembangkitan Superkontinum (Supercontinuum Generation)</em>.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengulas mekanisme terbentuknya sumber cahaya &#x27;laser putih&#x27; ultra-lebar (400 nm hingga &gt; 2000 nm) saat pulsa femtosekon dipompa tepat di dekat ZDW serat nonlinier tinggi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Ruang lingkup teknis Bab 12D: Pembangkitan Superkontinum (Supercontinuum Generation).</li>
+
+    <li>Besaran dan konsep utama: Fisi soliton, gelombang dispersif Cherenkov, pergeseran Raman.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fisi soliton (soliton fission); gelombang dispersif Cherenkov; pergeseran Raman (SSFS); FWM; koherensi spektrum.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Pilih pulsa pompa dekat ZDW di rezim anomal.</li>
+
+    <li>Biarkan soliton orde tinggi pecah dan memancarkan warna baru ke biru (dispersif) dan merah (Raman).</li>
+
+    <li>Kumpulkan keluaran cahaya putih terkolimasi.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Laser superkontinum komersial dipakai luas pada mikroskopi fluoresensi konfokal, spektroskopi serapan, dan OCT medis karena menyatukan kecerahan berkas laser dengan spektrum selebar lampu halogen. Latihan: sebutkan dua efek nonlinier utama yang menggerakkan superkontinum.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Simulasi numerik Generalized NLSE (GNLSE) dibahas pada Agrawal (2019), Ch. 13.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan SPM, soliton, SRS, dan FWM dari Bab 4 dalam satu fenomena puncak. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap sumber cahaya superkontinum memiliki kerapatan spektral rata sempurna tanpa riak struktur halus.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Serat Chalcogenide dan ZBLAN untuk perluasan ke Mid-IR</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 12E mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Serat Chalcogenide dan ZBLAN untuk perluasan ke Mid-IR</em>.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengenalkan kaca non-silika transparan di atas 2,5 μm untuk memperluas jangkauan laser fiber dan superkontinum hingga 5–12 μm.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Ruang lingkup teknis Bab 12E: Serat Chalcogenide dan ZBLAN untuk perluasan ke Mid-IR.</li>
+
+    <li>Besaran dan konsep utama: Kaca fluorida, kaca chalcogenide, energi fonon rendah.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kaca fluorida (ZBLAN, hingga ~4 μm); kaca chalcogenide (hingga ~10 μm); energi fonon rendah; kelemahan mekanis.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Gunakan kaca ZBLAN/chalcogenide ketika panjang gelombang target berada di luar jendela serapan silika (&gt; 2,2 μm); lindungi sambungan dari kelembapan dan tegangan mekanis.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Penggunaan serat ZBLAN memungkinkan pembangkitan superkontinum inframerah tengah berdaya watt untuk identifikasi jarak jauh polutan atmosfer dan analisis bahan kimia. Latihan: mengapa kaca silika biasa buram di atas 2,5 μm?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Kimia pemurnian gelas fluorida berada di bidang Teknik Material.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 12 dan melengkapi batas panjang gelombang Bab 8D. <strong>Sumber:</strong> Agrawal (2019), Nonlinear Fiber Optics (6th ed.), Academic Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menyambung lebur (fusion splice) langsung serat silika ke ZBLAN dengan program standar padahal titik leburnya terpaut lebih dari 1.000 °C.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Keterkaitan pulsa femtosekon dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 13: Aplikasi Fisika dan Industri Laser Ultracepat</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Laser Ultracepat dan Laser Fiber" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Laser dan Optika Kuantum). Isi bab bergerak melalui pengertian pulsa femtosekon dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar pulsa femtosekon; Mekanisme pulsa femtosekon langkah demi langkah; Sejarah singkat pemahaman tentang pulsa femtosekon. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan pulsa femtosekon dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas spektrum pemanfaatan nyata pulsa femtosekon dan pikosekon: pemesinan dingin (cold ablation), mikroskopi dua-foton, metrologi frekuensi comb, dan fisika attosekon.</p>
 
   <details>
-  <summary><h3>A. Pengertian pulsa femtosekon dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Ablasi dingin (cold ablation) dan pemesinan mikro presisi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 13A mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Ablasi dingin (cold ablation) dan pemesinan mikro presisi</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian keterkaitan pulsa femtosekon dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pulsa femtosekon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan mengapa pulsa femtosekon menguapkan material lebih cepat daripada waktu difusi panas ke kisi atom (τ_p &lt; τ_e-ph), menghasilkan potongan hampir nol HAZ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian pulsa femtosekon dalam keterkaitan pulsa femtosekon dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Ruang lingkup teknis Bab 13A: Ablasi dingin (cold ablation) dan pemesinan mikro presisi.</li>
+
+    <li>Besaran dan konsep utama: Waktu relaksasi elektron–fonon, ambang fluence ablasi, zona panas sangat sempit.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pulsa femtosekon dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Pembaca dikenalkan pada kosakata pokoknya — pulsa femtosekon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan pulsa femtosekon dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Waktu relaksasi elektron–fonon (τ_e-ph ~1–10 ps); ambang fluence ablasi (J/cm²); zona panas sangat sempit; kaca &amp; polimer.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pulsa femtosekon bertumpu pada pakem cabang ini: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pulsa femtosekon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Jaga durasi pulsa di bawah 1–10 ps sesuai jenis logam/isolator.</li>
+
+    <li>Gunakan fluence sedikit di atas ambang ablasi untuk efisiensi maksimum tanpa leburan tepi.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan pulsa femtosekon dengan bahasan lain di buku ini diambil kasus yang memuat pulsa femtosekon, lalu pulsa femtosekon dikerjakan mengikuti pakem holografi merekam amplitudo dan fase sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pulsa femtosekon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pulsa femtosekon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pengeboran lubang mikro pada nosel injektor bahan bakar dan pemotongan kaca pelindung layar ponsel memakai laser femtosekon menghasilkan tepi bersih bebas retak dan tanpa geram leburan. Latihan: bandingkan kualitas tepi potongan laser nanosekon vs femtosekon.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan pulsa femtosekon dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengelasan laser pelat tebal kontinu dibahas lengkap pada Blueprint Buku 46.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pulsa femtosekon meletakkan bekal bagi seluruh rangkaian keterkaitan pulsa femtosekon dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar pulsa femtosekon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan keterkaitan pulsa femtosekon dengan bahasan lain di buku ini dengan pakem orde ikatan setengah kali (nb-na); He2 berorde nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar pulsa femtosekon</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian keterkaitan pulsa femtosekon dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pulsa femtosekon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan pulsa femtosekon dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar pulsa femtosekon pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pulsa femtosekon sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Istilah penyusunnya — pulsa femtosekon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan pulsa femtosekon dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pulsa femtosekon diringkas oleh pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pulsa femtosekon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pulsa femtosekon dari awal sampai akhir: rumusan soal, penerapan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR pada pulsa femtosekon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pulsa femtosekon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pulsa femtosekon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan pulsa femtosekon dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian pulsa femtosekon dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme pulsa femtosekon langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pulsa femtosekon dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme pulsa femtosekon langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pulsa femtosekon sebagai bahan mentahnya.</p>
+  <p>Menunjukkan dampak langsung daya puncak ekstrem Bab 1C pada material nyata. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pulsa femtosekon rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan pulsa femtosekon dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggunakan laju repetisi terlalu tinggi (MHz) pada titik diam sehingga panas pulsa bertumpuk memicu peleburan termal.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme pulsa femtosekon langkah demi langkah</h3></summary>
+  <summary><h3>B. Mikroskopi dua-foton (2PM) dan pencitraan jaringan dalam</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 13B mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Mikroskopi dua-foton (2PM) dan pencitraan jaringan dalam</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian keterkaitan pulsa femtosekon dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pulsa femtosekon — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menguraikan bagaimana penyerapan serentak dua foton inframerah (λ ≈ 800–1000 nm) hanya terjadi di titik fokus paling padat sehingga menekan kerusakan luar fokus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme pulsa femtosekon langkah demi langkah dalam keterkaitan pulsa femtosekon dengan bahasan lain di buku ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Ruang lingkup teknis Bab 13B: Mikroskopi dua-foton (2PM) dan pencitraan jaringan dalam.</li>
+
+    <li>Besaran dan konsep utama: Penyerapan dua-foton, penetrasi jaringan dalam, resolusi 3D alami tanpa pinhole..</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pulsa femtosekon dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — pulsa femtosekon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan pulsa femtosekon dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Penyerapan dua-foton (∝ I²); penetrasi jaringan dalam (&gt; 500 μm); resolusi 3D alami tanpa pinhole.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pulsa femtosekon bertumpu pada pakem cabang ini: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pulsa femtosekon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Gunakan osilator ultracepat berdaya rata-rata rendah (~mW di sampel) tetapi berdaya puncak tinggi untuk mengeksitasi pewarna fluoresensi secara sangat lokal.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan pulsa femtosekon dengan bahasan lain di buku ini diambil kasus yang memuat pulsa femtosekon, lalu pulsa femtosekon dikerjakan mengikuti pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pulsa femtosekon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pulsa femtosekon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Mikroskopi dua-foton memungkinkan ilmuwan saraf mengamati langsung aktivitas neuron tikus hidup hingga kedalaman setengah milimeter tanpa memicu foto-toksisitas luas seperti laser UV. Latihan: mengapa probabilitas eksitasi dua-foton sebanding dengan kuadrat intensitas?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan pulsa femtosekon dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pulsa femtosekon") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aplikasi diagnostik bedah klinis manusia berada di bidang 05 KEDOKTERAN.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pulsa femtosekon" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pulsa femtosekon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan keterkaitan pulsa femtosekon dengan bahasan lain di buku ini dengan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memanfaatkan pulsa 100 fs berkecepatan tinggi pada daya rata-rata kecil. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pulsa femtosekon, kekeliruan khas pembaca adalah tertukar antara pulsa femtosekon dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyalakan berkas CW inframerah berdaya sama untuk mikroskopi dua-foton tanpa menyadari efisiensi eksitasinya nyaris nol.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang pulsa femtosekon</h3></summary>
+  <summary><h3>C. Frequency comb optik: penggaris cahaya presisi ekstrem</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 13C mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Frequency comb optik: penggaris cahaya presisi ekstrem</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian keterkaitan pulsa femtosekon dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan pulsa femtosekon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan pulsa femtosekon dengan bahasan lain di buku ini.</p>
+  <p>Menjelaskan bagaimana deretan pulsa terkunci mode dengan f_rep dan f_ceo stabil membentuk jutaan gigi frekuensi tajam berjarak tepat f_rep (ν_n = n·f_rep + f_ceo).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pulsa femtosekon dalam keterkaitan pulsa femtosekon dengan bahasan lain di buku ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Ruang lingkup teknis Bab 13C: Frequency comb optik: penggaris cahaya presisi ekstrem.</li>
+
+    <li>Besaran dan konsep utama: Frequency comb, interferometer f–2f self-referencing, akurasi 10⁻¹⁸.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pulsa femtosekon dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Unsur istilah yang menyusunnya (pulsa femtosekon) diurai lebih dulu, sebab kekeliruan pada keterkaitan pulsa femtosekon dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Frequency comb; interferometer f–2f self-referencing; akurasi 10⁻¹⁸; jam atom optik; spektroskopi astrofisika.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pulsa femtosekon bertumpu pada pakem cabang ini: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pulsa femtosekon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Perlebar spektrum satu oktaf (λ hingga λ/2) via superkontinum.</li>
+
+    <li>Ukur dan kunci f_ceo melalui beat note f–2f.</li>
+
+    <li>Kunci f_rep terhadap referensi stabil untuk menghasilkan penggaris frekuensi mutlak.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan pulsa femtosekon dengan bahasan lain di buku ini diambil kasus yang memuat pulsa femtosekon, lalu pulsa femtosekon dikerjakan mengikuti pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pulsa femtosekon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pulsa femtosekon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Penemuan frequency comb optik (Nobel 2005) menjadi jembatan utama yang menghubungkan frekuensi optik ratusan terahertz langsung ke hitungan elektronik gigahertz dengan ketelitian mencengangkan. Latihan: hitung posisi frekuensi gigi ke-n jika n = 2×10⁶, f_rep = 100 MHz, f_ceo = 20 MHz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan pulsa femtosekon dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme pulsa femtosekon langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Arsitektur jam atom kisi stronsium dibahas pada Fisika Atom.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pulsa femtosekon langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pulsa femtosekon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan keterkaitan pulsa femtosekon dengan bahasan lain di buku ini dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan pulsa femtosekon</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian keterkaitan pulsa femtosekon dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pulsa femtosekon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pulsa femtosekon dalam keterkaitan pulsa femtosekon dengan bahasan lain di buku ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pulsa femtosekon dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Unsur istilah yang menyusunnya (pulsa femtosekon) diurai lebih dulu, sebab kekeliruan pada keterkaitan pulsa femtosekon dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pulsa femtosekon bertumpu pada pakem cabang ini: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pulsa femtosekon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan pulsa femtosekon dengan bahasan lain di buku ini diambil kasus yang memuat pulsa femtosekon, lalu pulsa femtosekon dikerjakan mengikuti pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pulsa femtosekon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pulsa femtosekon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan pulsa femtosekon dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pulsa femtosekon") dan subbab berikutnya ("Sintesis sementara mengenai pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pulsa femtosekon" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pulsa femtosekon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan keterkaitan pulsa femtosekon dengan bahasan lain di buku ini dengan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan stabilisasi φ_CEP (Bab 1E) dan superkontinum (Bab 12D). <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pulsa femtosekon, kekeliruan khas pembaca adalah tertukar antara pulsa femtosekon dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira spektrum kontinu lampu putih sama koherennya dengan deretan gigi diskrit tajam frequency comb.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai pulsa femtosekon</h3></summary>
+  <summary><h3>D. High-Harmonic Generation (HHG) dan pembangkitan pulsa attosekon</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 13D mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>High-Harmonic Generation (HHG) dan pembangkitan pulsa attosekon</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian keterkaitan pulsa femtosekon dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan pulsa femtosekon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan pulsa femtosekon dengan bahasan lain di buku ini.</p>
+  <p>Memperkenalkan proses ekstrem saat pulsa femtosekon berintensitas &gt; 10¹⁴ W/cm² menarik elektron atom gas keluar lalu menabrakkannya kembali untuk memancarkan pulsa sinar-X/EUV attosekon.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai pulsa femtosekon dalam keterkaitan pulsa femtosekon dengan bahasan lain di buku ini</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Ruang lingkup teknis Bab 13D: High-Harmonic Generation (HHG) dan pembangkitan pulsa attosekon.</li>
+
+    <li>Besaran dan konsep utama: Model tiga langkah Corkum, energi cutoff ħω_max, durasi as.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pulsa femtosekon, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Pembaca dikenalkan pada kosakata pokoknya — pulsa femtosekon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan pulsa femtosekon dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Model tiga langkah Corkum (ionisasi, percepatan, rekombinasi); energi cutoff ħω_max = I_p + 3,17·U_p; durasi as (10⁻¹⁸ s).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pulsa femtosekon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pulsa femtosekon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Gunakan panjang gelombang penggerak lebih panjang (λ ~ 2 μm) untuk memperbesar energi ponderomotif U_p ∝ I·λ² dan memperluas spektrum cutoff hingga sinar-X lunak.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan pulsa femtosekon dengan bahasan lain di buku ini yang memuat pulsa femtosekon: diketahui dan ditanyakan ditulis lebih dulu, pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR diterapkan pada pulsa femtosekon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pulsa femtosekon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pulsa femtosekon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pembangkitan pulsa attosekon (Nobel Fisika 2023) membuka jendela pengamatan langsung pergerakan elektron di dalam atom dan molekul pada skala waktu aslinya! Latihan: hitung faktor kenaikan U_p bila λ digeser dari 0,8 μm ke 2,4 μm pada intensitas sama.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan pulsa femtosekon dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengukuran spektrum attosekon streaking dibahas pada literatur riset lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pulsa femtosekon" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan pulsa femtosekon dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang pulsa femtosekon". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem orde ikatan setengah kali (nb-na); He2 berorde nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menunjukkan puncak pencapaian laser ultracepat berdaya puncak gigawatt. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira energi foton harmonik tinggi hanya berasal dari penjumlahan pertubatif kecil seperti SHG/THG di kristal.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Spektroskopi pompa–probe dan dinamika reaksi kimia</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 13E mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Spektroskopi pompa–probe dan dinamika reaksi kimia</em>.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan prinsip menggunakan dua pulsa ultra-pendek terpisah jeda waktu terkendali Δt (delay line mekanis) untuk memotret reaksi molekular secara gerak lambat.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Ruang lingkup teknis Bab 13E: Spektroskopi pompa–probe dan dinamika reaksi kimia.</li>
+
+    <li>Besaran dan konsep utama: Pulsa pump, optical delay stage, resolusi sub-ps..</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pulsa pump (pemicu) vs probe (pengamat); optical delay stage (1 μm ≈ 6,67 fs bolak-balik); resolusi sub-ps.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Bagi satu berkas ultracepat menjadi pump kuat dan probe lemah.</li>
+
+    <li>Geser cermin retroreflektor pada stage presisi untuk mengatur Δt.</li>
+
+    <li>Rekam perubahan serapan/refleksi sebagai fungsi Δt.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menggeser cermin stage sejauh 15 μm memberikan perubahan jalur optik bolak-balik 30 μm yang tepat setara dengan jeda waktu Δt = 30×10⁻⁶ / (3×10⁸) = 100 fs! Latihan: hitung pergeseran stage untuk memindai dinamika selama 100 ps.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Interpretasi kimia kuantum keadaan transisi dibahas pada bidang 07 KIMIA.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 13 dan mengantar ke pengukuran karakterisasi pulsa Bab 14. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memperhitungkan faktor 2 lintasan bolak-balik cahaya ketika mengonversi jarak geser cermin menjadi jeda waktu.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Salah tafsir yang lazim tentang pulsa femtosekon</h2></summary>
+<summary><h2>Bab 14: Karakterisasi, Pengukuran, dan Keselamatan Pulsa Ultracepat</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Laser Ultracepat dan Laser Fiber" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Laser dan Optika Kuantum). Isi bab bergerak melalui pengertian pulsa femtosekon dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung pulsa femtosekon; Batas keabsahan dan kegagalan model pulsa femtosekon; Salah tafsir yang lazim mengenai pulsa femtosekon. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang pulsa femtosekon sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas mengapa tidak ada fotodioda elektronik yang cukup cepat mengukur pulsa 50 fs sehingga wajib menggunakan korelasi optik (autocorrelator, FROG, SPIDER) serta aturan keselamatan.</p>
 
   <details>
-  <summary><h3>A. Pengertian pulsa femtosekon dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Batas elektronik dan prinsip autocorrelator intensitas</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 14A mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Batas elektronik dan prinsip autocorrelator intensitas</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian salah tafsir yang lazim tentang pulsa femtosekon. Pada akhir subbab, pembaca sanggup membedakan pulsa femtosekon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang pulsa femtosekon.</p>
+  <p>Menjelaskan bagaimana satu pulsa ultracepat dipakai untuk mengukur dirinya sendiri dengan memecahnya, menunda salah satu lengan, lalu menumbukkannya di kristal SHG.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian pulsa femtosekon dalam salah tafsir yang lazim tentang pulsa femtosekon</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Ruang lingkup teknis Bab 14A: Batas elektronik dan prinsip autocorrelator intensitas.</li>
+
+    <li>Besaran dan konsep utama: Batas fotodioda, intensity autocorrelation G₂, faktor dekonvolusi.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pulsa femtosekon, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — pulsa femtosekon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang pulsa femtosekon. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Batas fotodioda (~10 ps); intensity autocorrelation G₂(τ); faktor dekonvolusi (1,414 Gaussian; 1,543 sech²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pulsa femtosekon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pulsa femtosekon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Bagi pulsa ke dua lengan interferometer.</li>
+
+    <li>Geser delay τ dan rekam sinyal SHG.</li>
+
+    <li>Bagi lebar FWHM jejak korelasi dengan faktor bentuk asumsi untuk menaksir durasi pulsa.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang pulsa femtosekon yang memuat pulsa femtosekon: diketahui dan ditanyakan ditulis lebih dulu, pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding diterapkan pada pulsa femtosekon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pulsa femtosekon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pulsa femtosekon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jejak autocorrelator berlebar FWHM 154 fs mengindikasikan durasi pulsa sech² asli sebesar 154 / 1,543 = 100 fs (atau 109 fs bila diasumsikan Gaussian). Latihan: mengapa autocorrelator intensitas tidak bisa mendeteksi arah asimetri pulsa?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang pulsa femtosekon dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Proses SHG di dalam kristal nonlinier BBO/KDP dibahas penuh pada Blueprint Buku 30.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pulsa femtosekon meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang pulsa femtosekon. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pulsa femtosekon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung pulsa femtosekon</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian salah tafsir yang lazim tentang pulsa femtosekon. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pulsa femtosekon — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang pulsa femtosekon</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pulsa femtosekon pada subbab ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pulsa femtosekon dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Istilah penyusunnya — pulsa femtosekon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang pulsa femtosekon. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pulsa femtosekon bertumpu pada pakem cabang ini: holografi merekam amplitudo dan fase sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pulsa femtosekon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang pulsa femtosekon diambil kasus yang memuat pulsa femtosekon, lalu pulsa femtosekon dikerjakan mengikuti pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pulsa femtosekon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pulsa femtosekon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang pulsa femtosekon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian pulsa femtosekon dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pulsa femtosekon dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pulsa femtosekon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang pulsa femtosekon dengan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model pulsa femtosekon</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian salah tafsir yang lazim tentang pulsa femtosekon. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pulsa femtosekon dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang pulsa femtosekon</li>
-    <li>Pokok kegagalan model pulsa femtosekon pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pulsa femtosekon, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Unsur istilah yang menyusunnya (pulsa femtosekon) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang pulsa femtosekon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pulsa femtosekon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pulsa femtosekon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang pulsa femtosekon yang memuat pulsa femtosekon: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen diterapkan pada pulsa femtosekon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pulsa femtosekon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pulsa femtosekon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang pulsa femtosekon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pulsa femtosekon") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pulsa femtosekon" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pulsa femtosekon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem orde ikatan setengah kali (nb-na); He2 berorde nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai pulsa femtosekon</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian salah tafsir yang lazim tentang pulsa femtosekon. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pulsa femtosekon — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pulsa femtosekon dalam salah tafsir yang lazim tentang pulsa femtosekon</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pulsa femtosekon dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Pembaca dikenalkan pada kosakata pokoknya — pulsa femtosekon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang pulsa femtosekon, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pulsa femtosekon bertumpu pada pakem cabang ini: holografi merekam amplitudo dan fase sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pulsa femtosekon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang pulsa femtosekon diambil kasus yang memuat pulsa femtosekon, lalu pulsa femtosekon dikerjakan mengikuti pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pulsa femtosekon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pulsa femtosekon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang pulsa femtosekon. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pulsa femtosekon") dan subbab berikutnya ("Pertanyaan terbuka terkait pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pulsa femtosekon" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pulsa femtosekon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang pulsa femtosekon dengan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi verifikasi eksperimental Bab 1A. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pulsa femtosekon, kekeliruan khas pembaca adalah tertukar antara pulsa femtosekon dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memakai nilai FWHM grafik korelasi langsung sebagai durasi pulsa tanpa membagi faktor dekonvolusi bentuk.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait pulsa femtosekon</h3></summary>
+  <summary><h3>B. FROG dan SPIDER: rekonstruksi penuh intensitas dan fase</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 14B mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>FROG dan SPIDER: rekonstruksi penuh intensitas dan fase</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian salah tafsir yang lazim tentang pulsa femtosekon. Pada akhir subbab, pembaca sanggup membedakan pulsa femtosekon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang pulsa femtosekon.</p>
+  <p>Membandingkan dua metode canggih pengukur baik amplop intensitas maupun profil fase/chirp pulsa secara bebas asumsi bentuk.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait pulsa femtosekon dalam salah tafsir yang lazim tentang pulsa femtosekon</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Ruang lingkup teknis Bab 14B: FROG dan SPIDER: rekonstruksi penuh intensitas dan fase.</li>
+
+    <li>Besaran dan konsep utama: FROG, SPIDER, rekonstruksi iteratif..</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pulsa femtosekon, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Unsur istilah yang menyusunnya (pulsa femtosekon) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang pulsa femtosekon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>FROG (Frequency-Resolved Optical Gating, spektrogram 2D); SPIDER (interferometri spektral geser frekuensi); rekonstruksi iteratif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pulsa femtosekon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pulsa femtosekon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Rekam jejak spektral SHG sebagai fungsi delay (FROG).</li>
+
+    <li>Gunakan algoritma rekonstruksi fase 2D untuk memetakan I(t) dan φ(t) secara unik.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang pulsa femtosekon yang memuat pulsa femtosekon: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen diterapkan pada pulsa femtosekon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pulsa femtosekon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pulsa femtosekon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>FROG mampu mendeteksi seketika adanya pulsa ganda tersembunyi, chirp kuadratik tersisa, maupun sayap TOD asimetris yang sama sekali tidak terlihat pada autocorrelator sederhana. Latihan: sebutkan perbedaan data yang diambil oleh FROG vs spektrometer optik biasa.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang pulsa femtosekon. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Algoritma komputasi retrieval fase PCGPA tidak diturunkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pulsa femtosekon" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang pulsa femtosekon untuk dipakai pada bab berikutnya, "Model teoretis untuk pulsa femtosekon". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyempurnakan diagnostik sistem CPA Bab 7C. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan pulsa bebas chirp hanya dari lebar FWHM pendek tanpa memeriksa profil fase di dalam FROG/SPIDER.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Pembentukan pulsa aktif (Pulse Shaping 4f dengan SLM/AOPDF)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 14C mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Pembentukan pulsa aktif (Pulse Shaping 4f dengan SLM/AOPDF)</em>.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menguraikan pemakaian kisi difraksi, lensa, dan layar kristal cair (SLM) untuk memanipulasi amplitudo dan fase tiap warna spektrum secara terprogram.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Ruang lingkup teknis Bab 14C: Pembentukan pulsa aktif (Pulse Shaping 4f dengan SLM/AOPDF).</li>
+
+    <li>Besaran dan konsep utama: Konfigurasi zero-dispersion 4f stretcher, Spatial Light Modulator, Dazzler.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konfigurasi zero-dispersion 4f stretcher; Spatial Light Modulator (SLM); Dazzler (AOPDF); optimasi umpan balik.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Sebarkan warna spektrum di bidang Fourier lensa pertama.</li>
+
+    <li>Terapkan koreksi fase terkendali di setiap piksel warna.</li>
+
+    <li>Gabungkan kembali seluruh warna dengan kisi kedua.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Integrasi pulse shaper 4f dengan algoritma genetika mampu secara otomatis mengompresi pulsa broadband kembali ke batas transformasi hanya dengan memaksimalkan intensitas sinyal SHG. Latihan: sebutkan satu aplikasi pulse shaping di spektroskopi kimia.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pemrograman kontrol loop tertutup berada di ranah Ilmu Komputer.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi kompensasi TOD Bab 2D. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang layar SLM tanpa kalibrasi tepat di bidang Fourier lensa sehingga merusak profil spasial berkas.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pengukuran spektrum (OSA), daya rata-rata, dan kualitas M²</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 14D mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Pengukuran spektrum (OSA), daya rata-rata, dan kualitas M²</em>.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merangkum instrumen dasar verifikasi rutin harian di meja laser: Optical Spectrum Analyzer, power meter termal, dan beam profiler.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Ruang lingkup teknis Bab 14D: Pengukuran spektrum (OSA), daya rata-rata, dan kualitas M².</li>
+
+    <li>Besaran dan konsep utama: Resolusi spektrum OSA, rentang respons termopile, kamera CMOS/CCD.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Resolusi spektrum OSA (nm); rentang respons termopile; kamera CMOS/CCD; pengukuran M² ISO 11146.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Selalu periksa bentuk spektrum di OSA untuk memantau kestabilan mode-locking dan absennya puncak parasit SRS/CW.</li>
+
+    <li>Gunakan atenuator optik sebelum kamera agar sensor tidak hangus.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Lonjakan garis tajam sempit di atas spektrum lebar mulus merupakan indikator klasik munculnya komponen CW breakthrough yang mengurangi efisiensi puncak pulsa. Latihan: sebutkan tiga alat diagnostik wajib yang selalu ada di laboratorium laser ultracepat.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Standar kalibrasi metrologi daya optik merujuk ISO/IEC 17025.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menunjang pemeliharaan harian sistem laser fiber dan padat. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menembakkan pulsa daya puncak tinggi langsung ke sensor kamera CMOS tanpa filter atenuasi netral (ND) kuat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Keselamatan radiasi laser ultracepat Kelas 4 dan bahaya tak tampak</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 14E mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Keselamatan radiasi laser ultracepat Kelas 4 dan bahaya tak tampak</em>.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menekankan bahaya khusus panjang gelombang inframerah dekat (800–1060 nm) yang menembus lensa mata dan terfokus jutaan kali lebih tajam pada retina tanpa memicu refleks kedip.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Ruang lingkup teknis Bab 14E: Keselamatan radiasi laser ultracepat Kelas 4 dan bahaya tak tampak.</li>
+
+    <li>Besaran dan konsep utama: ANSI Z136.1 / IEC 60825-1, Optical Density, ambang kerusakan retina femtosekon.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>ANSI Z136.1 / IEC 60825-1; Optical Density (OD) khusus pulsa; ambang kerusakan retina femtosekon; rambu bahaya.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Pastikan kacamata pelindung bersertifikat OD yang benar tepat di panjang gelombang operasi DAN teruji untuk rezim pulsa puncak.</li>
+
+    <li>Jaga berkas selalu di bawah ketinggian mata.</li>
+
+    <li>Gunakan kartu pendeteksi IR saat penyelarasan.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Satu pantulan nyasar tunggal berenergi hanya beberapa mikrojoule dari permukaan cermin miring pada 800 nm atau 1030 nm sudah sanggup menyebabkan kerusakan retina permanen seketika! Latihan: mengapa kacamata pelindung laser CW tidak selalu menjamin keamanan penuh terhadap laser femtosekon?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Persyaratan hukum sertifikasi keselamatan fasilitas industri mengikuti regulasi nasional setempat.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 14 dengan penegakan standar K3 laser tertinggi. <strong>Sumber:</strong> Saleh &amp; Teich (2019/2020), Fundamentals of Photonics (3rd ed.), Wiley.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melepas kacamata pengaman sejenak saat mencari berkas inframerah tak tampak dengan alasan &#x27;daya rata-ratanya kecil&#x27;.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Model teoretis untuk pulsa femtosekon</h2></summary>
+<summary><h2>Bab 15: Desain Studi Kasus 1: Osilator Ti:Sapphire Sub-20 fs</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Laser Ultracepat dan Laser Fiber" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Laser dan Optika Kuantum). Isi bab bergerak melalui besaran penentu dan hubungan dasar pulsa femtosekon; Bukti, data, dan contoh pendukung pulsa femtosekon; Penerapan pulsa femtosekon pada kasus nyata; Teknik pengukuran yang terkait dengan pulsa femtosekon. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk pulsa femtosekon sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mendemonstrasikan langkah rekayasa terpadu merancang osilator KLM Ti:Sapphire dari pemilihan cermin, kompensasi GDD, hingga verifikasi durasi pulsa.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar pulsa femtosekon</h3></summary>
+  <summary><h3>A. Penentuan target spektrum, panjang rongga, dan f_rep</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 15A mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Penentuan target spektrum, panjang rongga, dan f_rep</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian model teoretis untuk pulsa femtosekon. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pulsa femtosekon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menetapkan sasaran pulsa 15 fs pada 800 nm dengan f_rep = 80 MHz untuk menentukan lebar spektrum minimum dan panjang total rongga.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk pulsa femtosekon</li>
-    <li>Pokok hubungan dasar pulsa femtosekon pada subbab ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Ruang lingkup teknis Bab 15A: Penentuan target spektrum, panjang rongga, dan f_rep.</li>
+
+    <li>Besaran dan konsep utama: τ_p, Δλ ≥ 63 nm, panjang rongga L ≈ c/.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pulsa femtosekon dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — pulsa femtosekon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk pulsa femtosekon. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>τ_p = 15 fs; Δλ ≥ 63 nm (Gaussian); panjang rongga L ≈ c/(2f_rep) = 1,875 m.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pulsa femtosekon bertumpu pada pakem cabang ini: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pulsa femtosekon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung Δν dari batas TBP.</li>
+
+    <li>Konversi ke Δλ.</li>
+
+    <li>Tentukan L total dan susun geometri lipat rongga Z-fold/X-fold.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk pulsa femtosekon diambil kasus yang memuat pulsa femtosekon, lalu pulsa femtosekon dikerjakan mengikuti pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pulsa femtosekon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pulsa femtosekon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dengan f_rep = 80 MHz, total jarak optik antar cermin ujung wajib tepat 1,875 m. Latihan: hitung ulang panjang rongga bila f_rep dinaikkan menjadi 100 MHz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk pulsa femtosekon. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas manufaktur mekanis meja optik sarang lebah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pulsa femtosekon meletakkan bekal bagi seluruh rangkaian model teoretis untuk pulsa femtosekon. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pulsa femtosekon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan model teoretis untuk pulsa femtosekon dengan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengaplikasikan rumus Bab 1A–1B secara langsung. <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pulsa femtosekon, kekeliruan khas pembaca adalah tertukar antara pulsa femtosekon dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Lupa memperhitungkan indeks bias kristal Ti:Sapphire (n ≈ 1,76) saat menghitung panjang optik rongga.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung pulsa femtosekon</h3></summary>
+  <summary><h3>B. Anggaran GDD intrarongga dan pemilihan cermin chirped</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 15B mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Anggaran GDD intrarongga dan pemilihan cermin chirped</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian model teoretis untuk pulsa femtosekon. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pulsa femtosekon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjumlahkan seluruh kontribusi GDD positif (kristal, udara, output coupler) untuk menetapkan jumlah pantulan cermin chirped negatif yang presisi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam model teoretis untuk pulsa femtosekon</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pulsa femtosekon pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Ruang lingkup teknis Bab 15B: Anggaran GDD intrarongga dan pemilihan cermin chirped.</li>
+
+    <li>Besaran dan konsep utama: GDD kristal, GDD udara, target net GDD.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pulsa femtosekon dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Istilah penyusunnya — pulsa femtosekon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk pulsa femtosekon. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>GDD kristal (~+250 fs²); GDD udara (~+75 fs²); target net GDD (−50 hingga −100 fs²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pulsa femtosekon bertumpu pada pakem cabang ini: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pulsa femtosekon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung GDD positif total tiap putaran rongga.</li>
+
+    <li>Tambahkan pantulan cermin chirped berpasangan hingga GDD bersih sedikit negatif untuk operasi soliton-KLM.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk pulsa femtosekon diambil kasus yang memuat pulsa femtosekon, lalu pulsa femtosekon dikerjakan mengikuti pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pulsa femtosekon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pulsa femtosekon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada total GDD positif +350 fs², enam pantulan cermin chirped bernilai −70 fs²/pantulan memberi GDD bersih −70 fs² yang sangat stabil untuk pulsa 15 fs. Latihan: apa yang terjadi jika net GDD dibuat positif besar?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk pulsa femtosekon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pulsa femtosekon") dan subbab berikutnya ("Penerapan pulsa femtosekon pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Desain lapisan tipis cermin dikerjakan oleh vendor optik khusus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pulsa femtosekon" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pulsa femtosekon pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan model teoretis untuk pulsa femtosekon dengan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan pulsa femtosekon pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian model teoretis untuk pulsa femtosekon. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pulsa femtosekon — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pulsa femtosekon pada kasus nyata dalam model teoretis untuk pulsa femtosekon</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pulsa femtosekon, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Istilah penyusunnya — pulsa femtosekon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk pulsa femtosekon. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pulsa femtosekon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pulsa femtosekon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk pulsa femtosekon yang memuat pulsa femtosekon: diketahui dan ditanyakan ditulis lebih dulu, pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 diterapkan pada pulsa femtosekon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pulsa femtosekon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pulsa femtosekon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk pulsa femtosekon. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pulsa femtosekon") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pulsa femtosekon" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pulsa femtosekon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menerapkan Bab 2C dan Bab 3D secara terpadu. <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pulsa femtosekon ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengabaikan kontribusi dispersi kaca substrat output coupler saat berkas melewatinya ke luar rongga.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan pulsa femtosekon</h3></summary>
+  <summary><h3>C. Pemilihan cermin pompa, kristal, dan kondisi KLM</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 15C mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Pemilihan cermin pompa, kristal, dan kondisi KLM</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian model teoretis untuk pulsa femtosekon. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pulsa femtosekon — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan jari-jari kelengkungan cermin fokus, ketebalan kristal pendek (2–4 mm), serta penempatan celah aperture pemulai KLM.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pulsa femtosekon dalam model teoretis untuk pulsa femtosekon</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Ruang lingkup teknis Bab 15C: Pemilihan cermin pompa, kristal, dan kondisi KLM.</li>
+
+    <li>Besaran dan konsep utama: Cermin lengkung f, daya pompa 532 nm, sudut miring astigmatisme terkompensasi..</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pulsa femtosekon, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Unsur istilah yang menyusunnya (pulsa femtosekon) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk pulsa femtosekon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Cermin lengkung f = 50 mm; daya pompa 532 nm (~4–5 W); sudut miring astigmatisme terkompensasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pulsa femtosekon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pulsa femtosekon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Pilih ketebalan kristal pendek guna menekan GDD dan TOD berlebih.</li>
+
+    <li>Atur sudut lipat cermin fokus agar astigmatisme kristal dan cermin saling meniadakan.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk pulsa femtosekon yang memuat pulsa femtosekon: diketahui dan ditanyakan ditulis lebih dulu, pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P diterapkan pada pulsa femtosekon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pulsa femtosekon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pulsa femtosekon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Penyetelan jarak dua cermin lengkung dalam jendela milimeter tepat memaksimalkan perbedaan diameter berkas antara mode CW dan mode pulsa KLM. Latihan: sebutkan gejala visual saat laser beralih dari mode CW ke mode-locked.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk pulsa femtosekon. Ruang subbab sebelumnya ("Penerapan pulsa femtosekon pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhitungan detail matriks ABCD astigmatisme di luar cakupan ringkas ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pulsa femtosekon pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pulsa femtosekon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengaplikasikan prinsip KLM Bab 6A. <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pulsa femtosekon ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memilih kristal Ti:Sapphire terlalu panjang (&gt; 10 mm) pada osilator sub-20 fs sehingga TOD tak terkompensasi merusak pulsa.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai pulsa femtosekon</h3></summary>
+  <summary><h3>D. Kompensasi dispersi luar rongga menuju target sampel</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 15D mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Kompensasi dispersi luar rongga menuju target sampel</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian model teoretis untuk pulsa femtosekon. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pulsa femtosekon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengoreksi GDD positif tambahan yang ditimbulkan oleh kaca output coupler, lensa pembentuk berkas, dan udara sebelum pulsa tiba di eksperimen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai pulsa femtosekon dalam model teoretis untuk pulsa femtosekon</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Ruang lingkup teknis Bab 15D: Kompensasi dispersi luar rongga menuju target sampel.</li>
+
+    <li>Besaran dan konsep utama: Ekstra-rongga prism pair atau chirped mirror, target pulsa tepat transform-limited di bidang fokus eksperimen..</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pulsa femtosekon, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Istilah penyusunnya — pulsa femtosekon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk pulsa femtosekon. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ekstra-rongga prism pair atau chirped mirror; target pulsa tepat transform-limited di bidang fokus eksperimen.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pulsa femtosekon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pulsa femtosekon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung total GDD dari seluruh elemen setelah output coupler hingga titik fokus sampel.</li>
+
+    <li>Beri pra-kompensasi GDD negatif setara sebelum pulsa masuk mikroskop/target.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk pulsa femtosekon yang memuat pulsa femtosekon: diketahui dan ditanyakan ditulis lebih dulu, pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR diterapkan pada pulsa femtosekon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pulsa femtosekon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pulsa femtosekon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Lensa objektif mikroskop resolusi tinggi dapat menyumbang GDD positif &gt; 1500 fs² yang melebarkan pulsa 15 fs menjadi &gt; 250 fs jika tidak diberi pra-kompensasi. Latihan: mengapa verifikasi durasi sebaiknya dilakukan tepat di lokasi target?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk pulsa femtosekon. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Optika adaptif koreksi muka gelombang ruang diulas terpisah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pulsa femtosekon" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk pulsa femtosekon untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang laser fiber dan amplifier". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem orde ikatan setengah kali (nb-na); He2 berorde nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi Bab 3A–3D. <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur pulsa 15 fs tepat di depan laser lalu menganggap durasinya tetap 15 fs setelah melewati lensa mikroskop tebal.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Prosedur verifikasi akhir: OSA, autocorrelator, dan stabilitas</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 15E mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Prosedur verifikasi akhir: OSA, autocorrelator, dan stabilitas</em>.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memeriksa kelulusan performa desain memakai pita spektrum penuh, jejak FROG/autocorrelation bebas sayap, dan pemantauan stabilitas daya jangka panjang.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Ruang lingkup teknis Bab 15E: Prosedur verifikasi akhir: OSA, autocorrelator, dan stabilitas.</li>
+
+    <li>Besaran dan konsep utama: Spektrum FWHM &gt; 65 nm, pulsa terukur ≤ 15 fs, fluktuasi daya &lt; 0,5% RMS.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Spektrum FWHM &gt; 65 nm; pulsa terukur ≤ 15 fs; fluktuasi daya &lt; 0,5% RMS; nol CW spike.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Rekam spektrum pada OSA.</li>
+
+    <li>Verifikasi jejak korelasi bebas pulsa satelit.</li>
+
+    <li>Rekam kestabilan daya selama 8 jam operasi kontinu.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pencapaian spektrum halus simetris tanpa puncak sempit CW dan durasi terukur 14,2 fs membuktikan keselarasan penuh rancangan teori terhadap eksperimen. Latihan: susun daftar periksa 4 langkah ketika laser kehilangan kunci mode.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur keselamatan standar tetap mengikuti Bab 14E.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup studi kasus desain Ti:Sapphire pertama. <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerima hasil desain hanya karena daya keluaran tinggi tanpa memeriksa kebersihan spektrum dari mode CW.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Sejarah perkembangan pemahaman tentang laser fiber dan amplifier</h2></summary>
+<summary><h2>Bab 16: Desain Studi Kasus 2: Sistem Laser Fiber Yb ANDi untuk Industri</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Laser Ultracepat dan Laser Fiber" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Laser dan Optika Kuantum). Isi bab bergerak melalui besaran penentu dan hubungan dasar laser fiber dan amplifier; Mekanisme laser fiber dan amplifier langkah demi langkah; Penerapan laser fiber dan amplifier pada kasus nyata; Batas keabsahan dan kegagalan model laser fiber dan amplifier. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang laser fiber dan amplifier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mendemonstrasikan perancangan lengkap satu lini laser fiber Yb berarsitektur ANDi + MOPA + kompresor grating yang tangguh untuk lingkungan pabrik.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar laser fiber dan amplifier</h3></summary>
+  <summary><h3>A. Spesifikasi industri: target daya, f_rep, dan ketahanan 24/7</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 16A mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Spesifikasi industri: target daya, f_rep, dan ketahanan 24/7</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang laser fiber dan amplifier. Pada akhir subbab, pembaca sanggup membedakan laser fiber dari amplifier dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang laser fiber dan amplifier.</p>
+  <p>Menetapkan parameter awal sistem pemesinan mikro: λ = 1030 nm, P_avg = 40 W, f_rep = 200 kHz, E_p = 200 μJ, dan τ_p &lt; 300 fs.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang laser fiber dan amplifier</li>
-    <li>Pokok hubungan dasar laser fiber pada subbab ini</li>
-    <li>Pokok amplifier pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Ruang lingkup teknis Bab 16A: Spesifikasi industri: target daya, f_rep, dan ketahanan 24/7.</li>
+
+    <li>Besaran dan konsep utama: E_p, P_peak ≈ 670 MW, faktor M² &lt; 1,2.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: laser fiber dan amplifier dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (laser fiber; amplifier) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang laser fiber dan amplifier umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E_p = 200 μJ; P_peak ≈ 670 MW; faktor M² &lt; 1,2; keandalan all-fiber PM.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada laser fiber dan amplifier bertumpu pada pakem cabang ini: holografi merekam amplitudo dan fase sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal laser fiber dan amplifier dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung daya puncak dan B-integral izin.</li>
+
+    <li>Putuskan perlunya peregangan pulsa (fiber CPA) agar serat penguat utama aman dari kerusakan dan SRS.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang laser fiber dan amplifier diambil kasus yang memuat laser fiber, lalu laser fiber dan amplifier dikerjakan mengikuti pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data laser fiber dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga laser fiber dan amplifier harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tanpa peregangan awal, pulsa 200 μJ / 300 fs berdaya puncak 670 MW akan langsung meledakkan setiap serat kaca; peregangan menjadi 100 ps menurunkan daya puncak ke 2 MW (aman di serat LMA!). Latihan: hitung rasio peregangan yang tercapai.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang laser fiber dan amplifier. Ruang subbab berikutnya ("Mekanisme laser fiber dan amplifier langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengadaan komersial sasis rak dan elektronik kontrol di luar lingkup fisika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, laser fiber dan amplifier meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang laser fiber dan amplifier. Ke depan, hasilnya diteruskan ke "Mekanisme laser fiber dan amplifier langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang laser fiber dan amplifier dengan pakem orde ikatan setengah kali (nb-na); He2 berorde nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengaplikasikan Bab 1C, Bab 7A, dan Bab 11A secara nyata. <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada laser fiber dan amplifier, kekeliruan khas pembaca adalah tertukar antara laser fiber dan amplifier, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memakai serat non-PM biasa pada produk industri yang dikirim lintas iklim dan lingkungan bergetar.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme laser fiber dan amplifier langkah demi langkah</h3></summary>
+  <summary><h3>B. Pemilihan osilator benih ANDi serat PM dan NALM</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 16B mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Pemilihan osilator benih ANDi serat PM dan NALM</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang laser fiber dan amplifier. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil laser fiber dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggabungkan stabilitas penuh serat polarization-maintaining (PM) dengan penguncian mode cepat Figure-9 untuk menghasilkan pulsa benih self-starting ultra-stabil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme laser fiber dalam sejarah perkembangan pemahaman tentang laser fiber dan amplifier</li>
-    <li>Pokok amplifier langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; kerangka kerja terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Ruang lingkup teknis Bab 16B: Pemilihan osilator benih ANDi serat PM dan NALM.</li>
+
+    <li>Besaran dan konsep utama: Frekuensi benih 40 MHz, energi ~1 nJ, spektrum telinga kucing 15 nm.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: laser fiber dan amplifier dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — laser fiber; amplifier — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang laser fiber dan amplifier, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Frekuensi benih 40 MHz; energi ~1 nJ; spektrum telinga kucing 15 nm; filter BPF 1030 nm.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada laser fiber dan amplifier bertumpu pada pakem cabang ini: orde ikatan setengah kali (nb-na); He2 berorde nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal laser fiber dan amplifier dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Susun loop NALM berbahan serat PM Yb.</li>
+
+    <li>Kunci f_rep di 40 MHz.</li>
+
+    <li>Pastikan laser menyala terkunci sendiri dalam &lt; 1 detik sejak arus pompa dihidupkan.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang laser fiber dan amplifier diambil kasus yang memuat laser fiber, lalu laser fiber dan amplifier dikerjakan mengikuti pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data laser fiber dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga laser fiber dan amplifier harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Arsitektur Figure-9 PM all-fiber menghilangkan 100% kebutuhan penyelarasan cermin mekanis, cocok untuk pabrik semikonduktor dan layar ponsel. Latihan: sebutkan dua alasan mengapa filter pita sempit wajib ada di osilator ANDi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang laser fiber dan amplifier. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar laser fiber dan amplifier") dan subbab berikutnya ("Penerapan laser fiber dan amplifier pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail penyolderan elektronik driver dioda pompa tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar laser fiber dan amplifier" sebagai bekal masuk; tanpa bekal itu, laser fiber dan amplifier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan laser fiber dan amplifier pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang laser fiber dan amplifier dengan pakem holografi merekam amplitudo dan fase sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menerapkan Bab 6D dan Bab 10D. <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada laser fiber dan amplifier, kekeliruan khas pembaca adalah tertukar antara laser fiber dan amplifier, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengabaikan kontrol suhu TEC pada dioda pompa yang menggeser panjang gelombang serapan.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan laser fiber dan amplifier pada kasus nyata</h3></summary>
+  <summary><h3>C. Tahap stretcher CFBG, pulse picker AOM, dan pre-amplifier</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 16C mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Tahap stretcher CFBG, pulse picker AOM, dan pre-amplifier</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang laser fiber dan amplifier. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil laser fiber dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merancang peregangan pulsa ke 100 ps menggunakan CFBG kompak, penurunan f_rep ke 200 kHz via AOM, dan penguatan awal bersih menuju tingkat mikrojoule.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan laser fiber dalam sejarah perkembangan pemahaman tentang laser fiber dan amplifier</li>
-    <li>Pokok amplifier pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Ruang lingkup teknis Bab 16C: Tahap stretcher CFBG, pulse picker AOM, dan pre-amplifier.</li>
+
+    <li>Besaran dan konsep utama: CFBG dispersion ~+5 ps², AOM insertion loss, isolasi balik 40 dB.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti laser fiber dan amplifier sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — laser fiber; amplifier — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang laser fiber dan amplifier, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>CFBG dispersion ~+5 ps²; AOM insertion loss; isolasi balik 40 dB; mitigasi ASE.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur laser fiber dan amplifier diringkas oleh pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi laser fiber dan amplifier pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Regangkan pulsa benih terlebih dahulu.</li>
+
+    <li>Turunkan f_rep dengan AOM (rasio 200:1).</li>
+
+    <li>Perkuat ke 2–5 μJ memakai serat PM aktif sebelum masuk tahap akhir.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus laser fiber dari awal sampai akhir: rumusan soal, penerapan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen pada laser fiber dan amplifier, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data laser fiber yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang laser fiber dan amplifier dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Menempatkan AOM setelah pre-amplifier pertama menjaga rasio sinyal-terhadap-derau (OSNR) tinggi sehingga energi ASE antar pulsa dapat ditekan di bawah 2%. Latihan: hitung besar penurunan daya rata-rata tepat sesudah pulse picker.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang laser fiber dan amplifier dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme laser fiber dan amplifier langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model laser fiber dan amplifier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup desain driver elektronik pulsa nanosekon AOM.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme laser fiber dan amplifier langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, laser fiber dan amplifier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model laser fiber dan amplifier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem orde ikatan setengah kali (nb-na); He2 berorde nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil laser fiber dan amplifier sebagai bahan mentahnya.</p>
+  <p>Menghubungkan Bab 3E dan Bab 11A. <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada laser fiber dan amplifier rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang laser fiber dan amplifier. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melupakan pemasangan filter pita spektral setelah pre-amplifier untuk memangkas ASE lebar.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model laser fiber dan amplifier</h3></summary>
+  <summary><h3>D. Penguat daya utama LMA-DCF dan perlindungan end-cap</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 16D mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Penguat daya utama LMA-DCF dan perlindungan end-cap</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang laser fiber dan amplifier. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok laser fiber tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memperkuat pulsa dari beberapa μJ menuju 250 μJ (sebelum rugi kompresor) memakai serat LMA double-clad berdiameter inti 30 μm dengan end-cap terpotong 8°.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang laser fiber dan amplifier</li>
-    <li>Pokok kegagalan model laser fiber pada subbab ini</li>
-    <li>Pokok amplifier pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Ruang lingkup teknis Bab 16D: Penguat daya utama LMA-DCF dan perlindungan end-cap.</li>
+
+    <li>Besaran dan konsep utama: Serat PM-LMA 30/250 μm, pompa dioda 976 nm, end-cap kuarsa.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti laser fiber dan amplifier sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — laser fiber; amplifier — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang laser fiber dan amplifier. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Serat PM-LMA 30/250 μm; pompa dioda 976 nm (~80 W); end-cap kuarsa; B-integral terjaga.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur laser fiber dan amplifier diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi laser fiber dan amplifier pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Batasi panjang serat aktif pendek (~1,5 m) agar SRS dan SPM tetap terkendali.</li>
+
+    <li>Gunakan pompa kontra-propagasi (counter-pumped) agar intensitas puncak hanya berada di ujung keluar serat.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus laser fiber dari awal sampai akhir: rumusan soal, penerapan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP pada laser fiber dan amplifier, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data laser fiber yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang laser fiber dan amplifier dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Skema pompa berlawanan arah (counter-pumping) memotong panjang interaksi nonlinier efektif secara signifikan sehingga menjaga B-integral tetap bersih di bawah batas distorsi spektrum. Latihan: mengapa pompa counter-pumping lebih unggul untuk daya puncak tinggi?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang laser fiber dan amplifier dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan laser fiber dan amplifier pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait laser fiber dan amplifier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis pendinginan mekanis pelat dingin aluminium di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan laser fiber dan amplifier pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, laser fiber dan amplifier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait laser fiber dan amplifier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil laser fiber dan amplifier sebagai bahan mentahnya.</p>
+  <p>Mengaplikasikan Bab 9C dan Bab 11B–11D. <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memompa searah (co-pumping) serat panjang berdaya tinggi yang langsung memicu ledakan SRS merah.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait laser fiber dan amplifier</h3></summary>
+  <summary><h3>E. Kompresi akhir grating transmisi dan verifikasi produksi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 16E mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Kompresi akhir grating transmisi dan verifikasi produksi</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang laser fiber dan amplifier. Pada akhir subbab, pembaca sanggup membedakan laser fiber dari amplifier dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang laser fiber dan amplifier.</p>
+  <p>Mengompresi kembali pulsa 100 ps menjadi ~280 fs menggunakan pasangan grating transmisi dielektrik berrugi rendah (efisiensi &gt; 82%).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait laser fiber dalam sejarah perkembangan pemahaman tentang laser fiber dan amplifier</li>
-    <li>Pokok amplifier pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Ruang lingkup teknis Bab 16E: Kompresi akhir grating transmisi dan verifikasi produksi.</li>
+
+    <li>Besaran dan konsep utama: Efisiensi difraksi grating &gt; 96%/pantulan, 4 pantulan → ~85% efisiensi, output bersih 40 W / 200 μJ..</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti laser fiber dan amplifier sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (laser fiber; amplifier) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang laser fiber dan amplifier umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Efisiensi difraksi grating &gt; 96%/pantulan; 4 pantulan → ~85% efisiensi; output bersih 40 W / 200 μJ.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur laser fiber dan amplifier diringkas oleh pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi laser fiber dan amplifier pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Pasang grating transmisi bebas penyerapan panas di dalam kotak tertutup kedap debu.</li>
+
+    <li>Verifikasi durasi di FROG dan kualitas berkas M² &lt; 1,.</li>
+
+    <li>Jalankan uji ketahanan pabrik.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus laser fiber dari awal sampai akhir: rumusan soal, penerapan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP pada laser fiber dan amplifier, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data laser fiber yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang laser fiber dan amplifier dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Grating transmisi dielektrik modern bebas lapisan logam tahan terhadap daya rata-rata ratusan watt tanpa mengalami pergeseran fokus akibat panas (thermal lensing). Latihan: hitung total rugi efisiensi bila masing-masing pantulan memiliki efisiensi 95%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang laser fiber dan amplifier. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model laser fiber dan amplifier") dan subbab berikutnya ("Sejarah singkat pemahaman tentang laser fiber dan amplifier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tata letak meja optik pabrik dan interlock K3 merujuk Bab 14E.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model laser fiber dan amplifier" sebagai bekal masuk; tanpa bekal itu, laser fiber dan amplifier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang laser fiber dan amplifier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil laser fiber dan amplifier sebagai bahan mentahnya.</p>
+  <p>Menutup studi kasus desain laser fiber industri. <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
 
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang laser fiber dan amplifier</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang laser fiber dan amplifier. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil laser fiber dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang laser fiber dalam sejarah perkembangan pemahaman tentang laser fiber dan amplifier</li>
-    <li>Pokok amplifier pada subbab ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; kerangka kerja terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti laser fiber dan amplifier sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — laser fiber; amplifier — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang laser fiber dan amplifier, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur laser fiber dan amplifier diringkas oleh pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi laser fiber dan amplifier pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus laser fiber dari awal sampai akhir: rumusan soal, penerapan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP pada laser fiber dan amplifier, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data laser fiber yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang laser fiber dan amplifier dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang laser fiber dan amplifier. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait laser fiber dan amplifier") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam laser fiber dan amplifier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait laser fiber dan amplifier" sebagai bekal masuk; tanpa bekal itu, laser fiber dan amplifier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam laser fiber dan amplifier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil laser fiber dan amplifier sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam laser fiber dan amplifier</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laser fiber dan amplifier secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang laser fiber dan amplifier. Pada akhir subbab, pembaca sanggup membedakan laser fiber dari amplifier dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang laser fiber dan amplifier.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam laser fiber dalam sejarah perkembangan pemahaman tentang laser fiber dan amplifier</li>
-    <li>Pokok amplifier pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah laser fiber dan amplifier, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — laser fiber; amplifier — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang laser fiber dan amplifier. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks laser fiber dan amplifier.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada laser fiber dan amplifier, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang laser fiber dan amplifier yang memuat laser fiber: diketahui dan ditanyakan ditulis lebih dulu, pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P diterapkan pada laser fiber dan amplifier baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada laser fiber diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada laser fiber dan amplifier, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang laser fiber dan amplifier. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang laser fiber dan amplifier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang laser fiber dan amplifier" sebagai bekal masuk; tanpa bekal itu, laser fiber dan amplifier kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang laser fiber dan amplifier untuk dipakai pada bab berikutnya, "CPA (chirped pulse amplification)". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai grating berlapis logam emas/perak murah pada daya rata-rata puluhan watt sehingga lapisan terbakar panas.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: CPA (chirped pulse amplification)</h2></summary>
+<summary><h2>Bab 17: Analisis Kegagalan dan Pemecahan Masalah Laser Ultracepat</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Laser Ultracepat dan Laser Fiber" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Laser dan Optika Kuantum). Isi bab bergerak melalui pengertian CPA (chirped pulse amplification) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar CPA (chirped pulse amplification); Bukti, data, dan contoh pendukung CPA (chirped pulse amplification); Penerapan CPA (chirped pulse amplification) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan CPA (chirped pulse amplification) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyediakan panduan praktis diagnosis masalah operasional harian di laboratorium maupun pabrik: gagal mode-locking, multi-pulsing, pelebaran durasi, dan penurunan daya.</p>
 
   <details>
-  <summary><h3>A. Pengertian CPA (chirped pulse amplification) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Diagnosis gagal self-starting dan kehilangan kunci mode</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 17A mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Diagnosis gagal self-starting dan kehilangan kunci mode</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian CPA (chirped pulse amplification). Pada akhir subbab, pembaca sanggup membedakan CPA (chirped pulse amplification) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam CPA (chirped pulse amplification).</p>
+  <p>Menelusuri penyebab utama laser hanya bertahan pada mode CW atau gagal memulai pulsa ketika daya dinyalakan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian CPA (chirped pulse amplification) dalam CPA (chirped pulse amplification)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Ruang lingkup teknis Bab 17A: Diagnosis gagal self-starting dan kehilangan kunci mode.</li>
+
+    <li>Besaran dan konsep utama: Pergeseran polarisasi suhu, debu di optik/SESAM, penurunan daya pompa.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti CPA (chirped pulse amplification) sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Pembaca dikenalkan pada kosakata pokoknya — CPA (chirped pulse amplification) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di CPA (chirped pulse amplification), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pergeseran polarisasi suhu; debu di optik/SESAM; penurunan daya pompa; ketidaksejajaran sudut cermin.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur CPA (chirped pulse amplification) diringkas oleh pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi CPA (chirped pulse amplification) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Periksa daya pompa aktual terhadap ambang lase.</li>
+
+    <li>Bersihkan permukaan cermin/SESAM dengan metode drop-and-drag.</li>
+
+    <li>Periksa kembali posisi waveplate/fokus lensa.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus CPA (chirped pulse amplification) dari awal sampai akhir: rumusan soal, penerapan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P pada CPA (chirped pulse amplification), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data CPA (chirped pulse amplification) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang CPA (chirped pulse amplification) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Penurunan daya pompa hanya 8% akibat penuaan dioda cukup mendorong laser jatuh tepat di bawah ambang KLM/SESAM sehingga hanya memancarkan cahaya CW biasa. Latihan: susun pohon diagnosis 4 langkah untuk kehilangan kunci mode.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini CPA (chirped pulse amplification) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Servis internal modul dioda pompa dikerjakan oleh pabrikan resmi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, CPA (chirped pulse amplification) meletakkan bekal bagi seluruh rangkaian CPA (chirped pulse amplification). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar CPA (chirped pulse amplification)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil CPA (chirped pulse amplification) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar CPA (chirped pulse amplification)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian CPA (chirped pulse amplification). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok CPA (chirped pulse amplification) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam CPA (chirped pulse amplification)</li>
-    <li>Pokok hubungan dasar CPA (chirped pulse amplification) pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: CPA (chirped pulse amplification) dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Pembaca dikenalkan pada kosakata pokoknya — CPA (chirped pulse amplification) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di CPA (chirped pulse amplification), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada CPA (chirped pulse amplification) bertumpu pada pakem cabang ini: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal CPA (chirped pulse amplification) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi CPA (chirped pulse amplification) diambil kasus yang memuat CPA (chirped pulse amplification), lalu CPA (chirped pulse amplification) dikerjakan mengikuti pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data CPA (chirped pulse amplification) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga CPA (chirped pulse amplification) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam CPA (chirped pulse amplification). Ruang subbab sebelumnya ("Pengertian CPA (chirped pulse amplification) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian CPA (chirped pulse amplification) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung CPA (chirped pulse amplification)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan CPA (chirped pulse amplification) dengan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi pembahasan Bab 6 dan Bab 10. <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada CPA (chirped pulse amplification), kekeliruan khas pembaca adalah tertukar antara CPA (chirped pulse amplification) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Langsung memutar seluruh sekrup penyetel cermin rongga secara acak sebelum memeriksa daya pompa dan kebersihan optik.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung CPA (chirped pulse amplification)</h3></summary>
+  <summary><h3>B. Pemecahan masalah multi-pulsing dan pulsa satelit</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 17B mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Pemecahan masalah multi-pulsing dan pulsa satelit</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian CPA (chirped pulse amplification). Pada akhir subbab, pembaca sanggup membedakan CPA (chirped pulse amplification) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam CPA (chirped pulse amplification).</p>
+  <p>Mendeteksi keberadaan dua atau lebih pulsa yang melaju berdekatan (double-pulsing) melalui pemantauan serentak autocorrelator dan spektrum OSA.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam CPA (chirped pulse amplification)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung CPA (chirped pulse amplification) pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Ruang lingkup teknis Bab 17B: Pemecahan masalah multi-pulsing dan pulsa satelit.</li>
+
+    <li>Besaran dan konsep utama: Modulasi keriting periodik di spektrum OSA, puncak samping di autocorrelator, energi terlalu tinggi..</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti CPA (chirped pulse amplification) sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Pembaca dikenalkan pada kosakata pokoknya — CPA (chirped pulse amplification) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di CPA (chirped pulse amplification), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Modulasi keriting periodik di spektrum OSA; puncak samping di autocorrelator; energi terlalu tinggi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur CPA (chirped pulse amplification) diringkas oleh pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi CPA (chirped pulse amplification) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Amati spektrum pada OSA: bila muncul pola garis-garis interferensi halus berjarak tetap Δλ = λ²/(c·Δt), ada dua pulsa terpisah Δt!.</li>
+
+    <li>Turunkan sedikit daya pompa atau ubah titik kerja absorber.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus CPA (chirped pulse amplification) dari awal sampai akhir: rumusan soal, penerapan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP pada CPA (chirped pulse amplification), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data CPA (chirped pulse amplification) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang CPA (chirped pulse amplification) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pola interferensi berjarak Δλ = 0,8 nm pada spektrum 800 nm langsung membuktikan adanya pulsa kembar terpisah jeda waktu Δt = (800×10⁻⁹)² / (3×10⁸ × 0,8×10⁻⁹) ≈ 2,67 ps. Latihan: hitung Δt jika jarak keriting spektrum 2 nm pada 1030 nm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam CPA (chirped pulse amplification). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar CPA (chirped pulse amplification)") dan subbab berikutnya ("Penerapan CPA (chirped pulse amplification) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Deteksi pulsa terpisah &gt; 1 ns menggunakan fotodioda cepat + osiloskop.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar CPA (chirped pulse amplification)" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan CPA (chirped pulse amplification) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil CPA (chirped pulse amplification) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan CPA (chirped pulse amplification) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian CPA (chirped pulse amplification). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai CPA (chirped pulse amplification) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan CPA (chirped pulse amplification) pada kasus nyata dalam CPA (chirped pulse amplification)</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: CPA (chirped pulse amplification) dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Istilah penyusunnya — CPA (chirped pulse amplification) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam CPA (chirped pulse amplification). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada CPA (chirped pulse amplification) bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal CPA (chirped pulse amplification) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi CPA (chirped pulse amplification) diambil kasus yang memuat CPA (chirped pulse amplification), lalu CPA (chirped pulse amplification) dikerjakan mengikuti pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data CPA (chirped pulse amplification) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga CPA (chirped pulse amplification) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini CPA (chirped pulse amplification) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung CPA (chirped pulse amplification)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung CPA (chirped pulse amplification)" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang CPA (chirped pulse amplification)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan CPA (chirped pulse amplification) dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan teori TBP (Bab 1B) dengan alat ukur (Bab 14A). <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada CPA (chirped pulse amplification), kekeliruan khas pembaca adalah tertukar antara CPA (chirped pulse amplification) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Hanya melihat lebar FWHM satu puncak tengah di autocorrelator tanpa memeriksa jendela pindai lebar atau modulasi spektrum OSA.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang CPA (chirped pulse amplification)</h3></summary>
+  <summary><h3>C. Diagnosis pelebaran durasi pulsa pasca-kompresi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 17C mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Diagnosis pelebaran durasi pulsa pasca-kompresi</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian CPA (chirped pulse amplification). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil CPA (chirped pulse amplification) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengidentifikasi apakah pulsa yang melonggar disebabkan salah jarak grating, sisa TOD tinggi, B-integral berlebih, atau penyempitan gain.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang CPA (chirped pulse amplification) dalam CPA (chirped pulse amplification)</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Ruang lingkup teknis Bab 17C: Diagnosis pelebaran durasi pulsa pasca-kompresi.</li>
+
+    <li>Besaran dan konsep utama: Kurva simetris lebar, ekor satelit satu sisi, sayap lebar kompleks.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: CPA (chirped pulse amplification) dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — holografi merekam amplitudo dan fase sekaligus. Istilah penyusunnya — CPA (chirped pulse amplification) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam CPA (chirped pulse amplification). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kurva simetris lebar (GDD); ekor satelit satu sisi (TOD); sayap lebar kompleks (B-integral / SPM).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada CPA (chirped pulse amplification) bertumpu pada pakem cabang ini: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal CPA (chirped pulse amplification) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Sesuaikan jarak grating kompresor terlebih dahulu.</li>
+
+    <li>Bila tetap ada riak asimetris, periksa sudut grating terhadap stretcher (TOD).</li>
+
+    <li>Bila muncul pedestal lebar, evaluasi energi/B-integral penguat.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi CPA (chirped pulse amplification) diambil kasus yang memuat CPA (chirped pulse amplification), lalu CPA (chirped pulse amplification) dikerjakan mengikuti pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data CPA (chirped pulse amplification) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga CPA (chirped pulse amplification) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pengamatan FROG membedakan dengan tegas apakah distorsi berbentuk parabola simetris (GDD murni yang mudah diperbaiki) atau berbentuk huruf S/kubik (TOD/SPM yang butuh kalibrasi lebih dalam). Latihan: rancang tindakan perbaikan untuk 3 gejala bentuk pulsa.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini CPA (chirped pulse amplification) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan CPA (chirped pulse amplification) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pemodelan rekonstruksi fase lanjutan dibahas pada Bab 14B.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan CPA (chirped pulse amplification) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan CPA (chirped pulse amplification)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan CPA (chirped pulse amplification) dengan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan CPA (chirped pulse amplification)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian CPA (chirped pulse amplification). Pada akhir subbab, pembaca sanggup membedakan CPA (chirped pulse amplification) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam CPA (chirped pulse amplification).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan CPA (chirped pulse amplification) dalam CPA (chirped pulse amplification)</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti CPA (chirped pulse amplification) sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Unsur istilah yang menyusunnya (CPA (chirped pulse amplification)) diurai lebih dulu, sebab kekeliruan pada CPA (chirped pulse amplification) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur CPA (chirped pulse amplification) diringkas oleh pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi CPA (chirped pulse amplification) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus CPA (chirped pulse amplification) dari awal sampai akhir: rumusan soal, penerapan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis pada CPA (chirped pulse amplification), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data CPA (chirped pulse amplification) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang CPA (chirped pulse amplification) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini CPA (chirped pulse amplification) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang CPA (chirped pulse amplification)" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal CPA (chirped pulse amplification) untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification)". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil CPA (chirped pulse amplification) sebagai bahan mentahnya.</p>
+  <p>Mengintegrasikan Bab 2D, Bab 4B, dan Bab 7C. <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada CPA (chirped pulse amplification) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam CPA (chirped pulse amplification). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem holografi merekam amplitudo dan fase sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyalahkan usia kristal penguat ketika sebenarnya hanya posisi meja translasi kompresor yang bergeser setengah milimeter.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Identifikasi kerusakan optik akibat debu dan kondensasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 17D mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Identifikasi kerusakan optik akibat debu dan kondensasi</em>.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membedakan bekas hangus titik debu pada cermin/kaca (catastrophic pinpoint damage) dari penurunan pelapisan merata atau keretakan ujung serat.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Ruang lingkup teknis Bab 17D: Identifikasi kerusakan optik akibat debu dan kondensasi.</li>
+
+    <li>Besaran dan konsep utama: Bintik putih/hitam pada cermin, lonjakan rugi daya, kenaikan suhu lokal.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bintik putih/hitam pada cermin; lonjakan rugi daya; kenaikan suhu lokal; penurunan mode M².</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Periksa setiap cermin dan lensa menggunakan senter LED sudut miring di ruangan redup.</li>
+
+    <li>Segera ganti komponen yang berbekas hangus karena titik kotor menyerap panas berlipat pada tembakan berikutnya.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebutir debu berukuran 5 μm yang jatuh di atas cermin kompresor berenergi tinggi sanggup memicu percikan plasma lokal dan merusak lapisan dielektrik seluas milimeter dalam beberapa detik. Latihan: sebutkan 3 kebiasaan bersih wajib di laboratorium laser.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur pembersihan optik presisi memakai pelarut kelas spektroskopi (aseton/metanol murni).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mendukung pemeliharaan keandalan sistem berenergi tinggi. <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Meniup debu pada lensa optik laser menggunakan udara mulut yang justru menyemprotkan uap air dan residu organik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pengelolaan log kinerja dan pemeliharaan preventif</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 17E mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Pengelolaan log kinerja dan pemeliharaan preventif</em>.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membangun lembar catatan rutin (daya, f_rep, Δλ, τ_p, suhu chiller, dan jam kerja dioda) guna mendeteksi penurunan kinerja jauh sebelum terjadi henti total.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Ruang lingkup teknis Bab 17E: Pengelolaan log kinerja dan pemeliharaan preventif.</li>
+
+    <li>Besaran dan konsep utama: Baseline data, tren arus pompa konstan, kalibrasi berkala sensor.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Baseline data; tren arus pompa konstan; kalibrasi berkala sensor; jadwal penggantian filter air.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Catat lima parameter utama setiap minggu.</li>
+
+    <li>Bandingkan terhadap data baseline saat sistem baru lulus uji.</li>
+
+    <li>Jadwalkan servis sebelum arus pompa menembus 90% batas maksimum.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tren kenaikan arus pompa sebesar 1% per bulan untuk mempertahankan daya keluaran tetap 40 W menjadi indikator dini penurunan transparansi salah satu kaca pelindung atau penuaan pompa. Latihan: buat templat tabel log mingguan 1 halaman.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Manajemen aset industri penuh berada di ranah Perawatan Mesin.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup bab pemecahan masalah menuju rangkuman akhir Bab 18. <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menunggu laser mati total baru mulai mencari catatan baseline performa awal.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification)</h2></summary>
+<summary><h2>Bab 18: Ringkasan Akhir, Konsistensi Notasi, dan Jembatan Kurikulum</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Laser Ultracepat dan Laser Fiber" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Laser dan Optika Kuantum). Isi bab bergerak melalui pengertian CPA (chirped pulse amplification) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar CPA (chirped pulse amplification); Bukti, data, dan contoh pendukung CPA (chirped pulse amplification); Penerapan CPA (chirped pulse amplification) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup ini merangkum seluruh persamaan inti laser ultracepat dan laser fiber, menjaga batas cakupan lintas buku, serta mengarahkan pembaca ke riset optika modern.</p>
 
   <details>
-  <summary><h3>A. Pengertian CPA (chirped pulse amplification) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Lembar rujukan persamaan fundamental Buku 29</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 18A mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Lembar rujukan persamaan fundamental Buku 29</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil CPA (chirped pulse amplification) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghimpun dalam satu panduan ringkas persamaan utama: TBP, P_peak, GDD pelebaran pulsa, L_D, L_NL, bilangan soliton N, dan bilangan V serat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian CPA (chirped pulse amplification) dalam parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Ruang lingkup teknis Bab 18A: Lembar rujukan persamaan fundamental Buku 29.</li>
+
+    <li>Besaran dan konsep utama: TBP, P_peak ≈ 0,94·E_p/τ_p, L_D.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti CPA (chirped pulse amplification) sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Unsur istilah yang menyusunnya (CPA (chirped pulse amplification)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>TBP = τ·Δν; P_peak ≈ 0,94·E_p/τ_p; L_D = T₀²/|β₂|; L_NL = 1/(γP₀); N = √(L_D/L_NL); V = 2πaNA/λ.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur CPA (chirped pulse amplification) diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi CPA (chirped pulse amplification) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Pastikan keseragaman definisi T₀ vs τ_FWHM di semua perhitungan.</li>
+
+    <li>Periksa satuan konsisten (fs, ps, fs²/mm, W⁻¹·km⁻¹).</li>
+
+    <li>Lakukan uji dimensi sebelum memasukkan angka.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus CPA (chirped pulse amplification) dari awal sampai akhir: rumusan soal, penerapan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 pada CPA (chirped pulse amplification), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data CPA (chirped pulse amplification) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang CPA (chirped pulse amplification) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Konsistensi faktor 1,665 (Gaussian) dan 1,763 (sech²) menghindarkan kesalahan perhitungan durasi dan panjang dispersi yang sangat lazim ditemui. Latihan: buktikan kesetaraan satuan fs²/mm dengan s²/m.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memuat tabel nilai Sellmeier spesifik tiap merek kaca.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, CPA (chirped pulse amplification) meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar CPA (chirped pulse amplification)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil CPA (chirped pulse amplification) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar CPA (chirped pulse amplification)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification). Pada akhir subbab, pembaca sanggup membedakan CPA (chirped pulse amplification) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification)</li>
-    <li>Pokok hubungan dasar CPA (chirped pulse amplification) pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: CPA (chirped pulse amplification) dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — holografi merekam amplitudo dan fase sekaligus. Pembaca dikenalkan pada kosakata pokoknya — CPA (chirped pulse amplification) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada CPA (chirped pulse amplification) bertumpu pada pakem cabang ini: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal CPA (chirped pulse amplification) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification) diambil kasus yang memuat CPA (chirped pulse amplification), lalu CPA (chirped pulse amplification) dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data CPA (chirped pulse amplification) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga CPA (chirped pulse amplification) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian CPA (chirped pulse amplification) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian CPA (chirped pulse amplification) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung CPA (chirped pulse amplification)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification) dengan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Merangkum inti seluruh Bab 1–17 sesuai Agrawal (2019) &amp; Saleh &amp; Teich (2019). <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada CPA (chirped pulse amplification), kekeliruan khas pembaca adalah tertukar antara CPA (chirped pulse amplification) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyalin rumus L_D dari dua buku berbeda tanpa memeriksa apakah memakai T₀ atau τ_FWHM.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung CPA (chirped pulse amplification)</h3></summary>
+  <summary><h3>B. Peta perbandingan rezim: CW vs Nanosekon vs Femtosekon</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 18B mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Peta perbandingan rezim: CW vs Nanosekon vs Femtosekon</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification). Pada akhir subbab, pembaca sanggup membedakan CPA (chirped pulse amplification) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification).</p>
+  <p>Mengukuhkan intuisi fisik perbandingan lima sumbu: durasi, daya puncak, interaksi material (termal vs dingin), lebar spektrum, dan aplikasi utama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung CPA (chirped pulse amplification) pada subbab ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dimensi hitung terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Ruang lingkup teknis Bab 18B: Peta perbandingan rezim: CW vs Nanosekon vs Femtosekon.</li>
+
+    <li>Besaran dan konsep utama: CW, Q-switched ns, Mode-locked fs.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: CPA (chirped pulse amplification) dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Unsur istilah yang menyusunnya (CPA (chirped pulse amplification)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>CW (t→∞, termal); Q-switched ns (kW–MW, semi-termal); Mode-locked fs (GW–PW, ablasi dingin &amp; nonlinier).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada CPA (chirped pulse amplification) bertumpu pada pakem cabang ini: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal CPA (chirped pulse amplification) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Gunakan perbandingan skala logaritmik durasi dan daya puncak untuk langsung memetakan mekanisme fisik dominan di setiap aplikasi.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification) diambil kasus yang memuat CPA (chirped pulse amplification), lalu CPA (chirped pulse amplification) dikerjakan mengikuti pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data CPA (chirped pulse amplification) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga CPA (chirped pulse amplification) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada energi pulsa sama sebesar 1 mJ, laser nanosekon 10 ns memberi daya puncak 100 kW, sedangkan laser femtosekon 100 fs memberi daya puncak 10 GW—seratus ribu kali lipat lebih dahsyat! Latihan: sebutkan satu keunggulan CW yang tak tergantikan oleh laser fs.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar CPA (chirped pulse amplification)") dan subbab berikutnya ("Penerapan CPA (chirped pulse amplification) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemrosesan pengelasan laser kontinu pelat kapal (milik Buku 46 Teknik Mesin).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar CPA (chirped pulse amplification)" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan CPA (chirped pulse amplification) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification) dengan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan CPA (chirped pulse amplification) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification). Pada akhir subbab, pembaca sanggup membedakan CPA (chirped pulse amplification) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan CPA (chirped pulse amplification) pada kasus nyata dalam parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification)</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah CPA (chirped pulse amplification), dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Unsur istilah yang menyusunnya (CPA (chirped pulse amplification)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks CPA (chirped pulse amplification).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada CPA (chirped pulse amplification), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification) yang memuat CPA (chirped pulse amplification): diketahui dan ditanyakan ditulis lebih dulu, pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP diterapkan pada CPA (chirped pulse amplification) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada CPA (chirped pulse amplification) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada CPA (chirped pulse amplification), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung CPA (chirped pulse amplification)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung CPA (chirped pulse amplification)" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai CPA (chirped pulse amplification)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyatukan konteks besar seluruh buku. <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada CPA (chirped pulse amplification) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menganggap makin pendek durasi pulsa selalu makin baik untuk setiap aplikasi industri tanpa memedulikan biaya dan kebutuhan termal.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai CPA (chirped pulse amplification)</h3></summary>
+  <summary><h3>C. Keterkaitan lintas buku: Laser Ultracepat → Optika Nonlinier → Interferometri</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 18C mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Keterkaitan lintas buku: Laser Ultracepat → Optika Nonlinier → Interferometri</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil CPA (chirped pulse amplification) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menunjukkan benang merah konseptual di dalam rumpun Laser dan Optika Kuantum menuju Buku 30 (Optika Nonlinier) dan Buku 31 (Interferometri Laser).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai CPA (chirped pulse amplification) dalam parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification)</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Ruang lingkup teknis Bab 18C: Keterkaitan lintas buku: Laser Ultracepat → Optika Nonlinier → Interferometri.</li>
+
+    <li>Besaran dan konsep utama: Pembangkit pulsa intens.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti CPA (chirped pulse amplification) sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Istilah penyusunnya — CPA (chirped pulse amplification) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pembangkit pulsa intens (Buku 29) → efek χ⁽²⁾/χ⁽³⁾ &amp; harmonik (Buku 30) → metrologi presisi &amp; frekuensi comb (Buku 31).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur CPA (chirped pulse amplification) diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi CPA (chirped pulse amplification) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Petakan bagaimana setiap konsep pada buku ini langsung menjadi alat kerja di dua buku berikutnya dalam rumpun yang sama.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus CPA (chirped pulse amplification) dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada CPA (chirped pulse amplification), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data CPA (chirped pulse amplification) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang CPA (chirped pulse amplification) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tanpa daya puncak tinggi pulsa femtosekon dari Buku 29, efisiensi generasi harmonik (SHG/THG) di Buku 30 dan metrologi frekuensi comb di Buku 31 tidak akan mungkin tercapai. Latihan: buat peta konsep penghubung ketiga buku tersebut.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification). Ruang subbab sebelumnya ("Penerapan CPA (chirped pulse amplification) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Topik optika kuantum lanjut (entanglement/squeezed light) dibahas pada buku khusus berikutnya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan CPA (chirped pulse amplification) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang CPA (chirped pulse amplification)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil CPA (chirped pulse amplification) sebagai bahan mentahnya.</p>
+  <p>Menjaga kesinambungan kurikulum rumpun Laser dan Optika Kuantum. <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada CPA (chirped pulse amplification) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mempelajari CPA, SHG, dan interferometri sebagai pulau terpisah tanpa melihat keterhubungan intensitas dan koherensinya.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang CPA (chirped pulse amplification)</h3></summary>
+  <summary><h3>D. Tinjauan ulang miskonsepsi utama laser ultracepat dan fiber</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 18D mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Tinjauan ulang miskonsepsi utama laser ultracepat dan fiber</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai CPA (chirped pulse amplification) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Meluruskan kekeliruan umum seputar daya puncak vs rata-rata, efek GDD vs kehilangan spektrum, kacamata pelindung, dan ambang kerusakan optik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang CPA (chirped pulse amplification) dalam parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification)</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Ruang lingkup teknis Bab 18D: Tinjauan ulang miskonsepsi utama laser ultracepat dan fiber.</li>
+
+    <li>Besaran dan konsep utama: Mitos daya rata-rata kecil, mitos GDD membuang frekuensi, mitos laser fiber kebal nonlinier.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: CPA (chirped pulse amplification) dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (CPA (chirped pulse amplification)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Mitos daya rata-rata kecil = aman; mitos GDD membuang frekuensi; mitos laser fiber kebal nonlinier; mitos soliton di dispersi normal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada CPA (chirped pulse amplification) bertumpu pada pakem cabang ini: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal CPA (chirped pulse amplification) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Bandingkan tiap pernyataan mitos dengan bukti kuantitatif dari bab terkait agar pembaca memiliki intuisi rekayasa tajam.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification) diambil kasus yang memuat CPA (chirped pulse amplification), lalu CPA (chirped pulse amplification) dikerjakan mengikuti pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data CPA (chirped pulse amplification) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga CPA (chirped pulse amplification) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pemahaman bahwa laser 1 W femtosekon bisa seketika merusak mata dan kaca optik menghindarkan kecelakaan mahal di laboratorium riset. Latihan: rangkum 3 aturan emas keamanan bagi pengguna baru.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai CPA (chirped pulse amplification)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menggantikan pelatihan sertifikasi Laser Safety Officer resmi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai CPA (chirped pulse amplification)" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam CPA (chirped pulse amplification)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification) dengan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam CPA (chirped pulse amplification)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan CPA (chirped pulse amplification) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification). Pada akhir subbab, pembaca sanggup membedakan CPA (chirped pulse amplification) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam CPA (chirped pulse amplification) dalam parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification)</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti CPA (chirped pulse amplification) sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Pembaca dikenalkan pada kosakata pokoknya — CPA (chirped pulse amplification) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur CPA (chirped pulse amplification) diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi CPA (chirped pulse amplification) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus CPA (chirped pulse amplification) dari awal sampai akhir: rumusan soal, penerapan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen pada CPA (chirped pulse amplification), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data CPA (chirped pulse amplification) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang CPA (chirped pulse amplification) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang CPA (chirped pulse amplification)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang CPA (chirped pulse amplification)" sebagai bekal masuk; tanpa bekal itu, CPA (chirped pulse amplification) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada CPA (chirped pulse amplification) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang pulsa femtosekon". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil CPA (chirped pulse amplification) sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 19: Sejarah perkembangan pemahaman tentang pulsa femtosekon</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Laser Ultracepat dan Laser Fiber" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Laser dan Optika Kuantum). Isi bab bergerak melalui mekanisme pulsa femtosekon langkah demi langkah; Batas keabsahan dan kegagalan model pulsa femtosekon; Pertanyaan terbuka terkait pulsa femtosekon; Sejarah singkat pemahaman tentang pulsa femtosekon. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang pulsa femtosekon sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme pulsa femtosekon langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pulsa femtosekon. Pada akhir subbab, pembaca sanggup membedakan pulsa femtosekon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang pulsa femtosekon.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pulsa femtosekon langkah demi langkah dalam sejarah perkembangan pemahaman tentang pulsa femtosekon</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pulsa femtosekon dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Pembaca dikenalkan pada kosakata pokoknya — pulsa femtosekon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang pulsa femtosekon, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pulsa femtosekon bertumpu pada pakem cabang ini: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pulsa femtosekon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang pulsa femtosekon diambil kasus yang memuat pulsa femtosekon, lalu pulsa femtosekon dikerjakan mengikuti pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pulsa femtosekon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pulsa femtosekon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang pulsa femtosekon dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pulsa femtosekon meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang pulsa femtosekon. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pulsa femtosekon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang pulsa femtosekon dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperkuat literasi teknis lintas Bab 1–17. <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pulsa femtosekon, kekeliruan khas pembaca adalah tertukar antara pulsa femtosekon dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menilai bahaya atau kekuatan laser femtosekon hanya dari label angka watt rata-rata di bodi mesin.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model pulsa femtosekon</h3></summary>
+  <summary><h3>E. Audit akhir kesiapan naskah dan keterlacakan rujukan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 18E mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Audit akhir kesiapan naskah dan keterlacakan rujukan</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pulsa femtosekon. Pada akhir subbab, pembaca sanggup membedakan pulsa femtosekon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang pulsa femtosekon.</p>
+  <p>Memverifikasi keutuhan daftar pustaka primer, tidak adanya klaim tanpa sumber, serta konsistensi istilah baku Bahasa Indonesia sepanjang 18 bab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang pulsa femtosekon</li>
-    <li>Pokok kegagalan model pulsa femtosekon pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Ruang lingkup teknis Bab 18E: Audit akhir kesiapan naskah dan keterlacakan rujukan.</li>
+
+    <li>Besaran dan konsep utama: Agrawal, standar K3 ANSI Z136.1 / IEC 60825-1, istilah teknis baku..</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pulsa femtosekon, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Pembaca dikenalkan pada kosakata pokoknya — pulsa femtosekon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang pulsa femtosekon, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Agrawal (2019), Saleh &amp; Teich (2019/2020); standar K3 ANSI Z136.1 / IEC 60825-1; istilah teknis baku.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pulsa femtosekon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pulsa femtosekon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Periksa ulang setiap rumus kunci, hasil contoh angka, dan batas cakupan medis (menolak pembahasan bedah klinis bidang 05) sebelum memulai penulisan naskah penuh.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang pulsa femtosekon yang memuat pulsa femtosekon: diketahui dan ditanyakan ditulis lebih dulu, pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan diterapkan pada pulsa femtosekon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pulsa femtosekon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pulsa femtosekon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pemeriksaan akhir menjamin seluruh persamaan dispersi, soliton, dan CPA konsisten penuh dengan edisi mutakhir buku rujukan utama. Latihan: buat daftar 10 diagram kunci untuk naskah akhir Buku 29.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang pulsa femtosekon. Ruang subbab sebelumnya ("Mekanisme pulsa femtosekon langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tata letak dan cetak buku akhir di luar lingkup blueprint.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pulsa femtosekon langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pulsa femtosekon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait pulsa femtosekon</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pulsa femtosekon. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pulsa femtosekon dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pulsa femtosekon dalam sejarah perkembangan pemahaman tentang pulsa femtosekon</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pulsa femtosekon dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Unsur istilah yang menyusunnya (pulsa femtosekon) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang pulsa femtosekon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pulsa femtosekon bertumpu pada pakem cabang ini: orde ikatan setengah kali (nb-na); He2 berorde nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pulsa femtosekon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang pulsa femtosekon diambil kasus yang memuat pulsa femtosekon, lalu pulsa femtosekon dikerjakan mengikuti pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pulsa femtosekon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pulsa femtosekon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang pulsa femtosekon. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pulsa femtosekon") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pulsa femtosekon" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pulsa femtosekon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang pulsa femtosekon dengan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang pulsa femtosekon</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pulsa femtosekon. Pada akhir subbab, pembaca sanggup membedakan pulsa femtosekon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang pulsa femtosekon.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pulsa femtosekon dalam sejarah perkembangan pemahaman tentang pulsa femtosekon</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pulsa femtosekon, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Unsur istilah yang menyusunnya (pulsa femtosekon) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang pulsa femtosekon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pulsa femtosekon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pulsa femtosekon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang pulsa femtosekon yang memuat pulsa femtosekon: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen diterapkan pada pulsa femtosekon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pulsa femtosekon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pulsa femtosekon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang pulsa femtosekon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pulsa femtosekon") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pulsa femtosekon" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pulsa femtosekon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan pulsa femtosekon</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pulsa femtosekon. Pada akhir subbab, pembaca sanggup membedakan pulsa femtosekon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang pulsa femtosekon.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pulsa femtosekon dalam sejarah perkembangan pemahaman tentang pulsa femtosekon</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pulsa femtosekon dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Pembaca dikenalkan pada kosakata pokoknya — pulsa femtosekon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang pulsa femtosekon, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pulsa femtosekon bertumpu pada pakem cabang ini: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pulsa femtosekon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang pulsa femtosekon diambil kasus yang memuat pulsa femtosekon, lalu pulsa femtosekon dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pulsa femtosekon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pulsa femtosekon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang pulsa femtosekon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pulsa femtosekon") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pulsa femtosekon" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pulsa femtosekon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang pulsa femtosekon dengan pakem holografi merekam amplitudo dan fase sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup persiapan produksi Buku 29 sebelum subbab verifikasi notasi akhir (Bab 18F). <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pulsa femtosekon, kekeliruan khas pembaca adalah tertukar antara pulsa femtosekon dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memasukkan rincian bedah klinis LASIK yang secara tegas berada di luar cakupan Fisika (milik bidang 05 Kedokteran).</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam pulsa femtosekon</h3></summary>
+  <summary><h3>F. Daftar periksa notasi simbol dan konstanta optik SI</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus Bab 18F mengkaji teori, besaran ukur SI, serta batasan praktis pada topik <em>Daftar periksa notasi simbol dan konstanta optik SI</em>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pulsa femtosekon. Pada akhir subbab, pembaca sanggup membedakan pulsa femtosekon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang pulsa femtosekon.</p>
+  <p>Menjamin keseragaman penuh penulisan simbol (τ_FWHM, Δν, β₂, D, γ, L_D, L_NL, N, V, M²) di seluruh naskah akhir.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pulsa femtosekon dalam sejarah perkembangan pemahaman tentang pulsa femtosekon</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Ruang lingkup teknis Bab 18F: Daftar periksa notasi simbol dan konstanta optik SI.</li>
+
+    <li>Besaran dan konsep utama: c, satuan GDD.</li>
+
+    <li>Analisis dispersi, batas nonlinier, dan verifikasi parameter pada sistem nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pulsa femtosekon sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — pulsa femtosekon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang pulsa femtosekon. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>c = 2,998×10⁸ m/s; satuan GDD (fs²), β₂ (fs²/mm atau ps²/km), D (ps/nm·km), n₂ (m²/W).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pulsa femtosekon diringkas oleh pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pulsa femtosekon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Pisahkan tegas indeks bias nonlinier n₂ (m²/W) dari bilangan soliton N.</li>
+
+    <li>Gunakan subskrip konsisten untuk ω₀ (pembawa) dan Ω (offset).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pulsa femtosekon dari awal sampai akhir: rumusan soal, penerapan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP pada pulsa femtosekon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pulsa femtosekon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pulsa femtosekon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Glosarium simbol seragam menghindarkan kebingungan klasik antara tanda D dan β₂ maupun antara parameter Gaussian dan sech². Latihan: susun tabel glosarium mini berisi 12 simbol utama Buku 29.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang pulsa femtosekon. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pulsa femtosekon") dan subbab berikutnya ("Sintesis sementara mengenai pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tipografi rumus LaTeX akhir ditangani pada tahap penerbitan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pulsa femtosekon" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pulsa femtosekon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pulsa femtosekon sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai pulsa femtosekon</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pulsa femtosekon secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pulsa femtosekon. Pada akhir subbab, pembaca sanggup membedakan pulsa femtosekon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang pulsa femtosekon.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai pulsa femtosekon dalam sejarah perkembangan pemahaman tentang pulsa femtosekon</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pulsa femtosekon, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — pulsa femtosekon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang pulsa femtosekon, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pulsa femtosekon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pulsa femtosekon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang pulsa femtosekon yang memuat pulsa femtosekon: diketahui dan ditanyakan ditulis lebih dulu, pakem holografi merekam amplitudo dan fase sekaligus diterapkan pada pulsa femtosekon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pulsa femtosekon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pulsa femtosekon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang pulsa femtosekon. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam pulsa femtosekon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam pulsa femtosekon" sebagai bekal masuk; tanpa bekal itu, pulsa femtosekon kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang pulsa femtosekon untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Laser Ultracepat dan Laser Fiber" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Laser dan Optika Kuantum). Isi bab bergerak melalui besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber. Ruang subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup seluruh rangkaian 18 bab (91 subbab) Blueprint Buku 29 berdasarkan Agrawal (2019) dan Saleh &amp; Teich (2019/2020). <strong>Sumber:</strong> Agrawal (2019) &amp; Saleh &amp; Teich (2019/2020).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (orde ikatan setengah kali (nb-na); He2 berorde nol); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber dengan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Laser dan Optika Kuantum. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: laser Ultracepat dan Laser Fiber dengan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menggunakan huruf D sekaligus untuk parameter dispersi serat dan diameter inti serat dalam satu halaman yang sama.</p>
 
   </details>
 
