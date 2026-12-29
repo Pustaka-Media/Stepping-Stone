@@ -166,7 +166,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Triple product nTτ_E (m⁻³ keV s); densitas ion n (m⁻³); suhu ion T (keV); fraksi energi alfa f_α = E_α / Q ≈ 0,20.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dari (1/4) n² ⟨σv⟩ E_α ≥ 3 n k_B T / τ_E (abaikan P_br untuk estimasi awal), diperoleh n T τ_E ≥ 12 k_B T² / (⟨σv⟩ E_α). Evaluasi nilai minimum fungsi T²/⟨σv⟩ terhadap T pada rentang 5–30 keV.</p>
+  <p>Dari (1/4) n² ⟨σv⟩ E_α ≥ 3 n k_B T / τ_E (abaikan P_br untuk estimasi awal), diperoleh n T_keV τ_E ≥ 12 T_keV² / (⟨σv⟩ E_α,keV) (dengan T_keV = k_B T dalam satuan keV sehingga k_B diserap langsung ke dalam satuan energi). Evaluasi nilai minimum fungsi T²/⟨σv⟩ terhadap T pada rentang 5–30 keV.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pada T = 15 keV dengan ⟨σv⟩ ≈ 2,8 × 10⁻²² m³/s dan E_α = 3.520 keV, nilai datar tanpa radiasi menghasilkan nTτ_E ≈ 2,7 × 10²¹ m⁻³ keV s; menyertakan bremsstrahlung dan profil mendekati acuan 3 × 10²¹ m⁻³ keV s [S3]. Latihan: cek ambang pada T = 8 keV dan T = 25 keV.</p>
   <h4>Batas Cakupan</h4>
@@ -313,7 +313,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk keluaran termal rata-rata P_avg = 1.000 MW dari tembakan ICF berenergi E_shot = 100 MJ, diperlukan f_rep = P_avg / E_shot = 10 Hz (~864.000 kapsul per hari).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: W7-X OP2.3 mencatat turnover energi 1,8 GJ selama 360 s (daya injeksi rata-rata ~5 MW) [S3]. Latihan: bandingkan laju produksi kapsul tahunan untuk pembangkit ICF 10 Hz terhadap jumlah tembakan NIF saat ini.</p>
+  <p>Contoh: pembangkit ICF 10 Hz membutuhkan 3,15 × 10⁸ kapsul/tahun (vs ratusan tembakan/tahun di NIF saat ini), sementara stellarator W7-X OP2.3 telah mendemonstrasikan pelepasan kuasi-tunak 360 s berturut-turut dengan turnover energi 1,8 GJ [S3] (rincian daya rata-ratanya dibahas di Bab 6.D).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak melakukan analisis tekno-ekonomi (LCOE) atau proyeksi biaya modal pembangkit.</p>
   <h4>Keterkaitan</h4>
@@ -378,7 +378,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Δ* ψ = R ∂/∂R ((1/R) ∂ψ/∂R) + ∂²ψ/∂Z² = -μ_0 R² p'(ψ) - F(ψ) F'(ψ). Solusi numerik menetapkan batas plasma terakhir tertutup (LCFS) dan lokasi titik-X divertor.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pergeseran Shafranov pusat permukaan fluks ke arah luar sebanding dengan (a/R)(β_p + l_i/2) · a; pada β_p tinggi plasma terdorong ke sisi medan rendah (low-field side). Latihan: tentukan tanda gradien tekanan di sisi dalam vs luar torus terhadap sumbu magnetik.</p>
+  <p>Contoh: untuk tokamak a = 2,0 m, R = 6,2 m (a/R = 0,32), β_p = 1,0, dan l_i = 0,8, faktor (a/R)(β_p + l_i/2) · a/2 ≈ 0,32 × 1,4 × 1,0 ≈ 0,45 m (pergeseran sumbu magnetik ke arah luar R lebih besar). Latihan: tentukan tanda gradien tekanan di sisi dalam vs luar torus terhadap sumbu magnetik.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kode komputasi solver FEM/EFIT secara algoritmik.</p>
   <h4>Keterkaitan</h4>
@@ -483,7 +483,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>τ_E,IPB98(y,2) = 0,0562 · I_p^0,93 · B_T^0,15 · P^(-0,69) · n_19^0,41 · M^0,19 · R^1,97 · ε^0,58 · κ^0,78 (satuan: MA, T, MW, 10¹⁹ m⁻³, m). Perhatikan ketergantungan kuat pada ukuran R hampir kuadratik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: karena τ_E ∝ R^1,97 dan I_p^0,93, menaikkan skala linier mesin 2× (dari seukuran JET R≈3 m ke ITER R≈6,2 m) melompatkan τ_E secara signifikan menuju ~3–4 s. Latihan: evaluasi dampak penggandaan daya pemanas P terhadap τ_E pada parameter lain tetap (efek degradasi P^(-0,69)).</p>
+  <p>Contoh: substitusi parameter ITER tipikal (I_p = 15 MA, B_T = 5,3 T, P = 100 MW, n_19 = 10, M = 2,5, R = 6,2 m, ε = 0,32, κ = 1,7) ke IPB98(y,2) menghasilkan τ_E ≈ 0,0562 × 12,4 × 1,28 × 0,0417 × 2,57 × 1,19 × 36,3 × 0,516 × 1,51 ≈ 3,2–3,4 s. Latihan: evaluasi dampak penggandaan daya pemanas P terhadap τ_E pada parameter lain tetap (efek degradasi P^(-0,69)).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas skenario alternatif I-mode atau QH-mode secara menyeluruh.</p>
   <h4>Keterkaitan</h4>
@@ -753,7 +753,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Dengan daya lintas separatrix P_SOL dan jari-jari mayor R, perkiraan beban panas paralel ≈ P_SOL / (2π R λ_q B_p / B_T). Cek sensitivitas beban puncak terhadap penurunan λ_q.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika P_SOL = 100 MW, R = 6,2 m, dan λ_q melebar dari 1 mm menjadi 5 mm akibat turbulensi tepi atau detachment, maka q_∥ puncak di depan separatrix turun lima kali lipat. Latihan: hitung q_t pada pelat divertor untuk sudut miring 2°.</p>
+  <p>Contoh: untuk P_SOL = 100 MW, R = 6,2 m, λ_q = 1 mm, dan B_p/B_T = 0,25, fluks paralel q_∥ = 100 MW / (2π × 6,2 × 0,001 × 0,25) ≈ 10,3 GW/m²; melebarnya λ_q ke 5 mm menurunkan q_∥ menjadi ≈ 2,05 GW/m². Latihan: hitung q_t pada pelat divertor untuk sudut miring 2°.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kimia plasma netral atau molekul di ruang divertor (dirujuk ke Bab 15).</p>
   <h4>Keterkaitan</h4>
@@ -1028,7 +1028,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung bilangan Atwood A di antarmuka ablator-bahan bakar; pada A ≈ 0,5 dan g ≈ 10¹⁴ m/s², gangguan kecil ber-λ = 20 μm tumbuh beberapa e-foldings hanya dalam ratusan pikodetik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kualitas permukaan kapsul diamond/HDC yang diperbaiki (lebih sedikit cacat void dan tangkai pengisi ultra-halus) menjadi salah satu faktor kunci lonjakan yield NIF dari 5,2 MJ (Feb 2024) menjadi 8,6 MJ (April 2025) [S2]. Latihan: jelaskan mengapa peningkatan simetri laser mengurangi laju mix karbon ke inti.</p>
+  <p>Contoh: pada A = 0,5, g = 10¹⁴ m/s², dan λ = 20 μm (k = 3,14 × 10⁵ m⁻¹), laju pertumbuhan klasik √(Agk) ≈ 1,25 × 10¹⁰ s⁻¹ (waktu e-folding ≈ 80 ps); peningkatan kualitas kapsul diamond/HDC menekan benih awal gangguan sehingga yield NIF melonjak dari 5,2 MJ (Feb 2024) ke 8,6 MJ (April 2025) [S2]. Latihan: jelaskan mengapa peningkatan simetri laser mengurangi laju mix karbon ke inti.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas simulasi hidrodinamika radiasi 3-D (HYDRA/LASNEX).</p>
   <h4>Keterkaitan</h4>
@@ -1193,7 +1193,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pada T_hs ≈ 10 keV, ρλ_α ≈ 0,3 g/cm². Jika ρR_hs ≥ 0,3 g/cm², gelombang nyala menyebar keluar membakar cangkang dingin hingga tercapai fraksi burn-up f_b ≈ ρR / (ρR + 6 g/cm²).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: lonjakan energi NIF dari 1,3 MJ (Agustus 2021, awal burning plasma) ke 3,15 MJ (Desember 2022) dan 8,6 MJ (April 2025) [S2] mencerminkan makin efektifnya perambatan burn wave ke cangkang D-T dingin. Latihan: bandingkan skala waktu burn wave ICF (~tens ps) terhadap durasi pembakaran target ITER (~400 s).</p>
+  <p>Contoh: dengan total massa D-T 0,22 mg dan yield 8,6 MJ pada tembakan NIF April 2025 [S2] (energi penuh ~337 MJ/mg), fraksi burn-up rata-rata ≈ 8,6 / (0,22 × 337) ≈ 0,116 (11,6%), konsisten dengan nilai efektif ρR ≈ 0,8 g/cm² dari rumus f_b = ρR / (ρR + 6). Latihan: bandingkan skala waktu burn wave ICF (~tens ps) terhadap durasi pembakaran target ITER (~400 s).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas model radiasi opacity multi-grup penuh di dalam cangkang padat.</p>
   <h4>Keterkaitan</h4>
@@ -1341,9 +1341,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Laju reaksi pp r_pp (m⁻³ s⁻¹); energi total Q_eff ≈ 26,73 MeV per 4 proton (dikurangi energi neutrino ~2%); rapat daya rata-rata ε_☉ (W/m³).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung rapat daya fusi inti Matahari: L_☉ / V_core ≈ 3,828 × 10²⁶ W / (0,016 V_☉) ≈ 276 W/m³ (dan rata-rata seluruh volume Matahari ≈ 0,27 W/m³!). Bandingkan angka ini dengan rapat daya tokamak (~1–5 MW/m³).</p>
+  <p>Hitung rapat daya fusi inti Matahari: dengan volume Matahari V_☉ = 1,412 × 10²⁷ m³, rapat daya rata-rata zona inti r ≤ 0,25 R_☉ (V_core ≈ 0,0156 V_☉ ≈ 2,20 × 10²⁵ m³) adalah L_☉ / V_core ≈ 17,4 W/m³ (≈ 16,9 W/m³ bila memakai 0,016 V_☉), sedangkan rapat daya puncak tepat di pusat inti mencapai ~276 W/m³ (rata-rata seluruh volume Matahari ≈ 0,27 W/m³). Bandingkan angka ini dengan rapat daya tokamak (~1–5 MW/m³).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: secara mengejutkan, per meter kubik inti Matahari menghasilkan daya lebih kecil daripada tumpukan kompos hangat (~276 W/m³), namun karena volumenya raksasa, daya totalnya mencapai 3,83 × 10²⁶ W. Latihan: hitung rasio rapat daya tokamak D-T (2 MW/m³) terhadap inti Matahari.</p>
+  <p>Contoh: secara mengejutkan, per meter kubik inti Matahari menghasilkan daya lebih kecil daripada tumpukan kompos hangat (rata-rata zona inti ~17 W/m³, puncak tepat di pusat ~276 W/m³), namun karena volumenya raksasa, daya totalnya mencapai 3,83 × 10²⁶ W. Latihan: hitung rasio rapat daya tokamak D-T (2 MW/m³) terhadap inti Matahari.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas cabang pp-II, pp-III, dan spektroskopi neutrino surya secara rinci (rujuk Buku 03 / cabang Fisika Nuklir).</p>
   <h4>Keterkaitan</h4>
@@ -1446,9 +1446,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penampang Thomson σ_T = 6,65 × 10⁻²⁹ m²; pergeseran panjang gelombang Δλ/λ_0 ≈ √(2k_BT_e / m_ec²) sin(θ/2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk hamburan tegak lurus (θ = 90°) dengan λ_0 = 1.064 nm dan T_e = 10 keV, hitung pelebaran termal Δλ ≈ 1.064 × 0,14 × 0,707 ≈ 105 nm (sangat lebar dan mudah dipisahkan filter polikromator).</p>
+  <p>Untuk hamburan tegak lurus (θ = 90°) dengan λ_0 = 1.064 nm dan T_e = 10 keV, hitung pelebaran termal dengan k_B T_e = 10 keV dan m_e c² = 511 keV, √(2 × 10 / 511) ≈ 0,198 sehingga setengah-lebar Doppler 1/e adalah Δλ ≈ 1.064 × 0,198 × 0,707 ≈ 149 nm (sangat lebar dan mudah dipisahkan filter polikromator).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: profil Thomson scattering memungkinkan pengukuran langsung 'pedestal' tepi H-mode selebar beberapa sentimeter dengan ketepatan suhu ratusan eV. Latihan: hitung rasio sinyal hamburan terhadap radiasi bremsstrahlung latar saat densitas meningkat.</p>
+  <p>Contoh: pada T_e = 5 keV (pedestal tepi H-mode), θ = 90°, dan λ_0 = 1.064 nm, pelebaran setengah-lebar 1/e menjadi Δλ ≈ 1.064 × √(10/511) × 0,707 ≈ 105 nm (vs ~149 nm pada inti 10 keV). Latihan: hitung rasio sinyal hamburan terhadap radiasi bremsstrahlung latar saat densitas meningkat.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas desain laser pulsa daya tinggi atau pelapisan jendela safir tahan radiasi secara mekanik.</p>
   <h4>Keterkaitan</h4>
@@ -1468,7 +1468,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Δφ ≈ (e² λ / (4π ε_0 m_e c²)) ∫ n_e(l) dl. Untuk memetakan profil densitas, reflektometri menyapu frekuensi f dari puluhan hingga ratusan GHz dan mengukur waktu tunda pantulan (time-of-flight).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada plasma D-T, interferometri dua-panjang-gelombang dipakai untuk mengkompensasi getaran mekanik ruang vakum sehingga kontrol densitas terhadap batas Greenwald (Bab 8.B) tetap akurat. Latihan: hitung f_pe maksimum yang diperlukan reflektometri untuk menembus inti 1,0 × 10²⁰ m⁻³.</p>
+  <p>Contoh: untuk interferometer CO₂ (λ = 10,6 μm) melintasi jalur L = 4 m pada n̄_e = 1,0 × 10²⁰ m⁻³, pergeseran fasa Δφ = (2,82 × 10⁻¹⁵) × (1,06 × 10⁻⁵) × (4 × 10²⁰) ≈ 12,0 rad (≈ 1,9 fringe penuh). Latihan: hitung f_pe maksimum yang diperlukan reflektometri untuk menembus inti 1,0 × 10²⁰ m⁻³.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak merinci inversi Abel numerik untuk mengubah integral chord menjadi profil radial.</p>
   <h4>Keterkaitan</h4>
@@ -1488,7 +1488,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pergeseran sentral Δλ / λ_0 = v_φ / c; lebar setengah maksimum FWHM = λ_0 √(8 ln2 · k_B T_i / (m_imp c²)). Pengukuran pada ion ringan meminimalkan efek Zeeman dan Stark.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: CXRS merupakan alat utama untuk memastikan abu helium benar-benar terpompa keluar menuju divertor serta memverifikasi apakah T_i ≈ T_e di inti. Latihan: hitung pergeseran panjang gelombang garis He II (468,6 nm) akibat rotasi toroidal v_φ = 300 km/s.</p>
+  <p>Contoh: untuk garis emisi C VI (λ_0 = 529,1 nm, A = 12) pada T_i = 10 keV, FWHM = 529,1 × √(8 ln2 × 10 / (12 × 931.500)) ≈ 1,17 nm — terukur jelas oleh spektrometer resolusi tinggi sekaligus melacak rasio abu helium. Latihan: hitung pergeseran panjang gelombang garis He II (468,6 nm) akibat rotasi toroidal v_φ = 300 km/s.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kalkulasi koefisien emisi atomik efektif (ADAS).</p>
   <h4>Keterkaitan</h4>
