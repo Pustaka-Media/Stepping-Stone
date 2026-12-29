@@ -2,1284 +2,1277 @@
 
 <h2>Daftar Bab Buku 25</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku ini membahas prinsip penginderaan jarak optik berbasis fotonika: dToF, iToF/phase-shift, FMCW LiDAR, sumber laser 905/1550 nm, persamaan jangkauan LiDAR, detektor PIN/APD/SPAD/SiPM, derau/SNR, pemindaian berkas, TCSPC, kalibrasi, pemrosesan point cloud dasar, keamanan mata IEC 60825-1, serta aplikasi kendaraan otonom dan drone. Interferometri jarak presisi dibahas di rumpun Laser dan Optika Kuantum (Buku 26-27).</p>
+<p><strong>Batas Cakupan:</strong> Prinsip <em>time-of-flight</em> (ToF) langsung dan tak langsung, lidar koheren <em>frequency-modulated continuous-wave</em> (FMCW), sumber laser berpulsa dan ter-<em>chirp</em>, mekanisme pemindaian berkas (mekanis, MEMS, <em>flash</em>, OPA), optik penerima, detektor APD dan SPAD, TDC/histogram foton, pemrosesan sinyal jarak dan <em>full-waveform</em>, kalibrasi radiometrik/<em>boresight</em>, serta keselamatan mata laser (IEC 60825-1). <strong>TIDAK</strong> membahas interferometri jarak presisi skala sub-panjang gelombang berbasis rongga optik atau kunci frekuensi (dibahas di cabang Laser dan Optika Kuantum, Buku 26 dst.), teori pandu gelombang serat dasar (Buku 19), sensor serat optik FBG/interferometer/terdistribusi (Buku 24), maupun perancangan mekanik kendaraan otonom (Bidang 02) dan algoritma persepsi pembelajaran mendalam (Bidang 08).</p>
 
-<details>
-<summary><h2>Bab 1: Fondasi Penginderaan Jarak Berbasis Cahaya (LiDAR)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menetapkan prinsip pengukuran jarak LiDAR, pilihan arsitektur dan panjang gelombang, serta batas kinerja sistem tanpa menguraikan teknik interferometri jarak presisi.</p>
-  <details>
-  <summary><h3>A. Evolusi pengukuran jarak optik dibanding radar dan ultrasonik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membandingkan cara radar, ultrasonik, dan LiDAR memperoleh jarak dari waktu tempuh gelombang serta konsekuensi panjang gelombangnya terhadap resolusi dan medium.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung jarak dari waktu tempuh pulang-pergi untuk gelombang elektromagnetik dan gelombang bunyi serta menjelaskan satu perbedaan praktis ketiganya.</p>
-  <h4>Poin bahasan</h4><p>Untuk pengukuran waktu tempuh pulang-pergi, jarak target adalah setengah hasil kali kecepatan rambat gelombang dan waktu tempuh, dengan kecepatan rambat bergantung pada medium. LiDAR memakai cahaya dan dapat menghasilkan berkas sempit, sedangkan radar memakai gelombang radio dan ultrasonik memakai gelombang mekanis yang memerlukan medium material (Saleh &amp; Teich, 2019, Ch. 1).</p>
-  <h4>Definisi &amp; notasi</h4><p>R adalah jarak satu arah dalam meter (m), Δt adalah waktu tempuh pulang-pergi dalam sekon (s), c = 299 792 458 m/s adalah kecepatan cahaya dalam vakum, dan v_s adalah kecepatan bunyi dalam medium dalam m/s.</p>
-  <h4>Rumus &amp; prosedur</h4><p>R = vΔt/2. Langkah 1: tentukan v sesuai medium dan ukur Δt pulang-pergi. Langkah 2: kalikan v dengan Δt lalu bagi dua.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk target LiDAR dengan Δt = 1,000 µs di vakum, R = (299 792 458 m/s)(1,000 × 10⁻⁶ s)/2 = 149,896229 m. Latihan: jika gema ultrasonik di udara bersuhu sekitar 20 °C kembali dalam 10,0 ms dan v_s = 343 m/s, berapa jaraknya? (Jawaban: 1,715 m.)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas prinsip perbandingan dan waktu tempuh, bukan pemrosesan radar koheren atau akustik bawah air secara mendalam, serta tidak membahas interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini membuka Bab 1 dan menjadi dasar bagi klasifikasi metode LiDAR pada subbab B.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum adalah mengalikan kecepatan rambat dengan waktu pulang-pergi tanpa membagi dua, sehingga jarak terhitung dua kali lebih besar.</p>
-  </details>
-  <details>
-  <summary><h3>B. Klasifikasi LiDAR: pulsed ToF, phase-shift, dan FMCW</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membedakan pengukuran waktu pulsa, fase modulasi intensitas, dan frekuensi beat pada LiDAR FMCW beserta batas ambigu jaraknya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung jarak pulsed ToF dan phase-shift serta menentukan jarak ambigu maksimum untuk satu frekuensi modulasi.</p>
-  <h4>Poin bahasan</h4><p>Pada pulsed ToF, jarak diperoleh dari selang waktu antara pulsa pancar dan gema, sedangkan phase-shift mengubah beda fase modulasi menjadi jarak yang periodik terhadap panjang gelombang modulasi. Pada FMCW, pencampuran sinyal pancar yang berubah frekuensi dengan sinyal pantul menghasilkan frekuensi beat yang terkait dengan waktu tunda (Saleh &amp; Teich, 2019, Ch. 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>Δt adalah waktu tunda pulang-pergi dalam sekon (s), Δφ adalah beda fase dalam radian (rad), f_m adalah frekuensi modulasi intensitas dalam hertz (Hz), R adalah jarak dalam meter (m), dan f_b adalah frekuensi beat dalam hertz (Hz).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pulsed ToF: R = cΔt/2. Phase-shift: R = cΔφ/(4πf_m), dengan jarak ambigu maksimum R_amb = c/(2f_m). Langkah 1: ukur Δt atau Δφ dan tetapkan c serta f_m. Langkah 2: substitusikan nilai terukur ke persamaan yang sesuai dan periksa apakah R berada dalam rentang tak ambigu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk f_m = 20,0 MHz dan Δφ = π/2 rad, R = (299 792 458)(π/2)/(4π × 20,0 × 10⁶) = 1,8737028625 m, sedangkan R_amb = 299 792 458/(2 × 20,0 × 10⁶) = 7,49481145 m. Latihan: berapa R_amb pada f_m = 10,0 MHz? (Jawaban: 14,9896229 m.)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas prinsip pengukuran dan ambiguitas dasar, bukan rancangan detail laser chirp, pencampur optik, atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengikuti subbab A dan mendahului pembahasan pengaruh panjang gelombang pada subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Pada phase-shift, penggunaan Δφ tanpa memperhitungkan pengulangan fase 2π dapat menyebabkan jarak di luar R_amb salah ditafsirkan sebagai jarak yang lebih pendek.</p>
-  </details>
-  <details>
-  <summary><h3>C. Peran panjang gelombang 905 nm vs 1550 nm terhadap atmosfer</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membandingkan energi foton pada 905 nm dan 1550 nm serta menjelaskan bahwa transmisi atmosfer dan keselamatan mata bergantung pada panjang gelombang, lintasan, dan kondisi operasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung energi foton untuk kedua panjang gelombang dan mengidentifikasi mengapa transmisi atmosfer tidak dapat ditentukan dari panjang gelombang saja.</p>
-  <h4>Poin bahasan</h4><p>Energi foton berbanding terbalik dengan panjang gelombang, sehingga foton 905 nm memiliki energi lebih besar daripada foton 1550 nm. Jendela transmisi atmosfer, hamburan, serapan, dan batas keselamatan mata dipengaruhi spektrum sumber, keadaan atmosfer, serta parameter paparan, sehingga angka keselamatan tidak dapat disimpulkan hanya dari panjang gelombang (Saleh &amp; Teich, 2019, Ch. 2).</p>
-  <h4>Definisi &amp; notasi</h4><p>E adalah energi foton dalam joule (J), h = 6,62607015 × 10⁻³⁴ J·s adalah konstanta Planck, c = 299 792 458 m/s, dan λ adalah panjang gelombang dalam meter (m) atau nanometer (nm).</p>
-  <h4>Rumus &amp; prosedur</h4><p>E = hc/λ. Langkah 1: ubah λ dari nm ke m dengan mengalikan 10⁻⁹. Langkah 2: hitung hc/λ dan, bila diperlukan, ubah joule ke elektronvolt dengan 1 eV = 1,602176634 × 10⁻¹⁹ J.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada 905 nm, E = hc/λ = 2,196 × 10⁻¹⁹ J, sekitar 1,370 eV; pada 1550 nm, E = 1,281 × 10⁻¹⁹ J, sekitar 0,800 eV. Latihan: berapa energi foton pada 1000 nm? (Jawaban: 1,986445857 × 10⁻¹⁹ J, sekitar 1,239841984 eV.)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas perbandingan spektral dan prinsip atmosfer secara kualitatif, bukan penilaian kepatuhan keselamatan laser atau model radiatif atmosfer terperinci, serta tidak membahas interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengikuti klasifikasi pada subbab B dan menyediakan dasar pemilihan sumber untuk arsitektur sistem pada subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang nyata adalah menganggap 1550 nm selalu aman bagi mata atau selalu lebih baik menembus atmosfer tanpa mengevaluasi daya, durasi paparan, spektrum, dan kondisi lintasan.</p>
-  </details>
-  <details>
-  <summary><h3>D. Arsitektur blok sistem: pemancar, pemindai, penerima, DSP</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menelusuri aliran sinyal dari sumber laser melalui optik pemindai dan penerima hingga pemrosesan digital yang menghasilkan jarak.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menyusun urutan fungsi empat blok utama dan menghitung jarak dari waktu tunda hasil keluaran DSP.</p>
-  <h4>Poin bahasan</h4><p>Pemancar membangkitkan pulsa atau modulasi optik, pemindai mengarahkan berkas, dan penerima mengumpulkan gema lalu mengubahnya menjadi sinyal listrik. DSP mendeteksi waktu atau fase, mengoreksi kalibrasi dan gangguan, kemudian mengubah hasil ukur menjadi jarak (Saleh &amp; Teich, 2019, Ch. 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>DSP adalah pemrosesan sinyal digital; Δt adalah waktu tunda pulang-pergi dalam sekon (s); c adalah kecepatan cahaya dalam vakum, 299 792 458 m/s; R adalah jarak dalam meter (m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>R = cΔt/2. Langkah 1: deteksi gema dan estimasi Δt setelah koreksi waktu tunda internal sistem. Langkah 2: kalikan Δt dengan c dan bagi hasilnya dengan dua untuk memperoleh R.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika DSP mengukur Δt = 2,000 µs setelah koreksi tunda internal, R = (299 792 458 m/s)(2,000 × 10⁻⁶ s)/2 = 299,792458 m. Latihan: berapa jarak untuk Δt = 0,500 µs? (Jawaban: 74,9481145 m.)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini menjelaskan fungsi blok dan aliran sinyal, bukan desain rangkaian elektronik, algoritme pelacakan objek, atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengikuti pembahasan panjang gelombang pada subbab C dan mendahului analisis batas kinerja pada subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan tunda internal antara pemancar, penerima, dan elektronika akan menimbulkan bias jarak sistematik meskipun pengukuran Δt gema dilakukan dengan presisi tinggi.</p>
-  </details>
-  <details>
-  <summary><h3>E. Batas resolusi spasial dan jangkauan maksimum teoritis</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menghubungkan resolusi jarak dengan lebar pulsa atau lebar pita modulasi serta menjelaskan bahwa jangkauan nyata dibatasi pula oleh anggaran daya dan derau.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung resolusi jarak ideal dari lebar pulsa dan lebar pita FMCW serta membedakannya dari jangkauan maksimum praktis.</p>
-  <h4>Poin bahasan</h4><p>Untuk pulsa berdurasi τ, pemisahan jarak ideal berdasarkan durasi adalah ΔR = cτ/2, sedangkan resolusi rentang FMCW ideal untuk lebar pita sapuan B adalah ΔR = c/(2B). Jangkauan maksimum bukan hanya fungsi resolusi, karena daya pancar, bukaan optik, reflektivitas target, atenuasi, derau, dan ambang deteksi turut menentukan apakah gema dapat diukur (Saleh &amp; Teich, 2019, Ch. 9).</p>
-  <h4>Definisi &amp; notasi</h4><p>ΔR adalah resolusi jarak dalam meter (m), τ adalah durasi pulsa dalam sekon (s), B adalah lebar pita modulasi dalam hertz (Hz), dan c = 299 792 458 m/s.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pulsa: ΔR = cτ/2; FMCW: ΔR = c/(2B). Langkah 1: pilih model sesuai bentuk sinyal lalu ubah τ atau B ke satuan SI. Langkah 2: substitusikan nilainya untuk memperoleh resolusi ideal, bukan jangkauan deteksi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk pulsa dengan τ = 10,0 ns, ΔR = (299 792 458)(10,0 × 10⁻⁹)/2 = 1,49896229 m; untuk FMCW dengan B = 1,00 GHz, ΔR = 299 792 458/(2 × 1,00 × 10⁹) = 0,149896229 m. Latihan: tentukan resolusi pulsa untuk τ = 2,00 ns. (Jawaban: 0,299792458 m.)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas batas ideal resolusi dan faktor jangkauan secara konseptual, bukan perancangan anggaran daya lengkap atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengikuti uraian arsitektur pada subbab D dan menyiapkan pembaca untuk memahami cakupan buku pada subbab F.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan resolusi jarak dengan jangkauan maksimum adalah keliru karena dua target dapat terpisah secara teoretis tetapi gema target jauh tetap berada di bawah ambang deteksi.</p>
-  </details>
-  <details>
-  <summary><h3>F. Pembagian cakupan Buku 25 terhadap rumpun Laser dan Optika Kuantum</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menetapkan batas editorial Buku 25 sebagai pengantar fotonik LiDAR dan pengukuran jarak, serta memetakan topik lanjut ke Buku 26-27.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat mengelompokkan topik pengukuran LiDAR dasar ke Buku 25 dan mengenali bahwa interferometri jarak presisi berada di luar cakupan buku ini.</p>
-  <h4>Poin bahasan</h4><p>Buku 25 membahas prinsip sumber dan deteksi optik, pengukuran waktu tempuh, pemindaian, pemrosesan sinyal, serta batas kinerja LiDAR pada tingkat sistem. Pembahasan interferometri jarak presisi dan pengembangan lebih lanjut dalam rumpun Laser dan Optika Kuantum ditempatkan pada Buku 26-27 (Saleh &amp; Teich, 2019, Ch. 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Buku 25 adalah ruang lingkup editorial untuk fotonik LiDAR dan pengukuran jarak; Buku 26-27 adalah bagian rumpun Laser dan Optika Kuantum; interferometri jarak presisi adalah pengukuran jarak berbasis informasi fase interferometrik dengan ketelitian tinggi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tidak ada persamaan fisika tunggal untuk pembagian cakupan editorial. Langkah 1: klasifikasikan materi berdasarkan tujuan utamanya, yakni prinsip sistem LiDAR atau metode interferometri presisi. Langkah 2: tempatkan materi prinsip sistem LiDAR di Buku 25 dan materi interferometri presisi di Buku 26-27.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus klasifikasi: penghitungan jarak dari waktu pulang-pergi pulsa termasuk Buku 25, sedangkan pembahasan metode interferometrik untuk pengukuran jarak presisi termasuk Buku 26-27. Latihan: ke mana pembahasan arsitektur pemancar, pemindai, penerima, dan DSP ditempatkan? (Jawaban: Buku 25.)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini menetapkan pembagian editorial dan tidak mengembangkan teori interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menutup Bab 1 setelah subbab E dan merangkum batas cakupan yang berlaku untuk bab-bab berikutnya dalam Buku 25.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan cakupan adalah memasukkan analisis interferometri jarak presisi ke pembahasan dasar LiDAR Buku 25 sehingga batas antara pengukuran sistem dan rumpun Buku 26-27 menjadi kabur.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 2: Prinsip Direct Time-of-Flight (dToF)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membatasi pembahasan pada pengukuran jarak berbasis selang waktu pulang-pergi pulsa laser, ketidakpastian pewaktuan, ambiguitas akibat PRF, penentuan waktu tiba, dan pemisahan gema, tanpa membahas interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <details>
-  <summary><h3>A. Hubungan dasar jarak R = c t / 2 dan ketepatan pewaktuan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menetapkan hubungan jarak satu arah dengan waktu pulang-pergi pulsa dan menunjukkan bagaimana galat waktu memengaruhi galat jarak.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung jarak dan ketidakpastiannya dari waktu tempuh terukur beserta ketidakpastian waktu yang dinyatakan.</p>
-  <h4>Poin bahasan</h4><p>Untuk target diam dan lintasan pulang-pergi melalui medium berindeks bias mendekati satu, jarak satu arah ialah R = ct/2, dengan c = 299 792 458 m/s di vakum. Ketidakpastian waktu baku σt memberi ketidakpastian jarak σR = cσt/2; dalam udara, penggunaan c vakum merupakan pendekatan yang perlu dinilai menurut akurasi yang dituju (Saleh &amp; Teich, 2019, Ch. 2).</p>
-  <h4>Definisi &amp; notasi</h4><p>R adalah jarak satu arah dalam meter (m), t adalah waktu pulang-pergi dalam sekon (s), c adalah laju cahaya dalam vakum dalam meter per sekon (m/s), dan σt serta σR masing-masing adalah ketidakpastian baku waktu dan jarak.</p>
-  <h4>Rumus &amp; prosedur</h4><p>R = ct/2 dan σR = cσt/2. Langkah 1: ukur t dan tentukan σt dalam sekon. Langkah 2: hitung R dan σR dengan mengalikan masing-masing t dan σt dengan c/2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus: t = 20,0 µs dan σt = 1,0 ns. R = 299 792 458 × 20,0 × 10⁻⁶ / 2 = 2 997,92458 m, sedangkan σR = 299 792 458 × 1,0 × 10⁻⁹ / 2 = 0,149896229 m; jadi R = 2 997,92 m dengan ketidakpastian baku 0,15 m. Latihan: berapa jarak untuk t = 10,0 µs? (Jawaban: 1 498,96229 m.)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak menguraikan koreksi indeks bias atmosfer secara rinci dan tidak membahas interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menjadi dasar bagi subbab B tentang resolusi jarak dan bagi subbab C tentang batas jarak tak ambigu.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum ialah memakai R = ct tanpa membagi dua, sehingga jarak hasil menjadi dua kali jarak pulang-pergi yang benar.</p>
-  </details>
-  <details>
-  <summary><h3>B. Resolusi jarak terhadap lebar pulsa dan jitter TDC</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membedakan resolusi yang dibatasi durasi pulsa dari ketidakpastian jarak yang ditimbulkan jitter pewaktu digital.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung skala resolusi akibat lebar pulsa serta kontribusi jitter TDC terhadap ketidakpastian jarak.</p>
-  <h4>Poin bahasan</h4><p>Untuk pulsa berdurasi τ, pemisahan waktu antar-gema yang lebih kecil daripada τ umumnya sulit dibedakan pada sistem tanpa pemrosesan bentuk gelombang lanjutan, sehingga skala resolusi jarak nominalnya ΔR ≈ cτ/2. Jitter TDC dengan simpangan baku σTDC berkontribusi σR,TDC = cσTDC/2; bila sumber galat waktu independen, kontribusinya dapat digabungkan dengan jumlah kuadrat (Saleh &amp; Teich, 2019, Ch. 2).</p>
-  <h4>Definisi &amp; notasi</h4><p>τ adalah lebar pulsa dalam sekon (s), ΔR adalah resolusi jarak nominal dalam meter (m), σTDC adalah jitter TDC dalam sekon (s), dan TDC berarti pengubah waktu-ke-digital.</p>
-  <h4>Rumus &amp; prosedur</h4><p>ΔR ≈ cτ/2 dan σR,TDC = cσTDC/2; untuk jitter independen, σt,total = √(σTDC² + σlain²). Langkah 1: ubah τ dan σTDC ke sekon. Langkah 2: kalikan masing-masing dengan c/2 untuk memperoleh skala jarak.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus: τ = 5,00 ns dan σTDC = 100 ps. ΔR ≈ 299 792 458 × 5,00 × 10⁻⁹ / 2 = 0,749481145 m; σR,TDC = 299 792 458 × 100 × 10⁻¹² / 2 = 0,0149896229 m. Latihan: hitung σR,TDC untuk jitter 200 ps. (Jawaban: 0,0299792458 m.)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas resolusi temporal dan kontribusi jitter, bukan pemulihan bentuk pulsa melalui dekonvolusi atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengikuti subbab A dan mendahului subbab C yang menetapkan batas jarak berdasarkan PRF.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum ialah menyamakan jitter TDC dengan lebar pulsa, padahal keduanya merupakan kontribusi berbeda yang perlu dinilai terpisah.</p>
-  </details>
-  <details>
-  <summary><h3>C. Maximum Unambiguous Range (MUR) dari PRF laser</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menghubungkan frekuensi pengulangan pulsa dengan jarak maksimum yang dapat dipasangkan tanpa salah identifikasi periode.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung MUR dari PRF dan menilai apakah gema target kembali sebelum pulsa berikutnya dipancarkan.</p>
-  <h4>Poin bahasan</h4><p>Dengan PRF tetap dan tanpa pengodean pulsa atau pemisahan periode lain, waktu pulang-pergi harus lebih kecil daripada periode pengulangan T = 1/PRF agar gema tidak tertukar dengan gema dari pulsa berikutnya. Karena T = 1/PRF, MUR konvensional ialah Rmax = c/(2 PRF), dengan batas praktis dapat lebih kecil akibat waktu blanking dan kebutuhan waktu aman (Saleh &amp; Teich, 2019, Ch. 2).</p>
-  <h4>Definisi &amp; notasi</h4><p>PRF adalah frekuensi pengulangan pulsa dalam hertz (Hz), T adalah periode pulsa dalam sekon (s), dan MUR atau Rmax adalah jarak maksimum tak ambigu dalam meter (m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>T = 1/PRF dan Rmax = cT/2 = c/(2 PRF). Langkah 1: hitung periode T dari kebalikan PRF. Langkah 2: hitung cT/2 untuk memperoleh MUR ideal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus: PRF = 10,0 kHz = 10 000 Hz. T = 1/10 000 = 100 µs dan Rmax = 299 792 458 × 100 × 10⁻⁶ / 2 = 14 989,6229 m. Latihan: tentukan MUR ideal pada PRF 20,0 kHz. (Jawaban: 7 494,81145 m.)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas MUR ideal untuk PRF tetap tanpa pengodean pulsa dan tidak membahas interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengikuti subbab B dan mendahului subbab D tentang penentuan waktu tiba serta koreksi time-walk.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum ialah memakai c/PRF sebagai MUR dan melupakan faktor dua untuk lintasan pulang-pergi.</p>
-  </details>
-  <details>
-  <summary><h3>D. Deteksi ambang konstan (CFD) dan koreksi time-walk</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan bias waktu tiba akibat amplitudo gema yang berubah dan penggunaan CFD atau koreksi terkalibrasi untuk menguranginya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung time-walk pada model tepi linear dan menerapkan koreksi berdasarkan amplitudo yang diketahui.</p>
-  <h4>Poin bahasan</h4><p>Pada deteksi ambang tetap, perubahan amplitudo gema mengubah waktu saat sinyal melintasi ambang dan menimbulkan time-walk; untuk tepi naik linear berdurasi T dan amplitudo A, waktu lintas ambang Vth adalah tth = t0 + T Vth/A. CFD membentuk ambang sebagai fraksi amplitudo pulsa sehingga waktu lintas idealnya lebih tidak bergantung pada amplitudo, sedangkan koreksi time-walk dapat memakai model atau tabel kalibrasi yang sesuai perangkat (Saleh &amp; Teich, 2019, Ch. 2).</p>
-  <h4>Definisi &amp; notasi</h4><p>CFD adalah constant-fraction discriminator atau diskriminator fraksi konstan; Vth dan A adalah tegangan ambang dan amplitudo dalam volt (V), T adalah durasi tepi linear dalam sekon (s), dan t0 adalah waktu awal tepi dalam sekon (s).</p>
-  <h4>Rumus &amp; prosedur</h4><p>tth = t0 + T Vth/A; koreksi relatif terhadap amplitudo acuan Aref ialah Δt = T Vth(1/A − 1/Aref), sehingga tcorr = tth − Δt. Langkah 1: ukur A dan tth serta tentukan T, Vth, dan Aref melalui kalibrasi. Langkah 2: hitung Δt lalu kurangi dari tth.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus: T = 10,0 ns, Vth = 0,20 V, t0 = 0, amplitudo A = 1,00 V, dan amplitudo acuan Aref = 0,50 V. tth = 10,0 × 0,20/1,00 = 2,00 ns; Δt = 10,0 × 0,20 × (1/1,00 − 1/0,50) = −2,00 ns; tcorr = 2,00 − (−2,00) = 4,00 ns, sama dengan waktu lintas pada amplitudo acuan. Latihan: hitung tth untuk A = 0,80 V dengan parameter yang sama. (Jawaban: 2,50 ns.)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas penentuan waktu pulsa dan koreksi ambang, bukan interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengikuti subbab C dan mendahului subbab E tentang deteksi beberapa gema.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum ialah menganggap ambang tetap menghasilkan waktu tiba bebas amplitudo, padahal amplitudo yang lebih kecil melintasi ambang lebih lambat pada tepi naik.</p>
-  </details>
-  <details>
-  <summary><h3>E. Multi-echo detection untuk menembus daun atau debu</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas pemisahan beberapa gema sepanjang satu garis pandang agar pantulan dari lapisan berbeda tidak direduksi menjadi satu jarak.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat mengubah waktu beberapa puncak gema menjadi jarak dan menentukan pemisahan jarak antargema.</p>
-  <h4>Poin bahasan</h4><p>Detektor multi-gema merekam beberapa puncak pantulan dalam satu jendela waktu, lalu mengubah setiap waktu tiba menjadi jarak menggunakan Rᵢ = ctᵢ/2; pemisahan yang memadai bergantung pada lebar pulsa, respons detektor, dan jitter waktu. Gema dari celah vegetasi atau partikel debu dapat menunjukkan pantulan dari lapisan berbeda, tetapi deteksi multi-gema tidak menjamin penetrasi atau identifikasi material dan dapat dipengaruhi pantulan lemah serta derau (Saleh &amp; Teich, 2019, Ch. 2).</p>
-  <h4>Definisi &amp; notasi</h4><p>Multi-echo detection adalah deteksi lebih dari satu gema dalam satu jendela pengukuran; tᵢ adalah waktu pulang-pergi gema ke-i dalam sekon (s), Rᵢ adalah jarak gema ke-i dalam meter (m), dan ΔRᵢⱼ adalah selisih jarak antargema dalam meter (m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Rᵢ = ctᵢ/2 dan ΔRᵢⱼ = c|tᵢ − tⱼ|/2. Langkah 1: deteksi waktu tiba tiap puncak gema terhadap pemicu pulsa. Langkah 2: hitung jarak tiap gema dan selisih jarak dengan persamaan tersebut.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus: dua gema terdeteksi pada t₁ = 20,0 µs dan t₂ = 22,0 µs. R₁ = 299 792 458 × 20,0 × 10⁻⁶ / 2 = 2 997,92458 m; R₂ = 299 792 458 × 22,0 × 10⁻⁶ / 2 = 3 297,716? m, dan ΔR₁₂ = 299 792 458 × 2,0 × 10⁻⁶ / 2 = 299,792458 m. Latihan: berapa pemisahan jarak untuk selisih waktu 1,0 µs? (Jawaban: 149,896229 m.)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas pemisahan gema dari lapisan sepanjang garis pandang, bukan klasifikasi material, rekonstruksi tomografi, atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengikuti subbab D dan menutup Bab 2 setelah dasar jarak, resolusi, MUR, serta koreksi waktu tiba.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum ialah menganggap setiap puncak tambahan pasti berasal dari lapisan objek berbeda, padahal pantulan multipantul dan derau juga dapat membentuk puncak.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 3: Prinsip Indirect ToF (iToF) dan Phase-Shift</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas pembentukan, pembacaan, pembukaan ambiguitas, dan batas ketelitian jarak pada iToF berbasis modulasi fase, tanpa menguraikan rancangan rangkaian sensor atau metode interferometri jarak presisi.</p>
-  <details>
-  <summary><h3>A. Modulasi amplitudo kontinu dan pengukuran beda fasa</h3></summary>
-  <p><strong>Catatan:</strong> Uraikan pengukuran waktu tempuh pulang-pergi sebagai beda fase antara gelombang modulasi cahaya yang dipancarkan dan sinyal pantul yang diterima.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung jarak dari frekuensi modulasi dan beda fase terukur untuk kasus tanpa ambiguitas.</p>
-  <h4>Poin bahasan</h4><p>Sumber memancarkan intensitas termodulasi sinusoidal pada frekuensi f_m, sedangkan lintasan pulang-pergi menunda sinyal pantul sebesar 2R/c. Detektor membandingkan fase sinyal pantul terhadap referensi pemancar, dengan fase dinyatakan dalam radian. (Saleh &amp; Teich, 2019, Ch. 3)</p>
-  <h4>Definisi &amp; notasi</h4><p>R adalah jarak satu arah dalam meter (m), c adalah laju cahaya dalam vakum sebesar 299 792 458 m/s, f_m adalah frekuensi modulasi dalam hertz (Hz), dan Δφ adalah beda fase dalam radian (rad).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Δφ = 4πf_mR/c dan R = cΔφ/(4πf_m). Langkah 1: ukur Δφ dan tetapkan f_m; langkah 2: substitusikan keduanya ke persamaan jarak dengan fase dalam radian.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk f_m = 50 MHz dan Δφ = 0,5 rad, R = (299 792 458 × 0,5)/(4π × 50 000 000) = 0,238732414 m. Jawaban: jarak 0,238732 m; Latihan: hitung jarak untuk Δφ = 1 rad pada frekuensi yang sama (Jawaban: 0,477464829 m).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas prinsip modulasi kontinu dan beda fase dasar, bukan pembukaan ambiguitas atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menjadi dasar bagi perhitungan eksplisit jarak dari Δφ pada Subbab B dan mengikuti pengantar pengukuran jarak iToF dalam bab ini.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan faktor 2π, bukan 4π, pada persamaan jarak mengabaikan lintasan pulang-pergi dan menghasilkan jarak dua kali terlalu besar.</p>
-  </details>
-  <details>
-  <summary><h3>B. Perhitungan jarak dari pergeseran fasa delta phi</h3></summary>
-  <p><strong>Catatan:</strong> Fokuskan perhitungan pada konversi beda fase terukur menjadi jarak satu arah dengan frekuensi modulasi yang diketahui.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat memperoleh jarak dalam meter dari pasangan nilai f_m dan Δφ serta mempertahankan satuan yang konsisten.</p>
-  <h4>Poin bahasan</h4><p>Fase perlu dinyatakan dalam radian ketika digunakan langsung pada persamaan R = cΔφ/(4πf_m). Nilai fase hasil pengukuran umumnya terbungkus dalam rentang 0 sampai 2π, sehingga hasil perhitungan merupakan jarak modulo c/(2f_m). (Saleh &amp; Teich, 2019, Ch. 3)</p>
-  <h4>Definisi &amp; notasi</h4><p>Δφ adalah beda fase terbungkus dalam radian (rad), f_m adalah frekuensi modulasi dalam hertz (Hz), R adalah jarak satu arah dalam meter (m), dan R_amb adalah periode jarak tak ambigu dalam meter (m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>R = cΔφ/(4πf_m), dengan R_amb = c/(2f_m). Langkah 1: pastikan Δφ dalam radian dan f_m dalam hertz; langkah 2: hitung R menggunakan persamaan pertama dan periksa apakah R di bawah R_amb.</p>
-  <h4>Contoh &amp; latihan</h4><p></p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membatasi perhitungan pada satu frekuensi dan satu fase terbungkus, bukan estimasi jarak dengan beberapa frekuensi atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menerapkan prinsip pada Subbab A dan menyediakan besaran fase yang akan digunakan untuk mengatasi ambiguitas pada Subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan fase dalam derajat langsung ke persamaan berbasis radian tanpa konversi menghasilkan nilai jarak yang keliru.</p>
-  </details>
-  <details>
-  <summary><h3>C. Ambiguitas pembungkusan fasa dan teknik dual-frequency</h3></summary>
-  <p><strong>Catatan:</strong> Jelaskan bahwa fase terbungkus berulang terhadap jarak dan bahwa dua frekuensi modulasi dapat memperbesar rentang tak ambigu melalui frekuensi selisihnya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung rentang tak ambigu dual-frequency dan memulihkan jarak dari beda fase antarfrekuesi pada contoh ideal.</p>
-  <h4>Poin bahasan</h4><p>Pada satu frekuensi, jarak tak ambigu adalah c/(2f_m), sehingga beberapa jarak berbeda dapat menghasilkan fase terbungkus yang sama. Untuk dua frekuensi berdekatan, beda fasenya berkaitan dengan selisih frekuensi Δf dan memberikan rentang tak ambigu ideal c/(2|Δf|). (Saleh &amp; Teich, 2019, Ch. 3)</p>
-  <h4>Definisi &amp; notasi</h4><p>f_1 dan f_2 adalah frekuensi modulasi dalam hertz (Hz), Δf = |f_2 − f_1| dalam hertz (Hz), Δφ_1 dan Δφ_2 adalah fase terbungkus dalam radian (rad), dan R adalah jarak dalam meter (m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Dalam kondisi ideal, R = c·wrap(Δφ_2 − Δφ_1)/(4πΔf), dengan rentang tak ambigu c/(2Δf); wrap memilih selisih fase bertanda yang sesuai dengan rentang jarak yang ditetapkan. Langkah 1: ukur kedua fase dan hitung selisih fase terbungkus; langkah 2: bagi selisih fase itu dengan 4πΔf lalu kalikan dengan c.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ambil f_1 = 20 MHz, f_2 = 21 MHz, dan R = 29,9792458 m. Fase idealnya masing-masing 0 rad dan 1,256637061 rad setelah pembungkusan, sehingga Δf = 1 MHz dan R = (299 792 458 × 1,256637061)/(4π × 1 000 000) = 29,9792458 m; rentang tak ambigu idealnya 149,896229 m. Jawaban: jarak pulih 29,9792458 m; Latihan: hitung rentang tak ambigu jika Δf = 2 MHz (Jawaban: 74,9481145 m).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas pembukaan ambiguitas fase secara dual-frequency ideal, bukan algoritme koreksi sistematis atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menggunakan persamaan fase pada Subbab B dan mendasari interpretasi sampel fase pada piksel empat-tap di Subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan frekuensi pusat sebagai pengganti selisih frekuensi dalam persamaan dual-frequency meremehkan rentang tak ambigu secara drastis.</p>
-  </details>
-  <details>
-  <summary><h3>D. Demodulasi empat-titik (4-tap pixel) pada sensor ToF 3D</h3></summary>
-  <p><strong>Catatan:</strong> Uraikan bagaimana empat sampel korelasi berfase berbeda pada satu piksel digunakan untuk memperoleh fase dan besaran sinyal pantul.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung estimasi fase dengan fungsi atan2 dari empat nilai tap dan menjelaskan peran selisih tap berpasangan.</p>
-  <h4>Poin bahasan</h4><p>Piksel empat-tap mengumpulkan muatan pada empat keadaan demodulasi yang berselisih seperempat periode untuk membentuk sampel korelasi Q_0 sampai Q_3. Untuk konvensi susunan tap yang dinyatakan di sini, fase diperoleh dari atan2(Q_3 − Q_1, Q_0 − Q_2), sedangkan besar sinyal korelasi sebanding dengan akar jumlah kuadrat kedua selisih tersebut. (Saleh &amp; Teich, 2019, Ch. 20)</p>
-  <h4>Definisi &amp; notasi</h4><p>Q_0, Q_1, Q_2, dan Q_3 adalah nilai muatan atau hitungan digital per tap dalam satuan sensor; φ adalah fase estimasi dalam radian (rad); atan2(y,x) mempertahankan kuadran tanda kedua argumennya.</p>
-  <h4>Rumus &amp; prosedur</h4><p>φ = atan2(Q_3 − Q_1, Q_0 − Q_2), lalu R = c·wrap(φ)/(4πf_m). Langkah 1: hitung X = Q_0 − Q_2 dan Y = Q_3 − Q_1; langkah 2: evaluasi atan2(Y,X), bungkus fase sesuai rentang sensor, lalu hitung jarak.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk Q_0 = 100, Q_1 = 60, Q_2 = 20, dan Q_3 = 60, diperoleh X = 80 dan Y = 0 sehingga φ = atan2(0,80) = 0 rad; pada f_m = 50 MHz, R = 0 m. Jawaban: estimasi fase 0 rad dan jarak modulo 2,99792458 m adalah 0 m; Latihan: jika X = 0 dan Y = 80, tentukan fase (Jawaban: π/2 rad).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada estimasi fase ideal dari empat tap, bukan desain transistor piksel atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menerapkan fase pada Subbab B serta menyiapkan dasar perbandingan ketelitian sensor iToF dengan dToF pada Subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan atan(Y/X) alih-alih atan2(Y,X) dapat menghilangkan informasi kuadran dan memberi fase yang salah.</p>
-  </details>
-  <details>
-  <summary><h3>E. Perbandingan ketelitian jarak dekat iToF vs dToF</h3></summary>
-  <p><strong>Catatan:</strong> Bandingkan ketelitian jarak dekat berdasarkan propagasi galat fase pada iToF dan galat waktu penerbangan pada dToF, tanpa menganggap salah satu metode selalu lebih unggul.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung ketidakpastian jarak dari ketidakpastian fase atau waktu dan membandingkan kedua hasil dengan asumsi pengukuran yang dinyatakan.</p>
-  <h4>Poin bahasan</h4><p>Untuk iToF, ketidakpastian fase kecil σ_φ menghasilkan ketidakpastian jarak σ_R = cσ_φ/(4πf_m), sedangkan pada dToF ketidakpastian waktu σ_t menghasilkan σ_R = cσ_t/2. Ketelitian aktual kedua metode bergantung pada frekuensi modulasi, rasio sinyal terhadap derau, resolusi waktu, bias kalibrasi, dan kondisi pengukuran, sehingga perbandingan harus menyebut asumsi tersebut. (Saleh &amp; Teich, 2019, Ch. 20)</p>
-  <h4>Definisi &amp; notasi</h4><p>σ_R adalah ketidakpastian jarak satu arah dalam meter (m), σ_φ adalah ketidakpastian fase dalam radian (rad), σ_t adalah ketidakpastian waktu penerbangan dalam sekon (s), dan f_m adalah frekuensi modulasi dalam hertz (Hz).</p>
-  <h4>Rumus &amp; prosedur</h4><p>σ_R,iToF = cσ_φ/(4πf_m) dan σ_R,dToF = cσ_t/2. Langkah 1: masukkan σ_φ dan f_m untuk memperoleh ketidakpastian iToF; langkah 2: masukkan σ_t untuk memperoleh ketidakpastian dToF dan bandingkan hasil pada asumsi setara yang dinyatakan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan f_m = 50 MHz dan σ_φ = 0,010 rad, σ_R,iToF = (299 792 458 × 0,010)/(4π × 50 000 000) = 0,004771345 m. Dengan σ_t = 100 ps, σ_R,dToF = (299 792 458 × 100 × 10⁻¹²)/2 = 0,014989623 m; menurut asumsi galat ini, iToF memiliki ketidakpastian lebih kecil. Jawaban: 4,771 mm untuk iToF dan 14,990 mm untuk dToF; Latihan: hitung ketidakpastian dToF untuk σ_t = 50 ps (Jawaban: 0,007494811 m).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membandingkan propagasi ketidakpastian jarak dekat secara bersyarat, bukan menyatakan keunggulan universal atau membahas interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini memakai fase hasil demodulasi pada Subbab D dan menutup bab dengan membandingkan konsekuensi pengukuran iToF terhadap dToF.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan iToF selalu lebih teliti pada jarak dekat hanya dari resolusi fase tanpa memasukkan derau, kalibrasi, dan ketidakpastian waktu dToF.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 4: FMCW LiDAR (Frequency-Modulated Continuous-Wave)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas pengukuran jarak dan kecepatan dengan FMCW LiDAR monostatik berbasis chirp optik koheren, tanpa merinci rancangan pemroses sinyal atau interferometri jarak presisi.</p>
-  <details>
-  <summary><h3>A. Prinsip chirp frekuensi linier dan pencampuran koheren optik</h3></summary>
-  <p><strong>Catatan:</strong> Uraian dibatasi pada chirp linier, penundaan pantulan, dan pembentukan sinyal beat saat medan pantul dicampur dengan medan laser lokal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung frekuensi beat dari kemiringan chirp dan jarak sasaran diam menggunakan model monostatik.</p>
-  <h4>Poin bahasan</h4><p>Laser memancarkan frekuensi yang berubah linier terhadap waktu, sedangkan pantulan tertunda sebesar τ=2R/c untuk sasaran diam pada jarak R. Pencampuran koheren medan pantul dan osilator lokal pada fotodetektor menghasilkan komponen beat yang frekuensinya sebanding dengan τ (Saleh &amp; Teich, 2019, Ch. 5).</p>
-  <h4>Definisi &amp; notasi</h4><p>f(t) adalah frekuensi optik sesaat dalam hertz (Hz); S adalah kemiringan chirp dalam hertz per detik (Hz/s); τ adalah waktu tunda pulang-pergi dalam sekon (s); R adalah jarak dalam meter (m); c=299 792 458 m/s adalah laju cahaya di vakum; f_b adalah frekuensi beat dalam hertz (Hz).</p>
-  <h4>Rumus &amp; prosedur</h4><p>f(t)=f_0+St; τ=2R/c; f_b=Sτ=2SR/c. Langkah 1: tentukan τ=2R/c dari jarak sasaran. Langkah 2: kalikan τ dengan S untuk memperoleh f_b.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk S=1,00×10^12 Hz/s dan R=30,0 m, τ=60,0/299 792 458=2,001 384 571×10^-7 s dan f_b=Sτ=200 138,4571 Hz, sehingga dibulatkan menjadi 200,138 kHz. Latihan: tentukan f_b untuk R=15,0 m pada S yang sama (Jawaban: 100,069 kHz).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas kalibrasi chirp nonlinier atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menjadi dasar bagi B yang mengubah f_b menjadi jarak dan diikuti C yang menambahkan efek Doppler.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan f_b=SR/c pada susunan monostatik menghilangkan faktor dua karena waktu tunda mencakup perjalanan pergi dan pulang.</p>
-  </details>
-  <details>
-  <summary><h3>B. Penentuan jarak dari frekuensi beat (f_b) tanpa pulsa tinggi</h3></summary>
-  <p><strong>Catatan:</strong> Fokusnya adalah memperoleh jarak dari frekuensi beat FMCW pada satu ramp linier untuk sasaran diam, bukan dari waktu kedatangan pulsa.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menentukan R dari nilai f_b dan S, lalu memeriksa hasilnya dengan menghitung ulang frekuensi beat.</p>
-  <h4>Poin bahasan</h4><p>Pada ramp linier, frekuensi pantulan tertinggal dari frekuensi osilator lokal sebesar hasil kali kemiringan chirp dan waktu tunda. Karena hubungan f_b=2SR/c berlaku pada sasaran diam, pengukuran jarak tidak mensyaratkan pemancaran pulsa berdaya puncak tinggi (Saleh &amp; Teich, 2019, Ch. 5).</p>
-  <h4>Definisi &amp; notasi</h4><p>R adalah jarak monostatik dalam meter (m); f_b adalah frekuensi beat dalam hertz (Hz); S adalah kemiringan frekuensi chirp dalam hertz per detik (Hz/s); c adalah laju cahaya dalam vakum, 299 792 458 m/s.</p>
-  <h4>Rumus &amp; prosedur</h4><p>R=cf_b/(2S). Langkah 1: ukur f_b pada ramp dan tetapkan S dalam Hz/s. Langkah 2: hitung R dengan mengalikan cf_b lalu membaginya dengan 2S.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk f_b=200 138,4571 Hz dan S=1,00×10^12 Hz/s, R=(299 792 458×200 138,4571)/(2×10^12)=30,0000 m. Latihan: hitung R untuk f_b=100 069,2286 Hz dengan S yang sama (Jawaban: 15,0000 m).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas pemrosesan banyak sasaran atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menerapkan prinsip pada A dan menyediakan persamaan jarak yang dipadukan dengan pengukuran kecepatan pada C.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap f_b sebagai frekuensi optik pantulan, bukan selisih frekuensi setelah pencampuran, menghasilkan penafsiran jarak yang keliru.</p>
-  </details>
-  <details>
-  <summary><h3>C. Pengukuran kecepatan radial simultan melalui efek Doppler</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas pemisahan kontribusi jarak dan Doppler dengan pasangan ramp naik dan ramp turun pada LiDAR monostatik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung jarak dan kecepatan radial bertanda dari dua frekuensi beat serta menjelaskan konvensi tanda yang digunakan.</p>
-  <h4>Poin bahasan</h4><p>Gerak radial menggeser frekuensi pantulan melalui Doppler dengan magnitudo f_D=2|v|/λ pada konfigurasi monostatik, dengan λ panjang gelombang laser dan v kecepatan radial. Untuk konvensi sasaran mendekat positif dan frekuensi beat positif, pasangan ramp menghasilkan f_up=Sτ−f_D dan f_down=Sτ+f_D (Saleh &amp; Teich, 2019, Ch. 5).</p>
-  <h4>Definisi &amp; notasi</h4><p>f_up dan f_down adalah frekuensi beat pada ramp naik dan turun dalam hertz (Hz); τ adalah waktu tunda pulang-pergi dalam sekon (s); S adalah magnitudo kemiringan chirp dalam hertz per detik (Hz/s); λ adalah panjang gelombang dalam meter (m); v adalah kecepatan radial dalam meter per sekon (m/s); R adalah jarak dalam meter (m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>R=c(f_up+f_down)/(4S); v=λ(f_down−f_up)/4 untuk konvensi sasaran mendekat positif yang dinyatakan di atas. Langkah 1: jumlahkan kedua beat untuk memperoleh R. Langkah 2: kurangkan f_up dari f_down untuk memperoleh v dengan λ/4.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan S=1,00×10^12 Hz/s, λ=1,550×10^-6 m, R=30,0 m, dan sasaran mendekat pada v=10,0 m/s, f_D=2v/λ=12 903,2258 Hz serta Sτ=200 138,4571 Hz; maka f_up=187 235,2313 Hz dan f_down=213 041,6829 Hz. Rumus pasangan memberi R=30,0 m dan v=10,0 m/s. Latihan: bila f_up=190 kHz dan f_down=210 kHz pada S=1,00×10^12 Hz/s serta λ=1,550 μm, tentukan R dan v (Jawaban: R=29,9792 m; v=7,750 m/s mendekat).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas estimasi kecepatan dari rangkaian sasaran banyak atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini memakai hubungan beat-jarak dari B dan diikuti D yang membahas pengaruh cahaya latar serta interferensi.</p>
-  <h4>Kesalahan umum</h4><p>Membalik urutan pengurangan f_down−f_up tanpa mengubah konvensi tanda akan membalik tanda kecepatan radial.</p>
-  </details>
-  <details>
-  <summary><h3>D. Ketahanan alami FMCW terhadap silau matahari dan interferensi</h3></summary>
-  <p><strong>Catatan:</strong> Fokusnya adalah alasan pencampuran koheren dan pemilihan pita beat membantu menekan pengaruh cahaya matahari serta sumber optik tak koheren, tanpa menganggap gangguan hilang sepenuhnya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menjelaskan dua mekanisme penolakan gangguan dan mengidentifikasi kondisi ketika cahaya latar tetap meningkatkan derau.</p>
-  <h4>Poin bahasan</h4><p>Fotodetektor dan pemroses dapat memilih komponen beat pada pita frekuensi yang ditentukan, sementara cahaya matahari yang tidak koheren dengan osilator lokal umumnya tidak membentuk beat sempit yang stabil. Filter optik sempit dan pemilihan pita listrik membantu menekan gangguan, tetapi foton latar tetap dapat menambah derau tembakan (Saleh &amp; Teich, 2019, Ch. 5).</p>
-  <h4>Definisi &amp; notasi</h4><p>f_b adalah frekuensi beat sasaran dalam hertz (Hz); B adalah lebar pita penerima listrik dalam hertz (Hz); Δλ adalah lebar pita filter optik dalam meter (m); P_bg adalah daya optik latar yang diterima dalam watt (W); derau tembakan adalah fluktuasi arus fotodetektor akibat sifat diskret foton.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk sasaran diam, f_b=2SR/c dan penerimaan beat dibatasi pada pita yang memuat f_b; untuk cahaya latar dekat λ_0, pita optik Δλ dapat dinyatakan sebagai Δν≈cΔλ/λ_0^2 saat Δλ≪λ_0. Langkah 1: hitung lokasi f_b sasaran dari S dan R. Langkah 2: tetapkan pita listrik yang mencakup beat sasaran dan gunakan filter optik untuk membatasi cahaya di luar pita laser.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada λ_0=1 550 nm dan filter Δλ=0,10 nm, lebar pita optik pendekatan adalah Δν≈(299 792 458×1,0×10^-10)/(1,550×10^-6)^2=12,48 GHz. Untuk S=1,00×10^12 Hz/s dan R=30,0 m, beat sasaran berada pada 200,138 kHz, sehingga penerima dapat memilih pita listrik di sekitar frekuensi itu; filter tidak menghapus derau tembakan dari foton latar yang lolos. Latihan: hitung beat untuk sasaran diam 15,0 m pada kemiringan yang sama (Jawaban: 100,069 kHz).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas algoritme penolakan gangguan adaptif atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengikuti pengukuran Doppler pada C dan diikuti E yang membahas syarat koherensi laser untuk menjaga beat stabil.</p>
-  <h4>Kesalahan umum</h4><p>Menyebut FMCW kebal terhadap matahari mengabaikan derau tembakan yang tetap bertambah saat foton latar mencapai detektor.</p>
-  </details>
-  <details>
-  <summary><h3>E. Kebutuhan lebar garis laser sempit dan panjang koherensi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengaitkan lebar garis laser dengan kestabilan beat dan panjang koherensi yang diperlukan agar pantulan tertunda masih dapat bercampur secara efektif.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung waktu koherensi, panjang koherensi, dan batas jarak terkait untuk lebar garis laser Lorentzian tertentu.</p>
-  <h4>Poin bahasan</h4><p>Untuk laser dengan profil garis Lorentzian berlebar garis Δν, koherensi medan meluruh terhadap waktu tunda sebagai exp(−πΔν|τ|), sehingga waktu koherensi karakteristiknya sekitar 1/(πΔν). Lebar garis yang sempit memperpanjang koherensi dan membantu mempertahankan kontras beat pada tunda pulang-pergi yang besar (Saleh &amp; Teich, 2019, Ch. 5).</p>
-  <h4>Definisi &amp; notasi</h4><p>Δν adalah lebar garis laser Lorentzian dalam hertz (Hz); τ_c adalah waktu koherensi karakteristik dalam sekon (s); L_c adalah panjang koherensi dalam meter (m); c adalah laju cahaya dalam vakum, 299 792 458 m/s; R adalah jarak monostatik dalam meter (m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>τ_c≈1/(πΔν); L_c=cτ_c=c/(πΔν); syarat karakteristik 2R/c≲τ_c memberi R≲c/(2πΔν). Langkah 1: hitung τ_c dari Δν. Langkah 2: kalikan τ_c dengan c untuk memperoleh L_c, atau gunakan R≲L_c/2 untuk batas jarak monostatik karakteristik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk Δν=100 kHz=1,00×10^5 Hz, τ_c≈1/(π×1,00×10^5)=3,183098862 μs, L_c≈954,9296586 m, dan batas jarak karakteristik monostatik R≲477,4648293 m. Latihan: tentukan L_c untuk Δν=200 kHz (Jawaban: 477,4648293 m).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas pengukuran panjang koherensi melalui interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menutup urutan setelah pembahasan penolakan gangguan pada D dan menggunakan tunda pulang-pergi yang diperkenalkan pada A.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan panjang koherensi L_c dengan jangkauan monostatik mengabaikan bahwa tunda mencakup lintasan pergi dan pulang sehingga batas jarak karakteristiknya sekitar L_c/2.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 5: Sumber Laser untuk Sistem LiDAR</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas pemilihan, karakterisasi, dan pengondisian sumber laser untuk LiDAR berdasarkan panjang gelombang, energi pulsa, laju pengulangan, efisiensi, kolimasi, dan kestabilan termal, tanpa menguraikan pemrosesan sinyal atau pengukuran jarak presisi interferometrik.</p>
-  <details>
-  <summary><h3>A. Laser dioda berdenyut (EEL dan VCSEL) pada 905 nm</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada perbedaan geometri pancaran EEL dan VCSEL serta konsekuensinya bagi pemancaran pulsa 905 nm pada LiDAR.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat membedakan EEL dari VCSEL berdasarkan arah emisi dan menghitung energi pulsa dari daya puncak serta durasi pulsa.</p>
-  <h4>Poin bahasan</h4><p>EEL memancarkan cahaya dari faset tepi rongga, sedangkan VCSEL memancarkannya tegak lurus terhadap permukaan wafer sehingga susunan pemancar dapat dibuat rapat. Pada pulsa persegi berdaya puncak 75 W dan berdurasi 5 ns, energi pulsa adalah 375 nJ, tanpa memperhitungkan bentuk tepi pulsa atau rugi optik. (Silfvast, 2004, Ch. 8)</p>
-  <h4>Definisi &amp; notasi</h4><p>EEL: laser pemancar tepi; VCSEL: laser pemancar permukaan rongga vertikal; λ: panjang gelombang dalam meter (m); Pp: daya puncak dalam watt (W); τ: durasi pulsa dalam sekon (s); Ep: energi pulsa dalam joule (J).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ep = Ppτ. Langkah 1: ubah τ ke sekon; langkah 2: kalikan Pp dalam watt dengan τ dalam sekon untuk memperoleh Ep dalam joule.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus: EEL menghasilkan pulsa persegi dengan Pp = 75 W dan τ = 5 ns = 5 × 10⁻⁹ s. Ep = 75 × 5 × 10⁻⁹ = 3,75 × 10⁻⁷ J = 375 nJ. Latihan: berapa energi pulsa jika Pp = 40 W dan τ = 8 ns? (Jawaban: 320 nJ.)</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan terbatas pada sumber dioda 905 nm dan karakteristik pancarannya, bukan perancangan penerima atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menjadi dasar pemilihan sumber sebelum Subbab B membahas laser serat erbium 1550 nm.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap VCSEL dan EEL memiliki profil divergensi yang identik dapat menyebabkan rancangan optik kolimator tidak sesuai dengan karakteristik berkas masing-masing.</p>
-  </details>
-  <details>
-  <summary><h3>B. Laser serat erbium (Er-fiber) 1550 nm untuk jarak jauh</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada penggunaan laser serat erbium sekitar 1550 nm dan kaitan panjang gelombangnya dengan keselamatan mata serta rancangan LiDAR jarak jauh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung energi pulsa laser serat dari daya rata-rata dan laju pengulangan serta menjelaskan alasan keselamatan mata tidak cukup ditentukan oleh panjang gelombang saja.</p>
-  <h4>Poin bahasan</h4><p>Laser serat erbium memperoleh penguatan dari emisi terstimulasi ion Er³⁺ dalam medium serat dan dapat menghasilkan keluaran pada pita sekitar 1,55 µm. Panjang gelombang ini umumnya mendukung batas paparan mata yang berbeda dari 905 nm, tetapi klasifikasi keselamatan tetap bergantung pada energi, durasi, ukuran berkas, dan kondisi paparan. (Svelto, 2010, Ch. 6)</p>
-  <h4>Definisi &amp; notasi</h4><p>Er-fiber: laser serat dengan ion erbium sebagai medium aktif; λ: panjang gelombang dalam meter (m); Pavg: daya optik rata-rata dalam watt (W); frep: laju pengulangan dalam hertz (Hz); Ep: energi pulsa dalam joule (J).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ep = Pavg/frep. Langkah 1: pastikan Pavg dinyatakan dalam watt dan frep dalam hertz; langkah 2: bagi Pavg dengan frep untuk memperoleh joule per pulsa.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus: laser serat menghasilkan Pavg = 2 W pada frep = 100 kHz = 100.000 Hz. Ep = 2/100.000 = 0,00002 J = 20 µJ. Latihan: hitung energi pulsa untuk Pavg = 1,5 W dan frep = 50 kHz. (Jawaban: 30 µJ.)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas sumber Er-fiber dan pertimbangan keselamatan mata secara umum, bukan sertifikasi keselamatan produk atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini memperluas pilihan panjang gelombang dari Subbab A dan menyiapkan perbandingan kuantitatif pada Subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa laser 1550 nm selalu aman bagi mata tanpa mengevaluasi energi pulsa dan kondisi paparan merupakan kesalahan keselamatan.</p>
-  </details>
-  <details>
-  <summary><h3>C. Perbandingan energi pulsa, laju pengulangan, dan efisiensi daya</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada hubungan energi per pulsa, laju pengulangan, daya optik rata-rata, dan efisiensi konversi listrik ke optik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung daya rata-rata dari energi pulsa dan laju pengulangan serta menentukan efisiensi optik terhadap daya listrik masukan.</p>
-  <h4>Poin bahasan</h4><p>Untuk pulsa periodik, daya optik rata-rata sama dengan energi tiap pulsa dikalikan laju pengulangan, sehingga kenaikan laju pengulangan pada energi pulsa tetap menaikkan daya rata-rata. Efisiensi dinding-ke-optik didefinisikan sebagai daya optik rata-rata dibagi daya listrik masukan dan tidak sama dengan efisiensi kuantum internal dioda. (Saleh &amp; Teich, 2019, Ch. 13)</p>
-  <h4>Definisi &amp; notasi</h4><p>Ep: energi pulsa (J); frep: laju pengulangan (Hz); Pavg: daya optik rata-rata (W); Pelec: daya listrik masukan (W); η: efisiensi dinding-ke-optik, tanpa satuan atau dalam persen (%).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pavg = Ep frep; η = Pavg/Pelec. Langkah 1: kalikan Ep dengan frep untuk memperoleh Pavg; langkah 2: bagi Pavg dengan Pelec dan kalikan 100% jika hasil dinyatakan sebagai persen.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus: Ep = 20 µJ, frep = 50 kHz, dan Pelec = 25 W. Pavg = 20 × 10⁻⁶ × 50.000 = 1 W; η = 1/25 = 0,04 = 4%. Latihan: Ep = 10 µJ, frep = 100 kHz, Pelec = 20 W. (Jawaban: Pavg = 1 W dan η = 5%.)</p>
-  <h4>Batas Cakupan</h4><p>Perbandingan dibatasi pada besaran rata-rata dan efisiensi konversi sumber, bukan optimasi keseluruhan anggaran daya LiDAR atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menggabungkan parameter sumber dari Subbab A dan B, lalu menjadi dasar untuk memahami kebutuhan optik pada Subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan daya puncak pulsa dengan daya rata-rata mengabaikan durasi dan laju pengulangan sehingga menghasilkan anggaran daya yang keliru.</p>
-  </details>
-  <details>
-  <summary><h3>D. Pengendalian divergensi berkas dengan lensa kolimator</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada kolimasi berkas laser dengan lensa dan perhitungan divergensi berkas Gaussian berdasarkan panjang gelombang serta ukuran pinggang berkas.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat memperkirakan setengah sudut divergensi berkas Gaussian dan menentukan perubahan divergensi ketika jari-jari pinggang berkas diubah.</p>
-  <h4>Poin bahasan</h4><p>Untuk berkas Gaussian terbatas difraksi, setengah sudut divergensi jauh dari pinggang berkas mendekati λ/(πw₀), dengan w₀ sebagai jari-jari pinggang pada intensitas 1/e². Kolimator mengubah geometri berkas melalui panjang fokus dan ukuran berkas pada lensa, tetapi penyelarasan serta aberasi membuat hasil nyata dapat berbeda dari pendekatan Gaussian ideal. (Saleh &amp; Teich, 2019, Ch. 3)</p>
-  <h4>Definisi &amp; notasi</h4><p>θ: setengah sudut divergensi dalam radian (rad); λ: panjang gelombang dalam meter (m); w₀: jari-jari pinggang Gaussian dalam meter (m); f: panjang fokus lensa dalam meter (m); D: diameter berkas pada lensa dalam meter (m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>θ ≈ λ/(πw₀); untuk berkas Gaussian terkolimasi oleh lensa tipis, θ ≈ λ/(πw₀) dan w₀ dapat diperkirakan dari ukuran berkas serta fokus dengan model Gaussian yang sesuai. Langkah 1: nyatakan λ dan w₀ dalam meter; langkah 2: hitung θ dalam radian lalu kalikan 1.000 untuk memperoleh mrad.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus: λ = 905 nm = 905 × 10⁻⁹ m dan w₀ = 1,00 mm = 1,00 × 10⁻³ m. θ ≈ (905 × 10⁻⁹)/(π × 1,00 × 10⁻³) = 2,880 × 10⁻⁴ rad = 0,2880 mrad. Latihan: hitung θ untuk λ = 1550 nm dan w₀ = 2,00 mm. (Jawaban: 0,2466 mrad.)</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan terbatas pada kolimasi dan divergensi berkas sumber, bukan pemodelan lengkap propagasi atmosfer atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menerapkan parameter panjang gelombang dari Subbab A dan B, sedangkan Subbab E membahas kestabilan panjang gelombangnya.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan diameter berkas sebagai pengganti jari-jari pinggang dalam θ ≈ λ/(πw₀) membuat hasil divergensi salah dengan faktor dua.</p>
-  </details>
-  <details>
-  <summary><h3>E. Pengaruh suhu kerja terhadap pergeseran panjang gelombang</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada perubahan panjang gelombang emisi akibat perubahan suhu sumber dan penggunaan koefisien termal terukur untuk memperkirakan pergeseran tersebut.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung pergeseran panjang gelombang dari koefisien termal dalam nm/K dan menentukan panjang gelombang keluaran pada suhu kerja baru.</p>
-  <h4>Poin bahasan</h4><p>Di sekitar suhu acuan, pergeseran panjang gelombang dapat diperkirakan secara linear menggunakan koefisien termal yang diperoleh dari lembar data atau pengukuran perangkat tertentu. Nilai koefisien tidak universal karena bergantung pada struktur laser, arus penggerak, dan pengendalian suhu, sehingga estimasi linear tidak boleh diekstrapolasi jauh dari rentang kalibrasinya. (Silfvast, 2004, Ch. 8)</p>
-  <h4>Definisi &amp; notasi</h4><p>λ₀: panjang gelombang pada suhu acuan T₀ (nm); λ: panjang gelombang pada suhu T (nm); kT: koefisien pergeseran panjang gelombang termal (nm/K); ΔT: perubahan suhu (K).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Δλ = kTΔT; λ = λ₀ + Δλ. Langkah 1: hitung ΔT = T − T₀ dalam kelvin; langkah 2: kalikan ΔT dengan kT dan tambahkan Δλ pada λ₀.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus: λ₀ = 905,00 nm pada T₀ = 25 °C, kT = 0,10 nm/K, dan T = 45 °C. ΔT = 20 K; Δλ = 0,10 × 20 = 2,00 nm; λ = 907,00 nm. Latihan: jika kT = 0,08 nm/K dan suhu naik 15 K dari λ₀ = 1550,00 nm, tentukan λ. (Jawaban: 1551,20 nm.)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas pergeseran panjang gelombang sumber akibat suhu, bukan pengendalian suhu perangkat secara rinci atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini melengkapi pembahasan sumber dan optik pada Subbab A sampai D dengan memperhitungkan kestabilan panjang gelombang saat suhu berubah.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap koefisien termal satu perangkat berlaku universal bagi semua laser dioda dan laser serat dapat menghasilkan prediksi panjang gelombang yang tidak akurat.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 6: Persamaan Jangkauan LiDAR (LiDAR Range Equation)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menurunkan daya pantul balik dan jangkauan deteksi LiDAR dengan model target Lambertian, rugi optik, dan transmisi atmosfer, tanpa membahas estimasi jarak presisi berbasis fase.</p>
-  <details>
-  <summary><h3>A. Penurunan daya diterima P_r sebagai fungsi 1/R^2</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menurunkan hukum kuadrat terbalik untuk pantulan balik dari target yang memenuhi bidang pandang penerima.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung daya terima pada dua jarak berbeda dan menjelaskan asumsi yang menghasilkan ketergantungan 1/R^2.</p>
-  <h4>Poin bahasan</h4><p>Untuk target Lambertian yang memenuhi berkas dan bidang pandang penerima, radiansi pantul menyebar sehingga sudut ruang bukaan penerima berbanding A_r/R^2. Dengan parameter lain tetap, menggandakan jarak membagi daya terima menjadi empat; hasil ini tidak berlaku tanpa perubahan ketika target hanya memenuhi sebagian berkas. (Saleh &amp; Teich, 2019, Ch. 2)</p>
-  <h4>Definisi &amp; notasi</h4><p>P_r adalah daya optik terima dalam W; P_t adalah daya optik pancar dalam W; A_r adalah luas bukaan penerima dalam m^2; R adalah jarak satu arah dalam m; rho adalah reflektansi Lambertian tanpa satuan; eta_t dan eta_r adalah efisiensi optik pemancar dan penerima tanpa satuan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk target normal terhadap garis pandang dan transmisi atmosfer diabaikan: P_r = P_t eta_t eta_r rho A_r/(pi R^2). Langkah 1: hitung C = P_t eta_t eta_r rho A_r/pi. Langkah 2: hitung P_r = C/R^2 atau, untuk perbandingan, P_r2 = P_r1(R_1/R_2)^2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ambil P_t = 0,010 W, eta_t = 0,80, eta_r = 0,70, rho = 0,20, A_r = 0,001963495 m^2, dan R = 100 m; C = 6,99718 × 10^-7 W m^2, sehingga P_r = 6,99718 × 10^-11 W = 69,9718 pW. Latihan: berapa P_r pada 200 m dengan parameter sama? (Jawaban: 17,4929 pW.)</p>
-  <h4>Batas Cakupan</h4><p>Model ini mengasumsikan target memenuhi berkas dan bidang pandang serta tidak menghitung spekel, geometri target yang terpotong, atau pengukuran fase.</p>
-  <h4>Keterkaitan</h4><p>Subbab A menjadi dasar subbab B yang memasukkan orientasi dan reflektansi target, lalu subbab C menambahkan transmisi atmosfer.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum ialah memakai hukum 1/R^2 untuk target kecil yang tidak memenuhi berkas tanpa memasukkan perubahan luas target yang tersinari.</p>
-  </details>
-  <details>
-  <summary><h3>B. Faktor reflektansi target (Lambertian rho) dan sudut datang</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memisahkan pengaruh reflektansi difus dan proyeksi geometri terhadap daya pantul balik dari bidang datar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung perubahan daya terima akibat perubahan rho dan sudut datang pada geometri monostatik yang dinyatakan.</p>
-  <h4>Poin bahasan</h4><p>Untuk permukaan Lambertian, radiansi pantul sama dengan rho/pi dikalikan irradiansi datang, sehingga daya terima berbanding lurus dengan rho. Untuk bidang datar dan penerima monostatik yang sejajar dengan arah datang, proyeksi permukaan memberi faktor cos(theta_i), selama target masih memenuhi berkas dan bidang pandang. (Saleh &amp; Teich, 2019, Ch. 2)</p>
-  <h4>Definisi &amp; notasi</h4><p>rho adalah reflektansi difus, tanpa satuan; theta_i adalah sudut antara normal permukaan target dan arah datang, dalam derajat atau radian; P_r adalah daya terima dalam W; semua parameter lain mengikuti subbab A.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Dengan asumsi penerima monostatik sejajar arah datang, P_r = P_t eta_t eta_r rho A_r cos(theta_i)/(pi R^2). Langkah 1: ubah sudut ke nilai cosinus dan hitung faktor rho cos(theta_i). Langkah 2: masukkan faktor itu ke persamaan daya terima; jika theta_i = 0 derajat, cos(theta_i) = 1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Gunakan C dasar dari subbab A sebelum rho, yaitu P_t eta_t eta_r A_r/(pi R^2) = 1,11198 × 10^-9 W pada 100 m; untuk rho = 0,10 dan theta_i = 60 derajat, P_r = 1,11198 × 10^-9 × 0,10 × 0,5 = 5,5599 × 10^-11 W = 55,599 pW. Latihan: hitung daya untuk rho = 0,20 pada sudut yang sama. (Jawaban: 111,198 pW.)</p>
-  <h4>Batas Cakupan</h4><p>Model ini hanya mencakup pantulan difus Lambertian dan tidak memodelkan pantulan spekular atau fungsi distribusi pantulan bidireksional yang terperinci.</p>
-  <h4>Keterkaitan</h4><p>Subbab B memakai hukum jarak dari subbab A dan menyediakan faktor target untuk subbab C tentang transmisi atmosfer.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum ialah mengalikan faktor cos(theta_i) dua kali padahal rumus yang digunakan sudah menyatakan proyeksi bidang target.</p>
-  </details>
-  <details>
-  <summary><h3>C. Redaman atmosfer (Beer-Lambert) dan hamburan kabut/hujan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memasukkan transmisi atmosfer pulang-pergi dan membedakan redaman berkas langsung dari hamburan partikel.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung daya terima setelah redaman Beer-Lambert untuk jarak satu arah tertentu dan menyebut keterbatasan model pada kabut atau hujan.</p>
-  <h4>Poin bahasan</h4><p>Hukum Beer-Lambert menyatakan transmisi satu arah T = exp(-alpha R), dengan alpha koefisien ekstingsi dalam m^-1; lintasan pulang-pergi memberi faktor exp(-2 alpha R). Kabut dan hujan dapat meningkatkan ekstingsi serta hamburan, sehingga model lintasan langsung ini tidak menghitung cahaya hambur yang masuk ke penerima. (Saleh &amp; Teich, 2019, Ch. 2)</p>
-  <h4>Definisi &amp; notasi</h4><p>T adalah transmisi satu arah tanpa satuan; alpha adalah koefisien ekstingsi atmosfer dalam m^-1; R adalah jarak satu arah dalam m; P_r adalah daya terima dalam W; exp adalah fungsi eksponensial.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk target Lambertian normal, P_r = P_t eta_t eta_r rho A_r/(pi R^2) × exp(-2 alpha R). Langkah 1: hitung T_rt = exp(-2 alpha R). Langkah 2: kalikan daya tanpa atmosfer dengan T_rt.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada R = 100 m dan alpha = 0,001 m^-1, T_rt = exp(-0,2) = 0,818730753; untuk P_r tanpa atmosfer sebesar 69,9718 pW dari subbab A, daya terima setelah redaman adalah 57,285 pW. Latihan: jika alpha = 0,002 m^-1 pada jarak sama, berapa T_rt? (Jawaban: 0,670320046.)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini memakai koefisien ekstingsi homogen sepanjang lintasan dan tidak menghitung distribusi ukuran tetes, hamburan multipel, atau koreksi meteorologis khusus.</p>
-  <h4>Keterkaitan</h4><p>Subbab C menerapkan faktor jarak dan target dari subbab A dan B, lalu subbab D menguraikan efisiensi serta bukaan optik.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum ialah memakai exp(-alpha R) untuk lintasan pulang-pergi, bukan exp(-2 alpha R).</p>
-  </details>
-  <details>
-  <summary><h3>D. Efisiensi optik pemancar, penerima, dan bukaan lensa</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memperhitungkan rugi optik di jalur pancar dan terima serta menghubungkan diameter lensa dengan luas pengumpulan cahaya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung daya terima dengan efisiensi terpisah dan luas bukaan yang diperoleh dari diameter lensa.</p>
-  <h4>Poin bahasan</h4><p>Efisiensi jalur pemancar dan penerima mengalikan daya yang tersedia pada masing-masing jalur, sehingga faktor gabungannya adalah eta_t eta_r. Untuk bukaan lingkaran berdiameter D, luas pengumpulan geometris adalah A_r = pi D^2/4, sebelum memperhitungkan penghalang atau rugi transmisi. (Saleh &amp; Teich, 2019, Ch. 2)</p>
-  <h4>Definisi &amp; notasi</h4><p>eta_t dan eta_r adalah efisiensi optik jalur pemancar dan penerima, masing-masing tanpa satuan; D adalah diameter bukaan dalam m; A_r adalah luas bukaan dalam m^2; P_r dan P_t dalam W.</p>
-  <h4>Rumus &amp; prosedur</h4><p>P_r = P_t eta_t eta_r rho A_r/(pi R^2) × exp(-2 alpha R), dengan A_r = pi D^2/4. Langkah 1: hitung A_r dari D dan daya jalur pancar P_t eta_t. Langkah 2: kalikan dengan eta_r, rho, faktor jarak, serta faktor transmisi pulang-pergi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk D = 0,050 m, A_r = pi(0,050)^2/4 = 0,001963495 m^2; dengan P_t = 0,010 W, eta_t = 0,80, eta_r = 0,70, rho = 0,20, R = 100 m, dan alpha = 0,001 m^-1, P_r = 69,9718 pW × 0,818730753 = 57,285 pW. Latihan: bila eta_r turun menjadi 0,35, berapa daya terimanya? (Jawaban: 28,6425 pW.)</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan memakai efisiensi optik sebagai faktor skalar dan tidak merinci clipping berkas, vignetting, respons spektral, atau transmisi tiap permukaan lensa.</p>
-  <h4>Keterkaitan</h4><p>Subbab D menggabungkan faktor atmosfer dari subbab C dan menjadi masukan bagi estimasi ambang jarak maksimum pada subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum ialah menganggap diameter bukaan berbanding lurus dengan daya terima, padahal luas lingkaran dan daya terima berbanding dengan D^2.</p>
-  </details>
-  <details>
-  <summary><h3>E. Estimasi jarak deteksi maksimum untuk target gelap 10%</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memperkirakan jangkauan berdasarkan ambang daya penerima untuk target dengan reflektansi difus 0,10.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung jangkauan ambang dari parameter sistem dan menyatakan asumsi atmosfer serta keterbatasan hasilnya.</p>
-  <h4>Poin bahasan</h4><p>Jangkauan ambang diperoleh dengan menyamakan persamaan daya terima dengan daya minimum yang dapat dideteksi, P_min. Untuk target rho = 0,10, daya terima lebih rendah daripada target yang lebih reflektif dengan faktor sebanding, sehingga jangkauan ambang turun; jika atmosfer diperhitungkan, persamaan umumnya harus diselesaikan secara numerik. (Saleh &amp; Teich, 2019, Ch. 2)</p>
-  <h4>Definisi &amp; notasi</h4><p>R_max adalah jarak maksimum satu arah dalam m; P_min adalah ambang daya optik terima dalam W; rho = 0,10 adalah reflektansi target tanpa satuan; P_t dalam W; A_r dalam m^2; eta_t dan eta_r tanpa satuan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk alpha = 0, P_min = P_t eta_t eta_r rho A_r/(pi R_max^2), sehingga R_max = sqrt(P_t eta_t eta_r rho A_r/(pi P_min)). Langkah 1: hitung luas A_r = pi D^2/4 dan pembilang daya. Langkah 2: bagi dengan pi P_min lalu ambil akar kuadrat positif; untuk alpha di atas 0, cari akar persamaan P_min = P_t eta_t eta_r rho A_r exp(-2 alpha R_max)/(pi R_max^2).</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan P_t = 0,010 W, eta_t = 0,80, eta_r = 0,70, D = 0,050 m, rho = 0,10, P_min = 1,0 × 10^-12 W, dan alpha = 0, R_max = sqrt(0,010 × 0,80 × 0,70 × 0,10 × 0,001963495/(pi × 10^-12)) = sqrt(35000) = 187,082869 m. Latihan: bila P_min menjadi 4,0 × 10^-12 W dengan parameter lain sama, berapa R_max? (Jawaban: 93,5414 m.)</p>
-  <h4>Batas Cakupan</h4><p>Estimasi ini mengasumsikan target memenuhi berkas, ambang penerima tetap, atmosfer tanpa redaman, dan tidak mencakup interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab E menggunakan model optik subbab D dan menutup rantai perhitungan yang dimulai oleh hukum jarak pada subbab A.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum ialah mengabaikan bahwa persamaan ambang dengan redaman atmosfer bergantung pada R secara eksponensial sekaligus kuadrat, sehingga akar tanpa redaman tidak lagi tepat.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 7: Detektor Fotonik: PIN, APD, dan SPAD</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas konversi cahaya menjadi sinyal listrik pada fotodioda PIN, APD, SPAD, dan SiPM, termasuk penguatan, kinerja deteksi, serta ketergantungan efisiensi pada panjang gelombang tanpa membahas interferometri jarak presisi.</p>
-  <details>
-  <summary><h3>A. Fotodioda PIN: linearitas tinggi namun tanpa penguatan internal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada respons arus fotodioda PIN yang sebanding dengan daya optik selama perangkat beroperasi dalam rentang linear dan belum jenuh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung responsivitas dan arus foto PIN dari efisiensi kuantum, panjang gelombang, dan daya optik.</p>
-  <h4>Poin bahasan</h4><p>Fotodioda PIN mengubah foton terserap menjadi pasangan elektron-lubang, lalu medan listrik pada daerah deplesi mengumpulkan muatan sebagai arus foto tanpa penguatan avalanche internal. Dalam rentang linear, responsivitasnya meningkat terhadap panjang gelombang pada efisiensi kuantum tetap, sehingga batas linearitas dan arus gelap perlu diperhitungkan. (Saleh &amp; Teich, 2019, Ch. 18)</p>
-  <h4>Definisi &amp; notasi</h4><p>R adalah responsivitas dalam A/W, I_ph adalah arus foto dalam A, P_opt adalah daya optik dalam W, η adalah efisiensi kuantum tanpa satuan, q = 1,602176634 × 10⁻¹⁹ C, h = 6,62607015 × 10⁻³⁴ J·s, c = 299792458 m/s, dan λ adalah panjang gelombang dalam m.</p>
-  <h4>Rumus &amp; prosedur</h4><p>R = ηqλ/(hc); I_ph = RP_opt. Langkah 1: hitung R dengan memasukkan η dan λ dalam SI. Langkah 2: kalikan R dengan P_opt untuk memperoleh I_ph.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk η = 0,75, λ = 800 nm, dan P_opt = 2,00 µW, R = 0,484 A/W dan I_ph = 0,968 µA. Latihan: hitung arus foto jika daya optik dinaikkan menjadi 3,00 µW pada kondisi lain yang sama (Jawaban: 1,45 µA).</p>
-  <h4>Batas Cakupan</h4><p>Cakupan dibatasi pada respons PIN dan wilayah linear, tidak membahas rangkaian transimpedansi atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menjadi dasar bagi subbab B tentang penguatan avalanche dan mengikuti pengantar deteksi fotonik pada bagian sebelumnya dalam bab.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap arus foto PIN memiliki penguatan internal, padahal penguatan arus harus berasal dari rangkaian eksternal atau mekanisme avalanche pada jenis detektor lain.</p>
-  </details>
-  <details>
-  <summary><h3>B. Avalanche Photodiode (APD) dan faktor penguatan M optimum</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada penguatan avalanche APD dan penentuan M optimum sebagai kompromi antara kenaikan sinyal dan kenaikan derau.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menentukan M yang memaksimalkan SNR untuk model derau yang dinyatakan secara eksplisit.</p>
-  <h4>Poin bahasan</h4><p>Pada APD, pembawa yang dipercepat medan listrik memicu ionisasi tumbukan sehingga arus foto dikalikan dengan faktor penguatan M. Penguatan yang lebih besar juga meningkatkan derau avalanche, sehingga M optimum bergantung pada derau penguat, arus masukan, bandwidth, dan model faktor derau berlebih. (Saleh &amp; Teich, 2019, Ch. 18)</p>
-  <h4>Definisi &amp; notasi</h4><p>M adalah faktor penguatan avalanche tanpa satuan, I_p adalah arus foto primer dalam A, σ_a² adalah varians derau penguat dalam A², C adalah koefisien derau avalanche dalam A², dan SNR adalah rasio sinyal terhadap derau tanpa satuan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk model ilustratif SNR² = (M I_p)²/(σ_a² + CM³), M_opt = (2σ_a²/C)^(1/3). Langkah 1: gunakan model derau tersebut untuk menetapkan σ_a² dan C pada kondisi operasi. Langkah 2: hitung akar pangkat tiga rasio dan pastikan M_opt berada dalam rentang operasi APD.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk σ_a² = 9,00 × 10⁻¹⁴ A² dan C = 1,125 × 10⁻¹⁵ A², M_opt = (160)^(1/3) = 5,43. Latihan: jika σ_a² menjadi 4,00 × 10⁻¹⁴ A² sedangkan C tetap, tentukan M_opt (Jawaban: 4,14).</p>
-  <h4>Batas Cakupan</h4><p>Model optimum ini dibatasi pada bentuk derau ilustratif yang dituliskan dan tidak membahas optimasi rangkaian APD lengkap atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab B melanjutkan responsivitas PIN pada subbab A dan menjadi pembanding mode Geiger SPAD pada subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap M maksimum selalu menghasilkan SNR maksimum, meskipun derau avalanche bertambah bersama penguatan.</p>
-  </details>
-  <details>
-  <summary><h3>C. Single-Photon Avalanche Diode (SPAD) mode Geiger dan quenching</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada operasi SPAD di atas tegangan breakdown, pulsa avalanche diskret, dan pemadaman avalanche untuk memulihkan detektor.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung laju hitungan terkoreksi untuk dead time nonparalisis dari laju hitungan terukur.</p>
-  <h4>Poin bahasan</h4><p>SPAD dibias di atas tegangan breakdown sehingga satu pembawa dapat memicu avalanche mandiri yang menghasilkan pulsa terdeteksi. Rangkaian quenching menurunkan bias di bawah breakdown untuk menghentikan avalanche, lalu mengisi ulang bias setelah dead time sebelum detektor siap mendeteksi foton berikutnya. (Saleh &amp; Teich, 2019, Ch. 18)</p>
-  <h4>Definisi &amp; notasi</h4><p>m adalah laju kejadian masuk dalam s⁻¹, n adalah laju hitungan terukur dalam s⁻¹, τ adalah dead time dalam s, dan quenching adalah pemadaman avalanche secara aktif atau pasif.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk model dead time nonparalisis, n = m/(1 + mτ), sehingga m = n/(1 − nτ). Langkah 1: ubah τ ke sekon dan hitung nτ. Langkah 2: masukkan n dan nτ ke persamaan invers untuk memperoleh m.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika n = 100000 s⁻¹ dan τ = 50 ns = 5,0 × 10⁻⁸ s, maka nτ = 0,005 dan m = 100000/0,995 = 100503 s⁻¹. Latihan: hitung m untuk n = 200000 s⁻¹ pada dead time yang sama (Jawaban: 202020 s⁻¹).</p>
-  <h4>Batas Cakupan</h4><p>Cakupan dibatasi pada mode Geiger, quenching, dan koreksi dead time sederhana, tidak membahas rangkaian waktu-ke-digital atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab C mengikuti pembahasan APD linear pada subbab B dan menjadi dasar sel SPAD pada SiPM di subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Menerapkan rumus dead time nonparalisis pada detektor paralisis tanpa menyesuaikan model respons hitungannya.</p>
-  </details>
-  <details>
-  <summary><h3>D. Silicon Photomultiplier (SiPM) sebagai susunan paralel SPAD</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada penjumlahan pulsa dari sel SPAD mikro yang bekerja paralel dan saturasi akibat jumlah sel yang terbatas.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung jumlah sel aktif rata-rata dari jumlah foton efektif yang datang pada SiPM.</p>
-  <h4>Poin bahasan</h4><p>SiPM menggabungkan banyak sel SPAD mikro dengan resistor quenching, sehingga keluaran total merupakan penjumlahan pulsa sel yang terpicu. Pada iluminasi tinggi, satu sel tidak dapat menghasilkan pulsa berulang sebelum pulih, sehingga respons menyimpang dari linearitas dan mendekati jumlah total sel. (Saleh &amp; Teich, 2019, Ch. 18)</p>
-  <h4>Definisi &amp; notasi</h4><p>N adalah jumlah sel SPAD tanpa satuan, μ adalah jumlah rata-rata foton efektif yang mencapai susunan tanpa satuan, N_fired adalah jumlah sel terpicu rata-rata, dan PDE adalah efisiensi deteksi foton tanpa satuan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Model okupansi sel: N_fired = N[1 − exp(−μ/N)]. Langkah 1: hitung μ/N sebagai okupansi rata-rata per sel. Langkah 2: hitung eksponensialnya dan kalikan komplemennya dengan N.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk N = 1000 sel dan μ = 500 foton efektif, N_fired = 1000[1 − exp(−0,5)] = 393,469 sel, atau sekitar 393 sel terpicu. Latihan: hitung N_fired jika μ = 1000 dan N tetap (Jawaban: 632,121 sel, atau sekitar 632 sel).</p>
-  <h4>Batas Cakupan</h4><p>Model ini dibatasi pada okupansi sel independen tanpa crosstalk, afterpulsing, atau variasi pemulihan, tidak membahas interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab D menerapkan prinsip SPAD dari subbab C dan menyiapkan pembahasan PDE terhadap panjang gelombang pada subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap keluaran SiPM terus linear terhadap fluks foton meskipun jumlah sel yang tersedia terbatas.</p>
-  </details>
-  <details>
-  <summary><h3>E. Efisiensi deteksi foton (PDE) terhadap panjang gelombang</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada variasi PDE terhadap panjang gelombang melalui probabilitas penyerapan, efisiensi pengumpulan, dan probabilitas pemicuan avalanche.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung PDE dari faktor pengisian aktif dan probabilitas deteksi internal pada panjang gelombang tertentu.</p>
-  <h4>Poin bahasan</h4><p>PDE adalah peluang foton datang menghasilkan hitungan, sehingga nilainya dipengaruhi respons spektral bahan, faktor pengisian area aktif, dan probabilitas pemicuan pembawa. Karena penyerapan dan respons bahan berubah terhadap panjang gelombang, PDE harus dinyatakan pada panjang gelombang operasi dan bukan dianggap konstan di seluruh spektrum. (Saleh &amp; Teich, 2019, Ch. 18)</p>
-  <h4>Definisi &amp; notasi</h4><p>PDE(λ) adalah efisiensi deteksi foton tanpa satuan pada panjang gelombang λ, FF adalah faktor pengisian area aktif tanpa satuan, η_int(λ) adalah efisiensi deteksi internal tanpa satuan, dan λ dinyatakan dalam m atau nm sesuai label pengukuran.</p>
-  <h4>Rumus &amp; prosedur</h4><p>PDE(λ) = FF × η_int(λ). Langkah 1: ambil FF dan η_int pada panjang gelombang yang sama dari data perangkat. Langkah 2: kalikan kedua nilai dan nyatakan hasil sebagai fraksi atau persentase.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada λ = 450 nm, jika FF = 0,60 dan η_int = 0,70, PDE = 0,60 × 0,70 = 0,42 atau 42%. Latihan: hitung PDE saat η_int = 0,50 pada FF yang sama (Jawaban: 0,30 atau 30%).</p>
-  <h4>Batas Cakupan</h4><p>Cakupan dibatasi pada definisi dan ketergantungan PDE spektral, tidak membahas kalibrasi spektrometer atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab E menutup urutan setelah susunan SiPM pada subbab D dan mengaitkan kinerja detektor dengan panjang gelombang sumber yang dibahas sebelumnya dalam bab.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan PDE dengan efisiensi kuantum internal tanpa memperhitungkan faktor pengisian area aktif dan probabilitas pemicuan.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 8: Derau, Dark Count, dan Signal-to-Noise Ratio (SNR)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membatasi analisis pada sumber derau foton dan detektor, penekanan cahaya latar, serta peluang deteksi dan alarm palsu pada penerima lidar, tanpa membahas interferometri jarak presisi.</p>
-  <details>
-  <summary><h3>A. Derau tembakan (shot noise) sinyal dan cahaya latar matahari</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas fluktuasi statistik hitungan foton sinyal dan foton matahari yang diterima detektor selama jendela pengukuran.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung varians hitungan foton dan SNR untuk laju sinyal, latar, dan durasi pengamatan yang diberikan.</p>
-  <h4>Poin bahasan</h4><p>Untuk kedatangan foton Poisson, varians hitungan sama dengan nilai harapan hitungan, sehingga derau RMS adalah akar kuadrat jumlah hitungan sinyal dan latar. Pada penerima yang menghitung foton, cahaya matahari menambah latar statistik dan menurunkan SNR meskipun nilai rata-rata sinyal tetap; (Saleh &amp; Teich, 2019, Ch. 10).</p>
-  <h4>Definisi &amp; notasi</h4><p>R_s adalah laju hitungan sinyal dalam s⁻¹, R_b laju hitungan latar dalam s⁻¹, T waktu integrasi dalam s, N_s=R_sT dan N_b=R_bT adalah hitungan rata-rata, sedangkan SNR adalah rasio tak berdimensi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>N_s=R_sT; N_b=R_bT; σ=√(N_s+N_b); SNR=N_s/σ. Langkah 1: kalikan setiap laju hitungan dengan T untuk memperoleh hitungan rata-rata. Langkah 2: jumlahkan hitungan sinyal dan latar, ambil akar kuadratnya, lalu bagi N_s dengan hasil tersebut.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk R_s=1,00×10⁵ s⁻¹, R_b=4,00×10⁵ s⁻¹, dan T=1,00 ms, diperoleh N_s=100, N_b=400, σ=√500=22,3607 dan SNR=100/22,3607=4,4721. Jawaban: SNR=4,47. Latihan: hitung SNR bila T=4,00 ms dengan laju yang sama (Jawaban: 8,94).</p>
-  <h4>Batas Cakupan</h4><p>Cakupan dibatasi pada derau tembakan untuk hitungan foton dan tidak mencakup derau penguat analog atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menjadi dasar bagi subbab B yang menambahkan hitungan gelap detektor ke anggaran derau.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan √N_s sebagai derau total saat latar matahari hadir mengabaikan kontribusi varians N_b.</p>
-  </details>
-  <details>
-  <summary><h3>B. Dark Count Rate (DCR) dan ketergantungannya pada suhu</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan hitungan gelap termal pada detektor foton dan cara mengukur perubahan DCR terhadap suhu operasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung hitungan gelap rata-rata dan membandingkan rasio DCR pada dua suhu berdasarkan model Arrhenius yang dinyatakan.</p>
-  <h4>Poin bahasan</h4><p>Dark Count Rate (DCR) adalah laju pulsa keluaran tanpa foton masukan yang terdeteksi, lazim dinyatakan dalam s⁻¹. Untuk ilustrasi ketergantungan termal, model Arrhenius DCR(T)=A exp[−E_a/(k_BT)] memberi rasio laju pada dua suhu, tetapi parameter model harus ditentukan dari karakterisasi perangkat; (Saleh &amp; Teich, 2019, Ch. 10).</p>
-  <h4>Definisi &amp; notasi</h4><p>DCR adalah laju hitungan gelap dalam s⁻¹; N_d adalah hitungan gelap rata-rata; T adalah waktu integrasi dalam s; T_K adalah suhu absolut dalam K; E_a adalah energi aktivasi dalam J; k_B=1,380649×10⁻²³ J K⁻¹; A adalah konstanta laju dalam s⁻¹.</p>
-  <h4>Rumus &amp; prosedur</h4><p>N_d=DCR·T dan DCR(T₂)/DCR(T₁)=exp[(E_a/k_B)(1/T₁−1/T₂)]. Langkah 1: hitung N_d dengan mengalikan DCR terukur dengan waktu integrasi. Langkah 2: untuk model Arrhenius, masukkan suhu dalam K dan E_a dalam J ke persamaan rasio.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika DCR=2,00×10³ s⁻¹ dan T=5,00 ms, N_d=(2,00×10³)(5,00×10⁻³)=10,0 hitungan. Untuk E_a=0,200 eV=3,20435×10⁻²⁰ J, T₁=300 K, dan T₂=280 K, rasio DCR(T₂)/DCR(T₁)=exp[(3,20435×10⁻²⁰/1,380649×10⁻²³)(1/300−1/280)]=0,571. Jawaban: 10,0 hitungan dan rasio 0,571. Latihan: tentukan hitungan gelap pada 2,00 ms untuk DCR yang sama (Jawaban: 4,00 hitungan).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas hitungan gelap dan model suhu secara umum, bukan prosedur fabrikasi SPAD atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini meneruskan anggaran derau dari subbab A dan menyiapkan pembahasan pulsa palsu pada subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan suhu dalam derajat Celsius ke eksponen Arrhenius menghasilkan rasio DCR yang keliru karena persamaan mensyaratkan suhu Kelvin.</p>
-  </details>
-  <details>
-  <summary><h3>C. Afterpulsing dan optical crosstalk pada array SPAD</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membedakan pulsa susulan dalam satu SPAD dari pulsa palsu akibat foton yang memicu SPAD tetangga dalam array.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat memperkirakan laju pulsa susulan dan crosstalk pada model probabilitas sederhana yang asumsi independensinya dinyatakan.</p>
-  <h4>Poin bahasan</h4><p>Afterpulsing terjadi ketika pembawa muatan yang terperangkap setelah avalanche memicu avalanche berikutnya, sedangkan optical crosstalk terjadi saat foton dari avalanche memicu elemen SPAD lain. Pada model sederhana dengan probabilitas pemicu kecil dan independen, laju pulsa turunan dapat diperkirakan dari laju avalanche pemicu dikalikan probabilitas pemicu per avalanche; (Saleh &amp; Teich, 2019, Ch. 10).</p>
-  <h4>Definisi &amp; notasi</h4><p>R_0 adalah laju avalanche primer dalam s⁻¹; p_a adalah probabilitas afterpulse per avalanche; p_c adalah probabilitas crosstalk per avalanche; R_a dan R_c adalah laju pulsa turunan dalam s⁻¹.</p>
-  <h4>Rumus &amp; prosedur</h4><p>R_a≈p_aR_0 dan R_c≈p_cR_0. Langkah 1: ubah p_a dan p_c menjadi pecahan desimal. Langkah 2: kalikan masing-masing probabilitas dengan R_0 untuk memperoleh perkiraan laju pulsa turunan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk R_0=1,00×10⁵ s⁻¹, p_a=0,020, dan p_c=0,010, diperoleh R_a≈2,00×10³ s⁻¹ dan R_c≈1,00×10³ s⁻¹; laju total pulsa turunan pada pendekatan penjumlahan adalah 3,00×10³ s⁻¹. Jawaban: afterpulse 2,00×10³ s⁻¹ dan crosstalk 1,00×10³ s⁻¹. Latihan: hitung R_c jika R_0=5,00×10⁴ s⁻¹ dan p_c=0,020 (Jawaban: 1,00×10³ s⁻¹).</p>
-  <h4>Batas Cakupan</h4><p>Cakupan hanya mencakup efek pulsa turunan pada hitungan dan tidak mencakup desain rangkaian quenching atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini melanjutkan pembahasan DCR dari subbab B dan mendahului penekanan latar optik pada subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Menjumlahkan laju afterpulse dan crosstalk sebagai hitungan primer tanpa membedakan bahwa keduanya merupakan pulsa turunan dapat menghitung derau secara keliru.</p>
-  </details>
-  <details>
-  <summary><h3>D. Filter optik pita sempit (bandpass filter) penekan latar belakang</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menilai pengurangan foton latar matahari oleh filter pita sempit tanpa menganggap transmisi sinyal sebagai satu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung laju latar setelah filter dari lebar pita, kerapatan spektral latar, dan transmisi filter yang ditentukan.</p>
-  <h4>Poin bahasan</h4><p>Untuk kerapatan spektral latar yang hampir konstan di dalam pita filter, laju latar tertransmisi sebanding dengan lebar pita efektif dan transmisi optik. Penurunan lebar pita mengurangi latar hanya jika spektrum sinyal tetap berada dalam pita dan rugi transmisi filter diperhitungkan; (Agrawal, 2021, Ch. 4).</p>
-  <h4>Definisi &amp; notasi</h4><p>R_b,0 adalah laju latar sebelum filter dalam s⁻¹; Δλ adalah lebar pita dalam nm; τ adalah transmisi filter tak berdimensi; R_b,f adalah laju latar sesudah filter dalam s⁻¹.</p>
-  <h4>Rumus &amp; prosedur</h4><p>R_b,f=R_b,0τ(Δλ_f/Δλ_0), untuk kerapatan spektral latar konstan dan pita filter berada di dalam pita acuan. Langkah 1: hitung rasio lebar pita Δλ_f/Δλ_0. Langkah 2: kalikan R_b,0 dengan rasio tersebut dan τ.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika R_b,0=1,00×10⁶ s⁻¹ pada pita acuan Δλ_0=10,0 nm, filter memiliki Δλ_f=1,00 nm dan τ=0,800, maka R_b,f=(1,00×10⁶)(1,00/10,0)(0,800)=8,00×10⁴ s⁻¹. Jawaban: laju latar turun menjadi 8,00×10⁴ s⁻¹. Latihan: hitung R_b,f untuk Δλ_f=0,500 nm dengan parameter lain tetap (Jawaban: 4,00×10⁴ s⁻¹).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membatasi analisis pada transmisi spektral dan pengurangan latar, bukan penyelarasan spektral sistem atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menggunakan konsep latar dari subbab A dan menyediakan laju latar untuk perhitungan deteksi pada subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap laju latar turun hanya menurut rasio lebar pita sambil mengabaikan transmisi τ melebihkan kinerja filter.</p>
-  </details>
-  <details>
-  <summary><h3>E. Perhitungan SNR dan probabilitas deteksi vs false alarm</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menghubungkan hitungan sinyal dan latar dengan SNR serta peluang melewati ambang keputusan untuk deteksi dan alarm palsu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung SNR hitungan Poisson dan peluang alarm palsu untuk ambang hitungan yang ditentukan.</p>
-  <h4>Poin bahasan</h4><p>Untuk hitungan Poisson dengan rerata latar μ_b, peluang alarm palsu pada ambang integer k adalah peluang hitungan latar mencapai atau melampaui k. Peluang deteksi menggunakan rerata μ_b+μ_s, sehingga ambang yang lebih tinggi umumnya menekan alarm palsu sekaligus dapat menurunkan peluang deteksi; (Saleh &amp; Teich, 2019, Ch. 10).</p>
-  <h4>Definisi &amp; notasi</h4><p>μ_s=R_sT dan μ_b=(R_b+DCR)T adalah hitungan rata-rata sinyal dan latar; k adalah ambang hitungan integer; P_FA adalah probabilitas alarm palsu per jendela; P_D adalah probabilitas deteksi per jendela; SNR=μ_s/√(μ_s+μ_b).</p>
-  <h4>Rumus &amp; prosedur</h4><p>P_FA=1−Σ_{n=0}^{k−1}e^(−μ_b)μ_b^n/n!; P_D=1−Σ_{n=0}^{k−1}e^(−(μ_b+μ_s))(μ_b+μ_s)^n/n!. Langkah 1: hitung μ_b dan μ_s dari laju dikali T. Langkah 2: masukkan rerata tersebut dan ambang k ke masing-masing ekor distribusi Poisson.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk μ_b=2, μ_s=8, dan k=5, P_FA=1−e⁻²Σ_{n=0}^{4}2ⁿ/n!=0,0526530, sedangkan P_D=1−e⁻¹⁰Σ_{n=0}^{4}10ⁿ/n!=0,970747. SNR=8/√10=2,52982. Jawaban: P_FA=5,27%, P_D=97,1%, dan SNR=2,53. Latihan: hitung P_FA untuk μ_b=1 dan k=3 (Jawaban: 0,0803014 atau 8,03%).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membatasi evaluasi pada model hitungan Poisson per jendela dan tidak mencakup interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menyatukan laju latar hasil subbab D, DCR subbab B, dan pulsa turunan subbab C ke dalam ukuran kinerja penerima.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan SNR dengan probabilitas deteksi mengabaikan pengaruh ambang dan distribusi statistik hitungan pada P_D serta P_FA.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 9: Mekanisme Pemindaian Berkas (Beam Steering)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membatasi pembahasan pada cara mengarahkan atau membentuk cakupan berkas LiDAR, beserta konsekuensi geometris dan laju pemindaiannya, tanpa merinci pemrosesan sinyal atau estimasi jarak presisi.</p>
-  <details>
-  <summary><h3>A. Cermin berputar mekanis dan polygon mirror 360 derajat</h3></summary>
-  <p><strong>Catatan:</strong> Bahas pemindaian azimut oleh cermin berputar dan hubungan antara banyak sisi poligon, kecepatan putar, serta laju sapuan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung frekuensi sapuan dan jarak sudut antarsampel dari kecepatan putar poligon serta laju pengukuran.</p>
-  <h4>Poin bahasan</h4><p>Poligon dengan N sisi yang berputar pada f_r putaran per detik menghasilkan laju sapuan f_s=Nf_r sapuan per detik apabila setiap sisi menghasilkan satu sapuan. Untuk laju pengukuran f_p, jarak sudut antarsampel pada satu sapuan seragam adalah Δθ=2πf_s/f_p radian. (Saleh &amp; Teich, 2019, Ch. 2)</p>
-  <h4>Definisi &amp; notasi</h4><p>N adalah jumlah sisi poligon (tanpa satuan), f_r adalah frekuensi putar (Hz), f_s adalah laju sapuan (Hz), f_p adalah laju pengukuran (s⁻¹), dan Δθ adalah jarak sudut antarsampel (rad).</p>
-  <h4>Rumus &amp; prosedur</h4><p>f_s=Nf_r; Δθ=2πf_s/f_p. Langkah 1: kalikan jumlah sisi dengan frekuensi putar untuk memperoleh f_s. Langkah 2: kalikan f_s dengan 2π lalu bagi dengan f_p untuk memperoleh Δθ.</p>
-  <h4>Contoh &amp; latihan</h4><p>Poligon 8 sisi berputar pada 6000 putaran/menit, sehingga f_r=6000/60=100 Hz dan f_s=8×100=800 Hz; pada f_p=80.000 s⁻¹, Δθ=2π×800/80.000=0,062831853 rad=3,6°. Latihan: jika poligon 6 sisi berputar pada 120 Hz, hitung f_s. (Jawaban: 720 Hz)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas kendali motor terperinci atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menjadi dasar mekanis sebelum subbab B tentang cermin MEMS dua sumbu.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap laju sapuan sama dengan frekuensi putar akan menghasilkan nilai terlalu kecil sebesar faktor jumlah sisi poligon.</p>
-  </details>
-  <details>
-  <summary><h3>B. MEMS micromirror dua sumbu untuk desain kompak</h3></summary>
-  <p><strong>Catatan:</strong> Uraikan pengalihan berkas oleh cermin MEMS yang berosilasi pada dua sumbu serta hubungan antara sudut mekanis dan sudut optis berkas pantul.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat mengubah sudut mekanis cermin menjadi sudut sapuan optis dan menghitung simpangan lateral berkas pada jarak tertentu.</p>
-  <h4>Poin bahasan</h4><p>Untuk cermin pantul datar, perubahan orientasi cermin sebesar α mengubah arah berkas pantul sebesar 2α pada bidang pantul. Pada jarak L dalam pendekatan sudut kecil, simpangan lateral satu sumbu adalah x≈L tan(2α), sedangkan dua sumbu memungkinkan pemindaian pada dua koordinat sudut. (Saleh &amp; Teich, 2019, Ch. 2)</p>
-  <h4>Definisi &amp; notasi</h4><p>α adalah sudut mekanis cermin (rad), 2α adalah perubahan sudut optis pantulan (rad), L adalah jarak ke bidang sasaran (m), dan x adalah simpangan lateral (m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>x=L tan(2α). Langkah 1: gandakan sudut mekanis α untuk memperoleh perubahan arah optis. Langkah 2: hitung tangen sudut optis dan kalikan dengan L untuk memperoleh x.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk α=1,00° dan L=20,0 m, sudut optis 2α=2,00° dan x=20,0 tan(2,00°)=0,6983 m. Latihan: pada L=10,0 m dan α=0,500°, tentukan x. (Jawaban: x=10,0 tan(1,00°)=0,1746 m)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas rancangan aktuator MEMS tingkat proses fabrikasi atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengikuti pemindaian poligon pada subbab A dan mendahului pengalihan berkas dengan prisma Risley pada subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan α sebagai sudut perubahan berkas pantul tanpa faktor dua mengabaikan hukum pemantulan.</p>
-  </details>
-  <details>
-  <summary><h3>C. Risley prism (baji optik berputar) pola pemindaian non-repetitif</h3></summary>
-  <p><strong>Catatan:</strong> Jelaskan bagaimana dua baji optik yang berputar menghasilkan arah berkas resultan dan pola sapuan yang bergantung pada kecepatan serta fase relatifnya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung besar defleksi resultan dua baji identik dari sudut defleksi masing-masing dan beda fase azimutnya.</p>
-  <h4>Poin bahasan</h4><p>Dalam pendekatan sudut kecil, dua baji dengan defleksi individual δ dan beda azimut φ menghasilkan besar defleksi resultan ρ=2δ|cos(φ/2)|. Jika kecepatan putar kedua baji tidak memiliki rasio bilangan bulat sederhana, arah resultan dapat menyapu pola yang tidak segera berulang, dengan batas tetap ditentukan oleh defleksi optik baji. (Saleh &amp; Teich, 2019, Ch. 2)</p>
-  <h4>Definisi &amp; notasi</h4><p>δ adalah besar defleksi satu baji (rad), φ adalah beda azimut kedua baji (rad), dan ρ adalah besar defleksi resultan (rad).</p>
-  <h4>Rumus &amp; prosedur</h4><p>ρ=2δ|cos(φ/2)|. Langkah 1: bagi φ dengan 2 dan hitung nilai mutlak cosinusnya. Langkah 2: kalikan hasil itu dengan 2δ untuk memperoleh defleksi resultan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dua baji masing-masing memiliki δ=1,00° dan beda azimut φ=120°, sehingga ρ=2×1,00°×|cos 60°|=1,00°. Latihan: untuk δ=0,800° dan φ=180°, hitung ρ. (Jawaban: 0°)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas optimasi jadwal pemindaian untuk aplikasi tertentu atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengikuti MEMS pada subbab B dan mendahului pengarahan berkas tanpa bagian bergerak pada subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Menjumlahkan besar defleksi kedua baji secara skalar tanpa memperhitungkan beda azimut φ memberikan hasil keliru kecuali keduanya searah.</p>
-  </details>
-  <details>
-  <summary><h3>D. Optical Phased Array (OPA) solid-state tanpa bagian bergerak</h3></summary>
-  <p><strong>Catatan:</strong> Paparkan pengarahan berkas melalui pengaturan beda fase antarelemen pemancar dan pengaruh jarak antarelemen terhadap sudut sapuan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menentukan sudut pengarahan OPA dari panjang gelombang, jarak antarelemen, dan beda fase berdekatan.</p>
-  <h4>Poin bahasan</h4><p>Untuk array linear seragam dengan jarak antarelemen d, panjang gelombang λ, dan beda fase berdekatan Δφ, arah maksimum berkas memenuhi sin θ=λΔφ/(2πd) dengan konvensi tanda sesuai arah fase. Pengarahan tanpa lobus kisi pada seluruh rentang sudut bergantung pada geometri dan jarak elemen, sehingga pemindaian elektronik tidak otomatis menjamin pola berkas bebas lobus. (Saleh &amp; Teich, 2019, Ch. 3)</p>
-  <h4>Definisi &amp; notasi</h4><p>λ adalah panjang gelombang dalam vakum (m), d adalah jarak antarelemen (m), Δφ adalah beda fase (rad), dan θ adalah sudut berkas terhadap normal array (rad atau °).</p>
-  <h4>Rumus &amp; prosedur</h4><p>sin θ=λΔφ/(2πd). Langkah 1: hitung u=λΔφ/(2πd) dan pastikan |u|≤1. Langkah 2: hitung θ=arcsin(u).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk λ=1,55 μm, d=0,775 μm, dan Δφ=π/2 rad, diperoleh u=(1,55×10⁻⁶×π/2)/(2π×0,775×10⁻⁶)=0,500, sehingga θ=30,0°. Latihan: jika Δφ=0 dan parameter lain tetap, tentukan θ. (Jawaban: 0°)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada pengarahan fase array dan tidak menguraikan fabrikasi semikonduktor atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini meneruskan pembahasan pemindaian optis subbab C sebelum perbandingan dengan iluminasi bidang lebar pada subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan beda fase dalam derajat langsung ke rumus yang mensyaratkan radian menghasilkan sudut pengarahan yang salah.</p>
-  </details>
-  <details>
-  <summary><h3>E. Flash LiDAR dengan iluminasi bidang lebar serentak</h3></summary>
-  <p><strong>Catatan:</strong> Bahas arsitektur yang menerangi bidang pandang secara serentak dan merekam banyak elemen arah tanpa sapuan berkas titik demi titik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung jumlah titik dalam satu bingkai dari resolusi sudut dan menentukan jarak antarbingkai dari laju bingkai.</p>
-  <h4>Poin bahasan</h4><p>Flash LiDAR menyinari bidang pandang dalam satu paparan, sedangkan detektor berpiksel mengukur arah secara paralel sehingga tidak memerlukan sapuan sudut berkas untuk membentuk satu bingkai. Jika bidang pandang horizontal dan vertikal masing-masing dicacah dengan langkah sudut seragam, jumlah arah per bingkai ditentukan oleh banyaknya sampel pada kedua sumbu. (Saleh &amp; Teich, 2019, Ch. 2)</p>
-  <h4>Definisi &amp; notasi</h4><p>FOV_h dan FOV_v adalah bidang pandang horizontal dan vertikal (rad atau °), Δθ_h dan Δθ_v adalah langkah sudut sampel (rad atau °), N_h dan N_v adalah jumlah sampel per sumbu, serta f_F adalah laju bingkai (Hz).</p>
-  <h4>Rumus &amp; prosedur</h4><p>N_total=N_hN_v, dengan N_h=FOV_h/Δθ_h dan N_v=FOV_v/Δθ_v apabila rasio merupakan bilangan bulat; T_F=1/f_F. Langkah 1: bagi setiap bidang pandang dengan langkah sudutnya untuk memperoleh jumlah sampel per sumbu. Langkah 2: kalikan kedua jumlah tersebut untuk memperoleh jumlah arah per bingkai dan hitung T_F=1/f_F untuk periode bingkai.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk FOV_h=60°, FOV_v=30°, Δθ_h=1°, Δθ_v=1°, dan f_F=20 Hz, diperoleh N_h=60, N_v=30, N_total=1800 arah per bingkai, serta T_F=1/20=0,050 s. Latihan: jika f_F=10 Hz, tentukan periode bingkai. (Jawaban: 0,100 s)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas iluminasi dan pencacahan arah, bukan rincian sensor jarak per piksel atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menutup rangkaian setelah OPA pada subbab D dan menghubungkan pemindaian berkas dengan pembentukan bingkai serentak.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap satu paparan flash menghasilkan satu arah saja mengabaikan fakta bahwa susunan detektor memisahkan banyak arah dalam bidang pandang.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 10: Time-Correlated Single-Photon Counting (TCSPC)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membatasi pembahasan pada pembentukan dan interpretasi histogram waktu tiba foton dalam TCSPC, termasuk pengaruh statistik hitungan, detektor SPAD, kuantisasi TDC, dan akumulasi pulsa terhadap estimasi jarak.</p>
-  <details>
-  <summary><h3>A. Pembentukan histogram waktu tiba foton lintas ribuan pulsa</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan pengelompokan waktu tiba foton terhadap pemicu laser berulang menjadi histogram untuk mengestimasi distribusi waktu terbang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung peluang deteksi per bin waktu dari hitungan histogram dan jumlah pulsa pemicu.</p>
-  <h4>Poin bahasan</h4><p>Untuk bin ke-i, hitungan H_i dari N pulsa memberi estimasi peluang deteksi per pulsa p_i = H_i/N, dengan asumsi pencatatan tidak mengalami pile-up yang berarti. Ketidakpastian statistik hitungan Poisson mendekati √H_i, sehingga ketidakpastian peluangnya √H_i/N (Saleh &amp; Teich, 2019, Ch. 19).</p>
-  <h4>Definisi &amp; notasi</h4><p>H_i adalah jumlah foton terdeteksi pada bin ke-i, satuan hitungan; N adalah jumlah pulsa pemicu, satuan pulsa; p_i adalah peluang deteksi per pulsa, tak berdimensi; Δt adalah lebar bin waktu, satuan sekon (s).</p>
-  <h4>Rumus &amp; prosedur</h4><p>p_i = H_i/N. Langkah 1: kelompokkan waktu tiba ke bin selebar Δt lalu hitung H_i. Langkah 2: bagi H_i dengan N untuk memperoleh estimasi p_i.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika satu bin berisi H_i = 20 hitungan dari N = 10.000 pulsa, maka p_i = 20/10.000 = 0,002 atau 0,2%; ketidakpastian Poisson pada H_i adalah √20 ≈ 4,47 hitungan. Latihan: berapa p_i jika terdapat 45 hitungan dari 15.000 pulsa? (Jawaban: 0,003 atau 0,3%).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas histogram waktu dan statistik hitungan, bukan interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menjadi dasar bagi subbab 10.2 tentang ekstraksi puncak dan menggunakan pemicu serta bin waktu yang sama dengan subbab 10.4.</p>
-  <h4>Kesalahan umum</h4><p>Membandingkan hitungan dua histogram dengan jumlah pulsa berbeda tanpa menormalkan hitungan terhadap N menghasilkan estimasi peluang yang bias.</p>
-  </details>
-  <details>
-  <summary><h3>B. Ekstraksi puncak sinyal lemah dari derau latar belakang</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas estimasi kelebihan hitungan di sekitar puncak waktu terbang setelah kontribusi latar belakang diperkirakan pada jendela waktu yang sebanding.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung hitungan puncak bersih dan ketidakpastian Poisson gabungan dari pengukuran sinyal dan latar belakang independen dengan paparan sama.</p>
-  <h4>Poin bahasan</h4><p>Untuk paparan sama, hitungan puncak bersih diperoleh sebagai S = H_on − H_bg, dengan H_on hitungan pada jendela puncak dan H_bg estimasi latar belakang pada jendela setara. Jika kedua hitungan independen dan berdistribusi Poisson, simpangan baku selisih adalah √(H_on + H_bg) (Saleh &amp; Teich, 2019, Ch. 19).</p>
-  <h4>Definisi &amp; notasi</h4><p>H_on adalah hitungan dalam jendela puncak saat pengukuran aktif, satuan hitungan; H_bg adalah hitungan latar belakang untuk paparan setara, satuan hitungan; S adalah hitungan puncak bersih, satuan hitungan; σ_S adalah simpangan baku S, satuan hitungan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>S = H_on − H_bg dan σ_S = √(H_on + H_bg). Langkah 1: samakan paparan atau skala H_bg ke paparan H_on. Langkah 2: hitung selisih dan simpangan bakunya menggunakan persamaan tersebut.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk H_on = 144 hitungan dan H_bg = 100 hitungan pada paparan sama, S = 144 − 100 = 44 hitungan dan σ_S = √244 ≈ 15,62 hitungan; rasio S/σ_S ≈ 2,82. Latihan: jika H_on = 90 dan H_bg = 64, tentukan S. (Jawaban: 26 hitungan).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas pengurangan latar belakang berbasis hitungan pada jendela waktu, bukan interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini memakai histogram dari subbab 10.1 dan menyiapkan interpretasi puncak yang dapat terdistorsi pada subbab 10.3.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan √(H_on − H_bg) sebagai simpangan baku selisih mengabaikan variasi Poisson dari hitungan latar belakang.</p>
-  </details>
-  <details>
-  <summary><h3>C. Dampak dead time SPAD dan distorsi pile-up pada jarak dekat</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan bagaimana dead time SPAD dan pencatatan foton pertama dalam satu siklus dapat menekan hitungan pada bin waktu yang lebih akhir.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung peluang pencatatan foton pada bin akhir setelah memperhitungkan peluang deteksi pada bin yang lebih awal.</p>
-  <h4>Poin bahasan</h4><p>Dalam model satu deteksi maksimum per pulsa, peluang foton tercatat pada bin k adalah p_k,obs = p_k ∏_{j di bawah k}(1 − p_j), karena deteksi lebih awal menggagalkan pencatatan pada bin berikutnya. Dead time SPAD yang melintasi waktu kedatangan berikutnya memperkuat kehilangan hitungan dan dapat menggeser puncak histogram ke waktu lebih awal (Saleh dan Teich, 2019, Ch. 19). (Saleh, 2019)</p>
-  <h4>Definisi dan notasi</h4><p>p_j adalah peluang deteksi pada bin j sebelum efek pencatatan foton pertama, tak berdimensi; p_k,obs adalah peluang foton pada bin k tercatat, tak berdimensi; τ_d adalah dead time SPAD, satuan sekon (s); T_rep adalah periode pulsa, satuan sekon (s).</p>
-  <h4>Rumus dan prosedur</h4><p>p_k,obs = p_k∏_{j di bawah k}(1 − p_j). Langkah 1: tentukan peluang deteksi setiap bin sebelum bin k. Langkah 2: kalikan p_k dengan peluang tidak terjadi deteksi pada seluruh bin lebih awal.</p>
-  <h4>Contoh dan latihan</h4><p>Jika peluang deteksi pada bin awal adalah 0,10 dan pada bin berikutnya p_k = 0,10, maka p_k,obs = 0,10(1 − 0,10) = 0,09, yaitu 10% lebih rendah daripada peluang awal bin tersebut. Latihan: jika peluang bin awal 0,20 dan peluang bin berikutnya 0,05, hitung p_k,obs. (Jawaban: 0,04).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas kehilangan hitungan dan distorsi pile-up pada SPAD, bukan interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menafsirkan puncak yang diekstrak pada subbab 10.2 dan perlu dibaca bersama resolusi bin TDC pada subbab 10.4.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap setiap foton dalam satu pulsa selalu tercatat mengabaikan pencatatan foton pertama dan dead time SPAD.</p>
-  </details>
-  <details>
-  <summary><h3>D. Resolusi bin Time-to-Digital Converter (TDC) dalam pikosekon</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas hubungan antara lebar bin waktu TDC, kuantisasi waktu tiba, dan lebar interval jarak yang diwakili tiap bin.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat mengonversi resolusi waktu TDC menjadi resolusi jarak satu arah dengan faktor dua untuk perjalanan pulang-pergi.</p>
-  <h4>Poin bahasan</h4><p>Untuk pengukuran waktu terbang pulang-pergi, lebar bin waktu Δt memetakan lebar bin jarak ΔR = cΔt/2, dengan c = 299.792.458 m/s di vakum. Kuantisasi TDC menetapkan skala bin waktu, tetapi tidak dengan sendirinya menentukan ketelitian jarak total karena jitter dan sumber ketidakpastian lain juga berkontribusi (Saleh &amp; Teich, 2019, Ch. 19).</p>
-  <h4>Definisi &amp; notasi</h4><p>Δt adalah lebar bin TDC, satuan sekon (s); ΔR adalah lebar bin jarak satu arah, satuan meter (m); c adalah laju cahaya di vakum, satuan meter per sekon (m/s); 1 ps = 10⁻¹² s.</p>
-  <h4>Rumus &amp; prosedur</h4><p>ΔR = cΔt/2. Langkah 1: ubah Δt dari pikosekon ke sekon. Langkah 2: kalikan dengan c lalu bagi dua untuk memperoleh lebar bin jarak.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk Δt = 10 ps = 10⁻¹¹ s, ΔR = 299.792.458 × 10⁻¹¹/2 = 0,00149896229 m = 1,49896229 mm. Latihan: hitung ΔR untuk Δt = 20 ps. (Jawaban: 0,00299792458 m = 2,99792458 mm).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas kuantisasi waktu TDC dan pemetaan bin ke jarak, bukan interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menentukan skala waktu histogram dari subbab 10.1 dan menjadi parameter pembacaan histogram pada subbab 10.5.</p>
-  <h4>Kesalahan umum</h4><p>Menghilangkan faktor dua pada konversi waktu pulang-pergi menjadi jarak menghasilkan lebar bin jarak dua kali terlalu besar.</p>
-  </details>
-  <details>
-  <summary><h3>E. Keseimbangan frame rate terhadap jumlah akumulasi pulsa</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas pertukaran antara jumlah pulsa yang diakumulasikan untuk satu histogram dan laju pembaruan frame pada frekuensi pengulangan tetap.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung waktu akumulasi dan frame rate ideal dari jumlah pulsa per frame serta frekuensi pulsa pemicu.</p>
-  <h4>Poin bahasan</h4><p>Dengan frekuensi pulsa f_rep dan akumulasi N pulsa per frame, waktu akumulasi ideal adalah T_frame = N/f_rep dan frame rate ideal adalah f_frame = f_rep/N. Hubungan ini mengabaikan overhead pembacaan dan pemrosesan, sedangkan penambahan N biasanya meningkatkan jumlah hitungan tetapi menurunkan frame rate (Saleh &amp; Teich, 2019, Ch. 19).</p>
-  <h4>Definisi &amp; notasi</h4><p>N adalah jumlah pulsa yang diakumulasikan per frame, satuan pulsa; f_rep adalah frekuensi pengulangan pulsa, satuan hertz (Hz); T_frame adalah waktu akumulasi per frame, satuan sekon (s); f_frame adalah frame rate ideal, satuan hertz (Hz).</p>
-  <h4>Rumus &amp; prosedur</h4><p>T_frame = N/f_rep dan f_frame = 1/T_frame = f_rep/N. Langkah 1: bagi N dengan f_rep untuk mendapatkan waktu per frame. Langkah 2: ambil kebalikan waktu tersebut untuk mendapatkan frame rate ideal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika N = 20.000 pulsa dan f_rep = 10.000.000 Hz, maka T_frame = 20.000/10.000.000 = 0,002 s dan f_frame = 1/0,002 = 500 Hz. Latihan: berapa T_frame untuk 50.000 pulsa pada 10 MHz? (Jawaban: 0,005 s).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas laju akumulasi histogram TCSPC, bukan interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menutup rangkaian dari histogram subbab 10.1 dan menerapkan bin waktu TDC yang dibahas pada subbab 10.4.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan frame rate ideal dengan frame rate aktual tanpa memperhitungkan overhead pembacaan dan pemrosesan melebihkan kinerja sistem.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 11: Optika Penerima dan Kopling Serat Optik</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas pengumpulan, penyaluran, dan pengendalian cahaya pada jalur optik penerima LIDAR hingga permukaan aktif detektor, tanpa membahas pemrosesan sinyal atau pengukuran jarak presisi.</p>
-  <details>
-  <summary><h3>A. Bukaan efektif (aperture) dan etendue sistem penerima</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada luas bukaan yang benar-benar menerima cahaya dan kapasitas sistem untuk menerima berkas dari rentang sudut tertentu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung etendue penerima dari luas bukaan dan sudut ruang penerimaan, lalu membandingkannya dengan etendue berkas masuk.</p>
-  <h4>Poin bahasan</h4><p>Untuk bukaan lingkaran berdiameter D, luas geometrisnya A = πD²/4, sedangkan luas efektif dapat berkurang akibat penghalang atau transmisi optik kurang dari satu. Etendue dalam medium berindeks bias n adalah G = n²AΩ untuk penerimaan seragam terhadap sudut ruang Ω; etendue tidak berkurang pada sistem optik pasif ideal. (Saleh &amp; Teich, 2019, Ch. 1)</p>
-  <h4>Definisi &amp; notasi</h4><p>D adalah diameter bukaan dalam meter (m), A adalah luas bukaan dalam meter persegi (m²), Ω adalah sudut ruang dalam steradian (sr), n adalah indeks bias tanpa satuan, dan G adalah etendue dalam m² sr.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan G = n²AΩ. Langkah 1: hitung A = πD²/4 dari diameter bukaan. Langkah 2: kalikan n², A, dan Ω untuk memperoleh G.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penerima di udara memiliki D = 0,020 m dan Ω = 0,010 sr; dengan n = 1, A = π(0,020 m)²/4 = 0,0001π m² dan G = 0,0001π × 0,010 = 3,1415926536 × 10⁻⁶ m² sr. Jawaban: G ≈ 3,14 × 10⁻⁶ m² sr. Latihan: hitung G jika Ω = 0,020 sr dengan D tetap. (Jawaban: 6,28 × 10⁻⁶ m² sr)</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan dibatasi pada bukaan dan etendue penerima, bukan radiometri sumber atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menjadi dasar bagi Subbab 11.B tentang kopling serat multimode dan Subbab 11.C tentang batas penerimaan berdasarkan NA.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang perlu dihindari adalah memakai sudut bidang dalam radian sebagai Ω tanpa mengubahnya menjadi sudut ruang dalam steradian.</p>
-  </details>
-  <details>
-  <summary><h3>B. Penggunaan serat optik multimode untuk kopling ke detektor</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pemilihan serat multimode untuk mengumpulkan cahaya dari sistem penerima dan menyalurkannya ke area detektor.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat memeriksa apakah diameter inti serat dan ukuran aktif detektor memadai untuk kopling geometris sederhana.</p>
-  <h4>Poin bahasan</h4><p>Serat multimode dapat menerima banyak berkas dengan lintasan berbeda, tetapi koplingnya tetap dibatasi oleh ukuran inti, NA, dan kecocokan posisi ujung serat terhadap detektor. Untuk kopling langsung tanpa pembesaran, diameter bercak keluaran serat harus tidak melebihi diameter area aktif detektor agar seluruh bercak secara geometris tertampung. (Agrawal, 2021, Ch. 2)</p>
-  <h4>Definisi &amp; notasi</h4><p>d_f adalah diameter inti serat dalam meter (m), d_d adalah diameter area aktif detektor dalam meter (m), NA adalah numerical aperture tanpa satuan, dan η_geo adalah fraksi daya yang tertampung secara geometris tanpa satuan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk bercak keluaran serat seragam dan terpusat, jika d_d ≥ d_f maka η_geo = 1; jika d_d di bawah d_f maka η_geo = (d_d/d_f)². Langkah 1: bandingkan d_d dengan d_f. Langkah 2: gunakan cabang persamaan yang sesuai untuk menghitung η_geo.</p>
-  <h4>Contoh &amp; latihan</h4><p>Serat berinti d_f = 0,400 mm dipasangkan langsung ke detektor berdiameter d_d = 0,600 mm; karena 0,600 mm ≥ 0,400 mm, η_geo = 1. Jawaban: seluruh bercak tertampung secara geometris, dengan asumsi kedua sumbu optik sejajar dan tidak ada celah. Latihan: jika d_d = 0,200 mm, hitung η_geo. (Jawaban: (0,200/0,400)² = 0,25 atau 25%)</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan dibatasi pada kopling geometris serat multimode ke detektor dan tidak mencakup penguat optik atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menerapkan konsep etendue dari Subbab 11.A dan menyiapkan pembahasan batas sudut penerimaan pada Subbab 11.C.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang perlu dihindari adalah menganggap serat berinti besar selalu meningkatkan daya deteksi tanpa memeriksa kesesuaian NA dan ukuran area aktif detektor.</p>
-  </details>
-  <details>
-  <summary><h3>C. Pengaruh numerical aperture (NA) terhadap penerimaan cahaya</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada hubungan NA serat atau sistem penerima dengan sudut penerimaan cahaya di medium tertentu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung sudut penerimaan maksimum dari NA dan indeks bias medium luar.</p>
-  <h4>Poin bahasan</h4><p>Dalam medium luar berindeks bias n₀, NA = n₀ sin θ_max, dengan θ_max sebagai setengah sudut penerimaan terhadap sumbu serat. NA yang lebih besar memperluas kerucut penerimaan, tetapi tidak menjamin peningkatan daya terkopel jika bukaan, etendue, atau kesesuaian berkas menjadi pembatas. (Agrawal, 2021, Ch. 2)</p>
-  <h4>Definisi &amp; notasi</h4><p>NA adalah numerical aperture tanpa satuan, n₀ adalah indeks bias medium luar tanpa satuan, dan θ_max adalah setengah sudut penerimaan dalam radian atau derajat.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan θ_max = arcsin(NA/n₀), dengan syarat NA/n₀ ≤ 1. Langkah 1: bagi NA dengan n₀. Langkah 2: ambil arcsin hasil pembagian untuk memperoleh θ_max.</p>
-  <h4>Contoh &amp; latihan</h4><p>Serat dengan NA = 0,22 berada di udara dengan n₀ = 1,00; θ_max = arcsin(0,22) = 12,7097° ≈ 12,71°. Jawaban: setengah sudut penerimaannya 12,71°. Latihan: hitung θ_max untuk NA = 0,50 di udara. (Jawaban: 30,00°)</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan dibatasi pada penerimaan sudut berdasarkan NA, bukan propagasi pulsa di serat atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini meneruskan kopling serat pada Subbab 11.B dan menjadi masukan untuk penilaian aberasi pada Subbab 11.D.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang perlu dihindari adalah menyamakan NA dengan sudut penerimaan, padahal NA merupakan besaran tak berdimensi yang terkait dengan sinus sudut tersebut.</p>
-  </details>
-  <details>
-  <summary><h3>D. Aberasi lensa dan ukuran spot pada permukaan aktif detektor</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pengaruh aberasi dan difraksi terhadap ukuran bercak serta kecocokannya dengan area aktif detektor.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat memperkirakan diameter cakram Airy pada bidang fokus dan membandingkannya dengan diameter aktif detektor.</p>
-  <h4>Poin bahasan</h4><p>Untuk lensa bundar ideal yang dibatasi difraksi, diameter cakram Airy hingga cincin gelap pertama adalah d_A = 2,44λN, dengan N = f/D sebagai bilangan-f. Aberasi seperti koma dan aberasi sferis dapat memperbesar atau mengubah bentuk spot, sehingga nilai d_A saja tidak mewakili ukuran spot nyata pada sistem yang teraberasi. (Silfvast, 2004, Ch. 2)</p>
-  <h4>Definisi &amp; notasi</h4><p>d_A adalah diameter cakram Airy dalam meter (m), λ adalah panjang gelombang dalam meter (m), N adalah bilangan-f tanpa satuan, f adalah panjang fokus dalam meter (m), dan D adalah diameter pupil dalam meter (m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan d_A = 2,44λN dan N = f/D. Langkah 1: hitung N dari panjang fokus dibagi diameter pupil. Langkah 2: kalikan 2,44, λ, dan N untuk memperoleh diameter cakram Airy.</p>
-  <h4>Contoh &amp; latihan</h4><p>Lensa memiliki f = 0,050 m, D = 0,025 m, dan menerima λ = 905 nm = 905 × 10⁻⁹ m; N = 0,050/0,025 = 2 dan d_A = 2,44 × 905 × 10⁻⁹ × 2 = 4,4164 × 10⁻⁶ m = 4,4164 µm. Jawaban: diameter cakram Airy sekitar 4,42 µm, tanpa memasukkan aberasi. Latihan: hitung d_A jika N = 4 pada λ yang sama. (Jawaban: 8,8328 µm)</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan dibatasi pada estimasi spot optik di bidang detektor, bukan pemodelan lengkap fungsi sebar titik atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menggunakan batas NA dari Subbab 11.C dan mendukung penentuan geometri baffle pada Subbab 11.E.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang perlu dihindari adalah menyebut diameter cakram Airy sebagai ukuran spot nyata tanpa menyatakan bahwa rumus tersebut mengasumsikan sistem bebas aberasi dan dibatasi difraksi.</p>
-  </details>
-  <details>
-  <summary><h3>E. Desain baffle penekan cahaya liar internal (stray light)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada penghalang internal yang mencegah lintasan langsung cahaya liar mencapai detektor tanpa menghalangi berkas berguna.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung batas sudut pandang geometris tabung baffle silindris dan menilai apakah berkas berguna dapat melewatinya.</p>
-  <h4>Poin bahasan</h4><p>Untuk tabung baffle lurus berjari-jari dalam r dan panjang L, lintasan dari pusat satu ujung ke dinding ujung lainnya membatasi setengah sudut pandang geometris menurut tan θ_max = r/L. Baffle bersekat atau berpermukaan penyerap dapat menekan pantulan berulang, tetapi ukurannya harus diperiksa terhadap kerucut berkas berguna agar tidak menimbulkan vignetting. (Silfvast, 2004, Ch. 2)</p>
-  <h4>Definisi &amp; notasi</h4><p>r adalah jari-jari dalam baffle dalam meter (m), L adalah panjang baffle dalam meter (m), θ_max adalah setengah sudut pandang geometris dalam radian atau derajat, dan vignetting adalah pemotongan sebagian berkas berguna oleh apertur sistem.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan θ_max = arctan(r/L). Langkah 1: hitung rasio r/L. Langkah 2: ambil arctan rasio tersebut untuk memperoleh setengah sudut pandang geometris.</p>
-  <h4>Contoh &amp; latihan</h4><p>Baffle memiliki r = 0,005 m dan L = 0,050 m; θ_max = arctan(0,005/0,050) = arctan(0,1) = 5,7106° ≈ 5,71°. Jawaban: setengah sudut pandang geometrisnya 5,71°. Latihan: tentukan θ_max untuk r = 0,010 m dan L = 0,050 m. (Jawaban: arctan(0,2) = 11,31°)</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan dibatasi pada geometri baffle dan pencegahan lintasan cahaya liar internal, bukan analisis hamburan permukaan rinci atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menggunakan kebutuhan spot dan berkas dari Subbab 11.D serta menutup alur desain optika penerima yang dimulai pada Subbab 11.A.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang perlu dihindari adalah memperkecil sudut pandang baffle tanpa memeriksa kerucut berkas berguna, karena tindakan itu dapat mengurangi sinyal melalui vignetting.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 12: Kalibrasi, Akurasi, dan Pengaruh Lingkungan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membatasi pembahasan pada kalibrasi dan evaluasi kesalahan pengukuran jarak lidar akibat karakteristik instrumen, target, atmosfer, gerak kendaraan, dan prosedur uji tertelusur, tanpa membahas interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <details>
-  <summary><h3>A. Kalibrasi offset jarak nol dan non-linearitas suhu</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan pemisahan offset jarak tetap dari perubahan bias yang bergantung pada suhu sensor.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung koreksi jarak pada suhu operasi tertentu dari offset dan koefisien suhu hasil kalibrasi.</p>
-  <h4>Poin bahasan</h4><p>Ukur offset terhadap target dengan jarak acuan tertelusur pada suhu acuan, lalu ulangi pengukuran pada beberapa suhu untuk mengestimasi koefisien perubahan bias. Jika residual setelah koreksi linear masih sistematis, model linear tidak memadai dan perlu tabel koreksi terkalibrasi; (Saleh &amp; Teich, 2019, Ch. 1).</p>
-  <h4>Definisi &amp; notasi</h4><p>d_m adalah jarak terukur dalam m, d_t adalah jarak acuan dalam m, b_0 adalah offset pada suhu acuan dalam m, k_T adalah koefisien suhu dalam m/°C, T dan T_0 adalah suhu operasi dan acuan dalam °C.</p>
-  <h4>Rumus &amp; prosedur</h4><p>b(T)=b_0+k_T(T-T_0), d_kor=d_m-b(T). Langkah 1: hitung b(T) dari offset, koefisien suhu, dan selisih suhu. Langkah 2: kurangkan b(T) dari jarak terukur untuk memperoleh jarak terkoreksi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan b_0=0,012 m, k_T=0,0004 m/°C, T_0=20 °C, T=45 °C, dan d_m=4,522 m, diperoleh b(T)=0,012+0,0004×25=0,022 m dan d_kor=4,522-0,022=4,500 m. Latihan: jika d_m=2,032 m pada suhu yang sama, tentukan d_kor (Jawaban: 2,010 m).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas koreksi bias jarak dan suhu, bukan kalibrasi sudut, penyelarasan antarsensor, atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengikuti 12.0 sebagai pengantar bab dan mendahului 12.2 tentang pengaruh sifat optik target.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum ialah mengurangkan offset pada suhu acuan tanpa menambahkan perubahan bias akibat selisih suhu operasi.</p>
-  </details>
-  <details>
-  <summary><h3>B. Dampak reflektansi rendah, permukaan cermin, dan absorpsi kaca</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membedakan penurunan daya pantul, pantulan spekular, dan transmisi dua arah pada kaca sebagai penyebab perubahan deteksi atau pembentukan gema jarak.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung perubahan rasio daya pantul dan transmisi dua arah, serta menjelaskan mengapa keduanya tidak langsung sama dengan koreksi jarak.</p>
-  <h4>Poin bahasan</h4><p>Untuk geometri dan daya pancar yang sama, target ber-reflektansi rendah menghasilkan daya pantul lebih kecil, sehingga sinyal dapat gagal melewati ambang deteksi dan jarak menjadi hilang atau bias. Permukaan cermin dapat mengarahkan pantulan menjauhi penerima, sedangkan kaca dapat meneruskan sebagian energi dan menghasilkan gema dari permukaan depan maupun objek di belakangnya; (Saleh &amp; Teich, 2019, Ch. 1).</p>
-  <h4>Definisi &amp; notasi</h4><p>ρ adalah reflektansi tanpa satuan, P_r adalah daya pantul terdeteksi dalam W, T_g adalah transmitansi kaca satu arah tanpa satuan, dan P_0 adalah daya acuan dalam W.</p>
-  <h4>Rumus &amp; prosedur</h4><p>P_r/P_0=ρ/ρ_0 untuk perbandingan target pada geometri setara; fraksi daya yang melewati kaca dua kali adalah T_g². Langkah 1: hitung rasio ρ/ρ_0 atau T_g² sesuai mekanisme yang diuji. Langkah 2: gunakan rasio daya untuk menilai margin deteksi, bukan menganggapnya sebagai koreksi jarak tanpa kalibrasi empiris.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika ρ=0,10 dan ρ_0=0,80, rasio daya pantul ideal adalah 0,10/0,80=0,125, yaitu 12,5% dari acuan. Jika transmitansi kaca satu arah T_g=0,90, fraksi daya setelah lintasan masuk dan keluar kaca adalah 0,90²=0,81 atau 81%; latihan: hitung fraksi dua arah untuk T_g=0,80 (Jawaban: 0,64 atau 64%).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas daya pantul dan gema optik pada target, bukan pemodelan rinci lapisan kaca atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengikuti 12.1 tentang kalibrasi instrumen dan mendahului 12.3 tentang hamburan atmosfer.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang nyata ialah menganggap permukaan cermin selalu memberikan pantulan balik kuat, padahal arah pantul spekular dapat menjauhi apertur penerima.</p>
-  </details>
-  <details>
-  <summary><h3>C. Pengaruh hujan, kabut, dan debu terhadap titik hantu (ghost points)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana hamburan atmosfer dan atenuasi lintasan menghasilkan titik semu atau mengurangi kekuatan gema objek sebenarnya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat mengubah waktu pulang-pergi menjadi jarak dan menghitung transmisi dua arah pada koefisien atenuasi yang diketahui.</p>
-  <h4>Poin bahasan</h4><p>Tetes hujan, droplet kabut, dan partikel debu dapat menghamburkan cahaya ke penerima sebelum berkas mencapai objek, sehingga muncul gema pada jarak yang lebih pendek daripada objek sebenarnya. Atenuasi sepanjang lintasan menurunkan daya gema objek, dan intensitas hamburan bergantung pada ukuran partikel, panjang gelombang, serta kondisi atmosfer; (Saleh &amp; Teich, 2019, Ch. 1).</p>
-  <h4>Definisi &amp; notasi</h4><p>R adalah jarak dalam m, c adalah laju cahaya dalam vakum sebesar 299 792 458 m/s, t adalah waktu pulang-pergi dalam s, β adalah koefisien atenuasi dalam m⁻¹, dan L adalah panjang lintasan satu arah dalam m.</p>
-  <h4>Rumus &amp; prosedur</h4><p>R=ct/2; fraksi transmisi pulang-pergi pada atenuasi seragam adalah exp(-2βL). Langkah 1: konversi waktu gema menjadi jarak dengan R=ct/2. Langkah 2: hitung exp(-2βL) untuk memperkirakan fraksi daya yang bertahan pada lintasan pergi-pulang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Gema atmosfer pada t=30 ns memberi R=(299 792 458 m/s×30×10⁻⁹ s)/2=4,49688687 m, sekitar 4,497 m. Untuk β=0,020 m⁻¹ dan L=20 m, transmisi dua arah adalah exp(-0,8)=0,449329 atau sekitar 44,9%; latihan: hitung jarak gema pada t=20 ns (Jawaban: 2,99792458 m, sekitar 2,998 m).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas hamburan dan atenuasi atmosfer pada pengukuran lidar, bukan identifikasi cuaca otomatis atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengikuti 12.2 tentang interaksi cahaya dengan target dan mendahului 12.4 tentang distorsi akibat gerak kendaraan.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang nyata ialah mengklasifikasikan setiap gema dekat sebagai objek padat tanpa memeriksa apakah gema tersebut berasal dari hamburan hujan, kabut, atau debu.</p>
-  </details>
-  <details>
-  <summary><h3>D. Koreksi distorsi gerak (motion distortion) saat kendaraan melaju</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menerangkan perubahan pose kendaraan selama pemindaian yang membuat titik-titik satu bingkai lidar merepresentasikan waktu dan posisi berbeda.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung simpangan translasi selama pemindaian dan menerapkan transformasi pose untuk menyatakan titik dalam kerangka waktu acuan.</p>
-  <h4>Poin bahasan</h4><p>Pada kendaraan yang bergerak, setiap titik lidar diperoleh pada waktu akuisisi berbeda; tanpa kompensasi, satu pemindaian dapat tampak melengkung atau bergeser. Koreksi dilakukan dengan mentransformasikan setiap titik dari pose saat akuisisi ke kerangka pose acuan menggunakan estimasi gerak yang tersinkronisasi; (Saleh &amp; Teich, 2019, Ch. 1).</p>
-  <h4>Definisi &amp; notasi</h4><p>p_i adalah koordinat homogen titik pada pose akuisisi i dalam m, T_i adalah transformasi pose kendaraan pada waktu i, T_ref adalah transformasi pose pada waktu acuan, dan Δx adalah perpindahan translasi dalam m.</p>
-  <h4>Rumus &amp; prosedur</h4><p>p_ref=T_ref⁻¹T_i p_i; untuk laju konstan, Δx=vΔt. Langkah 1: hitung pose atau perpindahan kendaraan antara waktu akuisisi titik dan waktu acuan. Langkah 2: transformasikan koordinat titik dengan T_ref⁻¹T_i ke kerangka acuan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kendaraan melaju lurus dengan v=10 m/s selama Δt=0,10 s, sehingga Δx=10×0,10=1,00 m; titik yang diukur 0,10 s sebelum pose acuan harus dikoreksi sebesar 1,00 m sepanjang sumbu gerak menuju kerangka acuan, dengan asumsi gerak lurus dan laju konstan. Latihan: hitung perpindahan pada v=5 m/s selama 0,20 s (Jawaban: 1,00 m).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas kompensasi gerak geometris pada data lidar kendaraan, bukan estimasi navigasi lengkap atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengikuti 12.3 tentang gangguan atmosfer dan mendahului 12.5 tentang protokol uji kinerja.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang nyata ialah menerapkan satu pose untuk seluruh pemindaian saat kendaraan bergerak, sehingga titik yang direkam pada waktu berbeda tidak terkoreksi secara konsisten.</p>
-  </details>
-  <details>
-  <summary><h3>E. Protokol uji kinerja jarak terhadap target standar tersertifikasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menetapkan pengukuran berulang terhadap target dengan jarak acuan tersertifikasi dan pelaporan bias serta galat akar kuadrat rerata.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung bias rerata dan RMSE dari data uji jarak, serta menyusun hasil yang dapat ditelusuri ke standar acuan.</p>
-  <h4>Poin bahasan</h4><p>Uji harus mencatat jarak acuan tersertifikasi, identitas target, suhu, konfigurasi instrumen, jumlah pengulangan, dan kondisi permukaan agar hasil dapat diulang. Untuk setiap jarak, hitung galat terhadap nilai acuan dan laporkan bias rerata serta RMSE, disertai ketidakpastian dan kriteria penerimaan yang ditetapkan sebelum pengujian; (Saleh &amp; Teich, 2019, Ch. 1).</p>
-  <h4>Definisi &amp; notasi</h4><p>d_i adalah hasil ukur ke-i dalam m, d_ref adalah jarak standar tersertifikasi dalam m, e_i=d_i-d_ref adalah galat dalam m, N adalah jumlah pengulangan, bias adalah rerata e_i dalam m, dan RMSE adalah akar kuadrat rerata e_i² dalam m.</p>
-  <h4>Rumus &amp; prosedur</h4><p>e_i=d_i-d_ref; bias=(Σe_i)/N; RMSE=√(Σe_i²/N). Langkah 1: hitung e_i untuk setiap pengulangan terhadap jarak tersertifikasi. Langkah 2: hitung bias dan RMSE dari seluruh e_i, lalu bandingkan dengan kriteria penerimaan yang telah ditetapkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk tiga galat 0,010 m, -0,020 m, dan 0,010 m, bias=(0,010-0,020+0,010)/3=0,000 m dan RMSE=√((0,010²+(-0,020)²+0,010²)/3)=√0,0002=0,0141421356 m, atau 14,1 mm pada tiga angka penting. Latihan: jika galatnya 0,010 m dan -0,010 m, hitung RMSE (Jawaban: 0,010 m).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas protokol evaluasi jarak terhadap target tersertifikasi, bukan sertifikasi regulatori menyeluruh atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengikuti 12.4 tentang koreksi gerak dan menutup rangkaian subbab Bab 12.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang nyata ialah melaporkan RMSE tanpa menyatakan jarak acuan tersertifikasi, jumlah pengulangan, dan kondisi pengujian.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 13: Pemrosesan Sinyal dan Point Cloud Dasar</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membatasi pembahasan pada geometri, penyaringan, segmentasi, registrasi, dan laju data point cloud untuk pemrosesan dasar, tanpa membahas algoritme persepsi lanjutan atau pengukuran jarak interferometrik presisi.</p>
-  <details>
-  <summary><h3>A. Konversi koordinat polar (R, theta, phi) ke Kartesian (x, y, z)</h3></summary>
-  <p><strong>Catatan:</strong> Konversi menggunakan theta sebagai azimut dari sumbu x pada bidang xy dan phi sebagai elevasi dari bidang xy.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung koordinat Kartesian dari satu pengukuran jarak dan dua sudut dengan galat pembulatan di bawah 0,01 m.</p>
-  <h4>Poin bahasan</h4><p>Gunakan satuan sudut yang konsisten, misalnya radian dalam perangkat lunak atau derajat yang dikonversi sebelum perhitungan. Konvensi sudut harus dicatat karena pertukaran azimut dan elevasi mengubah posisi hasil. (Saleh &amp; Teich, 2019, Ch. 2)</p>
-  <h4>Definisi &amp; notasi</h4><p>R adalah jarak radial dalam meter (m), theta adalah azimut, phi adalah elevasi, dan x, y, z adalah koordinat Kartesian dalam meter; sudut dinyatakan dalam radian atau derajat sesuai konvensi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>x = R cos(phi) cos(theta), y = R cos(phi) sin(theta), z = R sin(phi). Langkah 1: samakan satuan sudut dan hitung nilai sinus-kosinusnya. Langkah 2: substitusikan R, theta, dan phi ke tiga persamaan untuk memperoleh x, y, z.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk R = 10 m, theta = 30 derajat, dan phi = 20 derajat, diperoleh x = 8,14 m, y = 4,70 m, z = 3,42 m. Latihan: untuk R = 2 m, theta = 0 derajat, phi = 0 derajat, tentukan x, y, z (Jawaban: x = 2 m, y = 0 m, z = 0 m).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini hanya menetapkan konversi koordinat geometris dan tidak membahas interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menjadi dasar untuk A berikutnya, yang mengolah koordinat Kartesian hasil konversi.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan phi sebagai sudut dari sumbu z tanpa mengubah persamaan menghasilkan komponen z yang keliru.</p>
-  </details>
-  <details>
-  <summary><h3>B. Filtering titik Pencilan (outlier removal) dan voxel grid</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan memisahkan penghapusan titik pencilan berbasis jarak tetangga dari pengurangan jumlah titik melalui agregasi voxel.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung centroid voxel dan menentukan apakah suatu titik melewati ambang jarak tetangga yang ditetapkan.</p>
-  <h4>Poin bahasan</h4><p>Pada penyaringan statistik, jarak rata-rata ke k tetangga terdekat dibandingkan dengan ambang yang ditentukan dari statistik seluruh cloud. Voxel grid membagi ruang menjadi sel berukuran tetap dan mengganti titik dalam sel terisi dengan centroid, sehingga mengurangi kepadatan data. (Saleh &amp; Teich, 2019, Ch. 2)</p>
-  <h4>Definisi &amp; notasi</h4><p>Voxel adalah sel kubus dengan panjang sisi l dalam meter (m); centroid adalah rata-rata koordinat titik dalam sel; k adalah jumlah tetangga tanpa satuan; ambang jarak dinyatakan dalam meter.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk voxel berisi n titik p_i, centroid c = (1/n) sum(p_i), dengan rata-rata diterapkan pada x, y, z; indeks sel tiap sumbu ialah floor(x/l), floor(y/l), floor(z/l). Langkah 1: kelompokkan titik menurut indeks sel. Langkah 2: hitung centroid setiap sel terisi dan, untuk outlier, buang titik jika jarak rata-rata ke k tetangga melampaui ambang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dalam satu voxel terdapat titik (0,00; 0,00; 0,00) m dan (0,02; 0,00; 0,00) m, sehingga centroidnya (0,01; 0,00; 0,00) m; jika ambang jarak outlier 0,50 m dan jarak rata-rata titik uji ke k tetangganya 0,70 m, titik uji dibuang. Latihan: hitung centroid titik (0,00; 0,00; 0,00) m dan (0,04; 0,02; 0,00) m (Jawaban: (0,02; 0,01; 0,00) m).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas penyaringan geometris dasar dan tidak membahas denoising berbasis model sensor atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menggunakan koordinat dari A dan menyiapkan cloud yang lebih ringkas untuk segmentasi pada C.</p>
-  <h4>Kesalahan umum</h4><p>Membuang titik berdasarkan jarak ke satu tetangga saja tanpa menetapkan k dan ambang yang konsisten membuat keputusan outlier tidak terdefinisi dengan baik.</p>
-  </details>
-  <details>
-  <summary><h3>C. Segmentasi bidang tanah (RANSAC) untuk navigasi darat</h3></summary>
-  <p><strong>Catatan:</strong> RANSAC digunakan untuk mencari bidang kandidat tanah dari sampel titik dan menguji dukungan titik lain terhadap model tersebut.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung jumlah iterasi minimum RANSAC untuk peluang keberhasilan tertentu dan menguji jarak titik terhadap bidang.</p>
-  <h4>Poin bahasan</h4><p>Model bidang dapat ditulis ax + by + cz + d = 0 dengan normalisasi sqrt(a^2 + b^2 + c^2) = 1, sehingga jarak tegak lurus titik mudah dihitung. RANSAC memilih sampel minimal, membentuk model, lalu menghitung inlier berdasarkan ambang jarak yang ditetapkan. (Saleh &amp; Teich, 2019, Ch. 2)</p>
-  <h4>Definisi &amp; notasi</h4><p>RANSAC adalah metode estimasi model robust; w adalah proporsi inlier, s adalah ukuran sampel minimal, p adalah peluang keberhasilan, N adalah jumlah iterasi, dan tau adalah ambang jarak dalam meter (m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>N = ceil[ln(1 - p) / ln(1 - w^s)]; jarak titik (x,y,z) ke bidang ialah |ax + by + cz + d| / sqrt(a^2 + b^2 + c^2), dan titik menjadi inlier jika jarak kurang dari atau sama dengan tau. Langkah 1: hitung N dari p, w, s lalu ambil sampel dan bentuk bidang pada tiap iterasi. Langkah 2: hitung inlier tiap model dan pilih model dengan dukungan inlier terbesar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk p = 0,99, w = 0,50, dan s = 3, N = ceil[ln(0,01) / ln(0,875)] = ceil(34,49) = 35 iterasi. Pada bidang z = 0 dengan tau = 0,10 m, titik (1,0; 2,0; 0,06) m berjarak 0,06 m dan menjadi inlier. Latihan: untuk w = 0,50, s = 3, dan p = 0,90, tentukan N (Jawaban: 18 iterasi).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas deteksi bidang tanah geometris dan tidak membahas klasifikasi semantik medan atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini memakai cloud yang telah disaring pada B dan menyediakan titik tersegmentasi untuk registrasi pada D.</p>
-  <h4>Kesalahan umum</h4><p>Menentukan inlier dengan nilai aljabar ax + by + cz + d tanpa membaginya dengan norma vektor normal membuat ambang jarak bergantung pada skala koefisien bidang.</p>
-  </details>
-  <details>
-  <summary><h3>D. Registrasi dua point cloud dasar menggunakan ICP</h3></summary>
-  <p><strong>Catatan:</strong> ICP menyelaraskan dua cloud dengan memperbarui pasangan titik terdekat dan transformasi kaku secara berulang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menentukan translasi yang menyelaraskan dua cloud sederhana dan memeriksa galat residualnya.</p>
-  <h4>Poin bahasan</h4><p>Transformasi kaku mempertahankan jarak antartitik dan terdiri atas matriks rotasi R serta vektor translasi t. ICP meminimalkan jumlah kuadrat jarak antara pasangan titik korespondensi, sehingga hasilnya bergantung pada inisialisasi dan pemilihan pasangan. (Saleh &amp; Teich, 2019, Ch. 2)</p>
-  <h4>Definisi &amp; notasi</h4><p>Point cloud adalah himpunan titik 3D; R adalah matriks rotasi 3 x 3 tanpa satuan, t adalah vektor translasi dalam meter (m), dan residual adalah selisih posisi dalam meter.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Minimalkan E(R,t) = sum_i ||R p_i + t - q_i||^2 dengan syarat R^T R = I dan det(R) = 1. Langkah 1: pasangkan titik cloud sumber p_i dengan titik terdekat q_i pada cloud target. Langkah 2: cari R dan t yang meminimalkan E, transformasikan cloud, lalu ulangi hingga perubahan E kecil atau iterasi maksimum tercapai.</p>
-  <h4>Contoh &amp; latihan</h4><p>Cloud sumber berisi p1 = (0,0,0) m dan p2 = (1,0,0) m, sedangkan target berisi q1 = (2,1,0) m dan q2 = (3,1,0) m; rotasi identitas dan t = (2,1,0) m memberi residual kedua titik nol dan E = 0 m^2. Latihan: jika target bergeser 0,5 m pada sumbu z, tentukan t (Jawaban: t = (0, 0, 0,5) m).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membatasi ICP pada transformasi kaku dasar dan tidak membahas pemetaan global atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menggunakan hasil segmentasi C sebagai masukan yang dapat mengurangi pengaruh titik non-tanah pada registrasi.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap pasangan titik terdekat selalu benar saat dua cloud memiliki inisialisasi buruk dapat membuat ICP konvergen ke penyelarasan lokal yang keliru.</p>
-  </details>
-  <details>
-  <summary><h3>E. Estimasi kebutuhan bandwidth data point cloud per detik</h3></summary>
-  <p><strong>Catatan:</strong> Estimasi laju data dihitung dari jumlah titik per detik, ukuran rekaman tiap titik, dan overhead transmisi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung kebutuhan laju bit dan membedakan laju payload dari laju transmisi setelah overhead.</p>
-  <h4>Poin bahasan</h4><p>Ukuran rekaman per titik perlu memasukkan seluruh atribut yang dikirim, seperti koordinat, intensitas, dan waktu jika tersedia. Laju payload dihitung dari jumlah titik per detik dikalikan byte per titik, lalu overhead protokol diterapkan untuk memperkirakan kebutuhan jalur transmisi. (Saleh &amp; Teich, 2019, Ch. 2)</p>
-  <h4>Definisi &amp; notasi</h4><p>f adalah laju titik dalam titik/s, B_p adalah ukuran payload per titik dalam byte/titik, eta adalah fraksi overhead tanpa satuan, dan R_b adalah laju transmisi dalam bit/s; 1 byte = 8 bit.</p>
-  <h4>Rumus &amp; prosedur</h4><p>R_b = 8 f B_p (1 + eta). Langkah 1: hitung byte payload per detik sebagai f B_p. Langkah 2: kalikan dengan 8 dan faktor (1 + eta) untuk memperoleh bit/s termasuk overhead.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk f = 100.000 titik/s, B_p = 16 byte/titik, dan eta = 0,25, payload = 1.600.000 byte/s = 1,6 MB/s dan R_b = 8 x 100.000 x 16 x 1,25 = 16.000.000 bit/s = 16 Mbit/s. Latihan: untuk f = 50.000 titik/s, B_p = 12 byte/titik, eta = 0, tentukan R_b (Jawaban: 4.800.000 bit/s atau 4,8 Mbit/s).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini mengestimasi laju data point cloud dan tidak membahas kompresi lanjutan atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menghitung kebutuhan transmisi keluaran cloud yang diproses pada A sampai D.</p>
-  <h4>Kesalahan umum</h4><p>Mengalikan byte per titik dengan laju titik tanpa mengonversi byte menjadi bit menghasilkan kebutuhan bandwidth yang delapan kali terlalu kecil.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 14: Keamanan Mata Laser (Eye Safety IEC 60825-1)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membatasi pembahasan pada penilaian emisi laser untuk keselamatan mata menurut IEC 60825-1, dengan nilai batas dan keputusan kepatuhan ditentukan memakai edisi standar yang berlaku serta pengujian oleh pihak kompeten.</p>
-  <details>
-  <summary><h3>A. Klasifikasi laser Kelas 1 yang aman untuk ruang publik</h3></summary>
-  <p><strong>Catatan:</strong> Klasifikasi Kelas 1 ditentukan dari emisi yang dapat diakses dalam kondisi pengukuran dan penggunaan yang ditetapkan standar, bukan dari label daya nominal sumber laser saja.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat membedakan daya keluaran sumber dari emisi yang dapat diakses dan mengidentifikasi data uji yang diperlukan untuk menilai Kelas 1.</p>
-  <h4>Poin bahasan</h4><p>Penilaian membandingkan emisi yang dapat diakses dengan batas emisi dapat diakses (AEL) untuk panjang gelombang, durasi, geometri, dan kondisi pengukuran yang berlaku. Sebutan aman untuk ruang publik tidak menggantikan penilaian bahaya lain, seperti risiko listrik, kebakaran, atau paparan akibat servis; (Silfvast, 2004, Ch. 2)</p>
-  <h4>Definisi &amp; notasi</h4><p>AEL adalah batas emisi dapat diakses menurut kelas dan kondisi standar, dinyatakan sebagai daya dalam watt (W), energi dalam joule (J), atau besaran radiometrik terkait; emisi dapat diakses adalah radiasi yang dapat mencapai posisi pengukuran melalui apertur yang ditentukan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Rasio penapisan r = E_akses/AEL; r ≤ 1 hanya menunjukkan pemenuhan pada kondisi uji yang dipakai, bukan sertifikasi. Langkah 1: tentukan E_akses dan AEL untuk kondisi standar yang sama. Langkah 2: hitung r dan serahkan penetapan kelas akhir kepada prosedur IEC 60825-1 yang berlaku.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dalam contoh hipotetis, laporan uji memberi E_akses = 0,20 mW dan AEL yang berlaku untuk konfigurasi uji itu = 0,40 mW; r = 0,20/0,40 = 0,50, sehingga hasil berada di bawah AEL pada kondisi uji tersebut, tetapi belum cukup untuk menyatakan produk tersertifikasi Kelas 1. Latihan: jika E_akses = 0,30 mW dengan AEL yang sama, hitung r (Jawaban: 0,75).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak menguraikan rancangan sumber laser tertutup atau penilaian bahaya nonoptik, dan tidak membahas interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menjadi dasar bagi subbab B tentang ketergantungan batas paparan pada panjang gelombang dan dilanjutkan subbab C tentang NOHD.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum ialah menyimpulkan Kelas 1 hanya dari daya laser internal tanpa mengukur emisi yang dapat diakses pada konfigurasi produk.</p>
-  </details>
-  <details>
-  <summary><h3>B. Perbedaan batas MPE 905 nm (fokus retina) vs 1550 nm (kornea)</h3></summary>
-  <p><strong>Catatan:</strong> Perbedaan risiko pada 905 nm dan 1550 nm berasal dari transmisi optik mata dan lokasi penyerapan, sedangkan nilai MPE aktual tetap bergantung pada durasi, ukuran sumber, pulsa, dan kondisi paparan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menjelaskan mengapa MPE untuk 905 nm dan 1550 nm harus diambil terpisah dari tabel standar dan tidak dapat dibandingkan memakai satu nilai tetap.</p>
-  <h4>Poin bahasan</h4><p>Radiasi sekitar 905 nm dapat melewati media mata dan difokuskan ke retina, sedangkan pada 1550 nm penyerapan oleh bagian anterior mata, terutama kornea, lebih dominan. MPE harus dipilih dari tabel yang sesuai dengan panjang gelombang dan parameter paparan; perbedaan lokasi penyerapan tidak berarti semua paparan 1550 nm otomatis aman; (Saleh &amp; Teich, 2019, Ch. 2)</p>
-  <h4>Definisi &amp; notasi</h4><p>MPE (maximum permissible exposure) adalah paparan maksimum yang diizinkan pada kondisi tertentu, dinyatakan sebagai irradiansi W/m² atau paparan radian J/m²; λ adalah panjang gelombang dalam meter (m), dengan 905 nm = 9,05 × 10⁻⁷ m dan 1550 nm = 1,55 × 10⁻⁶ m.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk pulsa tunggal, paparan radian H = Q/A, dengan Q energi pulsa (J) dan A luas apertur (m²); syarat penapisan ialah H ≤ H_MPE(λ, t, kondisi). Langkah 1: ambil H_MPE dari edisi IEC yang berlaku untuk λ dan kondisi paparan yang tepat. Langkah 2: hitung H dari energi dan luas apertur, lalu bandingkan besaran dengan satuan yang sama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Misalkan, hanya untuk latihan perbandingan, laporan penilaian yang berlaku memberi H_MPE = 0,10 J/m² pada 905 nm dan 0,40 J/m² pada 1550 nm untuk kondisi paparan tertentu; paparan 0,08 J/m² menghasilkan rasio 0,80 pada 905 nm dan 0,20 pada 1550 nm. Angka MPE ini adalah masukan hipotetis, bukan nilai normatif IEC; latihan: untuk H = 0,20 J/m², hitung rasio pada kedua batas (Jawaban: 2,00 pada 905 nm dan 0,50 pada 1550 nm).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini menjelaskan pemilihan MPE menurut panjang gelombang dan tidak menetapkan nilai universal atau menggantikan tabel IEC 60825-1, serta tidak membahas interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengikuti subbab A tentang klasifikasi dan menyediakan masukan panjang gelombang untuk perhitungan NOHD pada subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang nyata ialah memakai MPE 1550 nm untuk emisi 905 nm karena menganggap semua panjang gelombang inframerah memiliki batas paparan yang sama.</p>
-  </details>
-  <details>
-  <summary><h3>C. Perhitungan jarak bahaya mata nominal (NOHD)</h3></summary>
-  <p><strong>Catatan:</strong> NOHD adalah jarak model ketika paparan berkas turun ke batas yang dipilih, dengan hasil yang hanya sah jika geometri berkas, divergensi, dan kondisi atmosfer sesuai asumsi perhitungan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung NOHD berkas divergen dari energi pulsa, divergensi sudut, dan batas paparan yang telah ditetapkan secara sah.</p>
-  <h4>Poin bahasan</h4><p>Untuk berkas lingkaran yang menyebar di medan jauh, luas penampang pada jarak R dapat diperkirakan dari sudut divergensi penuh θ dan diameter berkas d ≈ θR. Model ini mengabaikan struktur berkas, pantulan, dan faktor koreksi standar, sehingga hasilnya merupakan penapisan dan bukan pengganti evaluasi IEC; (Svelto, 2010, Ch. 1)</p>
-  <h4>Definisi &amp; notasi</h4><p>NOHD adalah nominal ocular hazard distance dalam meter (m); Q adalah energi pulsa dalam joule (J); θ adalah divergensi sudut penuh dalam radian (rad); H_lim adalah batas paparan radian dalam J/m².</p>
-  <h4>Rumus &amp; prosedur</h4><p>Dengan H(R) = 4Q/(πθ²R²), NOHD = √[4Q/(πθ²H_lim)]. Langkah 1: samakan satuan Q, θ, dan H_lim serta pastikan θ adalah sudut penuh. Langkah 2: substitusikan nilai ke persamaan untuk memperoleh R dalam meter.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk Q = 1,00 µJ = 1,00 × 10⁻⁶ J, θ = 1,00 mrad = 1,00 × 10⁻³ rad, dan H_lim = 0,100 J/m² sebagai masukan hipotetis, NOHD = √[4 × 10⁻⁶/(π × 10⁻⁶ × 0,100)] = √(40/π) = 3,568248 m, atau 3,568 m. Latihan: jika Q menjadi 4,00 µJ dengan nilai lain tetap, hitung NOHD (Jawaban: 7,136496 m, atau 7,136 m).</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan ini terbatas pada model berkas lingkaran divergen di medan jauh dan tidak mencakup pantulan spekular, berkas terstruktur, atau seluruh faktor koreksi standar, serta tidak membahas interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menggunakan pemilihan MPE pada subbab B dan menjadi dasar penilaian kendali pulsa pada subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum ialah memasukkan divergensi setengah sudut ke persamaan yang mensyaratkan sudut penuh, sehingga NOHD terhitung dua kali lebih besar.</p>
-  </details>
-  <details>
-  <summary><h3>D. Strategi manajemen daya pulsa dan duty cycle agar Kelas 1</h3></summary>
-  <p><strong>Catatan:</strong> Pengendalian pulsa perlu mempertimbangkan energi tiap pulsa, laju pengulangan, durasi paparan, dan aturan penjumlahan paparan yang berlaku, bukan hanya daya rata-rata.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung daya rata-rata dari energi pulsa dan laju pengulangan serta menyebutkan pemeriksaan tambahan yang diperlukan sebelum menetapkan kepatuhan Kelas 1.</p>
-  <h4>Poin bahasan</h4><p>Untuk pulsa berulang, daya rata-rata terkait dengan energi pulsa dan frekuensi pengulangan, tetapi batas paparan juga dapat dipengaruhi paparan tiap pulsa, jumlah pulsa, dan aturan grup pulsa dalam standar. Pengurangan energi pulsa, laju pengulangan, atau waktu aktif dapat menjadi kendali desain, tetapi setiap konfigurasi tetap harus diuji terhadap AEL yang berlaku; (Agrawal, 2021, Ch. 2)</p>
-  <h4>Definisi &amp; notasi</h4><p>Q adalah energi per pulsa (J), f adalah frekuensi pengulangan (Hz), P_avg adalah daya rata-rata (W), T_on adalah waktu aktif (s), dan T adalah periode pengamatan (s); duty cycle D = T_on/T tanpa satuan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>P_avg = Qf dan, untuk pola hidup-mati ideal, D = T_on/T. Langkah 1: hitung P_avg dari Q dan f, lalu hitung D dari durasi aktif dan periode. Langkah 2: uji emisi pulsa tunggal serta rangkaian pulsa menurut AEL dan aturan paparan standar, bukan hanya membandingkan P_avg.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk Q = 0,50 µJ = 5,0 × 10⁻⁷ J dan f = 20 kHz = 2,0 × 10⁴ Hz, P_avg = 1,0 × 10⁻² W = 10 mW; jika T_on = 2 ms dalam periode T = 10 ms, D = 0,20 = 20%. Latihan: jika frekuensi dinaikkan menjadi 40 kHz dengan Q tetap, hitung daya rata-rata (Jawaban: 20 mW).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membahas hubungan parameter pulsa dan langkah kendali desain, bukan nilai batas universal untuk semua produk atau pengganti pengujian IEC 60825-1, serta tidak membahas interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengikuti model NOHD pada subbab C dan dilanjutkan subbab E tentang rekaman uji yang membuktikan hasil penilaian.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang nyata ialah menyatakan laser patuh Kelas 1 hanya karena daya rata-ratanya rendah tanpa memeriksa energi tiap pulsa dan paparan rangkaian pulsa.</p>
-  </details>
-  <details>
-  <summary><h3>E. Dokumentasi uji keamanan mata sebelum sertifikasi produk</h3></summary>
-  <p><strong>Catatan:</strong> Dokumentasi prauji harus membuat konfigurasi, metode, instrumen, dan hasil dapat ditelusuri sehingga pengujian formal dapat mengulang kondisi emisi yang dinilai.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menyusun daftar rekaman minimum yang menghubungkan konfigurasi produk dengan hasil pengukuran emisi dan keputusan klasifikasi.</p>
-  <h4>Poin bahasan</h4><p>Rekaman teknis yang berguna mencakup identitas sampel, revisi perangkat keras dan perangkat lunak, panjang gelombang, parameter pulsa, apertur dan jarak ukur, instrumen beserta status kalibrasi, kondisi operasi terburuk, serta data mentah dan ketidakpastian. Penetapan kelas dan klaim kepatuhan harus merujuk pada edisi IEC 60825-1 serta metode uji yang berlaku bagi produk; (Silfvast, 2004, Ch. 2)</p>
-  <h4>Definisi &amp; notasi</h4><p>Ketidakpastian pengukuran dinyatakan dalam satuan besaran ukur yang sama atau sebagai ketidakpastian relatif; keterlacakan adalah hubungan terdokumentasi antara hasil ukur dan acuan kalibrasi yang relevan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika hasil ukur emisi adalah E dan ketidakpastian diperluasnya U, batas konservatif penapisan ialah E + U ≤ AEL. Langkah 1: dokumentasikan E, U, kondisi ukur, alat, dan konfigurasi produk. Langkah 2: bandingkan E + U dengan AEL yang benar dan simpan dasar pemilihan AEL serta keputusan penilai.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dalam contoh hipotetis, E = 0,32 mW, U = 0,03 mW, dan AEL untuk konfigurasi uji yang sama = 0,40 mW; E + U = 0,35 mW ≤ 0,40 mW, sehingga lolos penapisan konservatif pada data itu saja. Latihan: jika U naik menjadi 0,09 mW, hitung E + U dan putuskan hasil penapisan (Jawaban: 0,41 mW, tidak lolos karena melebihi 0,40 mW).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini menetapkan unsur rekaman prauji dan tidak mengesahkan produk atau menggantikan pengujian oleh laboratorium yang kompeten, serta tidak membahas interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menutup rangkaian setelah subbab D dengan menghubungkan parameter desain dan hasil ukur ke berkas evaluasi produk.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum ialah menyimpan angka daya tanpa mencatat apertur, jarak, konfigurasi operasi, dan panjang gelombang sehingga hasil tidak dapat dibandingkan dengan AEL yang tepat.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 15: Aplikasi Nyata 1: Kendaraan Otonom dan Robotika</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas pemilihan, integrasi, pemetaan, dan penggunaan LiDAR pada kendaraan otonom serta robot industri, dengan fokus pada kinerja operasional dan batas rekayasa sistem, bukan pengukuran jarak presisi berbasis interferometri.</p>
-  <details>
-  <summary><h3>A. Spesifikasi LiDAR otomotif: jarak 200 m pada target 10%</h3></summary>
-  <p><strong>Catatan:</strong> Uraian menetapkan arti klaim jangkauan 200 m pada target dengan reflektansi 10% serta kondisi pengujian yang harus menyertainya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung perubahan SNR dari jarak acuan ke jarak 200 m dan menyebutkan asumsi yang diperlukan untuk menilai klaim jangkauan.</p>
-  <h4>Poin bahasan</h4><p>Untuk target dan geometri yang sama, daya pantul LiDAR monostatik dari target luas dapat didekati berbanding terbalik dengan kuadrat jarak, sehingga SNR berubah sebagai rasio kuadrat jarak bila derau penerima tetap. Reflektansi 10% tidak sendirian menentukan jangkauan; ukuran target, transmisi atmosfer, apertur, panjang gelombang, ambang deteksi, dan kondisi uji juga harus dinyatakan (Saleh &amp; Teich, 2019, Ch. 19).</p>
-  <h4>Definisi &amp; notasi</h4><p>R adalah jarak target dalam meter (m), ρ adalah reflektansi tanpa satuan, SNR adalah rasio daya sinyal terhadap daya derau tanpa satuan, dan SNR_dB = 10 log10(SNR).</p>
-  <h4>Rumus &amp; prosedur</h4><p>SNR₂ = SNR₁(R₁/R₂)² untuk target serta kondisi penerima yang sama. Langkah 1: tetapkan SNR acuan dan jarak R₁; langkah 2: kalikan SNR acuan dengan (R₁/R₂)² untuk memperoleh SNR pada R₂.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika pengujian memberi SNR 40 pada target ρ = 0,10 di R₁ = 100 m, maka pada R₂ = 200 m diperoleh SNR₂ = 40(100/200)² = 10, setara 10 log10(10) = 10 dB. Jadi, klaim 200 m memenuhi ambang SNR 10 hanya dalam asumsi model tersebut. Latihan: berapa SNR pada 150 m dengan data acuan yang sama? (Jawaban: 40(100/150)² = 17,777… atau sekitar 17,8.)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menjadi dasar spesifikasi sensor sebelum subbab B membahas penggabungan data LiDAR, kamera, dan radar.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum adalah menyatakan jangkauan 200 m tanpa menyebut reflektansi target, ambang deteksi, dan kondisi pengujian.</p>
-  </details>
-  <details>
-  <summary><h3>B. Fusi data LiDAR dengan kamera dan radar milimeter</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan penyelarasan koordinat dan penggabungan pengukuran sensor yang memiliki ketidakpastian berbeda.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung estimasi jarak gabungan dari tiga sensor independen menggunakan pembobotan berdasarkan varians.</p>
-  <h4>Poin bahasan</h4><p>Fusi tingkat pengukuran dapat memakai rata-rata berbobot kebalikan varians jika estimasi sensor tidak bias dan galatnya independen. Sebelum penggabungan, data perlu diselaraskan terhadap waktu dan kerangka koordinat kendaraan agar pengukuran merujuk pada objek serta saat yang sama (Saleh &amp; Teich, 2019, Ch. 19).</p>
-  <h4>Definisi &amp; notasi</h4><p>z_i adalah estimasi jarak sensor ke-i dalam meter (m), σ_i adalah simpangan baku galat dalam meter (m), dan z_f adalah estimasi jarak gabungan dalam meter (m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>z_f = [Σ(z_i/σ_i²)]/[Σ(1/σ_i²)] dan σ_f = [Σ(1/σ_i²)]^(-1/2). Langkah 1: hitung bobot setiap sensor w_i = 1/σ_i²; langkah 2: hitung jumlah w_i z_i lalu bagi dengan jumlah w_i.</p>
-  <h4>Contoh &amp; latihan</h4><p>LiDAR mengukur 20,0 m dengan σ = 0,2 m, kamera 20,5 m dengan σ = 0,5 m, dan radar 19,7 m dengan σ = 0,3 m. Bobotnya 25, 4, dan 11,111… m⁻²; z_f = (25×20,0 + 4×20,5 + 11,111…×19,7)/(25+4+11,111…) = 19,967… m, atau 19,97 m. Latihan: jika ketidakpastian kamera turun menjadi 0,25 m, berapa bobot kamera? (Jawaban: 1/0,25² = 16 m⁻².)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menggunakan spesifikasi sensor pada subbab A dan menyediakan masukan persepsi bagi pemetaan SLAM pada subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum adalah merata-ratakan jarak sensor tanpa memperhitungkan varians dan tanpa menyelaraskan waktu pengukuran.</p>
-  </details>
-  <details>
-  <summary><h3>C. Pemetaan SLAM dalam ruang menggunakan LiDAR solid-state</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memusatkan pembahasan pada estimasi gerak dan peta lokal dari pencocokan pemindaian LiDAR solid-state dalam ruang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat mentransformasikan titik hasil pemindaian ke kerangka peta 2D menggunakan pose robot yang diberikan.</p>
-  <h4>Poin bahasan</h4><p>SLAM memperkirakan pose sensor sekaligus peta lingkungan dari pengukuran berulang, sehingga galat pose dapat memengaruhi posisi fitur pada peta. LiDAR solid-state menghindari pemindaian mekanis berputar, tetapi bidang pandang dan pola pemindaian perangkat tetap membatasi cakupan data yang tersedia (Saleh &amp; Teich, 2019, Ch. 19).</p>
-  <h4>Definisi &amp; notasi</h4><p>(x_s,y_s) adalah koordinat titik pada kerangka sensor dalam meter (m), (x_p,y_p) adalah koordinat titik pada kerangka peta dalam meter (m), (t_x,t_y) adalah translasi dalam meter (m), dan θ adalah sudut pose dalam radian (rad).</p>
-  <h4>Rumus &amp; prosedur</h4><p>[x_p;y_p] = [t_x;t_y] + [[cos θ, −sin θ],[sin θ, cos θ]][x_s;y_s]. Langkah 1: hitung rotasi titik dengan matriks sudut θ; langkah 2: tambahkan translasi pose untuk memperoleh koordinat peta.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk titik sensor (3 m, 1 m), pose translasi (1 m, 2 m), dan θ = 90° = π/2 rad, rotasi menghasilkan (−1 m, 3 m), lalu translasi menghasilkan titik peta (0 m, 5 m). Latihan: dengan pose yang sama, transformasikan titik sensor (2 m, 0 m). (Jawaban: rotasi (0 m, 2 m), lalu translasi menghasilkan (1 m, 4 m).)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini memanfaatkan data sensor yang dibahas pada subbab B dan beralih ke respons gerak robot pada subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum adalah menerapkan translasi sebelum rotasi ketika transformasi yang digunakan mensyaratkan rotasi dilakukan pada kerangka sensor terlebih dahulu.</p>
-  </details>
-  <details>
-  <summary><h3>D. Penghindaran rintangan AGV/AMR di gudang industri</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengaitkan laju kendaraan, latensi sistem, dan perlambatan pengereman dengan jarak aman saat mendeteksi rintangan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung jarak berhenti minimum AGV/AMR dari kecepatan, latensi, dan perlambatan yang ditentukan.</p>
-  <h4>Poin bahasan</h4><p>Jarak berhenti terdiri atas jarak yang ditempuh selama latensi deteksi dan kendali serta jarak pengereman setelah perlambatan mulai bekerja. Nilai perlambatan harus mewakili kondisi kendaraan dan lantai yang relevan, sedangkan jarak keselamatan tambahan perlu memperhitungkan ketidakpastian deteksi dan respons sistem (Svelto, 2010, Ch. 1).</p>
-  <h4>Definisi &amp; notasi</h4><p>v adalah kecepatan kendaraan dalam meter per sekon (m/s), τ adalah latensi total dalam sekon (s), a adalah besar perlambatan dalam meter per sekon kuadrat (m/s²), dan d adalah jarak berhenti dalam meter (m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>d = vτ + v²/(2a), untuk a di atas 0. Langkah 1: hitung jarak selama latensi vτ; langkah 2: hitung jarak pengereman v²/(2a), lalu jumlahkan keduanya.</p>
-  <h4>Contoh &amp; latihan</h4><p>AGV bergerak pada v = 1,5 m/s, latensi τ = 0,12 s, dan perlambatan a = 0,75 m/s². Jarak latensi = 1,5×0,12 = 0,18 m; jarak pengereman = 1,5²/(2×0,75) = 1,50 m; maka d = 1,68 m. Jika margin keselamatan 0,30 m ditambahkan, ambang deteksi menjadi 1,98 m. Latihan: hitung jarak berhenti tanpa margin pada v = 1,0 m/s dengan τ = 0,10 s dan a = 0,50 m/s². (Jawaban: 0,10 + 1,00 = 1,10 m.)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menerapkan hasil persepsi dan pemetaan dari subbab C sebelum subbab E membahas batas rekayasa unit otomotif.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum adalah menghitung hanya jarak pengereman dan mengabaikan jarak yang ditempuh selama latensi sistem.</p>
-  </details>
-  <details>
-  <summary><h3>E. Trade-off biaya, ukuran, dan konsumsi daya unit otomotif</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membandingkan pilihan unit LiDAR dengan menautkan daya listrik, energi operasi, ukuran kemasan, dan biaya terhadap kebutuhan kendaraan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung daya dan energi operasi unit dari tegangan, arus, serta lama pemakaian, lalu membandingkan hasilnya antarkonfigurasi.</p>
-  <h4>Poin bahasan</h4><p>Konsumsi daya listrik unit dapat dihitung dari tegangan dan arus, sedangkan energi operasi bergantung pada daya dan lama pemakaian. Perbandingan biaya dan ukuran perlu dilakukan bersama kinerja ukur serta kebutuhan integrasi, karena angka daya saja tidak menetapkan kelayakan unit (Saleh &amp; Teich, 2019, Ch. 19).</p>
-  <h4>Definisi &amp; notasi</h4><p>P adalah daya listrik dalam watt (W), V adalah tegangan dalam volt (V), I adalah arus dalam ampere (A), t adalah waktu operasi dalam jam (h), dan E adalah energi dalam watt-jam (Wh).</p>
-  <h4>Rumus &amp; prosedur</h4><p>P = VI dan E = Pt. Langkah 1: kalikan tegangan dengan arus untuk memperoleh daya; langkah 2: kalikan daya dengan waktu operasi untuk memperoleh energi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Unit yang beroperasi pada 12 V dan 4 A menggunakan P = 12×4 = 48 W; selama 8 h, energinya E = 48×8 = 384 Wh. Unit pembanding 24 V dan 2,5 A menggunakan 60 W dan 480 Wh selama 8 h, yaitu 96 Wh lebih banyak. Latihan: berapa energi unit 48 W selama 5 h? (Jawaban: 48×5 = 240 Wh.)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menutup bab dengan menimbang kendala implementasi yang mengikuti penghindaran rintangan pada subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum adalah menyamakan daya dalam watt dengan energi dalam watt-jam tanpa mengalikan daya dengan lama operasi.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 16: Aplikasi Nyata 2: Survei Udara (Drone) dan Pemetaan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas perencanaan dan georeferensi survei udara berbasis lidar, dari kerapatan titik dan parameter penerbangan hingga cakupan baterai, tanpa mengulas pemrosesan peta di luar kebutuhan survei.</p>
-  <details>
-  <summary><h3>A. Perhitungan kerapatan titik per meter persegi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menetapkan kerapatan titik sebagai jumlah titik lidar yang tercatat dibagi luas area survei, dengan luas dihitung pada bidang horizontal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung kerapatan titik dalam titik/m² dari jumlah titik dan luas survei serta membedakan hasil hitung dari kerapatan efektif setelah penyaringan data.</p>
-  <h4>Poin bahasan</h4><p>Kerapatan nominal untuk satu lintasan dihitung dari jumlah titik yang tercatat dibagi luas cakupan horizontal dalam meter persegi. Tumpang tindih lintasan dapat menaikkan kerapatan pada area bersama, sehingga laporan perlu menyatakan apakah angka yang digunakan nominal atau hasil gabungan lintasan (Saleh &amp; Teich, 2019, Ch. 1).</p>
-  <h4>Definisi &amp; notasi</h4><p>D adalah kerapatan titik (titik/m²); N adalah jumlah titik (titik); A adalah luas horizontal (m²).</p>
-  <h4>Rumus &amp; prosedur</h4><p>D = N/A. Langkah 1: ubah luas survei ke m² dan tentukan N untuk area yang sama. Langkah 2: bagi N dengan A, lalu bulatkan sesuai ketelitian data masukan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah petak seluas 0,12 km² memiliki 180.000 titik. A = 0,12 × 1.000.000 = 120.000 m² dan D = 180.000/120.000 = 1,5 titik/m². Jawaban: 1,5 titik/m². Latihan: 240.000 titik pada 0,16 km² menghasilkan berapa? (Jawaban: 1,5 titik/m².)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas rekonstruksi permukaan atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menjadi dasar kuantitatif bagi subbab B, yang menghubungkan kerapatan titik dengan tinggi terbang, kecepatan drone, dan PRF.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum ialah membagi jumlah titik dengan luas dalam km² tanpa mengubahnya menjadi m², sehingga hasil kerapatan keliru dengan faktor 1.000.000.</p>
-  </details>
-  <details>
-  <summary><h3>B. Pengaruh tinggi terbang, kecepatan drone, dan PRF</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan hubungan antara jarak antarlintasan, laju pulsa, dan kecepatan maju drone dengan kerapatan titik ideal pada sapuan nadir.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat memperkirakan kerapatan titik ideal untuk satu kanal nadir dari PRF, kecepatan drone, tinggi terbang, dan sudut sapuan yang ditentukan.</p>
-  <h4>Poin bahasan</h4><p>Untuk satu titik per pulsa dan cakupan sapuan penuh, lebar sapuan nadir W = 2h tan(θ/2), dengan h tinggi di atas permukaan dan θ sudut sapuan penuh. Kerapatan ideal D = PRF/(vW) mengasumsikan lintasan bersebelahan tanpa celah, tanpa kehilangan pulsa, dan tanpa penghitungan ganda akibat tumpang tindih (Saleh &amp; Teich, 2019, Ch. 1).</p>
-  <h4>Definisi &amp; notasi</h4><p>h adalah tinggi terbang di atas permukaan (m); θ adalah sudut sapuan penuh (rad atau °); W adalah lebar sapuan (m); v adalah kecepatan maju (m/s); PRF adalah frekuensi pengulangan pulsa (pulsa/s); D adalah kerapatan ideal (titik/m²).</p>
-  <h4>Rumus &amp; prosedur</h4><p>W = 2h tan(θ/2); D = PRF/(vW). Langkah 1: hitung W dari h dan θ. Langkah 2: hitung D dengan membagi PRF oleh hasil kali v dan W.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan h = 100 m, θ = 60°, v = 5 m/s, dan PRF = 100.000 pulsa/s, W = 2 × 100 × tan(30°) = 115,4700538 m dan D = 100.000/(5 × 115,4700538) = 173,2050808 titik/m², atau 173 titik/m² jika dibulatkan ke bilangan bulat terdekat. Jawaban: sekitar 173 titik/m². Latihan: untuk h = 80 m, θ = 60°, v = 4 m/s, dan PRF = 80.000 pulsa/s, berapa D? (Jawaban: 216,5063509 titik/m².)</p>
-  <h4>Batas Cakupan</h4><p>Perkiraan ini tidak mencakup model pantulan kompleks atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengikuti subbab A dan menyediakan parameter penerbangan yang digunakan untuk menilai cakupan pada subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum ialah memakai sudut setengah sapuan sebagai θ pada rumus W = 2h tan(θ/2), sehingga lebar sapuan terhitung terlalu kecil.</p>
-  </details>
-  <details>
-  <summary><h3>C. Integrasi IMU dan GNSS-RTK untuk georeferensi akurat</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan penggunaan posisi GNSS-RTK, orientasi IMU, lengan tuas, dan jarak ukur untuk mengubah pengamatan lidar menjadi koordinat dunia.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung koordinat titik lidar dari posisi sensor, orientasi, lengan tuas, dan vektor jarak pada satu sistem koordinat yang konsisten.</p>
-  <h4>Poin bahasan</h4><p>Koordinat titik dalam kerangka dunia diperoleh dengan menambahkan posisi GNSS sensor pada vektor lengan tuas dan vektor jarak yang telah diputar memakai orientasi IMU. Keselarasan waktu GNSS, IMU, dan lidar penting karena galat sinkronisasi menghasilkan pergeseran yang bertambah sebanding dengan kecepatan platform (Saleh &amp; Teich, 2019, Ch. 1).</p>
-  <h4>Definisi &amp; notasi</h4><p>p_world adalah koordinat titik dalam kerangka dunia (m); p_GNSS adalah posisi antena GNSS (m); R(q) adalah matriks rotasi dari orientasi IMU q (tanpa satuan); l adalah vektor lengan tuas antena-ke-sensor (m); r adalah vektor jarak sensor-ke-titik dalam kerangka sensor (m); Δt adalah galat sinkronisasi waktu (s).</p>
-  <h4>Rumus &amp; prosedur</h4><p>p_world = p_GNSS + R(q)(l + r). Langkah 1: nyatakan p_GNSS, l, dan r pada kerangka koordinat yang ditentukan serta selaraskan cap waktu. Langkah 2: putar vektor l + r dengan R(q), lalu tambahkan hasilnya pada p_GNSS.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dalam kerangka ENU, p_GNSS = (100, 200, 50) m, orientasi tegak tanpa rotasi, l = (0, 0, 0) m, dan vektor jarak ke titik tepat di bawah sensor r = (0, 0, −80) m. Maka p_world = (100, 200, 50) + (0, 0, −80) = (100, 200, −30) m. Jawaban: koordinat titik adalah (100, 200, −30) m dalam kerangka ENU yang dinyatakan. Latihan: jika galat waktu 0,02 s pada kecepatan 5 m/s, berapa besar pergeseran sepanjang lintasan? (Jawaban: 0,10 m.)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada georeferensi langsung dan sinkronisasi sensor, bukan interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengikuti subbab B dan menyediakan koordinat georeferensi yang diperlukan untuk analisis penetrasi kanopi pada subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum ialah menerapkan matriks orientasi pada koordinat yang sudah berada di kerangka dunia, sehingga vektor jarak terputar dua kali.</p>
-  </details>
-  <details>
-  <summary><h3>D. Aplikasi topografi hutan: penetrasi multi-echo kanopi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas pemanfaatan beberapa gema dari satu pulsa untuk membedakan pantulan tajuk, lapisan vegetasi, dan permukaan tanah pada survei hutan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung fraksi gema tanah dari jumlah gema yang diklasifikasikan sebagai tanah dan jumlah seluruh gema valid dalam petak yang sama.</p>
-  <h4>Poin bahasan</h4><p>Satu pulsa lidar dapat menghasilkan beberapa gema ketika energi pantul berasal dari lapisan vegetasi berbeda dan permukaan tanah. Fraksi gema tanah merupakan indikator sederhana penetrasi kanopi, tetapi bukan pengganti validasi klasifikasi tanah atau pengukuran kerapatan vegetasi independen (Silfvast, 2004, Ch. 1).</p>
-  <h4>Definisi &amp; notasi</h4><p>N_g adalah jumlah gema valid yang diklasifikasikan sebagai pantulan tanah (gema); N_t adalah jumlah seluruh gema valid dalam petak (gema); P_g adalah fraksi gema tanah (tanpa satuan atau %).</p>
-  <h4>Rumus &amp; prosedur</h4><p>P_g = N_g/N_t; P_g(%) = 100N_g/N_t. Langkah 1: tetapkan petak dan hitung gema valid serta gema yang diklasifikasikan sebagai tanah. Langkah 2: bagi N_g dengan N_t dan kalikan 100 untuk menyatakan hasil dalam persen.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dalam satu petak, terdapat 1.200 gema valid dan 240 gema diklasifikasikan sebagai gema tanah. P_g = 240/1.200 = 0,20, sehingga P_g = 20%. Jawaban: fraksi gema tanah 20%. Latihan: jika 150 dari 750 gema valid adalah gema tanah, berapa fraksinya? (Jawaban: 20%.)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas rekonstruksi bawah tajuk atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengikuti subbab C, yang menjelaskan georeferensi, dan mendahului subbab E tentang perencanaan cakupan berdasarkan daya baterai.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum ialah memakai jumlah pulsa sebagai penyebut, bukan jumlah gema valid, sehingga fraksi gema tanah tidak sesuai dengan definisi yang digunakan.</p>
-  </details>
-  <details>
-  <summary><h3>E. Estimasi luas cakupan survei per satu baterai penerbangan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memperkirakan luas cakupan horizontal berdasarkan kecepatan, waktu terbang yang dapat digunakan, lebar sapuan, dan tumpang tindih lintasan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung luas cakupan per penerbangan dalam m² dan km² serta memasukkan fraksi tumpang tindih yang dinyatakan secara eksplisit.</p>
-  <h4>Poin bahasan</h4><p>Untuk lintasan paralel dengan lebar sapuan tetap, luas cakupan ideal adalah hasil kali jarak tempuh dan lebar sapuan efektif. Waktu yang dipakai harus merupakan waktu survei yang dapat digunakan setelah alokasi cadangan baterai, sedangkan faktor tumpang tindih mengurangi luas unik yang tercakup (Agrawal, 2021, Ch. 1).</p>
-  <h4>Definisi &amp; notasi</h4><p>A adalah luas unik yang tercakup (m²); v adalah kecepatan maju (m/s); T adalah waktu survei yang dapat digunakan (s); W adalah lebar sapuan (m); o adalah fraksi tumpang tindih lintasan (tanpa satuan, antara 0 dan 1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>A = vTW(1 − o). Langkah 1: ubah T ke detik dan tentukan W serta o sebagai fraksi desimal. Langkah 2: hitung vTW(1 − o), lalu bagi dengan 1.000.000 jika hasil perlu dinyatakan dalam km².</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan v = 5 m/s, T = 24 menit = 1.440 s, W = 120 m, dan o = 0,20, A = 5 × 1.440 × 120 × (1 − 0,20) = 691.200 m² = 0,6912 km². Jawaban: 0,6912 km² luas unik ideal. Latihan: untuk v = 4 m/s, T = 1.200 s, W = 100 m, dan o = 0,25, berapa A? (Jawaban: 360.000 m² atau 0,36 km².)</p>
-  <h4>Batas Cakupan</h4><p>Estimasi ini tidak membahas perencanaan misi adaptif atau interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menutup rangkaian dengan menerapkan lebar sapuan dari subbab B dan parameter survei yang mendukung pemetaan pada subbab sebelumnya.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum ialah memasukkan 20 sebagai o untuk tumpang tindih 20%, bukan 0,20, sehingga faktor luas unik menjadi negatif.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 17: Ringkasan Persamaan dan Matriks Pemilihan Sistem</h2></summary>
-<p><strong>Catatan:</strong> Bab ini merangkum persamaan, perbandingan kinerja, dan pemeriksaan praktis untuk memilih serta menghitung sistem LiDAR pengukur jarak, tanpa mengembangkan teori interferometri jarak presisi.</p>
-  <details>
-  <summary><h3>A. Matriks perbandingan dToF, iToF, dan FMCW pada lima metrik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membandingkan dToF, iToF, dan FMCW menurut resolusi jarak, jarak tanpa ambiguitas, ketahanan terhadap cahaya latar, pengukuran kecepatan, dan kompleksitas sistem.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat mengisi matriks lima metrik untuk ketiga metode dan memilih satu metode berdasarkan batas resolusi, jarak, serta kebutuhan pengukuran kecepatan yang diberikan.</p>
-  <h4>Poin bahasan</h4><p>Untuk dToF, resolusi jarak ideal ditentukan oleh lebar pulsa dan ketelitian waktu, sedangkan iToF memiliki jarak tanpa ambiguitas yang terkait dengan frekuensi modulasi. FMCW memperoleh jarak dan kecepatan dari frekuensi beat, tetapi memerlukan sumber koheren dan pemrosesan sinyal yang lebih kompleks (Saleh &amp; Teich, 2019, Ch. 16).</p>
-  <h4>Definisi &amp; notasi</h4><p>dToF adalah pengukuran waktu tempuh langsung; iToF adalah pengukuran beda fasa modulasi; FMCW adalah pengukuran frekuensi beat dari chirp kontinu; ΔR adalah resolusi jarak dalam m; R_u adalah jarak tanpa ambiguitas dalam m; f_m adalah frekuensi modulasi dalam Hz; B adalah lebar sapuan frekuensi dalam Hz; c = 299 792 458 m/s.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Metrik ideal: ΔR_dToF = cτ/2, R_u,iToF = c/(2f_m), ΔR_FMCW = c/(2B), dan untuk iToF ΔR_iToF = cΔφ/(4πf_m). Langkah 1: hitung nilai batas dari parameter waktu atau frekuensi yang diketahui; langkah 2: bandingkan batas itu dengan kebutuhan sistem dan tandai keterbatasan cahaya latar, kecepatan, serta kompleksitas secara kualitatif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk τ = 10 ns, dToF memberi ΔR = 1,49896229 m; untuk f_m = 20 MHz, iToF memberi R_u = 7,49481145 m; untuk B = 1 GHz, FMCW memberi ΔR = 0,149896229 m. Jawaban: FMCW memberi resolusi ideal terbaik pada parameter tersebut, sedangkan iToF berulang ambigu setelah 7,49481145 m. Latihan: hitung ΔR_FMCW untuk B = 500 MHz (Jawaban: 0,299792458 m).</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan dibatasi pada perbandingan pengukuran jarak LiDAR dan tidak membahas interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini merangkum konsep metode pengukuran jarak yang menjadi dasar rumus pada subbab B dan mendukung pemilihan detektor pada subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap resolusi jarak ideal sama dengan jarak tanpa ambiguitas, padahal keduanya ditentukan oleh parameter yang berbeda.</p>
-  </details>
-  <details>
-  <summary><h3>B. Kumpulan rumus cepat: dToF, fasa, FMCW, persamaan jarak, dan SNR</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyatukan persamaan dasar untuk menghitung jarak, frekuensi beat, daya terima, dan rasio sinyal terhadap derau pada sistem LiDAR.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat memilih persamaan yang sesuai dan memperoleh jarak dToF, jarak iToF, jarak FMCW, daya terima, serta SNR dari parameter terukur.</p>
-  <h4>Poin bahasan</h4><p>Pada dToF, jarak diperoleh dari setengah hasil kali kecepatan cahaya dan waktu pulang-pergi; pada iToF, beda fasa modulasi menjadi ukuran jarak dalam rentang tak ambigu. Pada FMCW, frekuensi beat berbanding dengan jarak untuk chirp linear, sedangkan SNR harus menyatakan daya sinyal relatif terhadap daya derau pada bandwidth yang ditetapkan (Saleh &amp; Teich, 2019, Ch. 15).</p>
-  <h4>Definisi &amp; notasi</h4><p>R adalah jarak dalam m; Δt adalah waktu pulang-pergi dalam s; Δφ adalah beda fasa dalam rad; f_m adalah frekuensi modulasi dalam Hz; f_b adalah frekuensi beat dalam Hz; S adalah daya sinyal dalam W; N adalah daya derau dalam W; SNR adalah rasio tak berdimensi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>R_dToF = cΔt/2; R_iToF = cΔφ/(4πf_m), untuk fase tak ambigu; R_FMCW = cf_b/(2k), dengan k = B/T dalam Hz/s; SNR = S/N; persamaan LiDAR target difus pada geometri normal adalah P_r = P_tη_tη_rρA_r/(πR²). Langkah 1: masukkan besaran dalam satuan SI dan hitung jarak atau daya terima; langkah 2: hitung SNR dengan membagi daya sinyal oleh daya derau pada bandwidth pengukuran yang sama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada dToF dengan Δt = 100 ns, R = (299 792 458 m/s)(100 × 10⁻⁹ s)/2 = 14,9896229 m. Jawaban: jarak target adalah 14,9896229 m. Latihan: tentukan jarak untuk Δt = 20 ns (Jawaban: 2,99792458 m).</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini memberi persamaan pengukuran dan pendekatan daya untuk LiDAR, tetapi tidak membahas interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menerapkan metode yang dibandingkan pada subbab A dan menyediakan dasar hitung bagi pemeriksaan link budget pada subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan waktu satu arah ke rumus dToF yang memakai waktu pulang-pergi sehingga hasil jarak menjadi dua kali terlalu besar.</p>
-  </details>
-  <details>
-  <summary><h3>C. Tabel perbandingan cepat detektor PIN, APD, SPAD, dan SiPM</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membedakan detektor berdasarkan mekanisme penguatan, keluaran, kepekaan, dan kebutuhan rangkaian pembacaan untuk penerima LiDAR.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat mencocokkan jenis detektor dengan kebutuhan penerima berupa pengukuran daya analog, penguatan internal, atau pencacahan foton.</p>
-  <h4>Poin bahasan</h4><p>PIN menghasilkan arus foto tanpa penguatan avalanche internal, sedangkan APD memberi penguatan internal dengan konsekuensi derau avalanche dan tegangan bias lebih tinggi. SPAD beroperasi di atas tegangan breakdown untuk mendeteksi kejadian foton, sementara SiPM menggabungkan banyak sel SPAD dan memerlukan perhatian pada derau gelap serta crosstalk (Saleh &amp; Teich, 2019, Ch. 15).</p>
-  <h4>Definisi &amp; notasi</h4><p>PIN adalah fotodioda sambungan p-i-n; APD adalah fotodioda avalanche; SPAD adalah dioda avalanche foton tunggal; SiPM adalah susunan banyak sel SPAD; responsivitas ℛ bersatuan A/W; penguatan M tak berdimensi; efisiensi deteksi foton PDE tak berdimensi; arus foto I bersatuan A.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk PIN, I = ℛP; untuk APD, I = MℛP; untuk pencacahan foton ideal, laju kejadian terdeteksi r = PDE·Φ, dengan Φ dalam foton/s. Langkah 1: tentukan apakah penerima membutuhkan keluaran arus analog atau kejadian foton; langkah 2: cocokkan pilihan detektor dengan daya optik, bandwidth, derau, dan kebutuhan bias.</p>
-  <h4>Contoh &amp; latihan</h4><p>PIN dengan ℛ = 0,60 A/W menerima P = 10 nW, sehingga I = (0,60 A/W)(10 × 10⁻⁹ W) = 6,0 nA. Jawaban: arus foto ideal adalah 6,0 nA. Latihan: hitung arus PIN untuk ℛ = 0,50 A/W dan P = 20 nW (Jawaban: 10 nA).</p>
-  <h4>Batas Cakupan</h4><p>Perbandingan ini mencakup sifat detektor yang relevan bagi penerima LiDAR dan tidak membahas interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini memakai kebutuhan resolusi dan penerima dari subbab A serta melengkapi perhitungan daya dan SNR pada subbab B.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan APD, SPAD, dan SiPM sebagai detektor linear dengan keluaran sebanding terhadap daya optik pada seluruh kondisi operasi.</p>
-  </details>
-  <details>
-  <summary><h3>D. Daftar periksa perancangan link budget optik LiDAR</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyusun pemeriksaan berurutan terhadap daya pancar, rugi optik, pantulan target, luas bukaan penerima, jarak, dan sensitivitas detektor.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung daya terima untuk target difus dengan asumsi yang dinyatakan dan mengidentifikasi parameter yang perlu diverifikasi sebelum menyatakan margin link.</p>
-  <h4>Poin bahasan</h4><p>Untuk target difus dan geometri normal pada daerah jauh, daya terima berkurang sebanding dengan kebalikan kuadrat jarak serta dipengaruhi reflektansi target dan luas bukaan penerima. Perhitungan praktis harus mencatat efisiensi optik, rugi jalur, bandwidth, dan ambang deteksi, bukan hanya daya pancar (Agrawal, 2021, Ch. 1).</p>
-  <h4>Definisi &amp; notasi</h4><p>P_t dan P_r adalah daya pancar dan terima dalam W; η_t dan η_r adalah efisiensi optik tak berdimensi; ρ adalah reflektansi difus tak berdimensi; A_r adalah luas bukaan penerima dalam m²; R adalah jarak dalam m; margin link adalah selisih daya terima dan sensitivitas dalam dB.</p>
-  <h4>Rumus &amp; prosedur</h4><p>P_r = P_tη_tη_rρA_r/(πR²), untuk target difus, normal terhadap berkas, serta rugi atmosfer dan penyaringan tambahan yang belum dimasukkan. Langkah 1: catat P_t, η_t, η_r, ρ, A_r, R, dan rugi tambahan secara terpisah; langkah 2: hitung P_r, ubah ke dBm bila diperlukan, lalu bandingkan dengan sensitivitas penerima untuk memperoleh margin.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan P_t = 1 W, η_t = 0,5, η_r = 0,5, ρ = 0,2, A_r = 1,0 × 10⁻⁴ m², dan R = 100 m, P_r = 5,0 × 10⁻⁶/(π × 10⁴) W = 1,59154943 × 10⁻¹⁰ W = −67,98 dBm. Jawaban: daya terima ideal sebelum rugi tambahan adalah 1,59154943 × 10⁻¹⁰ W. Latihan: bila R menjadi 200 m dengan parameter lain tetap, hitung P_r (Jawaban: 3,97887358 × 10⁻¹¹ W).</p>
-  <h4>Batas Cakupan</h4><p>Daftar periksa ini membatasi analisis pada link budget daya optik LiDAR dan tidak membahas interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menerapkan persamaan daya pada subbab B dan menggunakan karakteristik detektor pada subbab C untuk menilai kelayakan penerima.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan faktor π pada model target difus yang digunakan sehingga estimasi daya terima menjadi terlalu besar.</p>
-  </details>
-  <details>
-  <summary><h3>E. Konversi satuan praktis dBm, W, ns, dan cm</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memberikan konversi cepat antara daya absolut dan dBm serta antara waktu pulang-pergi nanodetik dan jarak sentimeter.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat mengonversi daya dalam W ke dBm dan menghitung jarak pulang-pergi dari waktu dalam ns tanpa tertukar faktor dua.</p>
-  <h4>Poin bahasan</h4><p>Konversi dBm memakai acuan 1 mW dan bersifat logaritmik, sehingga rasio daya harus dikonversi dengan logaritma basis sepuluh. Untuk LiDAR dToF, waktu terukur adalah waktu pulang-pergi, sehingga jarak satu arah diperoleh dengan faktor c/2 (Saleh &amp; Teich, 2019, Ch. 15).</p>
-  <h4>Definisi &amp; notasi</h4><p>P adalah daya dalam W; P_mW adalah daya dalam mW; P_dBm adalah daya relatif terhadap 1 mW; t_ns adalah waktu dalam ns; R_cm adalah jarak dalam cm; c = 299 792 458 m/s.</p>
-  <h4>Rumus &amp; prosedur</h4><p>P_dBm = 10 log₁₀(P_mW), dengan P_mW = 1000P; P_mW = 10^(P_dBm/10); R_cm = c(t_ns × 10⁻⁹)/2 × 100 = 14,9896229t_ns. Langkah 1: untuk daya, ubah W ke mW lalu terapkan logaritma atau inversnya; langkah 2: untuk dToF, masukkan waktu pulang-pergi dalam ns ke rumus jarak sentimeter.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk P = 1,0 × 10⁻⁶ W = 0,001 mW, P_dBm = 10 log₁₀(0,001) = −30 dBm; untuk waktu pulang-pergi 2 ns, R_cm = 14,9896229 × 2 = 29,9792458 cm. Jawaban: dayanya −30 dBm dan jaraknya 29,9792458 cm. Latihan: konversi 10 mW ke dBm (Jawaban: 10 dBm).</p>
-  <h4>Batas Cakupan</h4><p>Konversi ini hanya mencakup satuan daya dan waktu yang dipakai dalam perhitungan LiDAR, bukan interferometri jarak presisi yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menutup bab dengan konversi yang dipakai dalam seluruh contoh hitung pada subbab A sampai D.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan logaritma natural atau memasukkan nilai W langsung ke rumus dBm tanpa terlebih dahulu mengacu pada 1 mW.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 18: Transisi Menuju Interferometri dan Laser Kuantum</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menutup pembahasan LiDAR berbasis waktu tempuh dengan membandingkan batas resolusinya terhadap interferometri, menghubungkan pilihan sumber laser dan integrasi FMCW dengan materi lanjutan, serta menilai kesiapan pembaca melalui simulasi dan evaluasi tanpa mengajarkan pengukuran interferometrik jarak presisi nanometer.</p>
-  <details>
-  <summary><h3>A. Batas ketelitian LiDAR toF dibandingkan interferometri presisi nanometer</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membandingkan ketidakpastian jarak LiDAR time-of-flight langsung akibat resolusi waktu dengan sensitivitas fase interferometrik, tanpa menyamakan resolusi instrumen dengan akurasi hasil ukur.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung batas ketidakpastian jarak dari resolusi waktu dan menjelaskan mengapa pengukuran fase dapat mendeteksi perubahan lintasan yang jauh lebih kecil daripada resolusi waktu toF.</p>
-  <h4>Poin bahasan</h4><p>Pada toF pulsa, perubahan waktu tempuh pulang-pergi sebesar Δt menghasilkan perubahan jarak ΔR = cΔt/2, sehingga resolusi waktu 100 ps setara dengan resolusi jarak 14,9896 mm di vakum. Interferometri mengubah perubahan lintasan optik menjadi perubahan fase, tetapi ambiguitas fase, stabilitas, dan panjang gelombang menentukan interpretasi hasil ukur (Saleh &amp; Teich, 2019, Ch.  interferometri).</p>
-  <h4>Definisi &amp; notasi</h4><p>toF adalah waktu tempuh pulang-pergi pulsa, dalam s; c = 299 792 458 m/s adalah laju cahaya di vakum; Δt adalah resolusi atau ketidakpastian waktu, dalam s; ΔR adalah perubahan atau batas resolusi jarak, dalam m; fase optik dinyatakan dalam rad.</p>
-  <h4>Rumus &amp; prosedur</h4><p>ΔR = cΔt/2. Langkah 1: nyatakan Δt dalam sekon dan tetapkan apakah nilainya resolusi atau ketidakpastian waktu; Langkah 2: kalikan dengan c lalu bagi dua untuk memperoleh skala jarak pulang-pergi dalam meter.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus: LiDAR toF memiliki resolusi waktu 100 ps = 1,00 × 10⁻¹⁰ s, sehingga ΔR = (299 792 458 m/s)(1,00 × 10⁻¹⁰ s)/2 = 0,0149896229 m = 14,9896 mm. Jawaban: skala resolusi jaraknya sekitar 15,0 mm. Latihan: hitung ΔR untuk Δt = 20 ps. (Jawaban: 2,9979 mm.)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas rancangan, kalibrasi, atau prosedur interferometri jarak presisi nanometer yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengawali Bab 18 dan menjadi landasan bagi Subbab B yang membahas keterkaitan sumber laser dengan Buku 26 dan Buku 27.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang harus dihindari adalah memakai ΔR = cΔt tanpa faktor dua untuk pengukuran toF pulang-pergi.</p>
-  </details>
-  <details>
-  <summary><h3>B. Keterkaitan sumber laser dengan Buku 26 dan Buku 27</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memetakan parameter sumber laser LiDAR, terutama panjang gelombang, daya, lebar garis, dan stabilitas frekuensi, ke topik laser dan optika kuantum pada Buku 26 dan Buku 27.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung energi foton dari panjang gelombang laser dan mengidentifikasi tiga parameter sumber yang perlu diperiksa saat menghubungkan rancangan LiDAR dengan materi Buku 26-27.</p>
-  <h4>Poin bahasan</h4><p>Energi foton berbanding terbalik dengan panjang gelombang melalui E = hc/λ, sedangkan lebar garis spektral dan stabilitas frekuensi memengaruhi koherensi sumber yang relevan bagi metode berbasis fase atau frekuensi. Parameter sumber harus dinilai sesuai arsitektur LiDAR, bukan dianggap sebagai pengganti analisis keselamatan optik dan anggaran daya (Svelto, 2010, Ch. 1).</p>
-  <h4>Definisi &amp; notasi</h4><p>E adalah energi satu foton, dalam J; h = 6,62607015 × 10⁻³⁴ J·s adalah konstanta Planck; c = 299 792 458 m/s; λ adalah panjang gelombang, dalam m; Δν adalah lebar garis frekuensi, dalam Hz.</p>
-  <h4>Rumus &amp; prosedur</h4><p>E = hc/λ. Langkah 1: ubah λ ke meter dan kalikan h dengan c; Langkah 2: bagi hasil kali tersebut dengan λ untuk memperoleh E dalam joule per foton.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus: laser berpanjang gelombang 1 550 nm memiliki energi foton E = (6,62607015 × 10⁻³⁴ J·s)(299 792 458 m/s)/(1,550 × 10⁻⁶ m) = 1,2816 × 10⁻¹⁹ J. Jawaban: energi tiap foton sekitar 1,282 × 10⁻¹⁹ J. Latihan: hitung energi foton untuk λ = 1 064 nm. (Jawaban: sekitar 1,868 × 10⁻¹⁹ J.)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini hanya menjelaskan parameter sumber yang relevan bagi LiDAR dan tidak mengembangkan teori laser kuantum atau rancangan laser yang menjadi materi Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengikuti Subbab A dan menyiapkan pembaca untuk Subbab C tentang LiDAR FMCW terintegrasi chip silikon.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang harus dihindari adalah menyimpulkan bahwa panjang gelombang saja menentukan koherensi tanpa mempertimbangkan lebar garis spektral dan stabilitas frekuensi.</p>
-  </details>
-  <details>
-  <summary><h3>C. Arah perkembangan LiDAR 4D FMCW terintegrasi chip silikon</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana LiDAR FMCW memperoleh jarak, sudut, dan kecepatan radial serta bagaimana integrasi fotonik silikon berpotensi menyatukan komponen pemancar, penerima, dan pembaca sinyal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung frekuensi ketukan akibat jarak untuk chirp linear dan membedakan empat keluaran ukur LiDAR 4D: jarak, azimut, elevasi, dan kecepatan radial.</p>
-  <h4>Poin bahasan</h4><p>Untuk chirp linear dengan kemiringan frekuensi S, frekuensi ketukan jarak ideal memenuhi f_b = 2SR/c, dengan asumsi kontribusi Doppler dipisahkan atau diabaikan. Sistem 4D menggabungkan jarak, dua koordinat sudut, dan kecepatan radial; integrasi chip silikon dapat mengurangi ukuran sistem, tetapi tidak menghapus kebutuhan kalibrasi termal dan optik (Agrawal, 2021, Ch. 2).</p>
-  <h4>Definisi &amp; notasi</h4><p>FMCW adalah LiDAR gelombang kontinu termodulasi frekuensi; S adalah kemiringan chirp, dalam Hz/s; R adalah jarak, dalam m; f_b adalah frekuensi ketukan, dalam Hz; c adalah laju cahaya di vakum; kecepatan radial dinyatakan dalam m/s.</p>
-  <h4>Rumus &amp; prosedur</h4><p>f_b = 2SR/c dan R = cf_b/(2S). Langkah 1: ukur f_b dari sinyal ketukan dan tetapkan S dalam Hz/s; Langkah 2: substitusikan c, f_b, dan S ke persamaan jarak untuk memperoleh R dalam meter.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus: S = 1,00 × 10¹² Hz/s dan R = 15,0 m menghasilkan f_b = 2(1,00 × 10¹² Hz/s)(15,0 m)/(299 792 458 m/s) = 100 069,2 Hz. Jawaban: frekuensi ketukan jarak sekitar 100,1 kHz, dengan asumsi kontribusi Doppler telah dipisahkan. Latihan: untuk S yang sama dan f_b = 200,0 kHz, hitung jaraknya. (Jawaban: sekitar 29,979 m.)</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada prinsip FMCW dan integrasi sistem LiDAR, bukan rancangan fabrikasi chip, pemrosesan sinyal tingkat lanjut, atau pengukuran interferometrik jarak presisi nanometer yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengikuti Subbab B dan mengantar ke Subbab D yang menerapkan parameter sistem dalam simulasi link budget mandiri.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang harus dihindari adalah menafsirkan seluruh frekuensi ketukan FMCW sebagai kontribusi jarak ketika pergeseran Doppler belum dipisahkan.</p>
-  </details>
-  <details>
-  <summary><h3>D. Rekomendasi proyek simulasi link budget mandiri</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengarahkan proyek simulasi untuk menghitung daya pantul yang diterima dari target difus dengan asumsi eksplisit tentang reflektivitas, aperture penerima, efisiensi optik, dan transmisi atmosfer.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat membangun lembar hitung yang menghasilkan daya terima dalam watt dari parameter pemancar dan target serta memeriksa pengaruh perubahan jarak terhadap hasil.</p>
-  <h4>Poin bahasan</h4><p>Untuk target Lambertian yang tegak lurus terhadap berkas, model sederhana daya terima adalah P_r = P_t ρ A_r η T²/(πR²), dengan T sebagai transmisi atmosfer satu arah. Model ini mengasumsikan target dan berkas seragam serta tidak mencakup rugi geometri, speckle, derau penerima, atau ambang deteksi (Saleh &amp; Teich, 2019, Ch. 2).</p>
-  <h4>Definisi &amp; notasi</h4><p>P_r adalah daya optik terima, dalam W; P_t adalah daya pancar, dalam W; ρ adalah reflektivitas target tanpa satuan; A_r adalah luas aperture penerima, dalam m²; η adalah efisiensi optik tanpa satuan; T adalah transmisi atmosfer satu arah tanpa satuan; R adalah jarak, dalam m.</p>
-  <h4>Rumus &amp; prosedur</h4><p>P_r = P_tρA_rηT²/(πR²), dengan A_r = πD²/4 untuk aperture bundar berdiameter D. Langkah 1: hitung A_r dan masukkan semua parameter dalam satuan SI; Langkah 2: hitung pembilang dan bagi dengan πR² untuk memperoleh P_r dalam watt.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus: P_t = 0,0100 W, ρ = 0,20, D = 0,0500 m, η = 0,50, T = 0,90, dan R = 100 m. Luas aperture A_r = π(0,0500 m)²/4 = 0,0019634954 m², sehingga P_r = (0,0100)(0,20)(0,0019634954)(0,50)(0,90²)/(π(100)²) = 5,0625 × 10⁻¹¹ W. Jawaban: daya terima model adalah 50,625 pW. Latihan: jika jarak menjadi 200 m dan parameter lain tetap, hitung P_r. (Jawaban: 1,265625 × 10⁻¹¹ W.)</p>
-  <h4>Batas Cakupan</h4><p>Proyek hanya mencakup link budget optik ideal untuk target difus dan tidak membahas desain interferometer, pengukuran nanometer, atau model derau penerima secara lengkap.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengikuti Subbab C dan menyediakan latihan kuantitatif sebagai persiapan untuk evaluasi penguasaan pada Subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang harus dihindari adalah memakai T, bukan T², ketika T didefinisikan sebagai transmisi atmosfer satu arah untuk lintasan pergi-pulang.</p>
-  </details>
-  <details>
-  <summary><h3>E. Evaluasi penguasaan 18 bab Buku 25</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini merangkum pemeriksaan penguasaan konsep, persamaan, satuan, dan penerapan LiDAR yang telah dipelajari sepanjang 18 bab Buku 25 melalui kisi-kisi dan penilaian yang dapat diperiksa ulang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menyelesaikan evaluasi 18 butir, menghitung persentase skor dengan rumus yang dinyatakan, dan menunjukkan butir yang perlu dipelajari ulang berdasarkan hasilnya.</p>
-  <h4>Poin bahasan</h4><p>Kisi-kisi evaluasi perlu mencakup prinsip toF, sumber dan detektor, geometri, anggaran daya, serta pemrosesan dasar agar capaian tidak bergantung pada satu jenis soal. Nilai persentase dihitung sebagai jumlah jawaban benar dibagi jumlah butir lalu dikalikan 100%, dan pelaporan harus menyebut jumlah butir benar agar hasilnya dapat diverifikasi (Saleh &amp; Teich, 2019, Ch. 2).</p>
-  <h4>Definisi &amp; notasi</h4><p>N adalah jumlah seluruh butir evaluasi, dalam butir; n adalah jumlah jawaban benar, dalam butir; S adalah skor persentase, dalam %; satu butir bernilai benar atau salah menurut kunci jawaban yang ditetapkan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>S = 100n/N %. Langkah 1: hitung n dari kunci jawaban dan pastikan N = 18; Langkah 2: hitung 100n/18 untuk memperoleh skor persentase dan catat butir yang salah untuk remediasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus: peserta menjawab benar 15 dari 18 butir, sehingga S = 100(15)/18 = 83,333333…%. Jawaban: skor tepatnya 83⅓%, atau 83,33% jika dibulatkan ke dua angka desimal. Latihan: hitung skor untuk 16 jawaban benar dari 18 butir. (Jawaban: 88,888888…%, atau 88,89% jika dibulatkan ke dua angka desimal.)</p>
-  <h4>Batas Cakupan</h4><p>Evaluasi ini menilai capaian Buku 25 dan tidak menguji kemampuan merancang interferometri jarak presisi nanometer yang menjadi cakupan rumpun Laser dan Optika Kuantum Buku 26-27.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mengakhiri Bab 18 setelah Subbab D dan menutup rangkaian 18 bab Buku 25.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang harus dihindari adalah membagi jumlah jawaban benar dengan 20, bukan 18, sehingga persentase skor menjadi keliru.</p>
-  </details>
-</details>
-
-<h2>Daftar Pustaka</h2><ul>
-<li>Saleh, B. E. A., &amp; Teich, M. C. (2019). Fundamentals of Photonics (3rd ed., 2-vol. set). John Wiley &amp; Sons. ISBN 978-1-119-50687-4.</li>
-<li>Svelto, O. (2010). Principles of Lasers (5th ed.). Springer. ISBN 978-1-4419-1301-2.</li>
-<li>Agrawal, G. P. (2021). Fiber-Optic Communication Systems (5th ed.). John Wiley &amp; Sons. ISBN 978-1-119-73736-0.</li>
-<li>Silfvast, W. T. (2004). Laser Fundamentals (2nd ed.). Cambridge University Press. ISBN 978-0-521-54105-3.</li>
+<p><strong>Peta Sumber Primer &amp; Otoritatif:</strong></p>
+<ul>
+<li><strong>[S-1]</strong> McManamon, P. F. (2019). <em>LiDAR Technologies and Systems</em>. SPIE Press (PM300), Bellingham, WA. ISBN 978-1-5106-2539-6; DOI: <code>10.1117/3.2518254</code>. (Persamaan jarak lidar, SNR, detektor, dan arsitektur sistem.)</li>
+<li><strong>[S-2]</strong> McManamon, P. F. (2015). <em>Field Guide to Lidar</em>. SPIE Press (FG36). ISBN 978-1-62841-654-1. (Ringkasan persamaan desain, propagasi atmosfer, BRDF, dan radiometri lidar.)</li>
+<li><strong>[S-3]</strong> Shan, J., &amp; Toth, C. K. (Eds.). (2018). <em>Topographic Laser Ranging and Scanning: Principles and Processing</em> (2nd ed.). CRC Press, Taylor &amp; Francis Group. ISBN 978-1-4987-7227-3. (Pemindaian topografi, <em>full-waveform</em>, kalibrasi <em>boresight</em>, dan penyesuaian jalur.)</li>
+<li><strong>[S-4]</strong> International Electrotechnical Commission (IEC). (2014). <em>IEC 60825-1:2014 — Safety of laser products — Part 1: Equipment classification and requirements</em> (Ed. 3.0). Geneva: IEC. (Batas emisi dapat diakses, MPE, dan klasifikasi Kelas 1 pada 905 nm vs 1550 nm.)</li>
+<li><strong>[S-5]</strong> Piron, F., Morrison, D., Yuce, M. R., &amp; Redoute, J.-M. (2021). A Review of Single-Photon Avalanche Diode Time-of-Flight Imaging Sensor Arrays. <em>IEEE Sensors Journal</em>, 21(11), 12654–12666. DOI: <code>10.1109/JSEN.2020.3039362</code>. (Arsitektur SPAD 3D-<em>stacked</em>, <em>fill factor</em>, TDC, dan supresi latar belakang.)</li>
+<li><strong>[S-6]</strong> Liu, Y., &amp; Hu, H. (2025). Integrated Optical Phased Array with 180-Degree Field of View for Solid-State 2D Optical Beam Steering. <em>Journal of Lightwave Technology</em>, 43(13), 6086–6091. DOI: <code>10.1109/JLT.2025.3557369</code>. (OPA terintegrasi SOI, <em>beam steering</em> 2D padat, dan kontrol <em>side lobe</em>.)</li>
+<li><strong>[S-7]</strong> Zhang, M., Wang, Y., Zhang, L., Hu, Q., Zhao, S., Liang, L., Chen, Y., &amp; Qin, L. (2023). Phase-modulated continuous-wave coherent ranging method for optical phased array lidar. <em>Optics Express</em>, 31(4), 6514–6528. DOI: <code>10.1364/OE.477952</code>. (Pengukuran jarak koheren PhMCW pada lidar OPA padat.)</li>
+<li><strong>[S-8]</strong> Zhang, L., Xie, Q., Na, Q., Zhuang, D., Nie, X., Wang, L., Kim, S., Song, J., &amp; Wang, L. (2025). Time-lens-based optical phased array LiDAR for ranging and accuracy enhancement. <em>APL Photonics</em>, 10, 116102. DOI: <code>10.1063/5.0281723</code>. (Kompresi pulsa optik berbasis lensa waktu untuk peningkatan daya puncak dan presisi jarak OPA lidar.)</li>
 </ul>
+
+<p><strong>Konvensi Notasi &amp; Satuan:</strong> Seluruh besaran mengikuti Sistem Internasional (SI): jarak $R$ (m), waktu tempuh $t$ (s), laju cahaya $c = 2{,}99792458\times 10^8\text{ m/s}$, konstanta Planck $h = 6{,}626\times 10^{-34}\text{ J}\cdot\text{s}$, muatan elementer $q = 1{,}602\times 10^{-19}\text{ C}$, panjang gelombang $\lambda$ (nm atau m), daya optik $P$ (W), reflektansi Lambertian $\rho$ (tak berdimensi), dan transmisi atmosfer satu arah $T_a$ (tak berdimensi). Tanda koma digunakan sebagai pemisah desimal dalam teks dan <code>{,}</code> di dalam ekspresi LaTeX.</p>
+
+<details>
+<summary><h2>Bab 1: Peta Fotonik Lidar, Geometri Pengukuran, dan Persamaan Jarak Optik</h2></summary>
+<p><strong>Catatan:</strong> Membangun kerangka fisis menyeluruh sistem lidar aktif, dari arsitektur pemancar–kanal–penerima hingga persamaan jarak radiometrik untuk target terluas, titik, dan atmosfer [S-1][S-2].</p>
+  <details>
+  <summary><h3>A. Taksonomi Sistem Lidar dan Posisi terhadap Sensor Optik Lain</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan arsitektur lidar aktif berdasarkan teknik modulasi, panjang gelombang, mode deteksi, dan platform aplikasi [S-1][S-2].</p>
+  <h4>Poin bahasan</h4><p>Klasifikasi dToF, iToF/AMCW, FMCW, dan PhMCW; perbandingan lidar vs radar gelombang milimeter dan kamera pasif; rentang 905 nm, 1064 nm, dan 1550 nm; taksonomi deteksi langsung vs koheren.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lidar (<em>Light Detection and Ranging</em>) memancarkan radiasi optik aktif berpanjang gelombang $\lambda$ dan mengekstrak jarak $R = c\tau/2$ dari tunda pergi-pulang $\tau$, berbeda dari pencitraan pasif yang mengandalkan pencahayaan ambien [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Petakan sistem menurut empat sumbu: (1) sumber ($905\text{ nm}$ Si-kompatibel vs $1550\text{ nm}$ InGaAs); (2) modulasi (pulsa, AMCW, FMCW <em>chirp</em>, kode fase); (3) pemindaian (mekanis, MEMS, <em>flash</em>, OPA); (4) deteksi (langsung APD/SPAD vs koheren heterodin).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah lidar otomotif mengukur jarak $R=150\text{ m}$ dengan tunda pergi-pulang $\tau = 2R/c = 1000{,}7\text{ ns}$. Resolusi sudut $0{,}1^\circ$ ($1{,}75\text{ mrad}$) setara dengan lebar berkas $0{,}26\text{ m}$ pada jarak tersebut. Latihan: bandingkan lebar berkas tersebut dengan radar $77\text{ GHz}$ berresolusi sudut $1^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail rancangan perangkat lunak fusi sensor kendaraan otonom (Bidang 08) atau regulasi lalu lintas.</p>
+  <h4>Keterkaitan</h4><p>Menjadi peta konseptual bagi Bab 4–7 (teknik pengukuran jarak), Bab 8–11 (pemancar dan pemindaian), serta Bab 12–16 (penerima dan detektor).</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan semua sistem lidar sebagai kamera kedalaman berbasis pulsa, padahal lidar koheren FMCW mengukur pergeseran frekuensi dan kecepatan Doppler secara simultan.</p>
+  </details>
+  <details>
+  <summary><h3>B. Geometri Dasar dan Hubungan Waktu Tempuh terhadap Jarak</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menurunkan hubungan eksak antara jarak radial, tunda waktu pergi-pulang, ketidakpastian waktu, dan ambiguitas jarak maksimum [S-1][S-2].</p>
+  <h4>Poin bahasan</h4><p>Persamaan jarak radial $R$; kecepatan cahaya dalam udara $c/n_g$; ambiguitas jarak $R_{\text{amb}}$ akibat frekuensi pengulangan pulsa (PRF); pengaruh indeks bias atmosfer.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk indeks bias grup udara $n_g \approx 1{,}00027$ (permukaan laut), laju rambat pulsa adalah $v_g = c/n_g$, jarak $R = v_g \tau/2$, dan jarak tak ambigu pada laju pengulangan $f_r$ adalah $R_{\text{amb}} = v_g/(2f_r)$ [S-2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung $\tau$ dari sisi naik atau titik pusat pulsa pantul; 2) Tentukan resolusi jarak dari ketidakpastian waktu $\sigma_R = v_g \sigma_\tau / 2$; 3) Pastikan $R_{\max} < R_{\text{amb}}$ atau gunakan PRF majemuk untuk resolusi ambiguitas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk lidar ber-PRF $f_r = 500\text{ kHz}$ di udara ($n_g = 1{,}00027$), $R_{\text{amb}} = (2{,}9971\times 10^8)/(2\times 5\times 10^5) = 299{,}7\text{ m}$. Jika $f_r$ dinaikkan ke $2\text{ MHz}$, $R_{\text{amb}}$ turun menjadi $74{,}9\text{ m}$. Latihan: hitung selisih jarak akibat mengabaikan $n_g = 1{,}00027$ pada jarak $R = 10\text{ km}$.</p>
+  <h4>Batas Cakupan</h4><p>Asumsi lintasan lurus homogen; pembelokan refraksi atmosfer lintasan miring panjang dibahas pada Bab 2.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar langsung bagi analisis ambiguitas pulsa pada dToF (Bab 4) dan iToF (Bab 5).</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan faktor 2 pada perjalanan pergi-pulang sehingga jarak terbaca dua kali lipat dari nilai sebenarnya.</p>
+  </details>
+  <details>
+  <summary><h3>C. Persamaan Jarak Lidar untuk Target Terluas (Extended Target)</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menurunkan daya optik terima pada target Lambertian yang lebih besar dari jejak berkas laser [S-1][S-2].</p>
+  <h4>Poin bahasan</h4><p>Asumsi target terluas Lambertian; daya pancar $P_t$; reflektansi difus $\rho$; bukaan penerima $A_r = \pi D^2/4$; efisiensi optik sistem $\eta_{\text{sys}}$; pelemahan atmosfer dua arah $T_a^2$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target terluas (<em>extended target</em>) menutupi seluruh penampang berkas. Daya terima mengikuti hukum kuadrat terbalik: $P_r = P_t \frac{\rho}{\pi} \frac{A_r}{R^2} \eta_{\text{sys}} T_a^2 \cos\theta_i$, dengan $\theta_i$ sudut datang normal [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Pastikan $R\theta_{\text{div}} < d_{\text{target}}$; 2) Substitusi $A_r = \pi D^2/4$; 3) Sederhanakan $\rho A_r/(\pi R^2) = \rho D^2/(4R^2)$; 4) Kalikan $\eta_{\text{sys}}$ dan $T_a^2$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $P_t=100\text{ W}$, $\rho=0{,}10$, $D=5{,}0\text{ cm}$, $R=150\text{ m}$, $\eta_{\text{sys}}=0{,}50$, $T_a=0{,}90$, dan $\theta_i=0^\circ$, daya terima $P_r = 0{,}11\,\mu\text{W}$. Latihan: hitung $P_r$ bila jarak digandakan menjadi $300\text{ m}$ dengan $T_a = 0{,}81$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk pantulan difus Lambertian murni; pantulan spekular dan retroreflektor dianalisis pada Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Dipakai untuk perhitungan anggaran tautan pada Bab 4, 8, 12, dan 13.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan hukum pangkat empat $1/R^4$ milik radar/target titik pada target terluas yang sebenarnya berhukum $1/R^2$.</p>
+  </details>
+  <details>
+  <summary><h3>D. Persamaan Jarak Lidar untuk Target Titik dan Target Kawat</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan ketergantungan jarak $1/R^4$ pada target titik dan $1/R^3$ pada target linear sempit seperti kabel listrik [S-1][S-2].</p>
+  <h4>Poin bahasan</h4><p>Target terpecahkan vs tak terpecahkan; penampang hamburan optik $\sigma_{\text{opt}}$; target garis berlebar $w$; implikasi deteksi rintangan tipis untuk UAV.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk target titik kecil dari berkas berdivergensi $\theta_{\text{div}}$, $P_r = P_t \frac{4}{\pi \theta_{\text{div}}^2 R^2} \sigma_{\text{opt}} \frac{A_r}{4\pi R^2} \eta_{\text{sys}} T_a^2 \propto R^{-4}$ [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Bandingkan ukuran target $d$ dengan diameter berkas $d_b = R\theta_{\text{div}}$; 2) Gunakan $R^{-2}$ jika $d \gg d_b$, $R^{-3}$ jika $d_1 \ll d_b \ll d_2$ (kabel), dan $R^{-4}$ jika $d \ll d_b$; 3) Hitung marjin SNR terburuk.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: berkas $\theta_{\text{div}}=1{,}0\text{ mrad}$ pada $R=100\text{ m}$ memiliki diameter $0{,}10\text{ m}$. Kabel berdiameter $w=0{,}01\text{ m}$ hanya mencegat sekitar $w/d_b = 10\%$ daya berkas sehingga penurunan dayanya sebanding dengan $R^{-3}$ alih-alih $R^{-2}$. Latihan: hitung rasio daya terima kabel pada $R=200\text{ m}$ terhadap $R=100\text{ m}$ (abaikan $T_a$).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup efek difraksi Fresnel di tepi kabel atau turbulensi kuat.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan keterbatasan deteksi objek kecil pada Bab 3 dan pemrosesan puncak ganda di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Mengestimasi jangkauan deteksi kabel tegangan tinggi menggunakan rumus target terluas sehingga sistem gagal mendeteksi di lapangan.</p>
+  </details>
+  <details>
+  <summary><h3>E. Anggaran Tautan Optik dan Konsep Rasio Sinyal terhadap Derau (SNR)</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyusun anggaran daya ujung-ke-ujung dan memetakan sumber derau dominan dalam penerima lidar [S-1][S-2].</p>
+  <h4>Poin bahasan</h4><p>Anggaran tautan dalam dB; efisiensi pemancar, atmosfer, optik penerima, filter sempit, dan kopling detektor; SNR arus dan SNR daya; probabilitas deteksi $P_d$ serta alarm palsu $P_{\text{fa}}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada deteksi langsung, $\text{SNR}_{\text{arus}} = \frac{i_s}{\sqrt{\sigma_{\text{shot}}^2 + \sigma_{\text{bg}}^2 + \sigma_{\text{th}}^2 + \sigma_{\text{dark}}^2}}$, sedangkan SNR daya adalah kuadratnya [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Konversi semua rugi ke dB; 2) Jumlahkan $\eta_{\text{tx}}$, $T_a^2$, $\eta_{\text{rx}}$, dan transmisi filter $\eta_f$; 3) Hitung daya terima $P_r$; 4) Bandingkan $P_r$ terhadap <em>Noise Equivalent Power</em> (NEP) detektor pada lebar pita $B$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika $P_r = 2{,}0\,\mu\text{W}$, responsivitas $\mathcal{R}=0{,}90\text{ A/W}$, dan total arus derau RMS $\sigma_i = 0{,}18\,\mu\text{A}$, maka $i_s = 1{,}80\,\mu\text{A}$, $\text{SNR}_{\text{arus}} = 10{,}0$, dan $\text{SNR}_{\text{daya}} = 20\text{ dB}$. Latihan: hitung kenaikan $P_t$ minimum (dalam dB) agar $\text{SNR}_{\text{arus}}$ naik menjadi $15{,}0$ pada kondisi derau termal dominan.</p>
+  <h4>Batas Cakupan</h4><p>Analisis detail derau penguatan berlebih APD dan derau <em>shot</em> koheren masing-masing dibahas pada Bab 13 dan Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Menjadi templat evaluasi performa yang digunakan ulang lintas Bab 4–18.</p>
+  <h4>Kesalahan umum</h4><p>Mencampuradukkan SNR arus ($10\log_{10}$ vs $20\log_{10}$) ketika membandingkan batas deteksi antar-lembar data produsen.</p>
+  </details>
+  <details>
+  <summary><h3>F. Ruang Lingkup, Standar Industri, dan Peta Jalan Bab</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memetakan hubungan antara prinsip fisika lidar dengan standar keselamatan serta metrik kinerja industri [S-1][S-3][S-4].</p>
+  <h4>Poin bahasan</h4><p>Metrik inti: jangkauan pada reflektansi $10\%$, resolusi sudut, presisi vs akurasi jarak, <em>frame rate</em>, konsumsi daya; referensi standar IEC 60825-1 dan terminologi topografi [S-3][S-4].</p>
+  <h4>Definisi &amp; notasi</h4><p>Akurasi (bias) didefinisikan sebagai $|\bar{R} - R_{\text{true}}|$, sedangkan presisi (keterulangan) adalah simpangan baku $\sigma_R$ pada pengukuran berulang target statis [S-3].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan spesifikasi target ($R$ pada $\rho = 10\%$, iluminasi latar $100\text{ klux}$); 2) Pilih rezim deteksi (dToF/iToF/FMCW); 3) Verifikasi batas Kelas 1 IEC 60825-1 sebelum menetapkan daya puncak/rata-rata.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sistem lidar otomotif menetapkan jangkauan $200\text{ m}$ pada $\rho=10\%$, akurasi $\pm 3\text{ cm}$, presisi $1\sigma \le 2\text{ cm}$, serta emisi Kelas 1 IEC 60825-1:2014. Latihan: identifikasi tiga parameter optik yang harus ditukar (<em>trade-off</em>) untuk meningkatkan jangkauan dari $200\text{ m}$ ke $300\text{ m}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memuat analisis biaya produksi massal atau strategi pasar.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 1 dan mengarahkan pembaca langsung ke fisika kanal atmosfer (Bab 2).</p>
+  <h4>Kesalahan umum</h4><p>Menilai mutu lidar hanya dari angka jangkauan maksimum tanpa menyebut reflektansi target dan iluminasi matahari latar belakang.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 2: Propagasi Cahaya di Atmosfer, Aturan Beer–Lambert, dan Hamburan</h2></summary>
+<p><strong>Catatan:</strong> Menganalisis pelemahan optik satu arah dan pergi-pulang akibat absorpsi molekuler, hamburan Rayleigh, hamburan Mie (kabut/hujan/debu), dan turbulensi indeks bias [S-1][S-2].</p>
+  <details>
+  <summary><h3>A. Hukum Beer–Lambert dan Koefisien Ekstingsi Atmosfer</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung transmisi atmosfer dua arah sebagai fungsi jarak dan koefisien ekstingsi total [S-2].</p>
+  <h4>Poin bahasan</h4><p>Koefisien ekstingsi $\gamma(\lambda) = \alpha_a + \alpha_m + \beta_a + \beta_m$; transmisi satu arah $T_a = e^{-\gamma R}$ dan dua arah $T_a^2 = e^{-2\gamma R}$; konversi ke dB/km.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hukum Beer–Lambert menyatakan $I(R) = I_0 \exp\!\left(-\int_0^R \gamma(r)\,dr\right)$. Untuk atmosfer homogen, rugi dua arah dalam desibel adalah $L_{\text{atm}} = 8{,}686\,\gamma R\text{ dB}$ [S-2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Pisahkan komponen absorpsi ($\alpha$) dan hamburan ($\beta$); 2) Evaluasi $\gamma$ pada $\lambda$ kerja; 3) Hitung $T_a^2 = e^{-2\gamma R}$ atau $L_{\text{atm}}\text{ (dB)}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $\gamma = 0{,}5\text{ km}^{-1}$ dan $R = 200\text{ m}$, transmisi satu arah $T_a = 0{,}9048$ dan pergi-pulang $T_a^2 = 0{,}8187$ (rugi $0{,}87\text{ dB}$). Latihan: hitung rugi pergi-pulang pada $R = 1\text{ km}$ ketika kabut menaikkan $\gamma$ menjadi $5\text{ km}^{-1}$.</p>
+  <h4>Batas Cakupan</h4><p>Mengasumsikan hamburan tunggal; hamburan jamak dalam kabut pekat dibahas pada Subbab 2.C.</p>
+  <h4>Keterkaitan</h4><p>Menyuplai faktor $T_a^2$ ke persamaan jarak Bab 1.C–1.D.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan transmisi satu arah $T_a$ alih-alih dua arah $T_a^2$ pada perhitungan anggaran tautan lidar.</p>
+  </details>
+  <details>
+  <summary><h3>B. Jendela Transmisi Atmosfer pada 905 nm, 1064 nm, dan 1550 nm</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membandingkan pelemahan absorpsi gas ($\text{H}_2\text{O}$, $\text{CO}_2$, $\text{O}_2$) pada panjang gelombang lidar utama [S-1][S-2].</p>
+  <h4>Poin bahasan</h4><p>Pita serapan uap air dekat 940 nm dan 1380 nm; jendela bersih 905 nm, 1064 nm, dan 1550 nm; efek kelembapan relatif pada hari hujan/lembap tropis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Transmisi spektral $T(\lambda) = \exp\!\left[-R\sum_i N_i \sigma_i(\lambda)\right]$, dengan $N_i$ kerapatan molekul gas ke-$i$ dan $\sigma_i(\lambda)$ penampang absorpsi spektral [S-2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hindari garis serapan $\text{H}_2\text{O}$ kuat di sekitar $940\text{ nm}$ dan $1380\text{ nm}$; 2) Periksa stabilitas panjang gelombang laser dioda terhadap suhu ($d\lambda/dT \approx 0{,}3\text{ nm/K}$ pada $905\text{ nm}$); 3) Verifikasi rugi spektral pada suhu ekstrem.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pergeseran suhu $40\text{ K}$ menggeser laser $905\text{ nm}$ sebesar $\Delta\lambda \approx 12\text{ nm}$ ke $917\text{ nm}$, mendekati tepi pita serapan $\text{H}_2\text{O}$ sehingga transmisi menurun bila tidak dikompensasi filter/suhu. Latihan: jelaskan mengapa jendela $1550\text{ nm}$ relatif kebal terhadap pergeseran $d\lambda/dT$ dioda serupa.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup perhitungan radiatif baris demi baris (<em>line-by-line</em>) HITRAN penuh.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar pemilihan panjang gelombang pemancar di Bab 8 dan filter <em>bandpass</em> penerima di Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Memilih filter penerima terlalu sempit tanpa memperhitungkan pergeseran termal $\lambda$ dioda laser pemancar.</p>
+  </details>
+  <details>
+  <summary><h3>C. Hamburan Rayleigh vs Mie, Kabut, Hujan, dan Jarak Pandang</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan ketergantungan panjang gelombang hamburan Rayleigh ($\lambda^{-4}$) terhadap hamburan Mie (partikel aerosol, kabut, dan hujan) [S-2].</p>
+  <h4>Poin bahasan</h4><p>Parameter ukuran Mie $x = 2\pi r/\lambda$; rumus empiris Kruse/Kim yang menghubungkan jarak pandang meteorologis $V$ dengan $\gamma(\lambda)$; efek <em>backscatter</em> palsu dari tetes air.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hubungan Koschmieder pada $\lambda = 550\text{ nm}$ memberi $\gamma_{550} \approx 3{,}912/V$. Untuk hujan lebat (tetes $r \gg \lambda$), $\gamma$ hampir tak bergantung pada $\lambda$ (pendekatan geometris) [S-2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tentukan $x = 2\pi r/\lambda$; 2) Jika $x \ll 1$, gunakan Rayleigh ($\propto \lambda^{-4}$); 3) Jika $x \gtrsim 1$, gunakan model Mie atau Kruse $\gamma(\lambda) = \frac{3{,}912}{V}(\lambda/550\text{ nm})^{-q_K}$ dengan $q_K$ bergantung $V$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kabut sedang $V = 1{,}0\text{ km}$, $\gamma_{550} = 3{,}912\text{ km}^{-1}$. Jika $q_K = 0{,}585\,V^{1/3} = 0{,}585$, maka pada $\lambda = 1550\text{ nm}$ diperoleh $\gamma_{1550} = 3{,}912 \times (1550/550)^{-0{,}585} \approx 2{,}13\text{ km}^{-1}$. Latihan: hitung $\gamma_{905}$ dengan $q_K$ yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Efek polarisasi hamburan jamak dalam awan tebal berada di luar cakupan lidar jarak permukaan.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan kemunculan puncak palsu jarak dekat pada pemrosesan <em>full-waveform</em> (Bab 17).</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan $1550\text{ nm}$ selalu bebas kabut, padahal pada kabut padat ($V < 500\text{ m}$) nilai $q_K \to 0$ sehingga pelemahan di $905\text{ nm}$ dan $1550\text{ nm}$ hampir sama.</p>
+  </details>
+  <details>
+  <summary><h3>D. Turbulensi Atmosfer, Sintilasi, dan Pergeseran Berkas</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengkuantifikasi dampak fluktuasi indeks bias atmosfer terhadap fluktuasi intensitas dan arah berkas pada jarak jauh [S-1][S-2].</p>
+  <h4>Poin bahasan</h4><p>Parameter struktur indeks bias $C_n^2$; varians Rytov $\sigma_R^2$; <em>beam wander</em> dan <em>beam spreading</em>; kondisi turbulensi lemah vs kuat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Varians log-amplitudo Rytov untuk gelombang bidang pada jarak $R$ dan bilangan gelombang $k = 2\pi/\lambda$ adalah $\sigma_R^2 = 1{,}23\,C_n^2\,k^{7/6}\,R^{11/6}$ [S-2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Estimasi $C_n^2$ ($10^{-16}\text{ m}^{-2/3}$ lemah hingga $10^{-13}\text{ m}^{-2/3}$ kuat dekat aspal panas); 2) Hitung $\sigma_R^2$; 3) Terapkan perataan apertur (<em>aperture averaging</em>) bila $D > \sqrt{\lambda R}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $\lambda = 1550\text{ nm}$ ($k = 4{,}05\times 10^6\text{ m}^{-1}$), $C_n^2 = 10^{-14}\text{ m}^{-2/3}$, dan $R = 1\text{ km}$, $\sigma_R^2 = 1{,}23\times 10^{-14}\times (4{,}05\times 10^6)^{7/6}\times (10^3)^{11/6} \approx 0{,}199$. Latihan: bandingkan nilai $\sigma_R^2$ pada $\lambda = 905\text{ nm}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas koreksi optik adaptif astronomi.</p>
+  <h4>Keterkaitan</h4><p>Menjadi sumber ketidakpastian daya terima pada kalibrasi radiometrik jarak jauh (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan <em>scintillation</em> pada lidar pemetaan jarak jauh di atas permukaan berpanas tinggi saat tengah hari.</p>
+  </details>
+  <details>
+  <summary><h3>E. Hamburan Balik Latar Belakang dan Iluminasi Matahari</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung daya latar belakang matahari yang masuk ke bidang pandang penerima pada siang hari [S-1][S-2].</p>
+  <h4>Poin bahasan</h4><p>Iradiansi spektral matahari $E_\lambda$ ($\text{W m}^{-2}\text{ nm}^{-1}$); lebar pita filter optik $\Delta\lambda_f$; sudut ruang pandang penerima $\Omega_{\text{rx}}$; perbandingan radiansi $905\text{ nm}$ vs $1550\text{ nm}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daya latar belakang dari target Lambertian penuh di bawah iradiansi matahari $E_\lambda$ adalah $P_{\text{bg}} = \frac{\rho}{\pi} E_\lambda \Delta\lambda_f \cdot \frac{\pi \theta_{\text{fov}}^2}{4} \cdot \frac{A_r}{1} \eta_{\text{rx}} T_a = \frac{1}{4}\rho E_\lambda \Delta\lambda_f \theta_{\text{fov}}^2 A_r \eta_{\text{rx}} T_a$ (untuk $\theta_{\text{fov}}$ penuh) [S-2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Ambil nilai $E_\lambda$ dari spektrum AM1.5 ($E_{905} \approx 0{,}85$, $E_{1550} \approx 0{,}25\text{ W m}^{-2}\text{ nm}^{-1}$); 2) Kalikan $\Delta\lambda_f$, $A_r$, dan sudut ruang $\Omega_{\text{rx}}$; 3) Bandingkan dengan $P_r$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $\lambda=905\text{ nm}$, $\rho=0{,}5$, $E_\lambda=0{,}85\text{ W m}^{-2}\text{ nm}^{-1}$, $\Delta\lambda_f=10\text{ nm}$, $\theta_{\text{fov}}=1\text{ mrad}$, $D=0{,}05\text{ m}$, dan $\eta_{\text{rx}}T_a=0{,}6$, diperoleh $P_{\text{bg}} = 1{,}252\text{ nW}$. Latihan: hitung pengurangan $P_{\text{bg}}$ bila beralih ke $\lambda=1550\text{ nm}$ ($E_\lambda=0{,}25\text{ W m}^{-2}\text{ nm}^{-1}$).</p>
+  <h4>Batas Cakupan</h4><p>Mengasumsikan hamburan sinar matahari langsung tidak masuk langsung ke sumbu optik penerima.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar perancangan filter spektral sempit (Bab 12) dan supresi latar belakang SPAD (Bab 14–15).</p>
+  <h4>Kesalahan umum</h4><p>Menghitung daya latar matahari dengan iradiansi total terintegrasi (1000 W/m²) tanpa mengalikan lebar pita filter penerima.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 3: Interaksi Berkas dengan Target, BRDF, dan Derau Bintik (Speckle)</h2></summary>
+<p><strong>Catatan:</strong> Memodelkan bagaimana sifat permukaan target nyata — difus, mengilap, retroreflektif, dan miring — memengaruhi daya pantul, bentuk pulsa, serta derau bintik koheren [S-1][S-2].</p>
+  <details>
+  <summary><h3>A. Fungsi Distribusi Reflektansi Bireksional (BRDF)</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mendefinisikan BRDF untuk memodelkan pantulan sudut-bergantung dari material nyata di luar asumsi Lambertian [S-2].</p>
+  <h4>Poin bahasan</h4><p>Definisi $f_r(\theta_i, \phi_i; \theta_r, \phi_r)$ dalam $\text{sr}^{-1}$; kasus khusus monostatik ($\theta_i=\theta_r$); hubungan $f_r = \rho/\pi$ untuk permukaan Lambertian ideal.</p>
+  <h4>Definisi &amp; notasi</h4><p>BRDF didefinisikan sebagai rasio radiansi pantul terhadap iradiansi datang: $f_r = dL_r / dE_i$ ($\text{sr}^{-1}$). Untuk monostatik Lambertian, $f_r = \rho/\pi$ [S-2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Ukur atau ambil kurva $f_r(\theta)$ material target; 2) Ganti faktor $\rho/\pi$ dalam persamaan jarak Bab 1.C dengan $f_r(\theta_i)$; 3) Perhatikan penguatan <em>opposition effect</em> (pantul balik) pada sudut fase nol.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: aspal basah pada sudut datang miring $\theta_i = 60^\circ$ memiliki $f_r$ monostatik jauh lebih kecil daripada $\rho/\pi$ karena energi terpantul spekular menjauhi penerima. Untuk target Lambertian $\rho=0{,}10$, $f_r = 0{,}10/\pi = 0{,}0318\text{ sr}^{-1}$. Latihan: hitung rasio daya pantul target $\rho=0{,}80$ pada $\theta_i = 60^\circ$ terhadap $\theta_i = 0^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas model rendering grafis komputer PBR di luar kepentingan radiometri lidar.</p>
+  <h4>Keterkaitan</h4><p>Digunakan pada kalibrasi intensitas awan titik di Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap nilai intensitas lidar langsung sama dengan reflektansi target tanpa mengoreksi sudut datang $\cos\theta_i$.</p>
+  </details>
+  <details>
+  <summary><h3>B. Pantulan Spekular, Retroreflektor, dan Saturasi Penerima</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan dampak rambu lalu lintas retroreflektif dan permukaan kaca terhadap rentang dinamis penerima lidar [S-1][S-2].</p>
+  <h4>Poin bahasan</h4><p>Perbandingan Lambertian vs retroreflektor sudut kubus; efek <em>blooming</em> dan kesalahan jarak (<em>walk error</em>) saat detektor saturasi; strategi rentang dinamis lebar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Retroreflektor memusatkan daya pantul ke sudut ruang sempit $\Omega_{\text{rr}} \ll \pi$, sehingga penguatan efektif terhadap permukaan Lambertian adalah $G_{\text{rr}} \approx \pi / \Omega_{\text{rr}}$ [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Estimasi $P_r$ puncak dari retroreflektor ($G_{\text{rr}} \sim 10^2$–$10^4$); 2) Bandingkan dengan ambang saturasi APD/TIA; 3) Terapkan peredam dinamis, gerbang penguatan, atau koreksi <em>walk error</em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: target rambu jalan retroreflektif ($G_{\text{rr}} = 500$) pada $R=50\text{ m}$ menghasilkan daya pantul setara target $\rho=1{,}0$ pada jarak $50/\sqrt{500} = 2{,}24\text{ m}$, jauh melampaui rentang linear detektor APD biasa. Latihan: hitung rentang dinamis optik (dalam dB) antara target $\rho=0{,}05$ di $200\text{ m}$ dan retroreflektor $G_{\text{rr}}=500$ di $10\text{ m}$.</p>
+  <h4>Batas Cakupan</h4><p>Rincian desain rangkaian penguat logaritmik dibahas dalam Bidang 04 (Kelistrikan).</p>
+  <h4>Keterkaitan</h4><p>Berhubungan langsung dengan distorsi bentuk pulsa pada Bab 4 dan saturasi APD/SPAD pada Bab 13–14.</p>
+  <h4>Kesalahan umum</h4><p>Mengkalibrasi ambang deteksi hanya dengan target putih laboratorium lalu terkejut ketika rambu lalu lintas memicu titik hantu.</p>
+  </details>
+  <details>
+  <summary><h3>C. Pelebaran Pulsa akibat Kemiringan Target dan Kekasaran</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung pelebaran waktu pulsa pantul ketika berkas mengenai bidang miring atau kanopi bertekstur [S-1][S-3].</p>
+  <h4>Poin bahasan</h4><p>Jejak berkas $d_b = R\theta_{\text{div}}$; pelebaran geometris $\Delta t_{\text{slope}}$; konvolusi lebar pulsa sistem; batas resolusi pemisahan dua permukaan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bidang datar miring bersudut $\theta_i$ terhadap sumbu berkas berdiameter $d_b$ melebarkan pulsa sebesar $\Delta t_{\text{slope}} = \frac{2 d_b \tan\theta_i}{c}$ (untuk FWHM kira-kira $0{,}85\Delta t_{\text{slope}}$) [S-3].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung $d_b = R\theta_{\text{div}}$; 2) Hitung $\Delta t_{\text{slope}}$; 3) Gabungkan secara kuadratik dengan lebar pulsa laser $\tau_p$ dan respons detektor $\tau_d$: $\tau_{\text{eff}} = \sqrt{\tau_p^2 + \tau_d^2 + \tau_{\text{slope}}^2}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $R=100\text{ m}$, $\theta_{\text{div}}=2\text{ mrad}$ ($d_b=0{,}20\text{ m}$), $\theta_i=60^\circ$, pelebaran $\Delta t_{\text{slope}} = 2(0{,}20)\tan 60^\circ / c = 2{,}31\text{ ns}$ (setara $0{,}35\text{ m}$ rentang dalam satu pulsa). Latihan: hitung $\tau_{\text{eff}}$ bila $\tau_p=3{,}0\text{ ns}$ dan $\tau_d=1{,}0\text{ ns}$.</p>
+  <h4>Batas Cakupan</h4><p>Mengasumsikan permukaan datar tanpa oklusi parsial.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan kebutuhan dekonvolusi <em>full-waveform</em> pada Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan lebar pulsa terima selalu sama dengan lebar pulsa pancar sehingga titik tepi bangunan tampak tergeser.</p>
+  </details>
+  <details>
+  <summary><h3>D. Fenomena Derau Bintik (Speckle) pada Lidar Koheren dan Langsung</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menganalisis statistik kontras bintik optik dan jumlah sel bintik $M$ yang diratakan oleh apertur penerima [S-1][S-2].</p>
+  <h4>Poin bahasan</h4><p>Ukuran sel bintik $\lambda R / d_b$; parameter jumlah sel bintik $M$; distribusi eksponensial negatif ($M=1$) vs Gamma ($M>1$); perbedaan dampak pada deteksi koheren vs langsung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada permukaan kasar ($h_{\text{rms}} > \lambda/4$), interferensi acak menghasilkan $M \approx \left(1 + \frac{A_r}{A_{\text{coh}}}\right)$ sel bintik independen dengan deviasi relatif intensitas $\sigma_I/\bar{I} = 1/\sqrt{M}$ [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung ukuran sel bintik di bidang penerima $d_s \approx \lambda R/d_b$; 2) Hitung $M \approx (D/d_s)^2$ untuk $D > d_s$; 3) Evaluasi fluktuasi SNR akibat <em>speckle</em> pada deteksi koheren ($M=1$ efektif).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $\lambda=1550\text{ nm}$, $R=100\text{ m}$, dan $d_b=0{,}10\text{ m}$, ukuran sel bintik $d_s = 1{,}55\text{ mm}$. Untuk apertur deteksi langsung $D=31\text{ mm}$, $M \approx (31/1{,}55)^2 = 400$ sehingga fluktuasi hanya $1/\sqrt{400} = 5\%$. Pada deteksi koheren, $M=1$ sehingga fluktuasi mencapai $100\%$. Latihan: hitung $d_s$ pada $R = 500\text{ m}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup teknik <em>speckle imaging</em> atau holografi digital.</p>
+  <h4>Keterkaitan</h4><p>Menjadi kendala utama pada fluktuasi amplitudo sinyal <em>beat</em> FMCW (Bab 6 dan Bab 16).</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan perataan apertur besar untuk mengurangi <em>speckle</em> pada penerima koheren heterodin padahal mode optik tunggal selalu memiliki $M=1$.</p>
+  </details>
+  <details>
+  <summary><h3>E. Efek Refleksi Jamak dan Transparansi Parsial (Kaca dan Daun)</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi bagaimana media semi-transparan menghasilkan pantulan ganda yang harus dipisahkan dalam pemrosesan jarak [S-3].</p>
+  <h4>Poin bahasan</h4><p>Pantulan permukaan pertama dan terakhir (<em>first/last return</em>); transmisi melalui dedaunan dan kaca; strategi pencatatan <em>multi-echo</em>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk dua lapisan berjarak $\Delta R$ yang terpisah melebihi batas Rayleigh waktu ($\Delta t = 2\Delta R/c > \tau_{\text{eff}}$), daya pantul merupakan superposisi $P_r(t) = P_1 s(t - t_1) + P_2 s(t - t_2)$ [S-3].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung jarak pisah minimum $\Delta R_{\min} = c\tau_{\text{eff}}/2$; 2) Terapkan klasifikasi <em>first return</em> untuk puncak kanopi dan <em>last return</em> untuk permukaan tanah; 3) Catat hingga 3–5 <em>echo</em> per pulsa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: lidar topografi berlebar pulsa efektif $\tau_{\text{eff}} = 4{,}0\text{ ns}$ memiliki jarak pisah minimum dua lapisan $\Delta R_{\min} = c(4{,}0\times 10^{-9})/2 = 0{,}60\text{ m}$. Latihan: hitung lebar pulsa maksimum yang diperlukan untuk memisahkan lapisan kaca depan dan dasbor sejauh $0{,}30\text{ m}$.</p>
+  <h4>Batas Cakupan</h4><p>Pemisahan berbasis model matematis <em>full-waveform</em> dibahas rinci di Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan fisika target (Bab 3) dengan arsitektur pemrosesan pulsa (Bab 17).</p>
+  <h4>Kesalahan umum</h4><p>Membuang semua pantulan sekunder pada aplikasi kehutanan sehingga kontur tanah di bawah kanopi tidak terpetakan.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 4: Pengukuran Waktu Tempuh Langsung (Direct Time-of-Flight, dToF)</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan prinsip fisika, batas presisi Cramér–Rao, kesalahan pergeseran waktu (<em>walk error</em>), dan arsitektur diskriminasi waktu pada sistem lidar berbasis pulsa [S-1][S-5].</p>
+  <details>
+  <summary><h3>A. Prinsip Pulsa Tunggal dan Batas Resolusi Jarak</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menurunkan hubungan antara lebar pulsa, lebar pita penerima, resolusi dua target, dan presisi jarak satu target [S-1].</p>
+  <h4>Poin bahasan</h4><p>Lebar pulsa FWHM $\tau_p$; lebar pita penerima optimal ($B \approx 0{,}44/\tau_p$ untuk pulsa Gaussian); presisi jarak $\sigma_R$ vs resolusi dua target $\Delta R$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Resolusi dua target ditentukan oleh lebar pulsa ($\Delta R \approx c\tau_p/2$), sedangkan presisi penentuan posisi satu target meningkat dengan $\text{SNR}$: $\sigma_R \approx \frac{c\tau_p}{2\,\text{SNR}_{\text{arus}}}$ (untuk pulsa Gaussian teroptimalisasi) [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan $\tau_p$; 2) Pilih lebar pita penguat sesuai $B \approx 0{,}44/\tau_p$; 3) Hitung $\Delta R$ dan $\sigma_R$ pada SNR minimum yang ditargetkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pulsa Gaussian $\tau_p = 3{,}0\text{ ns}$ membutuhkan $B \approx 147\text{ MHz}$, memberi $\Delta R \approx 0{,}45\text{ m}$, namun pada $\text{SNR}_{\text{arus}} = 20$ presisi satu target mencapai $\sigma_R \approx 2{,}25\text{ cm}$. Latihan: hitung $\sigma_R$ bila $\tau_p$ dipadatkan menjadi $1{,}0\text{ ns}$ pada SNR yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Hanya mencakup domain analog sebelum kuantisasi TDC (dibahas di Bab 15).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 1.B dan 3.C dengan desain sumber laser pulsa (Bab 8).</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan resolusi dua target ($\Delta R$) dengan presisi jarak satu target ($\sigma_R$).</p>
+  </details>
+  <details>
+  <summary><h3>B. Batas Bawah Cramér–Rao untuk Estimasi Waktu Tempuh</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menentukan batas teoretis terbaik presisi pengukuran waktu tempuh terhadap derau aditif [S-1].</p>
+  <h4>Poin bahasan</h4><p>Informasi Fisher untuk sinyal waktu; bentuk pulsa Gaussian dan pulsa persegi; peran lebar pita RMS efektif $\beta_{\text{rms}}$; perbandingan terhadap estimator ambang tetap.</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas bawah Cramér–Rao (CRLB) bagi ketidakpastian waktu pada derau putih aditif adalah $\sigma_\tau \ge \frac{1}{\beta_{\text{rms}}\,\text{SNR}_{\text{arus}}}$, dengan $\beta_{\text{rms}}$ lebar pita efektif sinyal [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung integral energi turunan pulsa $\beta_{\text{rms}}^2 = \frac{\int (2\pi f)^2 |S(f)|^2\,df}{\int |S(f)|^2\,df}$; 2) Substitusi $\text{SNR}_{\text{arus}}$; 3) Konversi ke $\sigma_R = c\sigma_\tau/2$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk pulsa Gaussian $\tau_p = 2{,}0\text{ ns}$ ($\sigma_t = 0{,}849\text{ ns}$), $\beta_{\text{rms}} = 1/(\sqrt{2}\sigma_t) = 0{,}83\text{ Grad/s}$. Pada $\text{SNR}_{\text{arus}} = 10$, $\sigma_\tau \ge 120{,}1\text{ ps}$ atau $\sigma_R \ge 1{,}80\text{ cm}$. Latihan: bandingkan CRLB jika $\text{SNR}_{\text{arus}}$ turun menjadi $5$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup bias sistematis akibat <em>walk error</em> atau saturasi (Subbab 4.C).</p>
+  <h4>Keterkaitan</h4><p>Menjadi tolok ukur performa estimator di Bab 15 dan 17.</p>
+  <h4>Kesalahan umum</h4><p>Berharap algoritma pemrosesan digital canggih dapat melampaui CRLB tanpa menambah energi foton atau lebar pita.</p>
+  </details>
+  <details>
+  <summary><h3>C. Kesalahan Pergeseran Amplitudo (Range Walk Error) dan Kompensasi</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan bias jarak akibat variasi amplitudo pantulan pada detektor ambang tetap dan cara memitigasinya [S-1][S-3].</p>
+  <h4>Poin bahasan</h4><p>Diskriminator ambang tetap (LED); pergeseran waktu picu $\Delta t_{\text{walk}}$ saat amplitudo berubah; <em>Constant Fraction Discriminator</em> (CFD); koreksi kurva kalibrasi berbasis lebar pulsa (<em>time-over-threshold</em>).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk tepi naik linear berdurasi $t_r$ dan ambang $V_{\text{th}}$, pergeseran waktu antara pulsa beramplitudo $V_1$ dan $V_2$ adalah $\Delta t_{\text{walk}} = t_r V_{\text{th}}\left(\frac{1}{V_1} - \frac{1}{V_2}\right)$ [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Ukur waktu naik $t_r$ dan rentang amplitudo pantul $V_{\min}$–$V_{\max}$; 2) Hitung $\Delta R_{\text{walk}} = c\Delta t_{\text{walk}}/2$; 3) Terapkan CFD atau tabel kalibrasi <em>pulse-width vs walk</em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika $t_r = 2{,}0\text{ ns}$, $V_{\text{th}} = 0{,}2\text{ V}$, $V_1 = 0{,}4\text{ V}$, dan $V_2 = 4{,}0\text{ V}$, maka $\Delta t_{\text{walk}} = 2{,}0(0{,}2)(2{,}5 - 0{,}25) = 0{,}90\text{ ns}$, menghasilkan bias jarak $13{,}5\text{ cm}$. Latihan: hitung ulang bias jika memakai CFD ideal dengan fraksi $f = 0{,}5$.</p>
+  <h4>Batas Cakupan</h4><p>Asumsi bentuk pulsa tetap konstan terhadap jarak; pelebaran akibat kemiringan target dibahas pada Bab 3.C.</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan kalibrasi radiometrik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap hasil kalibrasi satu target putih bebas bias ketika sistem mengukur target hitam dan retroreflektor secara bersamaan.</p>
+  </details>
+  <details>
+  <summary><h3>D. Multi-Pulse Integration, Pengkodean Pulsa, dan Mitigasi Crosstalk</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Merancang teknik integrasi beberapa pulsa dan pengkodean waktu untuk menaikkan SNR dan mencegah interferensi antar-lidar [S-1].</p>
+  <h4>Poin bahasan</h4><p>Integrasi koheren vs tak koheren ($\sqrt{N}$); <em>pulse-pair</em> berkode acak; deteksi <em>matched filter</em>; mitigasi <em>crosstalk</em> antar-kendaraan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $N$ pulsa independen pada deteksi langsung berderau putih, penjumlahan sinyal menaikkan $\text{SNR}_{\text{arus}}$ sebesar $\sqrt{N}$ (atau $\frac{1}{2}10\log_{10} N = 5\log_{10}N\text{ dB}$) [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tentukan anggaran waktu pengukuran $T_{\text{meas}}$; 2) Hitung $N = T_{\text{meas}} f_r$; 3) Acak selang waktu antar-pulsa (<em>jittering</em>) untuk mengubah sinyal lidar pengganggu menjadi derau latar tersebar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mengintegrasikan $N = 100$ pulsa meningkatkan $\text{SNR}_{\text{arus}}$ sebesar $\sqrt{100} = 10\times$ ($10\text{ dB}$ untuk amplitudo atau $20\text{ dB}$ pada daya listrik setelah perataan koheren). Latihan: berapa banyak pulsa yang diperlukan untuk meningkatkan jangkauan sebesar $2\times$ pada target terluas (rugi $4\times$ daya terima)?</p>
+  <h4>Batas Cakupan</h4><p>Gerakan target cepat selama jendela integrasi membatasi nilai maksimum $N$.</p>
+  <h4>Keterkaitan</h4><p>Diperdalam oleh metode histogram foton pada SPAD (Bab 15).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan PRF tetap tanpa pengkodean pada armada lidar padat sehingga muncul titik hantu akibat pulsa tetangga.</p>
+  </details>
+  <details>
+  <summary><h3>E. Arsitektur Pembacaan Sinyal dToF dan Trade-Off Sumber vs Penerima</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membandingkan arsitektur dToF berdaya puncak tinggi–PRF rendah melawan berdaya puncak rendah–PRF tinggi (<em>micro-pulse</em>) [S-1][S-5].</p>
+  <h4>Poin bahasan</h4><p>Energi per pulsa $E_p = P_{\text{avg}}/f_r$; kompromi daya puncak terhadap batas keselamatan mata dan saturasi; kompatibilitas APD vs SPAD.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daya rata-rata tetap $P_{\text{avg}} = E_p f_r$ memungkinkan dua rezim: (a) <em>single-shot</em> ($E_p$ besar, $f_r$ rendah, APD linear); (b) <em>photon-counting</em> ($E_p$ kecil, $f_r$ tinggi, SPAD) [S-5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan $P_{\text{avg}}$ di bawah batas Kelas 1; 2) Pilih $f_r$ sesuai $R_{\text{amb}}$ yang diinginkan; 3) Tentukan $E_p = P_{\text{avg}}/f_r$ dan cek kesesuaian detektor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $P_{\text{avg}} = 10\text{ mW}$, rezim 1 ($f_r = 10\text{ kHz}$) memberi $E_p = 1{,}0\,\mu\text{J}$ ($333\text{ W}$ puncak untuk pulsa $3\text{ ns}$), sedangkan rezim 2 ($f_r = 1\text{ MHz}$) memberi $E_p = 10\text{ nJ}$ ($3{,}3\text{ W}$ puncak). Latihan: hitung $R_{\text{amb}}$ untuk kedua rezim tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan detail keselamatan mata Kelas 1 dibahas pada Bab 19.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan langsung ke dToF tak langsung (Bab 5) dan desain pemancar (Bab 8).</p>
+  <h4>Kesalahan umum</h4><p>Menaikkan $f_r$ tanpa menurunkan $E_p$ sehingga melanggar batas paparan mata termal rata-rata IEC 60825-1.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 5: Pengukuran Waktu Tempuh Tak Langsung (Indirect ToF, iToF) dan AMCW</h2></summary>
+<p><strong>Catatan:</strong> Membahas teknik pengukuran jarak berbasis pergeseran fasa modulasi amplitudo gelombang kontinu (AMCW/iToF), batas ambiguitas fasa, frekuensi ganda, serta efek <em>multipath</em> [S-1][S-2].</p>
+  <details>
+  <summary><h3>A. Prinsip Modulasi Amplitudo (AMCW) dan Ekstraksi Fasa</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menurunkan jarak dari pergeseran fasa $\Delta\phi$ antara gelombang sinus termodulasi pancar dan terima [S-1].</p>
+  <h4>Poin bahasan</h4><p>Sinyal pancar $1 + m\cos(2\pi f_m t)$; korelasi silang 4-tap ($0^\circ, 90^\circ, 180^\circ, 270^\circ$); rumus $\Delta\phi = \text{atan2}(Q_3 - Q_1, Q_0 - Q_2)$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pergeseran fasa sebanding dengan jarak: $\Delta\phi = 2\pi f_m \tau = \frac{4\pi f_m R}{c}$, sehingga $R = \frac{c\,\Delta\phi}{4\pi f_m}$ dengan jarak tak ambigu $R_{\text{amb}} = \frac{c}{2f_m}$ [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Sampel empat fasa kuadratur $Q_0, Q_1, Q_2, Q_3$; 2) Hitung $\Delta\phi = \text{atan2}(Q_3 - Q_1, Q_0 - Q_2)$ untuk menolak offset DC ambien; 3) Konversi ke $R$ dalam $[0, R_{\text{amb}})$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $f_m = 20\text{ MHz}$, $R_{\text{amb}} = 7{,}49\text{ m}$. Bila terukur $(Q_0,Q_1,Q_2,Q_3) = (900, 600, 500, 800)$, maka $\Delta\phi = \text{atan2}(200, 400) = 0{,}4636\text{ rad}$, sehingga $R = 0{,}553\text{ m}$. Latihan: hitung $R$ pada $f_m = 50\text{ MHz}$ bila $\Delta\phi = \pi/2$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas prinsip optik–matematis; arsitektur piksel CMOS iToF elektronik dibahas di Bidang 04.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi dToF (Bab 4) sebagai pembanding sebelum memasuki modulasi frekuensi koheren FMCW (Bab 6).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan korelasi 2-tap saja sehingga cahaya ambien DC langsung menggeser nilai jarak.</p>
+  </details>
+  <details>
+  <summary><h3>B. Ambiguitas Fasa dan Teknik Modulasi Frekuensi Ganda</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyelesaikan batas ambiguitas $R_{\text{amb}}$ melalui dua frekuensi modulasi $f_1, f_2$ yang saling prima [S-1].</p>
+  <h4>Poin bahasan</h4><p>Pembungkusan fasa modulo $2\pi$; frekuensi ketukan sintetis $f_{\text{eq}} = |f_2 - f_1|$; perluasan rentang tak ambigu; perambatan derau saat <em>unwrapping</em>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dua frekuensi $f_1, f_2$ menghasilkan jarak tak ambigu gabungan $R_{\text{amb,eq}} = \frac{c}{2|f_2 - f_1|}$ (atau KPK periode bila rasio bulat), sementara presisi tetap mengikuti frekuensi tinggi [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Ukur $\Delta\phi_1$ dan $\Delta\phi_2$; 2) Hitung kandidat jarak $R_1 + k_1 R_{\text{amb},1}$ dan $R_2 + k_2 R_{\text{amb},2}$; 3) Pilih pasangan bilangan bulat $(k_1, k_2)$ dengan selisih jarak terkecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kombinasi $f_1 = 80\text{ MHz}$ ($R_{\text{amb},1} = 1{,}87\text{ m}$) dan $f_2 = 100\text{ MHz}$ ($R_{\text{amb},2} = 1{,}50\text{ m}$) menghasilkan $f_{\text{eq}} = 20\text{ MHz}$ atau $R_{\text{amb,eq}} = 7{,}49\text{ m}$. Latihan: hitung $R_{\text{amb,eq}}$ untuk pasangan $f_1 = 75\text{ MHz}$ dan $f_2 = 90\text{ MHz}$.</p>
+  <h4>Batas Cakupan</h4><p>Derau besar dapat menyebabkan salah lompatan orde $k$ (<em>phase wrapping error</em>).</p>
+  <h4>Keterkaitan</h4><p>Analog dengan ambiguitas multi-PRF pada dToF (Bab 4.D).</p>
+  <h4>Kesalahan umum</h4><p>Memilih $f_1$ dan $f_2$ terlalu dekat sehingga derau fasa kecil melompatkan orde $k$ sejauh beberapa meter.</p>
+  </details>
+  <details>
+  <summary><h3>C. Ketidakpastian Jarak dan Peran Kontras Demodulasi</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghubungkan simpangan baku jarak iToF terhadap jumlah elektron sinyal $N_s$, latar belakang $N_b$, dan kontras demodulasi $c_d$ [S-1].</p>
+  <h4>Poin bahasan</h4><p>Kedalaman modulasi sumber $m$; kontras demodulasi piksel $c_d$; jumlah elektron foto per <em>tap</em>; perbandingan iToF vs dToF pada latar belakang terang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk korelasi 4-tap pada kondisi derau <em>shot</em> dominan, $\sigma_R \approx \frac{c}{4\pi f_m} \cdot \frac{\sqrt{N_s + 2N_b}}{\sqrt{2}\,c_d m N_s}$ (faktor pendekatan standar sinyal sinus) [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Ukur kontras demodulasi $c_d$ (tipikal $0{,}4$–$0{,}8$); 2) Hitung $N_s$ dan $N_b$ selama waktu integrasi; 3) Evaluasi $\sigma_R$ dan bandingkan terhadap target presisi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $f_m = 20\text{ MHz}$, $c_d = 0{,}7$, $m = 0{,}9$, $N_s = 10^4$, dan $N_b = 5\times 10^3$, diperoleh $\sigma_R = 1{,}89\text{ cm}$. Latihan: hitung ulang $\sigma_R$ jika $N_b$ melonjak menjadi $10^5$ di bawah sinar matahari terik.</p>
+  <h4>Batas Cakupan</h4><p>Mengabaikan derau baca (<em>read noise</em>) dan non-linearitas ADC.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan keterbatasan iToF di luar ruangan dibanding dToF SPAD (Bab 14) dan FMCW (Bab 6).</p>
+  <h4>Kesalahan umum</h4><p>Mengoperasikan iToF berintegrasi panjang di luar ruangan tanpa filter <em>bandpass</em> sempit sehingga sumur potensial piksel jenuh oleh matahari.</p>
+  </details>
+  <details>
+  <summary><h3>D. Interferensi Lintasan Jamak (Multipath) pada iToF</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menganalisis kesalahan jarak akibat penjumlahan vektor fasor dari pantulan langsung dan pantulan dinding/sudut [S-1].</p>
+  <h4>Poin bahasan</h4><p>Representasi fasor sinyal pantul; bias jarak pada sudut ruangan cekung (<em>flying pixels</em>); teknik mitigasi berbasis frekuensi jamak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dua pantulan menghasilkan fasor total $A e^{j\phi_{\text{eff}}} = A_1 e^{j\phi_1} + A_2 e^{j\phi_2}$. Bias selalu mengarah ke jarak lebih jauh apabila pantulan sekunder menempuh lintasan lebih panjang [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Jumlahkan komponen riil dan imajiner kedua fasor; 2) Hitung $\phi_{\text{eff}} = \text{atan2}(A_1\sin\phi_1 + A_2\sin\phi_2, A_1\cos\phi_1 + A_2\cos\phi_2)$; 3) Bandingkan dengan $\phi_1$ untuk menentukan galat jarak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: target utama $A_1 = 1{,}0$ di $R_1 = 2{,}0\text{ m}$ ($\phi_1 = 96^\circ$ pada $f_m = 20\text{ MHz}$) bercampur pantulan lantai $A_2 = 0{,}3$ di $R_2 = 3{,}5\text{ m}$ ($\phi_2 = 168^\circ$). Fasor total memiliki sudut $\phi_{\text{eff}} = 110{,}6^\circ$ atau $R_{\text{eff}} = 2{,}30\text{ m}$ (bias $+30{,}3\text{ cm}$). Latihan: mengapa dToF pulsa pendek lebih mudah memisahkan kedua pantulan ini?</p>
+  <h4>Batas Cakupan</h4><p>Pemulihan <em>sparse multipath</em> berbasis <em>compressed sensing</em> berada di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4><p>Menjadi alasan utama mengapa iToF dominan di jarak pendek dalam ruangan sementara dToF/FMCW dominan di luar ruangan.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan iToF satu frekuensi untuk memetakan sudut ruangan mengilap lalu menganggap tonjolan lengkung di sudut sebagai geometri nyata.</p>
+  </details>
+  <details>
+  <summary><h3>E. Artefak Gerakan (Motion Blur) dan Distorsi Harmonik Modulasi</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan dampak pergerakan target di antara empat sampel fasa dan harmonik sinyal persegi terhadap akurasi jarak [S-1].</p>
+  <h4>Poin bahasan</h4><p>Pergeseran fasa antar-bingkai saat objek bergerak; kompensasi pembacaan simultan; efek harmonik ganjil pada gelombang persegi (galat siklik / <em>wiggling error</em>).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gelombang persegi mengandung harmonik ke-$3, 5, \dots$ yang terlipat dalam korelasi 4-tap membentuk galat siklik periodik $\Delta R_{\text{wig}}(R)$ sepanjang $R_{\text{amb}}$ [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Karakterisasi <em>wiggling error</em> memakai rel linier terkalibrasi; 2) Pasang koreksi LUT atau model Fourier orde rendah; 3) Kurangi waktu jeda antar-kuadran untuk menekan artefak gerakan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pergerakan target sejauh $2\text{ cm}$ selama akuisisi empat bingkai berurutan menghasilkan selisih intensitas palsu yang dapat menimbulkan bias lebih dari $10\text{ cm}$ di tepi objek bergerak. Latihan: sebutkan dua cara menekan <em>wiggling error</em> tanpa mengganti sensor.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup desain filter rekonstruksi video 3D.</p>
+  <h4>Keterkaitan</h4><p>Menutup bahasan pengukuran jarak tak koheren dan membuka bahasan lidar koheren FMCW di Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan <em>wiggling error</em> pada kamera iToF ketika mengukur kedalaman dinding datar dengan toleransi sentimeter.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 6: Lidar Koheren Modulasi Frekuensi (FMCW): Prinsip Chirp dan Sinyal Beat</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan mekanisme heterodin optik FMCW, hubungan linier antara frekuensi ketukan (<em>beat</em>) dan jarak, resolusi jarak Fourier, serta dampak lebar garis laser [S-1][S-7].</p>
+  <details>
+  <summary><h3>A. Mekanisme Interferensi Heterodin Optik dan Sinyal Beat</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menurunkan frekuensi <em>beat</em> $f_b$ dari pencampuran berkas osilator lokal (LO) dan berkas pantul ter-<em>chirp</em> [S-1].</p>
+  <h4>Poin bahasan</h4><p>Sapu frekuensi linier $f(t) = f_0 + \gamma_c t$ dengan $\gamma_c = B/T_c$; tunda pergi-pulang $\tau = 2R/c$; pencampuran kuadratik di fotodioda; kekebalan terhadap cahaya matahari ambien.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dengan laju <em>chirp</em> $\gamma_c = B/T_c$, frekuensi <em>beat</em> adalah $f_b = \gamma_c \tau = \frac{2B}{cT_c} R$, dan batas resolusi jarak Rayleigh adalah $\Delta R = \frac{c}{2B}$ [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Pilih lebar pita sapuan $B$ dari target $\Delta R = c/(2B)$; 2) Tentukan waktu sapu $T_c$ agar $f_b$ maksimum masih di bawah frekuensi Nyquist ADC; 3) Lakukan FFT dengan jendela Hann untuk mengekstrak puncak $f_b$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $B = 1{,}5\text{ GHz}$ dan $T_c = 10\,\mu\text{s}$ ($\gamma_c = 1{,}5\times 10^{14}\text{ Hz/s}$), resolusi jarak $\Delta R = 10{,}0\text{ cm}$. Target di $R = 100\text{ m}$ menghasilkan $f_b = 100{,}1\text{ MHz}$. Latihan: hitung $f_b$ pada $R = 250\text{ m}$ dan tentukan laju sampling Nyquist minimum.</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas target diam; pergeseran Doppler akibat gerak target diuraikan pada Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan perbandingan teknik jarak dari Bab 4–5 menuju sumber laser ter-<em>chirp</em> (Bab 9) dan detektor seimbang (Bab 16).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap resolusi jarak FMCW ditentukan oleh lebar pita ADC, padahal resolusi sejati hanya ditentukan oleh lebar pita sapuan optik $B$.</p>
+  </details>
+  <details>
+  <summary><h3>B. Hubungan Waktu Sapu, Lebar Pita, dan Jarak Maksimum</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Merancang kompromi antara kecepatan pengukuran titik, jangkauan maksimum, dan lebar pita elektronik penerima [S-1].</p>
+  <h4>Poin bahasan</h4><p>Pengaruh rasio $\tau/T_c$ terhadap jendela tumpang tindih sinyal; <em>duty cycle</em> <em>chirp</em>; batas ADC untuk jangkauan $R_{\max}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio tumpang tindih sinyal berkurang menjadi $1 - \tau/T_c$; secara praktis dibutuhkan $T_c \gg \tau_{\max} = 2R_{\max}/c$ (umumnya $T_c \ge 5\tau_{\max}$) agar efisiensi energi terjaga [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung $\tau_{\max} = 2R_{\max}/c$; 2) Pilih $T_c \ge 5\tau_{\max}$; 3) Evaluasi $f_{b,\max} = 2BR_{\max}/(cT_c)$ dan pastikan sesuai lebar pita TIA/ADC.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $R_{\max} = 300\text{ m}$, $\tau_{\max} = 2{,}0\,\mu\text{s}$, sehingga dipilih $T_c = 10\,\mu\text{s}$. Dengan $B = 1{,}5\text{ GHz}$, frekuensi ketukan maksimum $f_{b,\max} = 300{,}2\text{ MHz}$. Latihan: jika $T_c$ dinaikkan ke $20\,\mu\text{s}$, berapa turunnya $f_{b,\max}$ dan berapa penurunan <em>point rate</em>?</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup konfigurasi paralel multi-kanal WDM.</p>
+  <h4>Keterkaitan</h4><p>Menentukan spesifikasi bandwidth penguat seimbang di Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Memilih $T_c$ lebih pendek dari $\tau_{\max}$ sehingga pulsa pantul tiba saat pemancar sudah melompat ke sapuan berikutnya.</p>
+  </details>
+  <details>
+  <summary><h3>C. Panjang Koherensi Laser dan Derau Fasa pada FMCW</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menganalisis degradasi kontras sinyal <em>beat</em> ketika jarak target mendekati atau melampaui panjang koherensi laser [S-1][S-7].</p>
+  <h4>Poin bahasan</h4><p>Lebar garis Lorentzian $\Delta\nu$; waktu koherensi $\tau_c = 1/(\pi\Delta\nu)$; panjang koherensi $L_c = c\tau_c$; batas daya puncak sinyal <em>beat</em> dan lantai derau fasa.</p>
+  <h4>Definisi &amp; notasi</h4><p>Spektrum daya sinyal <em>beat</em> untuk sumber berlebar garis $\Delta\nu$ mengalami peredaman koheren sebesar $\exp(-\tau/\tau_c) = \exp(-2\pi\Delta\nu R/c)$ disertai pelebaran puncak menjadi lantai derau [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung $L_c = c/(\pi\Delta\nu)$; 2) Pastikan $2R_{\max} \ll L_c$ (umumnya $2R_{\max} \le 0{,}2\,L_c$); 3) Verifikasi persyaratan lebar garis laser untuk jangkauan target.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: laser berlebar garis $\Delta\nu = 100\text{ kHz}$ memiliki waktu koherensi $\tau_c = 3{,}18\,\mu\text{s}$ dan panjang koherensi $L_c = 954\text{ m}$ (jangkauan satu arah efektif $R \ll 477\text{ m}$). Latihan: hitung lebar garis maksimum agar $2R_{\max} = 0{,}2\,L_c$ pada $R_{\max} = 250\text{ m}$.</p>
+  <h4>Batas Cakupan</h4><p>Teknik penguncian frekuensi dan linearisasi <em>chirp</em> dijelaskan pada Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan batas fundamental FMCW dengan pemilihan laser di Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan dioda laser multimode atau DFB murah berlebar garis beberapa MHz untuk lidar FMCW jarak $200\text{ m}$.</p>
+  </details>
+  <details>
+  <summary><h3>D. Kekebalan terhadap Cahaya Matahari dan Interferensi Antar-Lidar</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan keunggulan fisis deteksi koheren terhadap iluminasi latar ambien dan <em>crosstalk</em> lidar lain [S-1][S-7].</p>
+  <h4>Poin bahasan</h4><p>Penyaringan spasial mode serat/pandu gelombang tunggal; penyaringan frekuensi dalam domain RF; ketidakcocokan polarisasi dan laju <em>chirp</em> lidar pengganggu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sinyal matahari tak koheren memiliki daya per mode frekuensi RF yang sangat kecil dalam lebar pita $B_d = 1/T_c$, sehingga SNR dibatasi derau <em>shot</em> LO dan bukan oleh matahari [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung rasio penolakan polarisasi dan sudut pandang mode tunggal; 2) Evaluasi kemungkinan tumpang tindih frekuensi RF dengan lidar lain dalam pita $f_{b,\max}$; 3) Acak parameter $f_0$ atau $\gamma_c$ antar-sapuan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dalam lebar pita integrasi $B_d = 1/T_c = 100\text{ kHz}$ dan panjang gelombang $1550\text{ nm}$, daya latar matahari yang jatuh ke satu mode spasial-spektral berada jauh di bawah tingkat daya LO ($1\text{ mW}$), sehingga penolakan latar mencapai $>40\text{ dB}$ dibanding deteksi langsung tanpa filter ultra-sempit. Latihan: jelaskan mengapa lidar FMCW tetap terpengaruh bila laser pengganggu tepat mengenai sumbu optik pada frekuensi sama.</p>
+  <h4>Batas Cakupan</h4><p>Efek kejenuhan fotodioda akibat radiasi matahari terfokus langsung tidak dibahas di sini.</p>
+  <h4>Keterkaitan</h4><p>Membandingkan langsung keunggulan SNR FMCW terhadap dToF (Bab 4) dan iToF (Bab 5).</p>
+  <h4>Kesalahan umum</h4><p>Mengklaim FMCW 100% kebal terhadap segala gangguan optik tanpa mempertimbangkan kejenuhan penguat oleh pantulan balik internal.</p>
+  </details>
+  <details>
+  <summary><h3>E. Alternatif Modulasi Koheren: PhMCW (Phase-Modulated CW)</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memperkenalkan pengukuran jarak koheren berbasis modulasi fase biner/kode (PhMCW) sebagai alternatif FMCW pada chip OPA [S-7].</p>
+  <h4>Poin bahasan</h4><p>Pengkodean fase PRBS pada fasa optik kontinu; korelasi silang digital untuk ekstraksi tunda; keuntungan stabilitas sumber laser tanpa sapu frekuensi lebar [S-7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam PhMCW, medan pancar dimodulasi fasa $E_{\text{tx}}(t) = E_0 e^{j[2\pi f_0 t + \theta(t)]}$ dengan kode fasa $\theta(t) \in \{0, \pi\}$ berdurasi chip $T_{\text{chip}}$ sehingga resolusi jarak $\Delta R = c T_{\text{chip}}/2$ [S-7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Bangkitkan urutan PRBS panjang $N_c$; 2) Modulasi fasa laser berfrekuensi tunggal; 3) Lakukan deteksi koheren I/Q dan korelasi silang digital terhadap kode referensi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk laju modulasi $5\text{ Gbps}$ ($T_{\text{chip}} = 200\text{ ps}$), resolusi jarak teoritis $\Delta R = c(200\times 10^{-12})/2 = 3{,}0\text{ cm}$. Pada literatur OPA-PhMCW, galat jarak hingga $0{,}1\text{ cm}$ dan presisi orde $3{,}5\text{ cm}$ telah dilaporkan [S-7]. Latihan: hitung panjang kode $N_c$ minimum agar $R_{\text{amb}} = 30\text{ m}$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya memperkenalkan konsep PhMCW sebagai pelengkap FMCW; deteksi I/Q rinci berada di Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan arsitektur OPA terintegrasi (Bab 11) dengan skema ranging koheren mutakhir [S-7].</p>
+  <h4>Kesalahan umum</h4><p>Menganggap PhMCW meniadakan kebutuhan panjang koherensi laser, padahal deteksi koheren tetap mensyaratkan $L_c \gg 2R$.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 7: Deteksi Kecepatan Doppler dan Dekopling Jarak–Kecepatan pada FMCW</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan pengukuran kecepatan radial instan melalui efek Doppler optik, pemisahan jarak dan kecepatan dengan sapuan segitiga (<em>up/down chirp</em>), serta perambatan ketidakpastian [S-1].</p>
+  <details>
+  <summary><h3>A. Pergeseran Frekuensi Doppler Optik pada Lidar Koheren</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menurunkan hubungan antara kecepatan radial target $v_r$ dan pergeseran frekuensi ketukan $f_D$ pada panjang gelombang optik [S-1].</p>
+  <h4>Poin bahasan</h4><p>Efek Doppler pergi-pulang $f_D = 2v_r/\lambda$; perbandingan sensitivitas $1550\text{ nm}$ terhadap radar $77\text{ GHz}$; konvensi tanda target mendekat vs menjauh.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pantulan dari target berkecepatan radial $v_r$ mengalami pergeseran Doppler dua arah $f_D = \frac{2v_r}{\lambda}$ (sekitar $1{,}29\text{ MHz}$ per $\text{m/s}$ pada $\lambda = 1550\text{ nm}$) [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tentukan $\lambda$ kerja; 2) Hitung $f_D = 2v_r/\lambda$; 3) Tentukan resolusi kecepatan dari waktu koherensi sapu $T_c$: $\Delta v = \frac{\lambda}{2T_c}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: target mendekat dengan $v_r = 20\text{ m/s}$ pada $\lambda = 1550\text{ nm}$ menghasilkan $f_D = 25{,}81\text{ MHz}$. Untuk waktu sapu $T_c = 10\,\mu\text{s}$, resolusi kecepatan dasar satu sapuan adalah $\Delta v = 0{,}077\text{ m/s}$. Latihan: hitung $f_D$ pada $\lambda = 905\text{ nm}$ untuk $v_r = 20\text{ m/s}$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya mengukur komponen kecepatan radial sejajar berkas laser; kecepatan tangensial tidak menimbulkan pergeseran Doppler.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan model target diam FMCW dari Bab 6 menuju pemisahan jarak–kecepatan di Subbab 7.B.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan faktor $\cos\theta$ saat target melintas miring terhadap sumbu berkas sehingga laju sebenarnya diremehkan.</p>
+  </details>
+  <details>
+  <summary><h3>B. Sapuan Segitiga (Up-Chirp dan Down-Chirp) untuk Dekopling</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memisahkan jarak $R$ dan kecepatan radial $v_r$ menggunakan pasangan frekuensi ketukan $f_u$ dan $f_d$ [S-1].</p>
+  <h4>Poin bahasan</h4><p>Persamaan $f_u = |f_R - f_D|$ dan $f_d = |f_R + f_D|$ (dengan konvensi tanda $v_r > 0$ mendekat); rezim $f_R > f_D$ vs $f_R < f_D$; pemecahan matriks $2\times 2$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk target mendekat ($f_D > 0$) pada rezim $f_R > f_D$, diperoleh $f_R = \frac{f_d + f_u}{2}$ dan $f_D = \frac{f_d - f_u}{2}$, sehingga $R = \frac{cT_c}{2B} f_R$ dan $v_r = \frac{\lambda}{2} f_D$ [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Ukur $f_u$ selama sapuan naik dan $f_d$ selama sapuan turun; 2) Periksa kondisi $f_R > |f_D|$ (atau gunakan deteksi I/Q untuk mempertahankan tanda); 3) Hitung $R$ dan $v_r$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $B=1{,}5\text{ GHz}$, $T_c=10\,\mu\text{s}$, dan $\lambda=1550\text{ nm}$, target di $R=100\text{ m}$ ($f_R=100{,}07\text{ MHz}$) yang mendekat dengan $v_r=20\text{ m/s}$ ($f_D=25{,}81\text{ MHz}$) menghasilkan $f_u = 74{,}26\text{ MHz}$ dan $f_d = 125{,}88\text{ MHz}$. Latihan: balik perhitungan tersebut untuk memulihkan $R$ dan $v_r$.</p>
+  <h4>Batas Cakupan</h4><p>Ambiguitas pemasangan puncak (<em>ghost target</em>) untuk banyak target sekaligus dibahas pada Subbab 7.D.</p>
+  <h4>Keterkaitan</h4><p>Menjadi algoritma dasar pemrosesan sinyal FMCW pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menukar tanda $f_u$ dan $f_d$ sehingga objek yang mendekat terbaca menjauh dan memicu kesalahan prediksi tabrakan.</p>
+  </details>
+  <details>
+  <summary><h3>C. Deteksi Kuadratur I/Q Kompleks untuk Penentuan Tanda Frekuensi</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghilangkan ambiguitas rezim $f_R < |f_D|$ dengan memisahkan frekuensi ketukan positif dan negatif menggunakan <em>optical hybrid</em> $90^\circ$ [S-1].</p>
+  <h4>Poin bahasan</h4><p>Sinyal analitik $z(t) = I(t) + jQ(t)$; FFT kompleks dua sisi; keunggulan pada target jarak dekat berkecepatan tinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dengan dua kanal ortogonal $I(t) = A\cos(\phi_b)$ dan $Q(t) = A\sin(\phi_b)$, spektrum FFT memisahkan $f_u = f_R - f_D$ dan $f_d = -f_R - f_D$ tanpa pelipatan (<em>aliasing</em>) tanda di sekitar $f = 0$ [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Bagi daya LO dan sinyal melalui <em>90° optical hybrid</em>; 2) Deteksi keduanya dengan pasangan fotodioda seimbang; 3) Lakukan FFT kompleks dan ambil rata-rata bertanda untuk $f_R$ dan $f_D$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: target sangat dekat di $R = 5\text{ m}$ ($f_R = 5{,}0\text{ MHz}$) mendekat pada $v_r = 25\text{ m/s}$ ($f_D = 32{,}3\text{ MHz}$). Pada deteksi riil biasa terjadi ambiguitas lipatan, tetapi deteksi I/Q langsung membedakan $f_u = -27{,}3\text{ MHz}$ dan $f_d = +37{,}3\text{ MHz}$. Latihan: hitung kembali $f_R$ dan $f_D$ dari kedua nilai bertanda tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Rincian fabrikasi <em>90° hybrid</em> fotonika silikon berada pada topik komponen fotonika (Buku 20).</p>
+  <h4>Keterkaitan</h4><p>Mengatasi batas rezim $f_R > |f_D|$ dari Subbab 7.B.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan ketidakseimbangan amplitudo/fasa antara kanal I dan Q sehingga muncul puncak bayangan (<em>image rejection</em> buruk).</p>
+  </details>
+  <details>
+  <summary><h3>D. Ambiguitas Multi-Target dan Skema Sapuan Ketiga</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyelesaikan masalah pasangan palsu (<em>ghost targets</em>) ketika $N > 1$ target berada dalam satu sel sudut berkas [S-1].</p>
+  <h4>Poin bahasan</h4><p>Jumlah kombinasi $N^2$ dari $N$ puncak naik dan $N$ puncak turun; strategi <em>chirp</em> ketiga berkecepatan sapu berbeda atau segmen CW (tanpa <em>chirp</em>).</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika terdapat $N$ target terpisah dalam satu berkas, sapuan segitiga dua arah menghasilkan $N$ pasangan benar dan $N(N-1)$ pasangan hantu; penambahan segmen CW memberi $f_D$ langsung tanpa $f_R$ [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Ekstrak daftar $\{f_{u,i}\}$ dan $\{f_{d,j}\}$; 2) Uji seluruh kandidat $(R_{ij}, v_{ij})$ terhadap frekuensi pada segmen ketiga $f_{3,k} = f_R \frac{\gamma_3}{\gamma_1} + f_D$; 3) Pertahankan hanya kandidat yang cocok dalam toleransi $\Delta f$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $N = 3$ target (misalnya hujan, kaca, dan mobil), sapuan segitiga saja menghasilkan $3^2 = 9$ kandidat (6 target hantu). Penambahan segmen CW ketiga mengeliminasi 6 kandidat palsu dalam satu siklus. Latihan: hitung jumlah target hantu bila $N = 5$ target dalam satu berkas.</p>
+  <h4>Batas Cakupan</h4><p>Asumsi percepatan target dapat diabaikan selama durasi tiga segmen sapuan ($\sim 30\,\mu\text{s}$).</p>
+  <h4>Keterkaitan</h4><p>Meningkatkan keandalan <em>multi-echo</em> koheren dibanding pemrosesan pulsa dToF (Bab 17).</p>
+  <h4>Kesalahan umum</h4><p>Memakai pasangan indeks urut frekuensi ($f_{u,1}$ dengan $f_{d,1}$) yang langsung salah bila perbedaan kecepatan antar-target membalik urutan puncak.</p>
+  </details>
+  <details>
+  <summary><h3>E. Ketidakpastian Pengukuran Kecepatan dan Perambatan Galat</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengkuantifikasi simpangan baku estimasi kecepatan $\sigma_v$ dan jarak $\sigma_R$ pada sinyal FMCW berderau [S-1].</p>
+  <h4>Poin bahasan</h4><p>CRLB untuk estimasi frekuensi sinus bernilai SNR terbatas; pengaruh jumlah sampel $N_s$ dan jendela FFT; korelasi silang galat $f_u$ dan $f_d$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada SNR daya tinggi, batas CRLB untuk ketidakpastian frekuensi satu sapuan berdurasi $T_c$ adalah $\sigma_f \ge \frac{\sqrt{3}}{\pi T_c \sqrt{2\,\text{SNR}_{\text{samp}}\,N_s}}$, sehingga $\sigma_v = \frac{\lambda}{2\sqrt{2}}\sigma_f$ (dari dua sapuan) [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Evaluasi SNR total dalam satu sapuan ($T_c \cdot \text{SNR}_{\text{Hz}}$); 2) Hitung $\sigma_f$ untuk sapuan naik dan turun; 3) Propagasikan galat ke $\sigma_R$ dan $\sigma_v$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $\lambda = 1550\text{ nm}$, jika ketidakpastian frekuensi tiap sapuan $\sigma_f = 20\text{ kHz}$ (setara seperlima bin $1/T_c$ untuk $T_c = 10\,\mu\text{s}$), maka $\sigma_v = \frac{1550\times 10^{-9}}{2\sqrt{2}}(20\times 10^3) = 1{,}10\text{ cm/s}$. Latihan: hitung $\sigma_R$ untuk $B = 1{,}5\text{ GHz}$ dan $T_c = 10\,\mu\text{s}$ pada $\sigma_f = 20\text{ kHz}$.</p>
+  <h4>Batas Cakupan</h4><p>Mengabaikan kontribusi derau fasa laser residual (dibahas pada Bab 6.C dan Bab 9).</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar evaluasi performa FMCW sebelum merancang sistem deteksi seimbang (Bab 16).</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan resolusi Rayleigh $\Delta v = \lambda/(2T_c)$ dengan presisi $\sigma_v$ yang sebenarnya bisa jauh lebih baik pada SNR tinggi.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 8: Sumber Laser Berpulsa untuk Lidar: 905 nm, 1064 nm, dan 1550 nm</h2></summary>
+<p><strong>Catatan:</strong> Membahas fisika, parameter pulsa, serta kelebihan-kekurangan teknologi laser dioda tepi (EEL), VCSEL, serat doped-Er/Yb, dan <em>microchip</em> untuk lidar dToF [S-1][S-2][S-4].</p>
+  <details>
+  <summary><h3>A. Parameter Utama Pulsa Lidar: Energi, Daya Puncak, dan PRF</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung hubungan antara energi pulsa, lebar pulsa, daya puncak, <em>duty cycle</em>, dan daya rata-rata pemancar [S-1].</p>
+  <h4>Poin bahasan</h4><p>Rumus daya puncak $P_{\text{pk}} \approx E_p/\tau_p$ (faktor koreksi $0{,}94$ untuk Gaussian); <em>duty cycle</em> $D_c = \tau_p f_r$; stabilitas <em>timing jitter</em>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk pulsa Gaussian berlebar FWHM $\tau_p$ dan energi $E_p$, daya puncak adalah $P_{\text{pk}} = 0{,}9394\,E_p/\tau_p$, sedangkan daya rata-rata $P_{\text{avg}} = E_p f_r$ [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan $E_p$ dari anggaran tautan (Bab 1.C); 2) Pilih $\tau_p$ dari resolusi jarak $\Delta R$; 3) Verifikasi $P_{\text{avg}} = E_p f_r$ terhadap batas termal dan Kelas 1 IEC 60825-1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: laser berenergi $E_p = 1{,}0\,\mu\text{J}$, $\tau_p = 3{,}0\text{ ns}$, dan $f_r = 100\text{ kHz}$ memiliki daya puncak $P_{\text{pk}} = 0{,}9394\,E_p/\tau_p = 313{,}1\text{ W}$, <em>duty cycle</em> $D_c = 0{,}030\%$, dan $P_{\text{avg}} = 100{,}0\text{ mW}$. Latihan: hitung $P_{\text{pk}}$ bila $\tau_p$ dipersempit menjadi $1{,}0\text{ ns}$ pada $E_p$ sama.</p>
+  <h4>Batas Cakupan</h4><p>Topologi rangkaian penggerak FET/GaN berkecepatan tinggi dibahas di Bidang 04.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan anggaran tautan dToF (Bab 4) dengan regulasi keselamatan laser (Bab 19).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan spesifikasi daya puncak pulsa persegi untuk menghitung energi pulsa Gaussian tanpa faktor bentuk $0{,}94$.</p>
+  </details>
+  <details>
+  <summary><h3>B. Laser Dioda Tepi (EEL) dan VCSEL pada 905 nm dan 940 nm</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membandingkan karakteristik optik, kestabilan termal, dan kelayakan integrasi antara EEL dan VCSEL untuk lidar padat [S-1][S-5].</p>
+  <h4>Poin bahasan</h4><p>Divergensi eliptis EEL vs sirkular VCSEL; <em>multi-junction</em> EEL untuk daya puncak tinggi; <em>array</em> VCSEL teralamatkan; pergeseran termal $d\lambda/dT$ (EEL $\approx 0{,}3\text{ nm/K}$, VCSEL $\approx 0{,}07\text{ nm/K}$).</p>
+  <h4>Definisi &amp; notasi</h4><p>VCSEL memiliki rongga vertikal pendek sehingga memancarkan berkas melingkar dan laju pergeseran spektral terhadap suhu sekitar empat kali lebih kecil dibandingkan EEL [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Evaluasi rentang suhu operasi $\Delta T$ (misalnya $-40^\circ\text{C}$ hingga $+85^\circ\text{C}$); 2) Hitung pergeseran panjang gelombang $\Delta\lambda = (d\lambda/dT)\Delta T$; 3) Tentukan lebar pita minimum filter penerima.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $\Delta T = 125\text{ K}$, EEL $905\text{ nm}$ ($0{,}30\text{ nm/K}$) bergeser $37{,}5\text{ nm}$, sedangkan VCSEL ($0{,}07\text{ nm/K}$) hanya bergeser $8{,}75\text{ nm}$, memungkinkan filter <em>bandpass</em> jauh lebih sempit untuk menolak cahaya matahari. Latihan: hitung pengurangan daya latar matahari bila lebar pita filter turun dari $40\text{ nm}$ ke $10\text{ nm}$.</p>
+  <h4>Batas Cakupan</h4><p>Fisika semikonduktor <em>quantum well</em> dasar tidak diulang di sini.</p>
+  <h4>Keterkaitan</h4><p>Menyuplai syarat filter optik penerima pada Bab 12 dan arsitektur <em>flash</em> di Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Memasang filter $10\text{ nm}$ pada lidar EEL tanpa pendingin TEC sehingga sinyal hilang saat suhu lingkungan melonjak.</p>
+  </details>
+  <details>
+  <summary><h3>C. Laser Serat MOPA 1550 nm dan Laser Microchip Q-Switched 1064 nm</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan prinsip pembangkitan pulsa berenergi tinggi pada $1550\text{ nm}$ (MOPA serat Er/Yb) dan $1064\text{ nm}$ (Nd:YAG <em>microchip</em>) [S-1][S-3].</p>
+  <h4>Poin bahasan</h4><p>Arsitektur <em>Master Oscillator Power Amplifier</em> (MOPA); kontrol fleksibel PRF dan $\tau_p$ tanpa mengubah kualitas berkas $M^2$; batas non-linearitas SBS/SRS dalam serat; penggunaan $1064\text{ nm}$ pada pemetaan udara.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam MOPA, laser benih (<em>seed</em>) menghasilkan pulsa berdurasi $\tau_p$ dan PRF $f_r$ yang diinginkan, lalu diperkuat bertingkat melalui penguat serat doped-Er/Yb hingga daya puncak kilowatt [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan $M^2 \approx 1{,}0$–$1{,}3$ untuk divergensi kecil; 2) Periksa ambang hamburan Brillouin terstimulasi (SBS) dan Raman (SRS) dalam serat penguat; 3) Verifikasi batas Kelas 1 IEC 60825-1 pada $1550\text{ nm}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: laser MOPA $1550\text{ nm}$ berdaya puncak $P_{\text{pk}} = 2{,}0\text{ kW}$ dengan $\tau_p = 2{,}0\text{ ns}$ menghasilkan energi $E_p = 4{,}0\,\mu\text{J}$ pada $f_r = 500\text{ kHz}$ ($P_{\text{avg}} = 2{,}0\text{ W}$ sebelum ekspansi berkas/pemindaian). Latihan: hitung perbandingan batas paparan aman mata (MPE) relatif antara $1550\text{ nm}$ dan $905\text{ nm}$ secara kualitatif merujuk IEC 60825-1 [S-4].</p>
+  <h4>Batas Cakupan</h4><p>Persamaan laju penguat EDFA mendalam dibahas di Buku 21.</p>
+  <h4>Keterkaitan</h4><p>Menjadi sumber utama lidar jarak jauh otomotif dan topografi udara (Bab 18 dan Bab 19).</p>
+  <h4>Kesalahan umum</h4><p>Memancarkan daya $2\text{ W}$ rata-rata pada $1550\text{ nm}$ secara statis tanpa ekspansi berkas dengan asumsi 1550 nm selalu aman bagi mata.</p>
+  </details>
+  <details>
+  <summary><h3>D. Kualitas Berkas ($M^2$), Kolimasi, dan Divergensi Far-Field</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung diameter jejak berkas di target dari pinggang berkas $w_0$, faktor kualitas $M^2$, dan panjang fokus lensa kolimator [S-2].</p>
+  <h4>Poin bahasan</h4><p>Rumus divergensi penuh $\theta_{\text{div}} = \frac{4M^2\lambda}{\pi D_e}$; ukuran bintik pada jarak $R$; kompromi antara resolusi sudut dan keamanan mata.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk berkas Gaussian multimode berfaktor $M^2 \ge 1$, divergensi sudut penuh ($1/e^2$) adalah $\theta_{\text{div}} = \frac{4M^2\lambda}{\pi D_e}$, dengan $D_e$ diameter berkas pada bukaan keluar [S-2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Ukur $M^2$ sumber; 2) Tentukan $D_e$ yang memenuhi target $\theta_{\text{div}}$; 3) Pastikan apertur optik minimum $\ge 1{,}5\,D_e$ agar meminimalkan difraksi tepi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: berkas $1550\text{ nm}$ dengan $M^2 = 1{,}2$ dan $D_e = 5{,}0\text{ mm}$ memiliki $\theta_{\text{div}} = \frac{4(1{,}2)(1550\times 10^{-9})}{\pi(5\times 10^{-3})} = 0{,}47\text{ mrad}$ (jejak $9{,}5\text{ cm}$ di $200\text{ m}$). Latihan: hitung $D_e$ yang dibutuhkan di $\lambda=905\text{ nm}$ bila $M^2 = 3{,}0$ untuk divergensi sama.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan lensa asferis toleransi manufaktur detail.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan pemancar (Bab 8) dengan ukuran sel bintik (Bab 3.D) dan mekanisme pemindaian (Bab 10).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan rumus batas difraksi Gaussian murni ($M^2 = 1$) pada laser dioda tepi lebar yang sebenarnya memiliki $M^2 > 10$ pada sumbu lambat.</p>
+  </details>
+  <details>
+  <summary><h3>E. Kompresi Pulsa Berbasis Lensa Waktu untuk Lidar Padat</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memperkenalkan teknik lensa waktu (<em>time-lens</em>) yang memampatkan pulsa nanodetik menjadi sub-pulsa pikodetik untuk meningkatkan daya puncak dan presisi OPA lidar [S-8].</p>
+  <h4>Poin bahasan</h4><p>Dualitas ruang–waktu (<em>space–time duality</em>); modulasi fasa kuadratik dan dispersi kromatik; peningkatan daya puncak dan SNR jarak [S-8].</p>
+  <h4>Definisi &amp; notasi</h4><p>Dengan menggabungkan modulator fasa sebagai lensa waktu berfokus $f_T$ dan serat dispersif, pulsa awal $\tau_0$ dimampatkan menjadi deretan sub-pulsa $\tau_1$ dengan faktor penguatan daya puncak $G_p \approx \tau_0/\tau_1$ [S-8].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Modulasi fasa pulsa masukan; 2) Lewatkan melalui medium dispersi sesuai kondisi pencitraan waktu; 3) Arahkan sub-pulsa berdaya puncak tinggi ke pemancar OPA.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dalam literatur sistem TOPAL, pulsa awal $10\text{ ns}$ dikompresi menjadi sub-pulsa $22\text{ ps}$ pada laju $4{,}8\text{ GHz}$ dengan penguatan daya puncak eksperimental $7{,}5\times$ dan peningkatan SNR dari $8{,}76\text{ dB}$ ke $16{,}62\text{ dB}$ [S-8]. Latihan: hitung batas resolusi dua target dari sub-pulsa $22\text{ ps}$.</p>
+  <h4>Batas Cakupan</h4><p>Merupakan topik mutakhir fotonika terintegrasi; tidak mensyaratkan implementasi dalam lidar komersial standar.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani sumber pulsa (Bab 8) dengan lidar OPA padat di Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kompresi waktu menambah energi rata-rata total, padahal lensa waktu hanya mendistribusikan ulang energi ke puncak yang lebih tajam.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 9: Sumber Laser Ter-chirp Berlebar Garis Sempit dan Linearisasi Frekuensi</h2></summary>
+<p><strong>Catatan:</strong> Menganalisis persyaratan sumber koheren untuk lidar FMCW: laser DFB/DBR, rongga eksternal, <em>self-injection locking</em>, non-linearitas <em>chirp</em>, serta teknik koreksi interferometer referensi [S-1][S-7].</p>
+  <details>
+  <summary><h3>A. Persyaratan Lebar Garis dan Derau Frekuensi Sumber FMCW</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghubungkan lebar garis intrinsik laser dan kerapatan daya derau frekuensi (FN-PSD) terhadap batas jangkauan koheren [S-1].</p>
+  <h4>Poin bahasan</h4><p>Derau putih frekuensi vs derau $1/f$; perbedaan lebar garis sesaat dan terintegrasi; hubungan dengan SNR <em>beat</em> pada jarak jauh.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lebar garis Lorentzian $\Delta\nu = \pi S_0$ (dengan $S_0$ kerapatan spektral derau frekuensi putih) menentukan lantai derau fasa yang tidak dapat dihilangkan oleh perataan amplitudo [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Ukur FN-PSD laser pada pita frekuensi offset $10\text{ kHz}$–$10\text{ MHz}$; 2) Hitung $\tau_c = 1/(\pi\Delta\nu)$; 3) Pastikan $2R_{\max}/c \ll \tau_c$ untuk menjaga ketajaman puncak FFT.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk target pada $R = 300\text{ m}$ ($\tau = 2{,}0\,\mu\text{s}$), agar penurunan kontras koheren kurang dari $10\%$ ($\tau/\tau_c \le 0{,}10$), diperlukan $\tau_c \ge 20\,\mu\text{s}$ atau $\Delta\nu \le \frac{1}{\pi(20\times 10^{-6})} = 15{,}9\text{ kHz}$. Latihan: hitung rasio kontras $\exp(-\tau/\tau_c)$ bila memakai laser $\Delta\nu = 200\text{ kHz}$.</p>
+  <h4>Batas Cakupan</h4><p>Teori kuantum batas Schawlow–Townes dibahas pada cabang Laser dan Optika Kuantum (Buku 26).</p>
+  <h4>Keterkaitan</h4><p>Memperdalam pengenalan panjang koherensi di Bab 6.C.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan lebar garis statis yang diukur dalam milidetik untuk memprediksi performa <em>chirp</em> cepat $10\,\mu\text{s}$.</p>
+  </details>
+  <details>
+  <summary><h3>B. Arsitektur Laser DFB, External-Cavity, dan Self-Injection Locking</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membandingkan teknologi pembangkitan <em>chirp</em> berbasis modulasi arus DFB, rongga eksternal MEMS, dan <em>self-injection locking</em> fotonika silikon [S-1][S-7].</p>
+  <h4>Poin bahasan</h4><p>Modulasi arus DFB langsung; modulator IQ pita sisi tunggal (<em>SSB-SC</em>); penguncian injeksi mandiri (<em>SIL</em>) ke microring $Q$-tinggi; kestabilan termal dan integrasi chip.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Self-injection locking</em> mengumpankan balik hamburan Rayleigh dari resonator $Q$-tinggi ke laser dioda sehingga lebar garis menyusut berorde-orde besar secara pasif [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Bandingkan kebutuhan $B$ ($1$–$5\text{ GHz}$), $T_c$ ($5$–$50\,\mu\text{s}$), dan $\Delta\nu$ ($<100\text{ kHz}$); 2) Pilih arsitektur (DFB + linearisasi, ECTL, atau SIL) sesuai target biaya dan ukuran; 3) Evaluasi rugi penyisipan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: laser DFB termodulasi arus mudah mencapai $B = 2\text{ GHz}$ dalam $T_c = 10\,\mu\text{s}$, tetapi memiliki respons termal non-linier dan perubahan amplitudo residu (RAM), sedangkan modulator IQ menghilangkan RAM dengan mengorbankan rugi penyisipan $\sim 6\text{ dB}$. Latihan: sebutkan satu keunggulan utama ECTL dibandingkan DFB langsung.</p>
+  <h4>Batas Cakupan</h4><p>Rancangan resonator cincin fotonika silikon dibahas dalam Buku 20.</p>
+  <h4>Keterkaitan</h4><p>Mendukung integrasi sumber pada chip FMCW OPA (Bab 11).</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan modulasi amplitudo residu (RAM) saat memodulasi arus laser DFB secara agresif.</p>
+  </details>
+  <details>
+  <summary><h3>C. Dampak Non-Linearitas Sapuan Frekuensi terhadap Resolusi Jarak</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menganalisis pelebaran puncak FFT dan hilangnya resolusi jarak akibat penyimpangan frekuensi dari garis lurus ideal [S-1].</p>
+  <h4>Poin bahasan</h4><p>Model fasa galat $\delta\phi_e(t)$; pelebaran spektral sebanding dengan $\delta\gamma_c \cdot \tau$; degradasi SNR puncak dan kemunculan <em>side lobe</em>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bila laju sapuan berubah sebesar $\delta\gamma_c$, frekuensi ketukan melebar sebesar $\Delta f_b = \delta\gamma_c \cdot \tau$, sehingga pelebaran jarak sebanding dengan jarak target $\Delta R_{\text{nl}} = R \cdot (\delta\gamma_c/\gamma_c)$ [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Ukur error non-linearitas relatif $\epsilon = \delta\gamma_c/\gamma_c$; 2) Hitung pelebaran pada $R_{\max}$; 3) Pastikan $\Delta R_{\text{nl}} \ll \Delta R_{\text{ideal}} = c/(2B)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk lidar beresolusi ideal $\Delta R = 10\text{ cm}$ ($B=1{,}5\text{ GHz}$) pada $R = 200\text{ m}$, non-linearitas $\epsilon = 1\%$ menyebabkan pelebaran jarak $\Delta R_{\text{nl}} = 2{,}0\text{ m}$ — menghancurkan resolusi sebesar $20\times$. Latihan: hitung toleransi maksimum $\epsilon$ agar $\Delta R_{\text{nl}} \le 5\text{ cm}$ pada $R = 200\text{ m}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup pemodelan dinamika pembawa muatan semikonduktor.</p>
+  <h4>Keterkaitan</h4><p>Memotivasi metode linearisasi aktif dan pasif pada Subbab 9.D–9.E.</p>
+  <h4>Kesalahan umum</h4><p>Melakukan FFT langsung pada sinyal <em>chirp</em> DFB tanpa linearisasi lalu menganggap puncak lebar sebagai objek kabur.</p>
+  </details>
+  <details>
+  <summary><h3>D. Linearisasi Aktif dengan Pre-Distorsi dan Optical Phase-Locked Loop</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Merancang skema kompensasi umpan depan (<em>pre-distortion</em>) dan umpan balik (OPLL) agar sapuan frekuensi tetap linier [S-1].</p>
+  <h4>Poin bahasan</h4><p>Karakterisasi respons modulasi arus–frekuensi (AM/FM response); iterasi bentuk gelombang <em>pre-distortion</em>; batas lebar pita kalang OPLL.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Pre-distortion</em> membentuk ulang arus penggerak $I(t)$ berdasarkan fungsi alih invers $H_{\text{FM}}^{-1}(f)$ sehingga lintasan frekuensi keluaran memenuhi $\nu(t) = \nu_0 + \gamma_c t$ [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Ukur lintasan frekuensi awal menggunakan interferometer tunda referensi; 2) Hitung koreksi residu $\delta\nu(t)$; 3) Perbarui tabel <em>Arbitrary Waveform Generator</em> (AWG) secara iteratif hingga galat RMS $< 1\text{ MHz}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sistem <em>pre-distortion</em> iteratif mampu menekan galat non-linearitas sapuan $B = 2\text{ GHz}$ dari $5\%$ menjadi $<0{,}05\%$, menurunkan pelebaran jarak di $R=200\text{ m}$ dari $10\text{ m}$ menjadi $<10\text{ cm}$. Latihan: jelaskan keterbatasan <em>pre-distortion</em> bila suhu laser berubah drastis di lapangan.</p>
+  <h4>Batas Cakupan</h4><p>Desain filter PID analog OPLL dirujuk ke Bidang 04.</p>
+  <h4>Keterkaitan</h4><p>Menjadi opsi komplementer terhadap <em>k-clocking</em> pasif di Subbab 9.E.</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan tabel <em>pre-distortion</em> suhu ruang tanpa kompensasi pergeseran termal saat operasi luar ruangan.</p>
+  </details>
+  <details>
+  <summary><h3>E. Linearisasi Pasif dengan Interferometer Referensi (k-Clocking)</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menggunakan interferometer Mach–Zehnder referensi (<em>auxiliary MZI</em>) untuk mencuplik ulang sinyal target dalam domain frekuensi optik merata [S-1].</p>
+  <h4>Poin bahasan</h4><p>Tunda referensi tetap $\tau_{\text{ref}}$; kondisi Nyquist $\tau_{\text{ref}} > \tau_{\max}$ untuk pencuplikan perangkat keras (<em>k-clock</em>); pencuplikan ulang Hilbert/spline di domain perangkat lunak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sinyal MZI referensi berfase $\phi_{\text{ref}}(t) = 2\pi\tau_{\text{ref}}\nu(t)$ sehingga setiap kenaikan fasa $\Delta\phi_{\text{ref}} = 2\pi$ bersesuaian dengan kenaikan frekuensi optik yang konstan $\Delta\nu = 1/\tau_{\text{ref}}$ [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Bangun MZI referensi serat stabil secara termal dengan $L_{\text{ref}} = c\tau_{\text{ref}}/n_g$; 2) Rekam sinyal referensi dan sinyal target bersamaan; 3) Lakukan <em>resampling</em> sinyal target pada grid seragam fasa $\phi_{\text{ref}}(t)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk jangkauan $R_{\max} = 150\text{ m}$ ($\tau_{\max} = 1{,}0\,\mu\text{s}$), dipilih $\tau_{\text{ref}} = 2{,}0\,\mu\text{s}$ (panjang serat silika $L_{\text{ref}} = c\tau_{\text{ref}}/n_g \approx 408{,}4\text{ m}$). Setiap siklus MZI memberi langkah frekuensi tepat $500\text{ kHz}$. Latihan: hitung panjang serat minimum bila $R_{\max} = 300\text{ m}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup koreksi dispersi serat panjang referensi.</p>
+  <h4>Keterkaitan</h4><p>Dipakai langsung dalam rantai pemrosesan sinyal FMCW pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Memakai serat referensi tidak terisolasi suhu sehingga perubahan panjang $L_{\text{ref}}$ menggeser skala jarak terkalibrasi.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 10: Mekanisme Pemindaian Berkas: Mekanis, Cermin MEMS, dan Flash</h2></summary>
+<p><strong>Catatan:</strong> Membandingkan arsitektur pengarahan berkas optik berdasar kecepatan, bidang pandang (FOV), efisiensi apertur, dan ketahanan getaran [S-1][S-3].</p>
+  <details>
+  <summary><h3>A. Pemindaian Mekanis: Cermin Berputar, Poligon, dan Risley Prism</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menganalisis geometri pemindaian 360° mekanis, hukum refleksi $2\theta$, dan pembelokan refraktif prisma Risley [S-1][S-3].</p>
+  <h4>Poin bahasan</h4><p>Penggandaan sudut cermin ($2\theta_{\text{mirror}}$); kecepatan sudut dan <em>duty cycle</em> cermin poligon; pola bunga (<em>rosette</em>) prisma Risley berputar ganda.</p>
+  <h4>Definisi &amp; notasi</h4><p>Memutar cermin sebesar $\theta$ membelokkan berkas pantul sebesar $2\theta$. Pada prisma Risley ganda berbaji sudut $\alpha$ dan indeks bias $n$, pembelokan maksimum kira-kira $2(n-1)\alpha$ [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung sudut pandang vertikal dan horizontal; 2) Tentukan laju putar motor untuk memenuhi <em>frame rate</em> dan resolusi sudut; 3) Periksa kecepatan sudut maksimum agar tidak melampaui <em>motion distortion</em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: cermin poligon 4 sisi berputar pada $3000\text{ rpm}$ ($50\text{ putaran/s}$) menghasilkan laju sapuan garis $4 \times 50 = 200\text{ garis/s}$ dengan rentang sudut horizontal hingga $180^\circ$ (setelah memperhitungkan efek tepi sisi cermin). Latihan: hitung pembelokan maksimum sepasang prisma Risley berindeks $n=1{,}50$ dan sudut baji $\alpha = 10^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Analisis beban bantalan dan kelelahan mekanis motor dibahas pada Bidang 02.</p>
+  <h4>Keterkaitan</h4><p>Menjadi acuan kinerja terhadap solusi <em>solid-state</em> MEMS (Subbab 10.B) dan OPA (Bab 11).</p>
+  <h4>Kesalahan umum</h4><p>Menentukan resolusi sudut hanya dari laju PRF tanpa mengoreksi variasi kecepatan sudut pada ujung lintasan pemindaian.</p>
+  </details>
+  <details>
+  <summary><h3>B. Cermin MEMS (Micro-Electro-Mechanical Systems) 1D dan 2D</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menguraikan mekanisme resonansi dan kuasi-statis cermin MEMS serta batasan apertur optiknya [S-1].</p>
+  <h4>Poin bahasan</h4><p>Sumbu cepat resonan (sinusoidal) vs sumbu lambat kuasi-statis; rasio bukaan–sudut $\theta D$ (<em>scan product</em>); kompromi ukuran cermin terhadap frekuensi resonansi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk cermin MEMS berdiameter $D$ dan sudut defleksi optik penuh $\theta$, produk ruang-sudut $\theta D$ dibatasi oleh kekuatan pegas torsi dan inersia pelat ($I \propto D^4$) [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan FOV horizontal dan vertikal; 2) Hitung ukuran minimum cermin $D$ untuk memenuhi divergensi $\theta_{\text{div}}$ (Bab 8.D); 3) Verifikasi ketahanan kejut dan kestabilan fasa resonansi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: agar divergensi $\theta_{\text{div}} = 1{,}0\text{ mrad}$ pada $\lambda = 1550\text{ nm}$ ($M^2=1$), diameter cermin minimal sekitar $D \approx 2{,}0\text{ mm}$ (sedikit di atas $1/\theta$). Pada sudut optik penuh $30^\circ$ ($0{,}524\text{ rad}$), <em>scan product</em> mencapai $\theta D \approx 1{,}05\text{ rad}\cdot\text{mm}$. Latihan: jelaskan mengapa cermin MEMS besar sulit bergetar di atas $1\text{ kHz}$.</p>
+  <h4>Batas Cakupan</h4><p>Teknik fabrikasi litografi silikon MEMS tidak dibahas mendalam.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ukuran apertur pemancar dan konfigurasi bikoaksial di Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan pola waktu pengamatan konstan pada pemindaian resonan sinusoidal sehingga kepadatan titik menumpuk di tepi FOV.</p>
+  </details>
+  <details>
+  <summary><h3>C. Lidar Flash Tanpa Pemindaian dan Anggaran Daya Iluminator</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung penalti daya optik pada lidar <em>flash</em> yang menerangi seluruh bidang pandang secara serentak [S-1][S-5].</p>
+  <h4>Poin bahasan</h4><p>Iluminasi difus seluruh FOV sekaligus; perbandingan iradiansi terhadap lidar pemindai titik; kompatibilitas dengan <em>array</em> SPAD 2D [S-5].</p>
+  <h4>Definisi &amp; notasi</h4><p>Dibandingkan lidar pemindai yang memusatkan seluruh daya $P_t$ ke satu piksel, lidar <em>flash</em> dengan $N_{\text{px}}$ piksel menurunkan energi per piksel sebesar faktor $1/N_{\text{px}}$ [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung sudut ruang total $\Omega_{\text{fov}}$; 2) Bagi daya puncak iluminator ke seluruh area piksel; 3) Tentukan jangkauan maksimum berdasarkan batas Kelas 1 IEC 60825-1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: lidar <em>flash</em> dengan resolusi $200\times 100$ ($N_{\text{px}} = 2\times 10^4$ piksel) menerangi $60^\circ\times 30^\circ$. Jika daya puncak total $10\text{ kW}$, setiap sudut piksel hanya menerima $0{,}5\text{ W}$ puncak — jauh lebih rendah dari lidar pemindai $100\text{ W}$ satu berkas. Latihan: sebutkan dua keuntungan mekanis lidar <em>flash</em> meskipun jangkauannya lebih pendek.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemrosesan gambar 2D dari larik sensor.</p>
+  <h4>Keterkaitan</h4><p>Terhubung erat dengan arsitektur SPAD <em>array</em> pada Bab 14 dan 15.</p>
+  <h4>Kesalahan umum</h4><p>Mengharapkan jangkauan $200\text{ m}$ pada matahari terik dari iluminator <em>flash</em> daya rata-rata kecil.</p>
+  </details>
+  <details>
+  <summary><h3>D. Perbandingan Arsitektur Pemindaian: Hibrida dan Solid-State</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyusun matriks kompromi objektif antar-teknologi pemindaian untuk kebutuhan otomotif, robotika, dan pemetaan udara [S-1][S-3].</p>
+  <h4>Poin bahasan</h4><p>Kriteria: FOV, apertur efektif, <em>frame rate</em>, ketahanan getaran/MTBF, efisiensi daya, dan kompatibilitas koheren vs langsung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Parameter pembanding utama mencakup produk resolusi sudut ($N_{\text{res}} = \text{FOV}/\theta_{\text{div}}$), kehilangan optik pemindai, dan ukuran apertur terima yang dapat direalisasikan [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan $N_{\text{res}}$ dan jarak maksimum; 2) Saring arsitektur berdasarkan syarat getaran/ukuran; 3) Pilih konfigurasi optimum untuk biaya–performa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sistem dengan $\text{FOV}_H = 120^\circ$ dan resolusi $0{,}1^\circ$ memerlukan $1200$ titik per garis. Pada $100$ garis vertikal dan $10\text{ fps}$, dibutuhkan laju pengukuran $1{,}2\times 10^6\text{ titik/s}$ — melampaui kemampuan satu saluran tunggal tanpa pemindaian paralel atau <em>array</em> detektor. Latihan: tentukan laju pengukuran titik bila $\text{FOV}_H = 90^\circ$, resolusi $0{,}15^\circ$, $64$ baris, dan $20\text{ fps}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memuat data harga komersial produsen.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan konteks pemilihan teknologi bagi OPA dan <em>metasurface</em> pada Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Memilih arsitektur semata-mata karena label <em>solid-state</em> tanpa memverifikasi apertur penerima yang menentukan SNR.</p>
+  </details>
+  <details>
+  <summary><h3>E. Distorsi Gerak (Motion Distortion) dan Sinkronisasi Waktu Pemindaian</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung pergeseran geometris awan titik ketika platform bergerak selama satu siklus sapuan bingkai [S-3].</p>
+  <h4>Poin bahasan</h4><p>Pergeseran posisi $\Delta x = v \cdot \Delta t_{\text{frame}}$; peran <em>timestamp</em> per titik dan interpolasi IMU/GNSS; kompensasi <em>rolling shutter</em> lidar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk platform berkecepatan $v$ dan durasi pemindaian satu bingkai $\Delta t_{\text{frame}}$, kesalahan geometri maksimum tanpa koreksi gerak adalah $\Delta x_{\max} = v\,\Delta t_{\text{frame}}$ [S-3].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Rekam <em>timestamp</em> presisi mikrodetik untuk setiap pulsa; 2) Interpolasi pose kendaraan dari IMU/GNSS ke waktu masing-masing titik; 3) Transformasi seluruh titik ke bingkai koordinat tunggal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kendaraan melaju $v = 30\text{ m/s}$ ($108\text{ km/jam}$) dengan lidar $10\text{ Hz}$ ($\Delta t_{\text{frame}} = 0{,}10\text{ s}$). Titik terakhir dalam satu bingkai tergeser sebesar $\Delta x = 3{,}0\text{ m}$ relatif terhadap titik pertama jika tidak dikoreksi. Latihan: hitung pergeseran bila laju bingkai dinaikkan menjadi $25\text{ Hz}$.</p>
+  <h4>Batas Cakupan</h4><p>Formulasi filter Kalman IMU/GNSS mendalam berada di luar cakupan buku fotonika ini.</p>
+  <h4>Keterkaitan</h4><p>Terhubung ke proses kalibrasi <em>boresight</em> dan awan titik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Memproses satu putaran penuh lidar sebagai <em>snapshot</em> simultan saat platform bergerak cepat.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 11: Optical Phased Array (OPA) dan Metasurface Fotonik Terintegrasi</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan prinsip interferensi kisi antena optik, hukum pengarahan sudut, <em>grating lobes</em>, penyapuan dua dimensi (fase + panjang gelombang), dan <em>metasurface</em> padat [S-6][S-7][S-8].</p>
+  <details>
+  <summary><h3>A. Prinsip Array Faktor dan Pengarahan Berkas Satu Dimensi</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menurunkan sudut pancar utama OPA dari beda fasa antar-elemen $\Delta\phi$ dan jarak antar-pandu gelombang $d$ [S-6].</p>
+  <h4>Poin bahasan</h4><p>Rumus pengarahan sudut $\sin\theta_s = \frac{\lambda\Delta\phi}{2\pi d}$; lebar berkas FWHM $\approx \frac{0{,}886\lambda}{Nd\cos\theta_s}$; penguatan antena array.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $N$ elemen pemancar seragam berjarak $d$ dengan pergeseran fasa linear $\Delta\phi$, arah lobus utama memenuhi $\sin\theta_s = \frac{\lambda\,\Delta\phi}{2\pi d}$ dan lebar sudut berkas di $\theta_s=0$ sekitar $\Delta\theta_{\text{FWHM}} \approx \frac{0{,}886\lambda}{Nd}$ [S-6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan target $\Delta\theta_{\text{FWHM}}$ untuk menentukan apertur total $L = Nd$; 2) Pilih $d$ berdasarkan FOV bebas <em>grating lobe</em> (Subbab 11.B); 3) Hitung kebutuhan jumlah kanal $N = L/d$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $\lambda = 1550\text{ nm}$, untuk menghasilkan lebar berkas $\Delta\theta_{\text{FWHM}} = 0{,}1^\circ$ ($1{,}745\text{ mrad}$), apertur total yang dibutuhkan adalah $L = \frac{0{,}886(1550\times 10^{-9})}{1{,}745\times 10^{-3}} = 0{,}79\text{ mm}$. Dengan jarak elemen $d = 2{,}0\,\mu\text{m}$, diperlukan $N \approx 393$ kanal. Latihan: hitung lebar berkas untuk array $N = 64$ kanal berjarak $d = 0{,}775\,\mu\text{m}$.</p>
+  <h4>Batas Cakupan</h4><p>Detail proses fabrikasi SOI 220 nm dibahas pada buku komponen fotonika terintegrasi (Buku 20).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pembanding teknologi pemindaian dari Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pelebaran berkas faktor $1/\cos\theta_s$ ketika mengarahkan berkas ke sudut besar.</p>
+  </details>
+  <details>
+  <summary><h3>B. Jarak Antar-Elemen, Grating Lobes, dan Bidang Pandang 180°</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menentukan kondisi batas $d \le \lambda/2$ untuk menekan lobus kisi (<em>grating lobes</em>) dan memaksimalkan bidang pandang bebas interferensi [S-6].</p>
+  <h4>Poin bahasan</h4><p>Syarat kemunculan <em>grating lobes</em> $|\sin\theta_s - m\lambda/d| \le 1$; batas aliasing spasial; tantangan <em>crosstalk</em> antar-pandu gelombang pada jarak $\lambda/2$ dan solusi <em>superlattice</em> [S-6].</p>
+  <h4>Definisi &amp; notasi</h4><p>Agar hanya ada satu lobus utama di seluruh rentang $-90^\circ \le \theta \le +90^\circ$, jarak elemen wajib memenuhi $d \le \lambda/2$ (misalnya $\le 775\text{ nm}$ pada $\lambda = 1550\text{ nm}$) [S-6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung FOV bebas <em>grating lobe</em> untuk jarak $d$: $\text{FOV} = 2\arcsin(\lambda/(2d))$; 2) Jika $d > \lambda/2$, batasi pemindaian di dalam jendela bebas lobus ganda; 3) Gunakan <em>waveguide superlattice</em> untuk menjaga <em>crosstalk</em> di bawah $-30\text{ dB}$ [S-6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk jarak elemen $d = 2{,}0\,\mu\text{m}$ pada $\lambda = 1550\text{ nm}$, bidang pandang bebas <em>grating lobe</em> terbatas pada $\text{FOV} = 2\arcsin(1{,}55/4{,}0) = 45{,}6^\circ$. Dengan desain <em>superlattice</em> berjarak $d = \lambda/2$, penelitian terkini mencapai FOV penuh $180^\circ$ [S-6]. Latihan: hitung FOV bila $d = 1{,}55\,\mu\text{m}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan array tak seragam (<em>sparse array</em>) secara penuh.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan batas efisiensi daya pada pemancar OPA di Subbab 11.C.</p>
+  <h4>Kesalahan umum</h4><p>Merancang OPA berjarak $5\,\mu\text{m}$ untuk kemudahan pengkabelan lalu tidak menyadari sebagian besar daya hilang ke <em>grating lobes</em>.</p>
+  </details>
+  <details>
+  <summary><h3>C. Supresi Side Lobe dan Pengaturan Amplitudo (Apodization)</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengurangi level lobus samping (<em>side lobe</em>) agar tidak memicu deteksi target palsu di dekat objek reflektif kuat [S-6].</p>
+  <h4>Poin bahasan</h4><p>Batas alami distribusi seragam ($-13{,}26\text{ dB}$ dari amplop <em>sinc</em>); fungsi pembobotan Gaussian/Hamming; kompromi pelebaran lobus utama.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada amplitudo kanal seragam, lobus samping pertama muncul pada level $-13{,}26\text{ dB}$ relatif terhadap lobus utama; <em>apodization</em> Gaussian menurunkannya di bawah $-25\text{ dB}$ [S-6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan rasio supresi lobus samping (SLL) dari rasio reflektansi retroreflektor terhadap target lemah; 2) Terapkan pembagi daya tak seragam (<em>tapered splitter tree</em>); 3) Hitung kenaikan lebar berkas yang ditoleransi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila SLL hanya $-13{,}26\text{ dB}$ ($21\times$), sebuah rambu retroreflektor ($G_{\text{rr}} = 500$) yang berada di luar sumbu utama tetap memantulkan daya setara target Lambertian $\rho=1{,}0$ langsung di sumbu utama. Latihan: hitung SLL minimum (dalam dB) agar pantulan retroreflektor $100\times$ lebih lemah dari target utama.</p>
+  <h4>Batas Cakupan</h4><p>Optimasi algoritma invers untuk bobot array kompleks tidak dibahas di sini.</p>
+  <h4>Keterkaitan</h4><p>Berhubungan langsung dengan dinamika target retroreflektif di Bab 3.B.</p>
+  <h4>Kesalahan umum</h4><p>Mempertahankan daya seragam di semua kanal demi penyederhanaan pohon pembagi tanpa mengevaluasi risiko <em>false alarm</em>.</p>
+  </details>
+  <details>
+  <summary><h3>D. Pemindaian 2D: Kombinasi Modulasi Fase dan Tunabilitas Panjang Gelombang</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan bagaimana antena kisi (<em>grating emitter</em>) memindai sumbu kedua melalui penyetelan panjang gelombang laser [S-6][S-8].</p>
+  <h4>Poin bahasan</h4><p>Persamaan kisi $\sin\theta_y = n_{\text{eff}} - \lambda/\Lambda$; kopling antara sapuan panjang gelombang dan FMCW; efisiensi pemindaian dua sumbu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pergeseran panjang gelombang $\Delta\lambda$ membelokkan berkas dari antena kisi berperiode $\Lambda$ dengan kemiringan $\frac{d\theta_y}{d\lambda} \approx -\frac{1}{\Lambda\cos\theta_y}$ (tipikal $0{,}1$–$0{,}2^\circ\text{/nm}$) [S-6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan $\Lambda$ untuk sudut pancar vertikal nominal; 2) Hitung rentang sapuan $\Delta\lambda$ bagi target $\text{FOV}_y$; 3) Pastikan panjang gelombang laser tetap berada dalam jendela transmisi atmosfer dan pita detektor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada chip OPA literatur, penyetelan $\lambda$ dari $1540\text{ nm}$ ke $1630\text{ nm}$ ($\Delta\lambda = 90\text{ nm}$) menghasilkan pemindaian vertikal $14{,}4^\circ$ ($0{,}16^\circ\text{/nm}$), sementara pemindaian horizontal $96^\circ$ dicapai via pengaturan fasa [S-8]. Latihan: hitung $\Delta\lambda$ yang diperlukan untuk $\text{FOV}_y = 20^\circ$ pada sensitivitas yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Efek dispersi kromatik pada lensa luar chip diabaikan pada analisis tingkat pertama.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan pemilihan sumber laser ter-<em>tunable</em> (Bab 9) dengan pemindaian OPA.</p>
+  <h4>Kesalahan umum</h4><p>Melakukan sapuan FMCW selebar $5\text{ GHz}$ sambil lupa bahwa di sensitivitas $0{,}16^\circ\text{/nm}$, $\Delta\lambda = 0{,}04\text{ nm}$ ikut menggeser arah berkas sedikit.</p>
+  </details>
+  <details>
+  <summary><h3>E. Optik Datar Metasurface yang Dapat Disetel (Tunable Metasurface)</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memperkenalkan konsep pemindai berkas berbasis susunan resonator sub-panjang gelombang (<em>metasurface</em>) untuk lidar padat [S-1].</p>
+  <h4>Poin bahasan</h4><p>Kontrol fasa lokal $0$–$2\pi$ per elemen; mekanisme penyetelan (elektro-optik, kristal cair, <em>phase-change material</em>); perbandingan efisiensi dan apertur terhadap OPA.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Metasurface</em> memanfaatkan pergeseran fasa spasial linier $\phi(x) = k_0 x \sin\theta_s$ dari antena nano berperiode sub-$\lambda$ untuk membelokkan muka gelombang pantul atau transmisif secara kompak [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tentukan periode sel satuan $p < \lambda/2$; 2) Bangun peta profil fasa modulo $2\pi$; 3) Evaluasi efisiensi difraksi orde pertama dan kerugian absorpsi material.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $\lambda = 1550\text{ nm}$, untuk membelokkan berkas sebesar $\theta_s = 30^\circ$, gradien fasa yang diperlukan adalah $\frac{d\phi}{dx} = \frac{2\pi}{1550\text{ nm}}\sin 30^\circ = 2{,}03\text{ rad}/\mu\text{m}$, atau satu siklus penuh $2\pi$ setiap $3{,}10\,\mu\text{m}$. Latihan: hitung periode super-sel $2\pi$ untuk $\theta_s = 15^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Rincian fisika plasmonik dan simulasi FDTD sel satuan berada di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4><p>Menutup blok pemindaian padat sebelum memasuki desain optik penerima (Bab 12).</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan efisiensi <em>metasurface</em> aktif eksperimental dengan efisiensi $>90\%$ cermin mekanis tanpa mengukur rugi sisipan.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 12: Optik Penerima, Koaksial vs Bikoaksial, dan Penyaringan Latar Belakang</h2></summary>
+<p><strong>Catatan:</strong> Merancang bagian depan penerima optik lidar: geometri pengumpulan cahaya, fungsi tumpang tindih (<em>overlap function</em>), filter <em>bandpass</em> interferensi, dan batas difraksi [S-1][S-2].</p>
+  <details>
+  <summary><h3>A. Konfigurasi Koaksial vs Bikoaksial dan Fungsi Tumpang Tindih</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menganalisis rugi sinyal jarak dekat (<em>blind zone</em>) akibat pergeseran sumbu pemancar dan penerima pada geometri bikoaksial [S-1][S-2].</p>
+  <h4>Poin bahasan</h4><p>Baseline $b$ antar-sumbu Tx/Rx; jarak tumpang tindih penuh $R_{\text{full}}$; <em>overlap function</em> $O(R)$; keunggulan isolasi hamburan balik internal pada desain bikoaksial.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada desain bikoaksial berjarak sumbu $b$ dengan bukaan penerima $D$ dan setengah sudut $\theta_{\text{rx}}, \theta_{\text{tx}}$, sinyal baru tertangkap penuh di luar $R_{\text{full}} \approx \frac{b + D/2}{\tan\theta_{\text{rx}} - \tan\theta_{\text{tx}}}$ (untuk $\theta_{\text{rx}} > \theta_{\text{tx}}$) [S-2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan jarak minimum kerja $R_{\min}$; 2) Hitung <em>overlap function</em> $O(R) \in [0, 1]$; 3) Sisipkan $O(R)$ sebagai faktor pengali dalam persamaan jarak Bab 1.C.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $b = 4\text{ cm}$, $D = 4\text{ cm}$, $\theta_{\text{rx}} = 5\text{ mrad}$, dan $\theta_{\text{tx}} = 1\text{ mrad}$, tumpang tindih penuh baru tercapai sekitar $R_{\text{full}} \approx \frac{0{,}06}{0{,}004} = 15{,}0\text{ m}$. Di bawah jarak tersebut, sebagian berkas terpotong (<em>blind zone</em>). Latihan: bagaimana desain koaksial menghindari <em>blind zone</em> tersebut dan apa risiko barunya?</p>
+  <h4>Batas Cakupan</h4><p>Pemodelan sinar <em>ray-tracing</em> berurutan penuh diserahkan ke perangkat lunak optik.</p>
+  <h4>Keterkaitan</h4><p>Mengoreksi persamaan jarak ideal Bab 1.C pada jarak dekat dan kalibrasi Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan <em>internal crosstalk</em> pantulan kaca pelindung pada sistem koaksial yang dapat membutakan detektor di beberapa meter pertama.</p>
+  </details>
+  <details>
+  <summary><h3>B. Optik Pengumpul, Etendue, dan Ukuran Detektor Optimal</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menerapkan hukum konservasi <em>etendue</em> untuk menentukan diameter minimum detektor dan <em>f-number</em> lensa penerima [S-2].</p>
+  <h4>Poin bahasan</h4><p>Definisi <em>etendue</em> $G = A_r \Omega_{\text{rx}} \approx \frac{\pi^2}{16} D^2 \theta_{\text{fov}}^2$; batas $f/\#$ lensa praktis ($f/1{,}0$–$f/2{,}0$); hubungan dengan kapasitansi dan lebar pita detektor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Konservasi <em>etendue</em> mensyaratkan $D\,\theta_{\text{fov}} \le d_{\text{det}}\,2\,\text{NA}_{\text{rx}}$, sehingga untuk lensa cepat $f/1{,}0$ ($\text{NA} \approx 0{,}45$), diameter detektor minimum adalah $d_{\text{det}} \approx D\,\theta_{\text{fov}}$ [S-2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan $D$ dari anggaran tautan dan $\theta_{\text{fov}}$ dari divergensi berkas; 2) Pilih $f/\#$ lensa; 3) Hitung $d_{\text{det}} = f\,\theta_{\text{fov}}$ dan verifikasi batas lebar pita RC detektor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $D = 50\text{ mm}$, $\theta_{\text{fov}} = 2\text{ mrad}$, dan lensa $f/1{,}2$ ($f = 60\text{ mm}$), diameter bintik di fokus adalah $d_{\text{det}} = 60\times 0{,}002 = 120\,\mu\text{m}$ (cocok untuk APD $200\,\mu\text{m}$ dengan marjin pergeseran termal). Latihan: hitung $d_{\text{det}}$ jika $\theta_{\text{fov}}$ diperlebar ke $10\text{ mrad}$ dan jelaskan dampaknya pada derau latar.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas optimasi aberasi sferis/koma tingkat lanjut.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ukuran bukaan penerima (Bab 1.C) dengan pemilihan APD/SPAD (Bab 13–14).</p>
+  <h4>Kesalahan umum</h4><p>Memilih detektor terlalu besar ($>1\text{ mm}$) tanpa memperhitungkan lonjakan kapasitansi sambungan yang memangkas lebar pita sinyal.</p>
+  </details>
+  <details>
+  <summary><h3>C. Filter Spektral Bandpass Interferensi dan Pergeseran Sudut</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung pergeseran panjang gelombang pusat filter interferensi ketika berkas masuk pada sudut miring [S-2].</p>
+  <h4>Poin bahasan</h4><p>Hukum pergeseran biru filter tipis $\lambda(\theta) = \lambda_0 \sqrt{1 - (\sin\theta / n_{\text{eff}})^2}$; lebar pita $\Delta\lambda_f$; kompromi sudut penerimaan FOV terhadap penolakan matahari.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk filter interferensi berlapis dielektrik dengan indeks bias efektif $n_{\text{eff}}$, panjang gelombang transmisi bergeser ke biru sebesar $\Delta\lambda \approx -\lambda_0 \frac{\theta^2}{2n_{\text{eff}}^2}$ pada sudut kecil [S-2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tentukan sudut datang maksimum $\theta_{\max}$ pada filter (setelah kolimasi atau sebelum fokus); 2) Hitung pergeseran $\Delta\lambda$; 3) Pastikan $\Delta\lambda_f$ mencakup pergeseran sudut plus pergeseran termal laser (Bab 8.B).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: filter $905\text{ nm}$ dengan $n_{\text{eff}} = 1{,}5$ yang menerima berkas bersudut $\theta = 10^\circ$ ($0{,}1745\text{ rad}$) mengalami pergeseran $\Delta\lambda \approx -905\times \frac{0{,}1745^2}{2(1{,}5)^2} = -6{,}12\text{ nm}$. Latihan: hitung pergeseran bila berkas masuk di sudut $\theta = 20^\circ$ dan jelaskan mengapa filter harus diletakkan pada ruang terkolimasi.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas sintesis desain lapisan tipis multi-kavity.</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan mitigasi latar matahari (Bab 2.E) dengan stabilitas laser (Bab 8.B).</p>
+  <h4>Kesalahan umum</h4><p>Memasang filter <em>bandpass</em> sempit tepat di depan sensor pada berkas terfokus $f/1{,}0$ sehingga berkas tepi terblokir total.</p>
+  </details>
+  <details>
+  <summary><h3>D. Penyaringan Spasial, Polarisasi, dan Pelindung Jendela Optik</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menekan cahaya ambien dan pantulan internal menggunakan <em>pinhole</em> ruang-fokus, polarisator, dan lapisan anti-refleksi (AR) [S-1][S-2].</p>
+  <h4>Poin bahasan</h4><p><em>Field stop</em> di bidang fokus; penyaringan polarisasi untuk menolak setengah cahaya matahari tak terpolarisasi; pengaruh <em>birefringence</em> target; rugi Fresnel jendela.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lapisan AR menekan pantulan tiap permukaan kaca dari $\approx 4\%$ menjadi $<0{,}5\%$, sementara polarisator linier memotong daya latar matahari tak terpolarisasi sebesar $50\%$ [S-2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tempatkan <em>field stop</em> sesuai $\theta_{\text{fov}}$; 2) Evaluasi rasio depolarisasi target sebelum memasang polarisator; 3) Miringkan jendela pelindung luar beberapa derajat agar pantulan balik tidak masuk ke detektor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jendela pelindung tak berlapis memiliki dua permukaan dengan transmisi total $0{,}96^2 = 92{,}2\%$ (rugi pergi-pulang $15\%$!). Dengan lapisan AR $0{,}5\%$ per permukaan, transmisi pergi-pulang naik menjadi $0{,}99^4 = 96{,}1\%$. Latihan: hitung penghematan daya SNR (dalam dB) dari pemasangan AR tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemanas anti-embun jendela luar.</p>
+  <h4>Keterkaitan</h4><p>Menjaga tingkat latar belakang tetap rendah bagi APD (Bab 13) dan SPAD (Bab 14).</p>
+  <h4>Kesalahan umum</h4><p>Menempatkan jendela pelindung tegak lurus tepat di depan pemancar sehingga pantulan Fresnel memicu puncak palsu di $R = 0$.</p>
+  </details>
+  <details>
+  <summary><h3>E. Efisiensi Kopling ke Serat Optik untuk Penerima Koheren</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung efisiensi kopling optik ruang-bebas ke serat mode tunggal (SMF) bagi penerima lidar FMCW [S-1].</p>
+  <h4>Poin bahasan</h4><p>Kecocokan ukuran mode Gaussian $w_0$ dan bidang fokal lensa; toleransi pergeseran lateral dan sudut; peran parameter Fried $r_0$ pada turbulensi atmosfer.</p>
+  <h4>Definisi &amp; notasi</h4><p>Efisiensi kopling maksimum dari gelombang bidang terpotong apertur melingkar berdiameter $D$ ke mode Gaussian SMF mencapai $\eta_c \approx 81{,}4\%$ saat $D/(2w_{\text{lens}}) \approx 1{,}12$ [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Cocokkan diameter fokus $2w_0 = \frac{4\lambda f}{\pi D}$ dengan MFD serat ($\approx 10{,}4\,\mu\text{m}$ pada $1550\text{ nm}$); 2) Batasi <em>wavefront error</em> $< \lambda/10$; 3) Verifikasi batas $D/r_0 \le 1$ bila ada turbulensi kuat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk serat SMF ($w_0 = 5{,}2\,\mu\text{m}$) pada $\lambda = 1550\text{ nm}$ dan apertur $D = 25\text{ mm}$, panjang fokus ideal adalah $f \approx \frac{\pi D w_0}{1{,}12\cdot 2\lambda} = 117{,}6\text{ mm}$ ($f/\# = 4{,}7$). Latihan: jelaskan mengapa memperbesar apertur $D$ melampaui $r_0$ tidak lagi menaikkan SNR koheren.</p>
+  <h4>Batas Cakupan</h4><p>Teknik <em>photonic lantern</em> multi-mode tidak dibahas di sini.</p>
+  <h4>Keterkaitan</h4><p>Menyuplai nilai $\eta_c$ ke model deteksi koheren seimbang pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan lensa kopling $f$-number sembarang lalu mengharapkan efisiensi kopling mendekati $100\%$.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 13: Detektor Avalanche Photodiode (APD) Linear dan Penguatan Pengindraan</h2></summary>
+<p><strong>Catatan:</strong> Membahas mekanisme penggandaan pembawa muatan mode linear pada APD Si dan InGaAs, faktor derau berlebih (<em>excess noise</em>), penguatan optimal, dan penguat transimpedansi (TIA) [S-1][S-2].</p>
+  <details>
+  <summary><h3>A. Mekanisme Penguatan Longsoran Linear pada APD Si dan InGaAs</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan struktur, rentang spektral, faktor ionisasi $k$, dan tegangan bias operasi APD Si ($905\text{ nm}$) terhadap InGaAs ($1550\text{ nm}$) [S-1].</p>
+  <h4>Poin bahasan</h4><p>Ionisasi tumbukan elektron–lubang; penguatan $M$; perbandingan rasio ionisasi $k = \beta/\alpha$ (Si $k \approx 0{,}02$, InGaAs $k \approx 0{,}3$–$0{,}5$); sensitivitas suhu terhadap tegangan <em>breakdown</em> $V_{br}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penguatan APD mode linear mengikuti hubungan empiris Miller $M(V) = \frac{1}{1 - (V/V_{br})^n}$, dengan arus keluaran $i_s = M\mathcal{R}_0 P_r$ [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Pilih material sesuai $\lambda$ (Si untuk $905\text{ nm}$, InGaAs untuk $1550\text{ nm}$); 2) Tetapkan titik bias di bawah $V_{br}$ untuk memperoleh $M$ optimum; 3) Terapkan kompensasi suhu $dV_{br}/dT$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: APD InGaAs berresponsivitas primer $\mathcal{R}_0 = 0{,}90\text{ A/W}$ pada $M = 15$ memberi responsivitas efektif $13{,}5\text{ A/W}$. Untuk $P_r = 100\text{ nW}$, arus sinyal mencapai $1{,}35\,\mu\text{A}$. Latihan: mengapa APD Si dapat beroperasi stabil pada $M = 100$ sementara APD InGaAs umumnya dibatasi di $M = 10$–$20$?</p>
+  <h4>Batas Cakupan</h4><p>Mode Geiger (SPAD) dibahas terpisah pada Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan anggaran tautan Bab 1.E dengan batas derau dan pemrosesan sinyal Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Mengoperasikan APD pada tegangan bias tetap tanpa kompensasi suhu sehingga penguatan melonjak saat dingin dan jatuh saat panas.</p>
+  </details>
+  <details>
+  <summary><h3>B. Faktor Derau Berlebih McIntyre dan Penentuan Penguatan Optimal</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung faktor derau berlebih $F(M)$ dan nilai penguatan $M_{\text{opt}}$ yang memaksimumkan SNR di tengah derau termal penguat [S-1].</p>
+  <h4>Poin bahasan</h4><p>Rumus McIntyre $F(M) = kM + (1-k)(2 - 1/M)$; neraca antara penguatan sinyal $M^2$ dan pertumbuhan derau <em>shot</em> $M^2 F(M)$; kurva $M_{\text{opt}}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio sinyal terhadap derau daya pada APD adalah $\text{SNR} = \frac{(M\mathcal{R}_0 P_r)^2}{2qB M^2 F(M) (\mathcal{R}_0 P_r + \mathcal{R}_0 P_{\text{bg}} + I_{db}) + \sigma_{\text{th}}^2}$, dengan $\sigma_{\text{th}}^2 = \frac{4k_B T B}{R_L}$ (atau input TIA) [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Ambil nilai $k$ dari lembar data APD; 2) Evaluasi $F(M)$ untuk beberapa nilai $M$; 3) Maksimalkan SNR secara numerik untuk memperoleh $M_{\text{opt}}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $M = 20$, APD Si ($k = 0{,}02$) memiliki $F = 0{,}02(20) + 0{,}98(1{,}95) = 2{,}31$, sedangkan APD InGaAs ($k = 0{,}4$) memiliki $F = 0{,}4(20) + 0{,}6(1{,}95) = 9{,}17$ ($4\times$ lebih berisik!). Latihan: hitung $F(M)$ untuk APD InGaAs pada $M = 10$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup efek ionisasi non-lokal (<em>dead-space</em>) pada pengali tipis.</p>
+  <h4>Keterkaitan</h4><p>Menentukan titik kerja APD untuk simulasi SNR dToF di Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Selalu menaikkan penguatan $M$ setinggi mungkin dengan asumsi SNR akan terus naik, padahal di atas $M_{\text{opt}}$ derau $M^2 F(M)$ justru mendominasi.</p>
+  </details>
+  <details>
+  <summary><h3>C. Antarmuka Penguat Transimpedansi (TIA) dan Lebar Pita</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghubungkan kapasitansi sambungan APD, resistansi umpan balik $R_f$, lebar pita $B$, dan kerapatan derau arus masukan TIA [S-1].</p>
+  <h4>Poin bahasan</h4><p>Konversi arus ke tegangan $V_{\text{out}} = R_f i_s$; kompromi derau termal $4k_B T/R_f$ terhadap kecepatan $B$; efek <em>peaking</em> kapasitif dan <em>input-referred noise</em>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Agar respon pulsa $\tau_p$ terjaga, diperlukan $B \ge 0{,}44/\tau_p$; derau arus masukan TIA tipikal dinyatakan sebagai $i_{n,\text{in}}$ ($\text{pA}/\sqrt{\text{Hz}}$) sehingga $\sigma_{\text{th}} = i_{n,\text{in}}\sqrt{B}$ [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan $B$ sesuai $\tau_p$ (Bab 4.A); 2) Hitung arus derau total $\sigma_{\text{th}}$ dari spesifikasi TIA; 3) Hitung <em>Noise Equivalent Power</em> (NEP) di keluaran APD.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk pulsa $\tau_p = 3{,}0\text{ ns}$, dibutuhkan $B = 150\text{ MHz}$. Jika TIA memiliki $i_{n,\text{in}} = 2{,}5\text{ pA}/\sqrt{\text{Hz}}$, maka $\sigma_{\text{th}} = 2{,}5\times 10^{-12}\sqrt{1{,}5\times 10^8} = 30{,}6\text{ nA}$. Dengan $\mathcal{R}_0 = 0{,}9\text{ A/W}$ dan $M = 10$, sensitivitas minimum ($\text{SNR}=1$) berada di sekitar $3{,}40\text{ nW}$. Latihan: hitung kenaikan $\sigma_{\text{th}}$ jika $B$ naik ke $450\text{ MHz}$.</p>
+  <h4>Batas Cakupan</h4><p>Rincian desain tata letak PCB dan stabilitas fasa penguat operasional dibahas di Bidang 04.</p>
+  <h4>Keterkaitan</h4><p>Menyuplai nilai $\sigma_{\text{th}}$ ke persamaan SNR Bab 1.E dan Bab 13.B.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan APD berdiameter besar pada lebar pita ratusan MHz tanpa memperhitungkan lonjakan derau $C_d$ pada masukan TIA.</p>
+  </details>
+  <details>
+  <summary><h3>D. Waktu Pemulihan Saturasi dan Rentang Dinamis APD</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menganalisis pemulihan detektor APD setelah terkena pantulan retroreflektor kuat dan dampaknya terhadap titik tepat di belakang target [S-1][S-3].</p>
+  <h4>Poin bahasan</h4><p><em>Overload recovery time</em>; perubahan bentuk tepi turun pulsa; efek <em>ringing</em> dan <em>ghost shadow</em>; rangkaian klem (<em>clamping</em>) dan penguatan adaptif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketika arus foto melampaui arus saturasi TIA ($V_{\text{sat}}/R_f$), waktu pemulihan $t_{\text{rec}}$ menimbulkan zona buta spasial $\Delta R_{\text{blind}} = c\,t_{\text{rec}}/2$ di belakang objek reflektif [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Uji respons terhadap pulsa $1000\times$ ambang batas; 2) Ukur $t_{\text{rec}}$ hingga sinyal kembali ke $\pm 5\%$ garis dasar; 3) Terapkan peredam atau penyesuaian ambang dinamis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika penguat mengalami saturasi dan butuh $t_{\text{rec}} = 40\text{ ns}$ untuk pulih, muncul zona buta sejauh $\Delta R_{\text{blind}} = c(40\times 10^{-9})/2 = 6{,}0\text{ m}$ tepat di belakang rambu jalan retroreflektif. Latihan: sebutkan dua strategi optik/elektronik untuk memendekkan zona buta ini.</p>
+  <h4>Batas Cakupan</h4><p>Topologi rangkaian penguat logaritmik penuh berada di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti fenomena retroreflektor dari Bab 3.B.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengujian waktu pemulihan saturasi saat mengevaluasi prototipe lidar pada jarak dekat.</p>
+  </details>
+  <details>
+  <summary><h3>E. Larik APD (Linear Array) vs Detektor Tunggal Berpindai</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membandingkan efisiensi akuisisi dan <em>crosstalk</em> optik/listrik pada larik APD linear multi-kanal [S-1].</p>
+  <h4>Poin bahasan</h4><p>Konfigurasi $1\times N$ kanal vertikal; jarak antar-piksel (<em>pitch</em>) dan <em>crosstalk</em>; arsitektur pemindaian 1D paralel; keunggulan laju bingkai dibanding titik tunggal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Larik $N$-kanal menaikkan laju pengumpulan titik sebesar $N\times$ pada laju pengulangan laser yang sama, sekaligus membagi batas daya rata-rata per saluran [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Sesuaikan <em>pitch</em> larik dengan sudut pisah vertikal $\Delta\theta_v = \text{pitch}/f$; 2) Periksa isolasi <em>crosstalk</em> optik/listrik ($<-25\text{ dB}$); 3) Verifikasi keseragaman penguatan antar-kanal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: larik APD $1\times 16$ ber-<em>pitch</em> $150\,\mu\text{m}$ di bidang fokus lensa $f = 60\text{ mm}$ menghasilkan jarak sudut antar-baris $\Delta\theta_v = 0{,}15/60 = 2{,}5\text{ mrad}$ ($0{,}143^\circ$). Latihan: hitung FOV vertikal total dari larik tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teknologi <em>chiplet</em> pengemasan 3D semikonduktor.</p>
+  <h4>Keterkaitan</h4><p>Menjadi pembanding langsung sebelum masuk ke larik SPAD padat pada Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan variasi suhu sepanjang larik panjang sehingga saluran tepi memiliki sensitivitas berbeda dari saluran tengah.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 14: Single-Photon Avalanche Diode (SPAD) dan Arsitektur Quenching</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan operasi mode Geiger di atas tegangan <em>breakdown</em>, <em>photon detection efficiency</em> (PDE), <em>dead time</em>, <em>afterpulsing</em>, <em>fill factor</em>, serta teknologi <em>3D-stacked BSI</em> [S-5].</p>
+  <details>
+  <summary><h3>A. Operasi Mode Geiger dan Photon Detection Efficiency (PDE)</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan mode Geiger SPAD dari mode linear APD serta menghitung efisiensi deteksi foton total PDE [S-5].</p>
+  <h4>Poin bahasan</h4><p>Tegangan lebih (<em>excess bias</em>) $V_E = V_{\text{bias}} - V_{br}$; probabilitas terpicu longsoran $P_T$; efisiensi kuantum eksternal $\text{EQE}$; faktor isi (<em>fill factor</em>) FF; perbandingan PDE Si $905\text{ nm}$ vs InGaAs $1550\text{ nm}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>SPAD dibias di atas $V_{br}$ sehingga satu pembawa muatan memicu longsoran mandiri (mode Geiger). Efisiensi deteksi adalah $\text{PDE}(\lambda, V_E) = \text{EQE}(\lambda)\cdot P_T(V_E)\cdot \text{FF}$ [S-5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan $V_E$ untuk menyeimbangkan $P_T$ dan <em>dark count rate</em> (DCR); 2) Evaluasi penurunan EQE silikon di $905\text{ nm}$ ($\approx 15\%$–$35\%$ dengan lapisan absorpsi tebal); 3) Pastikan faktor isi FF diperhitungkan dalam anggaran tautan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: SPAD silikon dengan $\text{EQE} = 0{,}35$ pada $905\text{ nm}$, $P_T = 0{,}70$, dan $\text{FF} = 0{,}40$ memiliki $\text{PDE} = 9{,}8\%$. Pada daya pantul $P_r = 1\text{ nW}$, laju foton datang adalah $P_r\lambda/(hc) = 4{,}56\times 10^9\text{ foton/s}$ dan laju deteksi sebelum <em>dead time</em> adalah $446{,}5\text{ Mcount/s}$. Latihan: hitung kenaikan laju deteksi bila FF ditingkatkan ke $0{,}60$.</p>
+  <h4>Batas Cakupan</h4><p>Rincian fisika pita energi <em>impact ionization</em> silikon murni dirujuk ke literatur semikonduktor.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan APD linear (Bab 13) menuju histogram foton TDC (Bab 15).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan nilai EQE pabrik tanpa mengalikan <em>fill factor</em> FF sehingga prediksi jangkauan SPAD terlalu optimistis.</p>
+  </details>
+  <details>
+  <summary><h3>B. Rangkaian Quenching Pasif vs Aktif dan Dead Time</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menganalisis mekanisme pemadaman longsoran serta dampak waktu mati (<em>dead time</em>) $t_d$ terhadap laju hitung maksimum [S-5].</p>
+  <h4>Poin bahasan</h4><p><em>Passive quenching</em> dengan resistor balast $R_q$; <em>active quenching</em> dengan umpan balik MOSFET; waktu mati $t_d$ ($10$–$100\text{ ns}$); model tak-melumpuhkan (<em>non-paralyzable</em>) vs melumpuhkan (<em>paralyzable</em>).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk SPAD <em>non-paralyzable</em> berwaktu mati $t_d$ dan laju foton efektif datang $n_{\text{in}}$, laju hitung terukur memenuhi $n_{\text{meas}} = \frac{n_{\text{in}}}{1 + n_{\text{in}} t_d}$ [S-5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Pilih <em>active quenching</em> bila laju latar matahari tinggi agar $t_d$ pendek ($<15\text{ ns}$); 2) Hitung laju hitung jenuh $1/t_d$; 3) Evaluasi probabilitas SPAD siap sebelum pulsa laser tiba.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: SPAD berwaktu mati $t_d = 20\text{ ns}$ menerima fluks latar efektif $n_{\text{in}} = 50\text{ Mcount/s}$. Laju terukur turun menjadi $n_{\text{meas}} = \frac{50\times 10^6}{1 + 1{,}0} = 25{,}0\text{ Mcount/s}$ ($50\%$ foton hilang!). Latihan: hitung laju terukur bila $t_d$ diperpendek menjadi $5\text{ ns}$.</p>
+  <h4>Batas Cakupan</h4><p>Desain tata letak transistor VLQC tingkat sirkuit dirujuk ke Bidang 04.</p>
+  <h4>Keterkaitan</h4><p>Menjadi penyebab langsung distorsi <em>pile-up</em> pada histogram waktu di Bab 15.C.</p>
+  <h4>Kesalahan umum</h4><p>Mengoperasikan SPAD <em>passive quenching</em> berwaktu mati panjang di bawah sinar matahari terik sehingga sensor terbutakan total.</p>
+  </details>
+  <details>
+  <summary><h3>C. Dark Count Rate (DCR), Afterpulsing, dan Optical Crosstalk</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengkuantifikasi derau internal SPAD dan mekanisme pelepasan perangkap muatan serta emisi foton longsoran sekunder [S-5].</p>
+  <h4>Poin bahasan</h4><p>Pembawa termal dan <em>band-to-band tunneling</em> pada DCR; probabilitas <em>afterpulsing</em> $P_{\text{ap}}$ akibat <em>deep-level traps</em>; <em>optical crosstalk</em> antar-piksel tetangga dan parit isolasi (DTI).</p>
+  <h4>Definisi &amp; notasi</h4><p>DCR tumbuh secara eksponensial terhadap suhu (kira-kira berlipat ganda tiap kenaikan $8$–$10\text{ K}$), sementara <em>afterpulsing</em> berkurang saat $t_d$ diperpanjang [S-5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Ukur DCR dalam ruang gelap pada suhu operasi tertinggi ($85^\circ\text{C}$); 2) Bandingkan DCR terhadap laju hitung latar matahari $n_{\text{bg}}$; 3) Sisipkan isolasi parit dalam (<em>deep trench isolation</em>) untuk menekan <em>crosstalk</em> $<1\%$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: SPAD silikon dengan $\text{DCR} = 1\text{ kcount/s}$ pada $25^\circ\text{C}$ akan naik sekitar $2^{6} = 64\times$ menjadi $64\text{ kcount/s}$ pada $85^\circ\text{C}$. Namun pada siang hari di luar ruangan, $n_{\text{bg}}$ sering mencapai $1$–$10\text{ Mcount/s}$ sehingga latar matahari tetap mendominasi. Latihan: kapan DCR menjadi faktor pembatas utama?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan kerusakan radiasi luar angkasa.</p>
+  <h4>Keterkaitan</h4><p>Memengaruhi tingkat lantai derau pada ekstraksi puncak histogram Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Mendinginkan SPAD secara berlebihan untuk menekan DCR pada aplikasi luar ruangan yang sebenarnya dibatasi cahaya matahari.</p>
+  </details>
+  <details>
+  <summary><h3>D. Arsitektur 3D-Stacked BSI SPAD dan Makropiksel</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan lompatan teknologi <em>backside illumination</em> (BSI) bertumpuk 3D untuk memaksimalkan <em>fill factor</em> dan mengintegrasikan logika TDC [S-5].</p>
+  <h4>Poin bahasan</h4><p>Perbandingan FSI vs 3D-stacked BSI; sambungan <em>through-silicon via</em> (TSV) atau <em>hybrid bonding</em>; makropiksel $N\times N$ SPAD dengan TDC bersama [S-5].</p>
+  <h4>Definisi &amp; notasi</h4><p>Dengan menumpuk wafer sensor SPAD di atas wafer CMOS logika, seluruh rangkaian <em>quenching</em> dan TDC dipindahkan ke lapisan bawah sehingga <em>fill factor</em> melonjak dari $<5\%$ menjadi $30\%$–$50\%$ [S-5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tentukan ukuran makropiksel (misalnya $2\times 2$ atau $4\times 4$ SPAD) agar selaras dengan ukuran bintik lensa; 2) Evaluasi resolusi waktu TDC bersama (tipikal $30$–$100\text{ ps}$); 3) Verifikasi ketebalan lapisan absorpsi untuk $905\text{ nm}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dalam literatur review SPAD dToF, larik BSI bertumpuk 3D $256\times 256$ pada <em>pitch</em> $9{,}18\,\mu\text{m}$ mencapai <em>fill factor</em> $50\%$ dengan TDC bersama berpresisi waktu $38\text{ ps}$ [S-5]. Latihan: konversi presisi waktu $38\text{ ps}$ menjadi ketidakpastian jarak satu foton $\sigma_R$.</p>
+  <h4>Batas Cakupan</h4><p>Detail proses kimia <em>hybrid bonding</em> wafer tidak dibahas di buku ini.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ukuran bintik lensa (Bab 12.B) dengan TDC dan koinsidensi foton (Bab 15).</p>
+  <h4>Kesalahan umum</h4><p>Merancang larik SPAD FSI berresolusi tinggi sambil menaruh seluruh logika TDC di piksel sehingga area peka cahaya tersisa di bawah $5\%$.</p>
+  </details>
+  <details>
+  <summary><h3>E. Timing Jitter SPAD dan Pengaruh terhadap Presisi Jarak</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengkuantifikasi ketidakpastian waktu intrinsik detektor SPAD (<em>FWHM jitter</em>) dan kontribusinya terhadap sebaran jarak total [S-5].</p>
+  <h4>Poin bahasan</h4><p>Difusi pembawa dari daerah netral (<em>diffusion tail</em>); variansi <em>avalanche build-up</em>; penjumlahan kuadratik <em>jitter</em> laser, SPAD, dan TDC.</p>
+  <h4>Definisi &amp; notasi</h4><p>Simpangan baku waktu total satu foton adalah $\sigma_{t,\text{tot}} = \sqrt{\sigma_{\text{laser}}^2 + \sigma_{\text{SPAD}}^2 + \sigma_{\text{TDC}}^2}$, dan presisi rata-rata setelah $N_s$ foton sinyal turun menjadi $\sigma_{t,\text{tot}}/\sqrt{N_s}$ [S-5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Ukur kurva <em>Instrument Response Function</em> (IRF) dengan pulsa pikodetik; 2) Ekstrak FWHM dan evaluasi ekor difusi lambat; 3) Hitung $\sigma_R = \frac{c\,\sigma_{t,\text{tot}}}{2\sqrt{N_s}}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila $\sigma_{\text{laser}} = 80\text{ ps}$, $\sigma_{\text{SPAD}} = 60\text{ ps}$, dan $\sigma_{\text{TDC}} = 30\text{ ps}$, maka $\sigma_{t,\text{tot}} = 104{,}4\text{ ps}$. Untuk $N_s = 25$ foton sinyal, presisi waktu mencapai $20{,}9\text{ ps}$ atau $\sigma_R = 3{,}13\text{ mm}$. Latihan: berapa foton yang diperlukan agar $\sigma_R \le 1\text{ mm}$?</p>
+  <h4>Batas Cakupan</h4><p>Ekor difusi asimetris harus ditangani dengan koreksi bias bentuk IRF pada Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Menjadi input langsung dalam analisis resolusi bin TDC di Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan <em>diffusion tail</em> saat menghitung sentroid histogram sehingga jarak tampak sedikit mundur pada target lemah.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 15: Time-to-Digital Converter (TDC), Histogram Foton, dan Efek Pile-Up</h2></summary>
+<p><strong>Catatan:</strong> Membahas konversi waktu ke kode digital (TDC), pembangunan histogram waktu tempuh (TCSPC), distorsi <em>pile-up</em> akibat foton awal, dan supresi latar belakang koinsidensi [S-1][S-5].</p>
+  <details>
+  <summary><h3>A. Arsitektur TDC, Resolusi Bin, dan DNL/INL</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menentukan lebar bin waktu (LSB) TDC, rentang dinamis, dan kontribusi ketidakpastian kuantisasi terhadap presisi jarak [S-5].</p>
+  <h4>Poin bahasan</h4><p>Penghitung kasar + interpolasi halus (<em>ring oscillator</em> atau <em>Vernier delay line</em>); <em>Least Significant Bit</em> $\Delta t_{\text{LSB}}$; galat diferensial (DNL) dan integral (INL); derau kuantisasi $\Delta t_{\text{LSB}}/\sqrt{12}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketidakpastian kuantisasi seragam dari bin selebar $\Delta t_{\text{LSB}}$ adalah $\sigma_{\text{quant}} = \frac{\Delta t_{\text{LSB}}}{\sqrt{12}}$, setara $\sigma_{R,\text{quant}} = \frac{c\,\Delta t_{\text{LSB}}}{2\sqrt{12}}$ [S-5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Pilih $\Delta t_{\text{LSB}}$ sekitar $0{,}25$–$0{,}5\times$ dari $\sigma_{t,\text{tot}}$ sistem agar kuantisasi tidak mendominasi; 2) Tentukan jumlah bit $N_b$ agar rentang penuh melebihi $2R_{\max}/c$; 3) Kalibrasi DNL/INL memakai <em>code density test</em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: TDC beresolusi $\Delta t_{\text{LSB}} = 50\text{ ps}$ memiliki lebar bin jarak $7{,}49\text{ mm}$ dan $\sigma_{R,\text{quant}} = 2{,}16\text{ mm}$. Untuk $R_{\max} = 200\text{ m}$ ($\tau = 1{,}33\,\mu\text{s}$), dibutuhkan minimal $\lceil\log_2(1334/0{,}05)\rceil = 15\text{ bit}$. Latihan: hitung lebar bin dan bit minimum bila $\Delta t_{\text{LSB}} = 100\text{ ps}$ untuk $R_{\max} = 150\text{ m}$.</p>
+  <h4>Batas Cakupan</h4><p>Skema transistor CMOS sirkuit <em>delay line</em> dirujuk ke Bidang 04.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan rantai sinyal dari keluaran SPAD (Bab 14) ke statistik histogram (Subbab 15.B).</p>
+  <h4>Kesalahan umum</h4><p>Memakai TDC beresolusi $1\text{ ps}$ bersama laser berlebar pulsa $5\text{ ns}$, yang membuang daya dan memori tanpa memperbaiki presisi nyata.</p>
+  </details>
+  <details>
+  <summary><h3>B. Statistik Poisson dan Pembangunan Histogram TCSPC</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memodelkan distribusi kedatangan foton dalam bin waktu histogram <em>Time-Correlated Single-Photon Counting</em> (TCSPC) [S-1][S-5].</p>
+  <h4>Poin bahasan</h4><p>Distribusi Poisson $P(k) = \frac{\mu^k e^{-\mu}}{k!}$; probabilitas deteksi per pulsa $1 - e^{-\mu}$; rasio sinyal–latar (SBR) pada histogram; pencapaian puncak signifikan dari rata-rata $N_{\text{cyc}}$ siklus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam $N_{\text{cyc}}$ siklus laser, rata-rata hitungan sinyal pada bin target adalah $S = N_{\text{cyc}}\,p_s$ dan rata-rata latar per bin adalah $B = N_{\text{cyc}}\,p_b$, sehingga $\text{SNR}_{\text{hist}} = \frac{S}{\sqrt{S + B}}$ [S-5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung jumlah foton sinyal $\mu_s$ dan latar $\mu_b$ per bin per siklus; 2) Tentukan $N_{\text{cyc}}$ agar $\text{SNR}_{\text{hist}} \ge 5$ (meminimalkan <em>false alarm</em>); 3) Gunakan <em>matched filter</em> selebar $\tau_p$ untuk menyatukan bin puncak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika tiap siklus menghasilkan $\mu_s = 0{,}05$ foton sinyal dan $\mu_b = 0{,}005$ foton latar per bin, maka setelah $N_{\text{cyc}} = 1000$ siklus diperoleh $S = 50$, $B = 5$, dan $\text{SNR}_{\text{hist}} = 50/\sqrt{55} = 6{,}74$. Latihan: hitung $N_{\text{cyc}}$ minimum untuk $\text{SNR}_{\text{hist}} = 5$ bila $\mu_b$ naik menjadi $0{,}05$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku pada rezim rendah foton ($\mu \ll 1$); pada rezim tinggi berlaku koreksi <em>pile-up</em> Subbab 15.C.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar ekstraksi jarak dari data hitungan foton pada Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menilai keandalan deteksi hanya dari rasio $S/B$ tanpa memperhitungkan fluktuasi Poisson $\sqrt{S+B}$ pada jumlah foton kecil.</p>
+  </details>
+  <details>
+  <summary><h3>C. Efek Pile-Up (Photon First-Bias) dan Mitigasinya</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan bias maju jarak pada histogram akibat SPAD hanya mencatat foton pertama yang tiba dalam satu siklus laser [S-5].</p>
+  <h4>Poin bahasan</h4><p>Rumus statistik kedatangan foton pertama $P_{\text{hist}}(i) = \left[1 - e^{-\mu_i}\right] \prod_{j < i} e^{-\mu_j}$; kebutaan terhadap target di belakang kabut/kaca; aturan praktis $\mu_{\text{tot}} \le 0{,}05$ vs teknik koreksi Coates.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada rezim TCSPC klasik satu-kejadian per siklus, probabilitas tercatat di bin $i$ teredam oleh faktor bertahan $\exp\!\left(-\sum_{j<i}\mu_j\right)$, sehingga menggeser puncak ke waktu lebih awal (<em>pile-up bias</em>) [S-5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Periksa total laju deteksi per siklus $\sum \mu_j$; 2) Jika $>0{,}1$, terapkan inversi Coates $\hat{\mu}_i = -\ln\!\left(1 - \frac{h_i}{N_{\text{cyc}} - \sum_{j<i} h_j}\right)$; 3) Atau gunakan arsitektur <em>multi-hit TDC</em> dan deteksi koinsidensi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika kabut tipis di depan target memberi $\mu_{\text{fog}} = 0{,}7$ sebelum target, maka peluang SPAD masih siap saat foton target tiba tinggal $e^{-0{,}7} = 49{,}7\%$. Bila $\mu_{\text{fog}} = 2{,}0$, peluangnya turun menjadi $13{,}5\%$. Latihan: hitung nilai $\mu_{\text{tot}}$ agar peredaman bertahan tidak lebih dari $5\%$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail arsitektur DSP koreksi Coates di FPGA.</p>
+  <h4>Keterkaitan</h4><p>Berhubungan langsung dengan <em>dead time</em> SPAD (Bab 14.B) dan latar belakang matahari (Bab 2.E).</p>
+  <h4>Kesalahan umum</h4><p>Memproses histogram mentah dari target retroreflektif atau hujan lebat tanpa koreksi <em>pile-up</em> sehingga jarak bergeser beberapa sentimeter lebih dekat.</p>
+  </details>
+  <details>
+  <summary><h3>D. Deteksi Koinsidensi Foton untuk Penolakan Latar Matahari</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menggunakan syarat kedatangan simultan $M$ foton dalam jendela koinsidensi sempit $\Delta t_c$ untuk menekan alarm palsu latar belakang [S-5].</p>
+  <h4>Poin bahasan</h4><p>Arsitektur <em>M-of-N coincidence</em> dalam makropiksel SPAD; penurunan eksponensial laju alarm palsu $P_{\text{fa}} \propto p_b^M$; kompromi penurunan sensitivitas pada target redup.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $N_{\text{spad}}$ detektor independen dengan probabilitas latar $p_b$ per jendela $\Delta t_c$, peluang memicu koinsidensi $M$-foton menurun tajam sebagai $\binom{N_{\text{spad}}}{M} p_b^M$ [S-5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung $p_b = n_{\text{bg}} \Delta t_c$ per SPAD; 2) Pilih ambang $M$ ($M=2$ atau $3$) agar laju pemicu palsu di bawah batas bandwidth TDC; 3) Pastikan $\mu_s$ pada makropiksel cukup tinggi untuk memenuhi koinsidensi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila satu makropiksel memiliki $N_{\text{spad}} = 4$ dan $p_b = 0{,}01$ dalam jendela $\Delta t_c = 2\text{ ns}$, peluang latar acak memicu $M=1$ adalah $4\%$, tetapi untuk koinsidensi $M=2$ turun drastis menjadi $\binom{4}{2}(0{,}01)^2 = 0{,}06\%$ (reduksi $>66\times$). Latihan: hitung peluang untuk $M=3$.</p>
+  <h4>Batas Cakupan</h4><p>Ambang koinsidensi adaptif berbasis pencahayaan ambien tidak diuraikan mendalam.</p>
+  <h4>Keterkaitan</h4><p>Menjadi pasangan alami bagi arsitektur makropiksel BSI 3D (Bab 14.D).</p>
+  <h4>Kesalahan umum</h4><p>Menetapkan ambang koinsidensi terlalu tinggi ($M \ge 4$) secara tetap sehingga target gelap berjarak jauh menghilang total.</p>
+  </details>
+  <details>
+  <summary><h3>E. Manajemen Memori Histogram dan Kompresi Data di Chip</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menganalisis ukuran memori SRAM yang dibutuhkan oleh larik histogram SPAD 2D dan teknik <em>coarse-to-fine</em> / <em>ROI tracking</em> [S-5].</p>
+  <h4>Poin bahasan</h4><p>Ukuran memori $N_{\text{px}} \times N_{\text{bin}} \times b_{\text{cnt}}$; <em>partial histogram</em> dua tahap (kasar lalu halus); penjejakan titik laser (<em>smart ROI</em>) [S-5].</p>
+  <h4>Definisi &amp; notasi</h4><p>Histogram penuh dengan $N_{\text{bin}} = 4096$ dan pencacah $b_{\text{cnt}} = 12\text{ bit}$ membutuhkan $6\text{ kB}$ per piksel; untuk larik $256\times 256$ hal ini mencapai hampir $400\text{ MB}$ SRAM on-chip [S-5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung kebutuhan memori penuh; 2) Gunakan <em>coarse-to-fine</em> (misalnya 32 bin kasar lalu 64 bin halus di sekitar puncak); 3) Aktifkan <em>TDC sharing</em> pada piksel yang tersorot berkas laser saja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan <em>zoom-in</em> 2 tahap ($64$ bin kasar + $64$ bin halus = $128$ bin), kebutuhan memori menyusut $4096/128 = 32\times$ dari $6\text{ kB}$ menjadi hanya $192\text{ B}$ per piksel, memungkinkan integrasi penuh di satu chip CMOS. Latihan: hitung total memori larik $128\times 64$ dengan skema 128 bin dan pencacah 10 bit.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail kompresi lossless antarmuka Ethernet/MIPI.</p>
+  <h4>Keterkaitan</h4><p>Menutup blok deteksi foton tunggal dan beralih ke deteksi koheren seimbang (Bab 16).</p>
+  <h4>Kesalahan umum</h4><p>Mengalokasikan histogram penuh per piksel tanpa menyadari biaya area silikon SRAM mendominasi ukuran chip.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 16: Deteksi Koheren Seimbang, Derau Shot, dan Batas Deteksi Kuantum</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan penguatan heterodin oleh osilator lokal (LO), penolakan derau intensitas relatif (RIN) melalui <em>balanced photodetection</em>, dan batas kuantum SNR pada lidar koheren [S-1].</p>
+  <details>
+  <summary><h3>A. Penguatan Heterodin dan Balanced Photodetection</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menurunkan persamaan arus selisih dari pencampur $2\times 2$ dan pasangan fotodioda seimbang pada penerima FMCW [S-1].</p>
+  <h4>Poin bahasan</h4><p>Pencampur optik $50/50$; dua keluaran berfase berlawanan ($I_1, I_2$); peniadaan komponen DC dan derau RIN laser LO; penguatan heterodin sebanding dengan $\sqrt{P_{\text{LO}} P_r}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada penerima seimbang ideal dengan responsivitas $\mathcal{R}$, arus selisih adalah $i_{\text{diff}}(t) = 2\mathcal{R}\sqrt{P_{\text{LO}} P_r}\cos(2\pi f_b t + \phi_0)$, sedangkan komponen DC dan derau RIN sefase saling meniadakan [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Pastikan kedua fotodioda memiliki responsivitas dan panjang jalur RF simetris; 2) Ukur <em>Common-Mode Rejection Ratio</em> (CMRR) minimum $>25\text{ dB}$; 3) Pastikan $P_{\text{LO}}$ cukup besar agar derau <em>shot</em> LO melampaui derau termal TIA.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $P_{\text{LO}} = 2{,}0\text{ mW}$ dan $P_r = 1{,}0\text{ pW}$ ($\mathcal{R} = 0{,}90\text{ A/W}$), amplitudo arus AC sinyal mencapai $2(0{,}90)\sqrt{2\times 10^{-3}\cdot 10^{-12}} = 80{,}5\text{ nA}$ — penguatan efektif sekitar $44{,}7\times 10^3$ kali dibanding arus foto sinyal langsung ($0{,}9\text{ pA}$)! Latihan: berapa arus AC bila $P_r = 100\text{ pW}$?</p>
+  <h4>Batas Cakupan</h4><p>Ketidakcocokan polarisasi sinyal terhadap LO dibahas pada Subbab 16.D.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pemrosesan sinyal FMCW dari Bab 6–7 dan linearisasi Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan kesimetrian jalur serat/RF pada kedua lengan fotodioda sehingga CMRR jatuh dan derau RIN mendominasi.</p>
+  </details>
+  <details>
+  <summary><h3>B. Batas Derau Shot Kuantum (SQL) pada Deteksi Koheren</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menurunkan rumus SNR terbatas derau <em>shot</em> (<em>shot-noise-limited</em>) dan membuktikan sensitivitas satu foton per mode [S-1].</p>
+  <h4>Poin bahasan</h4><p>Varians derau <em>shot</em> LO $\sigma_{\text{shot}}^2 = 2q\mathcal{R} P_{\text{LO}} B$; daya sinyal rata-rata $\langle i_{\text{diff}}^2\rangle = 2\mathcal{R}^2 P_{\text{LO}} P_r$; independensi SNR terhadap $P_{\text{LO}}$ saat derau LO dominan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam rezim derau <em>shot</em> LO dominan, $\text{SNR}_{\text{coh}} = \frac{2\mathcal{R}^2 P_{\text{LO}} P_r}{2q\mathcal{R} P_{\text{LO}} B} = \frac{\eta_q P_r}{h\nu B} = \eta_q N_{\text{ph}}$ (jumlah foton sinyal yang terdeteksi dalam waktu integrasi $1/B$) [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung syarat daya LO minimum agar $\sigma_{\text{shot}}^2 \ge 10\,\sigma_{\text{th}}^2$; 2) Evaluasi $\text{SNR}_{\text{coh}} = \eta_q P_r/(h\nu B)$; 3) Bandingkan dengan SNR deteksi langsung pada $P_r$ sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $\lambda = 1550\text{ nm}$ ($h\nu = 1{,}282\times 10^{-19}\text{ J}$), $\eta_q = 0{,}72$ ($\mathcal{R}=0{,}90\text{ A/W}$), $B = 100\text{ kHz}$ (setara $T_c = 10\,\mu\text{s}$), dan $P_r = 10\text{ pW}$, diperoleh $\text{SNR}_{\text{coh}} = \frac{0{,}72\times 10^{-11}}{(1{,}28\times 10^{-19})(10^5)} = 561{,}8$ ($+27{,}5\text{ dB}$). Latihan: hitung $P_r$ minimum untuk $\text{SNR}_{\text{coh}} = 10\text{ dB}$ pada $T_c = 10\,\mu\text{s}$.</p>
+  <h4>Batas Cakupan</h4><p>Keadaan cahaya terkompresi (<em>squeezed light</em>) untuk melampaui SQL dibahas di cabang Optika Kuantum.</p>
+  <h4>Keterkaitan</h4><p>Menjadi tolok ukur kinerja tertinggi lidar FMCW dibanding APD (Bab 13) dan SPAD (Bab 14).</p>
+  <h4>Kesalahan umum</h4><p>Terus menaikkan daya LO melebihi ambang <em>shot-noise-limited</em> dengan anggapan SNR akan naik tak terbatas, padahal $P_{\text{LO}}$ saling meniadakan dalam rasio SNR.</p>
+  </details>
+  <details>
+  <summary><h3>C. Dampak Derau Termal, Ketidakseimbangan CMRR, dan Anggaran Derau</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung daya LO optimal yang memaksimalkan SNR saat terdapat derau termal penguat dan RIN residual laser [S-1].</p>
+  <h4>Poin bahasan</h4><p>Tiga kontribusi derau: termal (konstan), <em>shot</em> ($\propto P_{\text{LO}}$), dan RIN residual ($\propto P_{\text{LO}}^2/\text{CMRR}$); nilai optimal $P_{\text{LO,opt}}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Total varians derau adalah $\sigma_{\text{tot}}^2 = \sigma_{\text{th}}^2 + 2q\mathcal{R} P_{\text{LO}} B + \frac{\text{RIN}}{\text{CMRR}} (\mathcal{R} P_{\text{LO}})^2 B$ [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan $\sigma_{\text{th}}^2$ dari TIA dan $\text{RIN}$ laser; 2) Evaluasi $\text{SNR}(P_{\text{LO}})$ pada rentang $0{,}1$–$10\text{ mW}$; 3) Pilih $P_{\text{LO}}$ tepat di titik puncak kurva SNR.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika $\text{RIN} = -140\text{ dBc/Hz}$ ($10^{-14}\text{ Hz}^{-1}$), $\text{CMRR} = 30\text{ dB}$ ($10^3$), dan $\sigma_{\text{th}}^2 = 10^{-16}\text{ A}^2$ ($B=10\text{ MHz}$), derau RIN residual akan mulai menyamai derau <em>shot</em> ketika $P_{\text{LO}} \approx \frac{2q\cdot \text{CMRR}}{\mathcal{R}\cdot \text{RIN}} \approx 35{,}6\text{ mW}$, jauh di atas kebutuhan tipikal $1$–$3\text{ mW}$. Latihan: hitung ulang titik silang tersebut bila CMRR memburuk menjadi $10\text{ dB}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan penguat diferensial transimpedansi.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan stabilitas amplitudo sumber (Bab 9) dengan kinerja penerima seimbang.</p>
+  <h4>Kesalahan umum</h4><p>Memilih daya LO terlalu besar untuk menenggelamkan derau termal tanpa memeriksa batas saturasi fotodioda dan derau RIN.</p>
+  </details>
+  <details>
+  <summary><h3>D. Keanekaragaman Polarisasi dan Pemulihan Sinyal Depolarisasi</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengatasi kehilangan sinyal koheren akibat rotasi atau depolarisasi acak pantulan target kasar [S-1].</p>
+  <h4>Poin bahasan</h4><p>Ketergantungan amplitudo <em>beat</em> pada $\cos\psi$ (sudut polarisasi sinyal vs LO); <em>polarization-diversity receiver</em> (PDR) dengan <em>PBS</em>; penggabungan <em>maximal ratio combining</em> (MRC).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pantulan dari target difus kasar sering terdepolarisasi total sehingga komponen polarisasi tunggal rata-rata kehilangan $50\%$ daya ($3\text{ dB}$), dan pada kasus terburuk dapat hilang total [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Pisahkan sinyal terima ke dua polarisasi ortogonal (TE dan TM) menggunakan <em>Polarizing Beam Splitter</em> (PBS); 2) Campurkan masing-masing dengan LO berpolarisasi sama; 3) Jumlahkan daya spektral $|Z_{\text{TE}}(f)|^2 + |Z_{\text{TM}}(f)|^2$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kanal polarisasi tunggal, target logam berputar dapat menjatuhkan $|\cos\psi|$ hingga nol (<em>polarization fading</em>). Dengan PDR dua kanal, daya gabungan $\cos^2\psi + \sin^2\psi = 1$ menghilangkan risiko <em>fading</em> total (dengan penalti derau $\approx 1{,}5\text{ dB}$ akibat penggabungan non-koheren). Latihan: sebutkan satu jenis target nyata yang sangat mendepolarisasi cahaya $1550\text{ nm}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas polarimetri Stokes penuh.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pembahasan pantulan target (Bab 3.A) untuk lidar koheren.</p>
+  <h4>Kesalahan umum</h4><p>Merancang lidar FMCW mobil dengan polarisasi tunggal tanpa memperhitungkan hilangnya pantulan dari permukaan yang terdepolarisasi.</p>
+  </details>
+  <details>
+  <summary><h3>E. Efek Bintik (Speckle) dan Strategi Perataan Multi-Chirp</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menganalisis statistik fluktuasi daya sinyal <em>beat</em> FMCW akibat <em>speckle</em> ($M=1$) dan mitigasi melalui perataan lintasan atau panjang gelombang [S-1].</p>
+  <h4>Poin bahasan</h4><p>Distribusi Rayleigh amplitudo / eksponensial daya; probabilitas <em>dropout</em> di bawah ambang deteksi; perataan spasial/spektral antar-sapuan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk satu sel bintik ($M=1$), probabilitas daya pantul jatuh di bawah fraksi $\alpha$ dari rata-ratanya adalah $P(P_r < \alpha\bar{P}_r) = 1 - e^{-\alpha}$ [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung marjin <em>speckle fade</em> yang diperlukan untuk probabilitas deteksi $P_d \ge 90\%$ ($-\ln 0{,}9 \approx 0{,}105$, rugi $\approx 9{,}8\text{ dB}$!); 2) Terapkan perataan multi-sapuan jika target bergerak atau frekuensi digeser; 3) Sesuaikan ambang CFAR.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk menjaga peluang deteksi $P_d = 95\%$ pada satu sapuan ber-<em>speckle</em> ($M=1$), nilai ambang harus ditempatkan pada fraksi $\alpha = -\ln(0{,}95) = 0{,}051$ dari rata-rata — setara penalti marjin daya $12{,}9\text{ dB}$. Latihan: hitung penalti marjin jika target hanya menuntut $P_d = 80\%$.</p>
+  <h4>Batas Cakupan</h4><p>Statistik K-distribution untuk turbulensi kuat di luar cakupan bab ini.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan derau bintik (Bab 3.D) dengan deteksi puncak CFAR pada Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Merancang anggaran tautan FMCW tanpa memasukkan penalti <em>speckle fade</em> sehingga jangkauan nyata di lapangan meleset jauh.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 17: Pemrosesan Sinyal Jarak, Full-Waveform, dan Ekstraksi Puncak Ganda</h2></summary>
+<p><strong>Catatan:</strong> Membahas konversi sinyal mentah (pulsa analog, histogram SPAD, atau spektrum FFT) menjadi koordinat jarak akurat dengan ketahanan terhadap derau, kabut, dan pantulan ganda [S-1][S-3].</p>
+  <details>
+  <summary><h3>A. Matched Filtering dan Korelasi Silang Optimal</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menerapkan filter kecocokan (<em>matched filter</em>) untuk memaksimumkan SNR sinyal pulsa sebelum penentuan posisi waktu [S-1].</p>
+  <h4>Poin bahasan</h4><p>Respons impuls $h(t) = s^*(-t)$; konvolusi dengan bentuk pulsa referensi IRF; perbandingan <em>matched filter</em> vs perataan bergerak sederhana; peningkatan ketajaman puncak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Menurut teorema filter kecocokan, untuk derau putih aditif, filter linier yang memaksimumkan SNR puncak adalah replika terbalik waktu dari bentuk pulsa sinyal pancar $h(t) = s(T - t)$ [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Rekam bentuk pulsa pancar/IRF; 2) Lakukan korelasi silang digital (atau melalui FFT) antara sinyal terima dan IRF; 3) Temukan posisi maksimum puncak keluaran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk pulsa Gaussian berlebar $\sigma_t = 1{,}0\text{ ns}$, <em>matched filter</em> berupa Gaussian selebar sama menyaring derau frekuensi tinggi di luar pita sinyal sekaligus menjaga posisi puncak tetap simetris tanpa bias fasa. Latihan: jelaskan mengapa filter rata-rata persegi (<em>boxcar</em>) yang terlalu lebar merusak kemampuan memisahkan dua pantulan berjarak dekat.</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk sinyal terisolasi pada derau aditif stasioner.</p>
+  <h4>Keterkaitan</h4><p>Menjadi tahap pra-pemrosesan sebelum CFAR (Subbab 17.B) dan dekomposisi Gaussian (Subbab 17.C).</p>
+  <h4>Kesalahan umum</h4><p>Melakukan pencarian puncak langsung pada sinyal mentah tanpa penyaringan kecocokan sehingga lonjakan derau tunggal memicu titik hantu.</p>
+  </details>
+  <details>
+  <summary><h3>B. Deteksi Ambang Adaptif CFAR (Constant False Alarm Rate)</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Merancang algoritma CA-CFAR dan OS-CFAR untuk menjaga laju alarm palsu tetap konstan di tengah perubahan latar belakang [S-1].</p>
+  <h4>Poin bahasan</h4><p>Sel uji (CUT), sel pelindung (<em>guard cells</em>), dan jendela referensi; perbandingan <em>Cell-Averaging</em> (CA-CFAR) vs <em>Ordered-Statistic</em> (OS-CFAR); faktor skala ambang $T_{\text{cfar}}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada CA-CFAR dengan $N_r$ sel referensi derau eksponensial, faktor ambang untuk probabilitas alarm palsu $P_{\text{fa}}$ adalah $\alpha_{\text{cfar}} = N_r \left(P_{\text{fa}}^{-1/N_r} - 1\right)$ [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan $P_{\text{fa}}$ target (misalnya $10^{-6}$ per sel); 2) Pilih jumlah sel referensi $N_r$ dan sel pelindung di sekitar CUT; 3) Hitung ambang lokal $T = \alpha_{\text{cfar}} \cdot \bar{x}_{\text{ref}}$ dan uji $x_{\text{CUT}} > T$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $N_r = 16$ dan $P_{\text{fa}} = 10^{-6}$, faktor skala CA-CFAR adalah $\alpha_{\text{cfar}} = 16(10^{6/16} - 1) = 21{,}94$ (sekitar $13{,}4\text{ dB}$ di atas tingkat derau lokal). Latihan: mengapa OS-CFAR lebih unggul saat dua target berdiri berdekatan?</p>
+  <h4>Batas Cakupan</h4><p>Optimasi paralel GPU/FPGA untuk CFAR 2D berada pada Bidang 08.</p>
+  <h4>Keterkaitan</h4><p>Digunakan baik untuk dToF (Bab 4), histogram SPAD (Bab 15), maupun spektrum FFT FMCW (Bab 16).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan ambang tegangan tetap pada lidar luar ruangan sehingga perubahan terik matahari memicu jutaan titik palsu.</p>
+  </details>
+  <details>
+  <summary><h3>C. Dekomposisi Full-Waveform dan Ekstraksi Multi-Echo</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memisahkan sinyal pantulan bertumpuk dari kanopi, kaca, atau kabut melalui pencocokan komponen Gaussian jamak [S-3].</p>
+  <h4>Poin bahasan</h4><p>Model jumlah Gaussian $y(t) = b_0 + \sum_{k=1}^{K} A_k \exp\!\left[-\frac{(t-\mu_k)^2}{2\sigma_k^2}\right]$; estimasi kuadrat terkecil non-linier (Levenberg–Marquardt); atribut tambahan: lebar pulsa dan energi pantulan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Posisi puncak $\mu_k$ memberikan jarak $R_k = c\mu_k/2$, sementara lebar $\sigma_k$ mendeteksi kemiringan atau kekasaran target dan integral $\sqrt{2\pi}A_k\sigma_k$ menyatakan energi pantul terintegrasi [S-3].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Estimasi jumlah komponen $K$ melalui puncak turunan kedua atau dekonvolusi Richardson–Lucy; 2) Inisialisasi parameter $(A_k, \mu_k, \sigma_k)$; 3) Optimasi non-linier hingga residu mendekati tingkat derau.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pulsa pantul kanopi hutan sering menunjukkan dua puncak terpisah $12\text{ ns}$ ($1{,}8\text{ m}$). Dekomposisi Gaussian mengekstrak puncak pertama (daun atas), puncak tengah (dahan), dan puncak terakhir (tanah) secara presisi. Latihan: sebutkan manfaat informasi lebar pulsa $\sigma_k$ dalam membedakan aspal datar dari semak.</p>
+  <h4>Batas Cakupan</h4><p>Format file standar industri seperti LAS/LAZ gelombang penuh hanya dirujuk secara ringkas [S-3].</p>
+  <h4>Keterkaitan</h4><p>Menjawab tantangan transparansi parsial dan kemiringan dari Bab 3.C dan 3.E.</p>
+  <h4>Kesalahan umum</h4><p>Mengambil nilai maksimum global tunggal pada gelombang pantul penuh di area hutan sehingga seluruh elevasi tanah hilang.</p>
+  </details>
+  <details>
+  <summary><h3>D. Estimasi Puncak Sub-Bin dengan Interpolasi Parabolik dan Sentroid</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Meningkatkan presisi penentuan lokasi puncak melampaui lebar bin sampling ADC/TDC/FFT [S-1][S-5].</p>
+  <h4>Poin bahasan</h4><p>Interpolasi parabolik 3 titik (pada skala logaritma untuk Gaussian); estimator pusat massa (<em>centroid</em>) berbobot energi; bias kuantisasi akibat pemotongan jendela.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk tiga sampel di sekitar puncak $(y_{-1}, y_0, y_{+1})$ dalam domain logaritma pulsa Gaussian, pergeseran sub-bin adalah $\delta = \frac{1}{2}\frac{\ln y_{-1} - \ln y_{+1}}{\ln y_{-1} - 2\ln y_0 + \ln y_{+1}}$ [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Deteksi indeks bin puncak diskret $k_0$; 2) Ambil nilai tetangga $k_0 - 1$ dan $k_0 + 1$; 3) Hitung $\delta \in (-0{,}5, +0{,}5)$ dan laporkan posisi akhir $(k_0 + \delta)\Delta t$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika bin ADC selebar $1{,}0\text{ ns}$ ($15\text{ cm}$) mencatat nilai log-amplitudo $(-0{,}35, 0{,}00, -0{,}15)$, maka $\delta = \frac{1}{2}\frac{-0{,}35 - (-0{,}15)}{-0{,}35 - 0 + (-0{,}15)} = 0{,}20$ bin ($+0{,}20\text{ ns}$ atau $+3{,}0\text{ cm}$). Latihan: hitung $\delta$ bila sinyal simetris ($y_{-1} = y_{+1}$).</p>
+  <h4>Batas Cakupan</h4><p>Pada SNR sangat rendah, interpolasi parabolik dapat memperbesar varians jika jendela melampaui lebar pulsa.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan batas lebar bin TDC (Bab 15.A) dengan CRLB jarak (Bab 4.B).</p>
+  <h4>Kesalahan umum</h4><p>Membulatkan jarak langsung ke indeks bin integer sehingga timbul pola garis undak-undak (<em>staircase quantization</em>) pada dinding rata.</p>
+  </details>
+  <details>
+  <summary><h3>E. Penghapusan Titik Derau Hujan, Kabut, dan Debu</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan pantulan partikel atmosfer jarak dekat dari objek padat nyata melalui gabungan ciri intensitas, lebar pulsa, dan konsistensi spasial [S-2][S-3].</p>
+  <h4>Poin bahasan</h4><p>Perilaku intensitas rendah dan lebar pulsa abnormal pada tetes air; pemanfaatan <em>last return</em>; penyaringan statistik tetangga terdekat (SOR).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pantulan tetes kabut menghasilkan puncak awal lemah yang diikuti oleh ekor energi terdifusi, berbeda dari objek padat yang memiliki puncak tajam dan reflektansi koheren secara spasial [S-2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Terapkan filter rasio intensitas–jarak $I\cdot R^2$ untuk mengisolasi partikel berreflektansi sangat rendah; 2) Periksa konsistensi puncak ganda (jika ada puncak belakang kuat, kemungkinan depan adalah hujan); 3) Gunakan filter radius/tetangga untuk membuang titik terpencil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah tetes hujan di $R = 5\text{ m}$ mungkin memantulkan sinyal setara target $\rho = 0{,}5\%$ yang masih terdeteksi karena $1/R^2$ sangat besar, namun nilai $I\cdot R^2$ jauh di bawah ambang minimum objek jalan ($5\%$). Latihan: jelaskan risiko membuang seluruh titik ber-<em>intensitas</em> rendah tanpa memeriksa jarak dan ukuran objek.</p>
+  <h4>Batas Cakupan</h4><p>Klasifikasi titik berbasis jaringan saraf tiruan dibahas pada Bidang 08.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan model hamburan Mie (Bab 2.C) dengan kualitas awan titik akhir (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Menghapus titik gelap secara agresif hingga ban karet mobil berwarna hitam atau rambu tertutup lumpur ikut terhapus.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 18: Kalibrasi Radiometrik, Boresight, dan Ketidakpastian Awan Titik</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan prosedur kalibrasi sistematis agar awan titik lidar akurat secara geometris maupun radiometris: sudut <em>boresight</em>, <em>lever arm</em>, normalisasi intensitas, serta anggaran ketidakpastian ISO/GUM [S-3].</p>
+  <details>
+  <summary><h3>A. Kalibrasi Boresight dan Lever Arm pada Sistem Berpindai</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memodelkan transformasi koordinat kaku antara sumbu sensor lidar, IMU, dan pusat referensi platform [S-3].</p>
+  <h4>Poin bahasan</h4><p>Matriks rotasi <em>boresight</em> ($\Delta\omega, \Delta\phi, \Delta\kappa$); vektor translasi <em>lever arm</em> $(l_x, l_y, l_z)$; efek pergeseran sudut terhadap kesalahan posisi linier $R\Delta\theta$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Koordinat titik global memenuhi $\mathbf{X}_g = \mathbf{X}_{\text{GNSS}} + \mathbf{R}_{\text{nav}}\left[\mathbf{l} + \mathbf{R}_{\text{bs}}\mathbf{r}_{\text{lidar}}\right]$ [S-3].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Ukur <em>lever arm</em> secara fisik dengan presisi milimeter; 2) Lakukan pemindaian lintasan silang/berlawanan di atas bidang datar atau target bola referensi; 3) Selesaikan sudut <em>boresight</em> dengan minimisasi residu bidang antar-lintasan (<em>strip adjustment</em>).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kesalahan sudut <em>boresight</em> hanya $\Delta\theta = 0{,}05^\circ$ ($0{,}873\text{ mrad}$) menyebabkan pergeseran posisi titik sebesar $R\Delta\theta = 8{,}7\text{ cm}$ pada jarak $100\text{ m}$ dan $0{,}87\text{ m}$ pada pemetaan udara ketinggian $1000\text{ m}$. Latihan: hitung toleransi sudut <em>boresight</em> maksimum agar galat posisi di $R = 500\text{ m}$ tidak melebihi $10\text{ cm}$.</p>
+  <h4>Batas Cakupan</h4><p>Persamaan navigasi inersia GNSS/INS mendalam dirujuk ke literatur geodesi [S-3].</p>
+  <h4>Keterkaitan</h4><p>Memperbaiki kesalahan geometris gerak yang diuraikan di Bab 10.E.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan <em>boresight</em> setelah melepas-pasang unit lidar dari dudukan kendaraan atau wahana udara.</p>
+  </details>
+  <details>
+  <summary><h3>B. Kalibrasi Jarak Nol (Range Offset), Skala, dan Walk Error</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengkarakterisasi dan menghilangkan bias jarak konstan, galat faktor skala, serta bias amplitudo pada rel optik terkalibrasi [S-3].</p>
+  <h4>Poin bahasan</h4><p>Offset internal jalur optik/elektronik $R_0$; penyimpangan indeks bias grup/osilator jam sebagai faktor skala $s_R$; tabel koreksi <em>walk error</em> lintas panel reflektansi ($5\%$–$90\%$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Model koreksi jarak terukur berbentuk $R_{\text{cal}} = s_R R_{\text{meas}} - R_0 - f_{\text{walk}}(I_{\text{meas}})$ [S-3].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Ukur jarak ke panel referensi tersertifikasi pada minimal 5 posisi sepanjang rentang kerja; 2) Fit regresi linear untuk memperoleh $s_R$ dan $R_0$; 3) Ulangi pada reflektansi $5\%, 20\%, 50\%, 90\%$ untuk memetakan kurva $f_{\text{walk}}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila panjang jalur serat internal ditambah keterlambatan TIA memberi tunda total $6{,}0\text{ ns}$, seluruh jarak terbaca meleset $+0{,}90\text{ m}$ sebelum dikurangi $R_0$. Latihan: jelaskan bagaimana pergeseran suhu osilator kristal $50\text{ ppm}$ memengaruhi jarak terukur pada $R = 2\text{ km}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup standar sertifikasi laboratorium metrologi nasional.</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti bias <em>walk error</em> analog dari Bab 4.C.</p>
+  <h4>Kesalahan umum</h4><p>Mengkalibrasi jarak hanya di satu posisi pendek ($3\text{ m}$) sehingga galat skala $s_R$ tidak terdeteksi hingga jarak jauh.</p>
+  </details>
+  <details>
+  <summary><h3>C. Kalibrasi dan Normalisasi Intensitas Radiometrik</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengubah nilai intensitas mentah menjadi reflektansi target terkalibrasi dengan mengoreksi jarak, sudut datang, dan pelemahan atmosfer [S-2][S-3].</p>
+  <h4>Poin bahasan</h4><p>Normalisasi terhadap $R^2$, $1/\cos\theta_i$, dan $e^{2\gamma R}$; fungsi tumpang tindih jarak dekat $O(R)$; koreksi respons non-linier detektor/AGC.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dari persamaan jarak target terluas (Bab 1.C), reflektansi terestimasi memenuhi $\hat{\rho} = C_{\text{cal}} \frac{P_r R^2}{O(R) T_a^2 \cos\theta_i}$ [S-3].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Ukur konstanta kalibrasi $C_{\text{cal}}$ memakai panel Spectralon berreflektansi diketahui; 2) Estimasi vektor normal permukaan lokal untuk $\cos\theta_i$; 3) Koreksi pelemahan atmosfer $T_a^2$ pada lintasan panjang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dua petak aspal identik ($\rho = 0{,}15$) di $R_1 = 20\text{ m}$ dan $R_2 = 60\text{ m}$ menghasilkan daya pantul mentah berselisih $9\times$ ($9{,}5\text{ dB}$). Setelah dikalikan $R^2$, keduanya memberi nilai reflektansi konsisten $\hat{\rho} \approx 0{,}15$. Latihan: hitung galat reflektansi bila sudut datang $\theta_i = 45^\circ$ diabaikan.</p>
+  <h4>Batas Cakupan</h4><p>Koreksi penuh BRDF anisotropik khusus material mengilap berada di luar koreksi standar.</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 1.C, Bab 2.A, Bab 3.A, dan Bab 12.A ke dalam produk data awan titik.</p>
+  <h4>Kesalahan umum</h4><p>Memakai angka intensitas mentah untuk membedakan marka jalan dari aspal tanpa mengoreksi jarak $R^2$.</p>
+  </details>
+  <details>
+  <summary><h3>D. Anggaran Ketidakpastian Awan Titik Gabungan (Metode GUM)</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyusun tabel anggaran ketidakpastian 3D dari seluruh sumber galat acak dan sistematis sesuai kerangka perambatan galat standar [S-3].</p>
+  <h4>Poin bahasan</h4><p>Sumber galat: jarak $\sigma_R$, sudut enkoder $\sigma_\theta, \sigma_\phi$, <em>boresight</em> $\sigma_{\text{bs}}$, dan posisi navigasi $\sigma_{\text{nav}}$; matriks kovarians titik 3D.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketidakpastian posisi gabungan memenuhi $\sigma_{\text{pos}}^2 = \sigma_{\text{nav}}^2 + \sigma_R^2 + R^2(\sigma_\theta^2 + \sigma_{\text{bs}}^2)$ (untuk komponen radial dan lintas-lintasan yang tak berkorelasi) [S-3].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Daftar setiap komponen ketidakpastian standar Tipe A (statistik) dan Tipe B (spesifikasi); 2) Evaluasi koefisien sensitivitas parsial; 3) Jumlahkan secara kuadratik untuk memperoleh ketidakpastian gabungan $u_c$ dan diperluas $U = 2u_c$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $R = 100\text{ m}$, bila $\sigma_R = 2\text{ cm}$, $\sigma_\theta = 0{,}3\text{ mrad}$ ($3\text{ cm}$), $\sigma_{\text{bs}} = 0{,}4\text{ mrad}$ ($4\text{ cm}$), dan $\sigma_{\text{nav}} = 2\text{ cm}$, maka $u_c = \sqrt{2^2 + 3^2 + 4^2 + 2^2} = 5{,}74\text{ cm}$ ($U = 11{,}49\text{ cm}$ pada kepercayaan $\approx 95\%$). Latihan: komponen mana yang mendominasi bila jarak diperpanjang ke $300\text{ m}$?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perambatan korelasi antar-titik pada SLAM.</p>
+  <h4>Keterkaitan</h4><p>Merangkum seluruh sumber galat dari Bab 4, 7, 10, 14, dan 18.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan seluruh galat secara linier alih-alih kuadratik sehingga anggaran terlalu pesimistis, atau sebaliknya hanya melaporkan $\sigma_R$.</p>
+  </details>
+  <details>
+  <summary><h3>E. Target Uji Lapangan dan Validasi Kinerja End-to-End</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Merancang protokol pengujian kinerja lidar terukur: jangkauan deteksi $\rho = 10\%$, presisi, akurasi, dan ketahanan kabut/matahari [S-1][S-3].</p>
+  <h4>Poin bahasan</h4><p>Target panel Lambertian $10\%, 50\%, 90\%$; pengujian di luar ruangan saat iluminasi $100\text{ klux}$; metrik <em>probability of detection</em> ($P_d$) dan <em>false alarm rate</em> (FAR).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kinerja sistem dinyatakan valid bila pada target uji $\rho = 10\%$ di jarak nominal $R_{\text{spec}}$, tercapai $P_d \ge 90\%$, $\sigma_R \le \sigma_{\text{spec}}$, dan FAR di bawah batas ambang [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Siapkan panel uji datar tegak lurus sumbu berkas di jarak $10\text{ m}$ hingga $R_{\text{spec}}$; 2) Ukur $100$ bingkai per titik; 3) Catat bias rata-rata, simpangan baku $1\sigma$, dan rasio titik hilang (<em>dropout rate</em>).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila dari $100$ bingkai pada panel $\rho=10\%$ di $R = 200\text{ m}$ terdapat $94$ deteksi dalam jendela $\pm 10\text{ cm}$ terhadap <em>total station</em> referensi, maka $P_d = 94\%$ dan memenuhi syarat standar minimum. Latihan: sebutkan dua kondisi lingkungan yang wajib dicatat dalam lembar uji lapangan.</p>
+  <h4>Batas Cakupan</h4><p>Pengujian kejut getaran mekanis dan IP69K otomotif berada di luar cakupan fisika optik.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan jembatan menuju verifikasi keselamatan mata di Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Menguji jangkauan lidar hanya pada dinding putih $\rho=80\%$ di dalam ruangan lalu mengklaim spesifikasi sama untuk jalan aspal siang hari.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 19: Keselamatan Mata Laser (IEC 60825-1), Kepatuhan, dan Arsitektur Sistem Terpadu</h2></summary>
+<p><strong>Catatan:</strong> Membahas klasifikasi keselamatan laser IEC 60825-1:2014, perbandingan MPE pada $905\text{ nm}$ vs $1550\text{ nm}$, perhitungan AEL sistem terpindai, serta studi desain sistem terpadu [S-1][S-2][S-4].</p>
+  <details>
+  <summary><h3>A. Klasifikasi Kelas Laser IEC 60825-1 dan Konsep MPE / AEL</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan batas emisi dapat diakses (<em>Accessible Emission Limit</em>, AEL) dan paparan maksimum yang diizinkan (MPE) untuk sertifikasi Kelas 1 [S-4].</p>
+  <h4>Poin bahasan</h4><p>Definisi Kelas 1, 1M, 2, 3R, 3B, 4 menurut IEC 60825-1:2014; diameter apertur ukur $7\text{ mm}$ (pupil mata gelap); basis waktu paparan (100 s untuk IR); konsep <em>most restrictive condition</em>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Suatu produk lidar memenuhi <strong>Kelas 1</strong> apabila radiasi yang dapat diakses melalui apertur ukur standar ($7\text{ mm}$ untuk penglihatan langsung pada kondisi dasar) tidak melebihi AEL Kelas 1 dalam kondisi operasi maupun kegagalan tunggal yang wajar [S-4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Identifikasi rentang panjang gelombang $\lambda$ dan profil pulsa ($t_p, f_r$); 2) Hitung energi atau daya yang masuk ke apertur $7\text{ mm}$ pada jarak evaluasi standar ($100\text{ mm}$ atau paling ketat); 3) Bandingkan terhadap tiga kriteria pulsa IEC 60825-1 (pulsa tunggal, rata-rata, dan reduksi $C_5$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk pengoperasian kontinu (CW) sumber kecil pada $\lambda = 1550\text{ nm}$, batas tipikal Kelas 1 IEC 60825-1:2014 berada di sekitar $10\text{ mW}$, jauh lebih tinggi daripada $\approx 0{,}39\text{ mW}$ pada cahaya tampak $500$–$700\text{ nm}$ [S-4]. Latihan: sebutkan mengapa kondisi kegagalan motor pemindai wajib dianalisis pada sertifikasi Kelas 1.</p>
+  <h4>Batas Cakupan</h4><p>Kepatuhan hukum regional (misalnya FDA 21 CFR 1040.10 di AS atau regulasi UNECE) perlu dirujuk langsung ke teks otoritas setempat.</p>
+  <h4>Keterkaitan</h4><p>Mengunci batas daya pemancar yang diperkenalkan di Bab 1.F dan Bab 8.A.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap laser berlabel Kelas 1 otomatis aman untuk semua kondisi pembongkaran penutup pelindung.</p>
+  </details>
+  <details>
+  <summary><h3>B. Fisika Keselamatan Retina (905 nm) vs Kornea (1550 nm)</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan mekanisme cedera biologis mata pada pita NIR dekat ($400$–$1400\text{ nm}$) terhadap pita SWIR ($>1400\text{ nm}$) [S-4].</p>
+  <h4>Poin bahasan</h4><p>Fokus lensa mata pada retina di $905\text{ nm}$ (penguatan iradiansi $\sim 10^5\times$); absorpsi air kornea dan cairan mata pada $1550\text{ nm}$; risiko luka bakar kornea/katarak bila daya $1550\text{ nm}$ melampaui MPE; keamanan sensor kamera CMOS/CCD.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada $\lambda = 905\text{ nm}$, cahaya menembus kornea dan difokuskan lensa mata ke bintik retina $\sim 20\,\mu\text{m}$ sehingga energi kecil sudah berbahaya; pada $\lambda = 1550\text{ nm}$, koefisien absorpsi air tinggi menahan energi di kornea sehingga batas Kelas 1 jauh lebih longgar — namun tetap terbatas [S-4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Evaluasi risiko retina untuk $905$ dan $1064\text{ nm}$ (termasuk koreksi sumber diperluas $C_6$); 2) Evaluasi batas termal kornea untuk $1550\text{ nm}$; 3) Periksa potensi kejenuhan/kerusakan sensor kamera silikon di sekitar lidar $1550\text{ nm}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: berkas terkolimasi $905\text{ nm}$ berdiameter $7\text{ mm}$ ($38{,}5\text{ mm}^2$) difokuskan mata menjadi bintik retina $\sim 20\,\mu\text{m}$ ($3{,}1\times 10^{-4}\text{ mm}^2$), meningkatkan kerapatan daya sekitar $1{,}2\times 10^5$ kali lipat! Latihan: mengapa istilah <em>eye-safe</em> pada $1550\text{ nm}$ tidak berarti daya tak terbatas?</p>
+  <h4>Batas Cakupan</h4><p>Tidak memuat model histologi atau terapi cedera mata medis.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan keuntungan strategis $1550\text{ nm}$ bagi jangkauan jauh (Bab 8.C) dan alasan industri tetap memilih $905\text{ nm}$ demi biaya detektor silikon.</p>
+  <h4>Kesalahan umum</h4><p>Memakai frasa pemasaran bahwa laser 1550 nm benar-benar bebas bahaya mata pada daya watt berapa pun.</p>
+  </details>
+  <details>
+  <summary><h3>C. Reduksi Daya Efektif pada Berkas Terpindai dan Sumber Diperluas</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung jumlah pulsa yang benar-benar masuk ke pupil $7\text{ mm}$ ketika berkas laser bergerak cepat menyapu bidang pandang [S-4].</p>
+  <h4>Poin bahasan</h4><p>Waktu singgah berkas (<em>dwell time</em>) melintasi pupil $7\text{ mm}$; faktor reduksi pulsa jamak $C_5$; fungsi pengaman pemutus laser (<em>interlock</em>) bila pemindai macet; koreksi sudut sumber diperluas $\alpha$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bila berkas berdiameter $D_b$ memindai dengan kecepatan sudut $\omega$, waktu singgah melintasi pupil $d_p = 7\text{ mm}$ pada jarak evaluasi $r_{\text{eval}}$ adalah $t_{\text{dwell}} = \frac{d_p + D_b}{\omega r_{\text{eval}}}$, membatasi jumlah pulsa per lintasan $N_p = f_r t_{\text{dwell}}$ [S-4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung $t_{\text{dwell}}$ dan $N_p$ pada jarak evaluasi paling ketat; 2) Uji ketiga batas IEC 60825-1 (pulsa tunggal, kelompok $N_p$, dan daya rata-rata); 3) Rancang detektor macet (<em>stall detection</em>) yang mematikan laser dalam milidetik bila pemindai berhenti.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: berkas titik berdiameter $D_b = 3\text{ mm}$ memindai horizontal pada kecepatan sudut $\omega = 120^\circ/\text{s} \times 20\text{ baris/s}$ — secara sederhana kecepatan sapu garis $\omega = 2\pi(20) = 125{,}7\text{ rad/s}$. Pada jarak $r = 0{,}10\text{ m}$, $t_{\text{dwell}} = \frac{0{,}010}{125{,}7\times 0{,}10} = 0{,}80\text{ ms}$. Pada PRF $100\text{ kHz}$, sekitar $80$ pulsa masuk dalam satu lintasan. Latihan: hitung $N_p$ jika PRF naik menjadi $500\text{ kHz}$.</p>
+  <h4>Batas Cakupan</h4><p>Verifikasi sertifikasi akhir tetap wajib memakai pengukuran laboratorium terakreditasi IEC 60825-1.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan kecepatan pemindaian Bab 10 dengan batasan daya pemancar Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan efek pemindaian untuk memenuhi Kelas 1 tanpa sirkuit pemutus otomatis saat motor cermin berhenti berputar.</p>
+  </details>
+  <details>
+  <summary><h3>D. Studi Kasus Terpadu: Perbandingan Desain Lidar 905 nm dToF vs 1550 nm FMCW</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyatukan seluruh rumus buku untuk membandingkan spesifikasi desain sistem lidar dToF $905\text{ nm}$ (SPAD/APD) dan FMCW $1550\text{ nm}$ (seimbang) pada target $200\text{ m}$ [S-1][S-5].</p>
+  <h4>Poin bahasan</h4><p>Perbandingan paralel: panjang gelombang, daya rata-rata aman mata, ukuran apertur, SNR matahari, resolusi kecepatan, kompleksitas komponen, dan keterbatasan utama.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keputusan desain optimal dihitung dengan menyeimbangkan anggaran tautan (Bab 1.C), penolakan latar matahari (Bab 2.E / 6.D), batas keselamatan mata (Bab 19.A–C), dan spesifikasi resolusi sudut/jarak [S-1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan spesifikasi bersama ($R=200\text{ m}$, $\rho=10\%$, $\theta_{\text{div}}=1\text{ mrad}$); 2) Hitung anggaran tautan dan SNR masing-masing arsitektur; 3) Bandingkan <em>trade-off</em> ketahanan cuaca, ukuran chip, dan kecepatan Doppler.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $R=200\text{ m}$, $\rho=10\%$, $D=50\text{ mm}$, sistem $905\text{ nm}$ dToF unggul dalam ekosistem detektor CMOS/SPAD berbiaya rendah namun memerlukan filter sempit untuk menahan latar $E_{905} = 0{,}85\text{ W m}^{-2}\text{ nm}^{-1}$. Sistem $1550\text{ nm}$ FMCW kebal latar matahari dan langsung memberi kecepatan radial Doppler, namun membutuhkan laser berlebar garis $<100\text{ kHz}$, kompensasi <em>speckle</em> $M=1$, dan fotodioda InGaAs. Latihan: pilih arsitektur terbaik untuk robot gudang dalam ruangan berkecepatan rendah dan jelaskan alasannya.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memuat estimasi harga BOM atau proyeksi pangsa pasar.</p>
+  <h4>Keterkaitan</h4><p>Mensintesis seluruh Bab 1–18 dalam satu perbandingan kuantitatif utuh.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan satu teknologi lidar unggul mutlak di semua aplikasi tanpa memetakan kebutuhan lingkungan, jarak, dan biaya.</p>
+  </details>
+  <details>
+  <summary><h3>E. Peta Jalan Menuju Lidar Fotonik Terintegrasi dan Transisi ke Buku Berikutnya</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Merangkum arah perkembangan lidar generasi berikutnya (OPA, PhMCW, lensa waktu, SPAD 3D-<em>stacked</em>) dan batas transisi menuju cabang Laser dan Optika Kuantum [S-5][S-6][S-7][S-8].</p>
+  <h4>Poin bahasan</h4><p>Integrasi penuh sumber–modulator–OPA–penerima pada satu chip SOI/SiN; pemanfaatan deteksi koheren kuantum; perbatasan materi terhadap interferometri jarak presisi skala nanometer.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kemajuan terbaru memadukan larik antena terintegrasi (<em>superlattice</em> OPA $180^\circ$ [S-6]), pengkodean fase koheren PhMCW [S-7], dan kompresi lensa waktu [S-8] untuk mewujudkan lidar padat tanpa bagian bergerak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Evaluasi kesiapan teknologi (TRL) untuk setiap blok subsistem (pemancar, pemindai, penerima); 2) Rujuk cabang Laser dan Optika Kuantum (Buku 26+) bagi pembaca yang ingin mendalami fisika laser fundamental, rongga Fabry–Perot, dan interferometri presisi; 3) Arsipkan daftar cek kalibrasi dan keselamatan sistem.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sistem lidar terintegrasi masa depan menggabungkan chip OPA Si–SiN 4096 elemen, penggerak CMOS 3D-<em>stacked</em>, dan pemrosesan koheren untuk mencapai sudut sapuan lebar berdaya rendah tanpa motor. Latihan: susun daftar lima parameter kunci yang harus diverifikasi pertama kali ketika mengevaluasi purwarupa lidar fotonik terintegrasi.</p>
+  <h4>Batas Cakupan</h4><p>Teori laser fundamental (koefisien Einstein A/B, inversi populasi, rongga Fabry–Perot) diserahkan sepenuhnya ke Buku 26.</p>
+  <h4>Keterkaitan</h4><p>Menutup seluruh rangkaian Blueprint Buku 25 dan mengarahkan pembaca ke cabang berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Mencampuradukkan lidar pengukuran jarak makroskopik (cm–m) dengan interferometri optik kuantum skala sub-panjang gelombang.</p>
+  </details>
+</details>
+
+<h2>Daftar Pustaka Utama</h2>
+<ol>
+<li><strong>[S-1]</strong> McManamon, P. F. (2019). <em>LiDAR Technologies and Systems</em>. SPIE Press (PM300), Bellingham, WA. ISBN 978-1-5106-2539-6; DOI: <code>10.1117/3.2518254</code>.</li>
+<li><strong>[S-2]</strong> McManamon, P. F. (2015). <em>Field Guide to Lidar</em>. SPIE Press (FG36), Bellingham, WA. ISBN 978-1-62841-654-1.</li>
+<li><strong>[S-3]</strong> Shan, J., &amp; Toth, C. K. (Eds.). (2018). <em>Topographic Laser Ranging and Scanning: Principles and Processing</em> (2nd ed.). CRC Press, Taylor &amp; Francis Group. ISBN 978-1-4987-7227-3.</li>
+<li><strong>[S-4]</strong> International Electrotechnical Commission (IEC). (2014). <em>IEC 60825-1:2014 — Safety of laser products — Part 1: Equipment classification and requirements</em> (Ed. 3.0). Geneva: IEC.</li>
+<li><strong>[S-5]</strong> Piron, F., Morrison, D., Yuce, M. R., &amp; Redoute, J.-M. (2021). A Review of Single-Photon Avalanche Diode Time-of-Flight Imaging Sensor Arrays. <em>IEEE Sensors Journal</em>, 21(11), 12654–12666. DOI: <code>10.1109/JSEN.2020.3039362</code>.</li>
+<li><strong>[S-6]</strong> Liu, Y., &amp; Hu, H. (2025). Integrated Optical Phased Array with 180-Degree Field of View for Solid-State 2D Optical Beam Steering. <em>Journal of Lightwave Technology</em>, 43(13), 6086–6091. DOI: <code>10.1109/JLT.2025.3557369</code>.</li>
+<li><strong>[S-7]</strong> Zhang, M., Wang, Y., Zhang, L., Hu, Q., Zhao, S., Liang, L., Chen, Y., &amp; Qin, L. (2023). Phase-modulated continuous-wave coherent ranging method for optical phased array lidar. <em>Optics Express</em>, 31(4), 6514–6528. DOI: <code>10.1364/OE.477952</code>.</li>
+<li><strong>[S-8]</strong> Zhang, L., Xie, Q., Na, Q., Zhuang, D., Nie, X., Wang, L., Kim, S., Song, J., &amp; Wang, L. (2025). Time-lens-based optical phased array LiDAR for ranging and accuracy enhancement. <em>APL Photonics</em>, 10, 116102. DOI: <code>10.1063/5.0281723</code>.</li>
+</ol>
