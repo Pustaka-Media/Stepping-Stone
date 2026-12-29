@@ -2,5113 +2,3043 @@
 
 <h2>Daftar Bab Buku 21</h2>
 
-<p><strong>Batas Cakupan:</strong> Fotodioda PIN dan APD; modulator Mach-Zehnder; EDFA dan Raman; fungsi dalam link komunikasi. TIDAK membahas desain chip fotonik (dibahas di Buku 22 (Fisika Atom, Molekul, dan Optik))</p>
+<p><strong>Batas Cakupan:</strong> Buku ini memfokuskan bahasan pada komponen aktif fotonik dan serat optik: fotodetektor p-n/PIN/APD/UTC dan TIA, derau shot/termal/SNR/BER/FEC, modulator elektro-optik Pockels/EAM/MZM/IQ/AOM/termo-optik, isolator dan sirkulator magneto-optik, penguat optik EDFA/Raman/SOA serta OSNR, penerima koheren, karakterisasi laboratorium, PIC/CPO, studi kasus, dan keselamatan laser. Pandu gelombang dibahas di Buku 19, dan atenuasi/dispersi dibahas di Buku 20.</p>
+
+<p><strong>Rujukan Utama:</strong> Saleh, B. E. A. &amp; Teich, M. C. (2019) <em>Fundamentals of Photonics</em> (3rd ed., John Wiley &amp; Sons); Agrawal, G. P. (2021) <em>Fiber-Optic Communication Systems</em> (5th ed., John Wiley &amp; Sons); Hecht, E. (2017) <em>Optics</em> (5th ed., Pearson).</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik</h2></summary>
+<summary><h2>Bab 1: Peta Komponen Aktif dalam Sistem Fotonika</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Komponen Fotonik: Detektor, Modulator, dan Penguat Optik" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fotonika dan Serat Optik). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Peta Komponen Aktif dalam Sistem Fotonika melalui rangkaian materi: Peran detektor, modulator, dan penguat pada tautan optik, Antarmuka elektronik-ke-optik (E/O) dan optik-ke-elektronik (O/E), Persyaratan panjang gelombang pita O, C, dan L-band, Parameter kinerja utama: bandwidth, noise figure, dan dynamic range, Kaitan komponen fotonik aktif dengan hasil Buku 19 dan Buku 20.</p>
 
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Peran detektor, modulator, dan penguat pada tautan optik</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memetakan fungsi ketiga komponen aktif utama dari pemancar hingga penerima.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu memetakan fungsi ketiga komponen aktif utama dari pemancar hingga penerima.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Peran detektor, modulator, dan penguat pada tautan optik.</li><li>Alur verifikasi teknis: Identifikasi posisi setiap komponen pada diagram blok tautan; kemudian Hubungkan target kecepatan dan jarak dengan kelas perangkat.</li><li>Titik kendali utama: penguat optik memulihkan daya di tengah jalur tanpa konversi ke listrik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pemancar menghasilkan cahaya termodulasi lewat modulator eksternal atau modulasi langsung; penguat optik memulihkan daya di tengah jalur tanpa konversi ke listrik; fotodetektor mengubah sinyal optik kembali menjadi arus listrik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Identifikasi posisi setiap komponen pada diagram blok tautan; 2. Tentukan domain kerja (optik ke optik atau optik-listrik); 3. Hubungkan target kecepatan dan jarak dengan kelas perangkat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah tautan $400\text{ km}$ memiliki rugi $80\text{ dB}$ dan dibagi $4$ span @ $20\text{ dB}$. Berapa penguat optik sebaris (in-line) yang dibutuhkan? <em>Kunci singkat:</em> $3$ penguat in-line (atau $4$ bila termasuk booster/preamp) masing-masing bergain $20\text{ dB}$. <em>Latihan:</em> Mengapa penguat optik jauh lebih efisien daripada repeater O-E-O pada sistem DWDM?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bab ini memetakan peran komponen aktif tanpa menguraikan teori pandu gelombang pasif (Buku 19).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem holografi merekam amplitudo dan fase sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Subbab pembuka ini menyiapkan landasan teknis langsung menuju <em>Antarmuka elektronik-ke-optik (E/O) dan optik-ke-elektronik (O/E)</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memasang penguat optik di tempat yang seharusnya memakai kompensator dispersi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>B. Antarmuka elektronik-ke-optik (E/O) dan optik-ke-elektronik (O/E)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami parameter dasar efisiensi konversi energi antara foton dan elektron.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memahami parameter dasar efisiensi konversi energi antara foton dan elektron.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Antarmuka elektronik-ke-optik (E/O) dan optik-ke-elektronik (O/E).</li><li>Alur verifikasi teknis: Hitung daya optik per satuan arus listrik untuk pemancar; kemudian Evaluasi keterbatasan bandwidth RF pada kedua antarmuka.</li><li>Titik kendali utama: konversi O/E ditentukan oleh responsivitas fotodetektor ($\text{A/W}$).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Konversi E/O ditentukan oleh efisiensi kemiringan laser ($\text{W/A}$) atau tegangan setengah gelombang modulator ($V_\pi$); konversi O/E ditentukan oleh responsivitas fotodetektor ($\text{A/W}$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung daya optik per satuan arus listrik untuk pemancar; 2. Hitung arus foto per satuan daya optik untuk penerima; 3. Evaluasi keterbatasan bandwidth RF pada kedua antarmuka.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Fotodioda memiliki responsivitas $\mathcal{R} = 0{,}85\text{ A/W}$ dan menerima daya $P = 0{,}20\text{ mW}$. Berapa arus foto $I_p$ yang dihasilkan? <em>Kunci singkat:</em> $I_p = 0{,}85 \times 0{,}20\times 10^{-3} = 170\,\mu\text{A}$. <em>Latihan:</em> Hitung $I_p$ jika daya terima turun menjadi $-20\text{ dBm}$ ($0{,}01\text{ mW}$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas parameter konversi makro tanpa menurunkan probabilitas transisi kuantum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik dengan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: holografi merekam amplitudo dan fase sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik dengan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Peran detektor, modulator, dan penguat pada tautan optik</em> dengan penerapan di <em>Persyaratan panjang gelombang pita O, C, dan L-band</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghitung arus foto penerima dengan memakai efisiensi kuantum eksternal langsung tanpa faktor $q/h\nu$.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>C. Persyaratan panjang gelombang pita O, C, dan L-band</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mencocokkan celah pita semikonduktor dan dopan penguat terhadap jendela serat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu mencocokkan celah pita semikonduktor dan dopan penguat terhadap jendela serat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Persyaratan panjang gelombang pita O, C, dan L-band.</li><li>Alur verifikasi teknis: Hitung panjang gelombang cutoff $\lambda_g = 1.240 / E_g\text{ (eV)}$ dalam $\text{nm}$; kemudian Cocokkan jendela penguatan EDFA terhadap kanal DWDM.</li><li>Langkah penentuan akhir: Cocokkan jendela penguatan EDFA terhadap kanal DWDM.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Diode silikon bekerja baik pada $850\text{ nm}$ (celah pita $1{,}12\text{ eV}$), sedangkan jendela telekomunikasi $1.310\text{–}1.550\text{ nm}$ membutuhkan semikonduktor InGaAs ($\sim 0{,}75\text{ eV}$) dan penguat erbium (EDFA).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hitung panjang gelombang cutoff $\lambda_g = 1.240 / E_g\text{ (eV)}$ dalam $\text{nm}$; 2. Pastikan $\lambda_{operasi} < \lambda_g$ agar foton terserap oleh fotodetektor; 3. Cocokkan jendela penguatan EDFA terhadap kanal DWDM.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Hitung panjang gelombang potong maksimum ($\lambda_g$) silikon ($E_g = 1{,}12\text{ eV}$). <em>Kunci singkat:</em> $\lambda_g = 1.240 / 1{,}12 \approx 1.107\text{ nm}$. <em>Latihan:</em> Dapatkah fotodioda silikon mendeteksi cahaya $1.550\text{ nm}$ secara efisien?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini memetakan pilihan material terhadap pita komunikasi tanpa membahas penumbuhan epitaksi MOCVD.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem holografi merekam amplitudo dan fase sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Antarmuka elektronik-ke-optik (E/O) dan optik-ke-elektronik (O/E)</em> agar siap dipakai pada analisis <em>Parameter kinerja utama: bandwidth, noise figure, dan dynamic range</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih fotodioda silikon murah untuk penerima serat jarak jauh di $1.550\text{ nm}$.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>D. Parameter kinerja utama: bandwidth, noise figure, dan dynamic range</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu membaca spesifikasi inti komponen fotonik pada datasheet sistem kecepatan tinggi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik.</p>
+  <p>Pembaca mampu membaca spesifikasi inti komponen fotonik pada datasheet sistem kecepatan tinggi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Parameter kinerja utama: bandwidth, noise figure, dan dynamic range.</li><li>Alur verifikasi teknis: Bandingkan bandwidth $f_{3dB}$ terhadap laju baud sinyal; kemudian Cek margin linearitas agar bebas distorsi harmonik.</li><li>Titik kendali utama: Noise Figure (NF) mengukur penurunan SNR akibat derau internal.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Bandwidth $3\text{ dB}$ membatasi laju simbol maksimum; Noise Figure (NF) mengukur penurunan SNR akibat derau internal; dynamic range menentukan rentang daya masukan dari batas sensitivitas hingga saturasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Bandingkan bandwidth $f_{3dB}$ terhadap laju baud sinyal; 2. Pastikan $NF$ rendah pada tahap penguat/penerima pertama; 3. Cek margin linearitas agar bebas distorsi harmonik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika sebuah sistem membutuhkan bandwidth $25\text{ GHz}$ dengan tiga tahap seri masing-masing sama, berapa kira-kira bandwidth tiap komponen agar total tetap $\sim 25\text{ GHz}$? <em>Kunci singkat:</em> Tiap komponen perlu $f_{3dB} \approx 25 / \sqrt{2^{1/3}-1} \approx 49\text{ GHz}$. <em>Latihan:</em> Komponen mana dalam rantai penerima yang paling menentukan total noise figure?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas metrik tingkat sistem tanpa membahas derivasi derau kuantum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem holografi merekam amplitudo dan fase sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Agar alur perancangan dari <em>Persyaratan panjang gelombang pita O, C, dan L-band</em> utuh, parameter di sini diteruskan ke <em>Kaitan komponen fotonik aktif dengan hasil Buku 19 dan Buku 20</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memeriksa penguatan (gain) penguat optik tanpa memantau angka noise figure dan daya jenuhnya.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>E. Kaitan komponen fotonik aktif dengan hasil Buku 19 dan Buku 20</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menghubungkan anggaran daya dan dispersi ke pemilihan perangkat aktif.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menghubungkan anggaran daya dan dispersi ke pemilihan perangkat aktif.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Kaitan komponen fotonik aktif dengan hasil Buku 19 dan Buku 20.</li><li>Alur verifikasi teknis: Tarik nilai rugi span, dispersi total, dan $MFD$ dari analisis serat; kemudian Validasi kompatibilitas konektor dan polarisasi (PMF).</li><li>Titik kendali utama: atenuasi menentukan gain EDFA.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Sifat mode serat (Buku 19) menentukan efisiensi kopel ke komponen; atenuasi menentukan gain EDFA; sedangkan dispersi menentukan perlunya modulator eksternal rendah chirp.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Tarik nilai rugi span, dispersi total, dan $MFD$ dari analisis serat; 2. Terjemahkan menjadi target daya Tx, sensitivitas Rx, dan gain penguat; 3. Validasi kompatibilitas konektor dan polarisasi (PMF).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem holografi merekam amplitudo dan fase sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tautan $100\text{ km}$ memiliki rugi $22\text{ dB}$ dan dispersi $1.700\text{ ps/nm}$. Kombinasi tiga komponen aktif mana yang ideal? <em>Kunci singkat:</em> Modulator eksternal MZM/EML (rendah chirp), penguat EDFA ($22\text{ dB}$ gain), dan fotodetektor InGaAs/penerima koheren. <em>Latihan:</em> Mengapa PMF sering dipakai di input modulator MZM $\text{LiNbO}_3$?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini mengintegrasikan keterkaitan antar-buku dalam cabang Fotonika dan Serat Optik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik untuk dipakai pada bab berikutnya, "Bukti dan data mengenai modulator Mach-Zehnder". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: komponen Fotonik: Detektor, Modulator, dan Penguat Optik dengan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Parameter kinerja utama: bandwidth, noise figure, dan dynamic range</em> dan mendasari keputusan pada <em>Efek fotoelektrik internal pada sambungan p-n semikonduktor</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Merancang modul optik terpisah tanpa memeriksa kompatibilitas panjang gelombang dan polarisasi serat.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Bukti dan data mengenai modulator Mach-Zehnder</h2></summary>
+<summary><h2>Bab 2: Fisika Fotodetektor dan Efisiensi Kuantum</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Komponen Fotonik: Detektor, Modulator, dan Penguat Optik" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fotonika dan Serat Optik). Isi bab bergerak melalui pengertian modulator Mach-Zehnder dan kedudukannya dalam bab ini; Mekanisme modulator Mach-Zehnder langkah demi langkah; Bukti, data, dan contoh pendukung modulator Mach-Zehnder; Batas keabsahan dan kegagalan model modulator Mach-Zehnder. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai modulator Mach-Zehnder sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Fisika Fotodetektor dan Efisiensi Kuantum melalui rangkaian materi: Efek fotoelektrik internal pada sambungan p-n semikonduktor, Efisiensi kuantum ($\eta$) dan responsivitas ($\mathcal{R}$), Arus gelap (dark current) dan batas deteksi daya minimum, Waktu transit pembawa muatan dan batas kapasitansi RC, Linearitas, saturasi arus foto, dan Noise Equivalent Power (NEP).</p>
 
   <details>
-  <summary><h3>A. Pengertian modulator Mach-Zehnder dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Efek fotoelektrik internal pada sambungan p-n semikonduktor</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami bagaimana foton diserap untuk membangkitkan pasangan elektron-lubang.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modulator Mach-Zehnder secara tepat dalam rangkaian bukti dan data mengenai modulator Mach-Zehnder. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil modulator Mach-Zehnder dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memahami bagaimana foton diserap untuk membangkitkan pasangan elektron-lubang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian modulator Mach-Zehnder dalam bukti dan data mengenai modulator Mach-Zehnder</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Efek fotoelektrik internal pada sambungan p-n semikonduktor.</li><li>Alur verifikasi teknis: Pastikan $E_{foton} > E_g$ material penyerap; kemudian Hitung koefisien serapan $\alpha(\lambda)$ guna memilih tebal lapisan aktif.</li><li>Langkah penentuan akhir: Hitung koefisien serapan $\alpha(\lambda)$ guna memilih tebal lapisan aktif.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah modulator Mach-Zehnder, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Pembaca dikenalkan pada kosakata pokoknya — modulator Mach-Zehnder — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai modulator Mach-Zehnder, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Foton berenergi $h\nu \ge E_g$ yang masuk ke daerah deplesi membangkitkan pasangan pembawa muatan yang segera dipisahkan medan listrik bias mundur sehingga mengalir sebagai arus foto eksternal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks modulator Mach-Zehnder.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada modulator Mach-Zehnder, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Pastikan $E_{foton} > E_g$ material penyerap; 2. Gunakan bias mundur untuk memperlebar daerah deplesi; 3. Hitung koefisien serapan $\alpha(\lambda)$ guna memilih tebal lapisan aktif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai modulator Mach-Zehnder yang memuat modulator Mach-Zehnder: diketahui dan ditanyakan ditulis lebih dulu, pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding diterapkan pada modulator Mach-Zehnder baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada modulator Mach-Zehnder diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada modulator Mach-Zehnder, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Berapa energi foton cahaya $\lambda = 1.310\text{ nm}$ dalam eV? <em>Kunci singkat:</em> $1.240 / 1.310 \approx 0{,}947\text{ eV}$ (cukup diserap oleh InGaAs dengan $E_g \approx 0{,}75\text{ eV}$). <em>Latihan:</em> Hitung energi foton di $\lambda = 1.550\text{ nm}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai modulator Mach-Zehnder. Ruang subbab berikutnya ("Mekanisme modulator Mach-Zehnder langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas mekanisme serapan p-n dasar tanpa membahas dinamika transit carrier cepat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, modulator Mach-Zehnder meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai modulator Mach-Zehnder. Ke depan, hasilnya diteruskan ke "Mekanisme modulator Mach-Zehnder langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme modulator Mach-Zehnder langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modulator Mach-Zehnder secara tepat dalam rangkaian bukti dan data mengenai modulator Mach-Zehnder. Pada akhir subbab, pembaca sanggup membedakan modulator Mach-Zehnder dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai modulator Mach-Zehnder.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme modulator Mach-Zehnder langkah demi langkah dalam bukti dan data mengenai modulator Mach-Zehnder</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah modulator Mach-Zehnder, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Pembaca dikenalkan pada kosakata pokoknya — modulator Mach-Zehnder — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai modulator Mach-Zehnder, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks modulator Mach-Zehnder.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada modulator Mach-Zehnder, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai modulator Mach-Zehnder yang memuat modulator Mach-Zehnder: diketahui dan ditanyakan ditulis lebih dulu, pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP diterapkan pada modulator Mach-Zehnder baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada modulator Mach-Zehnder diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada modulator Mach-Zehnder, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai modulator Mach-Zehnder. Ruang subbab sebelumnya ("Pengertian modulator Mach-Zehnder dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung modulator Mach-Zehnder") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian modulator Mach-Zehnder dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, modulator Mach-Zehnder kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung modulator Mach-Zehnder", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem orde ikatan setengah kali (nb-na); He2 berorde nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertolak dari <em>Kaitan komponen fotonik aktif dengan hasil Buku 19 dan Buku 20</em>, uraian ini membuka jalan menuju <em>Efisiensi kuantum ($\eta$) dan responsivitas ($\mathcal{R}$)</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada modulator Mach-Zehnder ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengoperasikan fotodetektor telekomunikasi berkecepatan tinggi pada bias nol sehingga kapasitansinya terlalu besar.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung modulator Mach-Zehnder</h3></summary>
+  <summary><h3>B. Efisiensi kuantum ($\eta$) dan responsivitas ($\mathcal{R}$)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menghitung rasio konversi foton menjadi elektron dan arus foto per watt optik.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modulator Mach-Zehnder secara tepat dalam rangkaian bukti dan data mengenai modulator Mach-Zehnder. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai modulator Mach-Zehnder — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menghitung rasio konversi foton menjadi elektron dan arus foto per watt optik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai modulator Mach-Zehnder</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung modulator Mach-Zehnder pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Efisiensi kuantum ($\eta$) dan responsivitas ($\mathcal{R}$).</li><li>Alur verifikasi teknis: Masukkan nilai $\eta$ dan $\lambda$ dalam $\mu\text{m}$; kemudian Kalikan $\mathcal{R}$ dengan daya optik masuk $P$ untuk memperoleh $I_p$.</li><li>Titik kendali utama: responsivitas berhubungan langsung lewat $\mathcal{R} = \eta (q / h\nu) = \eta \lambda(\mu\text{m}) / 1{,}24\text{ A/W}$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti modulator Mach-Zehnder sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Unsur istilah yang menyusunnya (modulator Mach-Zehnder) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai modulator Mach-Zehnder umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Efisiensi kuantum $\eta$ adalah fraksi foton datang yang menghasilkan pasangan elektron-lubang terukur; responsivitas berhubungan langsung lewat $\mathcal{R} = \eta (q / h\nu) = \eta \lambda(\mu\text{m}) / 1{,}24\text{ A/W}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur modulator Mach-Zehnder diringkas oleh pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi modulator Mach-Zehnder pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Masukkan nilai $\eta$ dan $\lambda$ dalam $\mu\text{m}$; 2. Hitung $\mathcal{R} = \eta \lambda / 1{,}24$; 3. Kalikan $\mathcal{R}$ dengan daya optik masuk $P$ untuk memperoleh $I_p$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus modulator Mach-Zehnder dari awal sampai akhir: rumusan soal, penerapan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm pada modulator Mach-Zehnder, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data modulator Mach-Zehnder yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang modulator Mach-Zehnder dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Fotodioda InGaAs memiliki $\eta = 80\%$ pada $\lambda = 1{,}55\,\mu\text{m}$. Hitung responsivitasnya. <em>Kunci singkat:</em> $\mathcal{R} = 0{,}80 \times 1{,}55 / 1{,}24 = 1{,}00\text{ A/W}$. <em>Latihan:</em> Hitung responsivitas di $\lambda = 1{,}31\,\mu\text{m}$ bila $\eta = 80\%$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai modulator Mach-Zehnder. Ruang subbab sebelumnya ("Mekanisme modulator Mach-Zehnder langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model modulator Mach-Zehnder") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas hubungan dasar $\eta$ dan $\mathcal{R}$ tanpa membahas lapisan antirefleksi AR.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme modulator Mach-Zehnder langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, modulator Mach-Zehnder kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model modulator Mach-Zehnder", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil modulator Mach-Zehnder sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model modulator Mach-Zehnder</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modulator Mach-Zehnder secara tepat dalam rangkaian bukti dan data mengenai modulator Mach-Zehnder. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok modulator Mach-Zehnder tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai modulator Mach-Zehnder</li>
-    <li>Pokok kegagalan model modulator Mach-Zehnder pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah modulator Mach-Zehnder, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — modulator Mach-Zehnder — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai modulator Mach-Zehnder. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks modulator Mach-Zehnder.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada modulator Mach-Zehnder, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai modulator Mach-Zehnder yang memuat modulator Mach-Zehnder: diketahui dan ditanyakan ditulis lebih dulu, pakem holografi merekam amplitudo dan fase sekaligus diterapkan pada modulator Mach-Zehnder baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada modulator Mach-Zehnder diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada modulator Mach-Zehnder, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai modulator Mach-Zehnder. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung modulator Mach-Zehnder") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan modulator Mach-Zehnder") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung modulator Mach-Zehnder" sebagai bekal masuk; tanpa bekal itu, modulator Mach-Zehnder kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan modulator Mach-Zehnder", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan modulator Mach-Zehnder</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modulator Mach-Zehnder secara tepat dalam rangkaian bukti dan data mengenai modulator Mach-Zehnder. Pada akhir subbab, pembaca sanggup membedakan modulator Mach-Zehnder dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai modulator Mach-Zehnder.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan modulator Mach-Zehnder dalam bukti dan data mengenai modulator Mach-Zehnder</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: modulator Mach-Zehnder dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Pembaca dikenalkan pada kosakata pokoknya — modulator Mach-Zehnder — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai modulator Mach-Zehnder, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada modulator Mach-Zehnder bertumpu pada pakem cabang ini: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal modulator Mach-Zehnder dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai modulator Mach-Zehnder diambil kasus yang memuat modulator Mach-Zehnder, lalu modulator Mach-Zehnder dikerjakan mengikuti pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data modulator Mach-Zehnder dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga modulator Mach-Zehnder harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai modulator Mach-Zehnder. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model modulator Mach-Zehnder") dan subbab berikutnya ("Sintesis sementara mengenai modulator Mach-Zehnder") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model modulator Mach-Zehnder" sebagai bekal masuk; tanpa bekal itu, modulator Mach-Zehnder kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai modulator Mach-Zehnder", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai modulator Mach-Zehnder dengan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Efek fotoelektrik internal pada sambungan p-n semikonduktor</em> dengan penerapan di <em>Arus gelap (dark current) dan batas deteksi daya minimum</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada modulator Mach-Zehnder, kekeliruan khas pembaca adalah tertukar antara modulator Mach-Zehnder dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira responsivitas bernilai tetap di semua panjang gelombang meskipun $\eta$ sama.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai modulator Mach-Zehnder</h3></summary>
+  <summary><h3>C. Arus gelap (dark current) dan batas deteksi daya minimum</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengevaluasi arus bocor termal yang mengalir ketika tidak ada cahaya sama sekali.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modulator Mach-Zehnder secara tepat dalam rangkaian bukti dan data mengenai modulator Mach-Zehnder. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok modulator Mach-Zehnder tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu mengevaluasi arus bocor termal yang mengalir ketika tidak ada cahaya sama sekali.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai modulator Mach-Zehnder dalam bukti dan data mengenai modulator Mach-Zehnder</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dimensi hitung terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Arus gelap (dark current) dan batas deteksi daya minimum.</li><li>Alur verifikasi teknis: Baca nilai $I_d$ pada suhu ruang $25^\circ\text{C}$; kemudian Bandingkan $I_d$ terhadap arus foto sinyal minimum.</li><li>Langkah penentuan akhir: Bandingkan $I_d$ terhadap arus foto sinyal minimum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah modulator Mach-Zehnder, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Unsur istilah yang menyusunnya (modulator Mach-Zehnder) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai modulator Mach-Zehnder umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pembawa muatan yang dibangkitkan secara termal di daerah deplesi menghasilkan arus gelap $I_d$ yang membatasi sensitivitas detektor, terutama pada suhu tinggi dan material bercelah pita sempit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks modulator Mach-Zehnder.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada modulator Mach-Zehnder, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Baca nilai $I_d$ pada suhu ruang $25^\circ\text{C}$; 2. Ingat bahwa $I_d$ kira-kira berlipat ganda tiap kenaikan suhu $10^\circ\text{C}$; 3. Bandingkan $I_d$ terhadap arus foto sinyal minimum.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai modulator Mach-Zehnder yang memuat modulator Mach-Zehnder: diketahui dan ditanyakan ditulis lebih dulu, pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis diterapkan pada modulator Mach-Zehnder baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada modulator Mach-Zehnder diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada modulator Mach-Zehnder, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Fotodioda memiliki $I_d = 10\text{ nA}$ pada $25^\circ\text{C}$. Perkirakan $I_d$ jika suhu naik ke $55^\circ\text{C}$ ($+30^\circ\text{C}$). <em>Kunci singkat:</em> $10 \times 2^3 = 80\text{ nA}$. <em>Latihan:</em> Mengapa pendinginan termoelektrik (TEC) kadang dipakai pada detektor inframerah ultra-sensitif?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai modulator Mach-Zehnder. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan modulator Mach-Zehnder") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas arus gelap dasar tanpa membahas noise figure rangkaian TIA.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan modulator Mach-Zehnder" sebagai bekal masuk; tanpa bekal itu, modulator Mach-Zehnder kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai modulator Mach-Zehnder untuk dipakai pada bab berikutnya, "Keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Efisiensi kuantum ($\eta$) dan responsivitas ($\mathcal{R}$)</em> agar siap dipakai pada analisis <em>Waktu transit pembawa muatan dan batas kapasitansi RC</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan lonjakan arus gelap saat mengoperasikan detektor di dalam rak panas $60^\circ\text{C}$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Waktu transit pembawa muatan dan batas kapasitansi RC</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menyeimbangkan ketebalan lapisan aktif antara efisiensi kuantum tinggi dan kecepatan tinggi.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyeimbangkan ketebalan lapisan aktif antara efisiensi kuantum tinggi dan kecepatan tinggi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Ruang lingkup konsep: Waktu transit pembawa muatan dan batas kapasitansi RC.</li><li>Alur verifikasi teknis: Hitung waktu transit $t_{tr} = W / v_{sat}$; kemudian Optimalkan ketebalan $W$ agar kedua batas seimbang.</li><li>Titik kendali utama: lapisan tipis cepat tetapi memperbesar kapasitansi sambungan $C_j$ yang membatasi konstanta waktu $RC$.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Lapisan deplesi tebal meningkatkan penyerapan ($\eta$) tetapi memperpanjang waktu transit elektron; lapisan tipis cepat tetapi memperbesar kapasitansi sambungan $C_j$ yang membatasi konstanta waktu $RC$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung waktu transit $t_{tr} = W / v_{sat}$; 2. Hitung frekuensi potong RC $f_{RC} = 1 / (2\pi R_L C_j)$; 3. Optimalkan ketebalan $W$ agar kedua batas seimbang.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Fotodetektor memiliki $C_j = 0{,}2\text{ pF}$ terhubung ke beban $R_L = 50\,\Omega$. Hitung batas bandwidth RC ($f_{3dB}$). <em>Kunci singkat:</em> $1 / (2\pi \times 50 \times 0{,}2\times 10^{-12}) \approx 15{,}9\text{ GHz}$. <em>Latihan:</em> Berapa $f_{3dB}$ bila $C_j$ diturunkan menjadi $0{,}05\text{ pF}$?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini membahas kompromi transit-RC dasar tanpa membahas waveguide photodiode 100G.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Agar alur perancangan dari <em>Arus gelap (dark current) dan batas deteksi daya minimum</em> utuh, parameter di sini diteruskan ke <em>Linearitas, saturasi arus foto, dan Noise Equivalent Power (NEP)</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memperbesar area aktif detektor demi mudah diselaraskan serat hingga bandwidth jatuh drastis.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Linearitas, saturasi arus foto, dan Noise Equivalent Power (NEP)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menentukan rentang daya kerja akurat antara lantai derau dan batas saturasi.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan rentang daya kerja akurat antara lantai derau dan batas saturasi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Ruang lingkup konsep: Linearitas, saturasi arus foto, dan Noise Equivalent Power (NEP).</li><li>Alur verifikasi teknis: Hitung daya derau minimum $P_{min} = NEP \cdot \sqrt{B}$; kemudian Pastikan arus puncak di bawah ambang saturasi.</li><li>Titik kendali utama: pada daya sangat tinggi, efek space-charge menekan medan listrik dan menjenuhkan arus.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>NEP adalah daya optik masukan yang menghasilkan $SNR = 1$ pada bandwidth $1\text{ Hz}$ (satuan $\text{W}/\sqrt{\text{Hz}}$); pada daya sangat tinggi, efek space-charge menekan medan listrik dan menjenuhkan arus.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung daya derau minimum $P_{min} = NEP \cdot \sqrt{B}$; 2. Pastikan daya kerja sinyal jauh di atas $P_{min}$ untuk target SNR; 3. Pastikan arus puncak di bawah ambang saturasi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Detektor memiliki $NEP = 10^{-13}\text{ W}/\sqrt{\text{Hz}}$ pada bandwidth $B = 100\text{ MHz}$. Hitung daya minimum $P_{min}$. <em>Kunci singkat:</em> $10^{-13} \times \sqrt{10^8} = 10^{-9}\text{ W} = 1\text{ nW}$ ($-60\text{ dBm}$). <em>Latihan:</em> Hitung $P_{min}$ bila bandwidth dipersempit menjadi $1\text{ MHz}$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini membahas metrik NEP dasar tanpa membahas analisis Q-factor digital (Bab 4).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Analisis teknis di subbab ini melengkapi <em>Waktu transit pembawa muatan dan batas kapasitansi RC</em> dan mendasari keputusan pada <em>Struktur fotodioda PIN dan keunggulan lapisan intrinsik</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan nilai NEP $1\text{ Hz}$ langsung tanpa mengalikannya dengan akar bandwidth penerima.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 3: Fotodioda PIN, APD, dan Fotodetektor Kecepatan Tinggi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Komponen Fotonik: Detektor, Modulator, dan Penguat Optik" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fotonika dan Serat Optik). Isi bab bergerak melalui besaran penentu dan hubungan dasar fungsi dalam link komunikasi; Bukti, data, dan contoh pendukung fungsi dalam link komunikasi; Salah tafsir yang lazim mengenai fungsi dalam link komunikasi; Sejarah singkat pemahaman tentang fungsi dalam link komunikasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Fotodioda PIN, APD, dan Fotodetektor Kecepatan Tinggi melalui rangkaian materi: Struktur fotodioda PIN dan keunggulan lapisan intrinsik, Avalanche Photodiode (APD) dan faktor penguatan internal ($M$), Excess noise factor ($F(M)$) dan rasio ionisasi ($k_A$) pada APD, Detektor UTC (Uni-Traveling-Carrier) dan Waveguide Photodiode, Transimpedance Amplifier (TIA) sebagai pasangan wajib fotodetektor.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar fungsi dalam link komunikasi</h3></summary>
+  <summary><h3>A. Struktur fotodioda PIN dan keunggulan lapisan intrinsik</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami mengapa menyisipkan lapisan intrinsik (i) memperbaiki efisiensi dan kecepatan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi dalam link komunikasi secara tepat dalam rangkaian keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan fungsi dalam link komunikasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini.</p>
+  <p>Pembaca mampu memahami mengapa menyisipkan lapisan intrinsik (i) memperbaiki efisiensi dan kecepatan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar fungsi dalam link komunikasi pada subbab ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Struktur fotodioda PIN dan keunggulan lapisan intrinsik.</li><li>Alur verifikasi teknis: Bandingkan ketebalan deplesi PIN terhadap p-n biasa; kemudian Gunakan PIN untuk tautan jarak pendek-menengah yang hemat biaya.</li><li>Langkah penentuan akhir: Gunakan PIN untuk tautan jarak pendek-menengah yang hemat biaya.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fungsi dalam link komunikasi dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — holografi merekam amplitudo dan fase sekaligus. Unsur istilah yang menyusunnya (fungsi dalam link komunikasi) diurai lebih dulu, sebab kekeliruan pada keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Lapisan intrinsik lebar di antara semikonduktor p+ dan n+ menampung hampir seluruh medan listrik bias mundur sehingga lebih banyak foton terserap dengan kapasitansi sambungan yang jauh lebih rendah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fungsi dalam link komunikasi bertumpu pada pakem cabang ini: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fungsi dalam link komunikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Bandingkan ketebalan deplesi PIN terhadap p-n biasa; 2. Evaluasi linearitas arus terhadap daya optik masuk; 3. Gunakan PIN untuk tautan jarak pendek-menengah yang hemat biaya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini diambil kasus yang memuat fungsi dalam link komunikasi, lalu fungsi dalam link komunikasi dikerjakan mengikuti pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fungsi dalam link komunikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fungsi dalam link komunikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika penyisipan lapisan intrinsik menaikkan ketebalan deplesi dari $0{,}5\,\mu\text{m}$ menjadi $2{,}5\,\mu\text{m}$, bagaimana perubahan kapasitansi sambungan $C_j = \varepsilon A / W$? <em>Kunci singkat:</em> Kapasitansi turun $5$ kali lipat sehingga bandwidth RC naik $5$ kali lipat. <em>Latihan:</em> Apa kelemahan utama PIN dibanding APD pada jarak sangat jauh?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung fungsi dalam link komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas struktur PIN dasar tanpa membahas desain packaging coaxial TO-can.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fungsi dalam link komunikasi meletakkan bekal bagi seluruh rangkaian keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung fungsi dalam link komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini dengan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bertolak dari <em>Linearitas, saturasi arus foto, dan Noise Equivalent Power (NEP)</em>, uraian ini membuka jalan menuju <em>Avalanche Photodiode (APD) dan faktor penguatan internal ($M$)</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada fungsi dalam link komunikasi, kekeliruan khas pembaca adalah tertukar antara fungsi dalam link komunikasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memilih PIN standar pada tautan panjang tanpa penguat di mana sensitivitas jauh lebih baik dicapai APD.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung fungsi dalam link komunikasi</h3></summary>
+  <summary><h3>B. Avalanche Photodiode (APD) dan faktor penguatan internal ($M$)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menghitung penguatan arus internal akibat ionisasi tumbukan elektron di medan tinggi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi dalam link komunikasi secara tepat dalam rangkaian keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fungsi dalam link komunikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menghitung penguatan arus internal akibat ionisasi tumbukan elektron di medan tinggi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung fungsi dalam link komunikasi pada subbab ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dimensi hitung terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Avalanche Photodiode (APD) dan faktor penguatan internal ($M$).</li><li>Alur verifikasi teknis: Kendalikan tegangan bias APD sangat stabil terhadap suhu; kemudian Perhitungkan faktor derau berlebih (excess noise factor $F(M)$).</li><li>Langkah penentuan akhir: Perhitungkan faktor derau berlebih (excess noise factor $F(M)$).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fungsi dalam link komunikasi dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Unsur istilah yang menyusunnya (fungsi dalam link komunikasi) diurai lebih dulu, sebab kekeliruan pada keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>APD bekerja dekat tegangan tembus (breakdown) sehingga elektron terakselerasi cukup kuat untuk membebaskan elektron baru (avalanche), menghasilkan faktor penguatan $M$ (umumnya $10\text{–}30$ untuk InGaAs) yang meningkatkan sensitivitas penerima $5\text{–}10\text{ dB}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fungsi dalam link komunikasi bertumpu pada pakem cabang ini: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fungsi dalam link komunikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Kendalikan tegangan bias APD sangat stabil terhadap suhu; 2. Hitung responsivitas efektif $\mathcal{R}_{APD} = M \cdot \mathcal{R}$; 3. Perhitungkan faktor derau berlebih (excess noise factor $F(M)$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini diambil kasus yang memuat fungsi dalam link komunikasi, lalu fungsi dalam link komunikasi dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fungsi dalam link komunikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fungsi dalam link komunikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>APD memiliki $\mathcal{R} = 0{,}8\text{ A/W}$ dan dioperasikan pada penguatan $M = 15$. Berapa arus foto untuk daya masuk $10\,\mu\text{W}$? <em>Kunci singkat:</em> $I_p = 15 \times 0{,}8 \times 10\,\mu\text{W} = 120\,\mu\text{A}$. <em>Latihan:</em> Mengapa menaikkan $M$ setinggi mungkin ($>50$) justru dapat menurunkan SNR?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar fungsi dalam link komunikasi") dan subbab berikutnya ("Salah tafsir yang lazim mengenai fungsi dalam link komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas prinsip penguatan APD tanpa membahas kompensasi bias termal otomatis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar fungsi dalam link komunikasi" sebagai bekal masuk; tanpa bekal itu, fungsi dalam link komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai fungsi dalam link komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini dengan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai fungsi dalam link komunikasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi dalam link komunikasi secara tepat dalam rangkaian keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fungsi dalam link komunikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai fungsi dalam link komunikasi dalam keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fungsi dalam link komunikasi sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Unsur istilah yang menyusunnya (fungsi dalam link komunikasi) diurai lebih dulu, sebab kekeliruan pada keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fungsi dalam link komunikasi diringkas oleh pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fungsi dalam link komunikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fungsi dalam link komunikasi dari awal sampai akhir: rumusan soal, penerapan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P pada fungsi dalam link komunikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fungsi dalam link komunikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fungsi dalam link komunikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung fungsi dalam link komunikasi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang fungsi dalam link komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung fungsi dalam link komunikasi" sebagai bekal masuk; tanpa bekal itu, fungsi dalam link komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang fungsi dalam link komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fungsi dalam link komunikasi sebagai bahan mentahnya.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Struktur fotodioda PIN dan keunggulan lapisan intrinsik</em> dengan penerapan di <em>Excess noise factor ($F(M)$) dan rasio ionisasi ($k_A$) pada APD</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada fungsi dalam link komunikasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memasang tegangan bias terlalu tinggi tanpa kendali suhu sehingga APD mengalami breakdown merusak.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang fungsi dalam link komunikasi</h3></summary>
+  <summary><h3>C. Excess noise factor ($F(M)$) dan rasio ionisasi ($k_A$) pada APD</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami mengapa silikon unggul secara derau dibanding InGaAs pada operasi APD.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi dalam link komunikasi secara tepat dalam rangkaian keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fungsi dalam link komunikasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu memahami mengapa silikon unggul secara derau dibanding InGaAs pada operasi APD.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang fungsi dalam link komunikasi dalam keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Excess noise factor ($F(M)$) dan rasio ionisasi ($k_A$) pada APD.</li><li>Alur verifikasi teknis: Cek nilai $k_A$ material semikonduktor; kemudian Pilih $M$ optimal di mana penguatan mengalahkan kenaikan derau termal.</li><li>Titik kendali utama: silikon memiliki rasio ionisasi kecil ($k_A \approx 0{,}02$), sedangkan InGaAs lebih besar ($k_A \approx 0{,}5\text{–}0{,}7$).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fungsi dalam link komunikasi sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Unsur istilah yang menyusunnya (fungsi dalam link komunikasi) diurai lebih dulu, sebab kekeliruan pada keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Sifat acak proses avalanche memunculkan derau tambahan $F(M) = k_A M + (1 - k_A)(2 - 1/M)$; silikon memiliki rasio ionisasi kecil ($k_A \approx 0{,}02$), sedangkan InGaAs lebih besar ($k_A \approx 0{,}5\text{–}0{,}7$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fungsi dalam link komunikasi diringkas oleh pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fungsi dalam link komunikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Cek nilai $k_A$ material semikonduktor; 2. Hitung $F(M)$ pada target $M$; 3. Pilih $M$ optimal di mana penguatan mengalahkan kenaikan derau termal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fungsi dalam link komunikasi dari awal sampai akhir: rumusan soal, penerapan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis pada fungsi dalam link komunikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fungsi dalam link komunikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fungsi dalam link komunikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk $M = 10$, bandingkan $F(M)$ antara silikon ($k_A = 0{,}02$) dan InGaAs ($k_A = 0{,}5$). <em>Kunci singkat:</em> Silikon: $0{,}2 + 0{,}98(1{,}9) \approx 2{,}06$; InGaAs: $5{,}0 + 0{,}5(1{,}9) = 5{,}95$. <em>Latihan:</em> Apa dampak $F(M)$ lebih besar pada sensitivitas penerima?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai fungsi dalam link komunikasi") dan subbab berikutnya ("Sintesis sementara mengenai fungsi dalam link komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas model McIntyre dasar tanpa menurunkan distribusi statistik avalanche.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai fungsi dalam link komunikasi" sebagai bekal masuk; tanpa bekal itu, fungsi dalam link komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai fungsi dalam link komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fungsi dalam link komunikasi sebagai bahan mentahnya.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Avalanche Photodiode (APD) dan faktor penguatan internal ($M$)</em> agar siap dipakai pada analisis <em>Detektor UTC (Uni-Traveling-Carrier) dan Waveguide Photodiode</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan penguatan internal $M$ bebas derau sama sekali seperti pengali matematis ideal.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai fungsi dalam link komunikasi</h3></summary>
+  <summary><h3>D. Detektor UTC (Uni-Traveling-Carrier) dan Waveguide Photodiode</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengenal arsitektur detektor bandwidth $>40\text{–}100\text{ GHz}$ modern.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi dalam link komunikasi secara tepat dalam rangkaian keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan fungsi dalam link komunikasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini.</p>
+  <p>Pembaca mampu mengenal arsitektur detektor bandwidth $>40\text{–}100\text{ GHz}$ modern.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai fungsi dalam link komunikasi dalam keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Detektor UTC (Uni-Traveling-Carrier) dan Waveguide Photodiode.</li><li>Alur verifikasi teknis: Identifikasi arah datang cahaya (surface-illuminated vs edge/waveguide); kemudian Pilih untuk sistem 100G–400G koheren.</li><li>Titik kendali utama: waveguide photodiode memisahkan arah serapan cahaya (memanjang) dari arah kumpul arus (tipis).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fungsi dalam link komunikasi sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — fungsi dalam link komunikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada fotodioda UTC, hanya elektron (yang berkecepatan tinggi) yang melintasi zona deplesi, bukan lubang lambat; waveguide photodiode memisahkan arah serapan cahaya (memanjang) dari arah kumpul arus (tipis).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fungsi dalam link komunikasi diringkas oleh pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fungsi dalam link komunikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Identifikasi arah datang cahaya (surface-illuminated vs edge/waveguide); 2. Evaluasi daya jenuh tinggi dan bandwidth $>50\text{ GHz}$; 3. Pilih untuk sistem 100G–400G koheren.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fungsi dalam link komunikasi dari awal sampai akhir: rumusan soal, penerapan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen pada fungsi dalam link komunikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fungsi dalam link komunikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fungsi dalam link komunikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Mengapa desain UTC-PD menghasilkan bandwidth dan daya keluaran jauh lebih tinggi dibanding PIN biasa? <em>Kunci singkat:</em> Karena menghilangkan kontribusi transit lubang (hole) yang jauh lebih lambat dari elektron. <em>Latihan:</em> Apa keuntungan utama waveguide photodiode dibanding iluminasi permukaan biasa?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang fungsi dalam link komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini memperkenalkan detektor ultra-cepat tanpa membahas proses fabrikasi mesa sub-mikron.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang fungsi dalam link komunikasi" sebagai bekal masuk; tanpa bekal itu, fungsi dalam link komunikasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan fungsi dalam link komunikasi dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Teknik analisis terkait EDFA dan Raman". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fungsi dalam link komunikasi sebagai bahan mentahnya.</p>
+  <p>Agar alur perancangan dari <em>Excess noise factor ($F(M)$) dan rasio ionisasi ($k_A$) pada APD</em> utuh, parameter di sini diteruskan ke <em>Transimpedance Amplifier (TIA) sebagai pasangan wajib fotodetektor</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih fotodioda permukaan biasa area besar untuk modul penerima $100\text{ Gbaud}$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Transimpedance Amplifier (TIA) sebagai pasangan wajib fotodetektor</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengkonversi arus foto lemah menjadi tegangan sinyal bersih berbandwidth lebar.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengkonversi arus foto lemah menjadi tegangan sinyal bersih berbandwidth lebar.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Ruang lingkup konsep: Transimpedance Amplifier (TIA) sebagai pasangan wajib fotodetektor.</li><li>Alur verifikasi teknis: Baca nilai penguatan transimpedansi $R_f$ (satuan $\Omega$ atau $\text{dB}\Omega$); kemudian Evaluasi kompromi antara derau termal $R_f$ besar dan bandwidth.</li><li>Langkah penentuan akhir: Evaluasi kompromi antara derau termal $R_f$ besar dan bandwidth.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rangkaian TIA mengubah arus foto $I_p$ menjadi tegangan keluaran $V_{out} = -I_p R_f$ dengan impedansi masukan rendah sehingga konstanta waktu RC di simpul fotodioda tetap kecil.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Baca nilai penguatan transimpedansi $R_f$ (satuan $\Omega$ atau $\text{dB}\Omega$); 2. Hitung tegangan keluaran $V_{out} = I_p \cdot R_f$; 3. Evaluasi kompromi antara derau termal $R_f$ besar dan bandwidth.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Arus foto $I_p = 50\,\mu\text{A}$ masuk ke TIA dengan $R_f = 2\text{ k}\Omega$. Berapa tegangan keluaran $V_{out}$? <em>Kunci singkat:</em> $50 \times 10^{-6} \times 2.000 = 0{,}10\text{ V}$ ($100\text{ mV}$). <em>Latihan:</em> Berapa $V_{out}$ bila $I_p$ naik menjadi $500\,\mu\text{A}$?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini membahas fungsi blok TIA tanpa membahas stabilitas fasa loop penguat operasional.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Analisis teknis di subbab ini melengkapi <em>Detektor UTC (Uni-Traveling-Carrier) dan Waveguide Photodiode</em> dan mendasari keputusan pada <em>Derau shot (kuantum) dan derau termal (Johnson-Nyquist) penerima</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghubungkan fotodioda langsung ke resistor beban besar $10\text{ k}\Omega$ pada kecepatan gigabit sehingga sinyal terintegrasi rusak.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Teknik analisis terkait EDFA dan Raman</h2></summary>
+<summary><h2>Bab 4: Derau Penerima Optik, SNR, BER, dan Sensitivitas</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Komponen Fotonik: Detektor, Modulator, dan Penguat Optik" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fotonika dan Serat Optik). Isi bab bergerak melalui pengertian EDFA dan Raman dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung EDFA dan Raman; Batas keabsahan dan kegagalan model EDFA dan Raman; Perbandingan dengan pendekatan lain dalam EDFA dan Raman. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait EDFA dan Raman sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Derau Penerima Optik, SNR, BER, dan Sensitivitas melalui rangkaian materi: Derau shot (kuantum) dan derau termal (Johnson-Nyquist) penerima, Signal-to-Noise Ratio (SNR) dan batas kuantum ideal, Faktor $Q$ dan hubungannya dengan Bit Error Rate (BER), Perbandingan sensitivitas penerima PIN vs APD pada laju 10G, Pengaruh Forward Error Correction (FEC) terhadap penguatan koding.</p>
 
   <details>
-  <summary><h3>A. Pengertian EDFA dan Raman dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Derau shot (kuantum) dan derau termal (Johnson-Nyquist) penerima</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu membedakan batas derau sinyal cahaya dari derau elektronik rangkaian beban.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian teknik analisis terkait EDFA dan Raman. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EDFA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu membedakan batas derau sinyal cahaya dari derau elektronik rangkaian beban.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian EDFA dalam teknik analisis terkait EDFA dan Raman</li>
-    <li>Pokok raman pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Derau shot (kuantum) dan derau termal (Johnson-Nyquist) penerima.</li><li>Alur verifikasi teknis: Hitung $\sigma_s^2$ untuk daya masuk dan bandwidth $B$; kemudian Bandingkan mana yang paling besar membatasi SNR.</li><li>Titik kendali utama: pada penerima PIN biasa, derau termal umumnya jauh mendominasi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EDFA dan Raman dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — EDFA; raman — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait EDFA dan Raman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Variansi arus derau shot adalah $\sigma_s^2 = 2 q (I_p + I_d) B$, sedangkan derau termal resistor beban adalah $\sigma_T^2 = (4 k_B T / R_L) F_n B$; pada penerima PIN biasa, derau termal umumnya jauh mendominasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EDFA dan Raman bertumpu pada pakem cabang ini: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EDFA dan Raman dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung $\sigma_s^2$ untuk daya masuk dan bandwidth $B$; 2. Hitung $\sigma_T^2$ pada suhu $300\text{ K}$; 3. Bandingkan mana yang paling besar membatasi SNR.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait EDFA dan Raman diambil kasus yang memuat EDFA, lalu EDFA dan Raman dikerjakan mengikuti pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EDFA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EDFA dan Raman harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Resistor beban $R_L = 50\,\Omega$ pada $T = 300\text{ K}$ ($4k_B T \approx 1{,}66 \times 10^{-20}\text{ J}$) dan $B = 10\text{ GHz}$. Hitung $\sigma_T$ (arus derau termal RMS, $F_n = 1$). <em>Kunci singkat:</em> $\sigma_T^2 = 3{,}31 \times 10^{-12}\text{ A}^2 \Rightarrow \sigma_T \approx 1{,}82\,\mu\text{A}$. <em>Latihan:</em> Berapa $\sigma_T$ bila $R_L$ dinaikkan ke $500\,\Omega$?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait EDFA dan Raman. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas dua sumber derau penerima fundamental tanpa membahas derau ASE EDFA (Bab 8).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, EDFA dan Raman meletakkan bekal bagi seluruh rangkaian teknik analisis terkait EDFA dan Raman. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung EDFA dan Raman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait EDFA dan Raman dengan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bertolak dari <em>Transimpedance Amplifier (TIA) sebagai pasangan wajib fotodetektor</em>, uraian ini membuka jalan menuju <em>Signal-to-Noise Ratio (SNR) dan batas kuantum ideal</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan derau termal TIA ketika menghitung sensitivitas penerima PIN kecepatan tinggi.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung EDFA dan Raman</h3></summary>
+  <summary><h3>B. Signal-to-Noise Ratio (SNR) dan batas kuantum ideal</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menghitung SNR listrik penerima dan batas minimum foton per bit ideal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian teknik analisis terkait EDFA dan Raman. Pada akhir subbab, pembaca sanggup membedakan EDFA dari raman dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait EDFA dan Raman.</p>
+  <p>Pembaca mampu menghitung SNR listrik penerima dan batas minimum foton per bit ideal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait EDFA dan Raman</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung EDFA pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Signal-to-Noise Ratio (SNR) dan batas kuantum ideal.</li><li>Alur verifikasi teknis: Hitung arus sinyal $I_p = \mathcal{R} P$; kemudian Ubah ke desibel $SNR_{dB} = 10\log_{10}(SNR)$.</li><li>Titik kendali utama: pada batas shot-noise ideal tanpa derau termal, deteksi biner memerlukan minimal sekitar $10$ foton/bit untuk $BER = 10^{-9}$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EDFA dan Raman, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Unsur istilah yang menyusunnya (EDFA; raman) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait EDFA dan Raman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>SNR listrik dihitung dari rasio daya sinyal terhadap total derau: $SNR = I_p^2 / (\sigma_s^2 + \sigma_T^2)$; pada batas shot-noise ideal tanpa derau termal, deteksi biner memerlukan minimal sekitar $10$ foton/bit untuk $BER = 10^{-9}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EDFA dan Raman.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EDFA dan Raman, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hitung arus sinyal $I_p = \mathcal{R} P$; 2. Jumlahkan seluruh variansi derau ($\sigma_s^2 + \sigma_T^2$); 3. Ubah ke desibel $SNR_{dB} = 10\log_{10}(SNR)$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait EDFA dan Raman yang memuat EDFA: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen diterapkan pada EDFA dan Raman baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EDFA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EDFA dan Raman, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Arus sinyal $I_p = 50\,\mu\text{A}$ dan total derau RMS $\sigma = 5\,\mu\text{A}$. Hitung SNR linier dan dB. <em>Kunci singkat:</em> $SNR = (50/5)^2 = 100$ ($20\text{ dB}$). <em>Latihan:</em> Berapa dB SNR bila arus sinyal naik menjadi $100\,\mu\text{A}$?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait EDFA dan Raman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian EDFA dan Raman dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas SNR biner OOK tanpa membahas teori kapasitas Shannon kanal koheren.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian EDFA dan Raman dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model EDFA dan Raman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Derau shot (kuantum) dan derau termal (Johnson-Nyquist) penerima</em> dengan penerapan di <em>Faktor $Q$ dan hubungannya dengan Bit Error Rate (BER)</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung $SNR_{dB}$ dengan $10\log_{10}(I_p / \sigma)$ alih-alih $20\log_{10}(I_p / \sigma)$.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model EDFA dan Raman</h3></summary>
+  <summary><h3>C. Faktor $Q$ dan hubungannya dengan Bit Error Rate (BER)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengkonversi kualitas pembukaan diagram mata menjadi tingkat kesalahan bit.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian teknik analisis terkait EDFA dan Raman. Pada akhir subbab, pembaca sanggup membedakan EDFA dari raman dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait EDFA dan Raman.</p>
+  <p>Pembaca mampu mengkonversi kualitas pembukaan diagram mata menjadi tingkat kesalahan bit.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait EDFA dan Raman</li>
-    <li>Pokok kegagalan model EDFA pada subbab ini</li>
-    <li>Pokok raman pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Faktor $Q$ dan hubungannya dengan Bit Error Rate (BER).</li><li>Alur verifikasi teknis: Hitung rata-rata dan simpangan baku level bit '1' dan bit '0'; kemudian Evaluasi BER (atau bandingkan terhadap ambang FEC $BER \approx 10^{-3}$).</li><li>Titik kendali utama: nilai acuan klasik $Q = 6$ menghasilkan $BER \approx 10^{-9}$ dan $Q = 7$ memberi $BER \approx 10^{-12}$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EDFA dan Raman dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Unsur istilah yang menyusunnya (EDFA; raman) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait EDFA dan Raman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada derau Gaussian biner, $Q = (I_1 - I_0) / (\sigma_1 + \sigma_0)$ dan $BER \approx (1 / (Q\sqrt{2\pi})) e^{-Q^2/2}$; nilai acuan klasik $Q = 6$ menghasilkan $BER \approx 10^{-9}$ dan $Q = 7$ memberi $BER \approx 10^{-12}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EDFA dan Raman bertumpu pada pakem cabang ini: orde ikatan setengah kali (nb-na); He2 berorde nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EDFA dan Raman dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung rata-rata dan simpangan baku level bit '1' dan bit '0'; 2. Hitung faktor $Q$; 3. Evaluasi BER (atau bandingkan terhadap ambang FEC $BER \approx 10^{-3}$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait EDFA dan Raman diambil kasus yang memuat EDFA, lalu EDFA dan Raman dikerjakan mengikuti pakem holografi merekam amplitudo dan fase sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EDFA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EDFA dan Raman harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika $I_1 = 120\,\mu\text{A}$, $I_0 = 0$, dan $\sigma_1 = \sigma_0 = 10\,\mu\text{A}$, hitung faktor $Q$ dan perkiraan BER. <em>Kunci singkat:</em> $Q = 120 / 20 = 6{,}0 \Rightarrow BER \approx 10^{-9}$. <em>Latihan:</em> Berapa $Q$ jika derau meningkat menjadi $12\,\mu\text{A}$?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait EDFA dan Raman. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung EDFA dan Raman") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas estimasi BER analitis NRZ tanpa membahas kurva koreksi FEC RS/LDPC.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung EDFA dan Raman" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam EDFA dan Raman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait EDFA dan Raman dengan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Signal-to-Noise Ratio (SNR) dan batas kuantum ideal</em> agar siap dipakai pada analisis <em>Perbandingan sensitivitas penerima PIN vs APD pada laju 10G</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan batas BER pra-FEC sistem modern ($10^{-2}$–$10^{-3}$) dengan batas klasik $10^{-12}$.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam EDFA dan Raman</h3></summary>
+  <summary><h3>D. Perbandingan sensitivitas penerima PIN vs APD pada laju 10G</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengevaluasi keuntungan jarak tautan dari pemakaian fotodioda APD.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian teknik analisis terkait EDFA dan Raman. Pada akhir subbab, pembaca sanggup membedakan EDFA dari raman dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait EDFA dan Raman.</p>
+  <p>Pembaca mampu mengevaluasi keuntungan jarak tautan dari pemakaian fotodioda APD.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam EDFA dalam teknik analisis terkait EDFA dan Raman</li>
-    <li>Pokok raman pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Perbandingan sensitivitas penerima PIN vs APD pada laju 10G.</li><li>Alur verifikasi teknis: Baca sensitivitas penerima pada target BER tertentu; kemudian Bagi selisih dB dengan atenuasi serat untuk mengetahui tambahan jarak tempuh.</li><li>Langkah penentuan akhir: Bagi selisih dB dengan atenuasi serat untuk mengetahui tambahan jarak tempuh.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EDFA dan Raman sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Unsur istilah yang menyusunnya (EDFA; raman) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait EDFA dan Raman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada kecepatan $10\text{ Gbps}$, penerima PIN standar memiliki sensitivitas sekitar $-18\text{ hingga }-14\text{ dBm}$, sedangkan APD mencapai $-24\text{ hingga }-26\text{ dBm}$ (tambahan anggaran $6\text{–}10\text{ dB}$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EDFA dan Raman diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EDFA dan Raman pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Baca sensitivitas penerima pada target BER tertentu; 2. Hitung selisih dB antara APD dan PIN; 3. Bagi selisih dB dengan atenuasi serat untuk mengetahui tambahan jarak tempuh.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EDFA dari awal sampai akhir: rumusan soal, penerapan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan pada EDFA dan Raman, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EDFA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EDFA dan Raman dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Kenaikan sensitivitas sebesar $8\text{ dB}$ dari APD digunakan pada serat $0{,}20\text{ dB/km}$ di $1.550\text{ nm}$. Berapa kilometer tambahan jarak yang diperoleh? <em>Kunci singkat:</em> $8 / 0{,}20 = 40\text{ km}$. <em>Latihan:</em> Apakah harga APD lebih masuk akal dibanding memasang EDFA tambahan?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait EDFA dan Raman. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model EDFA dan Raman") dan subbab berikutnya ("Sintesis sementara mengenai EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas perbandingan sensitivitas 10G praktis tanpa membahas pre-amplified EDFA receiver.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model EDFA dan Raman" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai EDFA dan Raman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EDFA dan Raman sebagai bahan mentahnya.</p>
+  <p>Agar alur perancangan dari <em>Faktor $Q$ dan hubungannya dengan Bit Error Rate (BER)</em> utuh, parameter di sini diteruskan ke <em>Pengaruh Forward Error Correction (FEC) terhadap penguatan koding</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan sensitivitas dua modul yang diukur pada nilai BER berbeda (misal $10^{-3}$ vs $10^{-12}$).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai EDFA dan Raman</h3></summary>
+  <summary><h3>E. Pengaruh Forward Error Correction (FEC) terhadap penguatan koding</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami bagaimana bit paritas digital menurunkan batas daya terima yang diperlukan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian teknik analisis terkait EDFA dan Raman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil EDFA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memahami bagaimana bit paritas digital menurunkan batas daya terima yang diperlukan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai EDFA dalam teknik analisis terkait EDFA dan Raman</li>
-    <li>Pokok raman pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Pengaruh Forward Error Correction (FEC) terhadap penguatan koding.</li><li>Alur verifikasi teknis: Cek apakah transceiver mendukung FEC (RS-FEC atau Soft-Decision FEC); kemudian Hitung tambahan overhead laju simbol.</li><li>Langkah penentuan akhir: Hitung tambahan overhead laju simbol.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EDFA dan Raman sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — EDFA; raman — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait EDFA dan Raman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dengan menambahkan overhead $7\text{–}20\%$ bit koreksi kesalahan, penerima dapat bekerja pada BER pra-FEC $10^{-3}$ lalu membersihkannya menjadi $<10^{-15}$ pasca-FEC (memberi coding gain $5\text{–}11\text{ dB}$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EDFA dan Raman diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EDFA dan Raman pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Cek apakah transceiver mendukung FEC (RS-FEC atau Soft-Decision FEC); 2. Kurangi kebutuhan daya terima sebesar coding gain; 3. Hitung tambahan overhead laju simbol.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EDFA dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada EDFA dan Raman, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EDFA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EDFA dan Raman dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika sebuah tautan memerlukan $100\text{ Gbps}$ data pengguna dan memakai SD-FEC ber-overhead $20\%$, berapa total laju bit garis (line rate)? <em>Kunci singkat:</em> $100 \times 1{,}20 = 120\text{ Gbps}$. <em>Latihan:</em> Mengapa coding gain $6\text{ dB}$ jauh lebih murah daripada menaikkan daya laser $4\times$ lipat?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait EDFA dan Raman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini mengenalkan manfaat FEC di tingkat sistem tanpa membahas teori aljabar kode Reed-Solomon.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam EDFA dan Raman" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait EDFA dan Raman untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada fotodioda PIN dan APD". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EDFA dan Raman sebagai bahan mentahnya.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Perbandingan sensitivitas penerima PIN vs APD pada laju 10G</em> dan mendasari keputusan pada <em>Modulasi langsung (Direct Modulation) vs modulasi eksternal</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengaktifkan FEC pada tautan jarak jauh batas kritis sehingga BER pra-FEC memicu putus paket.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Besaran dan hubungan kunci pada fotodioda PIN dan APD</h2></summary>
+<summary><h2>Bab 5: Prinsip Modulasi Cahaya dan Efek Elektro-Optik</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Komponen Fotonik: Detektor, Modulator, dan Penguat Optik" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fotonika dan Serat Optik). Isi bab bergerak melalui besaran penentu dan hubungan dasar fotodioda PIN dan APD; Bukti, data, dan contoh pendukung fotodioda PIN dan APD; Batas keabsahan dan kegagalan model fotodioda PIN dan APD; Pertanyaan terbuka terkait fotodioda PIN dan APD. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada fotodioda PIN dan APD sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Prinsip Modulasi Cahaya dan Efek Elektro-Optik melalui rangkaian materi: Modulasi langsung (Direct Modulation) vs modulasi eksternal, Efek elektro-optik linier (Pockels) pada kristal $\text{LiNbO}_3$, Efek elektro-absorpsi (Franz-Keldysh dan QCSE) pada EAM, Extinction Ratio (ER) dan pengaruhnya terhadap penalti daya, Efek plasma-dispersi pada modulator fotonika silikon.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar fotodioda PIN dan APD</h3></summary>
+  <summary><h3>A. Modulasi langsung (Direct Modulation) vs modulasi eksternal</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu membandingkan kesederhanaan modulasi arus laser terhadap kebersihan spektrum eksternal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotodioda PIN dan APD secara tepat dalam rangkaian besaran dan hubungan kunci pada fotodioda PIN dan APD. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fotodioda PIN — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu membandingkan kesederhanaan modulasi arus laser terhadap kebersihan spektrum eksternal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada fotodioda PIN dan APD</li>
-    <li>Pokok hubungan dasar fotodioda PIN pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Modulasi langsung (Direct Modulation) vs modulasi eksternal.</li><li>Alur verifikasi teknis: Periksa jarak tautan dan laju bit target; kemudian Gunakan modulator eksternal (MZM atau EAM) untuk jarak jauh dan format modulasi kompleks.</li><li>Titik kendali utama: modulasi eksternal membiarkan laser CW menyala stabil lalu memotong cahayanya di modulator luar (rendah chirp, laju sangat tinggi).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fotodioda PIN dan APD dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Unsur istilah yang menyusunnya (fotodioda PIN) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada fotodioda PIN dan APD umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Modulasi langsung menyalakan-mematikan arus injeksi laser (murah, kompak, tetapi menghasilkan chirp tinggi); modulasi eksternal membiarkan laser CW menyala stabil lalu memotong cahayanya di modulator luar (rendah chirp, laju sangat tinggi).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fotodioda PIN dan APD bertumpu pada pakem cabang ini: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fotodioda PIN dan APD dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Periksa jarak tautan dan laju bit target; 2. Gunakan DML untuk $<10\text{ km}$ berbiaya rendah; 3. Gunakan modulator eksternal (MZM atau EAM) untuk jarak jauh dan format modulasi kompleks.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada fotodioda PIN dan APD diambil kasus yang memuat fotodioda PIN, lalu fotodioda PIN dan APD dikerjakan mengikuti pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fotodioda PIN dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fotodioda PIN dan APD harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Mengapa laser CW plus modulator eksternal sanggup membawa modulasi QAM koheren sementara modulasi langsung biasa tidak? <em>Kunci singkat:</em> Karena modulator eksternal mampu mengatur amplitudo sekaligus fase optik secara independen tanpa merusak kestabilan frekuensi laser. <em>Latihan:</em> Sebutkan $1$ kekurangan utama modulator eksternal dalam hal rugi daya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada fotodioda PIN dan APD dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung fotodioda PIN dan APD") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas pemilihan skema modulasi tanpa membahas rangkaian driver RF bias-T.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fotodioda PIN dan APD meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada fotodioda PIN dan APD. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung fotodioda PIN dan APD", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada fotodioda PIN dan APD dengan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bertolak dari <em>Pengaruh Forward Error Correction (FEC) terhadap penguatan koding</em>, uraian ini membuka jalan menuju <em>Efek elektro-optik linier (Pockels) pada kristal $\text{LiNbO}_3$</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada fotodioda PIN dan APD, kekeliruan khas pembaca adalah tertukar antara fotodioda PIN dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memakai laser modulasi langsung untuk tautan DWDM $80\text{ km}$ tanpa mempertimbangkan chirp.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung fotodioda PIN dan APD</h3></summary>
+  <summary><h3>B. Efek elektro-optik linier (Pockels) pada kristal $\text{LiNbO}_3$</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menghitung perubahan indeks bias kristal akibat medan listrik luar.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotodioda PIN dan APD secara tepat dalam rangkaian besaran dan hubungan kunci pada fotodioda PIN dan APD. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fotodioda PIN dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menghitung perubahan indeks bias kristal akibat medan listrik luar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada fotodioda PIN dan APD</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung fotodioda PIN pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Efek elektro-optik linier (Pockels) pada kristal $\text{LiNbO}_3$.</li><li>Alur verifikasi teknis: Identifikasi sumbu optik kristal dan orientasi polarisasi input; kemudian Pastikan elektroda travelling-wave menyamai kecepatan gelombang optik.</li><li>Langkah penentuan akhir: Pastikan elektroda travelling-wave menyamai kecepatan gelombang optik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fotodioda PIN dan APD, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Unsur istilah yang menyusunnya (fotodioda PIN) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada fotodioda PIN dan APD umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada kristal tak simetris pusat seperti litium niobat ($\text{LiNbO}_3$), medan listrik $E$ menggeser indeks bias secara linier: $\Delta n = -\frac{1}{2} n^3 r_{33} E$, memungkinkan kecepatan modulasi puluhan gigahertz.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fotodioda PIN dan APD.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fotodioda PIN dan APD, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Identifikasi sumbu optik kristal dan orientasi polarisasi input; 2. Hitung tegangan yang diperlukan untuk pergeseran fase $\pi$ ($V_\pi$); 3. Pastikan elektroda travelling-wave menyamai kecepatan gelombang optik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada fotodioda PIN dan APD yang memuat fotodioda PIN: diketahui dan ditanyakan ditulis lebih dulu, pakem holografi merekam amplitudo dan fase sekaligus diterapkan pada fotodioda PIN dan APD baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fotodioda PIN diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fotodioda PIN dan APD, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sebuah modulator fase $\text{LiNbO}_3$ memiliki $V_\pi = 4{,}0\text{ V}$. Berapa tegangan yang diperlukan untuk menghasilkan pergeseran fase $\pi/2$? <em>Kunci singkat:</em> $V_\pi / 2 = 2{,}0\text{ V}$. <em>Latihan:</em> Mengapa desain elektroda panjang menurunkan nilai $V_\pi$?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada fotodioda PIN dan APD. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar fotodioda PIN dan APD") dan subbab berikutnya ("Batas keabsahan dan kegagalan model fotodioda PIN dan APD") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas efek Pockels dasar tanpa menurunkan tensor elektro-optik penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar fotodioda PIN dan APD" sebagai bekal masuk; tanpa bekal itu, fotodioda PIN dan APD kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model fotodioda PIN dan APD", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem orde ikatan setengah kali (nb-na); He2 berorde nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Modulasi langsung (Direct Modulation) vs modulasi eksternal</em> dengan penerapan di <em>Efek elektro-absorpsi (Franz-Keldysh dan QCSE) pada EAM</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyuntikkan polarisasi acak ke modulator $\text{LiNbO}_3$ sehingga efisiensi modulasi turun drastis.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model fotodioda PIN dan APD</h3></summary>
+  <summary><h3>C. Efek elektro-absorpsi (Franz-Keldysh dan QCSE) pada EAM</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami prinsip kerja Electro-Absorption Modulator (EAM) yang mudah terintegrasi dengan laser.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotodioda PIN dan APD secara tepat dalam rangkaian besaran dan hubungan kunci pada fotodioda PIN dan APD. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fotodioda PIN dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memahami prinsip kerja Electro-Absorption Modulator (EAM) yang mudah terintegrasi dengan laser.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada fotodioda PIN dan APD</li>
-    <li>Pokok kegagalan model fotodioda PIN pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Efek elektro-absorpsi (Franz-Keldysh dan QCSE) pada EAM.</li><li>Alur verifikasi teknis: Bandingkan ukuran EAM (puluhan mikrometer) terhadap MZM (sentimeter); kemudian Cek extinction ratio dan sedikit chirp sisa.</li><li>Langkah penentuan akhir: Cek extinction ratio dan sedikit chirp sisa.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fotodioda PIN dan APD sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Pembaca dikenalkan pada kosakata pokoknya — fotodioda PIN — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada fotodioda PIN dan APD, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>EAM mengubah tegangan bias mundur untuk menggeser tepi serapan pita semikonduktor Quantum Well, menyerap atau meneruskan cahaya laser sehingga dapat dibuat dalam satu cip kompak (EML).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fotodioda PIN dan APD diringkas oleh pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fotodioda PIN dan APD pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Bandingkan ukuran EAM (puluhan mikrometer) terhadap MZM (sentimeter); 2. Evaluasi rentang panjang gelombang kerja yang relatif sempit; 3. Cek extinction ratio dan sedikit chirp sisa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fotodioda PIN dari awal sampai akhir: rumusan soal, penerapan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding pada fotodioda PIN dan APD, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fotodioda PIN yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fotodioda PIN dan APD dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Modul EML terintegrasi memadukan laser DFB dan EAM pada satu substrat InP. Apa keunggulan ukuran dan tegangan kerjanya dibanding MZM $\text{LiNbO}_3$? <em>Kunci singkat:</em> Jauh lebih kecil, tegangan drive lebih rendah ($\sim 1{,}5\text{–}2{,}5\text{ V}$), dan lebih murah dikemas dalam modul SFP+/QSFP. <em>Latihan:</em> Apa satu keterbatasan pita spektral EAM?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada fotodioda PIN dan APD. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung fotodioda PIN dan APD") dan subbab berikutnya ("Pertanyaan terbuka terkait fotodioda PIN dan APD") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas prinsip EAM tanpa menguraikan fisika exciton sumur kuantum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung fotodioda PIN dan APD" sebagai bekal masuk; tanpa bekal itu, fotodioda PIN dan APD kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait fotodioda PIN dan APD", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fotodioda PIN dan APD sebagai bahan mentahnya.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Efek elektro-optik linier (Pockels) pada kristal $\text{LiNbO}_3$</em> agar siap dipakai pada analisis <em>Extinction Ratio (ER) dan pengaruhnya terhadap penalti daya</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan EAM di luar jendela panjang gelombang optimalnya sehingga rasio extinction jatuh.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait fotodioda PIN dan APD</h3></summary>
+  <summary><h3>D. Extinction Ratio (ER) dan pengaruhnya terhadap penalti daya</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menghitung rasio kontras antara level daya bit '1' dan bit '0'.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotodioda PIN dan APD secara tepat dalam rangkaian besaran dan hubungan kunci pada fotodioda PIN dan APD. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fotodioda PIN — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menghitung rasio kontras antara level daya bit '1' dan bit '0'.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait fotodioda PIN dalam besaran dan hubungan kunci pada fotodioda PIN dan APD</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Extinction Ratio (ER) dan pengaruhnya terhadap penalti daya.</li><li>Alur verifikasi teknis: Ukur daya rata-rata level '1' ($P_1$) dan '0' ($P_0$) dari osiloskop optik; kemudian Targetkan $ER \ge 8\text{–}10\text{ dB}$ untuk tautan jarak jauh.</li><li>Titik kendali utama: nilai ER terlalu rendah membuang daya optik pada bit nol dan menurunkan sensitivitas.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fotodioda PIN dan APD dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Pembaca dikenalkan pada kosakata pokoknya — fotodioda PIN — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada fotodioda PIN dan APD, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Extinction ratio $ER = P_1 / P_0$ ($ER_{dB} = 10\log_{10}(P_1/P_0)$) mengukur seberapa gelap kondisi '0' dibanding '1'; nilai ER terlalu rendah membuang daya optik pada bit nol dan menurunkan sensitivitas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fotodioda PIN dan APD bertumpu pada pakem cabang ini: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fotodioda PIN dan APD dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Ukur daya rata-rata level '1' ($P_1$) dan '0' ($P_0$) dari osiloskop optik; 2. Hitung $ER_{dB} = 10\log_{10}(P_1/P_0)$; 3. Targetkan $ER \ge 8\text{–}10\text{ dB}$ untuk tautan jarak jauh.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada fotodioda PIN dan APD diambil kasus yang memuat fotodioda PIN, lalu fotodioda PIN dan APD dikerjakan mengikuti pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fotodioda PIN dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fotodioda PIN dan APD harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Osiloskop mencatat $P_1 = 1{,}0\text{ mW}$ dan $P_0 = 0{,}1\text{ mW}$. Hitung extinction ratio dalam dB. <em>Kunci singkat:</em> $10\log_{10}(1{,}0/0{,}1) = 10\text{ dB}$. <em>Latihan:</em> Berapa nilai ER bila $P_0$ naik menjadi $0{,}25\text{ mW}$?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada fotodioda PIN dan APD. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model fotodioda PIN dan APD") dan subbab berikutnya ("Sejarah singkat pemahaman tentang fotodioda PIN dan APD") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas definisi ER tanpa menurunkan rumus power penalty eksak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model fotodioda PIN dan APD" sebagai bekal masuk; tanpa bekal itu, fotodioda PIN dan APD kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang fotodioda PIN dan APD", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada fotodioda PIN dan APD dengan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Agar alur perancangan dari <em>Efek elektro-absorpsi (Franz-Keldysh dan QCSE) pada EAM</em> utuh, parameter di sini diteruskan ke <em>Efek plasma-dispersi pada modulator fotonika silikon</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan bias DC modulator bergeser akibat suhu sehingga extinction ratio merosot tajam.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang fotodioda PIN dan APD</h3></summary>
+  <summary><h3>E. Efek plasma-dispersi pada modulator fotonika silikon</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengenal bagaimana injeksi atau deplesi pembawa muatan memodulasi indeks bias silikon.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotodioda PIN dan APD secara tepat dalam rangkaian besaran dan hubungan kunci pada fotodioda PIN dan APD. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fotodioda PIN dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu mengenal bagaimana injeksi atau deplesi pembawa muatan memodulasi indeks bias silikon.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang fotodioda PIN dalam besaran dan hubungan kunci pada fotodioda PIN dan APD</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Efek plasma-dispersi pada modulator fotonika silikon.</li><li>Alur verifikasi teknis: Bandingkan efisiensi energi dan biaya wafer CMOS fotonika silikon; kemudian Cocokkan untuk interkoneksi pusat data masif.</li><li>Langkah penentuan akhir: Cocokkan untuk interkoneksi pusat data masif.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fotodioda PIN dan APD sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Istilah penyusunnya — fotodioda PIN — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada fotodioda PIN dan APD. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Karena silikon murni tidak memiliki efek Pockels, modulator silikon memanfaatkan perubahan rapat elektron/lubang (carrier depletion p-n junction) untuk mengubah indeks bias dan memodulasi sinyal hingga $>50\text{ Gbaud}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fotodioda PIN dan APD diringkas oleh pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fotodioda PIN dan APD pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Bandingkan efisiensi energi dan biaya wafer CMOS fotonika silikon; 2. Evaluasi tambahan rugi serapan pembawa bebas (free-carrier absorption); 3. Cocokkan untuk interkoneksi pusat data masif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fotodioda PIN dari awal sampai akhir: rumusan soal, penerapan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen pada fotodioda PIN dan APD, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fotodioda PIN yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fotodioda PIN dan APD dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Mengapa kristal silikon murni tidak dapat memanfaatkan efek elektro-optik linier Pockels? <em>Kunci singkat:</em> Karena struktur kisi kristal silikon bersifat centrosymmetric (memiliki simetri inversi). <em>Latihan:</em> Efek alternatif apa yang dipakai pada modulator silikon modern?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada fotodioda PIN dan APD dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait fotodioda PIN dan APD") dan subbab berikutnya ("Sintesis sementara mengenai fotodioda PIN dan APD") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini mengenalkan prinsip modulator silikon tanpa membahas desain travelling-wave RF cip.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait fotodioda PIN dan APD" sebagai bekal masuk; tanpa bekal itu, fotodioda PIN dan APD kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai fotodioda PIN dan APD", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem holografi merekam amplitudo dan fase sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fotodioda PIN dan APD sebagai bahan mentahnya.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Extinction Ratio (ER) dan pengaruhnya terhadap penalti daya</em> dan mendasari keputusan pada <em>Prinsip interferometri dan fungsi transfer kosinus kuadrat MZM</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai fotodioda PIN dan APD</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotodioda PIN dan APD secara tepat dalam rangkaian besaran dan hubungan kunci pada fotodioda PIN dan APD. Pada akhir subbab, pembaca sanggup membedakan fotodioda PIN dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada fotodioda PIN dan APD.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai fotodioda PIN dalam besaran dan hubungan kunci pada fotodioda PIN dan APD</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fotodioda PIN dan APD dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — holografi merekam amplitudo dan fase sekaligus. Pembaca dikenalkan pada kosakata pokoknya — fotodioda PIN — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada fotodioda PIN dan APD, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fotodioda PIN dan APD bertumpu pada pakem cabang ini: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fotodioda PIN dan APD dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada fotodioda PIN dan APD diambil kasus yang memuat fotodioda PIN, lalu fotodioda PIN dan APD dikerjakan mengikuti pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fotodioda PIN dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fotodioda PIN dan APD harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada fotodioda PIN dan APD dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang fotodioda PIN dan APD") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang fotodioda PIN dan APD" sebagai bekal masuk; tanpa bekal itu, fotodioda PIN dan APD kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada fotodioda PIN dan APD untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada fotodioda PIN dan APD dengan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap silikon dapat dibuat menjadi modulator Pockels dengan rumus identik seperti $\text{LiNbO}_3$.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD</h2></summary>
+<summary><h2>Bab 6: Mach-Zehnder Modulator (MZM) dan Modulasi Koheren</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Komponen Fotonik: Detektor, Modulator, dan Penguat Optik" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fotonika dan Serat Optik). Isi bab bergerak melalui mekanisme fotodioda PIN dan APD langkah demi langkah; Batas keabsahan dan kegagalan model fotodioda PIN dan APD; Teknik pengukuran yang terkait dengan fotodioda PIN dan APD; Perbandingan dengan pendekatan lain dalam fotodioda PIN dan APD. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Mach-Zehnder Modulator (MZM) dan Modulasi Koheren melalui rangkaian materi: Prinsip interferometri dan fungsi transfer kosinus kuadrat MZM, Operasi push-pull untuk operasi bebas chirp (zero-chirp), Modulator IQ untuk format modulasi tingkat tinggi (QPSK dan 16-QAM), Drift bias DC dan rangkaian kontrol umpan balik otomatis, Bandwidth elektro-optik dan pencocokan kecepatan elektroda travelling-wave.</p>
 
   <details>
-  <summary><h3>A. Mekanisme fotodioda PIN dan APD langkah demi langkah</h3></summary>
+  <summary><h3>A. Prinsip interferometri dan fungsi transfer kosinus kuadrat MZM</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menurunkan daya keluaran modulator Mach-Zehnder terhadap tegangan bias.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotodioda PIN dan APD secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fotodioda PIN tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menurunkan daya keluaran modulator Mach-Zehnder terhadap tegangan bias.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme fotodioda PIN dalam parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD</li>
-    <li>Pokok APD langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Prinsip interferometri dan fungsi transfer kosinus kuadrat MZM.</li><li>Alur verifikasi teknis: Tentukan titik kerja bias DC (quadrature $V_\pi/2$ untuk modulasi intensitas linier, null $V_\pi$ untuk modulasi fase/BPSK); kemudian Jaga stabilitas bias terhadap drift termal.</li><li>Langkah penentuan akhir: Jaga stabilitas bias terhadap drift termal.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fotodioda PIN dan APD, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Unsur istilah yang menyusunnya (fotodioda PIN) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Cahaya masukan dibagi dua lengan sama besar, diberi beda fase $\Delta\phi = \pi V / V_\pi$, lalu digabung kembali menghasilkan daya keluar $P_{out} = P_{in} \cos^2(\Delta\phi / 2)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fotodioda PIN dan APD.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fotodioda PIN dan APD, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Tentukan titik kerja bias DC (quadrature $V_\pi/2$ untuk modulasi intensitas linier, null $V_\pi$ untuk modulasi fase/BPSK); 2. Evaluasi ayunan tegangan puncak-ke-puncak; 3. Jaga stabilitas bias terhadap drift termal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD yang memuat fotodioda PIN: diketahui dan ditanyakan ditulis lebih dulu, pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen diterapkan pada fotodioda PIN dan APD baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fotodioda PIN diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fotodioda PIN dan APD, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada modulator MZM dengan $P_{in} = 4\text{ mW}$ dan $V_\pi = 4\text{ V}$, berapa daya keluar $P_{out}$ pada titik bias quadrature ($V = 2\text{ V}$)? <em>Kunci singkat:</em> $4 \cos^2(\pi/4) = 4 \times 0{,}5 = 2{,}0\text{ mW}$ (rugi intrinsik $3\text{ dB}$!). <em>Latihan:</em> Berapa $P_{out}$ saat $V = 4\text{ V}$ (titik null)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model fotodioda PIN dan APD") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas fungsi transfer ideal MZM tanpa membahas chirp tidak simetris lengan tunggal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fotodioda PIN dan APD meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model fotodioda PIN dan APD", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertolak dari <em>Efek plasma-dispersi pada modulator fotonika silikon</em>, uraian ini membuka jalan menuju <em>Operasi push-pull untuk operasi bebas chirp (zero-chirp)</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fotodioda PIN dan APD ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (orde ikatan setengah kali (nb-na); He2 berorde nol); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Lupa memperhitungkan rugi intrinsik quadrature $3\text{ dB}$ ditambah rugi sisip kristal saat menghitung anggaran daya.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model fotodioda PIN dan APD</h3></summary>
+  <summary><h3>B. Operasi push-pull untuk operasi bebas chirp (zero-chirp)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami bagaimana memberi tegangan berlawanan pada kedua lengan menghapus chirp fase.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotodioda PIN dan APD secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD. Pada akhir subbab, pembaca sanggup membedakan fotodioda PIN dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD.</p>
+  <p>Pembaca mampu memahami bagaimana memberi tegangan berlawanan pada kedua lengan menghapus chirp fase.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD</li>
-    <li>Pokok kegagalan model fotodioda PIN pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Operasi push-pull untuk operasi bebas chirp (zero-chirp).</li><li>Alur verifikasi teknis: Verifikasi kesimetrisan panjang kedua lengan interferometer; kemudian Evaluasi penurunan tegangan drive ($V_\pi$ efektif berkurang separuh).</li><li>Titik kendali utama: perubahan fase bersih rata-rata saling meniadakan sehingga hanya amplitudo berubah tanpa menggeser frekuensi sesaat.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fotodioda PIN dan APD dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Istilah penyusunnya — fotodioda PIN — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dalam konfigurasi push-pull dual-drive, satu lengan menerima $+V/2$ dan lengan lain $-V/2$; perubahan fase bersih rata-rata saling meniadakan sehingga hanya amplitudo berubah tanpa menggeser frekuensi sesaat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fotodioda PIN dan APD bertumpu pada pakem cabang ini: orde ikatan setengah kali (nb-na); He2 berorde nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fotodioda PIN dan APD dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Verifikasi kesimetrisan panjang kedua lengan interferometer; 2. Terapkan sinyal listrik komplementer berlawanan fasa; 3. Evaluasi penurunan tegangan drive ($V_\pi$ efektif berkurang separuh).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD diambil kasus yang memuat fotodioda PIN, lalu fotodioda PIN dan APD dikerjakan mengikuti pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fotodioda PIN dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fotodioda PIN dan APD harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Bila satu lengan MZM membutuhkan $6\text{ V}$ untuk pergeseran $\pi$, berapa amplitudo tegangan per lengan bila digerakkan push-pull? <em>Kunci singkat:</em> Masing-masing $+3\text{ V}$ dan $-3\text{ V}$ (menghemat beban daya driver RF!). <em>Latihan:</em> Keuntungan spektral apa yang didapat dari operasi bebas chirp?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD. Ruang subbab sebelumnya ("Mekanisme fotodioda PIN dan APD langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan fotodioda PIN dan APD") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas prinsip push-pull tanpa membahas rangkaian penguat diferensial RF.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme fotodioda PIN dan APD langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, fotodioda PIN dan APD kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan fotodioda PIN dan APD", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Teknik pengukuran yang terkait dengan fotodioda PIN dan APD</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotodioda PIN dan APD secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fotodioda PIN dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan fotodioda PIN dalam parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; kerangka kerja terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fotodioda PIN dan APD sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Unsur istilah yang menyusunnya (fotodioda PIN) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fotodioda PIN dan APD diringkas oleh pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fotodioda PIN dan APD pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fotodioda PIN dari awal sampai akhir: rumusan soal, penerapan pakem orde ikatan setengah kali (nb-na); He2 berorde nol pada fotodioda PIN dan APD, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fotodioda PIN yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fotodioda PIN dan APD dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model fotodioda PIN dan APD") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam fotodioda PIN dan APD") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model fotodioda PIN dan APD" sebagai bekal masuk; tanpa bekal itu, fotodioda PIN dan APD kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam fotodioda PIN dan APD", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fotodioda PIN dan APD sebagai bahan mentahnya.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Prinsip interferometri dan fungsi transfer kosinus kuadrat MZM</em> dengan penerapan di <em>Modulator IQ untuk format modulasi tingkat tinggi (QPSK dan 16-QAM)</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada fotodioda PIN dan APD rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Membiarkan ketidakseimbangan panjang kedua lengan saat menguji klaim zero-chirp.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam fotodioda PIN dan APD</h3></summary>
+  <summary><h3>C. Modulator IQ untuk format modulasi tingkat tinggi (QPSK dan 16-QAM)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menggabungkan dua MZM paralel dengan geseran fase $90^\circ$ untuk mengontrol amplitudo dan fase.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotodioda PIN dan APD secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fotodioda PIN — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menggabungkan dua MZM paralel dengan geseran fase $90^\circ$ untuk mengontrol amplitudo dan fase.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam fotodioda PIN dalam parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Modulator IQ untuk format modulasi tingkat tinggi (QPSK dan 16-QAM).</li><li>Alur verifikasi teknis: Biaskan kedua MZM anak tepat di titik null; kemudian Pasangkan dua modulator IQ dengan pemisah polarisasi untuk Dual-Polarization (DP).</li><li>Titik kendali utama: ini memungkinkan penempatan simbol pada seluruh bidang kompleks (DP-QPSK, 16-QAM, 64-QAM).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fotodioda PIN dan APD dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (fotodioda PIN) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Modulator IQ menempatkan satu MZM di lengan In-phase (I) dan satu lagi di lengan Quadrature (Q) yang digeser $\pi/2$; ini memungkinkan penempatan simbol pada seluruh bidang kompleks (DP-QPSK, 16-QAM, 64-QAM).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fotodioda PIN dan APD bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fotodioda PIN dan APD dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Biaskan kedua MZM anak tepat di titik null; 2. Biaskan cabang luar Q tepat $\pi/2$ relatif terhadap I; 3. Pasangkan dua modulator IQ dengan pemisah polarisasi untuk Dual-Polarization (DP).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD diambil kasus yang memuat fotodioda PIN, lalu fotodioda PIN dan APD dikerjakan mengikuti pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fotodioda PIN dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fotodioda PIN dan APD harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Format Dual-Polarization 16-QAM (DP-16QAM) membawa berapa bit per simbol? <em>Kunci singkat:</em> 16-QAM $= 4$ bit/polarisasi $\times 2$ polarisasi $= 8$ bit/simbol. <em>Latihan:</em> Berapa baud rate yang diperlukan DP-16QAM untuk mencapai $400\text{ Gbps}$ data bersih?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan fotodioda PIN dan APD") dan subbab berikutnya ("Sintesis sementara mengenai fotodioda PIN dan APD") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas arsitektur modulator IQ tanpa membahas algoritma DSP pemulihan fase.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan fotodioda PIN dan APD" sebagai bekal masuk; tanpa bekal itu, fotodioda PIN dan APD kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai fotodioda PIN dan APD", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD dengan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Operasi push-pull untuk operasi bebas chirp (zero-chirp)</em> agar siap dipakai pada analisis <em>Drift bias DC dan rangkaian kontrol umpan balik otomatis</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiaskan MZM anak di titik quadrature ketika menjalankan modulasi koheren QPSK.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai fotodioda PIN dan APD</h3></summary>
+  <summary><h3>D. Drift bias DC dan rangkaian kontrol umpan balik otomatis</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menjaga titik kerja modulator tetap terkunci terhadap perubahan suhu dan waktu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotodioda PIN dan APD secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fotodioda PIN — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menjaga titik kerja modulator tetap terkunci terhadap perubahan suhu dan waktu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai fotodioda PIN dalam parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Drift bias DC dan rangkaian kontrol umpan balik otomatis.</li><li>Alur verifikasi teknis: Ambil sadapan daya kecil ($1\text{–}5\%$) dari keluaran modulator ke fotodioda monitor; kemudian Koreksi tegangan bias DC secara kontinu.</li><li>Titik kendali utama: pengendali otomatis (bias controller) menyuntikkan nada dither frekuensi rendah kecil untuk mengunci kembali titik quadrature atau null.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fotodioda PIN dan APD dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Pembaca dikenalkan pada kosakata pokoknya — fotodioda PIN — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Perubahan suhu lingkungan menggeser titik bias DC pada kristal $\text{LiNbO}_3$; pengendali otomatis (bias controller) menyuntikkan nada dither frekuensi rendah kecil untuk mengunci kembali titik quadrature atau null.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fotodioda PIN dan APD bertumpu pada pakem cabang ini: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fotodioda PIN dan APD dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Ambil sadapan daya kecil ($1\text{–}5\%$) dari keluaran modulator ke fotodioda monitor; 2. Deteksi komponen harmonik nada dither; 3. Koreksi tegangan bias DC secara kontinu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD diambil kasus yang memuat fotodioda PIN, lalu fotodioda PIN dan APD dikerjakan mengikuti pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fotodioda PIN dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fotodioda PIN dan APD harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Mengapa pergeseran titik null hanya $0{,}3\text{ V}$ pada modulator $V_\pi = 3\text{ V}$ sangat merusak sinyal QPSK? <em>Kunci singkat:</em> Karena menciptakan kebocoran daya pembawa residu ($\sin^2(\pi \times 0{,}1) \approx 9{,}5\%$ bocor) yang merusak simetri konstelasi simbol. <em>Latihan:</em> Apa risiko jika nada dither terlalu besar?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam fotodioda PIN dan APD") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas kestabilan bias modulator tanpa membahas perancangan loop PID analog.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam fotodioda PIN dan APD" sebagai bekal masuk; tanpa bekal itu, fotodioda PIN dan APD kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD untuk dipakai pada bab berikutnya, "Mekanisme di balik EDFA dan Raman". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada fotodioda PIN dan APD dengan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Agar alur perancangan dari <em>Modulator IQ untuk format modulasi tingkat tinggi (QPSK dan 16-QAM)</em> utuh, parameter di sini diteruskan ke <em>Bandwidth elektro-optik dan pencocokan kecepatan elektroda travelling-wave</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mematikan rangkaian automatic bias controller selama operasi panjang sehingga konstelasi sinyal hancur.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Bandwidth elektro-optik dan pencocokan kecepatan elektroda travelling-wave</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami mengapa kecepatan gelombang listrik RF harus disamakan dengan gelombang cahaya.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memahami mengapa kecepatan gelombang listrik RF harus disamakan dengan gelombang cahaya.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Ruang lingkup konsep: Bandwidth elektro-optik dan pencocokan kecepatan elektroda travelling-wave.</li><li>Alur verifikasi teknis: Desain impedansi karakteristik saluran RF mendekati $50\,\Omega$; kemudian Evaluasi kurva respon frekuensi $S_{21}$ elektro-optik.</li><li>Titik kendali utama: jika kecepatan RF berbeda dari cahaya ($n_{RF} \ne n_{opt}$), pergeseran fase akan saling membatalkan sepanjang kristal.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada frekuensi $>20\text{ GHz}$, elektroda modulator diperlakukan sebagai saluran transmisi RF; jika kecepatan RF berbeda dari cahaya ($n_{RF} \ne n_{opt}$), pergeseran fase akan saling membatalkan sepanjang kristal.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Desain impedansi karakteristik saluran RF mendekati $50\,\Omega$; 2. Rekayasalah geometri elektroda agar $n_{RF} \approx n_{opt}$; 3. Evaluasi kurva respon frekuensi $S_{21}$ elektro-optik.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika sebuah modulator memiliki bandwidth $S_{21}$ ($3\text{ dB}$) sebesar $40\text{ GHz}$, apakah mampu membawa sinyal $32\text{ Gbaud}$ DP-QPSK dengan bersih? <em>Kunci singkat:</em> Ya, karena bandwidth melebihi kebutuhan Nyquist dasar ($16\text{ GHz}$) dengan margin cukup besar. <em>Latihan:</em> Apa akibatnya jika saluran RF tidak diakhiri beban terminasi $50\,\Omega$?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini membahas prinsip RF travelling-wave tanpa membahas simulasi elektromagnetik HFSS.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Analisis teknis di subbab ini melengkapi <em>Drift bias DC dan rangkaian kontrol umpan balik otomatis</em> dan mendasari keputusan pada <em>Emisi spontan versus emisi terstimulasi dalam medium penguat</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan terminasi impedansi $50\,\Omega$ pada ujung elektroda modulator kecepatan tinggi.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Mekanisme di balik EDFA dan Raman</h2></summary>
+<summary><h2>Bab 7: Prinsip Dasar Penguatan Optik dan Emisi Terstimulasi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Komponen Fotonik: Detektor, Modulator, dan Penguat Optik" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fotonika dan Serat Optik). Isi bab bergerak melalui pengertian EDFA dan Raman dan kedudukannya dalam bab ini; Mekanisme EDFA dan Raman langkah demi langkah; Penerapan EDFA dan Raman pada kasus nyata; Batas keabsahan dan kegagalan model EDFA dan Raman. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik EDFA dan Raman sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Prinsip Dasar Penguatan Optik dan Emisi Terstimulasi melalui rangkaian materi: Emisi spontan versus emisi terstimulasi dalam medium penguat, Penguatan (gain) linier, jenuh, dan daya keluaran saturasi ($P_{sat}$), Amplified Spontaneous Emission (ASE) dan perhitungan OSNR, Perbandingan penguat optik: EDFA, Raman, dan SOA, Penempatan penguat: Booster, In-Line, dan Pre-Amplifier.</p>
 
   <details>
-  <summary><h3>A. Pengertian EDFA dan Raman dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Emisi spontan versus emisi terstimulasi dalam medium penguat</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu membedakan sumber penguatan koheren dari sumber derau acak penguat optik.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian mekanisme di balik EDFA dan Raman. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EDFA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu membedakan sumber penguatan koheren dari sumber derau acak penguat optik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian EDFA dalam mekanisme di balik EDFA dan Raman</li>
-    <li>Pokok raman pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Emisi spontan versus emisi terstimulasi dalam medium penguat.</li><li>Alur verifikasi teknis: Capai kondisi inversi populasi ($N_2 > N_1$) lewat pemompaan listrik atau optik; kemudian Evaluasi derau emisi spontan teramplifikasi (ASE).</li><li>Langkah penentuan akhir: Evaluasi derau emisi spontan teramplifikasi (ASE).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EDFA dan Raman sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Unsur istilah yang menyusunnya (EDFA; raman) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik EDFA dan Raman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Saat atom berada di tingkat energi atas (inversi populasi), foton sinyal datang memicu emisi terstimulasi yang sefasa dan searah (penguatan), sedangkan emisi spontan memancarkan foton acak (derau ASE).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EDFA dan Raman diringkas oleh pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EDFA dan Raman pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Capai kondisi inversi populasi ($N_2 > N_1$) lewat pemompaan listrik atau optik; 2. Gunakan sinyal masuk untuk memicu foton kembar koheren; 3. Evaluasi derau emisi spontan teramplifikasi (ASE).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EDFA dari awal sampai akhir: rumusan soal, penerapan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP pada EDFA dan Raman, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EDFA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EDFA dan Raman dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Mengapa setiap penguat optik linier secara fisika kuantum selalu memiliki batas bawah noise figure minimal $3\text{ dB}$ pada penguatan tinggi? <em>Kunci singkat:</em> Karena emisi spontan tak terhindarkan selalu ikut teramplifikasi bersama sinyal (batas kuantum $NF_{min} = 2 = 3\text{ dB}$). <em>Latihan:</em> Apa efeknya jika penguat optik dipakai berantai tanpa memperhatikan batas $NF$?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik EDFA dan Raman dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme EDFA dan Raman langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas dasar kuantum penguatan optik tanpa menurunkan persamaan Einstein rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, EDFA dan Raman meletakkan bekal bagi seluruh rangkaian mekanisme di balik EDFA dan Raman. Ke depan, hasilnya diteruskan ke "Mekanisme EDFA dan Raman langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EDFA dan Raman sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme EDFA dan Raman langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian mekanisme di balik EDFA dan Raman. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai EDFA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme EDFA dalam mekanisme di balik EDFA dan Raman</li>
-    <li>Pokok raman langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EDFA dan Raman, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — EDFA; raman — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik EDFA dan Raman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EDFA dan Raman.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EDFA dan Raman, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik EDFA dan Raman yang memuat EDFA: diketahui dan ditanyakan ditulis lebih dulu, pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP diterapkan pada EDFA dan Raman baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EDFA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EDFA dan Raman, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik EDFA dan Raman. Ruang subbab sebelumnya ("Pengertian EDFA dan Raman dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan EDFA dan Raman pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian EDFA dan Raman dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan EDFA dan Raman pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertolak dari <em>Bandwidth elektro-optik dan pencocokan kecepatan elektroda travelling-wave</em>, uraian ini membuka jalan menuju <em>Penguatan (gain) linier, jenuh, dan daya keluaran saturasi ($P_{sat}$)</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada EDFA dan Raman ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira penguat optik sempurna dapat dibuat dengan $NF = 0\text{ dB}$ sama sekali bebas derau.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan EDFA dan Raman pada kasus nyata</h3></summary>
+  <summary><h3>B. Penguatan (gain) linier, jenuh, dan daya keluaran saturasi ($P_{sat}$)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami bagaimana penguatan turun ketika daya sinyal masuk terlalu kuat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian mekanisme di balik EDFA dan Raman. Pada akhir subbab, pembaca sanggup membedakan EDFA dari raman dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik EDFA dan Raman.</p>
+  <p>Pembaca mampu memahami bagaimana penguatan turun ketika daya sinyal masuk terlalu kuat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan EDFA dalam mekanisme di balik EDFA dan Raman</li>
-    <li>Pokok raman pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Penguatan (gain) linier, jenuh, dan daya keluaran saturasi ($P_{sat}$).</li><li>Alur verifikasi teknis: Ukur kurva $G$ terhadap $P_{out}$; kemudian Manfaatkan mode AGC (Automatic Gain Control) agar gain tetap rata saat kanal ditambah/dikurangi.</li><li>Titik kendali utama: saat daya keluaran mendekati daya saturasi ($P_{sat}$), laju konsumsi inversi populasi melampaui pemompaan sehingga gain turun $3\text{ dB}$ di titik $P_{sat}$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EDFA dan Raman dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Unsur istilah yang menyusunnya (EDFA; raman) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik EDFA dan Raman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada sinyal kecil, gain bernilai konstan ($G_0$); saat daya keluaran mendekati daya saturasi ($P_{sat}$), laju konsumsi inversi populasi melampaui pemompaan sehingga gain turun $3\text{ dB}$ di titik $P_{sat}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EDFA dan Raman bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EDFA dan Raman dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Ukur kurva $G$ terhadap $P_{out}$; 2. Pastikan total daya seluruh kanal WDM tidak melampaui rating $P_{out,max}$ penguat; 3. Manfaatkan mode AGC (Automatic Gain Control) agar gain tetap rata saat kanal ditambah/dikurangi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik EDFA dan Raman diambil kasus yang memuat EDFA, lalu EDFA dan Raman dikerjakan mengikuti pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EDFA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EDFA dan Raman harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Penguat memiliki gain sinyal kecil $G_0 = 25\text{ dB}$ dan daya keluaran maksimum $P_{out,max} = +20\text{ dBm}$. Jika daya masuk $P_{in} = 0\text{ dBm}$, berapa gain aktual yang diperoleh? <em>Kunci singkat:</em> Terpotong saturasi ke $+20\text{ dBm}$ sehingga gain aktual hanya $20 - 0 = 20\text{ dB}$. <em>Latihan:</em> Berapa $P_{in}$ maksimum agar tetap bekerja pada gain linier $25\text{ dB}$?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik EDFA dan Raman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme EDFA dan Raman langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas perilaku saturasi penguat umum tanpa membahas dinamika transien gain EDFA.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme EDFA dan Raman langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model EDFA dan Raman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan mekanisme di balik EDFA dan Raman dengan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Emisi spontan versus emisi terstimulasi dalam medium penguat</em> dengan penerapan di <em>Amplified Spontaneous Emission (ASE) dan perhitungan OSNR</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada EDFA dan Raman, kekeliruan khas pembaca adalah tertukar antara EDFA dan raman, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menjumlahkan $G_0$ dengan $P_{in}$ tinggi tanpa memeriksa batas daya saturasi keluaran.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model EDFA dan Raman</h3></summary>
+  <summary><h3>C. Amplified Spontaneous Emission (ASE) dan perhitungan OSNR</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menilai kualitas sinyal optik dari rasio daya sinyal terhadap daya derau ASE.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian mekanisme di balik EDFA dan Raman. Pada akhir subbab, pembaca sanggup membedakan EDFA dari raman dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik EDFA dan Raman.</p>
+  <p>Pembaca mampu menilai kualitas sinyal optik dari rasio daya sinyal terhadap daya derau ASE.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik EDFA dan Raman</li>
-    <li>Pokok kegagalan model EDFA pada subbab ini</li>
-    <li>Pokok raman pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Amplified Spontaneous Emission (ASE) dan perhitungan OSNR.</li><li>Alur verifikasi teknis: Gunakan rumus OSNR satu span: $OSNR_{dB} = 58 + P_{in,dBm} - NF_{dB}$; kemudian Pastikan OSNR akhir melebihi ambang minimum transceiver.</li><li>Titik kendali utama: makin banyak penguat seri, makin besar akumulasi ASE dan makin rendah OSNR.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EDFA dan Raman sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — EDFA; raman — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik EDFA dan Raman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Optical Signal-to-Noise Ratio ($OSNR$) diukur pada bandwidth acuan standar $0{,}1\text{ nm}$ ($12{,}5\text{ GHz}$ di $1.550\text{ nm}$); makin banyak penguat seri, makin besar akumulasi ASE dan makin rendah OSNR.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EDFA dan Raman diringkas oleh pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EDFA dan Raman pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Gunakan rumus OSNR satu span: $OSNR_{dB} = 58 + P_{in,dBm} - NF_{dB}$; 2. Untuk $N$ span identik seri, kurangi sebesar $10\log_{10}(N)$; 3. Pastikan OSNR akhir melebihi ambang minimum transceiver.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EDFA dari awal sampai akhir: rumusan soal, penerapan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis pada EDFA dan Raman, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EDFA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EDFA dan Raman dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sistem memiliki $P_{in} = -15\text{ dBm}$ ke penguat ber-$NF = 5\text{ dB}$. Hitung OSNR setelah $1$ span dan setelah $10$ span identik. <em>Kunci singkat:</em> $1$ span: $58 - 15 - 5 = 38\text{ dB}$; $10$ span: $38 - 10\log_{10}(10) = 28\text{ dB}$. <em>Latihan:</em> Berapa OSNR setelah $100$ span identik?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik EDFA dan Raman. Ruang subbab sebelumnya ("Penerapan EDFA dan Raman pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas anggaran OSNR dasar tanpa membahas interaksi derau nonlinear.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan EDFA dan Raman pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai EDFA dan Raman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EDFA dan Raman sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai EDFA dan Raman</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian mekanisme di balik EDFA dan Raman. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EDFA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai EDFA dalam mekanisme di balik EDFA dan Raman</li>
-    <li>Pokok raman pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EDFA dan Raman dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Unsur istilah yang menyusunnya (EDFA; raman) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik EDFA dan Raman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EDFA dan Raman bertumpu pada pakem cabang ini: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EDFA dan Raman dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik EDFA dan Raman diambil kasus yang memuat EDFA, lalu EDFA dan Raman dikerjakan mengikuti pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EDFA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EDFA dan Raman harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik EDFA dan Raman. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model EDFA dan Raman") dan subbab berikutnya ("Sintesis sementara mengenai EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model EDFA dan Raman" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai EDFA dan Raman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan mekanisme di balik EDFA dan Raman dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Penguatan (gain) linier, jenuh, dan daya keluaran saturasi ($P_{sat}$)</em> agar siap dipakai pada analisis <em>Perbandingan penguat optik: EDFA, Raman, dan SOA</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada EDFA dan Raman, kekeliruan khas pembaca adalah tertukar antara EDFA dan raman, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira selama daya sinyal kembali tinggi oleh penguat maka kualitas sinyal tetap murni seperti di pemancar.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai EDFA dan Raman</h3></summary>
+  <summary><h3>D. Perbandingan penguat optik: EDFA, Raman, dan SOA</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memilih jenis penguat optik terbaik sesuai pita panjang gelombang dan aplikasi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian mekanisme di balik EDFA dan Raman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil EDFA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memilih jenis penguat optik terbaik sesuai pita panjang gelombang dan aplikasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai EDFA dalam mekanisme di balik EDFA dan Raman</li>
-    <li>Pokok raman pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Perbandingan penguat optik: EDFA, Raman, dan SOA.</li><li>Alur verifikasi teknis: Cocokkan pita operasi (C/L untuk EDFA, sembarang pita untuk Raman/SOA); kemudian Bandingkan efisiensi daya pompa dan risiko crosstalk.</li><li>Titik kendali utama: penguat Raman menggunakan serat transmisi itu sendiri (gain terdistribusi dan sangat rendah derau efektif).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EDFA dan Raman, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — EDFA; raman — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik EDFA dan Raman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>EDFA unggul mutlak pada C/L-band ber-NF rendah; penguat Raman menggunakan serat transmisi itu sendiri (gain terdistribusi dan sangat rendah derau efektif); SOA (semikonduktor) sangat kecil untuk integrasi cip fotonik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EDFA dan Raman.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EDFA dan Raman, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Cocokkan pita operasi (C/L untuk EDFA, sembarang pita untuk Raman/SOA); 2. Evaluasi kebutuhan integrasi cip vs jarak jauh; 3. Bandingkan efisiensi daya pompa dan risiko crosstalk.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik EDFA dan Raman yang memuat EDFA: diketahui dan ditanyakan ditulis lebih dulu, pakem orde ikatan setengah kali (nb-na); He2 berorde nol diterapkan pada EDFA dan Raman baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EDFA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EDFA dan Raman, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Penguat mana yang dapat dioperasikan di luar pita $1.530\text{–}1.620\text{ nm}$ (misal di O-band $1.310\text{ nm}$) menggunakan serat transmisi biasa? <em>Kunci singkat:</em> Penguat Raman (dan SOA), karena EDFA terbatas pada transisi ion erbium. <em>Latihan:</em> Apa risiko keselamatan mata utama pada penguat Raman berdaya pompa tinggi?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik EDFA dan Raman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membandingkan tiga kelas penguat tanpa membahas fisika terperinci tiap jenis (Bab 8–9).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai EDFA dan Raman" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik EDFA dan Raman untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang fotodioda PIN dan APD". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Agar alur perancangan dari <em>Amplified Spontaneous Emission (ASE) dan perhitungan OSNR</em> utuh, parameter di sini diteruskan ke <em>Penempatan penguat: Booster, In-Line, dan Pre-Amplifier</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih EDFA standar untuk menguatkan sinyal di jendela $1.310\text{ nm}$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Penempatan penguat: Booster, In-Line, dan Pre-Amplifier</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami perbedaan spesifikasi desain berdasarkan posisi penguat di dalam tautan.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memahami perbedaan spesifikasi desain berdasarkan posisi penguat di dalam tautan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Ruang lingkup konsep: Penempatan penguat: Booster, In-Line, dan Pre-Amplifier.</li><li>Alur verifikasi teknis: Tempatkan booster setelah mux pemancar untuk mengatasi rugi pasif; kemudian Pasang preamp sebelum demux penerima.</li><li>Titik kendali utama: In-line di tengah jalur menyeimbangkan gain dan NF.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Booster di sisi Tx dioptimalkan untuk daya keluar tinggi; In-line di tengah jalur menyeimbangkan gain dan NF; Pre-amplifier tepat di depan Rx dioptimalkan untuk noise figure serendah mungkin.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tempatkan booster setelah mux pemancar untuk mengatasi rugi pasif; 2. Pasang in-line setiap $60\text{–}100\text{ km}$; 3. Pasang preamp sebelum demux penerima.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menurut rumus Friis penguat berantai ($NF_{tot} = NF_1 + (NF_2 - 1)/G_1$), penguat mana yang paling menentukan total derau sistem? <em>Kunci singkat:</em> Penguat paling pertama setelah sinyal melemah (atau tahap dengan daya masuk paling rendah). <em>Latihan:</em> Mengapa meletakkan atenuator sebelum preamp sangat merusak OSNR?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini membahas arsitektur penempatan penguat tanpa membahas manajemen link ROADM.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Analisis teknis di subbab ini melengkapi <em>Perbandingan penguat optik: EDFA, Raman, dan SOA</em> dan mendasari keputusan pada <em>Tingkat energi ion $\text{Er}^{3+}$ dan panjang gelombang pompa $980$ vs $1.480\text{ nm}$</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menukar posisi booster ber-$NF$ tinggi ke depan penerima sangat lemah.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Batas keabsahan uraian tentang fotodioda PIN dan APD</h2></summary>
+<summary><h2>Bab 8: Erbium-Doped Fiber Amplifier (EDFA)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Komponen Fotonik: Detektor, Modulator, dan Penguat Optik" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fotonika dan Serat Optik). Isi bab bergerak melalui pengertian fotodioda PIN dan APD dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar fotodioda PIN dan APD; Mekanisme fotodioda PIN dan APD langkah demi langkah; Bukti, data, dan contoh pendukung fotodioda PIN dan APD. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang fotodioda PIN dan APD sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Erbium-Doped Fiber Amplifier (EDFA) melalui rangkaian materi: Tingkat energi ion $\text{Er}^{3+}$ dan panjang gelombang pompa $980$ vs $1.480\text{ nm}$, Arsitektur internal EDFA: isolator, kopler WDM, EDF, dan gain flattening filter, Ketidakrataan spektrum penguatan dan peran Gain Flattening Filter (GFF), Pengaturan panjang serat erbium optimal dan efek reabsorption, Transien gain saat kanal WDM putus atau ditambah (gain clamping).</p>
 
   <details>
-  <summary><h3>A. Pengertian fotodioda PIN dan APD dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Tingkat energi ion $\text{Er}^{3+}$ dan panjang gelombang pompa $980$ vs $1.480\text{ nm}$</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami mekanisme tiga tingkat energi ion erbium dan perbedaan kedua pompa.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotodioda PIN dan APD secara tepat dalam rangkaian batas keabsahan uraian tentang fotodioda PIN dan APD. Pada akhir subbab, pembaca sanggup membedakan fotodioda PIN dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang fotodioda PIN dan APD.</p>
+  <p>Pembaca mampu memahami mekanisme tiga tingkat energi ion erbium dan perbedaan kedua pompa.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian fotodioda PIN dalam batas keabsahan uraian tentang fotodioda PIN dan APD</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Tingkat energi ion $\text{Er}^{3+}$ dan panjang gelombang pompa $980$ vs $1.480\text{ nm}$.</li><li>Alur verifikasi teknis: Cocokkan panjang gelombang pompa dengan posisi penguat (preamp vs booster); kemudian Evaluasi pemanfaatan dual-stage EDFA ($980\text{ nm}$ depan + $1.480\text{ nm}$ belakang).</li><li>Titik kendali utama: pompa $1.480\text{ nm}$ berdaya lebih efisien untuk penguat booster.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fotodioda PIN dan APD dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Pembaca dikenalkan pada kosakata pokoknya — fotodioda PIN — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang fotodioda PIN dan APD, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pemompaan $980\text{ nm}$ menghasilkan inversi populasi lebih tinggi sehingga noise figure lebih rendah ($\sim 3{,}5\text{–}4{,}5\text{ dB}$, cocok untuk preamp); pompa $1.480\text{ nm}$ berdaya lebih efisien untuk penguat booster.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fotodioda PIN dan APD bertumpu pada pakem cabang ini: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fotodioda PIN dan APD dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Cocokkan panjang gelombang pompa dengan posisi penguat (preamp vs booster); 2. Pasangkan pompa melalui kopler WDM pasif; 3. Evaluasi pemanfaatan dual-stage EDFA ($980\text{ nm}$ depan + $1.480\text{ nm}$ belakang).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang fotodioda PIN dan APD diambil kasus yang memuat fotodioda PIN, lalu fotodioda PIN dan APD dikerjakan mengikuti pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fotodioda PIN dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fotodioda PIN dan APD harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Hitung rasio efisiensi foton kuantum ($\lambda_p / \lambda_s$) untuk pompa $980\text{ nm}$ dan $1.480\text{ nm}$ terhadap sinyal $1.550\text{ nm}$. <em>Kunci singkat:</em> Pompa $980\text{ nm}$: $980/1550 \approx 63\%$; pompa $1.480\text{ nm}$: $1480/1550 \approx 95\%$. <em>Latihan:</em> Mengapa pompa $980\text{ nm}$ tetap dipakai meski efisiensi kuantumnya lebih rendah?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang fotodioda PIN dan APD. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar fotodioda PIN dan APD") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas dasar pemompaan EDFA tanpa membahas persamaan laju radial serat erbium.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fotodioda PIN dan APD meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang fotodioda PIN dan APD. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar fotodioda PIN dan APD", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang fotodioda PIN dan APD dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar fotodioda PIN dan APD</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotodioda PIN dan APD secara tepat dalam rangkaian batas keabsahan uraian tentang fotodioda PIN dan APD. Pada akhir subbab, pembaca sanggup membedakan fotodioda PIN dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang fotodioda PIN dan APD.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang fotodioda PIN dan APD</li>
-    <li>Pokok hubungan dasar fotodioda PIN pada subbab ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; kerangka kerja terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fotodioda PIN dan APD, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Pembaca dikenalkan pada kosakata pokoknya — fotodioda PIN — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang fotodioda PIN dan APD, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fotodioda PIN dan APD.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fotodioda PIN dan APD, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang fotodioda PIN dan APD yang memuat fotodioda PIN: diketahui dan ditanyakan ditulis lebih dulu, pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat diterapkan pada fotodioda PIN dan APD baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fotodioda PIN diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fotodioda PIN dan APD, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang fotodioda PIN dan APD. Ruang subbab sebelumnya ("Pengertian fotodioda PIN dan APD dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme fotodioda PIN dan APD langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian fotodioda PIN dan APD dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, fotodioda PIN dan APD kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme fotodioda PIN dan APD langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertolak dari <em>Penempatan penguat: Booster, In-Line, dan Pre-Amplifier</em>, uraian ini membuka jalan menuju <em>Arsitektur internal EDFA: isolator, kopler WDM, EDF, dan gain flattening filter</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fotodioda PIN dan APD ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga bilangan kuantum n, l, m dari Schrödinger hidrogen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira panjang gelombang pompa harus sama dengan panjang gelombang sinyal yang dikuatkan.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme fotodioda PIN dan APD langkah demi langkah</h3></summary>
+  <summary><h3>B. Arsitektur internal EDFA: isolator, kopler WDM, EDF, dan gain flattening filter</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengenali fungsi setiap komponen pasif di dalam kotak penguat EDFA.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotodioda PIN dan APD secara tepat dalam rangkaian batas keabsahan uraian tentang fotodioda PIN dan APD. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fotodioda PIN — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu mengenali fungsi setiap komponen pasif di dalam kotak penguat EDFA.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme fotodioda PIN dalam batas keabsahan uraian tentang fotodioda PIN dan APD</li>
-    <li>Pokok APD langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Arsitektur internal EDFA: isolator, kopler WDM, EDF, dan gain flattening filter.</li><li>Alur verifikasi teknis: Telusuri arah aliran sinyal dari input hingga output melalui isolator; kemudian Pastikan daya pantulan balik di ujung serat ditekan aman.</li><li>Titik kendali utama: kopler WDM menyuntikkan pompa.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fotodioda PIN dan APD, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Istilah penyusunnya — fotodioda PIN — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang fotodioda PIN dan APD. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Isolator optik mencegah pantulan balik memicu osilasi laser liar; kopler WDM menyuntikkan pompa; serat dopan erbium (EDF) sepanjang belasan meter memberi gain; GFF meratakan kurva gain melintasi C-band.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fotodioda PIN dan APD.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fotodioda PIN dan APD, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Telusuri arah aliran sinyal dari input hingga output melalui isolator; 2. Periksa lokasi filter perata gain (GFF); 3. Pastikan daya pantulan balik di ujung serat ditekan aman.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang fotodioda PIN dan APD yang memuat fotodioda PIN: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen diterapkan pada fotodioda PIN dan APD baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fotodioda PIN diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fotodioda PIN dan APD, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Apa yang terjadi jika isolator keluaran EDFA rusak atau dilepas lalu ujung serat terbuka? <em>Kunci singkat:</em> Pantulan Fresnel $4\%$ kembali ke EDF sehingga penguat berubah menjadi laser tak terkendali yang dapat merusak penerima. <em>Latihan:</em> Mengapa GFF umumnya diletakkan di antara dua tahap EDF (mid-stage)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang fotodioda PIN dan APD. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar fotodioda PIN dan APD") dan subbab berikutnya ("Bukti, data, dan contoh pendukung fotodioda PIN dan APD") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas blok penyusun modul EDFA tanpa membahas rangkaian kendali arus laser pompa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar fotodioda PIN dan APD" sebagai bekal masuk; tanpa bekal itu, fotodioda PIN dan APD kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung fotodioda PIN dan APD", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Tingkat energi ion $\text{Er}^{3+}$ dan panjang gelombang pompa $980$ vs $1.480\text{ nm}$</em> dengan penerapan di <em>Ketidakrataan spektrum penguatan dan peran Gain Flattening Filter (GFF)</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fotodioda PIN dan APD ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memasang EDFA tanpa isolator input/output pada jaringan yang memiliki banyak konektor reflektif.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung fotodioda PIN dan APD</h3></summary>
+  <summary><h3>C. Ketidakrataan spektrum penguatan dan peran Gain Flattening Filter (GFF)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami mengapa gain EDFA harus diratakan sebelum dipasang berantai di DWDM.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotodioda PIN dan APD secara tepat dalam rangkaian batas keabsahan uraian tentang fotodioda PIN dan APD. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fotodioda PIN dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memahami mengapa gain EDFA harus diratakan sebelum dipasang berantai di DWDM.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang fotodioda PIN dan APD</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung fotodioda PIN pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Ketidakrataan spektrum penguatan dan peran Gain Flattening Filter (GFF).</li><li>Alur verifikasi teknis: Ukur profil gain spektral mentah melintasi pita C-band; kemudian Verifikasi kerataan akhir (gain flatness $<1\text{ dB}$).</li><li>Titik kendali utama: setelah melewati $10$ EDFA seri, selisih ini meledak menjadi puluhan dB.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fotodioda PIN dan APD sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Unsur istilah yang menyusunnya (fotodioda PIN) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang fotodioda PIN dan APD umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Tanpa GFF, puncak gain erbium di $1.532\text{ nm}$ bisa lebih tinggi $5\text{–}8\text{ dB}$ dibanding lembah di $1.550\text{ nm}$; setelah melewati $10$ EDFA seri, selisih ini meledak menjadi puluhan dB.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fotodioda PIN dan APD diringkas oleh pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fotodioda PIN dan APD pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Ukur profil gain spektral mentah melintasi pita C-band; 2. Desain GFF dengan rugi kebalikan bentuk kurva gain; 3. Verifikasi kerataan akhir (gain flatness $<1\text{ dB}$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fotodioda PIN dari awal sampai akhir: rumusan soal, penerapan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan pada fotodioda PIN dan APD, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fotodioda PIN yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fotodioda PIN dan APD dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika satu EDFA tanpa GFF memiliki ketidakrataan gain $3\text{ dB}$, berapa selisih daya antar-kanal setelah melewati $10$ penguat serupa? <em>Kunci singkat:</em> $10 \times 3 = 30\text{ dB}$ ($1.000\times$ lipat ketimpangan daya!). <em>Latihan:</em> Bagaimana solusi lain untuk meratakan daya selain GFF tetap?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang fotodioda PIN dan APD. Ruang subbab sebelumnya ("Mekanisme fotodioda PIN dan APD langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang fotodioda PIN dan APD") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas perataan spektral EDFA tanpa membahas fabrikasi filter kisi periode panjang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme fotodioda PIN dan APD langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, fotodioda PIN dan APD kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang fotodioda PIN dan APD", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fotodioda PIN dan APD sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang fotodioda PIN dan APD</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotodioda PIN dan APD secara tepat dalam rangkaian batas keabsahan uraian tentang fotodioda PIN dan APD. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fotodioda PIN — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang fotodioda PIN dalam batas keabsahan uraian tentang fotodioda PIN dan APD</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fotodioda PIN dan APD sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Istilah penyusunnya — fotodioda PIN — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang fotodioda PIN dan APD. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fotodioda PIN dan APD diringkas oleh pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fotodioda PIN dan APD pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fotodioda PIN dari awal sampai akhir: rumusan soal, penerapan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat pada fotodioda PIN dan APD, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fotodioda PIN yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fotodioda PIN dan APD dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang fotodioda PIN dan APD. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung fotodioda PIN dan APD") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan fotodioda PIN dan APD") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung fotodioda PIN dan APD" sebagai bekal masuk; tanpa bekal itu, fotodioda PIN dan APD kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan fotodioda PIN dan APD", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem orde ikatan setengah kali (nb-na); He2 berorde nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fotodioda PIN dan APD sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan fotodioda PIN dan APD</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotodioda PIN dan APD secara tepat dalam rangkaian batas keabsahan uraian tentang fotodioda PIN dan APD. Pada akhir subbab, pembaca sanggup membedakan fotodioda PIN dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang fotodioda PIN dan APD.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan fotodioda PIN dalam batas keabsahan uraian tentang fotodioda PIN dan APD</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fotodioda PIN dan APD dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Pembaca dikenalkan pada kosakata pokoknya — fotodioda PIN — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang fotodioda PIN dan APD, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fotodioda PIN dan APD bertumpu pada pakem cabang ini: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fotodioda PIN dan APD dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang fotodioda PIN dan APD diambil kasus yang memuat fotodioda PIN, lalu fotodioda PIN dan APD dikerjakan mengikuti pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fotodioda PIN dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fotodioda PIN dan APD harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang fotodioda PIN dan APD. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang fotodioda PIN dan APD") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam fotodioda PIN dan APD") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang fotodioda PIN dan APD" sebagai bekal masuk; tanpa bekal itu, fotodioda PIN dan APD kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam fotodioda PIN dan APD", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang fotodioda PIN dan APD dengan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Arsitektur internal EDFA: isolator, kopler WDM, EDF, dan gain flattening filter</em> agar siap dipakai pada analisis <em>Pengaturan panjang serat erbium optimal dan efek reabsorption</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada fotodioda PIN dan APD, kekeliruan khas pembaca adalah tertukar antara fotodioda PIN dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghitung anggaran DWDM hanya pada satu kanal tengah $1.550\text{ nm}$ tanpa memeriksa tepi pita $1.530\text{ nm}$.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam fotodioda PIN dan APD</h3></summary>
+  <summary><h3>D. Pengaturan panjang serat erbium optimal dan efek reabsorption</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami mengapa serat erbium yang terlalu panjang justru melemahkan sinyal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotodioda PIN dan APD secara tepat dalam rangkaian batas keabsahan uraian tentang fotodioda PIN dan APD. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fotodioda PIN — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memahami mengapa serat erbium yang terlalu panjang justru melemahkan sinyal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam fotodioda PIN dalam batas keabsahan uraian tentang fotodioda PIN dan APD</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Pengaturan panjang serat erbium optimal dan efek reabsorption.</li><li>Alur verifikasi teknis: Sesuaikan panjang EDF (umumnya $5\text{–}30\text{ m}$) terhadap daya pompa dan pita (C vs L-band); kemudian Verifikasi NF minimum.</li><li>Langkah penentuan akhir: Verifikasi NF minimum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fotodioda PIN dan APD sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Istilah penyusunnya — fotodioda PIN — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang fotodioda PIN dan APD. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Di bagian belakang serat EDF yang terlalu panjang, daya pompa sudah habis sehingga ion erbium tidak lagi terinversi dan mulai menyerap kembali sinyal di $1.530\text{ nm}$ (self-absorption).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fotodioda PIN dan APD diringkas oleh pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fotodioda PIN dan APD pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Sesuaikan panjang EDF (umumnya $5\text{–}30\text{ m}$) terhadap daya pompa dan pita (C vs L-band); 2. Untuk L-band ($1.570\text{–}1.610\text{ nm}$), gunakan serat jauh lebih panjang untuk menggeser spektrum; 3. Verifikasi NF minimum.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fotodioda PIN dari awal sampai akhir: rumusan soal, penerapan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen pada fotodioda PIN dan APD, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fotodioda PIN yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fotodioda PIN dan APD dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bila sebuah EDFA C-band memakai EDF $12\text{ m}$ dan daya pompa diturunkan drastis, apa yang terjadi pada panjang gelombang $1.532\text{ nm}$? <em>Kunci singkat:</em> Daya $1.532\text{ nm}$ paling dulu terserap kuat oleh ion erbium tak terpompa. <em>Latihan:</em> Mengapa EDFA L-band membutuhkan serat dopan beberapa kali lebih panjang dibanding C-band?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang fotodioda PIN dan APD dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan fotodioda PIN dan APD") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas dampak panjang EDF secara kualitatif-kuantitatif tanpa simulasi ODE spasial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan fotodioda PIN dan APD" sebagai bekal masuk; tanpa bekal itu, fotodioda PIN dan APD kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang fotodioda PIN dan APD untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fotodioda PIN dan APD sebagai bahan mentahnya.</p>
+  <p>Agar alur perancangan dari <em>Ketidakrataan spektrum penguatan dan peran Gain Flattening Filter (GFF)</em> utuh, parameter di sini diteruskan ke <em>Transien gain saat kanal WDM putus atau ditambah (gain clamping)</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan panjang EDF C-band standar untuk menguatkan pita L-band.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Transien gain saat kanal WDM putus atau ditambah (gain clamping)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mencegah lonjakan daya merusak ketika separuh kanal WDM tiba-tiba padam.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mencegah lonjakan daya merusak ketika separuh kanal WDM tiba-tiba padam.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Ruang lingkup konsep: Transien gain saat kanal WDM putus atau ditambah (gain clamping).</li><li>Alur verifikasi teknis: Aktifkan mode AGC cepat di EDFA agar gain tetap konstan; kemudian Uji skenario drop $90\%$ kanal di laboratorium.</li><li>Langkah penentuan akhir: Uji skenario drop $90\%$ kanal di laboratorium.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $40$ dari $80$ kanal terputus tiba-tiba, seluruh daya pompa EDFA seketika mengalir ke $40$ kanal tersisa sehingga dayanya melonjak $+3\text{ dB}$ dalam hitungan mikrodetik dan memicu nonlinearitas atau kerusakan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Aktifkan mode AGC cepat di EDFA agar gain tetap konstan; 2. Gunakan sinyal pompa terpantau loop umpan balik mikrodetik; 3. Uji skenario drop $90\%$ kanal di laboratorium.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bila $70$ dari $80$ kanal tiba-tiba hilang pada penguat berdaya keluaran tetap, berapa dB lonjakan daya yang dialami $10$ kanal tersisa? <em>Kunci singkat:</em> $10\log_{10}(80/10) \approx +9{,}0\text{ dB}$ ($8\times$ lipat daya!). <em>Latihan:</em> Apa akibatnya bagi penerima di ujung jalur bila AGC gagal merespons?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini membahas dinamika transien EDFA tanpa membahas algoritma kontrol PID mikrodetik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Analisis teknis di subbab ini melengkapi <em>Pengaturan panjang serat erbium optimal dan efek reabsorption</em> dan mendasari keputusan pada <em>Prinsip hamburan Raman terstimulasi (SRS) untuk penguatan optik</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengoperasikan penguat jaringan DWDM dinamis dalam mode daya keluaran tetap (APC) bukan gain tetap (AGC).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi</h2></summary>
+<summary><h2>Bab 9: Penguat Raman dan Semiconductor Optical Amplifier (SOA)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Komponen Fotonik: Detektor, Modulator, dan Penguat Optik" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fotonika dan Serat Optik). Isi bab bergerak melalui besaran penentu dan hubungan dasar fungsi dalam link komunikasi; Bukti, data, dan contoh pendukung fungsi dalam link komunikasi; Batas keabsahan dan kegagalan model fungsi dalam link komunikasi; Salah tafsir yang lazim mengenai fungsi dalam link komunikasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Penguat Raman dan Semiconductor Optical Amplifier (SOA) melalui rangkaian materi: Prinsip hamburan Raman terstimulasi (SRS) untuk penguatan optik, Penguatan terdistribusi Raman dan perbaikan noise figure efektif, Keselamatan daya tinggi dan fenomena fiber fuse pada penguat Raman, Prinsip kerja Semiconductor Optical Amplifier (SOA), Keterbatasan SOA pada WDM: crosstalk XGM dan noise figure lebih tinggi.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar fungsi dalam link komunikasi</h3></summary>
+  <summary><h3>A. Prinsip hamburan Raman terstimulasi (SRS) untuk penguatan optik</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami bagaimana pompa berdaya tinggi memindahkan energi ke sinyal di frekuensi lebih rendah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi dalam link komunikasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi. Pada akhir subbab, pembaca sanggup membedakan fungsi dalam link komunikasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi.</p>
+  <p>Pembaca mampu memahami bagaimana pompa berdaya tinggi memindahkan energi ke sinyal di frekuensi lebih rendah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi</li>
-    <li>Pokok hubungan dasar fungsi dalam link komunikasi pada subbab ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; kerangka kerja terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Prinsip hamburan Raman terstimulasi (SRS) untuk penguatan optik.</li><li>Alur verifikasi teknis: Pilih panjang gelombang pompa $\sim 100\text{ nm}$ lebih pendek dari sinyal (misal $1.450\text{ nm}$ untuk $1.550\text{ nm}$); kemudian Gunakan pompa multi-panjang gelombang untuk pita lebar.</li><li>Langkah penentuan akhir: Gunakan pompa multi-panjang gelombang untuk pita lebar.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fungsi dalam link komunikasi sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Istilah penyusunnya — fungsi dalam link komunikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada penguat Raman, foton pompa menyumbangkan sebagian energi ke getaran molekul silika (phonon) lalu memperkuat foton sinyal yang bergeser sekitar $13{,}2\text{ THz}$ ($\sim 100\text{ nm}$ di $1.550\text{ nm}$) ke panjang gelombang lebih panjang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fungsi dalam link komunikasi diringkas oleh pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fungsi dalam link komunikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Pilih panjang gelombang pompa $\sim 100\text{ nm}$ lebih pendek dari sinyal (misal $1.450\text{ nm}$ untuk $1.550\text{ nm}$); 2. Evaluasi panjang interaksi $L_{eff}$; 3. Gunakan pompa multi-panjang gelombang untuk pita lebar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fungsi dalam link komunikasi dari awal sampai akhir: rumusan soal, penerapan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen pada fungsi dalam link komunikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fungsi dalam link komunikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fungsi dalam link komunikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika ingin menguatkan sinyal di $\lambda_s = 1.550\text{ nm}$ dengan pergeseran Raman $\Delta\lambda \approx 100\text{ nm}$, di mana panjang gelombang pompa $\lambda_p$ harus ditaruh? <em>Kunci singkat:</em> Sekitar $1.450\text{ nm}$. <em>Latihan:</em> Mengapa penguat Raman dapat bekerja di pita panjang gelombang mana pun selama laser pompa tersedia?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung fungsi dalam link komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas fisika dasar Raman tanpa menurunkan koefisien gain polarisasi penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fungsi dalam link komunikasi meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung fungsi dalam link komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fungsi dalam link komunikasi sebagai bahan mentahnya.</p>
+  <p>Bertolak dari <em>Transien gain saat kanal WDM putus atau ditambah (gain clamping)</em>, uraian ini membuka jalan menuju <em>Penguatan terdistribusi Raman dan perbaikan noise figure efektif</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada fungsi dalam link komunikasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem orde ikatan setengah kali (nb-na); He2 berorde nol, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memilih panjang gelombang pompa lebih panjang daripada sinyal untuk mengharapkan penguatan Stokes.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung fungsi dalam link komunikasi</h3></summary>
+  <summary><h3>B. Penguatan terdistribusi Raman dan perbaikan noise figure efektif</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami mengapa Raman backward-pumping memberi OSNR lebih baik daripada EDFA terpusat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi dalam link komunikasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fungsi dalam link komunikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memahami mengapa Raman backward-pumping memberi OSNR lebih baik daripada EDFA terpusat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung fungsi dalam link komunikasi pada subbab ini</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dimensi hitung terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Penguatan terdistribusi Raman dan perbaikan noise figure efektif.</li><li>Alur verifikasi teknis: Gunakan konfigurasi backward-pumping agar fluktuasi pompa tidak menular langsung ke sinyal; kemudian Kombinasikan hybrid Raman + EDFA untuk span ultra-panjang ($>150\text{ km}$).</li><li>Langkah penentuan akhir: Kombinasikan hybrid Raman + EDFA untuk span ultra-panjang ($>150\text{ km}$).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fungsi dalam link komunikasi, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (fungsi dalam link komunikasi) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dengan menyuntikkan pompa Raman berlawanan arah dari ujung penerima ke dalam serat transmisi sendiri, sinyal diperkuat sejak masih berjarak puluhan kilometer sebelum jatuh ke lantai derau, menghasilkan $NF_{eff}$ negatif ($-1\text{ hingga }-3\text{ dB}$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fungsi dalam link komunikasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fungsi dalam link komunikasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Gunakan konfigurasi backward-pumping agar fluktuasi pompa tidak menular langsung ke sinyal; 2. Hitung peningkatan margin OSNR dibanding EDFA saja; 3. Kombinasikan hybrid Raman + EDFA untuk span ultra-panjang ($>150\text{ km}$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi yang memuat fungsi dalam link komunikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 diterapkan pada fungsi dalam link komunikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fungsi dalam link komunikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fungsi dalam link komunikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sebuah span sangat panjang ($160\text{ km}$) hanya dapat dicapai bila hybrid Raman memberi peningkatan $OSNR$ sebesar $5\text{ dB}$ dibanding EDFA murni. Apa manfaat utama backward-pumping dibanding forward-pumping? <em>Kunci singkat:</em> Merata-ratakan noise intensitas relatif (RIN) pompa sehingga tidak memodulasi sinyal data secara langsung. <em>Latihan:</em> Apa risiko utama di sisi konektor pompa Raman?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar fungsi dalam link komunikasi") dan subbab berikutnya ("Batas keabsahan dan kegagalan model fungsi dalam link komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas keunggulan sistem Raman terdistribusi tanpa membahas optimasi power spectral pompa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar fungsi dalam link komunikasi" sebagai bekal masuk; tanpa bekal itu, fungsi dalam link komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model fungsi dalam link komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem holografi merekam amplitudo dan fase sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model fungsi dalam link komunikasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi dalam link komunikasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fungsi dalam link komunikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi</li>
-    <li>Pokok kegagalan model fungsi dalam link komunikasi pada subbab ini</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fungsi dalam link komunikasi dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Unsur istilah yang menyusunnya (fungsi dalam link komunikasi) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fungsi dalam link komunikasi bertumpu pada pakem cabang ini: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fungsi dalam link komunikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi diambil kasus yang memuat fungsi dalam link komunikasi, lalu fungsi dalam link komunikasi dikerjakan mengikuti pakem holografi merekam amplitudo dan fase sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fungsi dalam link komunikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fungsi dalam link komunikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung fungsi dalam link komunikasi") dan subbab berikutnya ("Salah tafsir yang lazim mengenai fungsi dalam link komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung fungsi dalam link komunikasi" sebagai bekal masuk; tanpa bekal itu, fungsi dalam link komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai fungsi dalam link komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi dengan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai fungsi dalam link komunikasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi dalam link komunikasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fungsi dalam link komunikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai fungsi dalam link komunikasi dalam parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fungsi dalam link komunikasi sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Pembaca dikenalkan pada kosakata pokoknya — fungsi dalam link komunikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fungsi dalam link komunikasi diringkas oleh pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fungsi dalam link komunikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fungsi dalam link komunikasi dari awal sampai akhir: rumusan soal, penerapan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding pada fungsi dalam link komunikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fungsi dalam link komunikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fungsi dalam link komunikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model fungsi dalam link komunikasi") dan subbab berikutnya ("Pertanyaan terbuka terkait fungsi dalam link komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model fungsi dalam link komunikasi" sebagai bekal masuk; tanpa bekal itu, fungsi dalam link komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait fungsi dalam link komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fungsi dalam link komunikasi sebagai bahan mentahnya.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Prinsip hamburan Raman terstimulasi (SRS) untuk penguatan optik</em> dengan penerapan di <em>Keselamatan daya tinggi dan fenomena fiber fuse pada penguat Raman</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada fungsi dalam link komunikasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menghubungkan pompa Raman daya tinggi ($500\text{ mW}$) pada konektor kotor sehingga ujung serat langsung terbakar (fiber fuse).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait fungsi dalam link komunikasi</h3></summary>
+  <summary><h3>C. Keselamatan daya tinggi dan fenomena fiber fuse pada penguat Raman</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengantisipasi risiko bahaya mata Kelas 4 dan kerusakan katastropik kabel.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi dalam link komunikasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fungsi dalam link komunikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu mengantisipasi risiko bahaya mata Kelas 4 dan kerusakan katastropik kabel.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait fungsi dalam link komunikasi dalam parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Keselamatan daya tinggi dan fenomena fiber fuse pada penguat Raman.</li><li>Alur verifikasi teknis: Pasang interlock pengaman otomatis (APR: Automatic Power Reduction) saat kabel putus; kemudian Gunakan kacamata pelindung khusus pita $1.450\text{ nm}$.</li><li>Langkah penentuan akhir: Gunakan kacamata pelindung khusus pita $1.450\text{ nm}$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fungsi dalam link komunikasi dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — holografi merekam amplitudo dan fase sekaligus. Istilah penyusunnya — fungsi dalam link komunikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Daya pompa Raman ratusan miliwatt hingga watt jauh melampaui batas aman mata ($>10\text{ mW}$) dan dapat memicu gelombang leleh plasma berjalan (fiber fuse) bila ada debu atau tekukan panas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fungsi dalam link komunikasi bertumpu pada pakem cabang ini: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fungsi dalam link komunikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Pasang interlock pengaman otomatis (APR: Automatic Power Reduction) saat kabel putus; 2. Wajibkan inspeksi kebersihan konektor sebelum menyalakan pompa; 3. Gunakan kacamata pelindung khusus pita $1.450\text{ nm}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi diambil kasus yang memuat fungsi dalam link komunikasi, lalu fungsi dalam link komunikasi dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fungsi dalam link komunikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fungsi dalam link komunikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Daya pompa Raman $1{,}0\text{ W}$ melewati inti SMF seluas $80\,\mu\text{m}^2$. Hitung kerapatan daya rata-rata di inti. <em>Kunci singkat:</em> $1{,}0 / (8 \times 10^{-7}\text{ cm}^2) = 1{,}25\text{ MW/cm}^2$! <em>Latihan:</em> Apa yang terjadi bila seseorang menatap langsung ujung serat tanpa kacamata pelindung?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai fungsi dalam link komunikasi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang fungsi dalam link komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas protokol keselamatan praktis Raman tanpa membahas regulasi ANSI Z136 rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai fungsi dalam link komunikasi" sebagai bekal masuk; tanpa bekal itu, fungsi dalam link komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang fungsi dalam link komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi dengan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang fungsi dalam link komunikasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi dalam link komunikasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fungsi dalam link komunikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang fungsi dalam link komunikasi dalam parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fungsi dalam link komunikasi sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Istilah penyusunnya — fungsi dalam link komunikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fungsi dalam link komunikasi diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fungsi dalam link komunikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fungsi dalam link komunikasi dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada fungsi dalam link komunikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fungsi dalam link komunikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fungsi dalam link komunikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait fungsi dalam link komunikasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan fungsi dalam link komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait fungsi dalam link komunikasi" sebagai bekal masuk; tanpa bekal itu, fungsi dalam link komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan fungsi dalam link komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fungsi dalam link komunikasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan fungsi dalam link komunikasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi dalam link komunikasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fungsi dalam link komunikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan fungsi dalam link komunikasi dalam parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fungsi dalam link komunikasi dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (fungsi dalam link komunikasi) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fungsi dalam link komunikasi bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fungsi dalam link komunikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi diambil kasus yang memuat fungsi dalam link komunikasi, lalu fungsi dalam link komunikasi dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fungsi dalam link komunikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fungsi dalam link komunikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang fungsi dalam link komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang fungsi dalam link komunikasi" sebagai bekal masuk; tanpa bekal itu, fungsi dalam link komunikasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada fungsi dalam link komunikasi dengan pakem holografi merekam amplitudo dan fase sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Penguatan terdistribusi Raman dan perbaikan noise figure efektif</em> agar siap dipakai pada analisis <em>Prinsip kerja Semiconductor Optical Amplifier (SOA)</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada fungsi dalam link komunikasi, kekeliruan khas pembaca adalah tertukar antara fungsi dalam link komunikasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melepas patch cord pada port pompa Raman aktif tanpa mematikan laser atau sistem APR.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Prinsip kerja Semiconductor Optical Amplifier (SOA)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami penguatan optik berbasis injeksi arus listrik pada pandu gelombang semikonduktor.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memahami penguatan optik berbasis injeksi arus listrik pada pandu gelombang semikonduktor.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Ruang lingkup konsep: Prinsip kerja Semiconductor Optical Amplifier (SOA).</li><li>Alur verifikasi teknis: Beri arus injeksi DC di atas ambang transparansi; kemudian Evaluasi keterbatasan noise figure dan saturasi cepat.</li><li>Titik kendali utama: ia berukuran sangat kompak, mudah diintegrasi ke cip fotonik, dan dapat bekerja cepat sebagai sakelar gerbang optik.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>SOA menyerupai dioda laser yang kedua ujungnya dilapisi anti-refleksi kuat agar tidak berosilasi sendiri; ia berukuran sangat kompak, mudah diintegrasi ke cip fotonik, dan dapat bekerja cepat sebagai sakelar gerbang optik.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Beri arus injeksi DC di atas ambang transparansi; 2. Pastikan reflektansi ujung sangat kecil ($<10^{-4}$) untuk menekan riak gain; 3. Evaluasi keterbatasan noise figure dan saturasi cepat.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Apa perbedaan fisik utama struktur rongga SOA dibanding dioda laser Fabry-Perot? <em>Kunci singkat:</em> Ujung SOA dilapisi antirefleksi ekstrem agar tidak membentuk rongga resonansi osilator laser. <em>Latihan:</em> Mengapa SOA mudah dipakai sebagai sakelar nyala-mati berkecepatan nanodetik?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini membahas struktur dan fungsi SOA tanpa menguraikan persamaan pembawa muatan cepat.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Agar alur perancangan dari <em>Keselamatan daya tinggi dan fenomena fiber fuse pada penguat Raman</em> utuh, parameter di sini diteruskan ke <em>Keterbatasan SOA pada WDM: crosstalk XGM dan noise figure lebih tinggi</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan SOA tanpa mempertimbangkan efek crosstalk antar-kanal akibat waktu hidup pembawa singkat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Keterbatasan SOA pada WDM: crosstalk XGM dan noise figure lebih tinggi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memutuskan kapan SOA sebaiknya dipakai atau dihindari dibanding EDFA.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memutuskan kapan SOA sebaiknya dipakai atau dihindari dibanding EDFA.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Ruang lingkup konsep: Keterbatasan SOA pada WDM: crosstalk XGM dan noise figure lebih tinggi.</li><li>Alur verifikasi teknis: Hindari memakai SOA jenuh untuk menguatkan puluhan kanal WDM intensitas tinggi sekaligus; kemudian Pilih EDFA untuk tulang punggung DWDM.</li><li>Titik kendali utama: selain itu $NF$ SOA ($6\text{–}9\text{ dB}$) lebih buruk dari EDFA.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena waktu hidup pembawa semikonduktor sangat pendek ($\sim 100\text{ ps}$), perubahan daya satu kanal langsung memodulasi penguatan kanal lain (Cross-Gain Modulation/XGM); selain itu $NF$ SOA ($6\text{–}9\text{ dB}$) lebih buruk dari EDFA.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hindari memakai SOA jenuh untuk menguatkan puluhan kanal WDM intensitas tinggi sekaligus; 2. Manfaatkan SOA pada kanal tunggal, pre-amp kompak terintegrasi, atau sakelar optik; 3. Pilih EDFA untuk tulang punggung DWDM.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bandingkan $NF$ tipikal EDFA ($4{,}5\text{ dB}$) terhadap SOA ($8{,}0\text{ dB}$). Berapa dB penalti OSNR jika mengganti EDFA dengan SOA? <em>Kunci singkat:</em> Penalti sebesar $3{,}5\text{ dB}$ per penguat. <em>Latihan:</em> Pada situasi apa sifat cepat pembawa SOA justru menjadi keuntungan?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini memfokuskan pada kompromi praktis SOA vs EDFA tanpa membahas aplikasi konversi panjang gelombang.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Analisis teknis di subbab ini melengkapi <em>Prinsip kerja Semiconductor Optical Amplifier (SOA)</em> dan mendasari keputusan pada <em>Desain rantai $N$ span EDFA identik dengan kompensasi penuh rugi</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang beberapa SOA berantai di jaringan DWDM panjang sehingga crosstalk XGM menghancurkan sinyal.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi</h2></summary>
+<summary><h2>Bab 10: Penguat Berantai, Budget OSNR, dan Tautan Jarak Jauh</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Komponen Fotonik: Detektor, Modulator, dan Penguat Optik" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fotonika dan Serat Optik). Isi bab bergerak melalui pengertian fungsi dalam link komunikasi dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung fungsi dalam link komunikasi; Salah tafsir yang lazim mengenai fungsi dalam link komunikasi; Pertanyaan terbuka terkait fungsi dalam link komunikasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Penguat Berantai, Budget OSNR, dan Tautan Jarak Jauh melalui rangkaian materi: Desain rantai $N$ span EDFA identik dengan kompensasi penuh rugi, Mengoptimalkan panjang jarak antar-penguat (span length), Penentuan daya luncur optimal (sweet spot OSNR vs nonlinearitas), Noise figure efektif dari penguat berantai (rumus Friis), Perancangan margin OSNR untuk penuaan sistem dan perbaikan kabel.</p>
 
   <details>
-  <summary><h3>A. Pengertian fungsi dalam link komunikasi dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Desain rantai $N$ span EDFA identik dengan kompensasi penuh rugi</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menghitung daya luncur, gain, dan total akumulasi derau ASE pada $N$ span.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi dalam link komunikasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fungsi dalam link komunikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menghitung daya luncur, gain, dan total akumulasi derau ASE pada $N$ span.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian fungsi dalam link komunikasi dalam sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Desain rantai $N$ span EDFA identik dengan kompensasi penuh rugi.</li><li>Alur verifikasi teknis: Hitung rugi per span $L_{span} = \alpha L$; kemudian Hitung $OSNR(N) = 58 + P_{in} - NF - 10\log_{10}(N)$.</li><li>Langkah penentuan akhir: Hitung $OSNR(N) = 58 + P_{in} - NF - 10\log_{10}(N)$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fungsi dalam link komunikasi dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Istilah penyusunnya — fungsi dalam link komunikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ketika setiap penguat tepat mengganti rugi satu span ($G = e^{\alpha L}$), daya sinyal tetap sama di setiap ujung span, sementara daya derau ASE bertambah secara linier sehingga $OSNR$ turun sebesar $10\log_{10}(N)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fungsi dalam link komunikasi bertumpu pada pakem cabang ini: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fungsi dalam link komunikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung rugi per span $L_{span} = \alpha L$; 2. Setel gain tiap EDFA sama dengan $L_{span}$; 3. Hitung $OSNR(N) = 58 + P_{in} - NF - 10\log_{10}(N)$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi diambil kasus yang memuat fungsi dalam link komunikasi, lalu fungsi dalam link komunikasi dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fungsi dalam link komunikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fungsi dalam link komunikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jalur $800\text{ km}$ dibagi $10$ span @ $80\text{ km}$ ($0{,}22\text{ dB/km}$, rugi $17{,}6\text{ dB}$). Jika $P_{out} = +2\text{ dBm}$ ($P_{in} = -15{,}6\text{ dBm}$) dan $NF = 5\text{ dB}$, hitung $OSNR$ akhir. <em>Kunci singkat:</em> $58 - 15{,}6 - 5 - 10 = 27{,}4\text{ dB}$. <em>Latihan:</em> Berapa $OSNR$ bila dibagi menjadi $16$ span @ $50\text{ km}$?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung fungsi dalam link komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas rantai EDFA ideal tanpa membahas nonlinearitas Kerr jarak jauh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fungsi dalam link komunikasi meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung fungsi dalam link komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi dengan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung fungsi dalam link komunikasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi dalam link komunikasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi. Pada akhir subbab, pembaca sanggup membedakan fungsi dalam link komunikasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung fungsi dalam link komunikasi pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fungsi dalam link komunikasi sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Pembaca dikenalkan pada kosakata pokoknya — fungsi dalam link komunikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fungsi dalam link komunikasi diringkas oleh pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fungsi dalam link komunikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fungsi dalam link komunikasi dari awal sampai akhir: rumusan soal, penerapan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 pada fungsi dalam link komunikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fungsi dalam link komunikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fungsi dalam link komunikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi. Ruang subbab sebelumnya ("Pengertian fungsi dalam link komunikasi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai fungsi dalam link komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian fungsi dalam link komunikasi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, fungsi dalam link komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai fungsi dalam link komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fungsi dalam link komunikasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai fungsi dalam link komunikasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi dalam link komunikasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi. Pada akhir subbab, pembaca sanggup membedakan fungsi dalam link komunikasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai fungsi dalam link komunikasi dalam sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fungsi dalam link komunikasi, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Unsur istilah yang menyusunnya (fungsi dalam link komunikasi) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fungsi dalam link komunikasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fungsi dalam link komunikasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi yang memuat fungsi dalam link komunikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat diterapkan pada fungsi dalam link komunikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fungsi dalam link komunikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fungsi dalam link komunikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung fungsi dalam link komunikasi") dan subbab berikutnya ("Pertanyaan terbuka terkait fungsi dalam link komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung fungsi dalam link komunikasi" sebagai bekal masuk; tanpa bekal itu, fungsi dalam link komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait fungsi dalam link komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertolak dari <em>Keterbatasan SOA pada WDM: crosstalk XGM dan noise figure lebih tinggi</em>, uraian ini membuka jalan menuju <em>Mengoptimalkan panjang jarak antar-penguat (span length)</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fungsi dalam link komunikasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghitung $OSNR$ satu span lalu lupa mengurangi $10\log_{10}(N)$ untuk sistem multi-span.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait fungsi dalam link komunikasi</h3></summary>
+  <summary><h3>B. Mengoptimalkan panjang jarak antar-penguat (span length)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menyeimbangkan biaya pembangunan hut penguat terhadap penurunan tajam OSNR.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi dalam link komunikasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi. Pada akhir subbab, pembaca sanggup membedakan fungsi dalam link komunikasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi.</p>
+  <p>Pembaca mampu menyeimbangkan biaya pembangunan hut penguat terhadap penurunan tajam OSNR.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait fungsi dalam link komunikasi dalam sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Mengoptimalkan panjang jarak antar-penguat (span length).</li><li>Alur verifikasi teknis: Bandingkan dua pilihan jarak span (misal $80\text{ km}$ vs $100\text{ km}$); kemudian Pilih jarak terpanjang yang masih menyisakan margin $OSNR$ aman.</li><li>Langkah penentuan akhir: Pilih jarak terpanjang yang masih menyisakan margin $OSNR$ aman.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fungsi dalam link komunikasi sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Istilah penyusunnya — fungsi dalam link komunikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Memperpendek jarak antar-penguat dari $100\text{ km}$ ke $50\text{ km}$ memangkas rugi per span $10\text{ dB}$ dan menaikkan $OSNR$ akhir sekitar $+7\text{ dB}$, namun menggandakan jumlah stasiun dan biaya perawatan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fungsi dalam link komunikasi diringkas oleh pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fungsi dalam link komunikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Bandingkan dua pilihan jarak span (misal $80\text{ km}$ vs $100\text{ km}$); 2. Hitung $OSNR$ akhir dan margin nonlinear kedua opsi; 3. Pilih jarak terpanjang yang masih menyisakan margin $OSNR$ aman.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fungsi dalam link komunikasi dari awal sampai akhir: rumusan soal, penerapan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen pada fungsi dalam link komunikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fungsi dalam link komunikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fungsi dalam link komunikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada jalur total $1.000\text{ km}$, bandingkan jumlah penguat dan rugi span ($0{,}20\text{ dB/km}$) untuk span $100\text{ km}$ ($10$ span) vs $50\text{ km}$ ($20$ span). <em>Kunci singkat:</em> $100\text{ km}$: $20\text{ dB/span}$; $50\text{ km}$: $10\text{ dB/span}$ (selisih $+7\text{ dB}$ OSNR setelah dikurangi $+3\text{ dB}$ dari $2\times$ jumlah span!). <em>Latihan:</em> Kapan span pendek wajib dipilih meski lebih mahal?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai fungsi dalam link komunikasi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam fungsi dalam link komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas optimasi jarak span linier tanpa membahas anggaran konstruksi sipil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai fungsi dalam link komunikasi" sebagai bekal masuk; tanpa bekal itu, fungsi dalam link komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam fungsi dalam link komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fungsi dalam link komunikasi sebagai bahan mentahnya.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Desain rantai $N$ span EDFA identik dengan kompensasi penuh rugi</em> dengan penerapan di <em>Penentuan daya luncur optimal (sweet spot OSNR vs nonlinearitas)</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memperpanjang jarak span melewati $120\text{ km}$ tanpa mempertimbangkan jatuhnya $OSNR$ di bawah ambang penerima.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam fungsi dalam link komunikasi</h3></summary>
+  <summary><h3>C. Penentuan daya luncur optimal (sweet spot OSNR vs nonlinearitas)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami mengapa kurva kualitas sinyal terhadap daya berbentuk lonceng terbalik.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi dalam link komunikasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fungsi dalam link komunikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memahami mengapa kurva kualitas sinyal terhadap daya berbentuk lonceng terbalik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam fungsi dalam link komunikasi dalam sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dimensi hitung terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Penentuan daya luncur optimal (sweet spot OSNR vs nonlinearitas).</li><li>Alur verifikasi teknis: Plot perkiraan $Q$-factor atau BER terhadap daya luncur per kanal ($P_{ch}$); kemudian Operasikan sistem di dekat titik optimum dikurangi margin aman.</li><li>Titik kendali utama: di daya terlalu tinggi, efek nonlinear Kerr (SPM/XPM/FWM) mendominasi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fungsi dalam link komunikasi, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Pembaca dikenalkan pada kosakata pokoknya — fungsi dalam link komunikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Di daya terlalu rendah, kualitas sinyal rusak oleh derau ASE (OSNR buruk); di daya terlalu tinggi, efek nonlinear Kerr (SPM/XPM/FWM) mendominasi; titik puncak optimal berada tepat di perpotongan keduanya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fungsi dalam link komunikasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fungsi dalam link komunikasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Plot perkiraan $Q$-factor atau BER terhadap daya luncur per kanal ($P_{ch}$); 2. Kenali kemiringan linier (kiri) dan jatuh tajam nonlinear (kanan); 3. Operasikan sistem di dekat titik optimum dikurangi margin aman.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi yang memuat fungsi dalam link komunikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 diterapkan pada fungsi dalam link komunikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fungsi dalam link komunikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fungsi dalam link komunikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada tautan DWDM, $P_{ch} = -2\text{ dBm}$ memberi $Q = 10\text{ dB}$, $P_{ch} = +1\text{ dBm}$ memberi $Q = 12\text{ dB}$, dan $P_{ch} = +4\text{ dBm}$ turun ke $Q = 9\text{ dB}$. Di mana titik operasi optimal? <em>Kunci singkat:</em> Sekitar $+1\text{ dBm}$ per kanal. <em>Latihan:</em> Mengapa menaikkan daya pompa EDFA saat terjadi gangguan belum tentu memperbaiki BER?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait fungsi dalam link komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas konsep sweet spot daya tanpa menurunkan persamaan Gaussian Noise penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait fungsi dalam link komunikasi" sebagai bekal masuk; tanpa bekal itu, fungsi dalam link komunikasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang fungsi dalam link komunikasi untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang EDFA dan Raman". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Mengoptimalkan panjang jarak antar-penguat (span length)</em> agar siap dipakai pada analisis <em>Noise figure efektif dari penguat berantai (rumus Friis)</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyetel daya luncur ke batas maksimum penguat dengan asumsi 'makin kuat selalu makin bagus'.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Noise figure efektif dari penguat berantai (rumus Friis)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menghitung dampak urutan pemasangan penguat dan elemen pasif terhadap NF total.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung dampak urutan pemasangan penguat dan elemen pasif terhadap NF total.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Ruang lingkup konsep: Noise figure efektif dari penguat berantai (rumus Friis).</li><li>Alur verifikasi teknis: Konversikan seluruh gain dan noise figure ke skala linier; kemudian Letakkan elemen berugi besar (seperti DCF atau mux) di mid-stage atau setelah preamp.</li><li>Langkah penentuan akhir: Letakkan elemen berugi besar (seperti DCF atau mux) di mid-stage atau setelah preamp.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menurut rumus Friis $F_{tot} = F_1 + (F_2 - 1)/G_1$, setiap elemen pasif berugi $L$ di depan penguat pertama langsung menaikkan $NF$ sistem sebesar rugi tersebut dalam desibel.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Konversikan seluruh gain dan noise figure ke skala linier; 2. Hitung $F_{tot}$ dari depan ke belakang; 3. Letakkan elemen berugi besar (seperti DCF atau mux) di mid-stage atau setelah preamp.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika sebuah filter berugi $L = 3\text{ dB}$ dipasang tepat di depan preamp ber-$NF = 4\text{ dB}$, berapa $NF$ efektif gabungan keduanya? <em>Kunci singkat:</em> $3 + 4 = 7\text{ dB}$ (sangat merugikan OSNR!). <em>Latihan:</em> Di mana posisi ideal filter/DCF pada penguat dua tahap?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini membahas kaidah Friis optik tanpa menurunkan batas kuantum ASE.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Agar alur perancangan dari <em>Penentuan daya luncur optimal (sweet spot OSNR vs nonlinearitas)</em> utuh, parameter di sini diteruskan ke <em>Perancangan margin OSNR untuk penuaan sistem dan perbaikan kabel</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang VOA atau DCF langsung di depan input preamp untuk meredam daya lemah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perancangan margin OSNR untuk penuaan sistem dan perbaikan kabel</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menyisakan cadangan kualitas sinyal agar jaringan tetap hidup sepanjang $15\text{–}20\text{ tahun}$.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyisakan cadangan kualitas sinyal agar jaringan tetap hidup sepanjang $15\text{–}20\text{ tahun}$.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Ruang lingkup konsep: Perancangan margin OSNR untuk penuaan sistem dan perbaikan kabel.</li><li>Alur verifikasi teknis: Hitung $OSNR$ akhir sistem (EOL: end-of-life); kemudian Pastikan sisa margin minimal $2\text{–}3\text{ dB}$.</li><li>Langkah penentuan akhir: Pastikan sisa margin minimal $2\text{–}3\text{ dB}$.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sama seperti anggaran daya, anggaran $OSNR$ wajib menyisakan margin (biasanya $2\text{–}3\text{ dB}$) guna menyerap kenaikan rugi kabel tua, penuaan laser pompa, dan tambahan sambungan perbaikan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung $OSNR$ akhir sistem (EOL: end-of-life); 2. Kurangi dengan batas $OSNR$ minimum transceiver (pada target BER pra-FEC); 3. Pastikan sisa margin minimal $2\text{–}3\text{ dB}$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tautan memiliki $OSNR_{EOL} = 18\text{ dB}$, sedangkan modul koheren 100G membutuhkan minimum $OSNR = 14\text{ dB}$. Berapa margin $OSNR$ yang tersedia? <em>Kunci singkat:</em> $18 - 14 = 4\text{ dB}$ (sangat aman). <em>Latihan:</em> Apa dampaknya jika $2$ insiden perbaikan menambah rugi $2\text{ dB}$ pada satu span?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini membahas margin desain OSNR akhir tanpa membahas manajemen alarm NMS.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Analisis teknis di subbab ini melengkapi <em>Noise figure efektif dari penguat berantai (rumus Friis)</em> dan mendasari keputusan pada <em>Prinsip difraksi Bragg pada Modulator Akusto-Optik (AOM)</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Merancang jaringan tepat di batas minimum $OSNR$ awal (BOL) sehingga langsung gagal saat menua.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Salah tafsir yang lazim tentang EDFA dan Raman</h2></summary>
+<summary><h2>Bab 11: Modulator Akusto-Optik (AOM) dan Magneto-Optik</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Komponen Fotonik: Detektor, Modulator, dan Penguat Optik" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fotonika dan Serat Optik). Isi bab bergerak melalui besaran penentu dan hubungan dasar EDFA dan Raman; Penerapan EDFA dan Raman pada kasus nyata; Batas keabsahan dan kegagalan model EDFA dan Raman; Pertanyaan terbuka terkait EDFA dan Raman. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang EDFA dan Raman sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Modulator Akusto-Optik (AOM) dan Magneto-Optik melalui rangkaian materi: Prinsip difraksi Bragg pada Modulator Akusto-Optik (AOM), Efek Faraday dan prinsip kerja isolator optik non-resiprokal, Sirkulator optik tiga dan empat port untuk jaringan dua arah, Modulator termo-optik dan sakelar lambat berbasis pemanas mikro, Perbandingan ringkas modulator EO, EAM, AOM, dan TO.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar EDFA dan Raman</h3></summary>
+  <summary><h3>A. Prinsip difraksi Bragg pada Modulator Akusto-Optik (AOM)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami bagaimana gelombang suara ultrasonik bertindak sebagai kisi difraksi bergerak.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian salah tafsir yang lazim tentang EDFA dan Raman. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai EDFA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memahami bagaimana gelombang suara ultrasonik bertindak sebagai kisi difraksi bergerak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang EDFA dan Raman</li>
-    <li>Pokok hubungan dasar EDFA pada subbab ini</li>
-    <li>Pokok raman pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Prinsip difraksi Bragg pada Modulator Akusto-Optik (AOM).</li><li>Alur verifikasi teknis: Hitung panjang gelombang akustik $\Lambda_a = v_a / f_{RF}$; kemudian Kendalikan amplitudo RF untuk memodulasi intensitas difraksi orde-1.</li><li>Titik kendali utama: berkas cahaya yang datang pada sudut Bragg terbelokkan dan bergeser frekuensinya sebesar frekuensi RF.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EDFA dan Raman, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Unsur istilah yang menyusunnya (EDFA; raman) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang EDFA dan Raman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Transduser piezoelektrik membangkitkan gelombang akustik di kristal yang memodulasi indeks bias secara periodik; berkas cahaya yang datang pada sudut Bragg terbelokkan dan bergeser frekuensinya sebesar frekuensi RF.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EDFA dan Raman.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EDFA dan Raman, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hitung panjang gelombang akustik $\Lambda_a = v_a / f_{RF}$; 2. Atur sudut datang ke sudut Bragg $\sin\theta_B = \lambda / (2n\Lambda_a)$; 3. Kendalikan amplitudo RF untuk memodulasi intensitas difraksi orde-1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang EDFA dan Raman yang memuat EDFA: diketahui dan ditanyakan ditulis lebih dulu, pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis diterapkan pada EDFA dan Raman baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EDFA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EDFA dan Raman, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Kristal $\text{TeO}_2$ memiliki $v_a = 4.200\text{ m/s}$ digerakkan RF $f_{RF} = 100\text{ MHz}$. Hitung panjang gelombang akustik $\Lambda_a$. <em>Kunci singkat:</em> $\Lambda_a = 4200 / 10^8 = 42\,\mu\text{m}$. <em>Latihan:</em> Berapa pergeseran frekuensi optik berkas difraksi orde $+1$?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang EDFA dan Raman dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan EDFA dan Raman pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas prinsip dasar AOM tanpa membahas aplikasi Q-switching laser solid-state.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, EDFA dan Raman meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang EDFA dan Raman. Ke depan, hasilnya diteruskan ke "Penerapan EDFA dan Raman pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertolak dari <em>Perancangan margin OSNR untuk penuaan sistem dan perbaikan kabel</em>, uraian ini membuka jalan menuju <em>Efek Faraday dan prinsip kerja isolator optik non-resiprokal</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada EDFA dan Raman ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memakai AOM untuk modulasi komunikasi $10\text{ Gbps}$ padahal kecepatannya dibatasi waktu lintas akustik (MHz).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan EDFA dan Raman pada kasus nyata</h3></summary>
+  <summary><h3>B. Efek Faraday dan prinsip kerja isolator optik non-resiprokal</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami mengapa cahaya hanya diizinkan lewat satu arah untuk melindungi laser.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian salah tafsir yang lazim tentang EDFA dan Raman. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai EDFA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memahami mengapa cahaya hanya diizinkan lewat satu arah untuk melindungi laser.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan EDFA dalam salah tafsir yang lazim tentang EDFA dan Raman</li>
-    <li>Pokok raman pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Efek Faraday dan prinsip kerja isolator optik non-resiprokal.</li><li>Alur verifikasi teknis: Identifikasi arah panah maju pada badan isolator; kemudian Verifikasi isolasi arah balik ($>30\text{–}50\text{ dB}$).</li><li>Titik kendali utama: kombinasi dua polarizer bersudut $45^\circ$ meneruskan cahaya maju dan memblokir pantulan balik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EDFA dan Raman, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Unsur istilah yang menyusunnya (EDFA; raman) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang EDFA dan Raman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Medan magnet sejajar arah rambat memutar bidang polarisasi cahaya sebesar $45^\circ$ melalui efek Faraday secara non-resiprokal; kombinasi dua polarizer bersudut $45^\circ$ meneruskan cahaya maju dan memblokir pantulan balik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EDFA dan Raman.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EDFA dan Raman, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Identifikasi arah panah maju pada badan isolator; 2. Pastikan insertion loss arah maju kecil ($<0{,}5\text{–}1{,}0\text{ dB}$); 3. Verifikasi isolasi arah balik ($>30\text{–}50\text{ dB}$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang EDFA dan Raman yang memuat EDFA: diketahui dan ditanyakan ditulis lebih dulu, pakem holografi merekam amplitudo dan fase sekaligus diterapkan pada EDFA dan Raman baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EDFA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EDFA dan Raman, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Isolator memiliki rugi maju $0{,}5\text{ dB}$ dan isolasi balik $40\text{ dB}$. Bila pantulan balik $1\text{ mW}$ masuk dari keluaran, berapa daya yang berhasil kembali ke laser? <em>Kunci singkat:</em> $10^{-4} \times 1\text{ mW} = 0{,}1\,\mu\text{W}$ ($-40\text{ dBm}$). <em>Latihan:</em> Apa risiko memasang isolator optik terbalik arah?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang EDFA dan Raman. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar EDFA dan Raman") dan subbab berikutnya ("Batas keabsahan dan kegagalan model EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas isolator magneto-optik tanpa menguraikan fisika domain magnet YIG.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar EDFA dan Raman" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model EDFA dan Raman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Prinsip difraksi Bragg pada Modulator Akusto-Optik (AOM)</em> dengan penerapan di <em>Sirkulator optik tiga dan empat port untuk jaringan dua arah</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada EDFA dan Raman ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengabaikan isolator pada laser semikonduktor DFB berkoherensi tinggi sehingga pantulan kecil memicu hopping mode.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model EDFA dan Raman</h3></summary>
+  <summary><h3>C. Sirkulator optik tiga dan empat port untuk jaringan dua arah</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memanfaatkan perutean non-resiprokal untuk memisahkan sinyal maju dan pantulan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian salah tafsir yang lazim tentang EDFA dan Raman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil EDFA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memanfaatkan perutean non-resiprokal untuk memisahkan sinyal maju dan pantulan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang EDFA dan Raman</li>
-    <li>Pokok kegagalan model EDFA pada subbab ini</li>
-    <li>Pokok raman pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Sirkulator optik tiga dan empat port untuk jaringan dua arah.</li><li>Alur verifikasi teknis: Petakan arah siklus port ($1\to 2\to 3$); kemudian Evaluasi crosstalk antar-arah pada panjang gelombang sama.</li><li>Titik kendali utama: sangat ideal dipasangkan dengan kisi Bragg (FBG/CFBG) atau transmisi dua arah satu serat.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EDFA dan Raman sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — EDFA; raman — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang EDFA dan Raman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Sirkulator optik mengarahkan cahaya dari Port 1 ke Port 2, dan dari Port 2 ke Port 3 dengan isolasi tinggi kembali ke Port 1; sangat ideal dipasangkan dengan kisi Bragg (FBG/CFBG) atau transmisi dua arah satu serat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EDFA dan Raman diringkas oleh pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EDFA dan Raman pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Petakan arah siklus port ($1\to 2\to 3$); 2. Pastikan rugi antar-port sesuai anggaran daya; 3. Evaluasi crosstalk antar-arah pada panjang gelombang sama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EDFA dari awal sampai akhir: rumusan soal, penerapan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP pada EDFA dan Raman, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EDFA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EDFA dan Raman dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika sebuah tautan FBG memakai sirkulator ($0{,}8\text{ dB}$ per lintasan), berapa total rugi sirkulator saat sinyal masuk (Port $1\to 2$) lalu kembali terpantul (Port $2\to 3$)? <em>Kunci singkat:</em> $2 \times 0{,}8 = 1{,}6\text{ dB}$ (jauh lebih hemat dibanding splitter $50:50$ yang rugi $6\text{ dB}$ bolak-balik!). <em>Latihan:</em> Berapa dB penghematan dibanding splitter $3\text{ dB}$?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang EDFA dan Raman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan EDFA dan Raman pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas fungsi sirkulator tiga port tanpa membahas konstruksi kristal birefringent internal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan EDFA dan Raman pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait EDFA dan Raman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EDFA dan Raman sebagai bahan mentahnya.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Efek Faraday dan prinsip kerja isolator optik non-resiprokal</em> agar siap dipakai pada analisis <em>Modulator termo-optik dan sakelar lambat berbasis pemanas mikro</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menukar port 2 dan port 3 sehingga sinyal pantulan FBG hilang terblokir.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait EDFA dan Raman</h3></summary>
+  <summary><h3>D. Modulator termo-optik dan sakelar lambat berbasis pemanas mikro</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memanfaatkan koefisien termo-optik ($dn/dT$) untuk penyetelan fase statis berrugi rendah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian salah tafsir yang lazim tentang EDFA dan Raman. Pada akhir subbab, pembaca sanggup membedakan EDFA dari raman dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang EDFA dan Raman.</p>
+  <p>Pembaca mampu memanfaatkan koefisien termo-optik ($dn/dT$) untuk penyetelan fase statis berrugi rendah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait EDFA dalam salah tafsir yang lazim tentang EDFA dan Raman</li>
-    <li>Pokok raman pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Modulator termo-optik dan sakelar lambat berbasis pemanas mikro.</li><li>Alur verifikasi teknis: Hitung perubahan indeks $\Delta n = (dn/dT)\Delta T$; kemudian Gunakan untuk kecepatan mikrodetik hingga milidetik.</li><li>Langkah penentuan akhir: Gunakan untuk kecepatan mikrodetik hingga milidetik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EDFA dan Raman sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — EDFA; raman — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang EDFA dan Raman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada fotonika silikon ($dn/dT \approx 1{,}86 \times 10^{-4}/^\circ\text{C}$), pemanas logam tipis di atas waveguide menggeser fase sebesar $\pi$ hanya dengan beberapa miliwatt daya untuk switch, VOA, dan kalibrasi cincin resonator.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EDFA dan Raman diringkas oleh pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EDFA dan Raman pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hitung perubahan indeks $\Delta n = (dn/dT)\Delta T$; 2. Pastikan isolasi termal antar-elemen agar tidak terjadi crosstalk panas; 3. Gunakan untuk kecepatan mikrodetik hingga milidetik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EDFA dari awal sampai akhir: rumusan soal, penerapan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat pada EDFA dan Raman, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EDFA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EDFA dan Raman dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Berapa kenaikan suhu $\Delta T$ agar silikon sepanjang $L = 100\,\mu\text{m}$ menghasilkan pergeseran fase $\pi$ pada $\lambda = 1{,}55\,\mu\text{m}$ ($\Delta n = \lambda / (2L)$)? <em>Kunci singkat:</em> $\Delta n = 1{,}55 / 200 = 0{,}00775$; $\Delta T = 0{,}00775 / (1{,}86 \times 10^{-4}) \approx 41{,}7^\circ\text{C}$. <em>Latihan:</em> Mengapa modulator termo-optik tidak cocok untuk laju data gigabit?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang EDFA dan Raman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model EDFA dan Raman") dan subbab berikutnya ("Sejarah singkat pemahaman tentang EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas penyetelan termo-optik praktis tanpa membahas simulasi termal konduksi 3D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model EDFA dan Raman" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang EDFA dan Raman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EDFA dan Raman sebagai bahan mentahnya.</p>
+  <p>Agar alur perancangan dari <em>Sirkulator optik tiga dan empat port untuk jaringan dua arah</em> utuh, parameter di sini diteruskan ke <em>Perbandingan ringkas modulator EO, EAM, AOM, dan TO</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menempatkan dua pemanas termo-optik bersebelahan terlalu rapat tanpa parit isolasi termal.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang EDFA dan Raman</h3></summary>
+  <summary><h3>E. Perbandingan ringkas modulator EO, EAM, AOM, dan TO</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memilih teknologi modulasi paling tepat berdasarkan kecepatan, rugi, dan biaya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian salah tafsir yang lazim tentang EDFA dan Raman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil EDFA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memilih teknologi modulasi paling tepat berdasarkan kecepatan, rugi, dan biaya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang EDFA dalam salah tafsir yang lazim tentang EDFA dan Raman</li>
-    <li>Pokok raman pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Perbandingan ringkas modulator EO, EAM, AOM, dan TO.</li><li>Alur verifikasi teknis: Tentukan target frekuensi modulasi (Hz–MHz vs GHz); kemudian Cocokkan rugi sisip dan anggaran daya listrik.</li><li>Titik kendali utama: EAM unggul untuk integrasi kompak EML.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EDFA dan Raman dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — EDFA; raman — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang EDFA dan Raman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>MZM EO unggul untuk $>40\text{ GHz}$ rendah chirp; EAM unggul untuk integrasi kompak EML; AOM unggul untuk pergeseran frekuensi dan Q-switching; termo-optik unggul untuk penyetelan fase lambat berbiaya rendah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EDFA dan Raman bertumpu pada pakem cabang ini: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EDFA dan Raman dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Tentukan target frekuensi modulasi (Hz–MHz vs GHz); 2. Evaluasi apakah butuh kendali fase murni atau hanya intensitas; 3. Cocokkan rugi sisip dan anggaran daya listrik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang EDFA dan Raman diambil kasus yang memuat EDFA, lalu EDFA dan Raman dikerjakan mengikuti pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EDFA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EDFA dan Raman harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Komponen mana yang dipilih jika seorang peneliti ingin menggeser frekuensi berkas laser sebesar $80\text{ MHz}$ untuk interferometer heterodin? <em>Kunci singkat:</em> Modulator Akusto-Optik (AOM). <em>Latihan:</em> Komponen mana yang dipilih untuk tautan 400G koheren?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang EDFA dan Raman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait EDFA dan Raman") dan subbab berikutnya ("Sintesis sementara mengenai EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini menyintesis pilihan jenis modulator lintas Bab 5, 6, dan 11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait EDFA dan Raman" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai EDFA dan Raman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang EDFA dan Raman dengan pakem orde ikatan setengah kali (nb-na); He2 berorde nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Modulator termo-optik dan sakelar lambat berbasis pemanas mikro</em> dan mendasari keputusan pada <em>Perbandingan LED, laser Fabry-Perot (FP), DFB, dan VCSEL</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai EDFA dan Raman</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian salah tafsir yang lazim tentang EDFA dan Raman. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EDFA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai EDFA dalam salah tafsir yang lazim tentang EDFA dan Raman</li>
-    <li>Pokok raman pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EDFA dan Raman dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — EDFA; raman — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang EDFA dan Raman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EDFA dan Raman bertumpu pada pakem cabang ini: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EDFA dan Raman dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang EDFA dan Raman diambil kasus yang memuat EDFA, lalu EDFA dan Raman dikerjakan mengikuti pakem holografi merekam amplitudo dan fase sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EDFA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EDFA dan Raman harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang EDFA dan Raman. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang EDFA dan Raman" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang EDFA dan Raman untuk dipakai pada bab berikutnya, "EDFA dan Raman". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang EDFA dan Raman dengan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai pemanas termo-optik untuk aplikasi pemodulasian pulsa nanodetik.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: EDFA dan Raman</h2></summary>
+<summary><h2>Bab 12: Sumber Cahaya Terkait: Dioda Laser (LD) dan LED (Ringkas)</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Komponen Fotonik: Detektor, Modulator, dan Penguat Optik" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fotonika dan Serat Optik). Isi bab bergerak melalui bukti, data, dan contoh pendukung EDFA dan Raman; Penerapan EDFA dan Raman pada kasus nyata; Batas keabsahan dan kegagalan model EDFA dan Raman; Salah tafsir yang lazim mengenai EDFA dan Raman. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan EDFA dan Raman sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Sumber Cahaya Terkait: Dioda Laser (LD) dan LED (Ringkas) melalui rangkaian materi: Perbandingan LED, laser Fabry-Perot (FP), DFB, dan VCSEL, Arus ambang ($I_{th}$), efisiensi kemiringan, dan ketergantungan suhu, Stabilitas panjang gelombang laser DWDM dengan pendingin TEC, Laser tunable pita lebar untuk fleksibilitas jaringan modern, Kaitan lebar garis laser (linewidth) terhadap sistem deteksi koheren.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung EDFA dan Raman</h3></summary>
+  <summary><h3>A. Perbandingan LED, laser Fabry-Perot (FP), DFB, dan VCSEL</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memilih jenis sumber optik tepat berdasarkan lebar spektrum dan biaya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian EDFA dan Raman. Pada akhir subbab, pembaca sanggup membedakan EDFA dari raman dan memilih pendekatan yang tepat untuk masing-masing di dalam EDFA dan Raman.</p>
+  <p>Pembaca mampu memilih jenis sumber optik tepat berdasarkan lebar spektrum dan biaya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam EDFA dan Raman</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung EDFA pada subbab ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; kerangka kerja terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Perbandingan LED, laser Fabry-Perot (FP), DFB, dan VCSEL.</li><li>Alur verifikasi teknis: Periksa batas dispersi kromatik/modal jalur; kemudian Evaluasi kebutuhan pendinginan TEC untuk stabilitas panjang gelombang.</li><li>Titik kendali utama: laser FP ($2\text{–}3\text{ nm}$) cukup untuk jarak menengah.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EDFA dan Raman sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — EDFA; raman — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam EDFA dan Raman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>LED murah namun berlebar spektrum $40\text{ nm}$ (hanya jarak pendek multimode); laser FP ($2\text{–}3\text{ nm}$) cukup untuk jarak menengah; DFB ($<0{,}1\text{ nm}$) standar tunggal DWDM; VCSEL sangat efisien untuk pusat data $850\text{ nm}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EDFA dan Raman diringkas oleh pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EDFA dan Raman pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Periksa batas dispersi kromatik/modal jalur; 2. Cocokkan biaya modul terhadap target jarak; 3. Evaluasi kebutuhan pendinginan TEC untuk stabilitas panjang gelombang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EDFA dari awal sampai akhir: rumusan soal, penerapan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 pada EDFA dan Raman, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EDFA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EDFA dan Raman dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah sumber $1.550\text{ nm}$ harus mengirim $10\text{ Gbps}$ sejauh $40\text{ km}$ di G.652. Di antara LED, FP, dan DFB, mana yang paling tepat? <em>Kunci singkat:</em> DFB (terutama dengan modulator eksternal EML) karena lebar spektrum sangat sempit. <em>Latihan:</em> Mengapa VCSEL mendominasi transceiver pusat data jarak pendek?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam EDFA dan Raman. Ruang subbab berikutnya ("Penerapan EDFA dan Raman pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini merangkum pilihan sumber cahaya sebagai pasangan modulator dan penguat tanpa membahas fisika rongga laser penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, EDFA dan Raman meletakkan bekal bagi seluruh rangkaian EDFA dan Raman. Ke depan, hasilnya diteruskan ke "Penerapan EDFA dan Raman pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EDFA dan Raman sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan EDFA dan Raman pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian EDFA dan Raman. Pada akhir subbab, pembaca sanggup membedakan EDFA dari raman dan memilih pendekatan yang tepat untuk masing-masing di dalam EDFA dan Raman.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan EDFA dalam EDFA dan Raman</li>
-    <li>Pokok raman pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EDFA dan Raman sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — EDFA; raman — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di EDFA dan Raman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EDFA dan Raman diringkas oleh pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EDFA dan Raman pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EDFA dari awal sampai akhir: rumusan soal, penerapan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P pada EDFA dan Raman, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EDFA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EDFA dan Raman dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam EDFA dan Raman. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung EDFA dan Raman") dan subbab berikutnya ("Batas keabsahan dan kegagalan model EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung EDFA dan Raman" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model EDFA dan Raman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EDFA dan Raman sebagai bahan mentahnya.</p>
+  <p>Bertolak dari <em>Perbandingan ringkas modulator EO, EAM, AOM, dan TO</em>, uraian ini membuka jalan menuju <em>Arus ambang ($I_{th}$), efisiensi kemiringan, dan ketergantungan suhu</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada EDFA dan Raman rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam EDFA dan Raman. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem holografi merekam amplitudo dan fase sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memakai LED murah untuk tautan single-mode jarak puluhan kilometer.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model EDFA dan Raman</h3></summary>
+  <summary><h3>B. Arus ambang ($I_{th}$), efisiensi kemiringan, dan ketergantungan suhu</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu membaca kurva daya-arus ($L-I$) dioda laser untuk mengatur arus bias kerja.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian EDFA dan Raman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil EDFA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu membaca kurva daya-arus ($L-I$) dioda laser untuk mengatur arus bias kerja.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam EDFA dan Raman</li>
-    <li>Pokok kegagalan model EDFA pada subbab ini</li>
-    <li>Pokok raman pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Arus ambang ($I_{th}$), efisiensi kemiringan, dan ketergantungan suhu.</li><li>Alur verifikasi teknis: Ukur titik lutut $I_{th}$ dari kurva $L-I$; kemudian Setel titik kerja aman di atas $I_{th}$ namun di bawah batas daya maksimum.</li><li>Titik kendali utama: kenaikan suhu meningkatkan $I_{th}$ secara eksponensial sehingga laser komunikasi DWDM dilengkapi pendingin TEC.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EDFA dan Raman, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — EDFA; raman — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam EDFA dan Raman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dioda laser hanya memancarkan cahaya koheren di atas arus ambang ($I > I_{th}$); kenaikan suhu meningkatkan $I_{th}$ secara eksponensial sehingga laser komunikasi DWDM dilengkapi pendingin TEC.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EDFA dan Raman.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EDFA dan Raman, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Ukur titik lutut $I_{th}$ dari kurva $L-I$; 2. Hitung efisiensi kemiringan $\eta_s = \Delta P / \Delta I$; 3. Setel titik kerja aman di atas $I_{th}$ namun di bawah batas daya maksimum.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang EDFA dan Raman yang memuat EDFA: diketahui dan ditanyakan ditulis lebih dulu, pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 diterapkan pada EDFA dan Raman baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EDFA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EDFA dan Raman, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Laser memiliki $I_{th} = 15\text{ mA}$ dan efisiensi kemiringan $0{,}25\text{ mW/mA}$. Berapa daya keluaran pada arus injeksi $I = 35\text{ mA}$? <em>Kunci singkat:</em> $P = 0{,}25 \times (35 - 15) = 5{,}0\text{ mW}$. <em>Latihan:</em> Berapa daya jika $I_{th}$ naik menjadi $25\text{ mA}$ akibat panas pada arus sama?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam EDFA dan Raman. Ruang subbab sebelumnya ("Penerapan EDFA dan Raman pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas kurva $L-I$ praktis tanpa menurunkan persamaan laju pembawa laser.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan EDFA dan Raman pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai EDFA dan Raman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai EDFA dan Raman</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian EDFA dan Raman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil EDFA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai EDFA dalam EDFA dan Raman</li>
-    <li>Pokok raman pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EDFA dan Raman sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Unsur istilah yang menyusunnya (EDFA; raman) diurai lebih dulu, sebab kekeliruan pada EDFA dan Raman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EDFA dan Raman diringkas oleh pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EDFA dan Raman pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EDFA dari awal sampai akhir: rumusan soal, penerapan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan pada EDFA dan Raman, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EDFA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EDFA dan Raman dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini EDFA dan Raman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model EDFA dan Raman") dan subbab berikutnya ("Pertanyaan terbuka terkait EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model EDFA dan Raman" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait EDFA dan Raman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem orde ikatan setengah kali (nb-na); He2 berorde nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EDFA dan Raman sebagai bahan mentahnya.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Perbandingan LED, laser Fabry-Perot (FP), DFB, dan VCSEL</em> dengan penerapan di <em>Stabilitas panjang gelombang laser DWDM dengan pendingin TEC</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada EDFA dan Raman rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam EDFA dan Raman. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Membiarkan arus bias jatuh di bawah $I_{th}$ pada bit '0' yang memicu turn-on delay dan chirp besar.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait EDFA dan Raman</h3></summary>
+  <summary><h3>C. Stabilitas panjang gelombang laser DWDM dengan pendingin TEC</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengendalikan pergeseran panjang gelombang akibat suhu agar tidak keluar dari grid ITU-T.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian EDFA dan Raman. Pada akhir subbab, pembaca sanggup membedakan EDFA dari raman dan memilih pendekatan yang tepat untuk masing-masing di dalam EDFA dan Raman.</p>
+  <p>Pembaca mampu mengendalikan pergeseran panjang gelombang akibat suhu agar tidak keluar dari grid ITU-T.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait EDFA dalam EDFA dan Raman</li>
-    <li>Pokok raman pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Stabilitas panjang gelombang laser DWDM dengan pendingin TEC.</li><li>Alur verifikasi teknis: Pantau suhu chip laser memakai termistor internal; kemudian Gunakan wavelength locker etalon untuk sistem DWDM padat.</li><li>Titik kendali utama: pada grid DWDM rapat $50\text{ GHz}$ ($0{,}4\text{ nm}$), kenaikan $4^\circ\text{C}$ saja langsung menabrak kanal tetangga.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EDFA dan Raman dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — EDFA; raman — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam EDFA dan Raman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tanpa pengendali suhu, panjang gelombang laser DFB bergeser sekitar $+0{,}1\text{ nm/}^\circ\text{C}$; pada grid DWDM rapat $50\text{ GHz}$ ($0{,}4\text{ nm}$), kenaikan $4^\circ\text{C}$ saja langsung menabrak kanal tetangga.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EDFA dan Raman bertumpu pada pakem cabang ini: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EDFA dan Raman dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Pantau suhu chip laser memakai termistor internal; 2. Gunakan elemen Peltier (TEC) untuk mengunci suhu chip $\pm 0{,}1^\circ\text{C}$; 3. Gunakan wavelength locker etalon untuk sistem DWDM padat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi EDFA dan Raman diambil kasus yang memuat EDFA, lalu EDFA dan Raman dikerjakan mengikuti pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EDFA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EDFA dan Raman harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Laser DWDM memiliki drift $0{,}1\text{ nm/}^\circ\text{C}$. Jika batas izin pergeseran adalah $\pm 0{,}05\text{ nm}$, berapa toleransi kestabilan suhu maksimum? <em>Kunci singkat:</em> $\pm 0{,}05 / 0{,}1 = \pm 0{,}5^\circ\text{C}$. <em>Latihan:</em> Mengapa sistem CWDM (spasi $20\text{ nm}$) tidak membutuhkan TEC?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam EDFA dan Raman. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai EDFA dan Raman") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas kebutuhan stabilisasi termal DWDM tanpa merancang rangkaian kontrol TEC.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai EDFA dan Raman" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam EDFA dan Raman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan EDFA dan Raman dengan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Arus ambang ($I_{th}$), efisiensi kemiringan, dan ketergantungan suhu</em> agar siap dipakai pada analisis <em>Laser tunable pita lebar untuk fleksibilitas jaringan modern</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan laser tak didinginkan pada jaringan DWDM spasi $50\text{ GHz}$ atau $100\text{ GHz}$.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam EDFA dan Raman</h3></summary>
+  <summary><h3>D. Laser tunable pita lebar untuk fleksibilitas jaringan modern</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengenal kemudahan pemeliharaan inventori dengan satu modul yang dapat menyetel kanal mana saja.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian EDFA dan Raman. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EDFA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu mengenal kemudahan pemeliharaan inventori dengan satu modul yang dapat menyetel kanal mana saja.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam EDFA dalam EDFA dan Raman</li>
-    <li>Pokok raman pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Laser tunable pita lebar untuk fleksibilitas jaringan modern.</li><li>Alur verifikasi teknis: Cek rentang tuning (misal penuh C-band $1.530\text{–}1.565\text{ nm}$); kemudian Verifikasi kecepatan tuning.</li><li>Langkah penentuan akhir: Verifikasi kecepatan tuning.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EDFA dan Raman sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Unsur istilah yang menyusunnya (EDFA; raman) diurai lebih dulu, sebab kekeliruan pada EDFA dan Raman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Laser tunable (seperti struktur SG-DBR atau external cavity) dapat memilih seluruh $80\text{–}96$ kanal C-band secara digital sehingga operator tidak perlu menyimpan puluhan spare transceiver berbeda warna.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EDFA dan Raman diringkas oleh pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EDFA dan Raman pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Cek rentang tuning (misal penuh C-band $1.530\text{–}1.565\text{ nm}$); 2. Evaluasi linewidth ($<100\text{ kHz}$ untuk koheren); 3. Verifikasi kecepatan tuning.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EDFA dari awal sampai akhir: rumusan soal, penerapan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP pada EDFA dan Raman, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EDFA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EDFA dan Raman dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Operator memiliki jaringan DWDM $80$ kanal. Jika beralih ke transceiver tunable, berapa persen penghematan jenis SKU suku cadang laser yang wajib disimpan? <em>Kunci singkat:</em> Dari $80$ jenis warna menjadi $1$ SKU tunggal ($98{,}75\%$ reduksi variasi!). <em>Latihan:</em> Apa dampak tambahan bila memakai modul tunable pada jaringan rekonfigurasi otomatis ROADM?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini EDFA dan Raman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait EDFA dan Raman") dan subbab berikutnya ("Sintesis sementara mengenai EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini mengenalkan manfaat laser tunable tanpa membahas fisika cermin sampled-grating.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait EDFA dan Raman" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai EDFA dan Raman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem holografi merekam amplitudo dan fase sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EDFA dan Raman sebagai bahan mentahnya.</p>
+  <p>Agar alur perancangan dari <em>Stabilitas panjang gelombang laser DWDM dengan pendingin TEC</em> utuh, parameter di sini diteruskan ke <em>Kaitan lebar garis laser (linewidth) terhadap sistem deteksi koheren</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyetel panjang gelombang laser tunable di luar pita filter mux yang sudah terpasang.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai EDFA dan Raman</h3></summary>
+  <summary><h3>E. Kaitan lebar garis laser (linewidth) terhadap sistem deteksi koheren</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami mengapa modulasi fase QPSK/QAM menuntut laser ber-linewidth sangat sempit.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian EDFA dan Raman. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EDFA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu memahami mengapa modulasi fase QPSK/QAM menuntut laser ber-linewidth sangat sempit.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai EDFA dalam EDFA dan Raman</li>
-    <li>Pokok raman pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Kaitan lebar garis laser (linewidth) terhadap sistem deteksi koheren.</li><li>Alur verifikasi teknis: Bandingkan linewidth laser DFB standar ($\sim 1\text{–}5\text{ MHz}$) terhadap ECL ($<100\text{ kHz}$); kemudian Evaluasi kapasitas koreksi fase DSP penerima.</li><li>Titik kendali utama: format 16-QAM dan 64-QAM umumnya membutuhkan laser ber-linewidth $<100\text{ kHz}$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EDFA dan Raman dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — EDFA; raman — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di EDFA dan Raman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pergeseran fase acak dari derau fase laser (linewidth) merusak posisi simbol di konstelasi koheren; format 16-QAM dan 64-QAM umumnya membutuhkan laser ber-linewidth $<100\text{ kHz}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EDFA dan Raman bertumpu pada pakem cabang ini: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EDFA dan Raman dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Bandingkan linewidth laser DFB standar ($\sim 1\text{–}5\text{ MHz}$) terhadap ECL ($<100\text{ kHz}$); 2. Cocokkan terhadap kebutuhan modulasi target; 3. Evaluasi kapasitas koreksi fase DSP penerima.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi EDFA dan Raman diambil kasus yang memuat EDFA, lalu EDFA dan Raman dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EDFA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EDFA dan Raman harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Hitung koherensi waktu kasar $\tau_c \approx 1 / (\pi \Delta\nu)$ untuk laser ECL ber-linewidth $\Delta\nu = 100\text{ kHz}$. <em>Kunci singkat:</em> $1 / (\pi \times 10^5) \approx 3{,}18\,\mu\text{s}$ (panjang koherensi di serat $\approx 650\text{ m}$!). <em>Latihan:</em> Hitung $\tau_c$ untuk DFB biasa $\Delta\nu = 5\text{ MHz}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam EDFA dan Raman. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas pengaruh linewidth pada komunikasi koheren tanpa membahas mekanisme faktor Henry $\alpha_H$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam EDFA dan Raman" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal EDFA dan Raman untuk dipakai pada bab berikutnya, "Mekanisme di balik fotodioda PIN dan APD". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan EDFA dan Raman dengan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Laser tunable pita lebar untuk fleksibilitas jaringan modern</em> dan mendasari keputusan pada <em>Prinsip pencampuran sinyal masuk dengan Local Oscillator (LO)</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai laser Fabry-Perot multi-mode pada interferometer jarak jauh atau penerima koheren.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Mekanisme di balik fotodioda PIN dan APD</h2></summary>
+<summary><h2>Bab 13: Penerima Koheren dan Deteksi Homodin/Heterodin</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Komponen Fotonik: Detektor, Modulator, dan Penguat Optik" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fotonika dan Serat Optik). Isi bab bergerak melalui bukti, data, dan contoh pendukung fotodioda PIN dan APD; Penerapan fotodioda PIN dan APD pada kasus nyata; Batas keabsahan dan kegagalan model fotodioda PIN dan APD; Salah tafsir yang lazim mengenai fotodioda PIN dan APD. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik fotodioda PIN dan APD sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Penerima Koheren dan Deteksi Homodin/Heterodin melalui rangkaian materi: Prinsip pencampuran sinyal masuk dengan Local Oscillator (LO), Peran $90^\circ$ Optical Hybrid dan Balanced Photodetector, Sensitivitas mendekati batas shot-noise dan pemisahan polarisasi, Perbandingan Direct Detection (IM/DD) vs Koheren, Transceiver pluggable koheren modern (400G ZR/ZR+).</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung fotodioda PIN dan APD</h3></summary>
+  <summary><h3>A. Prinsip pencampuran sinyal masuk dengan Local Oscillator (LO)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami bagaimana deteksi koheren menangkap amplitudo sekaligus fase optik.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotodioda PIN dan APD secara tepat dalam rangkaian mekanisme di balik fotodioda PIN dan APD. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fotodioda PIN — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memahami bagaimana deteksi koheren menangkap amplitudo sekaligus fase optik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik fotodioda PIN dan APD</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung fotodioda PIN pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Prinsip pencampuran sinyal masuk dengan Local Oscillator (LO).</li><li>Alur verifikasi teknis: Gunakan $90^\circ$ optical hybrid untuk memisahkan komponen I dan Q; kemudian Ekstrak fase dan amplitudo lewat ADC & DSP.</li><li>Titik kendali utama: suku silang $2\sqrt{P_s P_{LO}} \cos(\Delta\omega t + \Delta\phi)$ memperkuat sinyal jauh di atas lantai derau termal penerima.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fotodioda PIN dan APD, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Unsur istilah yang menyusunnya (fotodioda PIN) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik fotodioda PIN dan APD umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Penerima koheren menggabungkan sinyal lemah ($E_s$) dengan laser lokal kuat ($E_{LO}$); suku silang $2\sqrt{P_s P_{LO}} \cos(\Delta\omega t + \Delta\phi)$ memperkuat sinyal jauh di atas lantai derau termal penerima.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fotodioda PIN dan APD.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fotodioda PIN dan APD, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Gunakan $90^\circ$ optical hybrid untuk memisahkan komponen I dan Q; 2. Gunakan balanced photodetector untuk menekan derau intensitas LO; 3. Ekstrak fase dan amplitudo lewat ADC & DSP.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik fotodioda PIN dan APD yang memuat fotodioda PIN: diketahui dan ditanyakan ditulis lebih dulu, pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan diterapkan pada fotodioda PIN dan APD baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fotodioda PIN diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fotodioda PIN dan APD, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika $P_s = 1\,\mu\text{W}$ dan $P_{LO} = 10\text{ mW}$, hitung amplitudo suku silang daya ekuivalen ($2\sqrt{P_s P_{LO}}$). <em>Kunci singkat:</em> $2\sqrt{10^{-6} \times 10^{-2}} = 2 \times 10^{-4}\text{ W} = 200\,\mu\text{W}$ ($200\times$ lebih besar dari $P_s$ sendiri!). <em>Latihan:</em> Apa beda frekuensi antara homodin ($\Delta\omega = 0$) dan heterodin?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik fotodioda PIN dan APD dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan fotodioda PIN dan APD pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas prinsip pencampuran koheren tanpa menurunkan algoritma kompensasi CFO DSP.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fotodioda PIN dan APD meletakkan bekal bagi seluruh rangkaian mekanisme di balik fotodioda PIN dan APD. Ke depan, hasilnya diteruskan ke "Penerapan fotodioda PIN dan APD pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan fotodioda PIN dan APD pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotodioda PIN dan APD secara tepat dalam rangkaian mekanisme di balik fotodioda PIN dan APD. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fotodioda PIN tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan fotodioda PIN dalam mekanisme di balik fotodioda PIN dan APD</li>
-    <li>Pokok APD pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fotodioda PIN dan APD, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — fotodioda PIN — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik fotodioda PIN dan APD. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fotodioda PIN dan APD.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fotodioda PIN dan APD, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik fotodioda PIN dan APD yang memuat fotodioda PIN: diketahui dan ditanyakan ditulis lebih dulu, pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat diterapkan pada fotodioda PIN dan APD baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fotodioda PIN diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fotodioda PIN dan APD, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik fotodioda PIN dan APD dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung fotodioda PIN dan APD") dan subbab berikutnya ("Batas keabsahan dan kegagalan model fotodioda PIN dan APD") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung fotodioda PIN dan APD" sebagai bekal masuk; tanpa bekal itu, fotodioda PIN dan APD kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model fotodioda PIN dan APD", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertolak dari <em>Kaitan lebar garis laser (linewidth) terhadap sistem deteksi koheren</em>, uraian ini membuka jalan menuju <em>Peran $90^\circ$ Optical Hybrid dan Balanced Photodetector</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fotodioda PIN dan APD ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira deteksi langsung (direct detection) biasa mampu membedakan pergeseran fase $0^\circ$ dan $180^\circ$.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model fotodioda PIN dan APD</h3></summary>
+  <summary><h3>B. Peran $90^\circ$ Optical Hybrid dan Balanced Photodetector</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memisahkan komponen In-phase (I) dan Quadrature (Q) sambil menolak derau DC.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotodioda PIN dan APD secara tepat dalam rangkaian mekanisme di balik fotodioda PIN dan APD. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fotodioda PIN — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memisahkan komponen In-phase (I) dan Quadrature (Q) sambil menolak derau DC.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik fotodioda PIN dan APD</li>
-    <li>Pokok kegagalan model fotodioda PIN pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Peran $90^\circ$ Optical Hybrid dan Balanced Photodetector.</li><li>Alur verifikasi teknis: Pastikan panjang lengan internal hybrid simetris; kemudian Verifikasi Common-Mode Rejection Ratio (CMRR) tinggi.</li><li>Titik kendali utama: sepasang fotodioda seimbang mengurangkan pasangan $180^\circ$ untuk menghapus suku DC kuat dan derau laser LO.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fotodioda PIN dan APD sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Pembaca dikenalkan pada kosakata pokoknya — fotodioda PIN — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik fotodioda PIN dan APD, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Hybrid $90^\circ$ menghasilkan empat keluaran berbeda fase $0^\circ, 90^\circ, 180^\circ, 270^\circ$; sepasang fotodioda seimbang mengurangkan pasangan $180^\circ$ untuk menghapus suku DC kuat dan derau laser LO.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fotodioda PIN dan APD diringkas oleh pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fotodioda PIN dan APD pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Pastikan panjang lengan internal hybrid simetris; 2. Pasangkan dua fotodioda identik secara seri (balanced pair); 3. Verifikasi Common-Mode Rejection Ratio (CMRR) tinggi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fotodioda PIN dari awal sampai akhir: rumusan soal, penerapan pakem orde ikatan setengah kali (nb-na); He2 berorde nol pada fotodioda PIN dan APD, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fotodioda PIN yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fotodioda PIN dan APD dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika kedua fotodioda seimbang memiliki CMRR sebesar $25\text{ dB}$, berapa kali lebih kecil derau amplitudo LO yang lolos dibanding detektor tunggal? <em>Kunci singkat:</em> $10^{2{,}5} \approx 316$ kali lebih kecil daya deraunya. <em>Latihan:</em> Apa akibatnya jika responsivitas kedua fotodioda tidak sama?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik fotodioda PIN dan APD. Ruang subbab sebelumnya ("Penerapan fotodioda PIN dan APD pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai fotodioda PIN dan APD") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas blok optik penerima koheren tanpa membahas desain IC ADC kecepatan tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan fotodioda PIN dan APD pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, fotodioda PIN dan APD kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai fotodioda PIN dan APD", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fotodioda PIN dan APD sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai fotodioda PIN dan APD</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotodioda PIN dan APD secara tepat dalam rangkaian mekanisme di balik fotodioda PIN dan APD. Pada akhir subbab, pembaca sanggup membedakan fotodioda PIN dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik fotodioda PIN dan APD.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai fotodioda PIN dalam mekanisme di balik fotodioda PIN dan APD</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fotodioda PIN dan APD dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (fotodioda PIN) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik fotodioda PIN dan APD umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fotodioda PIN dan APD bertumpu pada pakem cabang ini: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fotodioda PIN dan APD dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik fotodioda PIN dan APD diambil kasus yang memuat fotodioda PIN, lalu fotodioda PIN dan APD dikerjakan mengikuti pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fotodioda PIN dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fotodioda PIN dan APD harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik fotodioda PIN dan APD. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model fotodioda PIN dan APD") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam fotodioda PIN dan APD") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model fotodioda PIN dan APD" sebagai bekal masuk; tanpa bekal itu, fotodioda PIN dan APD kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam fotodioda PIN dan APD", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan mekanisme di balik fotodioda PIN dan APD dengan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Prinsip pencampuran sinyal masuk dengan Local Oscillator (LO)</em> dengan penerapan di <em>Sensitivitas mendekati batas shot-noise dan pemisahan polarisasi</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada fotodioda PIN dan APD, kekeliruan khas pembaca adalah tertukar antara fotodioda PIN dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan satu fotodioda tunggal pada penerima koheren sehingga arus DC LO langsung menjenuhkan TIA.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam fotodioda PIN dan APD</h3></summary>
+  <summary><h3>C. Sensitivitas mendekati batas shot-noise dan pemisahan polarisasi</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami mengapa penerima koheren unggul jauh dalam kapasitas dan sensitivitas.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotodioda PIN dan APD secara tepat dalam rangkaian mekanisme di balik fotodioda PIN dan APD. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fotodioda PIN — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memahami mengapa penerima koheren unggul jauh dalam kapasitas dan sensitivitas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam fotodioda PIN dalam mekanisme di balik fotodioda PIN dan APD</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Sensitivitas mendekati batas shot-noise dan pemisahan polarisasi.</li><li>Alur verifikasi teknis: Pastikan daya LO cukup untuk mengalahkan derau termal TIA; kemudian Serahkan pelacakan rotasi polarisasi serat kepada blok DSP $2\times 2$ MIMO.</li><li>Titik kendali utama: Polarization Beam Splitter (PBS) memisahkan dua polarisasi X dan Y secara bersamaan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fotodioda PIN dan APD, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — fotodioda PIN — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik fotodioda PIN dan APD. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Karena daya LO yang besar membuat derau shot LO mendominasi derau termal, penerima koheren mudah mendekati batas kuantum; Polarization Beam Splitter (PBS) memisahkan dua polarisasi X dan Y secara bersamaan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fotodioda PIN dan APD.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fotodioda PIN dan APD, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Pastikan daya LO cukup untuk mengalahkan derau termal TIA; 2. Gunakan PBS di kedua jalur sinyal dan LO; 3. Serahkan pelacakan rotasi polarisasi serat kepada blok DSP $2\times 2$ MIMO.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik fotodioda PIN dan APD yang memuat fotodioda PIN: diketahui dan ditanyakan ditulis lebih dulu, pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR diterapkan pada fotodioda PIN dan APD baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fotodioda PIN diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fotodioda PIN dan APD, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Bila penerima koheren dual-polarization beroperasi pada $64\text{ Gbaud}$ DP-16QAM ($8$ bit/simbol), berapa total laju bit mentahnya? <em>Kunci singkat:</em> $64 \times 8 = 512\text{ Gbps}$ dari satu panjang gelombang tunggal! <em>Latihan:</em> Berapa laju bersih bila overhead FEC adalah $20\%$?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik fotodioda PIN dan APD. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai fotodioda PIN dan APD") dan subbab berikutnya ("Sintesis sementara mengenai fotodioda PIN dan APD") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas kapasitas penerima koheren tanpa membahas detail algoritma equalizer CMA.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai fotodioda PIN dan APD" sebagai bekal masuk; tanpa bekal itu, fotodioda PIN dan APD kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai fotodioda PIN dan APD", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Peran $90^\circ$ Optical Hybrid dan Balanced Photodetector</em> agar siap dipakai pada analisis <em>Perbandingan Direct Detection (IM/DD) vs Koheren</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai PMF di seluruh rute panjang padahal penerima koheren sudah memisahkan polarisasi secara digital.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai fotodioda PIN dan APD</h3></summary>
+  <summary><h3>D. Perbandingan Direct Detection (IM/DD) vs Koheren</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memilih arsitektur penerima yang seimbang antara biaya, konsumsi daya, dan jangkauan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotodioda PIN dan APD secara tepat dalam rangkaian mekanisme di balik fotodioda PIN dan APD. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fotodioda PIN dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memilih arsitektur penerima yang seimbang antara biaya, konsumsi daya, dan jangkauan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai fotodioda PIN dalam mekanisme di balik fotodioda PIN dan APD</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Perbandingan Direct Detection (IM/DD) vs Koheren.</li><li>Alur verifikasi teknis: Bandingkan jarak tempuh dan anggaran daya listrik per bit (pJ/bit); kemudian Pilih IM/DD untuk rak pendek dan koheren untuk metro/long-haul.</li><li>Titik kendali utama: koheren menjadi standar wajib untuk jarak menengah-jauh ($>40\text{–}80\text{ km}$) dan tulang punggung berkapasitas terabit.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fotodioda PIN dan APD, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — fotodioda PIN — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik fotodioda PIN dan APD. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>IM/DD (OOK atau PAM4) sangat murah dan hemat daya untuk pusat data pendek ($<10\text{ km}$); koheren menjadi standar wajib untuk jarak menengah-jauh ($>40\text{–}80\text{ km}$) dan tulang punggung berkapasitas terabit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fotodioda PIN dan APD.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fotodioda PIN dan APD, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Bandingkan jarak tempuh dan anggaran daya listrik per bit (pJ/bit); 2. Evaluasi kebutuhan kompensasi dispersi dan OSNR; 3. Pilih IM/DD untuk rak pendek dan koheren untuk metro/long-haul.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik fotodioda PIN dan APD yang memuat fotodioda PIN: diketahui dan ditanyakan ditulis lebih dulu, pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen diterapkan pada fotodioda PIN dan APD baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fotodioda PIN diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fotodioda PIN dan APD, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sebuah modul IM/DD 100G memakan $3{,}5\text{ W}$, sedangkan modul koheren 100G ZR memakan $14\text{ W}$. Berapa persen lebih hemat daya IM/DD pada jarak $2\text{ km}$? <em>Kunci singkat:</em> $(14 - 3{,}5)/14 = 75\%$ lebih hemat daya! <em>Latihan:</em> Mengapa koheren tetap wajib pada tautan $1.000\text{ km}$?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik fotodioda PIN dan APD. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam fotodioda PIN dan APD") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membandingkan kedua arsitektur penerima tanpa membahas standar optik 800G IEEE.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam fotodioda PIN dan APD" sebagai bekal masuk; tanpa bekal itu, fotodioda PIN dan APD kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik fotodioda PIN dan APD untuk dipakai pada bab berikutnya, "Modulator Mach-Zehnder". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Agar alur perancangan dari <em>Sensitivitas mendekati batas shot-noise dan pemisahan polarisasi</em> utuh, parameter di sini diteruskan ke <em>Transceiver pluggable koheren modern (400G ZR/ZR+)</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang transceiver koheren mahal dan boros listrik di dalam koneksi antar-rak sejauh $50\text{ m}$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Transceiver pluggable koheren modern (400G ZR/ZR+)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengenal tren miniaturisasi seluruh rantai koheren ke dalam modul sebesar jari.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenal tren miniaturisasi seluruh rantai koheren ke dalam modul sebesar jari.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Ruang lingkup konsep: Transceiver pluggable koheren modern (400G ZR/ZR+).</li><li>Alur verifikasi teknis: Verifikasi daya dan pendinginan slot QSFP-DD router; kemudian Hubungkan langsung ke sistem line DWDM terbuka.</li><li>Langkah penentuan akhir: Hubungkan langsung ke sistem line DWDM terbuka.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kemajuan fotonika silikon dan CMOS DSP nanometer kecil memungkinkan seluruh laser tunable, modulator IQ, $90^\circ$ hybrid, dan DSP masuk ke modul pluggable QSFP-DD 400G yang langsung dicolok ke router.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Verifikasi daya dan pendinginan slot QSFP-DD router; 2. Cek batas jangkauan (ZR $80\text{–}120\text{ km}$ vs ZR+ $>500\text{ km}$); 3. Hubungkan langsung ke sistem line DWDM terbuka.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Satu slot 400G ZR menggantikan $4$ port 100G terpisah. Berapa persen penghematan ruang panel depan? <em>Kunci singkat:</em> Sekitar $75\%$ lebih ringkas per kapasitas terpasang. <em>Latihan:</em> Apa tantangan manajemen panas utama pada modul pluggable berdaya $>20\text{ W}$?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini membahas evolusi modul koheren ringkas tanpa membahas spesifikasi elektrik CMIS.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Analisis teknis di subbab ini melengkapi <em>Perbandingan Direct Detection (IM/DD) vs Koheren</em> dan mendasari keputusan pada <em>Pengukuran responsivitas, dark current, dan bandwidth fotodetektor</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan modul pluggable ZR berdaya tinggi ke switch lama yang pasokan pendinginnya tidak mencukupi.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Modulator Mach-Zehnder</h2></summary>
+<summary><h2>Bab 14: Karakterisasi dan Pengujian Komponen Fotonik</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Komponen Fotonik: Detektor, Modulator, dan Penguat Optik" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fotonika dan Serat Optik). Isi bab bergerak melalui pengertian modulator Mach-Zehnder dan kedudukannya dalam bab ini; Mekanisme modulator Mach-Zehnder langkah demi langkah; Penerapan modulator Mach-Zehnder pada kasus nyata; Batas keabsahan dan kegagalan model modulator Mach-Zehnder. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan modulator Mach-Zehnder sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Karakterisasi dan Pengujian Komponen Fotonik melalui rangkaian materi: Pengukuran responsivitas, dark current, dan bandwidth fotodetektor, Pengukuran kurva transfer, $V_\pi$, dan extinction ratio modulator, Pengukuran gain, $P_{sat}$, dan Noise Figure EDFA dengan OSA, Uji diagram mata (eye diagram) dan pengukuran BER menggunakan BERT, Pengendalian elektrostatis (ESD) saat menangani komponen aktif.</p>
 
   <details>
-  <summary><h3>A. Pengertian modulator Mach-Zehnder dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Pengukuran responsivitas, dark current, dan bandwidth fotodetektor</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memverifikasi kinerja O/E detektor memakai laser stabil dan Vector Network Analyzer.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modulator Mach-Zehnder secara tepat dalam rangkaian modulator Mach-Zehnder. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai modulator Mach-Zehnder — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memverifikasi kinerja O/E detektor memakai laser stabil dan Vector Network Analyzer.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian modulator Mach-Zehnder dalam modulator Mach-Zehnder</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dimensi hitung terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Pengukuran responsivitas, dark current, dan bandwidth fotodetektor.</li><li>Alur verifikasi teknis: Ukur $I_d$ dalam kondisi gelap penuh; kemudian Sapu frekuensi modulasi RF untuk memplot kurva penurunan $3\text{ dB}$.</li><li>Titik kendali utama: pengukuran RF dengan VNA atau lightwave component analyzer (LCA) memetakan respon frekuensi $S_{21}$ untuk menemukan batas $f_{3dB}$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti modulator Mach-Zehnder sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Istilah penyusunnya — modulator Mach-Zehnder — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam modulator Mach-Zehnder. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pengukuran DC (sumber terkalibrasi + SMU) mendapatkan $\mathcal{R}$ dan $I_d$; pengukuran RF dengan VNA atau lightwave component analyzer (LCA) memetakan respon frekuensi $S_{21}$ untuk menemukan batas $f_{3dB}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur modulator Mach-Zehnder diringkas oleh pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi modulator Mach-Zehnder pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Ukur $I_d$ dalam kondisi gelap penuh; 2. Suntikkan daya optik diketahui dan ukur arus foto $I_p$; 3. Sapu frekuensi modulasi RF untuk memplot kurva penurunan $3\text{ dB}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus modulator Mach-Zehnder dari awal sampai akhir: rumusan soal, penerapan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen pada modulator Mach-Zehnder, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data modulator Mach-Zehnder yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang modulator Mach-Zehnder dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Saat frekuensi RF naik, respon daya listrik $S_{21}$ turun dari $0\text{ dB}$ ke $-3\text{ dB}$ pada $22\text{ GHz}$ dan $-6\text{ dB}$ pada $35\text{ GHz}$. Berapa bandwidth $3\text{ dB}$ detektor? <em>Kunci singkat:</em> $22\text{ GHz}$. <em>Latihan:</em> Jika daya optik turun $3\text{ dB}$, berapa dB daya listrik RF keluar detektor ($\propto I_p^2$) ikut turun?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam modulator Mach-Zehnder. Ruang subbab berikutnya ("Mekanisme modulator Mach-Zehnder langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas karakterisasi dasar detektor tanpa membahas kalibrasi de-embedding probe RF.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, modulator Mach-Zehnder meletakkan bekal bagi seluruh rangkaian modulator Mach-Zehnder. Ke depan, hasilnya diteruskan ke "Mekanisme modulator Mach-Zehnder langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil modulator Mach-Zehnder sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme modulator Mach-Zehnder langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modulator Mach-Zehnder secara tepat dalam rangkaian modulator Mach-Zehnder. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil modulator Mach-Zehnder dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme modulator Mach-Zehnder langkah demi langkah dalam modulator Mach-Zehnder</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah modulator Mach-Zehnder, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — modulator Mach-Zehnder — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di modulator Mach-Zehnder, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks modulator Mach-Zehnder.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada modulator Mach-Zehnder, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang modulator Mach-Zehnder yang memuat modulator Mach-Zehnder: diketahui dan ditanyakan ditulis lebih dulu, pakem holografi merekam amplitudo dan fase sekaligus diterapkan pada modulator Mach-Zehnder baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada modulator Mach-Zehnder diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada modulator Mach-Zehnder, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini modulator Mach-Zehnder dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian modulator Mach-Zehnder dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan modulator Mach-Zehnder pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian modulator Mach-Zehnder dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, modulator Mach-Zehnder kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan modulator Mach-Zehnder pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertolak dari <em>Transceiver pluggable koheren modern (400G ZR/ZR+)</em>, uraian ini membuka jalan menuju <em>Pengukuran kurva transfer, $V_\pi$, dan extinction ratio modulator</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada modulator Mach-Zehnder ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membaca titik $-6\text{ dB}$ listrik sebagai bandwidth $3\text{ dB}$ (terkecoh beda definisi optik vs listrik).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan modulator Mach-Zehnder pada kasus nyata</h3></summary>
+  <summary><h3>B. Pengukuran kurva transfer, $V_\pi$, dan extinction ratio modulator</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menguji modulator MZM menggunakan penyapuan tegangan DC dan osiloskop optik.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modulator Mach-Zehnder secara tepat dalam rangkaian modulator Mach-Zehnder. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai modulator Mach-Zehnder — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menguji modulator MZM menggunakan penyapuan tegangan DC dan osiloskop optik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan modulator Mach-Zehnder pada kasus nyata dalam modulator Mach-Zehnder</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Pengukuran kurva transfer, $V_\pi$, dan extinction ratio modulator.</li><li>Alur verifikasi teknis: Pastikan polarisasi masukan sejajar sumbu utama kristal; kemudian Catat $V_\pi$, $IL$ di puncak, dan $ER$.</li><li>Langkah penentuan akhir: Catat $V_\pi$, $IL$ di puncak, dan $ER$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti modulator Mach-Zehnder sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — modulator Mach-Zehnder — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di modulator Mach-Zehnder, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dengan menyapu tegangan DC pelan melewati beberapa periode penuh, jarak tegangan dari puncak terang maksimum ke lembah gelap minimum tepat sama dengan $V_\pi$, dan rasio keduanya adalah $ER$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur modulator Mach-Zehnder diringkas oleh pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi modulator Mach-Zehnder pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Pastikan polarisasi masukan sejajar sumbu utama kristal; 2. Sapu tegangan DC dari $-V_\pi$ ke $+2V_\pi$ sambil merekam daya keluar; 3. Catat $V_\pi$, $IL$ di puncak, dan $ER$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus modulator Mach-Zehnder dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada modulator Mach-Zehnder, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data modulator Mach-Zehnder yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang modulator Mach-Zehnder dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada sapuan DC, puncak daya terjadi di $V = 1{,}2\text{ V}$ ($P = 2{,}0\text{ mW}$) dan lembah minimum di $V = 5{,}4\text{ V}$ ($P = 0{,}02\text{ mW}$). Hitung $V_\pi$ dan $ER_{dB}$. <em>Kunci singkat:</em> $V_\pi = 5{,}4 - 1{,}2 = 4{,}2\text{ V}$; $ER = 10\log_{10}(2/0{,}02) = 20\text{ dB}$. <em>Latihan:</em> Di tegangan berapa titik bias quadrature terletak?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam modulator Mach-Zehnder. Ruang subbab sebelumnya ("Mekanisme modulator Mach-Zehnder langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model modulator Mach-Zehnder") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas uji statis modulator tanpa membahas uji chirp dinamis $\alpha$-parameter.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme modulator Mach-Zehnder langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, modulator Mach-Zehnder kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model modulator Mach-Zehnder", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil modulator Mach-Zehnder sebagai bahan mentahnya.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Pengukuran responsivitas, dark current, dan bandwidth fotodetektor</em> dengan penerapan di <em>Pengukuran gain, $P_{sat}$, dan Noise Figure EDFA dengan OSA</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada modulator Mach-Zehnder rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam modulator Mach-Zehnder. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengukur $V_\pi$ pada kondisi polarisasi masukan melenceng sehingga lembah nol tidak pernah tercapai.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model modulator Mach-Zehnder</h3></summary>
+  <summary><h3>C. Pengukuran gain, $P_{sat}$, dan Noise Figure EDFA dengan OSA</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menguji kinerja penguat optik melalui metode interpolasi spektrum ASE.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modulator Mach-Zehnder secara tepat dalam rangkaian modulator Mach-Zehnder. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok modulator Mach-Zehnder tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menguji kinerja penguat optik melalui metode interpolasi spektrum ASE.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam modulator Mach-Zehnder</li>
-    <li>Pokok kegagalan model modulator Mach-Zehnder pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Pengukuran gain, $P_{sat}$, dan Noise Figure EDFA dengan OSA.</li><li>Alur verifikasi teknis: Kalibrasi rugi jumper pengukuran terlebih dulu; kemudian Ekstrak daya ASE di pita resolusi $0{,}1\text{ nm}$ guna menghitung $NF$.</li><li>Langkah penentuan akhir: Ekstrak daya ASE di pita resolusi $0{,}1\text{ nm}$ guna menghitung $NF$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah modulator Mach-Zehnder, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Unsur istilah yang menyusunnya (modulator Mach-Zehnder) diurai lebih dulu, sebab kekeliruan pada modulator Mach-Zehnder umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Optical Spectrum Analyzer (OSA) mengukur daya sinyal masuk/keluar untuk menghitung gain ($G$) sekaligus memantau tingkat lantai derau ASE di dekat puncak sinyal untuk menghitung Noise Figure ($NF$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks modulator Mach-Zehnder.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada modulator Mach-Zehnder, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Kalibrasi rugi jumper pengukuran terlebih dulu; 2. Ukur daya sinyal masuk dan keluar pada daya rendah dan tinggi; 3. Ekstrak daya ASE di pita resolusi $0{,}1\text{ nm}$ guna menghitung $NF$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang modulator Mach-Zehnder yang memuat modulator Mach-Zehnder: diketahui dan ditanyakan ditulis lebih dulu, pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP diterapkan pada modulator Mach-Zehnder baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada modulator Mach-Zehnder diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada modulator Mach-Zehnder, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Daya masuk sinyal $-20\text{ dBm}$, keluaran $+5\text{ dBm}$ (sebelum koreksi ASE kecil). Berapa gain sinyal EDFA tersebut? <em>Kunci singkat:</em> $+5 - (-20) = 25\text{ dB}$. <em>Latihan:</em> Mengapa metode interpolasi OSA kadang kurang akurat di sistem sinyal terpotong filter rapat?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam modulator Mach-Zehnder. Ruang subbab sebelumnya ("Penerapan modulator Mach-Zehnder pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai modulator Mach-Zehnder") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas uji OSA standar EDFA tanpa membahas metode time-domain extinction.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan modulator Mach-Zehnder pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, modulator Mach-Zehnder kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai modulator Mach-Zehnder", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai modulator Mach-Zehnder</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modulator Mach-Zehnder secara tepat dalam rangkaian modulator Mach-Zehnder. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai modulator Mach-Zehnder — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai modulator Mach-Zehnder dalam modulator Mach-Zehnder</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah modulator Mach-Zehnder, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — modulator Mach-Zehnder — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di modulator Mach-Zehnder, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks modulator Mach-Zehnder.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada modulator Mach-Zehnder, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang modulator Mach-Zehnder yang memuat modulator Mach-Zehnder: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen diterapkan pada modulator Mach-Zehnder baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada modulator Mach-Zehnder diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada modulator Mach-Zehnder, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini modulator Mach-Zehnder dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model modulator Mach-Zehnder") dan subbab berikutnya ("Pertanyaan terbuka terkait modulator Mach-Zehnder") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model modulator Mach-Zehnder" sebagai bekal masuk; tanpa bekal itu, modulator Mach-Zehnder kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait modulator Mach-Zehnder", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Pengukuran kurva transfer, $V_\pi$, dan extinction ratio modulator</em> agar siap dipakai pada analisis <em>Uji diagram mata (eye diagram) dan pengukuran BER menggunakan BERT</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada modulator Mach-Zehnder ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Lupa mengurangi rugi patch cord pengujian sehingga gain terukur terlalu rendah dan NF terlalu tinggi.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait modulator Mach-Zehnder</h3></summary>
+  <summary><h3>D. Uji diagram mata (eye diagram) dan pengukuran BER menggunakan BERT</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menilai kualitas transmisi digital menyeluruh dari pemancar hingga penerima.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modulator Mach-Zehnder secara tepat dalam rangkaian modulator Mach-Zehnder. Pada akhir subbab, pembaca sanggup membedakan modulator Mach-Zehnder dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam modulator Mach-Zehnder.</p>
+  <p>Pembaca mampu menilai kualitas transmisi digital menyeluruh dari pemancar hingga penerima.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait modulator Mach-Zehnder dalam modulator Mach-Zehnder</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Uji diagram mata (eye diagram) dan pengukuran BER menggunakan BERT.</li><li>Alur verifikasi teknis: Gunakan pola uji PRBS (misal PRBS31) untuk mensimulasikan trafik acak; kemudian Turunkan daya lewat VOA untuk memplot kurva BER vs $P_{Rx}$ (waterfall curve).</li><li>Titik kendali utama: BERT menghitung laju error aktual.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti modulator Mach-Zehnder sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Unsur istilah yang menyusunnya (modulator Mach-Zehnder) diurai lebih dulu, sebab kekeliruan pada modulator Mach-Zehnder umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Diagram mata menumpuk ribuan periode bit untuk memperlihatkan bukaan vertikal (margin derau/ER), bukaan horizontal (jitter waktu), serta kemiringan tepi naik/turun; BERT menghitung laju error aktual.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur modulator Mach-Zehnder diringkas oleh pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi modulator Mach-Zehnder pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Gunakan pola uji PRBS (misal PRBS31) untuk mensimulasikan trafik acak; 2. Periksa pembukaan mata, jitter RMS, dan extinction ratio; 3. Turunkan daya lewat VOA untuk memplot kurva BER vs $P_{Rx}$ (waterfall curve).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus modulator Mach-Zehnder dari awal sampai akhir: rumusan soal, penerapan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan pada modulator Mach-Zehnder, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data modulator Mach-Zehnder yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang modulator Mach-Zehnder dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pengukuran kurva waterfall menunjukkan BER $10^{-9}$ tercapai di $-18\text{ dBm}$ tanpa serat, dan di $-16{,}5\text{ dBm}$ setelah melewati $40\text{ km}$. Berapa besar penalti daya dispersi? <em>Kunci singkat:</em> $(-16{,}5) - (-18) = 1{,}5\text{ dB}$. <em>Latihan:</em> Apa fungsi membandingkan pola PRBS pendek vs PRBS panjang?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam modulator Mach-Zehnder. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai modulator Mach-Zehnder") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam modulator Mach-Zehnder") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas verifikasi kualitas bit tanpa membahas analisis jitter deterministik RJ/DJ.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai modulator Mach-Zehnder" sebagai bekal masuk; tanpa bekal itu, modulator Mach-Zehnder kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam modulator Mach-Zehnder", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil modulator Mach-Zehnder sebagai bahan mentahnya.</p>
+  <p>Agar alur perancangan dari <em>Pengukuran gain, $P_{sat}$, dan Noise Figure EDFA dengan OSA</em> utuh, parameter di sini diteruskan ke <em>Pengendalian elektrostatis (ESD) saat menangani komponen aktif</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menguji tautan memakai pola bit sederhana berulang seperti 101010 yang tidak memicu efek ISI nyata.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam modulator Mach-Zehnder</h3></summary>
+  <summary><h3>E. Pengendalian elektrostatis (ESD) saat menangani komponen aktif</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu melindungi dioda laser dan fotodioda sensitif dari kerusakan muatan statis.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modulator Mach-Zehnder secara tepat dalam rangkaian modulator Mach-Zehnder. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok modulator Mach-Zehnder tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu melindungi dioda laser dan fotodioda sensitif dari kerusakan muatan statis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam modulator Mach-Zehnder dalam modulator Mach-Zehnder</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Pengendalian elektrostatis (ESD) saat menangani komponen aktif.</li><li>Alur verifikasi teknis: Wajibkan gelang ESD terpentanahan dan alas meja konduktif; kemudian Hubungkan semua pin secara aman selama penyolderan dan inspeksi.</li><li>Langkah penentuan akhir: Hubungkan semua pin secara aman selama penyolderan dan inspeksi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti modulator Mach-Zehnder sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Unsur istilah yang menyusunnya (modulator Mach-Zehnder) diurai lebih dulu, sebab kekeliruan pada modulator Mach-Zehnder umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Komponen semikonduktor fotonik kecepatan tinggi sangat rentan rusak permanen akibat lonjakan listrik statis (ESD) sekecil puluhan hingga ratusan volt yang tidak terasa oleh tangan manusia.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur modulator Mach-Zehnder diringkas oleh pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi modulator Mach-Zehnder pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Wajibkan gelang ESD terpentanahan dan alas meja konduktif; 2. Simpan modul dalam kantong pelindung ESD; 3. Hubungkan semua pin secara aman selama penyolderan dan inspeksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus modulator Mach-Zehnder dari awal sampai akhir: rumusan soal, penerapan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 pada modulator Mach-Zehnder, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data modulator Mach-Zehnder yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang modulator Mach-Zehnder dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tegangan ESD minimum yang dapat dirasakan kulit manusia sekitar $3.000\text{ V}$, sedangkan ambang rusak dioda laser sensitif dapat serendah $100\text{–}250\text{ V}$. Berapa kali lebih rendah ambang rusaknya dibanding rasa sentuhan kita? <em>Kunci singkat:</em> $12$ hingga $30$ kali lebih rendah (rusak tanpa terasa sama sekali!). <em>Latihan:</em> Mengapa kerusakan ESD parsial (latent defect) paling berbahaya di produksi?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam modulator Mach-Zehnder. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait modulator Mach-Zehnder") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas perlindungan ESD laboratorium tanpa membahas audit standar ANSI/ESD S20.20.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait modulator Mach-Zehnder" sebagai bekal masuk; tanpa bekal itu, modulator Mach-Zehnder kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal modulator Mach-Zehnder untuk dipakai pada bab berikutnya, "Studi kasus: EDFA dan Raman pada sistem nyata". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil modulator Mach-Zehnder sebagai bahan mentahnya.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Uji diagram mata (eye diagram) dan pengukuran BER menggunakan BERT</em> dan mendasari keputusan pada <em>Penggabungan detektor, modulator, dan pandu gelombang pada satu cip PIC</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyentuh kaki laser atau papan modul SFP+ di atas meja plastik biasa tanpa gelang ground.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Studi kasus: EDFA dan Raman pada sistem nyata</h2></summary>
+<summary><h2>Bab 15: Komponen Fotonik Terintegrasi (PIC) dan Kemajuan Modern</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Komponen Fotonik: Detektor, Modulator, dan Penguat Optik" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fotonika dan Serat Optik). Isi bab bergerak melalui bukti, data, dan contoh pendukung EDFA dan Raman; Penerapan EDFA dan Raman pada kasus nyata; Pertanyaan terbuka terkait EDFA dan Raman; Sejarah singkat pemahaman tentang EDFA dan Raman. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: EDFA dan Raman pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Komponen Fotonik Terintegrasi (PIC) dan Kemajuan Modern melalui rangkaian materi: Penggabungan detektor, modulator, dan pandu gelombang pada satu cip PIC, Resonator cincin mikro (micro-ring resonator) untuk filter dan modulasi, Co-Packaged Optics (CPO) untuk pusat data AI skala besar, Detektor foton tunggal (SPAD dan SNSPD) untuk fotonik kuantum, Tantangan keandalan dan pengujian burn-in komponen fotonik.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung EDFA dan Raman</h3></summary>
+  <summary><h3>A. Penggabungan detektor, modulator, dan pandu gelombang pada satu cip PIC</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami efisiensi biaya dan daya dari integrasi fotonik skala besar.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian studi kasus: EDFA dan Raman pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan EDFA dari raman dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: EDFA dan Raman pada sistem nyata.</p>
+  <p>Pembaca mampu memahami efisiensi biaya dan daya dari integrasi fotonik skala besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: EDFA dan Raman pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung EDFA pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Penggabungan detektor, modulator, dan pandu gelombang pada satu cip PIC.</li><li>Alur verifikasi teknis: Pilih platform (InP untuk laser/SOA aktif, SOI untuk biaya rendah CMOS, SiN untuk rugi ultra-rendah); kemudian Verifikasi manajemen panas cip.</li><li>Langkah penentuan akhir: Verifikasi manajemen panas cip.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EDFA dan Raman, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — EDFA; raman — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: EDFA dan Raman pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Photonic Integrated Circuit (PIC) menyatukan puluhan hingga ratusan komponen (splitter, MZM, PD, filter) pada satu wafer InP atau silikon (SOI), memangkas rugi kopel antar-serat dan konsumsi energi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EDFA dan Raman.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EDFA dan Raman, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Pilih platform (InP untuk laser/SOA aktif, SOI untuk biaya rendah CMOS, SiN untuk rugi ultra-rendah); 2. Evaluasi tantangan pengemasan listrik-optik (co-packaged optics); 3. Verifikasi manajemen panas cip.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: EDFA dan Raman pada sistem nyata yang memuat EDFA: diketahui dan ditanyakan ditulis lebih dulu, pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen diterapkan pada EDFA dan Raman baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EDFA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EDFA dan Raman, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sebuah cip PIC mengintegrasikan $8$ modulator dan $8$ detektor tanpa $16$ konektor serat luar ($0{,}5\text{ dB}$/konektor). Berapa rugi total konektor luar yang berhasil dihilangkan? <em>Kunci singkat:</em> $16 \times 0{,}5 = 8{,}0\text{ dB}$ penghematan rugi lintasan agregat. <em>Latihan:</em> Apa kelemahan utama platform silikon murni dibanding InP?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: EDFA dan Raman pada sistem nyata. Ruang subbab berikutnya ("Penerapan EDFA dan Raman pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas gambaran besar PIC tanpa membahas tata letak GDSII masker.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, EDFA dan Raman meletakkan bekal bagi seluruh rangkaian studi kasus: EDFA dan Raman pada sistem nyata. Ke depan, hasilnya diteruskan ke "Penerapan EDFA dan Raman pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem orde ikatan setengah kali (nb-na); He2 berorde nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan EDFA dan Raman pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian studi kasus: EDFA dan Raman pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil EDFA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan EDFA dalam studi kasus: EDFA dan Raman pada sistem nyata</li>
-    <li>Pokok raman pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EDFA dan Raman, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — EDFA; raman — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: EDFA dan Raman pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EDFA dan Raman.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EDFA dan Raman, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: EDFA dan Raman pada sistem nyata yang memuat EDFA: diketahui dan ditanyakan ditulis lebih dulu, pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP diterapkan pada EDFA dan Raman baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EDFA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EDFA dan Raman, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: EDFA dan Raman pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung EDFA dan Raman") dan subbab berikutnya ("Pertanyaan terbuka terkait EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung EDFA dan Raman" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait EDFA dan Raman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertolak dari <em>Pengendalian elektrostatis (ESD) saat menangani komponen aktif</em>, uraian ini membuka jalan menuju <em>Resonator cincin mikro (micro-ring resonator) untuk filter dan modulasi</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada EDFA dan Raman ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga bilangan kuantum n, l, m dari Schrödinger hidrogen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira seluruh laser aktif mudah ditumbuhkan langsung di atas silikon murni tanpa heterointegrasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait EDFA dan Raman</h3></summary>
+  <summary><h3>B. Resonator cincin mikro (micro-ring resonator) untuk filter dan modulasi</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menghitung jarak spektral bebas (FSR) dari keliling cincin pandu gelombang.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian studi kasus: EDFA dan Raman pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan EDFA dari raman dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: EDFA dan Raman pada sistem nyata.</p>
+  <p>Pembaca mampu menghitung jarak spektral bebas (FSR) dari keliling cincin pandu gelombang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait EDFA dalam studi kasus: EDFA dan Raman pada sistem nyata</li>
-    <li>Pokok raman pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Resonator cincin mikro (micro-ring resonator) untuk filter dan modulasi.</li><li>Alur verifikasi teknis: Hitung keliling cincin $L = 2\pi R$; kemudian Siapkan pemanas mikro lokal untuk mengunci resonansi terhadap variasi suhu.</li><li>Langkah penentuan akhir: Siapkan pemanas mikro lokal untuk mengunci resonansi terhadap variasi suhu.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EDFA dan Raman dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — EDFA; raman — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: EDFA dan Raman pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Cincin mikro menyaring atau memodulasi satu panjang gelombang resonan sempit ($m\lambda = n_{eff} L$) dalam ukuran hanya puluhan mikrometer, jauh lebih ringkas daripada modulator MZM sentimeter.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EDFA dan Raman bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EDFA dan Raman dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung keliling cincin $L = 2\pi R$; 2. Hitung $FSR \approx \lambda^2 / (n_g L)$; 3. Siapkan pemanas mikro lokal untuk mengunci resonansi terhadap variasi suhu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: EDFA dan Raman pada sistem nyata diambil kasus yang memuat EDFA, lalu EDFA dan Raman dikerjakan mengikuti pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EDFA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EDFA dan Raman harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Cincin silikon ($n_g = 4{,}2$) beradius $R = 10\,\mu\text{m}$ ($L \approx 62{,}8\,\mu\text{m}$) bekerja di $\lambda = 1{,}55\,\mu\text{m}$. Hitung $FSR$ dalam nm. <em>Kunci singkat:</em> $(1{,}55)^2 / (4{,}2 \times 62{,}8) \approx 0{,}0091\,\mu\text{m} = 9{,}1\text{ nm}$. <em>Latihan:</em> Bagaimana perubahan $FSR$ jika radius diperbesar menjadi $20\,\mu\text{m}$?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: EDFA dan Raman pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan EDFA dan Raman pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas prinsip dasar micro-ring tanpa membahas kopling kritis analitis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan EDFA dan Raman pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang EDFA dan Raman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan studi kasus: EDFA dan Raman pada sistem nyata dengan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang EDFA dan Raman</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian studi kasus: EDFA dan Raman pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan EDFA dari raman dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: EDFA dan Raman pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang EDFA dalam studi kasus: EDFA dan Raman pada sistem nyata</li>
-    <li>Pokok raman pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EDFA dan Raman, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — EDFA; raman — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: EDFA dan Raman pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EDFA dan Raman.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EDFA dan Raman, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: EDFA dan Raman pada sistem nyata yang memuat EDFA: diketahui dan ditanyakan ditulis lebih dulu, pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis diterapkan pada EDFA dan Raman baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EDFA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EDFA dan Raman, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: EDFA dan Raman pada sistem nyata. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait EDFA dan Raman") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait EDFA dan Raman" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan EDFA dan Raman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan EDFA dan Raman</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian studi kasus: EDFA dan Raman pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai EDFA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan EDFA dalam studi kasus: EDFA dan Raman pada sistem nyata</li>
-    <li>Pokok raman pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EDFA dan Raman dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — EDFA; raman — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: EDFA dan Raman pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EDFA dan Raman bertumpu pada pakem cabang ini: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EDFA dan Raman dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: EDFA dan Raman pada sistem nyata diambil kasus yang memuat EDFA, lalu EDFA dan Raman dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EDFA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EDFA dan Raman harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: EDFA dan Raman pada sistem nyata. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang EDFA dan Raman") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang EDFA dan Raman" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam EDFA dan Raman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan studi kasus: EDFA dan Raman pada sistem nyata dengan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Penggabungan detektor, modulator, dan pandu gelombang pada satu cip PIC</em> dengan penerapan di <em>Co-Packaged Optics (CPO) untuk pusat data AI skala besar</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada EDFA dan Raman, kekeliruan khas pembaca adalah tertukar antara EDFA dan raman, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengabaikan stabilisasi suhu pada micro-ring silikon yang resonansinya sangat mudah bergeser.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam EDFA dan Raman</h3></summary>
+  <summary><h3>C. Co-Packaged Optics (CPO) untuk pusat data AI skala besar</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami pemindahan komponen optik tepat ke sebelah chip prosesor/switch.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian studi kasus: EDFA dan Raman pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai EDFA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memahami pemindahan komponen optik tepat ke sebelah chip prosesor/switch.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam EDFA dalam studi kasus: EDFA dan Raman pada sistem nyata</li>
-    <li>Pokok raman pada subbab ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Co-Packaged Optics (CPO) untuk pusat data AI skala besar.</li><li>Alur verifikasi teknis: Bandingkan panjang jalur listrik tembaga (cm vs mm); kemudian Pertimbangkan pemakaian laser eksternal yang mudah diganti.</li><li>Titik kendali utama: CPO menempatkan mesin fotonik tepat pada substrat paket ASIC guna memangkas energi per bit.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EDFA dan Raman sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Unsur istilah yang menyusunnya (EDFA; raman) diurai lebih dulu, sebab kekeliruan pada studi kasus: EDFA dan Raman pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Saat laju switch mencapai $51{,}2\text{ Tbps}$, jalur tembaga PCB menjadi terlalu boros daya dan rugi tinggi; CPO menempatkan mesin fotonik tepat pada substrat paket ASIC guna memangkas energi per bit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EDFA dan Raman diringkas oleh pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EDFA dan Raman pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Bandingkan panjang jalur listrik tembaga (cm vs mm); 2. Evaluasi tantangan pendinginan cairan di paket padat; 3. Pertimbangkan pemakaian laser eksternal yang mudah diganti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EDFA dari awal sampai akhir: rumusan soal, penerapan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen pada EDFA dan Raman, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EDFA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EDFA dan Raman dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika CPO menurunkan konsumsi daya interkoneksi dari $20\text{ pJ/bit}$ menjadi $5\text{ pJ/bit}$ pada switch $50\text{ Tbps}$, berapa watt daya yang dihemat? <em>Kunci singkat:</em> $(20 - 5)\times 10^{-12} \times 50\times 10^{12} = 750\text{ W}$ per satu unit switch! <em>Latihan:</em> Mengapa sumber laser sering tetap ditaruh di panel depan yang mudah diganti pada arsitektur CPO?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: EDFA dan Raman pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan EDFA dan Raman") dan subbab berikutnya ("Sintesis sementara mengenai EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas tren CPO industri tanpa membahas rekayasa pengemasan 2.5D/3D interposer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan EDFA dan Raman" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai EDFA dan Raman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EDFA dan Raman sebagai bahan mentahnya.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Resonator cincin mikro (micro-ring resonator) untuk filter dan modulasi</em> agar siap dipakai pada analisis <em>Detektor foton tunggal (SPAD dan SNSPD) untuk fotonik kuantum</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan laser panas bekerja di sebelah inti prosesor bersuhu $90^\circ\text{C}$ tanpa manajemen termal.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai EDFA dan Raman</h3></summary>
+  <summary><h3>D. Detektor foton tunggal (SPAD dan SNSPD) untuk fotonik kuantum</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengenal batas akhir deteksi cahaya hingga satu foton tunggal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDFA dan Raman secara tepat dalam rangkaian studi kasus: EDFA dan Raman pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan EDFA dari raman dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: EDFA dan Raman pada sistem nyata.</p>
+  <p>Pembaca mampu mengenal batas akhir deteksi cahaya hingga satu foton tunggal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai EDFA dalam studi kasus: EDFA dan Raman pada sistem nyata</li>
-    <li>Pokok raman pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Detektor foton tunggal (SPAD dan SNSPD) untuk fotonik kuantum.</li><li>Alur verifikasi teknis: Tentukan efisiensi deteksi, dark count rate (DCR), dan dead time; kemudian Pilih SNSPD untuk komunikasi dan komputasi kuantum.</li><li>Langkah penentuan akhir: Pilih SNSPD untuk komunikasi dan komputasi kuantum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EDFA dan Raman, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — EDFA; raman — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: EDFA dan Raman pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Single-Photon Avalanche Diode (SPAD) bekerja di atas tegangan breakdown (mode Geiger), sedangkan SNSPD superkonduktor menawarkan efisiensi deteksi $>90\%$ dan dark count ultra-rendah pada suhu kriogenik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EDFA dan Raman.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EDFA dan Raman, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Tentukan efisiensi deteksi, dark count rate (DCR), dan dead time; 2. Pilih SPAD untuk aplikasi LiDAR kompak suhu ruang; 3. Pilih SNSPD untuk komunikasi dan komputasi kuantum.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: EDFA dan Raman pada sistem nyata yang memuat EDFA: diketahui dan ditanyakan ditulis lebih dulu, pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding diterapkan pada EDFA dan Raman baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EDFA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EDFA dan Raman, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada sistem SPAD dengan dead time $50\text{ ns}$, berapa laju hitung maksimum teoritisnya? <em>Kunci singkat:</em> $1 / (50 \times 10^{-9}) = 20\text{ juta foton/detik}$ ($20\text{ Mcps}$). <em>Latihan:</em> Apa risiko jika intensitas cahaya masuk melampaui kapasitas hitung tersebut?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: EDFA dan Raman pada sistem nyata. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam EDFA dan Raman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini mengenalkan detektor foton tunggal tanpa membahas kriostat helium SNSPD.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam EDFA dan Raman" sebagai bekal masuk; tanpa bekal itu, EDFA dan Raman kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: EDFA dan Raman pada sistem nyata untuk dipakai pada bab berikutnya, "Mekanisme di balik fungsi dalam link komunikasi". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Agar alur perancangan dari <em>Co-Packaged Optics (CPO) untuk pusat data AI skala besar</em> utuh, parameter di sini diteruskan ke <em>Tantangan keandalan dan pengujian burn-in komponen fotonik</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira fotodioda PIN standar dapat membedakan kedatangan satu foton tunggal dari derau termal.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Tantangan keandalan dan pengujian burn-in komponen fotonik</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menjamin umur pakai puluhan tahun pada jaringan telekomunikasi bawah laut dan tulang punggung.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjamin umur pakai puluhan tahun pada jaringan telekomunikasi bawah laut dan tulang punggung.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Ruang lingkup konsep: Tantangan keandalan dan pengujian burn-in komponen fotonik.</li><li>Alur verifikasi teknis: Lakukan burn-in suhu tinggi untuk menyaring kematian dini (infant mortality); kemudian Siapkan redundansi proteksi $1+1$ pada simpul kritis.</li><li>Langkah penentuan akhir: Siapkan redundansi proteksi $1+1$ pada simpul kritis.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pengujian dipercepat (accelerated aging) pada suhu tinggi dan arus tinggi menyaring cacat dini laser, pompa EDFA, dan modulator sesuai standar Telcordia GR-468 guna mencapai angka kegagalan FIT sangat rendah.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Lakukan burn-in suhu tinggi untuk menyaring kematian dini (infant mortality); 2. Hitung estimasi waktu rata-rata antar-kegagalan (MTTF); 3. Siapkan redundansi proteksi $1+1$ pada simpul kritis.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Satu perangkat memiliki laju kegagalan $100\text{ FIT}$ ($100$ gagal per $10^9$ jam). Hitung MTTF-nya dalam tahun ($1\text{ tahun} \approx 8.760\text{ jam}$). <em>Kunci singkat:</em> $MTTF = 10^9 / 100 = 10^7\text{ jam} \approx 1.142\text{ tahun}$. <em>Latihan:</em> Jika $10$ komponen serupa dipasang seri, berapa total FIT sistem?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini membahas metrik keandalan dasar tanpa menguraikan pemodelan Arrhenius penuh.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Analisis teknis di subbab ini melengkapi <em>Detektor foton tunggal (SPAD dan SNSPD) untuk fotonik kuantum</em> dan mendasari keputusan pada <em>Studi kasus 1: Merancang penerima PIN + TIA untuk tautan $10\text{ Gbps}$</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan komponen fotonik kelas laboratorium tanpa sertifikasi GR-468 untuk kabel bawah laut.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Mekanisme di balik fungsi dalam link komunikasi</h2></summary>
+<summary><h2>Bab 16: Studi Kasus Desain Sub-Sistem Komponen Fotonik</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Komponen Fotonik: Detektor, Modulator, dan Penguat Optik" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fotonika dan Serat Optik). Isi bab bergerak melalui besaran penentu dan hubungan dasar fungsi dalam link komunikasi; Bukti, data, dan contoh pendukung fungsi dalam link komunikasi; Batas keabsahan dan kegagalan model fungsi dalam link komunikasi; Pertanyaan terbuka terkait fungsi dalam link komunikasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik fungsi dalam link komunikasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Studi Kasus Desain Sub-Sistem Komponen Fotonik melalui rangkaian materi: Studi kasus 1: Merancang penerima PIN + TIA untuk tautan $10\text{ Gbps}$, Studi kasus 2: Memilih penguat EDFA untuk span tunggal $120\text{ km}$, Studi kasus 3: Tautan pemancar MZM rendah chirp untuk jarak $80\text{ km}$, Studi kasus 4: Meningkatkan jangkauan span $180\text{ km}$ dengan hybrid Raman+EDFA, Studi kasus 5: Evaluasi biaya dan performa PIN vs APD vs Preamp-EDFA.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar fungsi dalam link komunikasi</h3></summary>
+  <summary><h3>A. Studi kasus 1: Merancang penerima PIN + TIA untuk tautan $10\text{ Gbps}$</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menghitung arus foto, tegangan keluaran TIA, dan margin SNR penerima.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi dalam link komunikasi secara tepat dalam rangkaian mekanisme di balik fungsi dalam link komunikasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fungsi dalam link komunikasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menghitung arus foto, tegangan keluaran TIA, dan margin SNR penerima.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik fungsi dalam link komunikasi</li>
-    <li>Pokok hubungan dasar fungsi dalam link komunikasi pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Studi kasus 1: Merancang penerima PIN + TIA untuk tautan $10\text{ Gbps}$.</li><li>Alur verifikasi teknis: Ubah daya terima minimum $-18\text{ dBm}$ ke $\mu\text{W}$; kemudian Hitung tegangan sinyal keluaran $V_{out} = I_p R_f$.</li><li>Langkah penentuan akhir: Hitung tegangan sinyal keluaran $V_{out} = I_p R_f$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fungsi dalam link komunikasi, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Istilah penyusunnya — fungsi dalam link komunikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik fungsi dalam link komunikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dengan memilih fotodioda InGaAs berkapasitansi rendah ($<0{,}15\text{ pF}$) dipasangkan TIA noise rendah, penerima mampu mencapai sensitivitas $-18\text{ dBm}$ pada $BER = 10^{-12}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fungsi dalam link komunikasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fungsi dalam link komunikasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Ubah daya terima minimum $-18\text{ dBm}$ ke $\mu\text{W}$; 2. Hitung arus foto $I_p = \mathcal{R} P$; 3. Hitung tegangan sinyal keluaran $V_{out} = I_p R_f$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik fungsi dalam link komunikasi yang memuat fungsi dalam link komunikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 diterapkan pada fungsi dalam link komunikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fungsi dalam link komunikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fungsi dalam link komunikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada $P_{Rx} = -18\text{ dBm}$ ($15{,}8\,\mu\text{W}$), $\mathcal{R} = 0{,}85\text{ A/W}$, dan $R_f = 1{,}5\text{ k}\Omega$, hitung $I_p$ dan $V_{out}$. <em>Kunci singkat:</em> $I_p \approx 13{,}4\,\mu\text{A}$; $V_{out} \approx 20{,}1\text{ mV}$. <em>Latihan:</em> Berapa $V_{out}$ saat daya masuk mencapai batas overload $0\text{ dBm}$ ($1\text{ mW}$)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik fungsi dalam link komunikasi. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung fungsi dalam link komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas kalkulasi desain blok penerima tanpa membahas tata letak PCB RF.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fungsi dalam link komunikasi meletakkan bekal bagi seluruh rangkaian mekanisme di balik fungsi dalam link komunikasi. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung fungsi dalam link komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem orde ikatan setengah kali (nb-na); He2 berorde nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertolak dari <em>Tantangan keandalan dan pengujian burn-in komponen fotonik</em>, uraian ini membuka jalan menuju <em>Studi kasus 2: Memilih penguat EDFA untuk span tunggal $120\text{ km}$</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fungsi dalam link komunikasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengabaikan lonjakan tegangan saturasi TIA pada daya tinggi sehingga sinyal terpotong (clipping).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung fungsi dalam link komunikasi</h3></summary>
+  <summary><h3>B. Studi kasus 2: Memilih penguat EDFA untuk span tunggal $120\text{ km}$</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menghitung gain, daya saturasi, dan OSNR untuk tautan DWDM 40 kanal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi dalam link komunikasi secara tepat dalam rangkaian mekanisme di balik fungsi dalam link komunikasi. Pada akhir subbab, pembaca sanggup membedakan fungsi dalam link komunikasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik fungsi dalam link komunikasi.</p>
+  <p>Pembaca mampu menghitung gain, daya saturasi, dan OSNR untuk tautan DWDM 40 kanal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik fungsi dalam link komunikasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung fungsi dalam link komunikasi pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Studi kasus 2: Memilih penguat EDFA untuk span tunggal $120\text{ km}$.</li><li>Alur verifikasi teknis: Hitung rugi span $120\text{ km}$ ($0{,}22\text{ dB/km}$); kemudian Pilih spesifikasi $P_{out,sat}$ dan mode AGC penguat.</li><li>Langkah penentuan akhir: Pilih spesifikasi $P_{out,sat}$ dan mode AGC penguat.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fungsi dalam link komunikasi sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Istilah penyusunnya — fungsi dalam link komunikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik fungsi dalam link komunikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada jaringan WDM $40$ kanal, total daya keluaran EDFA harus dihitung dari jumlah daya seluruh kanal ($+10\log_{10}(40) \approx +16\text{ dB}$ di atas daya per kanal).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fungsi dalam link komunikasi diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fungsi dalam link komunikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hitung rugi span $120\text{ km}$ ($0{,}22\text{ dB/km}$); 2. Hitung total daya masukan gabungan $40$ kanal; 3. Pilih spesifikasi $P_{out,sat}$ dan mode AGC penguat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fungsi dalam link komunikasi dari awal sampai akhir: rumusan soal, penerapan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen pada fungsi dalam link komunikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fungsi dalam link komunikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fungsi dalam link komunikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bila tiap kanal membutuhkan $+2\text{ dBm}$ saat diluncurkan ke serat, berapa total daya keluaran EDFA untuk $40$ kanal DWDM? <em>Kunci singkat:</em> $+2 + 10\log_{10}(40) \approx +2 + 16{,}0 = +18{,}0\text{ dBm}$ ($\sim 63\text{ mW}$). <em>Latihan:</em> Berapa daya keluaran total jika jumlah kanal digandakan menjadi $80$ kanal?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik fungsi dalam link komunikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar fungsi dalam link komunikasi") dan subbab berikutnya ("Batas keabsahan dan kegagalan model fungsi dalam link komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas sizing daya WDM penguat tanpa membahas optimasi GFF spektral.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar fungsi dalam link komunikasi" sebagai bekal masuk; tanpa bekal itu, fungsi dalam link komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model fungsi dalam link komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem orde ikatan setengah kali (nb-na); He2 berorde nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fungsi dalam link komunikasi sebagai bahan mentahnya.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Studi kasus 1: Merancang penerima PIN + TIA untuk tautan $10\text{ Gbps}$</em> dengan penerapan di <em>Studi kasus 3: Tautan pemancar MZM rendah chirp untuk jarak $80\text{ km}$</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih EDFA berdaya saturasi $+15\text{ dBm}$ untuk $40$ kanal bertarget $+2\text{ dBm/kanal}$ sehingga semua kanal terpotong.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model fungsi dalam link komunikasi</h3></summary>
+  <summary><h3>C. Studi kasus 3: Tautan pemancar MZM rendah chirp untuk jarak $80\text{ km}$</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu membandingkan anggaran daya dan batas dispersi antara DML dan MZM eksternal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi dalam link komunikasi secara tepat dalam rangkaian mekanisme di balik fungsi dalam link komunikasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fungsi dalam link komunikasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu membandingkan anggaran daya dan batas dispersi antara DML dan MZM eksternal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik fungsi dalam link komunikasi</li>
-    <li>Pokok kegagalan model fungsi dalam link komunikasi pada subbab ini</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Studi kasus 3: Tautan pemancar MZM rendah chirp untuk jarak $80\text{ km}$.</li><li>Alur verifikasi teknis: Hitung daya keluaran bersih setelah rugi sisip modulator; kemudian Bandingkan batas dispersi terhadap DML.</li><li>Langkah penentuan akhir: Bandingkan batas dispersi terhadap DML.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fungsi dalam link komunikasi, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Istilah penyusunnya — fungsi dalam link komunikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik fungsi dalam link komunikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Modulator eksternal MZM menambah rugi sisip ($5\text{–}7\text{ dB}$), namun menghapus chirp sehingga memungkinkan transmisi bersih melewati $1.360\text{ ps/nm}$ di $1.550\text{ nm}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fungsi dalam link komunikasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fungsi dalam link komunikasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hitung daya keluaran bersih setelah rugi sisip modulator; 2. Tambahkan penguat booster bila perlu untuk mencapai $+3\text{ dBm}$; 3. Bandingkan batas dispersi terhadap DML.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik fungsi dalam link komunikasi yang memuat fungsi dalam link komunikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem holografi merekam amplitudo dan fase sekaligus diterapkan pada fungsi dalam link komunikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fungsi dalam link komunikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fungsi dalam link komunikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Laser CW $+10\text{ dBm}$ masuk ke MZM berugi sisip total $6\text{ dB}$ (termasuk rugi quadrature $3\text{ dB}$). Berapa daya optik keluar ke serat? <em>Kunci singkat:</em> $+10 - 6 = +4\text{ dBm}$ ($\sim 2{,}5\text{ mW}$). <em>Latihan:</em> Berapa tambahan rugi jika polarisasi laser tidak selaras $45^\circ$ ke input MZM?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik fungsi dalam link komunikasi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung fungsi dalam link komunikasi") dan subbab berikutnya ("Pertanyaan terbuka terkait fungsi dalam link komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas anggaran pemancar eksternal tanpa membahas desain driver linear RF.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung fungsi dalam link komunikasi" sebagai bekal masuk; tanpa bekal itu, fungsi dalam link komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait fungsi dalam link komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Studi kasus 2: Memilih penguat EDFA untuk span tunggal $120\text{ km}$</em> agar siap dipakai pada analisis <em>Studi kasus 4: Meningkatkan jangkauan span $180\text{ km}$ dengan hybrid Raman+EDFA</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memperhitungkan rugi sisip total modulator eksternal saat memilih daya laser CW.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait fungsi dalam link komunikasi</h3></summary>
+  <summary><h3>D. Studi kasus 4: Meningkatkan jangkauan span $180\text{ km}$ dengan hybrid Raman+EDFA</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menggabungkan penguatan terdistribusi Raman untuk menyelamatkan margin OSNR.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi dalam link komunikasi secara tepat dalam rangkaian mekanisme di balik fungsi dalam link komunikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fungsi dalam link komunikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menggabungkan penguatan terdistribusi Raman untuk menyelamatkan margin OSNR.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait fungsi dalam link komunikasi dalam mekanisme di balik fungsi dalam link komunikasi</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Studi kasus 4: Meningkatkan jangkauan span $180\text{ km}$ dengan hybrid Raman+EDFA.</li><li>Alur verifikasi teknis: Hitung rugi total span ($180 \times 0{,}20 = 36\text{ dB}$); kemudian Verifikasi kebersihan konektor pompa daya tinggi.</li><li>Langkah penentuan akhir: Verifikasi kebersihan konektor pompa daya tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fungsi dalam link komunikasi dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Unsur istilah yang menyusunnya (fungsi dalam link komunikasi) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik fungsi dalam link komunikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada span ultra-panjang tanpa lokasi stasiun tengah (seperti melintasi selat), penguatan Raman backward-pumping mengangkat daya sinyal sebelum mencapai stasiun penerima sehingga OSNR naik signifikan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fungsi dalam link komunikasi bertumpu pada pakem cabang ini: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fungsi dalam link komunikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung rugi total span ($180 \times 0{,}20 = 36\text{ dB}$); 2. Bagi penguatan antara Raman ($\sim 12\text{ dB}$) dan EDFA ($\sim 24\text{ dB}$); 3. Verifikasi kebersihan konektor pompa daya tinggi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik fungsi dalam link komunikasi diambil kasus yang memuat fungsi dalam link komunikasi, lalu fungsi dalam link komunikasi dikerjakan mengikuti pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fungsi dalam link komunikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fungsi dalam link komunikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Bila $12\text{ dB}$ gain diberikan oleh Raman backward-pumping dan $24\text{ dB}$ oleh EDFA, berapa total pemulihan rugi span? <em>Kunci singkat:</em> $12 + 24 = 36\text{ dB}$ tepat menutup rugi $180\text{ km}$. <em>Latihan:</em> Sebutkan $1$ pemeriksaan keselamatan wajib sebelum menghidupkan pompa Raman.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik fungsi dalam link komunikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model fungsi dalam link komunikasi") dan subbab berikutnya ("Sintesis sementara mengenai fungsi dalam link komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas desain gabungan hybrid tanpa menurunkan kurva distribusi pompa spasial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model fungsi dalam link komunikasi" sebagai bekal masuk; tanpa bekal itu, fungsi dalam link komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai fungsi dalam link komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan mekanisme di balik fungsi dalam link komunikasi dengan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Agar alur perancangan dari <em>Studi kasus 3: Tautan pemancar MZM rendah chirp untuk jarak $80\text{ km}$</em> utuh, parameter di sini diteruskan ke <em>Studi kasus 5: Evaluasi biaya dan performa PIN vs APD vs Preamp-EDFA</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menutup rugi $36\text{ dB}$ memakai satu EDFA saja di ujung penerima sehingga OSNR jatuh jauh.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai fungsi dalam link komunikasi</h3></summary>
+  <summary><h3>E. Studi kasus 5: Evaluasi biaya dan performa PIN vs APD vs Preamp-EDFA</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menyusun matriks keputusan penerima berdasarkan jarak dan anggaran.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi dalam link komunikasi secara tepat dalam rangkaian mekanisme di balik fungsi dalam link komunikasi. Pada akhir subbab, pembaca sanggup membedakan fungsi dalam link komunikasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik fungsi dalam link komunikasi.</p>
+  <p>Pembaca mampu menyusun matriks keputusan penerima berdasarkan jarak dan anggaran.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai fungsi dalam link komunikasi dalam mekanisme di balik fungsi dalam link komunikasi</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Studi kasus 5: Evaluasi biaya dan performa PIN vs APD vs Preamp-EDFA.</li><li>Alur verifikasi teknis: Hitung rugi total tautan dan bandingkan terhadap sensitivitas ketiga opsi; kemudian Pilih opsi paling hemat yang tetap memiliki margin $\ge 3\text{ dB}$.</li><li>Titik kendali utama: untuk $20\text{–}60\text{ km}$ gunakan APD ($+8\text{ dB}$ sensitivitas).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fungsi dalam link komunikasi sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Unsur istilah yang menyusunnya (fungsi dalam link komunikasi) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik fungsi dalam link komunikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk $<20\text{ km}$ gunakan PIN murah; untuk $20\text{–}60\text{ km}$ gunakan APD ($+8\text{ dB}$ sensitivitas); untuk $>80\text{ km}$ gunakan preamp-EDFA atau penerima koheren.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fungsi dalam link komunikasi diringkas oleh pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fungsi dalam link komunikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hitung rugi total tautan dan bandingkan terhadap sensitivitas ketiga opsi; 2. Bandingkan harga modul, konsumsi listrik, dan kompleksitas pemeliharaan; 3. Pilih opsi paling hemat yang tetap memiliki margin $\ge 3\text{ dB}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fungsi dalam link komunikasi dari awal sampai akhir: rumusan soal, penerapan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 pada fungsi dalam link komunikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fungsi dalam link komunikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fungsi dalam link komunikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tautan $50\text{ km}$ memiliki rugi total $19\text{ dB}$ dan $P_{Tx} = 0\text{ dBm}$. Bila PIN sensitivitas $-17\text{ dBm}$ dan APD $-25\text{ dBm}$, mana yang wajib dipilih? <em>Kunci singkat:</em> APD ($P_{Rx} = -19\text{ dBm}$, margin $+6\text{ dB}$), karena PIN gagal ($2\text{ dB}$ kurang!). <em>Latihan:</em> Kapan preamp-EDFA menjadi pilihan yang lebih unggul dari APD?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik fungsi dalam link komunikasi. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait fungsi dalam link komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membandingkan opsi penerima tanpa membahas struktur biaya kontrak operator.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait fungsi dalam link komunikasi" sebagai bekal masuk; tanpa bekal itu, fungsi dalam link komunikasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik fungsi dalam link komunikasi untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang modulator Mach-Zehnder". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem orde ikatan setengah kali (nb-na); He2 berorde nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fungsi dalam link komunikasi sebagai bahan mentahnya.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Studi kasus 4: Meningkatkan jangkauan span $180\text{ km}$ dengan hybrid Raman+EDFA</em> dan mendasari keputusan pada <em>Klasifikasi keselamatan laser dan bahaya cahaya tak kasatmata $1.550\text{ nm}$</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang preamp-EDFA mahal pada tautan pendek di mana fotodioda PIN biasa sudah berlimpah margin.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Batas keabsahan uraian tentang modulator Mach-Zehnder</h2></summary>
+<summary><h2>Bab 17: Keselamatan Laser, Penanganan, dan Praktik Laboratorium</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Komponen Fotonik: Detektor, Modulator, dan Penguat Optik" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fotonika dan Serat Optik). Isi bab bergerak melalui pengertian modulator Mach-Zehnder dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar modulator Mach-Zehnder; Mekanisme modulator Mach-Zehnder langkah demi langkah; Batas keabsahan dan kegagalan model modulator Mach-Zehnder. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang modulator Mach-Zehnder sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Keselamatan Laser, Penanganan, dan Praktik Laboratorium melalui rangkaian materi: Klasifikasi keselamatan laser dan bahaya cahaya tak kasatmata $1.550\text{ nm}$, Penanganan ujung serat tajam dan wadah pembuangan kaca khusus, Inspeksi mikroskop optik yang aman pada serat berpotensi aktif, Manajemen daya dan disipasi panas pada rak amplifier dan laser pompa, Pencatatan log laboratorium dan kalibrasi alat ukur berkala.</p>
 
   <details>
-  <summary><h3>A. Pengertian modulator Mach-Zehnder dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Klasifikasi keselamatan laser dan bahaya cahaya tak kasatmata $1.550\text{ nm}$</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengenali potensi cedera mata permanen dari sumber optik inframerah tanpa refleks kedip.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modulator Mach-Zehnder secara tepat dalam rangkaian batas keabsahan uraian tentang modulator Mach-Zehnder. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok modulator Mach-Zehnder tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu mengenali potensi cedera mata permanen dari sumber optik inframerah tanpa refleks kedip.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian modulator Mach-Zehnder dalam batas keabsahan uraian tentang modulator Mach-Zehnder</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Klasifikasi keselamatan laser dan bahaya cahaya tak kasatmata $1.550\text{ nm}$.</li><li>Alur verifikasi teknis: Cek label kelas laser (Class 1, 1M, 3B, atau 4); kemudian Gunakan kartu pendeteksi IR atau kamera CCD untuk memeriksa berkas.</li><li>Titik kendali utama: kacamata pelindung khusus pita IR dan aturan tak pernah menatap ujung serat wajib dipatuhi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: modulator Mach-Zehnder dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Istilah penyusunnya — modulator Mach-Zehnder — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang modulator Mach-Zehnder. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Panjang gelombang telekomunikasi ($1.310$ dan $1.550\text{ nm}$) tidak terlihat mata manusia sehingga tidak memicu refleks menutup mata; kacamata pelindung khusus pita IR dan aturan tak pernah menatap ujung serat wajib dipatuhi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada modulator Mach-Zehnder bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal modulator Mach-Zehnder dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Cek label kelas laser (Class 1, 1M, 3B, atau 4); 2. Matikan sumber atau aktifkan interlock sebelum melepas konektor berdaya tinggi; 3. Gunakan kartu pendeteksi IR atau kamera CCD untuk memeriksa berkas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang modulator Mach-Zehnder diambil kasus yang memuat modulator Mach-Zehnder, lalu modulator Mach-Zehnder dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data modulator Mach-Zehnder dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga modulator Mach-Zehnder harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Laser $1.550\text{ nm}$ berdaya $+23\text{ dBm}$ ($200\text{ mW}$) termasuk kategori aman atau berbahaya bagi mata? <em>Kunci singkat:</em> Sangat berbahaya (Class 3B; melampaui ambang aman $10\text{ mW}$ sehingga wajib kacamata pelindung dan prosedur ketat). <em>Latihan:</em> Mengapa cahaya $1.550\text{ nm}$ lebih terserap kornea dibanding retina?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang modulator Mach-Zehnder. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar modulator Mach-Zehnder") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas keselamatan praktis laboratorium fotonik tanpa menguraikan dokumen penuh IEC 60825.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, modulator Mach-Zehnder meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang modulator Mach-Zehnder. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar modulator Mach-Zehnder", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang modulator Mach-Zehnder dengan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar modulator Mach-Zehnder</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modulator Mach-Zehnder secara tepat dalam rangkaian batas keabsahan uraian tentang modulator Mach-Zehnder. Pada akhir subbab, pembaca sanggup membedakan modulator Mach-Zehnder dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang modulator Mach-Zehnder.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang modulator Mach-Zehnder</li>
-    <li>Pokok hubungan dasar modulator Mach-Zehnder pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti modulator Mach-Zehnder sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — modulator Mach-Zehnder — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang modulator Mach-Zehnder. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur modulator Mach-Zehnder diringkas oleh pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi modulator Mach-Zehnder pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus modulator Mach-Zehnder dari awal sampai akhir: rumusan soal, penerapan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan pada modulator Mach-Zehnder, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data modulator Mach-Zehnder yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang modulator Mach-Zehnder dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang modulator Mach-Zehnder. Ruang subbab sebelumnya ("Pengertian modulator Mach-Zehnder dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme modulator Mach-Zehnder langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian modulator Mach-Zehnder dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, modulator Mach-Zehnder kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme modulator Mach-Zehnder langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil modulator Mach-Zehnder sebagai bahan mentahnya.</p>
+  <p>Bertolak dari <em>Studi kasus 5: Evaluasi biaya dan performa PIN vs APD vs Preamp-EDFA</em>, uraian ini membuka jalan menuju <em>Penanganan ujung serat tajam dan wadah pembuangan kaca khusus</em>. <em>Sumber:</em> Hecht, E. (2017). <em>Optics</em> (5th ed.). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada modulator Mach-Zehnder rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang modulator Mach-Zehnder. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melihat langsung ujung patch cord aktif untuk mengecek apakah ada cahaya merah menyala.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme modulator Mach-Zehnder langkah demi langkah</h3></summary>
+  <summary><h3>B. Penanganan ujung serat tajam dan wadah pembuangan kaca khusus</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mencegah serpihan silika mikro masuk ke kulit atau aliran darah operator.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modulator Mach-Zehnder secara tepat dalam rangkaian batas keabsahan uraian tentang modulator Mach-Zehnder. Pada akhir subbab, pembaca sanggup membedakan modulator Mach-Zehnder dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang modulator Mach-Zehnder.</p>
+  <p>Pembaca mampu mencegah serpihan silika mikro masuk ke kulit atau aliran darah operator.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme modulator Mach-Zehnder langkah demi langkah dalam batas keabsahan uraian tentang modulator Mach-Zehnder</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Penanganan ujung serat tajam dan wadah pembuangan kaca khusus.</li><li>Alur verifikasi teknis: Potong serat di atas tatakan hitam agar potongan mudah terlihat; kemudian Masukkan segera ke sharps container berlabel.</li><li>Titik kendali utama: selalu gunakan alas gelap dan buang segera ke kotak sampah tajam tertutup.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: modulator Mach-Zehnder dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (modulator Mach-Zehnder) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang modulator Mach-Zehnder umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Potongan ujung serat pasca-cleaving sangat tipis, tajam, hampir tak terlihat mata, dan tidak mudah keluar dari kulit; selalu gunakan alas gelap dan buang segera ke kotak sampah tajam tertutup.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada modulator Mach-Zehnder bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal modulator Mach-Zehnder dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Potong serat di atas tatakan hitam agar potongan mudah terlihat; 2. Gunakan pinset untuk memungut sisa potongan serat; 3. Masukkan segera ke sharps container berlabel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang modulator Mach-Zehnder diambil kasus yang memuat modulator Mach-Zehnder, lalu modulator Mach-Zehnder dikerjakan mengikuti pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data modulator Mach-Zehnder dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga modulator Mach-Zehnder harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Mengapa dilarang keras makan atau minum di meja kerja penyambungan serat optik? <em>Kunci singkat:</em> Karena potongan kaca mikro hampir tak terlihat dan berisiko fatal bila tertelan masuk ke saluran cerna. <em>Latihan:</em> Tindakan apa yang dilakukan segera jika ujung serat patah di lantai?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang modulator Mach-Zehnder. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar modulator Mach-Zehnder") dan subbab berikutnya ("Batas keabsahan dan kegagalan model modulator Mach-Zehnder") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas protokol kebersihan fisik bengkel serat tanpa membahas prosedur bedah medis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar modulator Mach-Zehnder" sebagai bekal masuk; tanpa bekal itu, modulator Mach-Zehnder kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model modulator Mach-Zehnder", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang modulator Mach-Zehnder dengan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Klasifikasi keselamatan laser dan bahaya cahaya tak kasatmata $1.550\text{ nm}$</em> dengan penerapan di <em>Inspeksi mikroskop optik yang aman pada serat berpotensi aktif</em>. <em>Sumber:</em> Hecht, E. (2017). <em>Optics</em> (5th ed.). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada modulator Mach-Zehnder, kekeliruan khas pembaca adalah tertukar antara modulator Mach-Zehnder dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membiarkan potongan sisa cleaving jatuh bebas ke karpet atau pakaian kerja.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model modulator Mach-Zehnder</h3></summary>
+  <summary><h3>C. Inspeksi mikroskop optik yang aman pada serat berpotensi aktif</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memilih mikroskop video digital daripada mikroskop optik langsung.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modulator Mach-Zehnder secara tepat dalam rangkaian batas keabsahan uraian tentang modulator Mach-Zehnder. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai modulator Mach-Zehnder — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memilih mikroskop video digital daripada mikroskop optik langsung.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang modulator Mach-Zehnder</li>
-    <li>Pokok kegagalan model modulator Mach-Zehnder pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Inspeksi mikroskop optik yang aman pada serat berpotensi aktif.</li><li>Alur verifikasi teknis: Verifikasi daya optik mati dengan power meter sebelum inspeksi; kemudian Bersihkan ferrule hanya dengan alat standar dan inspeksi ulang.</li><li>Titik kendali utama: selalu gunakan mikroskop video USB/layar digital untuk memeriksa konektor.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti modulator Mach-Zehnder sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Pembaca dikenalkan pada kosakata pokoknya — modulator Mach-Zehnder — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang modulator Mach-Zehnder, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Melihat ujung serat aktif lewat mikroskop optik lensa biasa justru memfokuskan seluruh energi laser langsung ke mata; selalu gunakan mikroskop video USB/layar digital untuk memeriksa konektor.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur modulator Mach-Zehnder diringkas oleh pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi modulator Mach-Zehnder pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Verifikasi daya optik mati dengan power meter sebelum inspeksi; 2. Gunakan fiber scope berbasis kamera digital; 3. Bersihkan ferrule hanya dengan alat standar dan inspeksi ulang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus modulator Mach-Zehnder dari awal sampai akhir: rumusan soal, penerapan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP pada modulator Mach-Zehnder, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data modulator Mach-Zehnder yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang modulator Mach-Zehnder dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Mengapa lensa mikroskop optik biasa melipatgandakan risiko kerusakan mata pada serat berdaya $10\text{ mW}$? <em>Kunci singkat:</em> Lensa mengumpulkan seluruh berkas divergen menjadi satu titik fokus intensitas sangat tinggi di mata. <em>Latihan:</em> Mengapa pemeriksaan power meter wajib dilakukan sebelum mencabut tutup konektor?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang modulator Mach-Zehnder dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme modulator Mach-Zehnder langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait modulator Mach-Zehnder") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas keselamatan inspeksi konektor tanpa membahas standar kebersihan IEC.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme modulator Mach-Zehnder langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, modulator Mach-Zehnder kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait modulator Mach-Zehnder", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem holografi merekam amplitudo dan fase sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil modulator Mach-Zehnder sebagai bahan mentahnya.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Penanganan ujung serat tajam dan wadah pembuangan kaca khusus</em> agar siap dipakai pada analisis <em>Manajemen daya dan disipasi panas pada rak amplifier dan laser pompa</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan loupe perbesaran mata telanjang pada patch cord yang terhubung ke modul EDFA aktif.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait modulator Mach-Zehnder</h3></summary>
+  <summary><h3>D. Manajemen daya dan disipasi panas pada rak amplifier dan laser pompa</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menjaga suhu kerja laser dan penguat agar panjang gelombang dan umur pakai stabil.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modulator Mach-Zehnder secara tepat dalam rangkaian batas keabsahan uraian tentang modulator Mach-Zehnder. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai modulator Mach-Zehnder — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menjaga suhu kerja laser dan penguat agar panjang gelombang dan umur pakai stabil.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait modulator Mach-Zehnder dalam batas keabsahan uraian tentang modulator Mach-Zehnder</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Manajemen daya dan disipasi panas pada rak amplifier dan laser pompa.</li><li>Alur verifikasi teknis: Pastikan ventilasi depan-belakang rak bebas hambatan; kemudian Pantau suhu modul melalui sistem telemetri DOM/DDM.</li><li>Titik kendali utama: aliran udara pendingin rak dan heatsink wajib terjaga bersih.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah modulator Mach-Zehnder, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Unsur istilah yang menyusunnya (modulator Mach-Zehnder) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang modulator Mach-Zehnder umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Efisiensi konversi listrik-ke-optik laser pompa umumnya $15\text{–}30\%$, artinya mayoritas daya listrik berubah menjadi panas; aliran udara pendingin rak dan heatsink wajib terjaga bersih.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks modulator Mach-Zehnder.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada modulator Mach-Zehnder, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Pastikan ventilasi depan-belakang rak bebas hambatan; 2. Bersihkan filter debu kipas secara berkala; 3. Pantau suhu modul melalui sistem telemetri DOM/DDM.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang modulator Mach-Zehnder yang memuat modulator Mach-Zehnder: diketahui dan ditanyakan ditulis lebih dulu, pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP diterapkan pada modulator Mach-Zehnder baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada modulator Mach-Zehnder diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada modulator Mach-Zehnder, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Satu laser pompa menghasilkan daya optik $1{,}0\text{ W}$ dengan efisiensi listrik-ke-optik $25\%$. Berapa watt panas buangan yang harus dibuang heatsink? <em>Kunci singkat:</em> Daya listrik $= 1{,}0 / 0{,}25 = 4{,}0\text{ W}$; panas buangan $= 4{,}0 - 1{,}0 = 3{,}0\text{ W}$. <em>Latihan:</em> Bagaimana dampak suhu tinggi terhadap arus ambang ($I_{th}$) dan umur laser?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang modulator Mach-Zehnder dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model modulator Mach-Zehnder") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam modulator Mach-Zehnder") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas manajemen panas praktis tanpa membahas perancangan sirip heatsink fluida.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model modulator Mach-Zehnder" sebagai bekal masuk; tanpa bekal itu, modulator Mach-Zehnder kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam modulator Mach-Zehnder", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Agar alur perancangan dari <em>Inspeksi mikroskop optik yang aman pada serat berpotensi aktif</em> utuh, parameter di sini diteruskan ke <em>Pencatatan log laboratorium dan kalibrasi alat ukur berkala</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menumpuk modul transceiver berdaya tinggi di rak tertutup tanpa sirkulasi kipas.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam modulator Mach-Zehnder</h3></summary>
+  <summary><h3>E. Pencatatan log laboratorium dan kalibrasi alat ukur berkala</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menjaga ketertelusuran hasil pengukuran daya, spektrum, dan responsivitas.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modulator Mach-Zehnder secara tepat dalam rangkaian batas keabsahan uraian tentang modulator Mach-Zehnder. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil modulator Mach-Zehnder dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menjaga ketertelusuran hasil pengukuran daya, spektrum, dan responsivitas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam modulator Mach-Zehnder dalam batas keabsahan uraian tentang modulator Mach-Zehnder</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Pencatatan log laboratorium dan kalibrasi alat ukur berkala.</li><li>Alur verifikasi teknis: Cek tanggal jatuh tempo kalibrasi sebelum memulai pengujian resmi; kemudian Simpan grafik spektrum dan tabel data mentah.</li><li>Titik kendali utama: kalibrasi tahunan dan pencatatan lengkap nomor seri alat menjamin keabsahan seluruh data pengujian.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti modulator Mach-Zehnder sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Istilah penyusunnya — modulator Mach-Zehnder — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang modulator Mach-Zehnder. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Power meter, OSA, dan sumber laser acuan mengalami pergeseran kecil seiring waktu; kalibrasi tahunan dan pencatatan lengkap nomor seri alat menjamin keabsahan seluruh data pengujian.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur modulator Mach-Zehnder diringkas oleh pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi modulator Mach-Zehnder pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Cek tanggal jatuh tempo kalibrasi sebelum memulai pengujian resmi; 2. Catat faktor panjang gelombang yang disetel di power meter; 3. Simpan grafik spektrum dan tabel data mentah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus modulator Mach-Zehnder dari awal sampai akhir: rumusan soal, penerapan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan pada modulator Mach-Zehnder, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data modulator Mach-Zehnder yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang modulator Mach-Zehnder dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah power meter disetel pada $\lambda = 1.310\text{ nm}$ tetapi dipakai mengukur laser $1.550\text{ nm}$ ($\mathcal{R}$ berbeda sekitar $15\%$). Apa dampak pada pembacaan daya? <em>Kunci singkat:</em> Pembacaan daya meleset sekitar $0{,}6\text{–}0{,}8\text{ dB}$ karena perbedaan responsivitas InGaAs. <em>Latihan:</em> Mengapa setelan panjang gelombang di OPM wajib dicek sebelum mencatat hasil?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang modulator Mach-Zehnder. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait modulator Mach-Zehnder") dan subbab berikutnya ("Sintesis sementara mengenai modulator Mach-Zehnder") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas disiplin metrologi laboratorium tanpa membahas audit ISO/IEC 17025 penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait modulator Mach-Zehnder" sebagai bekal masuk; tanpa bekal itu, modulator Mach-Zehnder kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai modulator Mach-Zehnder", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil modulator Mach-Zehnder sebagai bahan mentahnya.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Manajemen daya dan disipasi panas pada rak amplifier dan laser pompa</em> dan mendasari keputusan pada <em>Peta besar integrasi Buku 19, 20, dan 21 dalam satu tautan lengkap</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai modulator Mach-Zehnder</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modulator Mach-Zehnder secara tepat dalam rangkaian batas keabsahan uraian tentang modulator Mach-Zehnder. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil modulator Mach-Zehnder dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai modulator Mach-Zehnder dalam batas keabsahan uraian tentang modulator Mach-Zehnder</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: modulator Mach-Zehnder dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Unsur istilah yang menyusunnya (modulator Mach-Zehnder) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang modulator Mach-Zehnder umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada modulator Mach-Zehnder bertumpu pada pakem cabang ini: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal modulator Mach-Zehnder dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang modulator Mach-Zehnder diambil kasus yang memuat modulator Mach-Zehnder, lalu modulator Mach-Zehnder dikerjakan mengikuti pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data modulator Mach-Zehnder dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga modulator Mach-Zehnder harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang modulator Mach-Zehnder. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam modulator Mach-Zehnder") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam modulator Mach-Zehnder" sebagai bekal masuk; tanpa bekal itu, modulator Mach-Zehnder kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang modulator Mach-Zehnder untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang modulator Mach-Zehnder dengan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur laser $850\text{ nm}$ menggunakan OPM yang masih disetel pada $1.550\text{ nm}$.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik</h2></summary>
+<summary><h2>Bab 18: Integrasi Seri Fotonika dan Evaluasi Komprehensif Buku 21</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Komponen Fotonik: Detektor, Modulator, dan Penguat Optik" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fotonika dan Serat Optik). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Integrasi Seri Fotonika dan Evaluasi Komprehensif Buku 21 melalui rangkaian materi: Peta besar integrasi Buku 19, 20, dan 21 dalam satu tautan lengkap, Lembar rumus inti detektor, modulator, dan penguat optik, Evaluasi terpadu 1: Anggaran daya, gain EDFA, dan OSNR 8 span, Evaluasi terpadu 2: Diagnosa lengkap kerusakan modul fotonik, Penutup Buku 21 dan penuntasan seri Fotonika dan Serat Optik, Lampiran panduan cepat memilih PIN, APD, MZM, EAM, EDFA, dan Raman.</p>
 
   <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Peta besar integrasi Buku 19, 20, dan 21 dalam satu tautan lengkap</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menyatukan pandu gelombang, propagasi serat, dan komponen aktif menjadi satu sistem utuh.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik.</p>
+  <p>Pembaca mampu menyatukan pandu gelombang, propagasi serat, dan komponen aktif menjadi satu sistem utuh.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Peta besar integrasi Buku 19, 20, dan 21 dalam satu tautan lengkap.</li><li>Alur verifikasi teknis: Mulai dari target jarak, kecepatan, dan BER; kemudian Pilih konfigurasi laser, modulator, penguat, dan detektor yang paling efisien.</li><li>Langkah penentuan akhir: Pilih konfigurasi laser, modulator, penguat, dan detektor yang paling efisien.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Laser + modulator (Buku 21) menyuntikkan sinyal ke mode pandu gelombang serat (Buku 19), melintasi atenuasi dan dispersi (Buku 20), diperkuat oleh EDFA/Raman, lalu diubah kembali oleh fotodetektor/penerima koheren (Buku 21).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Mulai dari target jarak, kecepatan, dan BER; 2. Pilih kelas serat dan hitung batas rugi/dispersi; 3. Pilih konfigurasi laser, modulator, penguat, dan detektor yang paling efisien.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem holografi merekam amplitudo dan fase sekaligus diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sebutkan tiga contoh pasangan tepat antara masalah Buku 20 dan solusi aktif Buku 21. <em>Kunci singkat:</em> Atenuasi $\to$ EDFA/Raman; chirp/dispersi $\to$ MZM/koheren; daya terima lemah $\to$ APD/preamp-EDFA. <em>Latihan:</em> Mengapa kualitas konektor Buku 19 tetap menentukan keberhasilan penguat Buku 21?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini merangkum integrasi akhir tiga buku cabang Fotonika dan Serat Optik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
+  <p>Bertolak dari <em>Pencatatan log laboratorium dan kalibrasi alat ukur berkala</em>, uraian ini membuka jalan menuju <em>Lembar rumus inti detektor, modulator, dan penguat optik</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memilih setiap perangkat secara terpisah tanpa memverifikasi anggaran daya dan OSNR ujung-ke-ujung.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
+  <summary><h3>B. Lembar rumus inti detektor, modulator, dan penguat optik</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu merangkum persamaan kunci perangkat aktif sebagai referensi cepat insinyur.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu merangkum persamaan kunci perangkat aktif sebagai referensi cepat insinyur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Lembar rumus inti detektor, modulator, dan penguat optik.</li><li>Alur verifikasi teknis: Periksa satuan ($\text{A/W}$, $\text{V}$, $\text{dBm}$, $\text{dB}$); kemudian Validasi kewajaran hasil terhadap datasheet industri.</li><li>Langkah penentuan akhir: Validasi kewajaran hasil terhadap datasheet industri.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Formula inti mencakup $\mathcal{R} = \eta\lambda(\mu\text{m})/1{,}24$, $I_p = \mathcal{R}P$, $\sigma_s^2 = 2qIB$, $\sigma_T^2 = (4k_BT/R_L)B$, $P_{out} = P_{in}\cos^2(\pi V/(2V_\pi))$, $OSNR = 58 + P_{in} - NF - 10\log_{10}(N)$, dan $Q = (I_1-I_0)/(\sigma_1+\sigma_0)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Periksa satuan ($\text{A/W}$, $\text{V}$, $\text{dBm}$, $\text{dB}$); 2. Bedakan perhitungan linier vs logaritmik; 3. Validasi kewajaran hasil terhadap datasheet industri.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Uji cepat: fotodioda memiliki $\eta = 75\%$ di $\lambda = 1{,}55\,\mu\text{m}$. Hitung $\mathcal{R}$. <em>Kunci singkat:</em> $0{,}75 \times 1{,}55 / 1{,}24 \approx 0{,}938\text{ A/W}$. <em>Latihan:</em> Hitung $I_p$ bila daya terima $0{,}1\text{ mW}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini merangkum rumus referensi tanpa menurunkan ulang mekanika kuantum semikonduktor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik dengan pakem holografi merekam amplitudo dan fase sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Peta besar integrasi Buku 19, 20, dan 21 dalam satu tautan lengkap</em> dengan penerapan di <em>Evaluasi terpadu 1: Anggaran daya, gain EDFA, dan OSNR 8 span</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mencampur nilai noise figure dB langsung ke dalam rumus Friis tanpa mengkonversi ke skala linier.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
+  <summary><h3>C. Evaluasi terpadu 1: Anggaran daya, gain EDFA, dan OSNR 8 span</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menggabungkan seluruh perhitungan penguat dan detektor pada satu kasus transmisi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik.</p>
+  <p>Pembaca mampu menggabungkan seluruh perhitungan penguat dan detektor pada satu kasus transmisi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Evaluasi terpadu 1: Anggaran daya, gain EDFA, dan OSNR 8 span.</li><li>Alur verifikasi teknis: Hitung rugi per span dan gain penguat; kemudian Pastikan daya terima di atas sensitivitas dan di bawah batas overload.</li><li>Langkah penentuan akhir: Pastikan daya terima di atas sensitivitas dan di bawah batas overload.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Evaluasi terpadu memeriksa apakah sistem $8$ span memiliki gain cukup, daya di bawah batas saturasi, $OSNR$ akhir lulus target koheren, dan daya terima masuk jendela kerja fotodioda.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hitung rugi per span dan gain penguat; 2. Hitung $OSNR$ setelah $8$ span identik; 3. Pastikan daya terima di atas sensitivitas dan di bawah batas overload.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jalur $8$ span @ $80\text{ km}$ (rugi $17{,}6\text{ dB/span}$), daya luncur $+1\text{ dBm}$ ($P_{in} = -16{,}6\text{ dBm}$), $NF = 5\text{ dB}$. Hitung $OSNR$ akhir. <em>Kunci singkat:</em> $58 - 16{,}6 - 5 - 10\log_{10}(8) \approx 36{,}4 - 9{,}0 = 27{,}4\text{ dB}$. <em>Latihan:</em> Apakah masih lulus bila modul koheren membutuhkan minimum $OSNR = 16\text{ dB}$?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini menguji sintesis seluruh hitungan sistem penguat Buku 21.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Lembar rumus inti detektor, modulator, dan penguat optik</em> agar siap dipakai pada analisis <em>Evaluasi terpadu 2: Diagnosa lengkap kerusakan modul fotonik</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melupakan pengurangan $10\log_{10}(N)$ saat mengevaluasi OSNR jaringan multi-span.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>D. Evaluasi terpadu 2: Diagnosa lengkap kerusakan modul fotonik</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menerapkan logika pemecahan masalah pada kasus daya terima hilang atau BER naik.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik.</p>
+  <p>Pembaca mampu menerapkan logika pemecahan masalah pada kasus daya terima hilang atau BER naik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dimensi hitung terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Evaluasi terpadu 2: Diagnosa lengkap kerusakan modul fotonik.</li><li>Alur verifikasi teknis: Pisahkan apakah masalah berasal dari pemancar, serat, penguat, atau penerima; kemudian Catat akar masalah dan perbaikan permanen.</li><li>Langkah penentuan akhir: Catat akar masalah dan perbaikan permanen.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Saat BER melonjak, periksa berurutan: daya optik masuk (OPM), kebersihan konektor, spektrum dan OSNR (OSA), bias DC modulator, arus pompa EDFA, serta suhu perangkat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Pisahkan apakah masalah berasal dari pemancar, serat, penguat, atau penerima; 2. Ukur titik uji satu per satu dari hulu ke hilir; 3. Catat akar masalah dan perbaikan permanen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem orde ikatan setengah kali (nb-na); He2 berorde nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Daya optik di penerima terbaca normal ($-10\text{ dBm}$), tetapi $BER$ melonjak buruk dan konstelasi QPSK berputar kabur. Komponen mana yang paling dicurigai? <em>Kunci singkat:</em> Penurunan $OSNR$ (akumulasi ASE berlebih), drift bias MZM, atau linewidth/laser LO bermasalah (bukan putus kabel). <em>Latihan:</em> Alat apa yang langsung memverifikasi kecukupan OSNR?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini membahas alur troubleshooting terpadu lintas komponen aktif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Agar alur perancangan dari <em>Evaluasi terpadu 1: Anggaran daya, gain EDFA, dan OSNR 8 span</em> utuh, parameter di sini diteruskan ke <em>Penutup Buku 21 dan penuntasan seri Fotonika dan Serat Optik</em>. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Langsung mengganti kabel serat ketika daya terima normal dan masalahnya ada di OSNR atau bias modulator.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>E. Penutup Buku 21 dan penuntasan seri Fotonika dan Serat Optik</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu merangkum pencapaian belajar Buku 19 hingga Buku 21 sebagai fondasi sistem optik modern.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu merangkum pencapaian belajar Buku 19 hingga Buku 21 sebagai fondasi sistem optik modern.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang lingkup konsep: Penutup Buku 21 dan penuntasan seri Fotonika dan Serat Optik.</li><li>Alur verifikasi teknis: Simpan ketiga lembar rumus (Buku 19, 20, dan 21) sebagai acuan terpadu; kemudian Lanjutkan ke topik fotonika kuantum atau laser lanjut di buku berikutnya.</li><li>Langkah penentuan akhir: Lanjutkan ke topik fotonika kuantum atau laser lanjut di buku berikutnya.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dari teori dasar pandu gelombang hingga fotodetektor koheren, modulator elektro-optik, dan penguat EDFA/Raman, pembaca kini memiliki bekal rekayasa menyeluruh untuk merancang dan memelihara sistem fotonika modern.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Simpan ketiga lembar rumus (Buku 19, 20, dan 21) sebagai acuan terpadu; 2. Praktikkan simulasi anggaran daya dan OSNR pada kasus nyata; 3. Lanjutkan ke topik fotonika kuantum atau laser lanjut di buku berikutnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem holografi merekam amplitudo dan fase sekaligus diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sebutkan satu parameter utama dari masing-masing komponen (detektor, modulator, penguat) yang paling menentukan kualitas tautan akhir. <em>Kunci singkat:</em> Detektor: responsivitas/sensitivitas ($\mathcal{R}/NEP$); Modulator: $V_\pi$ dan ER; Penguat: gain, $P_{sat}$, dan Noise Figure ($NF$). <em>Latihan:</em> Bagaimana ketiganya berinteraksi dalam menentukan jarak maksimum tautan DWDM?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: komponen Fotonik: Detektor, Modulator, dan Penguat Optik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab penutup ini menutup seluruh cakupan Buku 21 (*Komponen Fotonik*).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Fotonika dan Serat Optik. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Evaluasi terpadu 2: Diagnosa lengkap kerusakan modul fotonik</em> dan mendasari keputusan pada <em>Lampiran panduan cepat memilih PIN, APD, MZM, EAM, EDFA, dan Raman</em>. <em>Sumber:</em> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memperlakukan sistem fotonika sebagai kotak hitam tanpa memahami fisika komponen di dalamnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Lampiran panduan cepat memilih PIN, APD, MZM, EAM, EDFA, dan Raman</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menyediakan tabel acuan praktis ringkas untuk keputusan desain awal.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyediakan tabel acuan praktis ringkas untuk keputusan desain awal.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Ruang lingkup konsep: Lampiran panduan cepat memilih PIN, APD, MZM, EAM, EDFA, dan Raman.</li><li>Alur verifikasi teknis: Tentukan jarak, laju bit, dan pita panjang gelombang; kemudian Validasi dengan anggaran daya, dispersi, dan OSNR lengkap.</li><li>Langkah penentuan akhir: Validasi dengan anggaran daya, dispersi, dan OSNR lengkap.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Gunakan PIN+DML untuk tautan pendek hemat biaya, APD/EAM untuk menengah ($20\text{–}60\text{ km}$), MZM+EDFA untuk DWDM metro/long-haul, serta hybrid Raman+koheren untuk bentang ultra-panjang.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan jarak, laju bit, dan pita panjang gelombang; 2. Cek ketersediaan daya listrik dan biaya; 3. Validasi dengan anggaran daya, dispersi, dan OSNR lengkap.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk tautan antar-kota $400\text{ km}$ ($5$ span @ $80\text{ km}$) berkapasitas $40\times 100\text{G}$ DWDM, kombinasi perangkat aktif mana yang paling baku di industri? <em>Kunci singkat:</em> Transceiver koheren (laser tunable + modulator IQ + hybrid $90^\circ$/DSP) dengan penguat EDFA AGC + GFF. <em>Latihan:</em> Kapan penguat Raman ditambahkan ke konfigurasi tersebut?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab lampiran ini mengakhiri seluruh Buku 21 dengan panduan keputusan praktis.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab penutup ini mengintegrasikan alur sejak <em>Penutup Buku 21 dan penuntasan seri Fotonika dan Serat Optik</em> ke tahap perancangan akhir. <em>Sumber:</em> Agrawal, G. P. (2021). <em>Fiber-Optic Communication Systems</em> (5th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih konfigurasi jarak jauh mahal untuk tautan intra-kampus pendek.</p>
 
   </details>
 
