@@ -1,14 +1,14 @@
 <h1>Persamaan Gelombang EM: Dua Solusi yang Menggetarkan</h1>
 
-<h2>Dari Persamaan Maxwell, Kecepatan Cahaya, Gelombang Datar, Vektor Poynting, hingga Aplikasi Komunikasi</h2>
+<h2>Daftar Bab Buku 32</h2>
 
 <p><strong>Identitas Buku:</strong> Bidang: 03. FISIKA | Cabang: 02. Elektromagnetisme | Rumpun: Gelombang Elektromagnetik dan Radiasi | Nomor Buku: 32 | Level: Menengah (S1 Fisika / Teknik) | Standar Satuan: SI | Edisi Blueprint: v1</p>
 <p><strong>Batas Cakupan:</strong> Dari persamaan Maxwell di ruang hampa (dan perluasan singkat medium dielektrik linear) ke persamaan gelombang; kecepatan cahaya dari ε₀ dan μ₀; solusi gelombang datar (plane wave) maju dan mundur; vektor Poynting dan intensitas; energi, momentum, dan tekanan radiasi; perbandingan gelombang EM dengan gelombang mekanika; serta aplikasi komunikasi. TIDAK membahas elektrostatika dan magnetostatika statis (milik rumpun Elektrostatika dan Magnetostatika di cabang ini), tidak membahas derivasi analisis vektor/PDE penuh (milik bidang 01 MATEMATIKA), dan tidak membahas desain antena/RF industri (milik bidang 04 KELISTRIKAN).</p>
 
 <p><strong>Pustaka Acuan Utama:</strong></p>
 <ul>
-  <li>('[S1]', 'Griffiths, D. J. (2023). <i>Introduction to Electrodynamics</i> (5th ed.). Cambridge University Press. ISBN 978-1-009-39775-9.')</li>
-  <li>('[S2]', 'Jackson, J. D. (1998). <i>Classical Electrodynamics</i> (3rd ed.). John Wiley &amp; Sons. ISBN 978-0-471-30932-1.')</li>
+  <li><strong>[S1]</strong> Griffiths, D. J. (2023). <em>Introduction to Electrodynamics</em> (5th ed.). Cambridge University Press, ISBN <code>978-1-009-39775-9</code>.</li>
+  <li><strong>[S2]</strong> Jackson, J. D. (1998). <em>Classical Electrodynamics</em> (3rd ed.). John Wiley &amp; Sons, ISBN <code>978-0-471-30932-1</code>.</li>
 </ul>
 
 <details>
@@ -1482,7 +1482,7 @@
   <h4>Poin bahasan</h4>
   <p>Laju kalor $P=mc\,\Delta T/\Delta t$; responsivitas fotodioda (A/W).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>$I=\frac{P}{A}=\frac{m c_{\text{kalor}}\,\Delta T}{A\,\Delta t}$ (serapan ideal).</p>
+  <p>$I=\frac{P}{A}=\frac{m c_{\text{kalor}}\,\Delta T}{A\,\Delta t}$ (serapan ideal) [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Ukur massa air, perubahan suhu, dan luas permukaan penerima sebelum membandingkan dengan alat ukur daya.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1763,7 +1763,7 @@
   <h4>Poin bahasan</h4>
   <p>Checklist 5 langkah: (1) $\mathbf{E}\times\mathbf{B}\parallel\hat{\mathbf{k}}$, (2) $E_0/B_0=c$, (3) $I=E_0^2/(2Z_0)$ vs $E_{\text{rms}}^2/Z_0$, (4) satuan SI, (5) saat $n=1$ kembali ke vakum.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rasio wajib di vakum: $E_0/B_0\approx 3{,}00\times 10^8$ m/s dan $I/\langle u\rangle=c$.</p>
+  <p>Rasio wajib di vakum: $E_0/B_0\approx 3{,}00\times 10^8$ m/s dan $I/\langle u\rangle=c$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Jalankan kelima pemeriksaan tersebut setelah setiap perhitungan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1918,7 +1918,7 @@
   <h4>Poin bahasan</h4>
   <p>Gelombang datar (*plane wave*), vektor Poynting (*Poynting vector*), impedansi vakum (*free-space impedance*), tekanan radiasi (*radiation pressure*), rapat energi (*energy density*).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Format padanan: istilah baku Indonesia — *istilah Inggris* — simbol/satuan SI.</p>
+  <p>Format padanan: istilah baku Indonesia — <em>istilah Inggris</em> — simbol/satuan SI [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan glosarium sebagai acuan konsistensi terminologi penulisan naskah buku.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1939,7 +1939,7 @@
   <h4>Poin bahasan</h4>
   <p>Ambang kesiapan: minimal 4 dari 5 latihan Bab 17 selesai tanpa kesalahan faktor 2 atau pangkat 10.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Skor mandiri = jumlah soal Bab 17 yang terjawab benar (skala 0–5).</p>
+  <p>Skor mandiri = jumlah soal Bab 17 yang terjawab benar (skala 0–5) [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tandai soal yang masih salah, lalu ulangi subbab terkait sebelum berpindah ke buku lanjutan.</p>
   <h4>Contoh &amp; latihan</h4>
