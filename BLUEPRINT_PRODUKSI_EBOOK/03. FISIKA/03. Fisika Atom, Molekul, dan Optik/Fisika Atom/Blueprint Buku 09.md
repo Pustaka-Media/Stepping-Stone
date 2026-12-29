@@ -47,7 +47,7 @@
   <p>Tidak mencakup gaya dipol konservatif dari gradien intensitas laser jauh dari resonansi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi fondasi bagi perhitungan percepatan maksimum dan efek Doppler pada bab berikutnya.</p>
+  <p>Menjadi fondasi bagi perhitungan percepatan maksimum dan efek Doppler pada bab berikutnya. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -79,7 +79,7 @@
   <p>Hanya membahas pentalan non-relativistik pada satu dimensi propagasi foton.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi analisis gaya hamburan dengan skala diskrit tiap peristiwa serapan.</p>
+  <p>Melengkapi analisis gaya hamburan dengan skala diskrit tiap peristiwa serapan. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -111,7 +111,7 @@
   <p>Asumsi aproksimasi gelombang putar (RWA) berlaku untuk detuning kecil dibanding ω_0.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Hasil ρ_ee langsung dipakai dalam rumus gaya hamburan radiasi.</p>
+  <p>Hasil ρ_ee langsung dipakai dalam rumus gaya hamburan radiasi. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -143,7 +143,7 @@
   <p>Tidak membahas pelebaran Doppler akibat gerak termal kolektif uap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan dasar penentuan lebar garis efektif pada pendinginan molasses.</p>
+  <p>Menyiapkan dasar penentuan lebar garis efektif pada pendinginan molasses. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -175,7 +175,7 @@
   <p>Hanya meninjau proses pada satu sumbu linear sebelum masuk ke ruang tiga dimensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan sifat kuantum emisi spontan dengan difusi momentum di Bab 3.</p>
+  <p>Menghubungkan sifat kuantum emisi spontan dengan difusi momentum di Bab 3. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -207,7 +207,7 @@
   <p>Abaikan pergeseran frekuensi Doppler selama perlambatan yang kelak diatasi Zeeman slower.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 1 sekaligus menjembatani kebutuhan red detuning pada Bab 2.</p>
+  <p>Menutup Bab 1 sekaligus menjembatani kebutuhan red detuning pada Bab 2. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -246,7 +246,7 @@
   <p>Hanya mencakup Doppler orde pertama (v/c sangat kecil).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi input utama bagi model gaya hambat pada subbab berikutnya.</p>
+  <p>Menjadi input utama bagi model gaya hambat pada subbab berikutnya. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -278,7 +278,7 @@
   <p>Tidak membahas pergeseran AC Stark akibat intensitas laser tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan asal gaya pendingin berlawanan arah kecepatan.</p>
+  <p>Menjelaskan asal gaya pendingin berlawanan arah kecepatan. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -310,7 +310,7 @@
   <p>Pendekatan linear hanya akurat untuk laju atom |v| &lt; Γ/(4k).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Membentuk dasar definisi koefisien gesek β pada subbab D.</p>
+  <p>Membentuk dasar definisi koefisien gesek β pada subbab D. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -342,7 +342,7 @@
   <p>Mengabaikan pemanasan difusi stokastik yang dibahas pada Bab 3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Diterapkan langsung pada persamaan kesetimbangan Doppler.</p>
+  <p>Diterapkan langsung pada persamaan kesetimbangan Doppler. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -374,7 +374,7 @@
   <p>Berlaku untuk molasses murni tanpa gradien medan magnet.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Berlanjut ke kajian keseimbangan pemanasan-pendinginan pada Bab 3.</p>
+  <p>Berlanjut ke kajian keseimbangan pemanasan-pendinginan pada Bab 3. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -413,7 +413,7 @@
   <p>Tidak mencakup efek interferensi polarisasi spasial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mendasari analisis keseimbangan gaya dan difusi momentum berikutnya.</p>
+  <p>Mendasari analisis keseimbangan gaya dan difusi momentum berikutnya. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -445,7 +445,7 @@
   <p>Berlaku pada intensitas rendah hingga sedang di mana aproksimasi penjumlahan tak koheren sah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan stabilitas mekanik dengan model difusi termal.</p>
+  <p>Menghubungkan stabilitas mekanik dengan model difusi termal. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -477,7 +477,7 @@
   <p>Mengabaikan korelasi foton sub-Poissonian yang kecil pada s_0 rendah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghasilkan koefisien difusi D_p pada subbab selanjutnya.</p>
+  <p>Menghasilkan koefisien difusi D_p pada subbab selanjutnya. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -509,7 +509,7 @@
   <p>Asumsi s_0 kecil sehingga suku fluktuasi emisi terstimulasi dapat diabaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dipasangkan dengan β untuk menurunkan suhu Doppler di Bab 4.</p>
+  <p>Dipasangkan dengan β untuk menurunkan suhu Doppler di Bab 4. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -541,7 +541,7 @@
   <p>Solusi analitik mengasumsikan β dan D_p tidak bergantung momentum di dekat p = 0.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar langsung bagi penurunan batas suhu Doppler pada Bab 4.</p>
+  <p>Menjadi dasar langsung bagi penurunan batas suhu Doppler pada Bab 4. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -580,7 +580,7 @@
   <p>Hanya berlaku pada rezim intensitas rendah (s_0 jauh lebih kecil dari 1).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mempersiapkan penentuan nilai optimum detuning pada subbab B.</p>
+  <p>Mempersiapkan penentuan nilai optimum detuning pada subbab B. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -612,7 +612,7 @@
   <p>Mengabaikan efek sub-Doppler akibat struktur tingkat hiperhalus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi rujukan angka pada perbandingan spesies atom alkali.</p>
+  <p>Menjadi rujukan angka pada perbandingan spesies atom alkali. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -644,7 +644,7 @@
   <p>Nilai berlaku untuk transisi tertutup D2 masing-masing unsur.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memberi tolok ukur bagi hasil eksperimen aktual pada subbab D.</p>
+  <p>Memberi tolok ukur bagi hasil eksperimen aktual pada subbab D. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -676,7 +676,7 @@
   <p>Hanya meninjau gejala makroskopik sebelum mekanisme mikroskopik di Bab 6.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengarahkan pembaca menuju kebutuhan model molasses tiga dimensi.</p>
+  <p>Mengarahkan pembaca menuju kebutuhan model molasses tiga dimensi. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -708,7 +708,7 @@
   <p>Mengabaikan tumbukan antar atom selama fase ekspansi balistik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Digunakan kembali pada diagnostik karakterisasi MOT di Bab 14.</p>
+  <p>Digunakan kembali pada diagnostik karakterisasi MOT di Bab 14. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -747,7 +747,7 @@
   <p>Asumsi profil intensitas seragam (flat-top) pada daerah pusat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menentukan besar parameter saturasi efektif dalam ruang 3D.</p>
+  <p>Menentukan besar parameter saturasi efektif dalam ruang 3D. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -779,7 +779,7 @@
   <p>Mengabaikan efek interferensi koheren antara berkas berbeda sumbu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi pemahaman tentang redaman termal sebelum bahasan difusi ruang.</p>
+  <p>Melengkapi pemahaman tentang redaman termal sebelum bahasan difusi ruang. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -811,7 +811,7 @@
   <p>Tidak membahas perhitungan lengkap Hamiltonian atom dalam kisi 3D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi pengantar langsung untuk mekanisme pendinginan Sisyphus pada Bab 6.</p>
+  <p>Menjadi pengantar langsung untuk mekanisme pendinginan Sisyphus pada Bab 6. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -843,7 +843,7 @@
   <p>Abaikan percepatan gravitasi ke bawah yang juga mempercepat jatuhnya awan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memotivasi perlunya medan magnet kuadrupol untuk jebakan MOT di Bab 8-9.</p>
+  <p>Memotivasi perlunya medan magnet kuadrupol untuk jebakan MOT di Bab 8-9. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -875,7 +875,7 @@
   <p>Tidak mencakup pembuangan akibat tumbukan gas latar belakang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup pembahasan molasses murni dan membuka pintu sub-Doppler.</p>
+  <p>Menutup pembahasan molasses murni dan membuka pintu sub-Doppler. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -914,7 +914,7 @@
   <p>Hanya membahas transisi F_g → F_e = F_g + 1 pada aproksimasi detuning besar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi fondasi visualisasi bukit-lembah potensial pada efek Sisyphus.</p>
+  <p>Menjadi fondasi visualisasi bukit-lembah potensial pada efek Sisyphus. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -946,7 +946,7 @@
   <p>Tinjauan 1D yang merupakan model idealisasi dari interaksi polarisasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Langsung digunakan untuk menerangkan siklus Sisyphus pada subbab C.</p>
+  <p>Langsung digunakan untuk menerangkan siklus Sisyphus pada subbab C. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -978,7 +978,7 @@
   <p>Efek melemah bila atom bergerak terlalu cepat sehingga melewati beberapa puncak sebelum terpompa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan mengapa suhu molasses aktual jauh lebih rendah daripada T_D.</p>
+  <p>Menjelaskan mengapa suhu molasses aktual jauh lebih rendah daripada T_D. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1010,7 +1010,7 @@
   <p>Mekanisme tidak bergantung pada bukit AC Stark tetapi menuntut F_g ≥ 1.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan pendinginan efektif di geometri MOT enam sinar yang memakai polarisasi sirkuler.</p>
+  <p>Menjelaskan pendinginan efektif di geometri MOT enam sinar yang memakai polarisasi sirkuler. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1042,7 +1042,7 @@
   <p>Hukum linier gagal bila T mendekati beberapa kali suhu pentalan T_r.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Membuka pembahasan batas pentalan foton tunggal pada Bab 7.</p>
+  <p>Membuka pembahasan batas pentalan foton tunggal pada Bab 7. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1081,7 +1081,7 @@
   <p>Tidak membahas rejim di mana energi ikat kisi mengalahkan energi pentalan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi batas bawah pembanding bagi suhu Doppler Bab 4.</p>
+  <p>Menjadi batas bawah pembanding bagi suhu Doppler Bab 4. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1113,7 +1113,7 @@
   <p>Berlaku pada transisi dipol listrik kuat atom alkali.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menilai efisiensi berbagai skema pendinginan sub-recoil.</p>
+  <p>Menilai efisiensi berbagai skema pendinginan sub-recoil. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1145,7 +1145,7 @@
   <p>Tinjauan kualitatif tanpa menuliskan operator evolusi lengkap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan jalan menuju suhu sub-recoil sebelum pendinginan evaporatif.</p>
+  <p>Menunjukkan jalan menuju suhu sub-recoil sebelum pendinginan evaporatif. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1177,7 +1177,7 @@
   <p>Terbatas oleh kerapatan optik awan agar foton pemompa ulang tidak memanaskan kembali.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi opsi sub-recoil tanpa mengandalkan perangkap magnetik murni.</p>
+  <p>Melengkapi opsi sub-recoil tanpa mengandalkan perangkap magnetik murni. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1209,7 +1209,7 @@
   <p>TIDAK membahas kondensasi Bose-Einstein lebih jauh sesuai batas cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup pembahasan batas pendinginan optik dan membuka rancangan jebakan ruang Bab 8.</p>
+  <p>Menutup pembahasan batas pendinginan optik dan membuka rancangan jebakan ruang Bab 8. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1248,7 +1248,7 @@
   <p>Hanya meninjau daerah linier di dekat titik asal |r|, |z| jauh di bawah R.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi fondasi perhitungan pergeseran Zeeman linier pada subbab berikutnya.</p>
+  <p>Menjadi fondasi perhitungan pergeseran Zeeman linier pada subbab berikutnya. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1280,7 +1280,7 @@
   <p>Abaikan ketebalan gulungan kawat (model lilitan tipis).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memungkinkan penyesuaian kekuatan pegas magnetik MOT di Bab 9.</p>
+  <p>Memungkinkan penyesuaian kekuatan pegas magnetik MOT di Bab 9. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1312,7 +1312,7 @@
   <p>Tidak mencakup rezim Paschen-Back pada medan magnet sangat kuat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Diterjemahkan langsung menjadi gaya pemulih posisi di Bab 9.</p>
+  <p>Diterjemahkan langsung menjadi gaya pemulih posisi di Bab 9. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1344,7 +1344,7 @@
   <p>Tinjauan skematis transisi model J=0 → J=1 yang berlaku luas untuk atom alkali.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Merupakan inti mekanisme penjebakan MOT.</p>
+  <p>Merupakan inti mekanisme penjebakan MOT. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1376,7 +1376,7 @@
   <p>Tidak mencakup efek kompresi sementara CMOT yang dibahas pada Bab 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjembatani rancangan medan magnet ke persamaan gerak MOT di Bab 9.</p>
+  <p>Menjembatani rancangan medan magnet ke persamaan gerak MOT di Bab 9. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1415,7 +1415,7 @@
   <p>Aproksimasi linier sah selama |μ&#x27;B&#x27;z/ħ| lebih kecil dari Γ.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan sinergi langsung antara Doppler cooling dan gradien medan.</p>
+  <p>Menjelaskan sinergi langsung antara Doppler cooling dan gradien medan. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1447,7 +1447,7 @@
   <p>Mengabaikan gaya tolak akibat reabsorpsi foton di awan sangat padat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar pemodelan dinamika pemuatan dan stabilitas MOT.</p>
+  <p>Menjadi dasar pemodelan dinamika pemuatan dan stabilitas MOT. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1479,7 +1479,7 @@
   <p>Model satu partikel tanpa tumbukan maupun gaya radiasi kolektif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memprediksi respons transien saat medan magnet MOT dinyalakan.</p>
+  <p>Memprediksi respons transien saat medan magnet MOT dinyalakan. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1511,7 +1511,7 @@
   <p>Tidak memasukkan koreksi saturasi silang enam sinar secara penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Digunakan untuk memperkirakan ukuran termal awan pada subbab E.</p>
+  <p>Digunakan untuk memperkirakan ukuran termal awan pada subbab E. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1543,7 +1543,7 @@
   <p>Gagal untuk awan padat di atas 10^8 atom yang dikendalikan gaya tolak reabsorpsi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan analisis konfigurasi optik enam sinar pada Bab 10.</p>
+  <p>Menyiapkan analisis konfigurasi optik enam sinar pada Bab 10. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1582,7 +1582,7 @@
   <p>Mengabaikan rugi pantulan sekitar 1-2% per elemen optik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memastikan kondisi awal intensitas untuk penyeimbangan polarisasi berikutnya.</p>
+  <p>Memastikan kondisi awal intensitas untuk penyeimbangan polarisasi berikutnya. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1614,7 +1614,7 @@
   <p>Tidak membahas pengaruh birefringence kaca jendela vakum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mencegah pembentukan anti-jebakan akibat kesalahan polarisasi.</p>
+  <p>Mencegah pembentukan anti-jebakan akibat kesalahan polarisasi. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1646,7 +1646,7 @@
   <p>Hanya membahas geometri standar enam berkas, bukan tetrahedral MOT.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memberi panduan penyeimbangan gaya di laboratorium eksperimen.</p>
+  <p>Memberi panduan penyeimbangan gaya di laboratorium eksperimen. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1678,7 +1678,7 @@
   <p>Model satu sumbu tanpa efek pembayangan antar atom.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan pentingnya pengamatan posisi awan saat melakukan pencitraan.</p>
+  <p>Menunjukkan pentingnya pengamatan posisi awan saat melakukan pencitraan. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1710,7 +1710,7 @@
   <p>Tidak mencakup pelindung mu-metal penuh yang lazim di jam atom.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjamin kesiapan medan sebelum pembahasan sistem laser di Bab 11.</p>
+  <p>Menjamin kesiapan medan sebelum pembahasan sistem laser di Bab 11. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1749,7 +1749,7 @@
   <p>Tinjauan khusus struktur D2 atom alkali (Rb-87 dan Cs-133).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi rancangan sumber cahaya ganda bagi pengoperasian MOT.</p>
+  <p>Melengkapi rancangan sumber cahaya ganda bagi pengoperasian MOT. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1781,7 +1781,7 @@
   <p>Tidak membahas arsitektur DBR atau fiber laser berdaya tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghasilkan sumber laser stabil untuk penguncian frekuensi di subbab C.</p>
+  <p>Menghasilkan sumber laser stabil untuk penguncian frekuensi di subbab C. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1813,7 +1813,7 @@
   <p>Hanya membahas prinsip fisis tanpa sirkuit PID elektronik terperinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyediakan referensi frekuensi mutlak sebelum digeser oleh AOM.</p>
+  <p>Menyediakan referensi frekuensi mutlak sebelum digeser oleh AOM. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1845,7 +1845,7 @@
   <p>Efisiensi difraksi tipikal berkisar 60-85% per lintasan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjamin presisi detuning untuk proses pendinginan dan pencitraan.</p>
+  <p>Menjamin presisi detuning untuk proses pendinginan dan pencitraan. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1877,7 +1877,7 @@
   <p>Abaikan derau akustik frekuensi tinggi yang disaring kontrol arus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup aspek perangkat keras laser sebelum kajian pemuatan atom Bab 12.</p>
+  <p>Menutup aspek perangkat keras laser sebelum kajian pemuatan atom Bab 12. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1916,7 +1916,7 @@
   <p>Mengabaikan suku kehilangan dua badan -β_loss N² yang dibahas pada Bab 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan parameter vakum dengan kapasitas awan atom.</p>
+  <p>Menghubungkan parameter vakum dengan kapasitas awan atom. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1948,7 +1948,7 @@
   <p>Asumsi pemodelan perlambatan konstan yang merupakan batas atas teoritis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan keuntungan memakai berkas laser berdiameter besar.</p>
+  <p>Menjelaskan keuntungan memakai berkas laser berdiameter besar. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -1980,7 +1980,7 @@
   <p>Tinjauan satu spesies gas dominan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menilai kompromi antara kecepatan ulang eksperimen dan jumlah atom.</p>
+  <p>Menilai kompromi antara kecepatan ulang eksperimen dan jumlah atom. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2012,7 +2012,7 @@
   <p>Nilai penampang lintang σ berbeda untuk H₂, N₂, dan Rb.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan syarat lingkungan untuk jebakan dipol optik di Bab 15.</p>
+  <p>Menyiapkan syarat lingkungan untuk jebakan dipol optik di Bab 15. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2044,7 +2044,7 @@
   <p>Tidak mencakup detail pendinginan melintang 2D sebelum masuk MOT.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup aspek pemuatan atom dan mengarah ke interaksi padat di Bab 13.</p>
+  <p>Menutup aspek pemuatan atom dan mengarah ke interaksi padat di Bab 13. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2083,7 +2083,7 @@
   <p>Pendekatan sferis kerapatan seragam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mendorong penggunaan metode dark-spot MOT pada subbab E.</p>
+  <p>Mendorong penggunaan metode dark-spot MOT pada subbab E. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2115,7 +2115,7 @@
   <p>Tergantung kuat pada intensitas laser dan keberadaan populasi tingkat tereksitasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan suku kehilangan kuadratik pada dinamika MOT padat.</p>
+  <p>Menjelaskan suku kehilangan kuadratik pada dinamika MOT padat. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2147,7 +2147,7 @@
   <p>Nilai β_lac sangat bergantung pada detuning laser pendingin.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan alasan laser MOT dimatikan segera sebelum transfer ke jebakan konservatif.</p>
+  <p>Menunjukkan alasan laser MOT dimatikan segera sebelum transfer ke jebakan konservatif. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2179,7 +2179,7 @@
   <p>Abaikan kehilangan atom lambat bila waktu CMOT dijaga singkat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Prosedur standar sebelum memuat jebakan dipol di Bab 15.</p>
+  <p>Prosedur standar sebelum memuat jebakan dipol di Bab 15. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2211,7 +2211,7 @@
   <p>Banyak diterapkan pada atom natrium dan sesium.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup pembahasan batas densitas dan mengarah ke karakterisasi Bab 14.</p>
+  <p>Menutup pembahasan batas densitas dan mengarah ke karakterisasi Bab 14. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2250,7 +2250,7 @@
   <p>Akurat untuk awan optik tipis di mana reabsorpsi dapat diabaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi teknik pencitraan absorpsi di subbab B.</p>
+  <p>Melengkapi teknik pencitraan absorpsi di subbab B. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2282,7 +2282,7 @@
   <p>Intensitas probe harus jauh di bawah I_sat agar tidak memicu saturasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghasilkan peta spasial dua dimensi untuk analisis Gaussian.</p>
+  <p>Menghasilkan peta spasial dua dimensi untuk analisis Gaussian. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2314,7 +2314,7 @@
   <p>Abaikan aberasi sferis pada daerah tepi bidang pandang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menentukan skala panjang yang dipakai pada fit Gaussian subbab D.</p>
+  <p>Menentukan skala panjang yang dipakai pada fit Gaussian subbab D. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2346,7 +2346,7 @@
   <p>Profil mulai rata di puncak (flat-top) jika efek reabsorpsi mendominasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dihubungkan langsung dengan perhitungan suhu pada subbab E.</p>
+  <p>Dihubungkan langsung dengan perhitungan suhu pada subbab E. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2378,7 +2378,7 @@
   <p>Asumsi berkas laser dan medan magnet mati sempurna dalam skala mikrodetik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup rangkaian diagnostik dan menyiapkan transfer ke jebakan dipol Bab 15.</p>
+  <p>Menutup rangkaian diagnostik dan menyiapkan transfer ke jebakan dipol Bab 15. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2417,7 +2417,7 @@
   <p>Aproksimasi dua tingkat untuk detuning lebih kecil daripada jarak D1-D2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan konsep jebakan cahaya merah dan biru pada subbab B.</p>
+  <p>Menjelaskan konsep jebakan cahaya merah dan biru pada subbab B. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2449,7 +2449,7 @@
   <p>Tinjauan panjang gelombang tunggal kontinu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengarahkan pilihan laser untuk laju hamburan rendah di subbab C.</p>
+  <p>Mengarahkan pilihan laser untuk laju hamburan rendah di subbab C. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2481,7 +2481,7 @@
   <p>Abaikan pemanasan akibat derau intensitas dan getaran posisi berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memastikan kompatibilitas perangkap untuk aplikasi kisi optik.</p>
+  <p>Memastikan kompatibilitas perangkap untuk aplikasi kisi optik. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2513,7 +2513,7 @@
   <p>Abaikan efek AC Stark lokal di pusat fokus terhadap resonansi molasses.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan fase akhir MOT ke perangkap konservatif.</p>
+  <p>Menghubungkan fase akhir MOT ke perangkap konservatif. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2545,7 +2545,7 @@
   <p>Hanya berlaku di sekitar pusat di mana r &lt;&lt; w_0 dan z &lt;&lt; z_R.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi fondasi analisis kisi optik gelombang berdiri pada Bab 16.</p>
+  <p>Menjadi fondasi analisis kisi optik gelombang berdiri pada Bab 16. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2584,7 +2584,7 @@
   <p>Asumsi berkas kolimasi sempurna dengan rasio amplitudo ideal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperkenalkan satuan energi kisi pada subbab B dan C.</p>
+  <p>Memperkenalkan satuan energi kisi pada subbab B dan C. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2616,7 +2616,7 @@
   <p>Hanya membahas geometri kubus ortogonal sederhana.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi wadah fisik bagi atom ultradingin pada aplikasi jam kisi optik.</p>
+  <p>Menjadi wadah fisik bagi atom ultradingin pada aplikasi jam kisi optik. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2648,7 +2648,7 @@
   <p>Aproksimasi harmonik berlaku untuk s jauh lebih besar dari 1.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dipakai langsung untuk menaksir peluang tunneling pada subbab D.</p>
+  <p>Dipakai langsung untuk menaksir peluang tunneling pada subbab D. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2680,7 +2680,7 @@
   <p>Tidak membahas model Bose-Hubbard penuh maupun BEC lebih jauh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan kebolehan kendali kuantum presisi tinggi di atas dasar atom ultradingin.</p>
+  <p>Menunjukkan kebolehan kendali kuantum presisi tinggi di atas dasar atom ultradingin. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2712,7 +2712,7 @@
   <p>Tinjauan pemuatan pita dasar tanpa membahas dinamika pita tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan kisi optik dengan metrologi presisi di Bab 17.</p>
+  <p>Menghubungkan kisi optik dengan metrologi presisi di Bab 17. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2751,7 +2751,7 @@
   <p>Hanya membahas mekanisme dasar transisi hiperhalus 9,192631770 GHz.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh puncak manfaat pendinginan Doppler dan sub-Doppler.</p>
+  <p>Contoh puncak manfaat pendinginan Doppler dan sub-Doppler. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2783,7 +2783,7 @@
   <p>Abaikan gradien gravitasi orde kedua dan efek Coriolis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menerapkan prinsip Raman sub-recoil yang diperkenalkan di Bab 7.</p>
+  <p>Menerapkan prinsip Raman sub-recoil yang diperkenalkan di Bab 7. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2815,7 +2815,7 @@
   <p>Hanya mencakup magnetometri skala medan lemah non-relativistik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi spektrum pemanfaatan atom ultradingin di metrologi.</p>
+  <p>Melengkapi spektrum pemanfaatan atom ultradingin di metrologi. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2847,7 +2847,7 @@
   <p>Tidak membahas teori relasi energi atom dua elektron secara rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh pemanfaatan puncak kisi optik dari Bab 16.</p>
+  <p>Contoh pemanfaatan puncak kisi optik dari Bab 16. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2879,7 +2879,7 @@
   <p>Terbatas pada asumsi atom di keadaan vibrasi dasar n = 0.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan pembahasan koreksi kesalahan sistematis di Bab 18.</p>
+  <p>Menyiapkan pembahasan koreksi kesalahan sistematis di Bab 18. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2918,7 +2918,7 @@
   <p>Abaikan pergeseran orde empat yang tidak signifikan di bawah 1 G.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi analisis ketidakpastian metrologi dari Bab 17.</p>
+  <p>Melengkapi analisis ketidakpastian metrologi dari Bab 17. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2950,7 +2950,7 @@
   <p>Tidak membahas desain detail perisai kriogenik ruang vakum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menggambarkan batas akhir ketelitian spektroskopi suhu ruang.</p>
+  <p>Menggambarkan batas akhir ketelitian spektroskopi suhu ruang. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -2982,7 +2982,7 @@
   <p>TIDAK membahas kondensasi Bose-Einstein lebih jauh (dibahas di cabang Fisika Kuantum).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menandai batas cakupan resmi buku ini sesuai deskripsi awal.</p>
+  <p>Menandai batas cakupan resmi buku ini sesuai deskripsi awal. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -3014,7 +3014,7 @@
   <p>Angka representatif untuk Rubidium-87 pada sistem laboratorium standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Merangkum perjalanan kuantitatif pendinginan laser dari Bab 1 hingga 18.</p>
+  <p>Merangkum perjalanan kuantitatif pendinginan laser dari Bab 1 hingga 18. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
@@ -3046,7 +3046,7 @@
   <p>Tinjauan pengantar tanpa menuliskan Hamiltonian rotasi-vibrasi molekul.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup buku ini dan menjembatani pembaca ke Buku 10-11 Fisika Molekul.</p>
+  <p>Menutup buku ini dan menjembatani pembaca ke Buku 10-11 Fisika Molekul. Sumber rujukan: Foot (2005), Atomic Physics (ISBN 978-0-19-850696-6); Metcalf &amp; van der Straten (1999), Laser Cooling and Trapping (ISBN 978-0-387-98728-6).</p>
 
   </details>
 
