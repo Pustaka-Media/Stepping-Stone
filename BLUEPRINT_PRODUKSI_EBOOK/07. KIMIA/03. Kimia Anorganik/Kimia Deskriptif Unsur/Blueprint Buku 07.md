@@ -3,7 +3,7 @@
 <p><strong>Bidang:</strong> 07. KIMIA</p>
 <p><strong>Cabang:</strong> Kimia Anorganik</p>
 <p><strong>Rumpun:</strong> Kimia Deskriptif Unsur</p>
-<p><strong>Status &amp; Target:</strong> Siap Produksi (18 Bab, 90 Subbab, Bahasa Indonesia Penuh)</p>
+<p><strong>Status &amp; Target:</strong> Siap Produksi (18 Bab, 92 Subbab, Bahasa Indonesia Penuh)</p>
 <p><strong>Batas Cakupan Resmi:</strong> Golongan 1 (Li, Na, K, Rb, Cs, Fr: logam alkali) dan golongan 2 (Be, Mg, Ca, Sr, Ba, Ra: alkali tanah); sifat (reaktif, senyawa: NaCl, NaOH, CaO, CaCO3, gypsum); aplikasi (industri, kedokteran: MgSO4). TIDAK membahas kimia koordinasi (dibahas di Buku 13-18, rumpun Kimia Koordinasi dan Senyawa Kompleks).</p>
 <p><strong>Sumber Utama Terverifikasi:</strong></p>
 <ul>
@@ -777,7 +777,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Ikatan jembatan klorin terbentuk ketika pasangan elektron bebas atom Cl disumbangkan ke orbital p kosong atom Be tetangga.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p><code>Delta_chi (Be-Cl) = 3,16 - 1,57 = 1,59</code> (karakter kovalen dominan).</p>
+<p>Merujuk perhitungan <code>Delta_chi (Be-Cl)</code> pada Bab 1.D, pembanding <code>Delta_chi (Be-Br) = 2,96 - 1,57 = 1,39</code> menunjukkan karakter kovalen lebih kuat pada BeBr2.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Titik leleh BeCl2 (<code>405 °C</code>) jauh di bawah MgCl2 (<code>714 °C</code>), selisih <code>309 °C</code> akibat ikatan kovalen. Latihan: hitung selisih titik leleh CaCl2 (<code>772 °C</code>) dibanding BeCl2.</p>
 <h4>Batas Cakupan</h4>
@@ -2184,7 +2184,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pemeriksaan berkala: umur simpan potongan kalium terbuka dalam minyak disarankan &lt; 6 bulan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika <code>50 g</code> natrium disimpan dalam minyak densitas <code>0,85 g/cm3</code>, natrium (<code>0,97 g/cm3</code>) tenggelam aman. Sebaliknya litium (<code>0,53 g/cm3</code>) mengapung <code>37,6%</code> terendam di bawah permukaan. Latihan: hitung rasio densitas K (<code>0,86 g/cm3</code>) terhadap minyak (<code>0,85 g/cm3</code>).</p>
+<p>Jika <code>50 g</code> natrium disimpan dalam minyak densitas <code>0,85 g/cm3</code>, natrium (<code>0,97 g/cm3</code>) tenggelam aman. Sebaliknya litium (<code>0,53 g/cm3</code>) mengapung dengan <code>62,4%</code> bagiannya terendam di bawah permukaan (<code>37,6%</code> menyembul di atas minyak). Latihan: hitung rasio densitas K (<code>0,86 g/cm3</code>) terhadap minyak (<code>0,85 g/cm3</code>).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas regulasi pengangkutan bahan berbahaya internasional (UN Class 4.3).</p>
 <h4>Keterkaitan</h4>
@@ -2412,9 +2412,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Batas cakupan menjaga kesinambungan kurikulum antar-buku tanpa pengulangan berlebihan.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p><code>%Penguasaan = (Subbab Tuntas / 90) x 100%</code>.</p>
+<p><code>%Penguasaan = (Subbab Tuntas / 92) x 100%</code>.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Menuntaskan <code>81</code> dari <code>90</code> subbab dan latihan pada blueprint ini menghasilkan tingkat penguasaan <code>90,0%</code>. Latihan: hitung jumlah subbab minimal untuk mencapai target penguasaan <code>85%</code>.</p>
+<p>Menuntaskan <code>83</code> dari <code>92</code> subbab dan latihan pada blueprint ini menghasilkan tingkat penguasaan <code>90,2%</code>. Latihan: hitung jumlah subbab minimal untuk mencapai target penguasaan <code>85%</code>.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak masuk ke bahasan mekanisme substitusi ligan kompleks (Buku 13-18).</p>
 <h4>Keterkaitan</h4>
