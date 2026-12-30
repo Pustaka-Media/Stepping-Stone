@@ -171,7 +171,7 @@
   <h4>Poin bahasan</h4><p>Kekuatan osilator f_{fi} = (2m_e ω_{fi} / 3ħe²) |μ_{fi}|² menyatakan perbandingan intensitas transisi terhadap osilator harmonik klasik (Skoog dkk., 2018, Bab 6).</p>
   <h4>Definisi &amp; notasi</h4><p>f_{fi} tak berdimensi; ε(ν̃) absorptivitas molar (L·mol⁻¹·cm⁻¹).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan integral empiris f ≈ 4,32×10⁻⁹ ∫ ε(ν̃) dν̃ (dalam satuan L·mol⁻¹·cm⁻²) untuk memperkirakan f dari spektrum eksperimen (Hollas, 2004, Bab 2).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Transisi π→π* kuat memiliki f ≈ 0,1–1,0; transisi n→π* lemah memiliki f ≈ 10⁻⁴–10⁻². Latihan: Hitung f untuk pita berbentuk segitiga dengan ε_max = 10⁴ dan lebar alas 4000 cm⁻¹.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Transisi π→π* kuat memiliki f ≈ 0,1–1,0, sedangkan n→π* lemah f ≈ 10⁻⁴–10⁻². Untuk pita segitiga dengan ε_max = 10⁴ L·mol⁻¹·cm⁻¹ dan FWHM = 3000 cm⁻¹ (luas = 0,5×10⁴×6000 = 3,0×10⁷), diperoleh f = 4,319×10⁻⁹×3,0×10⁷ ≈ 0,13. Latihan: Hitung f untuk pita segitiga serupa dengan lebar alas 4000 cm⁻¹.</p>
   <h4>Batas Cakupan</h4><p>Berlaku pada fase gas/larutan encer tanpa koreksi medan lokal Lorentz.</p>
   <h4>Keterkaitan</h4><p>Dipakai ulang saat menganalisis intensitas pita UV-Vis (Bab 8).</p>
   <h4>Kesalahan umum</h4><p>Mengira nilai f selalu tepat sama dengan 1 untuk setiap transisi diizinkan.</p>
@@ -215,7 +215,7 @@
   <h4>Poin bahasan</h4><p>N_i/N_total = (g_i e^(−E_i/k_B T)) / Z dengan fungsi partisi Z = Σ_j g_j e^(−E_j/k_B T) (Banwell &amp; McCash, 1994, Bab 1).</p>
   <h4>Definisi &amp; notasi</h4><p>Z fungsi partisi; g_i degenerasi tingkat ke-i.</p>
   <h4>Rumus &amp; prosedur</h4><p>Substitusikan E_i dan g_i pada suhu T untuk menentukan tingkat awal dengan populasi puncak (misal J_max pada rotasi) (Banwell &amp; McCash, 1994, Bab 1).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada 300 K untuk dua tingkat non-degenerat berjarak ΔE = 207,2 cm⁻¹, N_2/N_1 = e^(−1) = 0,368. Latihan: Hitung N_2/N_1 pada T = 600 K.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada 298 K (k_B T/hc ≈ 207,2 cm⁻¹) untuk dua tingkat non-degenerat berjarak ΔE = 207,2 cm⁻¹, N_2/N_1 = e^(−1) = 0,368. Latihan: Hitung N_2/N_1 pada T = 600 K (jawab: ≈ 0,608).</p>
   <h4>Batas Cakupan</h4><p>Populasi negatif/inversi (N_2 &gt; N_1) tidak mungkin dicapai melalui pemanasan termal biasa.</p>
   <h4>Keterkaitan</h4><p>Dipakai pada pemodelan amplop intensitas pita rotasi (Bab 6).</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan degenerasi g_J = 2J+1 sehingga salah menebak garis rotasi terkuat.</p>
@@ -425,7 +425,7 @@
   <h4>Poin bahasan</h4><p>Ikatan nyata bersifat elastis sehingga meregang saat berputar cepat: F(J) = BJ(J+1) − DJ²(J+1)² (Hollas, 2004, Bab 5).</p>
   <h4>Definisi &amp; notasi</h4><p>D konstanta distorsi sentrifugal (cm⁻¹), biasanya D ≪ B.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung posisi garis ν̃ = 2B(J+1) − 4D(J+1)³ dan buat grafik ν̃/(J+1) terhadap (J+1)² untuk menentukan B dan D secara linear (Hollas, 2004, Bab 5).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Jarak antar-garis menyempit secara sistematis seiring bertambahnya J. Latihan: Estimasi D ≈ 4B³/ω_e² untuk ω_e = 2170 cm⁻¹ dan B = 1,931 cm⁻¹.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada CO (ω_e = 2170 cm⁻¹, B_e = 1,931 cm⁻¹), distorsi sentrifugal D ≈ 4B_e³/ω_e² = 4×(1,931)³/(2170)² ≈ 6,12×10⁻⁶ cm⁻¹, sehingga jarak antar-garis menyempit sistematis pada J tinggi. Latihan: Hitung pergeseran −4DJ³ untuk J = 10.</p>
   <h4>Batas Cakupan</h4><p>Suku orde lebih tinggi H J³(J+1)³ diabaikan.</p>
   <h4>Keterkaitan</h4><p>Mengkaitkan sifat kekakuan ikatan ke frekuensi vibrasi (Bab 7).</p>
   <h4>Kesalahan umum</h4><p>Menulis suku koreksi sebagai +DJ²(J+1)² alih-alih bertanda negatif.</p>
@@ -495,7 +495,7 @@
   <h4>Poin bahasan</h4><p>Pita vibrasi gas diatomik terpecah menjadi cabang R (sisi frekuensi tinggi) dan P (sisi frekuensi rendah) dengan celah kosong 4B di pusat pita (Banwell &amp; McCash, 1994, Bab 3).</p>
   <h4>Definisi &amp; notasi</h4><p>ΔJ = −1 (P), ΔJ = 0 (Q, terlarang untuk molekul Σ linear), ΔJ = +1 (R).</p>
   <h4>Rumus &amp; prosedur</h4><p>Plot ν̃_R(J) = ν̃_0 + 2B(J+1) dan ν̃_P(J) = ν̃_0 − 2BJ untuk mengidentifikasi asal pita ν̃_0 (Banwell &amp; McCash, 1994, Bab 3).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada HCl, cabang Q tidak muncul dan celah tengah sekitar 21 cm⁻¹; beda antara R(0) dan P(1) adalah 4B. Latihan: Tentukan mengapa NO menampilkan cabang Q lemah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada HCl (B ≈ 10,59 cm⁻¹), cabang Q tidak muncul dan celah tengah antara R(0) dan P(1) adalah 4B ≈ 42,4 cm⁻¹ (bukan 2B ≈ 21,2 cm⁻¹). Latihan: Tentukan mengapa NO menampilkan cabang Q lemah.</p>
   <h4>Batas Cakupan</h4><p>Mengasumsikan B_0 ≈ B_1 pada tingkat pertama.</p>
   <h4>Keterkaitan</h4><p>Menggabungkan Bab 6 (rotasi) dengan Bab 7 (vibrasi).</p>
   <h4>Kesalahan umum</h4><p>Memberi label P(0) padahal J = 0 tidak dapat turun ke J = −1.</p>
@@ -508,7 +508,7 @@
   <h4>Poin bahasan</h4><p>Δ_2 F''(J) = R(J−1) − P(J+1) = 4B_0(J + ½) dan Δ_2 F'(J) = R(J) − P(J) = 4B_1(J + ½) (Hollas, 2004, Bab 6).</p>
   <h4>Definisi &amp; notasi</h4><p>B_0 konstanta rotasi v=0; B_1 konstanta rotasi v=1 (biasanya B_1 &lt; B_0).</p>
   <h4>Rumus &amp; prosedur</h4><p>Susun pasangan garis dengan tingkat atas/bawah yang sama, lalu regresi linier terhadap (J+½) (Hollas, 2004, Bab 6).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Penurunan B_1 dibanding B_0 membuktikan panjang ikatan rata-rata memanjang saat v meningkat. Latihan: Jelaskan gejala kerapatan garis cabang R akibat B_1 &lt; B_0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada HCl dengan B_0 = 10,44 cm⁻¹ dan B_1 = 10,14 cm⁻¹, jarak R(0) ke R(1) adalah 4B_1−2B_0 = 19,68 cm⁻¹, sedangkan jarak P(1) ke P(2) adalah 4B_0−2B_1 = 21,48 cm⁻¹, membuktikan pemanjangan ikatan rata-rata pada v = 1. Latihan: Jelaskan gejala kerapatan garis cabang R akibat B_1 &lt; B_0.</p>
   <h4>Batas Cakupan</h4><p>Mengabaikan distorsi sentrifugal orde D untuk ketelitian dasar.</p>
   <h4>Keterkaitan</h4><p>Menjadi teknik analisis data spektroskopi resolusi tinggi.</p>
   <h4>Kesalahan umum</h4><p>Mengurangkan R(J) − P(J+1) alih-alih indeks yang berbagi tingkat energi sama.</p>
@@ -661,7 +661,7 @@
   <h4>Poin bahasan</h4><p>r = (I_∥ − I_⊥)/(I_∥ + 2I_⊥) memantau apakah molekul berputar signifikan selama waktu hidup τ_F (Skoog dkk., 2018, Bab 15).</p>
   <h4>Definisi &amp; notasi</h4><p>I_∥ sejajar polarisasi eksitasi; I_⊥ tegak lurus.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan persamaan Perrin r_0/r = 1 + τ/θ untuk mengaitkan anisotropi dengan waktu korelasi rotasi θ (Skoog dkk., 2018, Bab 15).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Molekul kecil dalam air (θ ≪ τ) memiliki r ≈ 0; protein besar atau dalam gliserol dingin (θ ≫ τ) mempertahankan r tinggi. Latihan: Hitung r jika I_∥ = I_⊥.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Molekul kecil dalam air (θ ≪ τ) memiliki r ≈ 0, sedangkan protein besar dalam gliserol dingin (θ ≫ τ) mempertahankan r tinggi; bila terukur I_∥ = 2,0 I_⊥ (G = 1), maka r = (2−1)/(2+2) = 0,25. Latihan: Hitung r jika I_∥ = I_⊥ (jawab: 0).</p>
   <h4>Batas Cakupan</h4><p>Hanya pengantar prinsip tanpa koreksi faktor instrumen G.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan pembahasan polarisasi pada instrumen (Bab 14).</p>
   <h4>Kesalahan umum</h4><p>Menyamakan penyebut anisotropi dengan (I_∥ + I_⊥) yang sebenarnya merupakan rumus polarisasi P.</p>
@@ -692,7 +692,7 @@
   <h4>Poin bahasan</h4><p>A(λ) = l Σ_i ε_i(λ) c_i berlaku jika komponen tidak bereaksi atau membentuk kompleks (Skoog dkk., 2018, Bab 13).</p>
   <h4>Definisi &amp; notasi</h4><p>ε_1(λ_1), ε_2(λ_1), ε_1(λ_2), ε_2(λ_2) absorptivitas molar pada dua panjang gelombang analitik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Ukur A pada dua panjang gelombang yang memiliki rasio ε berbeda tajam, lalu selesaikan matriks 2×2 untuk c_1 dan c_2 (Skoog dkk., 2018, Bab 13).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Penentuan simultan dua pewarna pangan memakai λ_max masing-masing. Latihan: Mengapa memilih dua λ yang hampir sama memperbesar galat matriks?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk dua pewarna pada b = 1 cm dengan matriks ε (L·mol⁻¹·cm⁻¹) pada λ_1 (ε_A=1000, ε_B=200) dan λ_2 (ε_A=100, ε_B=800), absorbansi A_1 = 0,60 dan A_2 = 0,44 menghasilkan det = 7,8×10⁵ serta konsentrasi c_A ≈ 5,03×10⁻⁴ mol·L⁻¹ dan c_B ≈ 4,87×10⁻⁴ mol·L⁻¹. Latihan: Mengapa memilih dua λ yang hampir sama memperbesar galat matriks?</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup dekomposisi multivariat PLS untuk tumpang tindih parah.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan analisis kuantitatif terapan di Buku 43.</p>
   <h4>Kesalahan umum</h4><p>Menjumlahkan transmitansi T alih-alih absorbansi A untuk dua komponen.</p>
@@ -744,7 +744,7 @@
   <h4>Poin bahasan</h4><p>Untuk derau detektor konstan σ_T, galat relatif σ_c/c = (0,434 σ_T) / (T log₁₀ T) mencapai minimum pada T = e⁻¹ ≈ 0,368 atau A ≈ 0,434 (Skoog dkk., 2018, Bab 13).</p>
   <h4>Definisi &amp; notasi</h4><p>σ_T simpangan baku transmitansi; A_opt ≈ 0,434.</p>
   <h4>Rumus &amp; prosedur</h4><p>Turunkan d(σ_c/c)/dT = 0 untuk mendapatkan syarat ln T = −1 (Skoog dkk., 2018, Bab 13).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Bila σ_T = 0,005, pada A = 0,434 galat konsentrasi relatif hanya 1,4%, sedangkan pada A = 0,02 melonjak menjadi &gt;20%. Latihan: Hitung galat relatif pada A = 2,0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Bila σ_T = 0,005, pada A = 0,434 galat konsentrasi relatif hanya 1,4%, sedangkan pada A = 0,02 melonjak menjadi σ_c/c = (0,4343×0,005)/(0,955×0,02) ≈ 11,4%. Latihan: Hitung galat relatif pada A = 2,0 (jawab: ≈ 10,9%).</p>
   <h4>Batas Cakupan</h4><p>Asumsi derau termal konstan (berbeda bila didominasi shot noise).</p>
   <h4>Keterkaitan</h4><p>Digunakan untuk merancang pengenceran sampel di Buku 43.</p>
   <h4>Kesalahan umum</h4><p>Melakukan pengukuran analitik presisi pada absorbansi terlalu kecil (A &lt; 0,05) atau terlalu besar (A &gt; 2,0).</p>
@@ -871,7 +871,7 @@
   <h4>Poin bahasan</h4><p>Karena anti-Stokes berasal dari tingkat v=1, I_AS/I_S = ((ν_0 + ν_v)/(ν_0 − ν_v))⁴ exp(−hν_v/k_B T) (Hollas, 2004, Bab 6).</p>
   <h4>Definisi &amp; notasi</h4><p>ν_0 frekuensi laser; ν_v frekuensi vibrasi; T suhu (K).</p>
   <h4>Rumus &amp; prosedur</h4><p>Substitusikan ν_v dalam cm⁻¹ dan k_B T/hc = 207,2 cm⁻¹ pada 298 K untuk menghitung rasio intensitas (Hollas, 2004, Bab 6).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada 298 K untuk mode 1000 cm⁻¹, faktor exp(−4,83) ≈ 0,0080 sehingga garis Stokes jauh lebih terang daripada anti-Stokes. Latihan: Apa yang terjadi pada rasio I_AS/I_S jika suhu dinaikkan ke 600 K?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk mode simetris CCl_4 pada ν_v = 459 cm⁻¹ dengan laser 532 nm (ν_0 = 18.797 cm⁻¹) pada 298 K, faktor Boltzmann exp(−459/207,2) ≈ 0,109 dan faktor frekuensi ((ν_0+ν_v)/(ν_0−ν_v))⁴ = (19.256/18.338)⁴ ≈ 1,216, sehingga rasio I_AS/I_S ≈ 1,216×0,109 ≈ 0,133. Latihan: Hitung I_AS/I_S untuk mode yang sama jika suhu dinaikkan ke 600 K.</p>
   <h4>Batas Cakupan</h4><p>Berlaku pada kesetimbangan termal tanpa efek resonansi elektronik.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan distribusi Boltzmann (Bab 3) dengan termometri laser.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan faktor frekuensi pangkat empat pada rasio I_AS/I_S.</p>
