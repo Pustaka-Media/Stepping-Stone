@@ -454,7 +454,7 @@
   <h4>Definisi &amp; notasi</h4><p>B = µ₀ n I tetap berlaku persis! (Purcell &amp; Morin, 2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung perkalian n·I untuk melihat kebutuhan skala arus raksasa.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk mencapai B = 1,5 T dengan arus persisten I = 300 A, dibutuhkan rapat lilitan n = 1,5 / (4π×10⁻⁷ × 300) ≈ 3979 lilitan/m (~4000/m!). Latihan: Mengapa kawat tembaga biasa tidak realistis untuk tugas tersebut?</p>
-  <h4>Batas Cakupan</h4><p>Desain cryostat helium cair dibahas lebih dalam di Bab 15.</p>
+  <h4>Batas Cakupan</h4><p>Desain cryostat helium cair dan keselamatan quench dibahas pada Bab 12 (12.B dan 12.E).</p>
   <h4>Keterkaitan</h4><p>Menghubungkan teori solenoida ke aplikasi medis utama.</p>
   <h4>Kesalahan umum</h4><p>Mengira magnet MRI memakai magnet permanen neodimium murni.</p>
   </details>
@@ -473,7 +473,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Periksa selalu rasio r_b / r_a untuk menilai keseragaman medan (Griffiths, 2024; Purcell &amp; Morin, 2013).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Toroid N = 500, I = 2 A, r_a = 0,08 m, r_b = 0,12 m → B(r_a) = 2.50e-03 T dan B(r_b) = 1.67e-03 T. Latihan: Hitung B di radius rata-rata 0,10 m.</p>
   <h4>Batas Cakupan</h4><p>Efek kemiringan heliks lilitan (komponen aksial kecil) diabaikan.</p>
-  <h4>Keterkaitan</h4><p>Pembanding solenoida Bab 6 dan Ampère Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Pembanding solenoida Bab 6 dan Hukum Ampère Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Mengira medan di dalam toroid benar-benar konstan di seluruh penampang.</p>
   </details>
   <details>
@@ -805,8 +805,8 @@
   <h4>Rumus &amp; prosedur</h4><p>Tuliskan alasan simetri satu baris sebelum memulai perhitungan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Solenoida berasio panjang/diameter 1:1 wajib memakai Biot–Savart (Bab 6.A) karena efek ujung terlalu besar untuk Ampère. Latihan: Tentukan metode bagi dua kabel sejajar berjarak d.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas penurunan teorema Stokes penuh.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 12.</p>
-  <h4>Kesalahan umum</h4><p>Siap masuk ke Bab 13 (divergensi, curl, dan potensial vektor pengantar).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 11 dan menyiapkan transisi menuju aplikasi energi medan magnet pada Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Memaksakan penerapan Hukum Ampère pada kawat pendek atau loop tunggal tanpa simetri melingkar/silindris.</p>
   </details>
 </details>
 
@@ -849,7 +849,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Periksa selalu batas garis 5 G sebelum membawa barang feromagnetik masuk.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Tanpa perisai aktif, magnet 3 T memiliki medan berbahaya beberapa meter di luar ruangan; kumparan penyeimbang luar memotongnya tajam dalam ~2–3 meter. Latihan: Mengapa benda besi seperti tabung oksigen sangat berbahaya jika dibawa dekat mulut MRI?</p>
   <h4>Batas Cakupan</h4><p>Protokol keselamatan klinis penuh dirujuk ke standar rumah sakit.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan Bab 4.B (1/r³) dan Bab 13.A.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 4.B (1/r³), Bab 12.B, dan Bab 15.B.</p>
   <h4>Kesalahan umum</h4><p>Menganggap medan magnet MRI langsung bernilai nol di luar bingkai plastik.</p>
   </details>
   <details>
@@ -875,7 +875,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jangan pernah masuk ke ruang magnet quench tanpa ventilasi oksigen memadai (risiko asfiksia helium).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Energi tersimpan 2 MJ yang dilepaskan tiba-tiba ke helium cair (~2,6 kJ/L kalor uap) menguapkan ratusan liter helium cair menjadi ratusan m³ gas! Latihan: Mengapa ruang MRI selalu memiliki sensor oksigen di dindingnya?</p>
   <h4>Batas Cakupan</h4><p>Prosedur pemulihan quench pabrikan di luar lingkup.</p>
-  <h4>Keterkaitan</h4><p>Menutup segmen aplikasi MRI Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 12 (Energi Medan Magnet dan Aplikasi MRI).</p>
   <h4>Kesalahan umum</h4><p>Menganggap helium hanya berbahaya karena suhu dinginnya saja tanpa risiko asfiksia.</p>
   </details>
 </details>
@@ -944,8 +944,8 @@
   <h4>Definisi &amp; notasi</h4><p>Hasil eksperimen diterima baik bila teori berada di dalam rentang x̄ ± 2σ (Purcell &amp; Morin, 2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>Catat suhu, alat ukur, dan jarak eksak dalam tabel sejak awal sesi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Galat kemiringan sudut 10° hanya menyumbang 1,5%, sedangkan galat jarak s sebesar 2 mm pada s = 10 mm langsung memicu galat 20%! Latihan: Sebutkan variabel mana yang paling sensitif terhadap ralat pada pengukuran 1/s dekat kawat.</p>
-  <h4>Batas Cakupan</h4><p>Menutup Bab 14.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan peralihan ke latihan terpadu Bab 15–18.</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan peralihan ke studi kasus perancangan pada Bab 14–15.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan ralat pengukuran jarak s ketika probe terlalu dekat ke kawat.</p>
   </details>
 </details>
@@ -976,7 +976,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Sertakan faktor kerapatan lilitan (~0,9) karena isolasi email.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kawat d = 1,5 mm pada L = 0,30 m memuat 200 lilitan/lapis, sehingga 955 lilitan memerlukan 5 lapis (tebal total ~7,5 mm). Latihan: Berapa lapis yang dibutuhkan jika d = 1,0 mm?</p>
   <h4>Batas Cakupan</h4><p>Perhitungan termal titik panas dalam gulungan di luar lingkup.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi Bab 15.A.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 14.A.</p>
   <h4>Kesalahan umum</h4><p>Lupa memeriksa apakah kawat muat sepanjang silinder.</p>
   </details>
   <details>
@@ -1267,7 +1267,7 @@
   <h4>Poin bahasan</h4><p>Soal 1: hairpin R = 5 cm; Soal 2: solenoida L/R = 5; Soal 3: fluks penampang persegi toroid.</p>
   <h4>Definisi &amp; notasi</h4><p>Standar lulus mandiri: akurasi numerik ±1% dan arah vektor benar (Griffiths, 2024).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tuliskan sketsa diagram, koordinat, rumus, dan satuan pada tiap langkah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Soal hairpin R = 0,05 m, I = 10 A → B = 4,09×10⁻⁵ T masuk/keluar sesuai arah arus. Latihan: Selesaikan soal solenoida L = 0,20 m, R = 0,04 m, n = 1000/m, I = 2 A.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Soal hairpin R = 0,10 m, I = 10 A → B = 5,14×10⁻⁵ T masuk/keluar sesuai arah arus. Latihan: Selesaikan soal solenoida L = 0,20 m, R = 0,04 m, n = 1000/m, I = 2 A.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencantumkan kunci panjang penuh.</p>
   <h4>Keterkaitan</h4><p>Menguji kesiapan sebelum Buku 42.</p>
   <h4>Kesalahan umum</h4><p>Menghafal rumus tanpa menggambar arah vektor.</p>
