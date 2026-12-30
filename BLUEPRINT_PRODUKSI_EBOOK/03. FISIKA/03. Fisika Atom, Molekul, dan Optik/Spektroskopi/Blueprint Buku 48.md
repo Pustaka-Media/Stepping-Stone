@@ -2,5603 +2,3216 @@
 
 <h2>Daftar Bab Buku 48</h2>
 
-<p><strong>Batas Cakupan:</strong> Elektron tak berpasangan; zeeman split; g-factor; hiperfine splitting; aplikasi polimer dan biologi radiasi. TIDAK membahas NMR (dibahas di Buku 45 (Fisika Atom, Molekul, dan Optik))</p>
+<p><strong>Batas Cakupan:</strong> Elektron tak berpasangan; zeeman split; g-factor; hiperfine splitting; aplikasi polimer dan biologi radiasi. TIDAK membahas NMR (dibahas di Buku 45 (Fisika Atom, Molekul, dan Optik)).</p>
+
+<h2>Daftar Pustaka Utama</h2>
+
+<ol>
+
+  <li>Weil, J. A., &amp; Bolton, J. R. (2006/2007). <em>Electron Paramagnetic Resonance: Elementary Theory and Practical Applications</em> (2nd ed.). John Wiley &amp; Sons. Hardcover ISBN 978-0-471-75496-1, O-Book ISBN 978-0-470-08498-4. <a href="https://www.wiley.com/en-be/shop/general-chemistry/electron-paramagnetic-resonance-elementary-theory-and-practical-applications-2nd-edition-p-9780470084984">https://www.wiley.com/en-be/shop/general-chemistry/electron-paramagnetic-resonance-elementary-theory-and-practical-applications-2nd-edition-p-9780470084984</a></li>
+
+</ol>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal</h2></summary>
+<summary><h2>Bab 1: Dasar Spin Elektron dan Resonansi Magnetik</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Spektroskopi EPR: Electron Spin Resonance untuk Radikal" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Spektroskopi). Isi bab bergerak melalui besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini; Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan momen magnetik elektron tak berpasangan sebagai syarat mutlak terjadinya resonansi paramagnetik elektron (EPR).</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>A. Momen magnetik spin elektron dan magneton Bohr</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung momen magnetik intrinsik elektron dari bilangan kuantum spin s = 1/2 dan konstanta magneton Bohr.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>μ_s = -g_e μ_B S</li>
+    <li>Magneton Bohr μ_B = 9,274 × 10^-24 J/T</li>
+    <li>Bandingkan ~658 kali lebih besar daripada magneton inti proton</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Elektron tak berpasangan bertindak seperti magnet mikroskopis sangat kuat yang berinteraksi dengan medan magnet luar B_0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>μ_z = -g_e μ_B m_s, dengan m_s = ±1/2 dan g_e = 2,002319. Langkah: pastikan tanda negatif menunjukkan arah momen berlawanan dengan spin.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Komponen proyeksi momen spin pada sumbu z adalah ±9,285 × 10^-24 J/T. Latihan: Mengapa EPR jauh lebih sensitif dibanding NMR? Kunci: Karena γ_e sekitar 658 kali lebih besar dari γ_p.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya meninjau elektron bebas tanpa kopling orbital.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal dengan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Dasar energi Zeeman di Bab 2. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>B. Syarat spesies aktif EPR: elektron tak berpasangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal.</p>
+  <p>Membedakan zat paramagnetik aktif EPR dari zat diamagnetik yang tidak memberi sinyal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Radikal organik bebas, ion logam transisi d/f, dan triplet</li>
+    <li>Elektron berpasangan memiliki spin total S = 0 (senyap EPR)</li>
+    <li>Oksigen molekuler O_2 dan radikal NO bersifat aktif</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Molekul dengan seluruh elektron berpasangan saling membatalkan momen magnetiknya sehingga latar belakang pelarut biasa bersifat transparan bagi EPR.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jumlah elektron ganjil (atau S ≥ 1) ⇒ aktif EPR. Langkah: periksa konfigurasi valensi atau orbital molekul spesies.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Ion Cu²⁺ (3d⁹, 1 e⁻ tunggal) aktif EPR sedangkan Cu⁺ (3d¹⁰) dan Zn²⁺ (3d¹⁰) senyap. Latihan: Apakah air murni (H_2O) memberi sinyal EPR? Kunci: Tidak (diamagnetik).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas NMR (dibahas di Buku 45).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memfokuskan ruang kajian pada radikal dan pusat paramagnetik. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>C. Presesi Larmor elektron dalam medan magnet luar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung frekuensi sudut presesi Larmor ω_L vektor spin elektron pada medan statis B_0.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Torsi τ = μ × B_0 memicu gerak presesi kerucut</li>
+    <li>ω_L = g_e μ_B B_0 / ħ = γ_e B_0</li>
+    <li>Rasio giromagnetik elektron γ_e/2π ≈ 28,025 GHz/T</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Saat diletakkan dalam medan magnet luar, spin elektron tidak berhenti sejajar melainkan berpresesi cepat pada skala gigahertz.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>ν_L(GHz) = 28,025 × B_0(T). Langkah: konversi satuan medan Gauss ke Tesla (1 T = 10.000 G = 1.000 mT).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada medan X-band B_0 = 0,340 T (3400 G), frekuensi presesi Larmor ν_L = 9,53 GHz. Latihan: Hitung ν_L untuk medan Q-band B_0 = 1,25 T. Kunci: 35,0 GHz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pendekatan klasik momen magnetik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem holografi merekam amplitudo dan fase sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menjelaskan kecocokan frekuensi gelombang mikro di Bab 4. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>D. Perbandingan EPR versus NMR</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyandingkan frekuensi kerja, sensitivitas, dan waktu relaksasi antara EPR dan NMR tanpa mengulas teori NMR mendalam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>EPR memakai gelombang mikro (~9,5 GHz); NMR memakai RF (~500 MHz)</li>
+    <li>Rasio populasi Boltzmann lebih besar pada EPR</li>
+    <li>Lebar garis EPR ~10^3 kali lebih lebar (GHz/MHz vs Hz)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Meskipun kedua teknik berbagi prinsip resonansi magnetik, perbedaan massa elektron dan proton membuat instrumen dan skala waktu EPR sangat berbeda.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>μ_B / μ_N = m_p / m_e ≈ 1836. Langkah: cukup gunakan perbandingan skala tanpa menyingkap detil NMR.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Untuk B_0 = 0,35 T, resonansi EPR di ~9,8 GHz sedangkan proton NMR hanya di ~14,9 MHz. Latihan: Di buku mana NMR dibahas tuntas? Kunci: Buku 45 (Fisika Atom, Molekul, dan Optik).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>TIDAK membahas NMR secara mendalam sesuai batas cakupan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjaga batas cakupan buku. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>E. Distribusi populasi spin Boltzmann pada keseimbangan termal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung selisih populasi antara keadaan bawah m_s = -1/2 dan atas m_s = +1/2.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>N_atas / N_bawah = exp(-g_e μ_B B_0 / k_B T)</li>
+    <li>Pada X-band dan T = 300 K selisih populasi sekitar 0,15%</li>
+    <li>Pendinginan kriogenik (77 K atau 4 K) mendongkrak sinyal</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Sinyal absorpsi bersih EPR hanya muncul akibat sedikit kelebihan populasi di tingkat energi bawah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>ΔN/N ≈ ΔE / (2 k_B T). Langkah: evaluasi ΔE = h ν pada frekuensi X-band (9,5 GHz).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada ν = 9,5 GHz (ΔE = 6,30 × 10^-24 J) dan T = 300 K (k_B T = 4,14 × 10^-21 J), rasio N_atas/N_bawah = 0,9985 (kelebihan ~0,15%). Latihan: Jika T turun ke 75 K, berapa kelebihan populasinya? Kunci: ~0,60% (4× lebih besar).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dasar sensitivitas EPR suhu rendah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal dengan pakem holografi merekam amplitudo dan fase sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjelaskan perlunya kriostat helium cair untuk logam transisi. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>F. Batas cakupan buku dan peta aplikasi radikal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan jangkauan materi mulai dari pemisahan Zeeman hingga aplikasi polimer dan biologi radiasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Fokus: elektron tunggal, faktor g, hiperfine splitting</li>
+    <li>Aplikasi: degradasi polimer, dosimetri radiasi, dan spin trapping</li>
+    <li>Tidak membahas teori NMR</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Spektroskopi EPR adalah metode non-destruktif paling spesifik untuk melacak keberadaan dan struktur elektron ganjil pada sampel padat, cair, maupun biologis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Rute belajar: Zeeman → g-factor → hiperfine → instrumen → aplikasi polimer/radiasi. Langkah: gunakan konstanta h, μ_B, dan k_B secara konsisten.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Satu sampel padat dengan 10^12 spin sudah cukup terdeteksi oleh spektrometer EPR X-band modern. Latihan: Sebutkan dua aplikasi utama yang dicakup buku ini. Kunci: Polimer dan biologi radiasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sesuai batas cakupan resmi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: spektroskopi EPR: Electron Spin Resonance untuk Radikal untuk dipakai pada bab berikutnya, "Model teoretis untuk elektron tak berpasangan". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Peta jalan menuju Bab 2. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Model teoretis untuk elektron tak berpasangan</h2></summary>
+<summary><h2>Bab 2: Pemisahan Zeeman dan Kondisi Resonansi EPR</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Spektroskopi EPR: Electron Spin Resonance untuk Radikal" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Spektroskopi). Isi bab bergerak melalui besaran penentu dan hubungan dasar elektron tak berpasangan; Mekanisme elektron tak berpasangan langkah demi langkah; Bukti, data, dan contoh pendukung elektron tak berpasangan; Batas keabsahan dan kegagalan model elektron tak berpasangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk elektron tak berpasangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merumuskan pemecahan tingkat energi elektron oleh medan magnet statis serta hukum resonansi energi foton gelombang mikro.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar elektron tak berpasangan</h3></summary>
+  <summary><h3>A. Hamiltonian Zeeman elektronik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan elektron tak berpasangan secara tepat dalam rangkaian model teoretis untuk elektron tak berpasangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil elektron tak berpasangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menuliskan operator energi H_Z = g μ_B B · S dan nilai eigennya untuk sistem spin S = 1/2.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk elektron tak berpasangan</li>
-    <li>Pokok hubungan dasar elektron tak berpasangan pada subbab ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dimensi hitung terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Dua tingkat energi: E(-1/2) = -(1/2) g μ_B B_0 dan E(+1/2) = +(1/2) g μ_B B_0</li>
+    <li>Celah energi ΔE = g μ_B B_0 berbanding lurus dengan B_0</li>
+    <li>Aturan seleksi transisi dipol magnetik: Δm_s = ±1</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: elektron tak berpasangan dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Pembaca dikenalkan pada kosakata pokoknya — elektron tak berpasangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk elektron tak berpasangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Energi spin terbelah secara linier oleh medan magnet luar; keadaan m_s = -1/2 selalu lebih rendah energinya bagi elektron bermuatan negatif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada elektron tak berpasangan bertumpu pada pakem cabang ini: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal elektron tak berpasangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>ΔE = h ν = g μ_B B_0. Langkah: gunakan faktor konversi praktis ν(GHz) = 13,996 × g × B_0(T).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk elektron tak berpasangan diambil kasus yang memuat elektron tak berpasangan, lalu elektron tak berpasangan dikerjakan mengikuti pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data elektron tak berpasangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga elektron tak berpasangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada g = 2,0023 dan B_0 = 0,340 T, ΔE = h × 9,528 GHz = 6,31 × 10^-24 J. Latihan: Hitung B_0 (dalam mT) yang dibutuhkan agar g = 2,000 beresonansi pada ν = 9,500 GHz. Kunci: 339,4 mT.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk elektron tak berpasangan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme elektron tak berpasangan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas S = 1/2 isotropik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, elektron tak berpasangan meletakkan bekal bagi seluruh rangkaian model teoretis untuk elektron tak berpasangan. Ke depan, hasilnya diteruskan ke "Mekanisme elektron tak berpasangan langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan model teoretis untuk elektron tak berpasangan dengan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada elektron tak berpasangan, kekeliruan khas pembaca adalah tertukar antara elektron tak berpasangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Persamaan induk seluruh spektroskopi EPR. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme elektron tak berpasangan langkah demi langkah</h3></summary>
+  <summary><h3>B. Konsep pemindaian medan magnet pada frekuensi tetap</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan elektron tak berpasangan secara tepat dalam rangkaian model teoretis untuk elektron tak berpasangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil elektron tak berpasangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan alasan instrumen EPR menyapu medan magnet B_0 sambil menahan frekuensi ν tetap alih-alih menyapu frekuensi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme elektron tak berpasangan langkah demi langkah dalam model teoretis untuk elektron tak berpasangan</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Rongga gelombang mikro (cavity) ber-Q tinggi bekerja pada satu frekuensi tetap</li>
+    <li>Sangat mudah memvariasikan arus elektromagnet secara halus</li>
+    <li>Sumbu X spektrum EPR selalu berupa medan magnet B (mT atau G)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti elektron tak berpasangan sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Istilah penyusunnya — elektron tak berpasangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk elektron tak berpasangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Desain rongga resonansi logam hanya menguatkan satu frekuensi tepat sehingga penyapuan dilakukan pada medan magnet statis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur elektron tak berpasangan diringkas oleh pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi elektron tak berpasangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>B_res = h ν / (g μ_B). Langkah: perhatikan bahwa puncak spektrum pada medan LEBIH RENDAH berarti faktor g LEBIH TINGGI.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus elektron tak berpasangan dari awal sampai akhir: rumusan soal, penerapan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat pada elektron tak berpasangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data elektron tak berpasangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang elektron tak berpasangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Jika ν = 9,500 GHz, garis pada B = 339,0 mT memiliki g lebih besar daripada garis pada B = 340,0 mT. Latihan: Berapa nilai g untuk garis di 335,0 mT pada 9,500 GHz? Kunci: 2,026.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk elektron tak berpasangan. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar elektron tak berpasangan") dan subbab berikutnya ("Bukti, data, dan contoh pendukung elektron tak berpasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Standar penyajian spektrum CW-EPR.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar elektron tak berpasangan" sebagai bekal masuk; tanpa bekal itu, elektron tak berpasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung elektron tak berpasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil elektron tak berpasangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada elektron tak berpasangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk elektron tak berpasangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mencegah salah baca arah sumbu g vs B. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung elektron tak berpasangan</h3></summary>
+  <summary><h3>C. Pita frekuensi EPR standar: L, S, X, Q, dan W-band</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan elektron tak berpasangan secara tepat dalam rangkaian model teoretis untuk elektron tak berpasangan. Pada akhir subbab, pembaca sanggup membedakan elektron tak berpasangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk elektron tak berpasangan.</p>
+  <p>Membandingkan frekuensi gelombang mikro dan medan magnet resonansi pada berbagai pita instrumen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam model teoretis untuk elektron tak berpasangan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung elektron tak berpasangan pada subbab ini</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>X-band (~9,5 GHz, ~0,34 T): paling populer dan serbaguna</li>
+    <li>Q-band (~35 GHz, ~1,25 T): resolusi anisotropi g lebih baik</li>
+    <li>W-band (~94 GHz, ~3,4 T): pemisahan g sangat tajam</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti elektron tak berpasangan sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Pembaca dikenalkan pada kosakata pokoknya — elektron tak berpasangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk elektron tak berpasangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pemilihan pita frekuensi merupakan kompromi antara resolusi faktor g (semakin baik di frekuensi tinggi) dan batas volume sampel berair (rugi dielektrik).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur elektron tak berpasangan diringkas oleh pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi elektron tak berpasangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>ΔB_g ∝ ν. Langkah: naikkan frekuensi ke Q/W-band jika garis anisotropik g_x, g_y, g_z saling tumpang tindih.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus elektron tak berpasangan dari awal sampai akhir: rumusan soal, penerapan pakem orde ikatan setengah kali (nb-na); He2 berorde nol pada elektron tak berpasangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data elektron tak berpasangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang elektron tak berpasangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Dua radikal dengan g = 2,002 dan 2,004 terpisah 0,34 mT pada X-band (9,5 GHz), tetapi terpisah 3,4 mT pada W-band (95 GHz). Latihan: Hitung pemisahan medan pada Q-band (35 GHz). Kunci: 1,25 mT.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk elektron tak berpasangan. Ruang subbab sebelumnya ("Mekanisme elektron tak berpasangan langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model elektron tak berpasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya perbandingan praktis instrumen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme elektron tak berpasangan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, elektron tak berpasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model elektron tak berpasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil elektron tak berpasangan sebagai bahan mentahnya.</p>
+  <p>Penting dalam memilih peralatan eksperimen. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model elektron tak berpasangan</h3></summary>
+  <summary><h3>D. Aturan seleksi transisi dipol magnetik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan elektron tak berpasangan secara tepat dalam rangkaian model teoretis untuk elektron tak berpasangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai elektron tak berpasangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan orientasi medan gelombang mikro B_1 yang wajib tegak lurus terhadap medan statis B_0.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk elektron tak berpasangan</li>
-    <li>Pokok kegagalan model elektron tak berpasangan pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Mode tegak lurus (perpendicular mode): Δm_s = ±1</li>
+    <li>Medan B_1 sejajar B_0 tidak memicu transisi spin tunggal</li>
+    <li>Peran komponen putar melingkar B_1</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti elektron tak berpasangan sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Unsur istilah yang menyusunnya (elektron tak berpasangan) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk elektron tak berpasangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Polarisasi tegak lurus B_1 ⊥ B_0 menciptakan torsi magnetik pada spin elektron yang membalik orientasinya dari -1/2 ke +1/2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur elektron tak berpasangan diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi elektron tak berpasangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>H_1 = g μ_B B_1 · S_x. Langkah: pastikan orientasi rongga menempatkan sampel di titik maksimum B_1 dan minimum E_1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus elektron tak berpasangan dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada elektron tak berpasangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data elektron tak berpasangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang elektron tak berpasangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Penempatan sampel di simpul medan listrik E_1 mencegah pemanasan dielektrik air pada sampel biologis. Latihan: Mengapa Δm_s = 0 terlarang pada mode standar B_1 ⊥ B_0? Kunci: Operator S_x hanya menghubungkan Δm_s = ±1.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk elektron tak berpasangan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung elektron tak berpasangan") dan subbab berikutnya ("Pertanyaan terbuka terkait elektron tak berpasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan standar mode tegak lurus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung elektron tak berpasangan" sebagai bekal masuk; tanpa bekal itu, elektron tak berpasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait elektron tak berpasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil elektron tak berpasangan sebagai bahan mentahnya.</p>
+  <p>Dasar desain cavity EPR di Bab 5. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait elektron tak berpasangan</h3></summary>
+  <summary><h3>E. Saturasi daya gelombang mikro dan relaksasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan elektron tak berpasangan secara tepat dalam rangkaian model teoretis untuk elektron tak berpasangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai elektron tak berpasangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan pelemahan dan pelebaran sinyal ketika daya gelombang mikro melebihi kemampuan relaksasi spin-kisi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait elektron tak berpasangan dalam model teoretis untuk elektron tak berpasangan</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>T_1: waktu relaksasi spin-kisi (longitudinal)</li>
+    <li>T_2: waktu relaksasi spin-spin (transversal)</li>
+    <li>Pada daya rendah I ∝ √P; pada daya tinggi sinyal jenuh dan turun</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah elektron tak berpasangan, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Istilah penyusunnya — elektron tak berpasangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk elektron tak berpasangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Bila energi diserap lebih cepat daripada energi dilepas ke kisi melalui T_1, selisih populasi ΔN menyusut menuju nol sehingga sinyal menghilang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks elektron tak berpasangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada elektron tak berpasangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Parameter saturasi s = γ_e² B_1² T_1 T_2. Langkah: selalu lakukan uji power saturation curve untuk mencari daya aman linier.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk elektron tak berpasangan yang memuat elektron tak berpasangan: diketahui dan ditanyakan ditulis lebih dulu, pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P diterapkan pada elektron tak berpasangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada elektron tak berpasangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada elektron tak berpasangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika intensitas EPR seharusnya naik √4 = 2× saat daya dinaikkan 4×, tetapi hanya naik 1,2×, berarti sampel sudah mengalami saturasi daya. Latihan: Bagaimana bentuk hubungan I terhadap P sebelum saturasi? Kunci: Sebanding dengan √P.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk elektron tak berpasangan. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model elektron tak berpasangan") dan subbab berikutnya ("Sintesis sementara mengenai elektron tak berpasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengantar relaksasi sebelum Bab 10.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model elektron tak berpasangan" sebagai bekal masuk; tanpa bekal itu, elektron tak berpasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai elektron tak berpasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai elektron tak berpasangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan elektron tak berpasangan secara tepat dalam rangkaian model teoretis untuk elektron tak berpasangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil elektron tak berpasangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai elektron tak berpasangan dalam model teoretis untuk elektron tak berpasangan</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti elektron tak berpasangan sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Pembaca dikenalkan pada kosakata pokoknya — elektron tak berpasangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk elektron tak berpasangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur elektron tak berpasangan diringkas oleh pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi elektron tak berpasangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus elektron tak berpasangan dari awal sampai akhir: rumusan soal, penerapan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm pada elektron tak berpasangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data elektron tak berpasangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang elektron tak berpasangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk elektron tak berpasangan. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait elektron tak berpasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait elektron tak berpasangan" sebagai bekal masuk; tanpa bekal itu, elektron tak berpasangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk elektron tak berpasangan untuk dipakai pada bab berikutnya, "Studi kasus: hiperfine splitting pada sistem nyata". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil elektron tak berpasangan sebagai bahan mentahnya.</p>
+  <p>Mencegah kerusakan kuantifikasi konsentrasi radikal. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Studi kasus: hiperfine splitting pada sistem nyata</h2></summary>
+<summary><h2>Bab 3: Faktor g (g-Factor) dan Interaksi Spin-Orbit</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Spektroskopi EPR: Electron Spin Resonance untuk Radikal" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Spektroskopi). Isi bab bergerak melalui batas keabsahan dan kegagalan model hiperfine splitting; Salah tafsir yang lazim mengenai hiperfine splitting; Pertanyaan terbuka terkait hiperfine splitting; Sejarah singkat pemahaman tentang hiperfine splitting. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: hiperfine splitting pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan penyimpangan nilai faktor g dari elektron bebas (2,002319) sebagai penanda sensitif lingkungan kimia radikal.</p>
 
   <details>
-  <summary><h3>A. Batas keabsahan dan kegagalan model hiperfine splitting</h3></summary>
+  <summary><h3>A. Arti fisis faktor g elektron bebas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian studi kasus: hiperfine splitting pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan hiperfine splitting dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: hiperfine splitting pada sistem nyata.</p>
+  <p>Memahami asal nilai g_e ≈ 2,002319 dari teori Dirac dan koreksi elektrodinamika kuantum (QED).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: hiperfine splitting pada sistem nyata</li>
-    <li>Pokok kegagalan model hiperfine splitting pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Teori Dirac memprediksi tepat g = 2</li>
+    <li>Koreksi QED menghasilkan anomali 2,002319</li>
+    <li>Radikal organik murni berkisar g = 2,002-2,006</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hiperfine splitting dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — holografi merekam amplitudo dan fase sekaligus. Unsur istilah yang menyusunnya (hiperfine splitting) diurai lebih dulu, sebab kekeliruan pada studi kasus: hiperfine splitting pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Faktor g mencerminkan seberapa besar kontribusi momen sudut orbital lokal bergabung dengan momen spin murni elektron.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hiperfine splitting bertumpu pada pakem cabang ini: orde ikatan setengah kali (nb-na); He2 berorde nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hiperfine splitting dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>g = h ν / (μ_B B_res) = 71,4484 × ν(GHz) / B_res(mT). Langkah: gunakan standar DPPH (g = 2,0036) untuk kalibrasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: hiperfine splitting pada sistem nyata diambil kasus yang memuat hiperfine splitting, lalu hiperfine splitting dikerjakan mengikuti pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hiperfine splitting dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hiperfine splitting harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada ν = 9,500 GHz dan B_res = 338,7 mT, g = 71,4484 × 9,500 / 338,7 = 2,0039. Latihan: Hitung g jika B_res = 340,0 mT pada 9,500 GHz. Kunci: 1,9964.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: hiperfine splitting pada sistem nyata. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas g isotropik rata-rata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hiperfine splitting meletakkan bekal bagi seluruh rangkaian studi kasus: hiperfine splitting pada sistem nyata. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai hiperfine splitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan studi kasus: hiperfine splitting pada sistem nyata dengan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Alat identifikasi cepat kelas radikal. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai hiperfine splitting</h3></summary>
+  <summary><h3>B. Kopling spin-orbit dan pergeseran Δg</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian studi kasus: hiperfine splitting pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan hiperfine splitting dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: hiperfine splitting pada sistem nyata.</p>
+  <p>Menjelaskan pergeseran g dari g_e melalui pencampuran keadaan dasar dengan orbital tereksitasi oleh operator λ L·S.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai hiperfine splitting dalam studi kasus: hiperfine splitting pada sistem nyata</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Δg ≈ -2 λ / ΔE (bergantung tanda λ)</li>
+    <li>Atom lebih berat (O, S, P, logam transisi) memiliki |λ| besar</li>
+    <li>Pergeseran positif untuk kulit lebih dari setengah penuh (d⁶-d⁹)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hiperfine splitting, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Pembaca dikenalkan pada kosakata pokoknya — hiperfine splitting — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: hiperfine splitting pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Karena karbon dan hidrogen ringan memiliki λ kecil, radikal karbon hampir selalu dekat 2,0025; sebaliknya radikal sulfur atau logam bergeser jauh.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hiperfine splitting.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hiperfine splitting, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Δg = g - g_e ∝ -λ / ΔE. Langkah: gunakan tanda Δg untuk membedakan radikal berpusat C, O, atau S.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: hiperfine splitting pada sistem nyata yang memuat hiperfine splitting: diketahui dan ditanyakan ditulis lebih dulu, pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR diterapkan pada hiperfine splitting baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hiperfine splitting diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hiperfine splitting, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Radikal peroksil (ROO•) memiliki g ≈ 2,015 dan radikal sulfur (RS•) g ≈ 2,02-2,05, jauh di atas radikal alkil (2,0025). Latihan: Mengapa radikal logam Cu²⁺ (3d⁹) memiliki g &gt; 2,0023? Kunci: Karena λ negatif (kulit &gt; setengah penuh).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: hiperfine splitting pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model hiperfine splitting") dan subbab berikutnya ("Pertanyaan terbuka terkait hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pendekatan teori gangguan orde kedua.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model hiperfine splitting" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait hiperfine splitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hiperfine splitting ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (holografi merekam amplitudo dan fase sekaligus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membedakan lokasi elektron ganjil pada molekul kompleks. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait hiperfine splitting</h3></summary>
+  <summary><h3>C. Tensor g anisotropik dalam padatan dan kaca beku</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian studi kasus: hiperfine splitting pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hiperfine splitting — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan simetri isotropik (g_iso), aksial (g_∥, g_⊥), dan rombik (g_x, g_y, g_z).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait hiperfine splitting dalam studi kasus: hiperfine splitting pada sistem nyata</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Dalam larutan encer, gerak rotasi cepat merata-rata g ke g_iso</li>
+    <li>Dalam padatan beku/polimer, seluruh orientasi muncul serentak</li>
+    <li>g_iso = (g_x + g_y + g_z) / 3</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hiperfine splitting dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Istilah penyusunnya — hiperfine splitting — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: hiperfine splitting pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Anisotropi tensor g menyimpan informasi geometri 3D lokal di sekitar elektron tak berpasangan yang hilang dalam larutan encer.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hiperfine splitting bertumpu pada pakem cabang ini: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hiperfine splitting dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>g_eff(θ) = √(g_∥² cos²θ + g_⊥² sin²θ) untuk simetri aksial. Langkah: identifikasi pola kurva turunan pertama aksial vs rombik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: hiperfine splitting pada sistem nyata diambil kasus yang memuat hiperfine splitting, lalu hiperfine splitting dikerjakan mengikuti pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hiperfine splitting dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hiperfine splitting harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Jika g_x = 2,002, g_y = 2,005, dan g_z = 2,008, maka g_iso = (2,002+2,005+2,008)/3 = 2,005. Latihan: Hitung g_iso untuk kompleks aksial dengan g_∥ = 2,24 dan g_⊥ = 2,06. Kunci: 2,12.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: hiperfine splitting pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai hiperfine splitting") dan subbab berikutnya ("Sejarah singkat pemahaman tentang hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dasar interpretasi spektrum polimer padat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai hiperfine splitting" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang hiperfine splitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan studi kasus: hiperfine splitting pada sistem nyata dengan pakem orde ikatan setengah kali (nb-na); He2 berorde nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Kunci studi material dan dosimetri radiasi. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang hiperfine splitting</h3></summary>
+  <summary><h3>D. Kalibrasi faktor g dengan standar acuan DPPH dan Mn2+</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian studi kasus: hiperfine splitting pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hiperfine splitting dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menerapkan prosedur koreksi pembacaan medan magnet guna memperoleh akurasi faktor g hingga 4 angka desimal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang hiperfine splitting dalam studi kasus: hiperfine splitting pada sistem nyata</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>DPPH padat: satu garis tajam sempit pada g = 2,0036</li>
+    <li>Mn²⁺ dalam MgO: enam garis terpisah jarak tetap ~8,69 mT</li>
+    <li>Menghindari kesalahan offset sensor Hall</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hiperfine splitting sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Istilah penyusunnya — hiperfine splitting — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: hiperfine splitting pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Sensor Hall pada kutub magnet dapat memiliki selisih kecil terhadap posisi tepat sampel di tengah rongga; standar internal mengoreksi bias tersebut.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hiperfine splitting diringkas oleh pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hiperfine splitting pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>g_sampel = g_std × (B_std / B_sampel) pada frekuensi sama. Langkah: bandingkan langsung selisih medan B_std - B_sampel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hiperfine splitting dari awal sampai akhir: rumusan soal, penerapan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P pada hiperfine splitting, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hiperfine splitting yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hiperfine splitting dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada frekuensi sama, DPPH (g=2,0036) muncul di 338,8 mT dan radikal baru di 336,5 mT ⇒ g_sampel = 2,0036 × 338,8 / 336,5 = 2,0173. Latihan: Hitung g jika radikal muncul di 339,5 mT. Kunci: 1,9995.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: hiperfine splitting pada sistem nyata. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait hiperfine splitting") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Standar laboratorium EPR.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait hiperfine splitting" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan hiperfine splitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hiperfine splitting sebagai bahan mentahnya.</p>
+  <p>Menjamin validitas laporan identifikasi radikal. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan hiperfine splitting</h3></summary>
+  <summary><h3>E. Nilai karakteristik faktor g berbagai radikal organik dan ion</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian studi kasus: hiperfine splitting pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hiperfine splitting — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merangkum rentang diagnostik g untuk radikal alkil, semikuinon, nitroksida, superoksida, dan logam transisi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan hiperfine splitting dalam studi kasus: hiperfine splitting pada sistem nyata</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Alkil (C•): 2,0023-2,0032</li>
+    <li>Nitroksida (NO•): 2,0055-2,0065</li>
+    <li>Cu²⁺: 2,05-2,40; Fe³⁺ spin tinggi: ~4,3</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hiperfine splitting, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Unsur istilah yang menyusunnya (hiperfine splitting) diurai lebih dulu, sebab kekeliruan pada studi kasus: hiperfine splitting pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Tabel nilai karakteristik g menjadi langkah skrining pertama saat menganalisis sinyal baru yang tidak dikenal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hiperfine splitting.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hiperfine splitting, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Δg meningkat seiring naiknya nomor atom pusat elektron ganjil. Langkah: kombinasikan nilai g dengan pola pembelahan hiperfine.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: hiperfine splitting pada sistem nyata yang memuat hiperfine splitting: diketahui dan ditanyakan ditulis lebih dulu, pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding diterapkan pada hiperfine splitting baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hiperfine splitting diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hiperfine splitting, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Munculnya garis g ≈ 4,3 langsung memberi petunjuk kuat adanya pengotor Fe³⁺ spin tinggi simetri rombik dalam sampel kaca/polimer. Latihan: Kelas radikal mana yang dekat g = 2,006? Kunci: Radikal nitroksida.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: hiperfine splitting pada sistem nyata. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang hiperfine splitting") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang hiperfine splitting" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam hiperfine splitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hiperfine splitting ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam hiperfine splitting</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian studi kasus: hiperfine splitting pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hiperfine splitting dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam hiperfine splitting dalam studi kasus: hiperfine splitting pada sistem nyata</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hiperfine splitting, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Unsur istilah yang menyusunnya (hiperfine splitting) diurai lebih dulu, sebab kekeliruan pada studi kasus: hiperfine splitting pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hiperfine splitting.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hiperfine splitting, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: hiperfine splitting pada sistem nyata yang memuat hiperfine splitting: diketahui dan ditanyakan ditulis lebih dulu, pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis diterapkan pada hiperfine splitting baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hiperfine splitting diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hiperfine splitting, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: hiperfine splitting pada sistem nyata. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan hiperfine splitting" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: hiperfine splitting pada sistem nyata untuk dipakai pada bab berikutnya, "Hiperfine splitting". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Beralih ke inti pembelahan hiperfine di Bab 4. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Hiperfine splitting</h2></summary>
+<summary><h2>Bab 4: Pembelahan Hiperfine (Hyperfine Splitting)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Spektroskopi EPR: Electron Spin Resonance untuk Radikal" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Spektroskopi). Isi bab bergerak melalui bukti, data, dan contoh pendukung hiperfine splitting; Penerapan hiperfine splitting pada kasus nyata; Salah tafsir yang lazim mengenai hiperfine splitting; Sejarah singkat pemahaman tentang hiperfine splitting. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan hiperfine splitting sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan interaksi spin elektron dengan momen magnetik inti tetangga yang memecah garis EPR menjadi sidik jari spektroskopi.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung hiperfine splitting</h3></summary>
+  <summary><h3>A. Interaksi Fermi contact isotropik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian hiperfine splitting. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hiperfine splitting dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan asal pemisahan hiperfine dari kerapatan probabilitas fungsi gelombang s elektron di lokasi inti |ψ(0)|².</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam hiperfine splitting</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung hiperfine splitting pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>H_hf = A I · S</li>
+    <li>Hanya orbital s yang memiliki kerapatan tak nol di inti</li>
+    <li>Konstanta kopling hiperfine A dinyatakan dalam mT, G, atau MHz</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hiperfine splitting dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — holografi merekam amplitudo dan fase sekaligus. Istilah penyusunnya — hiperfine splitting — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hiperfine splitting. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pembelahan hiperfine memberikan informasi langsung tentang inti magnetik mana saja yang berada dekat atau berbagi orbital dengan elektron tunggal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hiperfine splitting bertumpu pada pakem cabang ini: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hiperfine splitting dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1 mT = 10 G ≈ 28,02 MHz (untuk g = 2,0023). Langkah: konversi satuan A sesuai standar literatur.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hiperfine splitting diambil kasus yang memuat hiperfine splitting, lalu hiperfine splitting dikerjakan mengikuti pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hiperfine splitting dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hiperfine splitting harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Radikal hidrogen atomik H• (I = 1/2) memiliki dua garis terpisah A_H = 50,7 mT (~1420 MHz). Latihan: Berapa satuan MHz untuk A = 2,3 mT? Kunci: ~64,4 MHz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini hiperfine splitting dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan hiperfine splitting pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada suku isotropik larutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hiperfine splitting meletakkan bekal bagi seluruh rangkaian hiperfine splitting. Ke depan, hasilnya diteruskan ke "Penerapan hiperfine splitting pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan hiperfine splitting dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dasar interpretasi seluruh radikal organik. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan hiperfine splitting pada kasus nyata</h3></summary>
+  <summary><h3>B. Aturan multiplisitas 2nI+1 dan segitiga Pascal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian hiperfine splitting. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hiperfine splitting dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memprediksi jumlah garis dan rasio intensitas spektrum dari n inti magnetik yang ekivalen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan hiperfine splitting pada kasus nyata dalam hiperfine splitting</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Satu proton (I=1/2): 2 garis (1:1)</li>
+    <li>Dua proton setara: 3 garis (1:2:1)</li>
+    <li>Tiga proton setara (CH_3•): 4 garis (1:3:3:1)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hiperfine splitting sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Pembaca dikenalkan pada kosakata pokoknya — hiperfine splitting — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hiperfine splitting, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Setiap inti bermomen magnetik I menambah percabangan energi baru sesuai nilai m_I = -I hingga +I.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hiperfine splitting diringkas oleh pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hiperfine splitting pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Jumlah garis = 2 n I + 1. Langkah: kalikan hasil untuk tiap kelompok inti tak setara Π (2 n_k I_k + 1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hiperfine splitting dari awal sampai akhir: rumusan soal, penerapan pakem orde ikatan setengah kali (nb-na); He2 berorde nol pada hiperfine splitting, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hiperfine splitting yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hiperfine splitting dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Radikal metil CH_3• (3 proton I=1/2) menghasilkan 4 garis berjarak 2,3 mT dengan rasio tinggi 1:3:3:1. Latihan: Berapa jumlah garis radikal dengan 1 inti ¹⁴N (I=1)? Kunci: 3 garis (1:1:1).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini hiperfine splitting dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung hiperfine splitting") dan subbab berikutnya ("Salah tafsir yang lazim mengenai hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Asumsi kopling orde pertama (A &lt;&lt; B_0).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung hiperfine splitting" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai hiperfine splitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hiperfine splitting sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hiperfine splitting rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hiperfine splitting. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Keterampilan utama membaca spektrum EPR. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai hiperfine splitting</h3></summary>
+  <summary><h3>C. Interaksi dengan inti nitrogen 14N dan radikal nitroksida</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian hiperfine splitting. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hiperfine splitting tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menganalisis triplet khas 1:1:1 dari kopling spin elektron terhadap inti ¹⁴N (I = 1) pada probe spin TEMPO.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai hiperfine splitting dalam hiperfine splitting</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>¹⁴N memiliki I = 1 (m_I = +1, 0, -1)</li>
+    <li>Rasio intensitas triplet tepat 1:1:1</li>
+    <li>Konstanta A_N khas nitroksida ~1,5-1,7 mT</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hiperfine splitting dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Unsur istilah yang menyusunnya (hiperfine splitting) diurai lebih dulu, sebab kekeliruan pada hiperfine splitting umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Radikal nitroksida stabil sangat digemari sebagai spin label karena hanya menghasilkan tiga garis tajam yang mudah dibaca perubahan lebarnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hiperfine splitting bertumpu pada pakem cabang ini: orde ikatan setengah kali (nb-na); He2 berorde nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hiperfine splitting dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>ΔB_total = 2 × A_N untuk triplet I=1. Langkah: ukur jarak antara puncak 1 ke 2 dan 2 ke 3 untuk memastikan simetri.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hiperfine splitting diambil kasus yang memuat hiperfine splitting, lalu hiperfine splitting dikerjakan mengikuti pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hiperfine splitting dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hiperfine splitting harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Spektrum TEMPO dalam air menunjukkan triplet simetris dengan jarak puncak 1,71 mT (total rentang 3,42 mT). Latihan: Berapa rentang total triplet bila A_N = 1,55 mT? Kunci: 3,10 mT.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam hiperfine splitting. Ruang subbab sebelumnya ("Penerapan hiperfine splitting pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pelabelan ¹⁵N (I=1/2, dublet).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan hiperfine splitting pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang hiperfine splitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan hiperfine splitting dengan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada hiperfine splitting, kekeliruan khas pembaca adalah tertukar antara hiperfine splitting dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kunci bab spin labeling dan spin trapping. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang hiperfine splitting</h3></summary>
+  <summary><h3>D. Kombinasi beberapa kelompok inti tak setara</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian hiperfine splitting. Pada akhir subbab, pembaca sanggup membedakan hiperfine splitting dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hiperfine splitting.</p>
+  <p>Menyusun diagram pohon (stick diagram) pemecahan bertahap bila elektron terkopel ke lebih dari satu jenis inti.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang hiperfine splitting dalam hiperfine splitting</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Mulai dari konstanta kopling A terbesar</li>
+    <li>Lanjutkan percabangan dengan konstanta A terkecil</li>
+    <li>Waspadai potensi tumpang tindih garis (overlapping)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hiperfine splitting, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Unsur istilah yang menyusunnya (hiperfine splitting) diurai lebih dulu, sebab kekeliruan pada hiperfine splitting umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Diagram pohon bertahap menghilangkan kebingungan saat menghadapi radikal aromatik atau alkil berproton beragam.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hiperfine splitting.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hiperfine splitting, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Total garis maks = Π (2 n_k I_k + 1). Langkah: periksa jumlah garis dan selisih jarak antar ujung spektrum.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hiperfine splitting yang memuat hiperfine splitting: diketahui dan ditanyakan ditulis lebih dulu, pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P diterapkan pada hiperfine splitting baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hiperfine splitting diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hiperfine splitting, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Radikal etil CH_3CH_2• (2 H_α dengan A=2,24 mT dan 3 H_β dengan A=2,69 mT) menghasilkan 3 × 4 = 12 garis. Latihan: Berapa total garis maksimum radikal dengan 1 ¹⁴N (I=1) dan 1 ¹H (I=1/2)? Kunci: 3 × 2 = 6 garis (dublet dari triplet).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini hiperfine splitting dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai hiperfine splitting") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan orde pertama.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai hiperfine splitting" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan hiperfine splitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Alat bedah struktur molekul radikal bebas. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan hiperfine splitting</h3></summary>
+  <summary><h3>E. Persamaan McConnell untuk rapat spin pi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian hiperfine splitting. Pada akhir subbab, pembaca sanggup membedakan hiperfine splitting dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hiperfine splitting.</p>
+  <p>Menghitung kerapatan elektron π lokal (ρ_C) pada atom karbon cincin aromatik dari konstanta hiperfine proton A_H.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan hiperfine splitting dalam hiperfine splitting</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>A_H = Q ρ_C</li>
+    <li>Konstanta empiris Q ≈ -2,3 mT (-23 G)</li>
+    <li>Uji jumlah total kerapatan spin Σ ρ_C = 1</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hiperfine splitting sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Istilah penyusunnya — hiperfine splitting — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hiperfine splitting. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Persamaan McConnell membuktikan cara sinyal EPR mengukur langsung distribusi kuantum orbital p_z pada setiap atom radikal aromatik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hiperfine splitting diringkas oleh pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hiperfine splitting pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>ρ_C = |A_H| / |Q|. Langkah: bagi konstanta A_H terukur dengan 2,3 mT.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hiperfine splitting dari awal sampai akhir: rumusan soal, penerapan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm pada hiperfine splitting, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hiperfine splitting yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hiperfine splitting dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Radikal anion benzena C_6H_6•⁻ memiliki 7 garis (6 H setara) dengan A_H = 0,375 mT ⇒ ρ_C = 0,375 / 2,3 = 0,163 (≈ 1/6). Latihan: Berapa prediksi A_H untuk radikal metil jika ρ_C = 1,0? Kunci: 2,3 mT.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini hiperfine splitting dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang hiperfine splitting") dan subbab berikutnya ("Sintesis sementara mengenai hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan tanda negatif tersembunyi pada CW-EPR.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang hiperfine splitting" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai hiperfine splitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hiperfine splitting sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hiperfine splitting rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hiperfine splitting. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai hiperfine splitting</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian hiperfine splitting. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hiperfine splitting — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai hiperfine splitting dalam hiperfine splitting</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hiperfine splitting sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Pembaca dikenalkan pada kosakata pokoknya — hiperfine splitting — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hiperfine splitting, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hiperfine splitting diringkas oleh pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hiperfine splitting pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hiperfine splitting dari awal sampai akhir: rumusan soal, penerapan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen pada hiperfine splitting, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hiperfine splitting yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hiperfine splitting dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hiperfine splitting. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan hiperfine splitting" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hiperfine splitting untuk dipakai pada bab berikutnya, "Mekanisme di balik g-factor". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hiperfine splitting sebagai bahan mentahnya.</p>
+  <p>Bukti eksperimental teori orbital molekul. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Mekanisme di balik g-factor</h2></summary>
+<summary><h2>Bab 5: Instrumentasi Spektrometer CW-EPR</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Spektroskopi EPR: Electron Spin Resonance untuk Radikal" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Spektroskopi). Isi bab bergerak melalui pengertian g-factor dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar g-factor; Penerapan g-factor pada kasus nyata; Salah tafsir yang lazim mengenai g-factor. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik g-factor sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan komponen utama spektrometer gelombang mikro kontinu (CW) mulai dari sumber Gunn, rongga resonansi, hingga deteksi fasa.</p>
 
   <details>
-  <summary><h3>A. Pengertian g-factor dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Arsitektur jembatan gelombang mikro (microwave bridge)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan g-factor secara tepat dalam rangkaian mekanisme di balik g-factor. Pada akhir subbab, pembaca sanggup membedakan g-factor dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik g-factor.</p>
+  <p>Menjelaskan aliran gelombang mikro dari sumber menuju rongga sampel dan detektor dioda melalui sirkulator.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian g-factor dalam mekanisme di balik g-factor</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Sumber Gunn diode atau klystron berderau rendah</li>
+    <li>Attenuator pengatur daya (dB) untuk mencegah saturasi</li>
+    <li>Sirkulator mengarahkan pantulan sampel langsung ke detektor</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti g-factor sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (g-factor) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik g-factor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jembatan gelombang mikro berfungsi sebagai sumber dan penerima terpadu yang hanya meneruskan perubahan kecil pantulan saat resonansi terjadi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur g-factor diringkas oleh pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi g-factor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Daya P(mW) = P_maks × 10^(-dB/10). Langkah: perhatikan bahwa atenuasi 20 dB menurunkan daya menjadi 1%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus g-factor dari awal sampai akhir: rumusan soal, penerapan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP pada g-factor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data g-factor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang g-factor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Jika daya maksimum jembatan 200 mW, pada setelan 20 dB daya ke sampel adalah 2,0 mW; pada 30 dB adalah 0,2 mW. Latihan: Berapa daya pada setelan 10 dB? Kunci: 20 mW.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik g-factor. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar g-factor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan CW-EPR X-band modern.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, g-factor meletakkan bekal bagi seluruh rangkaian mekanisme di balik g-factor. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar g-factor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil g-factor sebagai bahan mentahnya.</p>
+  <p>Dasar pengoperasian laboratorium. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar g-factor</h3></summary>
+  <summary><h3>B. Rongga resonansi (cavity) dan faktor kualitas Q</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan g-factor secara tepat dalam rangkaian mekanisme di balik g-factor. Pada akhir subbab, pembaca sanggup membedakan g-factor dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik g-factor.</p>
+  <p>Menghitung faktor kualitas Q rongga logam yang menguatkan medan magnet gelombang mikro B_1 di lokasi sampel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik g-factor</li>
-    <li>Pokok hubungan dasar g-factor pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Q = ν_0 / Δν_res (biasanya 3000-10.000)</li>
+    <li>Menyimpan energi elektromagnetik secara efisien</li>
+    <li>Penurunan Q tajam terjadi saat sampel berair dimasukkan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: g-factor dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Pembaca dikenalkan pada kosakata pokoknya — g-factor — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik g-factor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Faktor Q yang tinggi memusatkan medan magnet B_1 pada sampel kecil sehingga mendongkrak sensitivitas deteksi berkali-kali lipat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada g-factor bertumpu pada pakem cabang ini: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal g-factor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Sinyal EPR ∝ Q η (η = faktor pengisian sampel). Langkah: gunakan tabung kapiler tipis atau flat cell untuk sampel berair.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik g-factor diambil kasus yang memuat g-factor, lalu g-factor dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data g-factor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga g-factor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Rongga X-band berpusat di 9,500 GHz dengan lebar pita Δν = 1,9 MHz memiliki Q = 5000. Latihan: Hitung Q jika Δν melebar menjadi 5 MHz akibat sampel basah. Kunci: 1900 (sensitivitas turun).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik g-factor. Ruang subbab sebelumnya ("Pengertian g-factor dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan g-factor pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rongga TE_102 persegi standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian g-factor dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, g-factor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan g-factor pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan mekanisme di balik g-factor dengan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada g-factor, kekeliruan khas pembaca adalah tertukar antara g-factor dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menjelaskan mengapa air mengganggu sinyal EPR. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan g-factor pada kasus nyata</h3></summary>
+  <summary><h3>C. Modulasi medan 100 kHz dan bentuk turunan pertama</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan g-factor secara tepat dalam rangkaian mekanisme di balik g-factor. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok g-factor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan alasan spektrum CW-EPR hampir selalu ditampilkan sebagai turunan pertama dχ&#x27;&#x27;/dB terhadap medan magnet.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan g-factor pada kasus nyata dalam mekanisme di balik g-factor</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kumparan modulasi di sisi rongga menambah sinyal AC 100 kHz</li>
+    <li>Detektor fase-sensitif (PSD) menyaring derau 1/f</li>
+    <li>Amplitudo modulasi harus &lt; 1/3 lebar garis ΔB_pp</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: g-factor dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — g-factor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik g-factor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Deteksi lock-in 100 kHz meningkatkan rasio sinyal-terhadap-derau ratusan kali sekaligus otomatis menghasilkan kurva turunan pertama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada g-factor bertumpu pada pakem cabang ini: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal g-factor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Titik potong nol kurva turunan tepat berada di pusat puncak absorpsi B_res. Langkah: perkecil amplitudo modulasi bila garis tampak melebar palsu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik g-factor diambil kasus yang memuat g-factor, lalu g-factor dikerjakan mengikuti pakem holografi merekam amplitudo dan fase sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data g-factor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga g-factor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Untuk radikal DPPH selebar ΔB_pp = 0,20 mT, gunakan amplitudo modulasi di bawah 0,06 mT agar bentuk garis tidak terdistorsi. Latihan: Apa dampak amplitudo modulasi terlalu besar (0,5 mT)? Kunci: Garis melebar dan terdistorsi (over-modulation).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik g-factor. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar g-factor") dan subbab berikutnya ("Salah tafsir yang lazim mengenai g-factor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ciri khas utama visualisasi spektrum EPR.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar g-factor" sebagai bekal masuk; tanpa bekal itu, g-factor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai g-factor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan mekanisme di balik g-factor dengan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada g-factor, kekeliruan khas pembaca adalah tertukar antara g-factor dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Penting agar tidak salah membaca posisi puncak. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai g-factor</h3></summary>
+  <summary><h3>D. Integrasi ganda untuk menghitung jumlah spin absolut</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan g-factor secara tepat dalam rangkaian mekanisme di balik g-factor. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok g-factor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menerapkan integrasi dua kali pada spektrum turunan pertama untuk memperoleh luas kurva absorpsi yang sebanding dengan jumlah spin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai g-factor dalam mekanisme di balik g-factor</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Integrasi ke-1: mengubah turunan menjadi kurva absorpsi</li>
+    <li>Integrasi ke-2: menghitung luas area total kurva</li>
+    <li>Koreksi baseline wajib sebelum integrasi kedua</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah g-factor, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Unsur istilah yang menyusunnya (g-factor) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik g-factor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Luas total absorpsi (double integral) berbanding lurus dengan konsentrasi radikal bebas, terlepas dari bentuk maupun lebar garis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks g-factor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada g-factor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>N_spin ∝ ∫∫ (dχ&#x27;&#x27;/dB) dB dB. Langkah: bandingkan terhadap standar acuan pada kondisi Q, daya, dan suhu identik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik g-factor yang memuat g-factor: diketahui dan ditanyakan ditulis lebih dulu, pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm diterapkan pada g-factor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada g-factor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada g-factor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Sampel polimer dengan double integral 2,5 kali lebih besar dari standar 10^15 spin mengandung sekitar 2,5 × 10^15 spin. Latihan: Mengapa tinggi puncak saja tidak akurat membandingkan dua radikal berbeda? Kunci: Tinggi bergantung kuat pada kuadrat lebar garis.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik g-factor dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan g-factor pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan g-factor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metode baku EPR kuantitatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan g-factor pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, g-factor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan g-factor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada g-factor ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Wajib pada dosimetri radiasi Bab 14. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan g-factor</h3></summary>
+  <summary><h3>E. Penyetelan awal (tuning) dan pencocokan impedansi (AFC)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan g-factor secara tepat dalam rangkaian mekanisme di balik g-factor. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil g-factor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun langkah penguncian frekuensi otomatis (AFC) dan iris coupling agar pantulan di luar resonansi nol.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan g-factor dalam mekanisme di balik g-factor</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>1. Atur frekuensi ke cekungan (dip) rongga</li>
+    <li>2. Optimalkan sekrup iris hingga critical coupling</li>
+    <li>3. Aktifkan AFC lalu tingkatkan daya sesuai uji saturasi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti g-factor sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Istilah penyusunnya — g-factor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik g-factor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pencocokan kritis memastikan seluruh gelombang mikro yang masuk disimpan dalam rongga sehingga pantulan sekecil apa pun dari sampel terbaca tajam.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur g-factor diringkas oleh pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi g-factor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kurva dip tajam menandakan Q tinggi dan kontak sampel optimal. Langkah: ulangi tuning setiap kali mengganti jenis atau posisi tabung sampel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus g-factor dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada g-factor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data g-factor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang g-factor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Bila jarum arus dioda detektor tidak dapat turun mendekati nol saat tuning, biasanya tabung sampel terlalu besar atau mengandung air berlebih. Latihan: Apa fungsi utama sirkuit AFC? Kunci: Menjaga frekuensi sumber tetap terkunci di pusat resonansi rongga.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik g-factor. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai g-factor") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam g-factor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Prosedur praktis pengoperasian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai g-factor" sebagai bekal masuk; tanpa bekal itu, g-factor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam g-factor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil g-factor sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada g-factor rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik g-factor. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam g-factor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan g-factor secara tepat dalam rangkaian mekanisme di balik g-factor. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil g-factor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam g-factor dalam mekanisme di balik g-factor</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti g-factor sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Unsur istilah yang menyusunnya (g-factor) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik g-factor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur g-factor diringkas oleh pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi g-factor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus g-factor dari awal sampai akhir: rumusan soal, penerapan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm pada g-factor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data g-factor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang g-factor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik g-factor dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan g-factor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan g-factor" sebagai bekal masuk; tanpa bekal itu, g-factor kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik g-factor untuk dipakai pada bab berikutnya, "Bukti dan data mengenai hiperfine splitting". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil g-factor sebagai bahan mentahnya.</p>
+  <p>Menutup Bab 5. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Bukti dan data mengenai hiperfine splitting</h2></summary>
+<summary><h2>Bab 6: Bentuk Garis, Lebar Garis, dan Relaksasi Spin</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Spektroskopi EPR: Electron Spin Resonance untuk Radikal" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Spektroskopi). Isi bab bergerak melalui besaran penentu dan hubungan dasar hiperfine splitting; Mekanisme hiperfine splitting langkah demi langkah; Penerapan hiperfine splitting pada kasus nyata; Teknik pengukuran yang terkait dengan hiperfine splitting. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai hiperfine splitting sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan profil Lorentzian, Gaussian, serta mekanisme dinamika pelebaran garis homogen dan tak homogen.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar hiperfine splitting</h3></summary>
+  <summary><h3>A. Profil garis Lorentzian versus Gaussian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian bukti dan data mengenai hiperfine splitting. Pada akhir subbab, pembaca sanggup membedakan hiperfine splitting dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai hiperfine splitting.</p>
+  <p>Membedakan bentuk ekor spektrum Lorentzian (pelebaran homogen) dari Gaussian (pelebaran tak homogen).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai hiperfine splitting</li>
-    <li>Pokok hubungan dasar hiperfine splitting pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Lorentzian: ekor meluruh lambat ∝ 1/ΔB²</li>
+    <li>Gaussian: ekor meluruh sangat cepat ∝ exp(-ΔB²)</li>
+    <li>Pada turunan pertama: ΔB_pp = lebar puncak ke puncak</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hiperfine splitting, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (hiperfine splitting) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai hiperfine splitting umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Bentuk garis menyimpan informasi apakah seluruh spin memiliki lingkungan seragam atau tersebar dalam variasi medan lokal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hiperfine splitting.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hiperfine splitting, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Lorentzian: ΔB_1/2 = √3 ΔB_pp. Langkah: bandingkan lebar sayap garis untuk membedakan keduanya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai hiperfine splitting yang memuat hiperfine splitting: diketahui dan ditanyakan ditulis lebih dulu, pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding diterapkan pada hiperfine splitting baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hiperfine splitting diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hiperfine splitting, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika garis Lorentzian murni memiliki ΔB_pp = 0,20 mT, lebar setengah tinggi absorpsinya adalah 0,346 mT. Latihan: Apa profil garis umum pada kristal radikal terisolasi yang tidak saling bertukar? Kunci: Gaussian (akibat hiperfine tak teresolusi).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai hiperfine splitting. Ruang subbab berikutnya ("Mekanisme hiperfine splitting langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengantar analisis bentuk garis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hiperfine splitting meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai hiperfine splitting. Ke depan, hasilnya diteruskan ke "Mekanisme hiperfine splitting langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem holografi merekam amplitudo dan fase sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hiperfine splitting ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga bilangan kuantum n, l, m dari Schrödinger hidrogen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membantu memisahkan efek oksigen dan konsentrasi. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme hiperfine splitting langkah demi langkah</h3></summary>
+  <summary><h3>B. Waktu relaksasi spin-kisi T1 dan spin-spin T2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian bukti dan data mengenai hiperfine splitting. Pada akhir subbab, pembaca sanggup membedakan hiperfine splitting dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai hiperfine splitting.</p>
+  <p>Membedakan proses pembuangan energi ke kisi (T_1) dari hilangnya koherensi fase antar spin (T_2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme hiperfine splitting langkah demi langkah dalam bukti dan data mengenai hiperfine splitting</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>T_1 mengendalikan kecepatan pemulihan populasi Boltzmann</li>
+    <li>T_2 menentukan lebar garis homogen (ΔB ∝ 1/T_2)</li>
+    <li>Selalu berlaku T_2 ≤ 2 T_1 (umumnya T_2 &lt;&lt; T_1 di padatan)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hiperfine splitting sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Istilah penyusunnya — hiperfine splitting — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai hiperfine splitting. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pelebaran garis homogen berbanding terbalik terhadap T_2 sehingga semakin cepat spin kehilangan fase, semakin lebar garis spektrumnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hiperfine splitting diringkas oleh pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hiperfine splitting pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>ΔB_pp = (2 / √3) (ħ / g μ_B T_2). Langkah: perhatikan bahwa 1/T_2 dalam orde 10^7 s^-1 menghasilkan lebar garis sub-militesla.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hiperfine splitting dari awal sampai akhir: rumusan soal, penerapan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat pada hiperfine splitting, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hiperfine splitting yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hiperfine splitting dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Jika T_2 = 100 ns, maka ΔB_pp ≈ 0,066 mT. Latihan: Jika T_2 memendek menjadi 25 ns akibat tumbukan, berapa ΔB_pp? Kunci: 0,263 mT (melebar 4×).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai hiperfine splitting dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar hiperfine splitting") dan subbab berikutnya ("Penerapan hiperfine splitting pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hubungan waktu dan lebar garis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar hiperfine splitting" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan hiperfine splitting pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hiperfine splitting sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hiperfine splitting rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai hiperfine splitting. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Dasar penafsiran oksimetri EPR. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan hiperfine splitting pada kasus nyata</h3></summary>
+  <summary><h3>C. Pelebaran garis oleh oksigen molekuler (oximetry)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian bukti dan data mengenai hiperfine splitting. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hiperfine splitting tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan efek tumbukan paramagnetik gas O_2 terlarut yang memperlebar garis radikal dalam larutan maupun jaringan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan hiperfine splitting pada kasus nyata dalam bukti dan data mengenai hiperfine splitting</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>O_2 memiliki dua elektron tak berpasangan (triplet S=1)</li>
+    <li>Pertukaran spin saat tumbukan memangkas T_2 radikal</li>
+    <li>Makin tinggi [O_2], makin lebar ΔB_pp secara linier</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hiperfine splitting sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Pembaca dikenalkan pada kosakata pokoknya — hiperfine splitting — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai hiperfine splitting, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pelebaran garis oleh oksigen menjadikan EPR sebagai sensor konsentrasi oksigen non-invasif (EPR oximetry) di biomedis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hiperfine splitting diringkas oleh pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hiperfine splitting pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>ΔB_pp = ΔB_0 + k_O2 [O_2]. Langkah: selalu alirkan gas N_2 atau Ar (degassing) bila menginginkan resolusi hiperfine tertajam.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hiperfine splitting dari awal sampai akhir: rumusan soal, penerapan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm pada hiperfine splitting, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hiperfine splitting yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hiperfine splitting dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Menghilangkan O_2 terlarut dengan degassing Ar dapat menyempitkan garis radikal dari 0,15 mT menjadi 0,03 mT sehingga pembelahan kecil langsung tampak. Latihan: Mengapa gas N_2 tidak memperlebar garis radikal? Kunci: N_2 bersifat diamagnetik (S=0).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai hiperfine splitting. Ruang subbab sebelumnya ("Mekanisme hiperfine splitting langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aplikasi praktis laboratorium.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme hiperfine splitting langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan hiperfine splitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem orde ikatan setengah kali (nb-na); He2 berorde nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hiperfine splitting sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hiperfine splitting rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai hiperfine splitting. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Wajib dilakukan sebelum analisis struktur radikal. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan hiperfine splitting</h3></summary>
+  <summary><h3>D. Pelebaran pertukaran (exchange narrowing) pada konsentrasi tinggi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian bukti dan data mengenai hiperfine splitting. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hiperfine splitting dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menganalisis perubahan lebar garis saat radikal saling mendekat: pelebaran dipol diikuti penyempitan pertukaran.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan hiperfine splitting dalam bukti dan data mengenai hiperfine splitting</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Konsentrasi sedang: gaya dipol memperlebar garis</li>
+    <li>Konsentrasi sangat tinggi (DPPH padat): pertukaran kuantum cepat menyempitkan garis</li>
+    <li>Seluruh struktur hiperfine menyatu menjadi satu puncak tajam</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hiperfine splitting sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — hiperfine splitting — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai hiperfine splitting. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada kristal padat radikal murni seperti DPPH, interaksi pertukaran spin antar tetangga terlalu cepat sehingga merata-rata seluruh perbedaan medan lokal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hiperfine splitting diringkas oleh pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hiperfine splitting pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Syarat narrowing: frekuensi pertukaran ν_ex &gt;&gt; Δν_hf. Langkah: encerkan radikal bila ingin melihat struktur hiperfine.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hiperfine splitting dari awal sampai akhir: rumusan soal, penerapan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR pada hiperfine splitting, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hiperfine splitting yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hiperfine splitting dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Larutan DPPH encer menampakkan 5 garis (dua inti ¹⁴N), sedangkan serbuk padat DPPH hanya menampilkan satu garis tunggal sangat tajam. Latihan: Apa syarat supaya struktur hiperfine muncul kembali? Kunci: Jarak antar radikal diperbesar lewat pengenceran.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai hiperfine splitting. Ruang subbab sebelumnya ("Penerapan hiperfine splitting pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penjelasan anomali bentuk DPPH.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan hiperfine splitting pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam hiperfine splitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hiperfine splitting sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hiperfine splitting rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai hiperfine splitting. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Koneksi ke studi polimer padat. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam hiperfine splitting</h3></summary>
+  <summary><h3>E. Efek kecepatan gerak rotasi (tumbling) pada nitroksida</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian bukti dan data mengenai hiperfine splitting. Pada akhir subbab, pembaca sanggup membedakan hiperfine splitting dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai hiperfine splitting.</p>
+  <p>Menggunakan rasio tinggi ketiga garis triplet nitroksida untuk mengukur viskositas mikro lingkungan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam hiperfine splitting dalam bukti dan data mengenai hiperfine splitting</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gerak cepat (larutan air): ketiga garis sama tinggi (1:1:1)</li>
+    <li>Gerak lambat (membran/polimer): garis medan tinggi menyusut dan melebar</li>
+    <li>Kondisi kaku (beku): muncul spektrum serbuk anisotropik lebar</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hiperfine splitting sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Pembaca dikenalkan pada kosakata pokoknya — hiperfine splitting — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai hiperfine splitting, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ketidakseimbangan tinggi ketiga puncak nitroksida langsung mengungkap seberapa bebas probe bergerak di dalam matriks sekitarnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hiperfine splitting diringkas oleh pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hiperfine splitting pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Waktu korelasi rotasi τ_c dihitung dari rasio lebar garis m_I = +1, 0, -1. Langkah: perhatikan bahwa makin kental media, makin kecil puncak medan tinggi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hiperfine splitting dari awal sampai akhir: rumusan soal, penerapan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P pada hiperfine splitting, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hiperfine splitting yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hiperfine splitting dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Saat probe nitroksida diikatkan pada protein besar, waktu korelasi τ_c naik dari 10 ps ke 5 ns sehingga garis ketiga turun tajam. Latihan: Jika viskositas cairan dinaikkan, apa yang terjadi pada garis medan tinggi? Kunci: Melebar dan tinggi puncaknya turun.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai hiperfine splitting. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menghubungkan EPR dengan dinamika material.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan hiperfine splitting" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai hiperfine splitting untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang zeeman split". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem orde ikatan setengah kali (nb-na); He2 berorde nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hiperfine splitting sebagai bahan mentahnya.</p>
+  <p>Sangat berguna untuk studi kaca polimer. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Salah tafsir yang lazim tentang zeeman split</h2></summary>
+<summary><h2>Bab 7: Spektrum Serbuk (Powder Spectrum) dan Anisotropi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Spektroskopi EPR: Electron Spin Resonance untuk Radikal" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Spektroskopi). Isi bab bergerak melalui besaran penentu dan hubungan dasar zeeman split; Mekanisme zeeman split langkah demi langkah; Bukti, data, dan contoh pendukung zeeman split; Batas keabsahan dan kegagalan model zeeman split. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang zeeman split sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan bentuk khas spektrum padatan acak tempat seluruh orientasi kristal menyatu secara bersamaan.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar zeeman split</h3></summary>
+  <summary><h3>A. Asal bentuk amplop spektrum serbuk aksial</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian salah tafsir yang lazim tentang zeeman split. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai zeeman split — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan munculnya puncak kuat di g_⊥ dan bahu lemah di g_∥ akibat bobot sudut ruang sin θ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang zeeman split</li>
-    <li>Pokok hubungan dasar zeeman split pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Orientasi tegak lurus (θ=90°) memiliki peluang sin 90° = 1 (banyak)</li>
+    <li>Orientasi sejajar (θ=0°) memiliki peluang sin 0° = 0 (jarang)</li>
+    <li>Menghasilkan kurva absorpsi bertangga tajam</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: zeeman split dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Pembaca dikenalkan pada kosakata pokoknya — zeeman split — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang zeeman split, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dalam serbuk acak atau kaca beku, jauh lebih banyak molekul yang menghadap menyamping daripada lurus searah medan magnet.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada zeeman split bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal zeeman split dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>g(θ) = √(g_∥² cos²θ + g_⊥² sin²θ). Langkah: baca nilai g_∥ pada bahu ujung dan g_⊥ pada puncak tajam turunan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang zeeman split diambil kasus yang memuat zeeman split, lalu zeeman split dikerjakan mengikuti pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data zeeman split dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga zeeman split harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada kompleks Cu²⁺ aksial, muncul pola g_∥ ≈ 2,25 di sisi medan rendah diikuti garis tajam kuat g_⊥ ≈ 2,05 di sisi medan tinggi. Latihan: Orientasi mana yang menyumbang populasi paling banyak dalam serbuk? Kunci: θ = 90° (tegak lurus).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang zeeman split dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme zeeman split langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dasar pembacaan spektrum padatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, zeeman split meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang zeeman split. Ke depan, hasilnya diteruskan ke "Mekanisme zeeman split langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang zeeman split dengan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada zeeman split, kekeliruan khas pembaca adalah tertukar antara zeeman split dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Penting untuk sampel polimer dan batuan. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme zeeman split langkah demi langkah</h3></summary>
+  <summary><h3>B. Spektrum serbuk rombik (g_x ≠ g_y ≠ g_z)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian salah tafsir yang lazim tentang zeeman split. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai zeeman split — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengidentifikasi tiga titik utama g_x, g_y, dan g_z pada kurva turunan pertama simetri rendah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme zeeman split langkah demi langkah dalam salah tafsir yang lazim tentang zeeman split</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>g_z muncul sebagai puncak positif di ujung kiri</li>
+    <li>g_y muncul tepat pada perpotongan nol tengah</li>
+    <li>g_x muncul sebagai lembah negatif di ujung kanan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah zeeman split, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Unsur istilah yang menyusunnya (zeeman split) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang zeeman split umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Saat ketiga sumbu utama memiliki nilai g berbeda, spektrum serbuk langsung mengungkap simetri ortorombik di sekitar pusat paramagnetik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks zeeman split.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada zeeman split, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Urutan standar: g_z &gt; g_y &gt; g_x. Langkah: pastikan resolusi memadai (atau naikkan ke Q/W-band) jika dua komponen hampir berimpit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang zeeman split yang memuat zeeman split: diketahui dan ditanyakan ditulis lebih dulu, pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR diterapkan pada zeeman split baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada zeeman split diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada zeeman split, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Radikal peroksil ROO• dalam polimer beku jelas menampilkan tiga fitur khas pada g ≈ 2,035, 2,008, dan 2,002. Latihan: Posisi mana yang terbaca pada perpotongan nol kurva turunan? Kunci: g_y.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang zeeman split dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar zeeman split") dan subbab berikutnya ("Bukti, data, dan contoh pendukung zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan anisotropi hiperfine sementara.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar zeeman split" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada zeeman split ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Standar interpretasi oksida dan polimer. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung zeeman split</h3></summary>
+  <summary><h3>C. Anisotropi tensor hiperfine A dan pelebaran sudut</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian salah tafsir yang lazim tentang zeeman split. Pada akhir subbab, pembaca sanggup membedakan zeeman split dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang zeeman split.</p>
+  <p>Menggabungkan tensor g dan tensor A anisotropik untuk membaca spektrum padatan mengandung inti magnetik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang zeeman split</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung zeeman split pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>H_spin = μ_B B·g·S + S·A·I</li>
+    <li>A_∥ sering jauh lebih besar daripada A_⊥ pada Cu²⁺ dan nitroksida</li>
+    <li>Pola empat garis A_∥ pada g_∥ khas tembaga</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti zeeman split sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — zeeman split — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang zeeman split. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pengukuran langsung jarak puncak kuartet pada daerah g_∥ memungkinkan penentuan A_∥ yang mengungkapkan kekuatan ikatan ligan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur zeeman split diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi zeeman split pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Cu²⁺ memiliki I = 3/2 ⇒ 4 garis pada posisi g_∥. Langkah: gunakan parameter rasio g_∥ / A_∥ sebagai indeks geometri tetrahedral vs planar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus zeeman split dari awal sampai akhir: rumusan soal, penerapan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis pada zeeman split, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data zeeman split yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang zeeman split dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada kompleks Cu²⁺ planar persegi, A_∥ tipikal berkisar 16-20 mT dibanding distorsi tetrahedral yang turun ke 10-14 mT. Latihan: Berapa garis yang muncul pada daerah g_∥ untuk Cu²⁺ (I=3/2)? Kunci: 4 garis.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang zeeman split. Ruang subbab sebelumnya ("Mekanisme zeeman split langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya pengenalan pembacaan spektrum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme zeeman split langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil zeeman split sebagai bahan mentahnya.</p>
+  <p>Berguna pada katalis dan enzim metaloprotein. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model zeeman split</h3></summary>
+  <summary><h3>D. Simulasi spektrum numerik untuk ekstraksi parameter</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian salah tafsir yang lazim tentang zeeman split. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai zeeman split — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan perlunya perangkat lunak simulasi (mis. EasySpin) untuk mencocokkan spektrum tumpang tindih kompleks.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang zeeman split</li>
-    <li>Pokok kegagalan model zeeman split pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pembacaan manual mudah keliru pada puncak yang saling berdempetan</li>
+    <li>Optimasi parameter g, A, dan lebar garis hingga residual minimum</li>
+    <li>Memisahkan kontribusi beberapa jenis radikal dalam satu sampel</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: zeeman split dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Istilah penyusunnya — zeeman split — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang zeeman split. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Spektrum padatan sering memuat dua atau tiga spesies radikal sekaligus; pencocokan numerik memastikan parameter yang diekstrak konsisten secara kuantum.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada zeeman split bertumpu pada pakem cabang ini: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal zeeman split dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Minimasi χ² = Σ (I_eks - I_sim)². Langkah: masukkan perkiraan awal dari pengukuran manual lalu biarkan algoritma menyempurnakan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang zeeman split diambil kasus yang memuat zeeman split, lalu zeeman split dikerjakan mengikuti pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data zeeman split dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga zeeman split harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Campuran radikal peroksil dan alkil pada polimer teriradiasi dapat dipisahkan fraksi relatifnya secara akurat lewat simulasi dua komponen. Latihan: Mengapa pembacaan langsung di titik potong nol kadang keliru pada spektrum rombik? Kunci: Tumpang tindih lebar garis menggeser posisi tampak.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang zeeman split. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung zeeman split") dan subbab berikutnya ("Pertanyaan terbuka terkait zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konsep alur analisis modern.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung zeeman split" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang zeeman split dengan pakem orde ikatan setengah kali (nb-na); He2 berorde nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup kajian anisotropi dasar. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait zeeman split</h3></summary>
+  <summary><h3>E. Perbandingan spektrum kristal tunggal, serbuk, dan larutan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian salah tafsir yang lazim tentang zeeman split. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai zeeman split — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyandingkan informasi yang diperoleh dari tiga wujud sampel berbeda.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait zeeman split dalam salah tafsir yang lazim tentang zeeman split</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kristal tunggal: presisi penuh orientasi sumbu g &amp; A</li>
+    <li>Serbuk: praktis, memberi nilai utama tensor tanpa butuh kristal besar</li>
+    <li>Larutan: hanya memberi nilai rata-rata isotropik, garis sangat tajam</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti zeeman split sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Istilah penyusunnya — zeeman split — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang zeeman split. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pemilihan wujud sampel menyesuaikan antara kemudahan preparasi dan kelengkapan informasi struktural yang diperlukan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur zeeman split diringkas oleh pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi zeeman split pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Rata-rata g_iso = Tr(g)/3. Langkah: pastikan suhu pengukuran seragam bila membandingkan perubahan wujud.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus zeeman split dari awal sampai akhir: rumusan soal, penerapan pakem orde ikatan setengah kali (nb-na); He2 berorde nol pada zeeman split, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data zeeman split yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang zeeman split dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pembekuan larutan nitroksida dari 300 K ke 77 K mengubah triplet tajam isotropik menjadi spektrum serbuk lebar anisotropik. Latihan: Wujud sampel mana yang menghasilkan garis EPR paling tajam untuk radikal organik kecil? Kunci: Larutan encer bebas oksigen.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang zeeman split dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model zeeman split") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 7.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model zeeman split" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil zeeman split sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan zeeman split</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian salah tafsir yang lazim tentang zeeman split. Pada akhir subbab, pembaca sanggup membedakan zeeman split dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang zeeman split.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan zeeman split dalam salah tafsir yang lazim tentang zeeman split</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti zeeman split sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Unsur istilah yang menyusunnya (zeeman split) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang zeeman split umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur zeeman split diringkas oleh pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi zeeman split pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus zeeman split dari awal sampai akhir: rumusan soal, penerapan pakem orde ikatan setengah kali (nb-na); He2 berorde nol pada zeeman split, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data zeeman split yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang zeeman split dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang zeeman split. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait zeeman split") dan subbab berikutnya ("Sintesis sementara mengenai zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait zeeman split" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil zeeman split sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada zeeman split rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang zeeman split. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai zeeman split</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian salah tafsir yang lazim tentang zeeman split. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok zeeman split tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai zeeman split dalam salah tafsir yang lazim tentang zeeman split</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: zeeman split dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Pembaca dikenalkan pada kosakata pokoknya — zeeman split — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang zeeman split, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada zeeman split bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal zeeman split dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang zeeman split diambil kasus yang memuat zeeman split, lalu zeeman split dikerjakan mengikuti pakem orde ikatan setengah kali (nb-na); He2 berorde nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data zeeman split dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga zeeman split harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang zeeman split dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan zeeman split" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang zeeman split untuk dipakai pada bab berikutnya, "Mekanisme di balik hiperfine splitting". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang zeeman split dengan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Siap beralih ke sistem spin lebih dari 1/2. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Mekanisme di balik hiperfine splitting</h2></summary>
+<summary><h2>Bab 8: Sistem Spin Tinggi (S ≥ 1) dan Zero-Field Splitting</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Spektroskopi EPR: Electron Spin Resonance untuk Radikal" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Spektroskopi). Isi bab bergerak melalui pengertian hiperfine splitting dan kedudukannya dalam bab ini; Penerapan hiperfine splitting pada kasus nyata; Batas keabsahan dan kegagalan model hiperfine splitting; Salah tafsir yang lazim mengenai hiperfine splitting. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik hiperfine splitting sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas spesies dengan dua atau lebih elektron tak berpasangan seperti keadaan triplet organik dan ion logam transisi.</p>
 
   <details>
-  <summary><h3>A. Pengertian hiperfine splitting dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Asal pemisahan medan nol (Zero-Field Splitting, ZFS)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian mekanisme di balik hiperfine splitting. Pada akhir subbab, pembaca sanggup membedakan hiperfine splitting dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik hiperfine splitting.</p>
+  <p>Menjelaskan interaksi dipol-dipol antar elektron yang memecah degenerasi spin meski B_0 = 0.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian hiperfine splitting dalam mekanisme di balik hiperfine splitting</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>H_ZFS = D(S_z² - S(S+1)/3) + E(S_x² - S_y²)</li>
+    <li>Parameter D (aksial) dan E (rombik)</li>
+    <li>Terjadi hanya untuk S ≥ 1 (triplet, d³, d⁵)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hiperfine splitting, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — hiperfine splitting — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik hiperfine splitting, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Elektron tak berpasangan saling merasakan medan magnetik sesamanya sehingga energi tingkat m_s = 0 dan m_s = ±1 sudah terpisah sebelum magnet luar dinyalakan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hiperfine splitting.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hiperfine splitting, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Untuk S = 1: celah medan nol = |D| (bila E = 0). Langkah: perhatikan bahwa D berhubungan erat dengan jarak antar elektron ∝ 1/r³.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik hiperfine splitting yang memuat hiperfine splitting: diketahui dan ditanyakan ditulis lebih dulu, pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm diterapkan pada hiperfine splitting baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hiperfine splitting diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hiperfine splitting, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Keadaan triplet benzena atau karbena memiliki D besar (~0,1-0,5 cm^-1) karena kedua elektron berdekatan pada satu cincin. Latihan: Apakah radikal bebas biasa (S=1/2) memiliki ZFS? Kunci: Tidak (tidak ada pasangan elektron kedua).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik hiperfine splitting. Ruang subbab berikutnya ("Penerapan hiperfine splitting pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengenalan konsep Hamiltonian spin.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hiperfine splitting meletakkan bekal bagi seluruh rangkaian mekanisme di balik hiperfine splitting. Ke depan, hasilnya diteruskan ke "Penerapan hiperfine splitting pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dasar interpretasi biradikal dan pigmen triplet. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan hiperfine splitting pada kasus nyata</h3></summary>
+  <summary><h3>B. Transisi setengah medan Δms = ±2 pada sistem triplet</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian mekanisme di balik hiperfine splitting. Pada akhir subbab, pembaca sanggup membedakan hiperfine splitting dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik hiperfine splitting.</p>
+  <p>Mengenali puncak khas di g_eff ≈ 4 sebagai bukti tak terbantahkan keberadaan spesies triplet.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan hiperfine splitting pada kasus nyata dalam mekanisme di balik hiperfine splitting</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pencampuran keadaan oleh ZFS mengizinkan transisi Δm_s = ±2</li>
+    <li>Muncul tepat di setengah medan resonansi utama (B ≈ B_0/2)</li>
+    <li>Bebas gangguan latar belakang radikal monoradikal di g = 2</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hiperfine splitting sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Istilah penyusunnya — hiperfine splitting — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik hiperfine splitting. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Meskipun berintensitas lebih lemah daripada garis utama, puncak setengah medan sangat berharga karena lokasinya terpisah jauh di sekitar 160 mT (X-band).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hiperfine splitting diringkas oleh pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hiperfine splitting pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>B_half ≈ (1/2) B_res(g=2). Langkah: periksa wilayah medan 150-170 mT saat mencurigai terbentuknya biradikal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hiperfine splitting dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada hiperfine splitting, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hiperfine splitting yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hiperfine splitting dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada spektrometer X-band 9,5 GHz, garis utama di ~339 mT diikuti garis setengah medan di ~165 mT (g_eff ≈ 4,1). Latihan: Mengapa garis Δm_s = ±2 ini sangat mudah dikenali? Kunci: Tidak tertutupi sinyal radikal bebas biasa di g = 2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik hiperfine splitting. Ruang subbab sebelumnya ("Pengertian hiperfine splitting dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tanda diagnostik klasik triplet.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian hiperfine splitting dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model hiperfine splitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hiperfine splitting sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hiperfine splitting rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik hiperfine splitting. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Penting pada fotokimia dan material polimer. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model hiperfine splitting</h3></summary>
+  <summary><h3>C. Ion logam transisi umum: Cu2+, Mn2+, dan Fe3+</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian mekanisme di balik hiperfine splitting. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hiperfine splitting tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengidentifikasi jumlah garis dan ciri khas tiga ion logam paramagnetik paling sering ditemui sebagai pengotor maupun katalis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik hiperfine splitting</li>
-    <li>Pokok kegagalan model hiperfine splitting pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Cu²⁺ (d⁹, S=1/2, I=3/2): pola aksial 4 garis g_∥</li>
+    <li>Mn²⁺ (d⁵, S=5/2, I=5/2): 6 garis tajam isotropik</li>
+    <li>Fe³⁺ (d⁵, S=5/2): sinyal kuat g ≈ 4,3 (simetri rendah)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hiperfine splitting sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Unsur istilah yang menyusunnya (hiperfine splitting) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik hiperfine splitting umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Mengenali sinyal pengotor ion logam transisi sejak dini mencegah analis salah mengiranya sebagai sinyal radikal bebas target.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hiperfine splitting diringkas oleh pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hiperfine splitting pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>S = 5/2 memberi 6 garis dari I(⁵⁵Mn) = 5/2. Langkah: periksa sinyal kontrol sampel tanpa radiasi/reaksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hiperfine splitting dari awal sampai akhir: rumusan soal, penerapan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen pada hiperfine splitting, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hiperfine splitting yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hiperfine splitting dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada banyak sampel polimer komersial, enam garis teratur dengan jarak 8,7 mT langsung teridentifikasi sebagai pengotor renik Mn²⁺. Latihan: Berapa nilai spin total S untuk ion Fe³⁺ spin tinggi (3d⁵)? Kunci: S = 5/2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik hiperfine splitting. Ruang subbab sebelumnya ("Penerapan hiperfine splitting pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengetahuan praktis sehari-hari lab EPR.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan hiperfine splitting pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai hiperfine splitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hiperfine splitting sebagai bahan mentahnya.</p>
+  <p>Menghindari salah tafsir sinyal latar. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai hiperfine splitting</h3></summary>
+  <summary><h3>D. Perbedaan interaksi pertukaran J vs dipol D</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian mekanisme di balik hiperfine splitting. Pada akhir subbab, pembaca sanggup membedakan hiperfine splitting dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik hiperfine splitting.</p>
+  <p>Membedakan gaya pertukaran kuantum isotropik (mengatur jarak singlet-triplet) dari interaksi dipol anisotropik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai hiperfine splitting dalam mekanisme di balik hiperfine splitting</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>H_ex = -2 J S_1 · S_2</li>
+    <li>J &gt; 0 menstabilkan keadaan triplet (feromagnetik)</li>
+    <li>J &lt; 0 menstabilkan keadaan singlet (antiferomagnetik)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hiperfine splitting sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Istilah penyusunnya — hiperfine splitting — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik hiperfine splitting. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada biradikal organik, nilai J menentukan apakah kedua elektron membentuk ikatan kimia lemah atau berperilaku seperti dua radikal independen.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hiperfine splitting diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hiperfine splitting pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Jika |J| &lt;&lt; |A|, spektrum tampak seperti dua monoradikal; jika |J| &gt;&gt; |A|, muncul struktur terbagi rata. Langkah: evaluasi jarak r antar kedua pusat spin.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hiperfine splitting dari awal sampai akhir: rumusan soal, penerapan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR pada hiperfine splitting, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hiperfine splitting yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hiperfine splitting dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada biradikal nitroksida yang dihubungkan rantai pendek fleksibel, muncul 5 garis rasio 1:2:3:2:1 dengan jarak A_N/2. Latihan: Apa rasio intensitas biradikal nitroksida kuat terkopel? Kunci: 1:2:3:2:1.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik hiperfine splitting. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model hiperfine splitting") dan subbab berikutnya ("Sejarah singkat pemahaman tentang hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan dua spin berinteraksi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model hiperfine splitting" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang hiperfine splitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hiperfine splitting sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hiperfine splitting rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik hiperfine splitting. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menghubungkan spektroskopi dengan sifat magnet material. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang hiperfine splitting</h3></summary>
+  <summary><h3>E. Ringkasan sistem multi-elektron</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian mekanisme di balik hiperfine splitting. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hiperfine splitting — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merangkum parameter D, E, J, dan sinyal g=4 dalam peta identifikasi cepat sebelum masuk ke aplikasi polimer.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang hiperfine splitting dalam mekanisme di balik hiperfine splitting</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>S = 1/2: tidak ada ZFS, puncak sekitar g = 2</li>
+    <li>S = 1: ZFS aktif, cek puncak Δm_s = ±2 sekitar g ≈ 4</li>
+    <li>Logam transisi: periksa garis lebar dan pengotor khas</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hiperfine splitting sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Unsur istilah yang menyusunnya (hiperfine splitting) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik hiperfine splitting umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pemilahan cepat berdasarkan posisi g dan ada tidaknya sinyal setengah medan mempermudah analisis spektrum bahan nyata.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hiperfine splitting diringkas oleh pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hiperfine splitting pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Cek wilayah 100-500 mT pada pemindaian awal lebar (wide sweep). Langkah: jangan hanya memindai sempit 10 mT di g=2 saat menganalisis sampel baru.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hiperfine splitting dari awal sampai akhir: rumusan soal, penerapan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR pada hiperfine splitting, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hiperfine splitting yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hiperfine splitting dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pemindaian lebar 0-500 mT langsung mengungkap adanya Fe³⁺ (g=4,3) dan Cu²⁺ di luar jendela sempit radikal organik. Latihan: Mengapa wide sweep penting di awal pengujian sampel tak dikenal? Kunci: Mencegah terlewatkannya sinyal ion logam dan triplet.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik hiperfine splitting dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai hiperfine splitting") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai hiperfine splitting" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam hiperfine splitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem orde ikatan setengah kali (nb-na); He2 berorde nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hiperfine splitting sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam hiperfine splitting</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian mekanisme di balik hiperfine splitting. Pada akhir subbab, pembaca sanggup membedakan hiperfine splitting dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik hiperfine splitting.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam hiperfine splitting dalam mekanisme di balik hiperfine splitting</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hiperfine splitting dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — holografi merekam amplitudo dan fase sekaligus. Istilah penyusunnya — hiperfine splitting — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik hiperfine splitting. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hiperfine splitting bertumpu pada pakem cabang ini: orde ikatan setengah kali (nb-na); He2 berorde nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hiperfine splitting dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik hiperfine splitting diambil kasus yang memuat hiperfine splitting, lalu hiperfine splitting dikerjakan mengikuti pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hiperfine splitting dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hiperfine splitting harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik hiperfine splitting. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang hiperfine splitting") dan subbab berikutnya ("Sintesis sementara mengenai hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang hiperfine splitting" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai hiperfine splitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan mekanisme di balik hiperfine splitting dengan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai hiperfine splitting</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian mekanisme di balik hiperfine splitting. Pada akhir subbab, pembaca sanggup membedakan hiperfine splitting dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik hiperfine splitting.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai hiperfine splitting dalam mekanisme di balik hiperfine splitting</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hiperfine splitting sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (hiperfine splitting) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik hiperfine splitting umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hiperfine splitting diringkas oleh pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hiperfine splitting pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hiperfine splitting dari awal sampai akhir: rumusan soal, penerapan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen pada hiperfine splitting, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hiperfine splitting yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hiperfine splitting dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik hiperfine splitting. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam hiperfine splitting" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik hiperfine splitting untuk dipakai pada bab berikutnya, "Bukti dan data mengenai zeeman split". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem holografi merekam amplitudo dan fase sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hiperfine splitting sebagai bahan mentahnya.</p>
+  <p>Persiapan masuk ke aplikasi polimer dan radiasi. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Bukti dan data mengenai zeeman split</h2></summary>
+<summary><h2>Bab 9: Aplikasi EPR pada Radikal Polimer dan Degradasi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Spektroskopi EPR: Electron Spin Resonance untuk Radikal" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Spektroskopi). Isi bab bergerak melalui besaran penentu dan hubungan dasar zeeman split; Penerapan zeeman split pada kasus nyata; Salah tafsir yang lazim mengenai zeeman split; Pertanyaan terbuka terkait zeeman split. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai zeeman split sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas pemanfaatan EPR untuk melacak pembentukan radikal saat polimerisasi, pemanasan, pemaparan UV, dan tegangan mekanis.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar zeeman split</h3></summary>
+  <summary><h3>A. Pemantauan radikal selama polimerisasi radikal bebas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian bukti dan data mengenai zeeman split. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil zeeman split dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan deteksi langsung radikal perambatan rantai selama sintesis akrilat, stirena, dan monomer vinil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai zeeman split</li>
-    <li>Pokok hubungan dasar zeeman split pada subbab ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inisiator terurai oleh panas/UV membentuk radikal primer</li>
+    <li>Laju perambatan bergantung langsung pada konsentrasi [R•]</li>
+    <li>EPR mengukur [R•] secara real-time tanpa menghentikan reaksi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: zeeman split dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Pembaca dikenalkan pada kosakata pokoknya — zeeman split — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai zeeman split, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Memantau konsentrasi radikal aktif secara langsung memungkinkan optimalisasi kecepatan polimerisasi dan distribusi berat molekul.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada zeeman split bertumpu pada pakem cabang ini: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal zeeman split dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>v_p = k_p [M] [R•]. Langkah: integrasi ganda sinyal EPR untuk memperoleh [R•] dalam satuan μM.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai zeeman split diambil kasus yang memuat zeeman split, lalu zeeman split dikerjakan mengikuti pakem orde ikatan setengah kali (nb-na); He2 berorde nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data zeeman split dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga zeeman split harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada polimerisasi metil metakrilat, naiknya viskositas menurunkan laju terminasi sehingga sinyal radikal [R•] melonjak tajam (efek gel/Trommsdorff). Latihan: Tahap mana dalam polimerisasi yang menaikkan sinyal EPR? Kunci: Inisiasi (membentuk radikal).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai zeeman split. Ruang subbab berikutnya ("Penerapan zeeman split pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aplikasi utama industri plastik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, zeeman split meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai zeeman split. Ke depan, hasilnya diteruskan ke "Penerapan zeeman split pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai zeeman split dengan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada zeeman split, kekeliruan khas pembaca adalah tertukar antara zeeman split dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghubungkan spektroskopi dengan kinetika reaksi. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan zeeman split pada kasus nyata</h3></summary>
+  <summary><h3>B. Mekanisme degradasi termal dan fotooksidasi UV polimer</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian bukti dan data mengenai zeeman split. Pada akhir subbab, pembaca sanggup membedakan zeeman split dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai zeeman split.</p>
+  <p>Mengidentifikasi pembentukan radikal alkil (R•) yang berubah cepat menjadi radikal peroksil (ROO•) saat terkena udara.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan zeeman split pada kasus nyata dalam bukti dan data mengenai zeeman split</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Sinar UV memutus ikatan C-H/C-C membentuk R• (g ≈ 2,0025)</li>
+    <li>Bereaksi cepat dengan O_2 membentuk ROO• (g ≈ 2,015)</li>
+    <li>Berlanjut memutus rantai polimer (kerapuhan/penguningan)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti zeeman split sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Pembaca dikenalkan pada kosakata pokoknya — zeeman split — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai zeeman split, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>EPR mendeteksi kerusakan oksidatif pada polimer berbulan-bulan sebelum perubahan mekanis atau warna terlihat oleh mata telanjang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur zeeman split diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi zeeman split pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>R• + O_2 → ROO•. Langkah: bandingkan sampel yang diiradiasi dalam vakum (hanya R•) vs udara (dominan ROO•).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus zeeman split dari awal sampai akhir: rumusan soal, penerapan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding pada zeeman split, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data zeeman split yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang zeeman split dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Polietilena yang disinari UV dalam udara menunjukkan munculnya sinyal serbuk asimetris g ≈ 2,015 khas radikal peroksil. Latihan: Radikal mana yang punya nilai g lebih tinggi, alkil atau peroksil? Kunci: Peroksil (ROO•).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai zeeman split. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar zeeman split") dan subbab berikutnya ("Salah tafsir yang lazim mengenai zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aplikasi uji umur pakai bahan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar zeeman split" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil zeeman split sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada zeeman split rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai zeeman split. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mendasari evaluasi stabilisator antioksidan. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai zeeman split</h3></summary>
+  <summary><h3>C. Uji efektivitas antioksidan dan penangkap radikal (HALS)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian bukti dan data mengenai zeeman split. Pada akhir subbab, pembaca sanggup membedakan zeeman split dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai zeeman split.</p>
+  <p>Mengevaluasi kinerja zat aditif penstabil polimer dengan memantau laju peluruhan sinyal radikal peroksil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai zeeman split dalam bukti dan data mengenai zeeman split</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>HALS (Hindered Amine Light Stabilizers) berubah menjadi nitroksida stabil</li>
+    <li>Sinyal nitroksida teramati sebagai bukti kerja proteksi</li>
+    <li>Menentukan dosis optimum aditif untuk perlindungan luar ruang</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: zeeman split dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Istilah penyusunnya — zeeman split — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai zeeman split. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pengukuran intensitas nitroksida yang terbentuk dari HALS memberi ukuran kuantitatif langsung berapa lama polimer akan bertahan dari sinar matahari.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada zeeman split bertumpu pada pakem cabang ini: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal zeeman split dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Persentase proteksi sebanding dengan penurunan luas sinyal ROO•. Langkah: lakukan uji percepatan penuaan di ruang UV sambil memantau EPR berkala.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai zeeman split diambil kasus yang memuat zeeman split, lalu zeeman split dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data zeeman split dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga zeeman split harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Penambahan 0,5% HALS pada polipropilena memangkas sinyal radikal peroksil hingga 80% dan memunculkan triplet nitroksida pelindung. Latihan: Mengapa antioksidan memperpanjang umur plastik luar ruang? Kunci: Menetralkan radikal perusak rantai.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai zeeman split. Ruang subbab sebelumnya ("Penerapan zeeman split pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penerapan kendali mutu industri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan zeeman split pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai zeeman split dengan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada zeeman split, kekeliruan khas pembaca adalah tertukar antara zeeman split dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Contoh nilai tambah EPR di manufaktur. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait zeeman split</h3></summary>
+  <summary><h3>D. Radikal mekanokimia akibat geseran dan pemotongan polimer</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian bukti dan data mengenai zeeman split. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok zeeman split tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mendeteksi radikal bebas yang terbentuk saat rantai kovalen panjang putus akibat tarikan, penggilingan, atau regangan mekanis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait zeeman split dalam bukti dan data mengenai zeeman split</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gaya mekanis memutus ikatan C-C tulang punggung menjadi dua R•</li>
+    <li>Muncul pada uji tarik serat berkinerja tinggi (Kevlar, nilon)</li>
+    <li>Mengevaluasi kekuatan ikatan antarmuka komposit</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: zeeman split dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Unsur istilah yang menyusunnya (zeeman split) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai zeeman split umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pematahan ikatan fisik akibat tegangan tinggi meninggalkan jejak radikal yang terukur akurat di dalam matriks polimer padat pada suhu rendah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada zeeman split bertumpu pada pakem cabang ini: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal zeeman split dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>N_spin ∝ jumlah rantai terputus. Langkah: lakukan penggilingan atau penarikan di suhu dingin (77 K) agar radikal tidak langsung bergabung kembali.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai zeeman split diambil kasus yang memuat zeeman split, lalu zeeman split dikerjakan mengikuti pakem orde ikatan setengah kali (nb-na); He2 berorde nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data zeeman split dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga zeeman split harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Sampel serat poliamida yang ditarik hingga putus menunjukkan peningkatan tajam sinyal EPR yang berkorelasi dengan keretakan mikro. Latihan: Mengapa pengujian mekanokimia sering dilakukan dalam nitrogen cair? Kunci: Memperlambat rekombinasi radikal agar sempat terdeteksi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai zeeman split. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai zeeman split") dan subbab berikutnya ("Sintesis sementara mengenai zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aplikasi ilmu material dan rekayasa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai zeeman split" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai zeeman split dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Kaitan lintas bidang ke teknik mesin. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai zeeman split</h3></summary>
+  <summary><h3>E. Peluruhan radikal terperangkap dalam matriks kaca polimer</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian bukti dan data mengenai zeeman split. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai zeeman split — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memantau kestabilan dan kinetika rekombinasi radikal di bawah suhu transisi gelas (T_g) polimer.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai zeeman split dalam bukti dan data mengenai zeeman split</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Di bawah T_g, rantai kaku sehingga radikal bertahan berminggu-minggu</li>
+    <li>Di atas T_g, mobilitas meningkat sehingga radikal cepat musnah</li>
+    <li>Kinetika peluruhan orde dua: 1/[R•] - 1/[R•]_0 = k t</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: zeeman split dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Pembaca dikenalkan pada kosakata pokoknya — zeeman split — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai zeeman split, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Transisi gelas (T_g) berperan sebagai saklar mobilitas yang mengontrol umur hidup radikal bebas di dalam plastik padat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada zeeman split bertumpu pada pakem cabang ini: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal zeeman split dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Plot 1/I terhadap waktu t memberi garis lurus bergradien k untuk rekombinasi dua radikal. Langkah: panaskan bertahap untuk memetakan T_g.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai zeeman split diambil kasus yang memuat zeeman split, lalu zeeman split dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data zeeman split dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga zeeman split harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Radikal pada PMMA padat bertahan berhari-hari pada 300 K (jauh di bawah T_g = 378 K), tetapi hilang dalam menit bila dipanaskan ke 390 K. Latihan: Mengapa radikal awet di bawah T_g? Kunci: Difusi rantai terkunci sehingga radikal tak dapat saling bertemu.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai zeeman split. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait zeeman split" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai zeeman split untuk dipakai pada bab berikutnya, "Mekanisme di balik elektron tak berpasangan". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai zeeman split dengan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Transisi mulus ke efek radiasi pengion. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Mekanisme di balik elektron tak berpasangan</h2></summary>
+<summary><h2>Bab 10: Aplikasi EPR pada Biologi Radiasi dan Dosimetri</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Spektroskopi EPR: Electron Spin Resonance untuk Radikal" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Spektroskopi). Isi bab bergerak melalui besaran penentu dan hubungan dasar elektron tak berpasangan; Salah tafsir yang lazim mengenai elektron tak berpasangan; Pertanyaan terbuka terkait elektron tak berpasangan; Sejarah singkat pemahaman tentang elektron tak berpasangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik elektron tak berpasangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan deteksi radikal bebas akibat radiasi pengion dalam jaringan biologis, makanan iradiasi, serta pengukuran dosis radiasi presisi.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar elektron tak berpasangan</h3></summary>
+  <summary><h3>A. Pembentukan radikal air (OH•, H•) oleh radiasi pengion</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan elektron tak berpasangan secara tepat dalam rangkaian mekanisme di balik elektron tak berpasangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil elektron tak berpasangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan proses radiolisis air dalam sel hidup yang menjadi penyumbang utama kerusakan DNA tidak langsung.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik elektron tak berpasangan</li>
-    <li>Pokok hubungan dasar elektron tak berpasangan pada subbab ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>H_2O + radiasi → H_2O•⁺ + e⁻ → OH• + H_3O⁺</li>
+    <li>Radikal hidroksil OH• sangat reaktif (umur hidup nanodetik)</li>
+    <li>Merusak basa DNA dan membran lipid melalui oksidasi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah elektron tak berpasangan, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — elektron tak berpasangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik elektron tak berpasangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Karena sekitar 70% massa sel adalah air, sebagian besar kerusakan biologis oleh sinar-X atau gamma terjadi secara tidak langsung lewat radikal radiolisis air.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks elektron tak berpasangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada elektron tak berpasangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Nilai hasil radiokimia G (jumlah radikal per 100 eV energi serap). Langkah: gunakan spin trap karena OH• terlalu singkat untuk terdeteksi langsung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik elektron tak berpasangan yang memuat elektron tak berpasangan: diketahui dan ditanyakan ditulis lebih dulu, pakem orde ikatan setengah kali (nb-na); He2 berorde nol diterapkan pada elektron tak berpasangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada elektron tak berpasangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada elektron tak berpasangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Radiasi gamma menghasilkan G(OH•) ≈ 2,8 radikal per 100 eV energi serap dalam air murni. Latihan: Berapa kira-kira radikal OH• yang dihasilkan oleh satu foton sinar-X 10 keV? Kunci: ~280 radikal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik elektron tak berpasangan. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai elektron tak berpasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dasar mekanisme biologi radiasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, elektron tak berpasangan meletakkan bekal bagi seluruh rangkaian mekanisme di balik elektron tak berpasangan. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai elektron tak berpasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada elektron tak berpasangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyiapkan teknik spin trapping di subbab B. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai elektron tak berpasangan</h3></summary>
+  <summary><h3>B. Teknik spin trapping (DMPO) untuk radikal berumur pendek</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan elektron tak berpasangan secara tepat dalam rangkaian mekanisme di balik elektron tak berpasangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai elektron tak berpasangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan reaksi penangkapan radikal sesaat seperti OH• dan O_2•⁻ oleh molekul DMPO menjadi aduk nitroksida stabil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai elektron tak berpasangan dalam mekanisme di balik elektron tak berpasangan</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>DMPO (diamagnetik) + OH• → DMPO-OH• (nitroksida stabil)</li>
+    <li>Menghasilkan kuartet khas 1:2:2:1 (A_N ≈ A_H ≈ 1,49 mT)</li>
+    <li>Memungkinkan identifikasi radikal yang umurnya di bawah milidetik</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti elektron tak berpasangan sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Unsur istilah yang menyusunnya (elektron tak berpasangan) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik elektron tak berpasangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Spin trapping mengubah radikal yang sangat singkat menjadi produk nitroksida berumur menit sehingga mudah diukur dengan CW-EPR standar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur elektron tak berpasangan diringkas oleh pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi elektron tak berpasangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pada DMPO-OH•, kebetulan A_N ≈ A_H sehingga 3×2 = 6 garis bertumpuk membentuk 4 garis 1:2:2:1. Langkah: verifikasi kontrol tanpa radiasi guna menghindari artefak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus elektron tak berpasangan dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada elektron tak berpasangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data elektron tak berpasangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang elektron tak berpasangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Deteksi puncak kuartet 1:2:2:1 tajam menjadi bukti klasik keberadaan radikal hidroksil OH• dalam larutan teriradiasi. Latihan: Apa rasio intensitas khas aduk DMPO-OH•? Kunci: 1:2:2:1.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik elektron tak berpasangan. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar elektron tak berpasangan") dan subbab berikutnya ("Pertanyaan terbuka terkait elektron tak berpasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teknik paling vital di biologi radiasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar elektron tak berpasangan" sebagai bekal masuk; tanpa bekal itu, elektron tak berpasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait elektron tak berpasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil elektron tak berpasangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada elektron tak berpasangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik elektron tak berpasangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem orde ikatan setengah kali (nb-na); He2 berorde nol, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menutup celah umur hidup radikal bebas. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait elektron tak berpasangan</h3></summary>
+  <summary><h3>C. Dosimetri radiasi alanina (standard transfer dosimetry)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan elektron tak berpasangan secara tepat dalam rangkaian mekanisme di balik elektron tak berpasangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok elektron tak berpasangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menguraikan penggunaan kristal asam amino alanina teriradiasi sebagai dosimeter akurat standar internasional.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait elektron tak berpasangan dalam mekanisme di balik elektron tak berpasangan</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Radiasi mengubah L-alanina menjadi radikal alanina sangat stabil</li>
+    <li>Luas double integral sebanding linier dengan dosis serap (1 Gy - 100 kGy)</li>
+    <li>Radikal bertahan bertahun-tahun pada suhu ruang</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: elektron tak berpasangan dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Istilah penyusunnya — elektron tak berpasangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik elektron tak berpasangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dosimetri EPR alanina memiliki linearitas luar biasa dan ketahanan terhadap suhu serta kelembapan sehingga dipakai rumah sakit dan fasilitas iradiasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada elektron tak berpasangan bertumpu pada pakem cabang ini: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal elektron tak berpasangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Dosis D (Gy) = k × (I_ganda / massa_pelet). Langkah: bandingkan sinyal terhadap kurva kalibrasi terstandar NIST/IAEA.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik elektron tak berpasangan diambil kasus yang memuat elektron tak berpasangan, lalu elektron tak berpasangan dikerjakan mengikuti pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data elektron tak berpasangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga elektron tak berpasangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Sinyal pelet alanina dengan massa 100 mg meningkat tepat 10 kali lipat ketika dosis serap naik dari 1 kGy menjadi 10 kGy. Latihan: Mengapa alanina cocok untuk arsip bukti dosis? Kunci: Radikal yang terbentuk sangat stabil hingga bertahun-tahun.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik elektron tak berpasangan. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai elektron tak berpasangan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang elektron tak berpasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Standar ISO/ASTM 51607.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai elektron tak berpasangan" sebagai bekal masuk; tanpa bekal itu, elektron tak berpasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang elektron tak berpasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan mekanisme di balik elektron tak berpasangan dengan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Aplikasi praktis klinis dan industri. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang elektron tak berpasangan</h3></summary>
+  <summary><h3>D. Deteksi makanan iradiasi (tulang, biji, dan bumbu)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan elektron tak berpasangan secara tepat dalam rangkaian mekanisme di balik elektron tak berpasangan. Pada akhir subbab, pembaca sanggup membedakan elektron tak berpasangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik elektron tak berpasangan.</p>
+  <p>Menerapkan metode resmi EN 1786/1787 untuk menguji apakah bahan pangan pernah disinari gamma guna pengawetan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang elektron tak berpasangan dalam mekanisme di balik elektron tak berpasangan</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Tulang dan kulit kerang menyimpan radikal CO_2•⁻ dalam hidroksiapatit</li>
+    <li>Biji-bijian dan selulosa menampilkan garis satelit samping khas</li>
+    <li>Hasil bertahan selama masa simpan makanan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti elektron tak berpasangan sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Unsur istilah yang menyusunnya (elektron tak berpasangan) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik elektron tak berpasangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Matriks padat kering seperti tulang ayam atau cangkang udang memerangkap radikal akibat radiasi secara permanen sehingga jejak iradiasi mudah dilacak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur elektron tak berpasangan diringkas oleh pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi elektron tak berpasangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Muncul sinyal asimetris khas g_⊥ ≈ 2,002 dan g_∥ ≈ 1,998 pada tulang teriradiasi. Langkah: bandingkan terhadap sampel kontrol tak teriradiasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus elektron tak berpasangan dari awal sampai akhir: rumusan soal, penerapan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm pada elektron tak berpasangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data elektron tak berpasangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang elektron tak berpasangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Sinyal kuat radikal CO_2•⁻ pada tulang ikan beku langsung membuktikan produk pernah menjalani proses sterilisasi radiasi. Latihan: Mengapa daging lunak berair tanpa tulang sulit diuji langsung? Kunci: Radikal dalam air cepat meluruh.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik elektron tak berpasangan. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait elektron tak berpasangan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan elektron tak berpasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Standar pengawasan keamanan pangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait elektron tak berpasangan" sebagai bekal masuk; tanpa bekal itu, elektron tak berpasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan elektron tak berpasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem orde ikatan setengah kali (nb-na); He2 berorde nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil elektron tak berpasangan sebagai bahan mentahnya.</p>
+  <p>Menghubungkan EPR dengan industri pangan. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan elektron tak berpasangan</h3></summary>
+  <summary><h3>E. Dosimetri retrospektif pada email gigi dan kuku</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan elektron tak berpasangan secara tepat dalam rangkaian mekanisme di balik elektron tak berpasangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil elektron tak berpasangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan pengukuran paparan radiasi masa lalu menggunakan radikal stabil dalam hidroksiapatit email gigi manusia.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan elektron tak berpasangan dalam mekanisme di balik elektron tak berpasangan</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Email gigi memiliki struktur kristal padat mirip tulang</li>
+    <li>Dosis radiasi tersimpan selama puluhan tahun</li>
+    <li>Sensitivitas mencapai ambang 0,1 Gy pada kecelakaan radiasi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah elektron tak berpasangan, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Istilah penyusunnya — elektron tak berpasangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik elektron tak berpasangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dalam kecelakaan nuklir atau radiasi industri, pengukuran EPR pada email gigi membantu rekonstruksi dosis paparan korban secara akurat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks elektron tak berpasangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada elektron tak berpasangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tinggi sinyal CO_2•⁻ setelah pengurangan latar belakang organik. Langkah: gunakan prosedur ekstraksi/pemisahan tanpa merusak email.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik elektron tak berpasangan yang memuat elektron tak berpasangan: diketahui dan ditanyakan ditulis lebih dulu, pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP diterapkan pada elektron tak berpasangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada elektron tak berpasangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada elektron tak berpasangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Metode ini berhasil memetakan distribusi dosis korban bencana radiasi berpuluh tahun setelah kejadian. Latihan: Zat mineral apa di email gigi yang memerangkap radikal radiasi? Kunci: Hidroksiapatit (radikal CO_2•⁻).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik elektron tak berpasangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang elektron tak berpasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup aplikasi biologi radiasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang elektron tak berpasangan" sebagai bekal masuk; tanpa bekal itu, elektron tak berpasangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik elektron tak berpasangan untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang zeeman split". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada elektron tak berpasangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menunjukkan daya guna luar biasa EPR. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Batas keabsahan uraian tentang zeeman split</h2></summary>
+<summary><h2>Bab 11: Pengantar Pulsed EPR dan Aplikasi Lanjutan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Spektroskopi EPR: Electron Spin Resonance untuk Radikal" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Spektroskopi). Isi bab bergerak melalui pengertian zeeman split dan kedudukannya dalam bab ini; Mekanisme zeeman split langkah demi langkah; Penerapan zeeman split pada kasus nyata; Batas keabsahan dan kegagalan model zeeman split. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang zeeman split sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memberikan gambaran ringkas tentang teknik EPR berpulsa untuk menembus batas resolusi spektrum kontinu.</p>
 
   <details>
-  <summary><h3>A. Pengertian zeeman split dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Konsep pulsa π/2 dan gema spin elektron (spin echo)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian batas keabsahan uraian tentang zeeman split. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok zeeman split tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan prinsip pembangkitan gema spin Hahn (π/2 - τ - π - τ - echo) menggunakan pulsa gelombang mikro nanodetik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian zeeman split dalam batas keabsahan uraian tentang zeeman split</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pulsa π/2 memiringkan magnetisasi ke bidang xy</li>
+    <li>Pulsa π membalik fasa spin untuk memfokuskan kembali pelebaran tak homogen</li>
+    <li>Mengukur T_2 dan T_1 secara langsung tanpa efek saturasi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: zeeman split dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Pembaca dikenalkan pada kosakata pokoknya — zeeman split — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang zeeman split, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pulsed EPR memisahkan informasi waktu relaksasi dari lebar garis tak homogen sehingga memberikan akurasi pengukuran dinamika yang jauh lebih tinggi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada zeeman split bertumpu pada pakem cabang ini: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal zeeman split dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>M_echo(2τ) ∝ exp(-2τ / T_m). Langkah: variasikan jarak τ antar pulsa untuk mendapatkan kurva peluruhan fasa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang zeeman split diambil kasus yang memuat zeeman split, lalu zeeman split dikerjakan mengikuti pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data zeeman split dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga zeeman split harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada T_m = 2 μs, amplitudo gema spin menyusut ke 1/e (36,8%) saat 2τ = 2 μs (τ = 1 μs). Latihan: Berapa amplitudo saat τ = 2 μs? Kunci: e^-2 = 13,5%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang zeeman split. Ruang subbab berikutnya ("Mekanisme zeeman split langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan singkat pengantar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, zeeman split meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang zeeman split. Ke depan, hasilnya diteruskan ke "Mekanisme zeeman split langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang zeeman split dengan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi gambaran instrumen modern. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme zeeman split langkah demi langkah</h3></summary>
+  <summary><h3>B. ESEEM untuk mendeteksi inti magnetik sangat lemah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian batas keabsahan uraian tentang zeeman split. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok zeeman split tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memanfaatkan modulasi selubung gema spin untuk menyingkap kopling hiperfine kecil yang tersembunyi di dalam lebar garis CW.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme zeeman split langkah demi langkah dalam batas keabsahan uraian tentang zeeman split</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Transformasi Fourier kurva modulasi mengungkap frekuensi Larmor inti</li>
+    <li>Sangat peka terhadap deuterium (²H) dan nitrogen (¹⁴N)</li>
+    <li>Menentukan jarak ligan di sekitar ion logam</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti zeeman split sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (zeeman split) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang zeeman split umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>ESEEM mengubah osilasi kecil pada peluruhan gema spin menjadi puncak spektrum frekuensi tajam seperti NMR.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur zeeman split diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi zeeman split pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>f_modulasi berkaitan dengan ν_I dan konstanta A. Langkah: gunakan pulsa pendek agar eksitasi pita lebar memicu interferensi transisi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus zeeman split dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada zeeman split, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data zeeman split yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang zeeman split dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: ESEEM mampu memastikan keberadaan satu molekul air (²H_2O) yang berkoordinasi di sisi aktif enzim meski tidak terlihat di CW-EPR. Latihan: Apa singkatan ESEEM? Kunci: Electron Spin-Echo Envelope Modulation.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang zeeman split. Ruang subbab sebelumnya ("Pengertian zeeman split dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan zeeman split pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya tingkat konseptual.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian zeeman split dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan zeeman split pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil zeeman split sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada zeeman split rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang zeeman split. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Wawasan riset lanjutan. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan zeeman split pada kasus nyata</h3></summary>
+  <summary><h3>C. DEER / PELDOR untuk mengukur jarak nanometer</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian batas keabsahan uraian tentang zeeman split. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil zeeman split dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan teknik gema elektron ganda untuk mengukur jarak antara dua spin label nitroksida dalam rentang 1,5-8 nm.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan zeeman split pada kasus nyata dalam batas keabsahan uraian tentang zeeman split</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gaya dipol antar dua spin ∝ 1/r³</li>
+    <li>Pulsa pompa pada frekuensi kedua menggeser fasa spin pengamat</li>
+    <li>Akurasi jarak mencapai ±0,1 nm pada makromolekul</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: zeeman split dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Istilah penyusunnya — zeeman split — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang zeeman split. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>DEER bertindak seperti penggaris kuantum skala nanometer yang mampu memetakan pelipatan protein dan rantai polimer beku.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada zeeman split bertumpu pada pakem cabang ini: holografi merekam amplitudo dan fase sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal zeeman split dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>ν_dip = 52,04 MHz·nm³ / r³. Langkah: ukur frekuensi osilasi sinyal gema lalu hitung jarak r.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang zeeman split diambil kasus yang memuat zeeman split, lalu zeeman split dikerjakan mengikuti pakem orde ikatan setengah kali (nb-na); He2 berorde nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data zeeman split dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga zeeman split harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Jika ν_dip = 6,5 MHz, maka r³ = 52,04 / 6,5 = 8,0 ⇒ r = 2,00 nm. Latihan: Hitung ν_dip bila jarak dua spin adalah 4,00 nm. Kunci: 0,81 MHz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang zeeman split. Ruang subbab sebelumnya ("Mekanisme zeeman split langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sangat populer di biofisika struktural.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme zeeman split langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang zeeman split dengan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada zeeman split, kekeliruan khas pembaca adalah tertukar antara zeeman split dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menunjukkan kekuatan modern resonansi spin. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model zeeman split</h3></summary>
+  <summary><h3>D. EPR Imaging (EPRI) untuk pemetaan spasial radikal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian batas keabsahan uraian tentang zeeman split. Pada akhir subbab, pembaca sanggup membedakan zeeman split dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang zeeman split.</p>
+  <p>Menjelaskan penambahan gradien medan magnet linier guna mengubah frekuensi/medan resonansi menjadi koordinat posisi 2D/3D.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang zeeman split</li>
-    <li>Pokok kegagalan model zeeman split pada subbab ini</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Sama seperti prinsip MRI tetapi untuk spin elektron</li>
+    <li>Memetakan distribusi oksigen (oximetry) di dalam tumor</li>
+    <li>Memetakan kedalaman degradasi UV pada pelapis polimer</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: zeeman split dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — zeeman split — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang zeeman split, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>EPRI menggabungkan sensitivitas radikal dengan lokasi spasial sehingga menunjukkan titik tepat kerusakan oksidatif pada benda padat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada zeeman split bertumpu pada pakem cabang ini: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal zeeman split dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>ΔB = G · x. Langkah: tingkatkan kekuatan gradien G untuk mempertajam resolusi spasial.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang zeeman split diambil kasus yang memuat zeeman split, lalu zeeman split dikerjakan mengikuti pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data zeeman split dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga zeeman split harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Gradien G = 100 mT/m memisahkan dua sampel berjarak 1 mm sebesar 0,10 mT. Latihan: Berapa pemisahan medan untuk jarak 3 mm? Kunci: 0,30 mT.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang zeeman split. Ruang subbab sebelumnya ("Penerapan zeeman split pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan singkat pemetaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan zeeman split pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang zeeman split dengan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan keseragaman prinsip fisika. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang zeeman split</h3></summary>
+  <summary><h3>E. Ringkasan perbandingan CW-EPR vs Pulsed EPR</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian batas keabsahan uraian tentang zeeman split. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok zeeman split tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan kelebihan kemudahan dan biaya CW-EPR terhadap kekuatan informasi struktural Pulsed EPR.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang zeeman split dalam batas keabsahan uraian tentang zeeman split</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>CW-EPR: ekonomis, suhu ruang, ideal untuk sampel berumur panjang dan kuantifikasi</li>
+    <li>Pulsed EPR: butuh suhu kriogenik, mahal, unggul untuk relaksasi dan jarak nm</li>
+    <li>Keduanya saling melengkapi dalam laboratorium modern</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah zeeman split, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Pembaca dikenalkan pada kosakata pokoknya — zeeman split — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang zeeman split, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk sebagian besar analisis rutin polimer, radiasi, dan identifikasi radikal bebas, CW-EPR X-band tetap menjadi pilihan utama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks zeeman split.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada zeeman split, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Cek kebutuhan: (1) identifikasi g/A/kuantifikasi → CW; (2) jarak nm / interaksi lemah → Pulsed. Langkah: mulai selalu dengan CW-EPR.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang zeeman split yang memuat zeeman split: diketahui dan ditanyakan ditulis lebih dulu, pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 diterapkan pada zeeman split baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada zeeman split diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada zeeman split, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Semua standar dosimetri alanina dan uji makanan iradiasi memakai CW-EPR karena sederhana dan sangat berulang. Latihan: Mengapa Pulsed EPR umumnya butuh pendinginan kriogenik? Kunci: Agar waktu relaksasi T_2 cukup panjang dibanding lebar pulsa nanodetik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang zeeman split. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model zeeman split") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup kajian lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model zeeman split" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan zeeman split</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian batas keabsahan uraian tentang zeeman split. Pada akhir subbab, pembaca sanggup membedakan zeeman split dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang zeeman split.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan zeeman split dalam batas keabsahan uraian tentang zeeman split</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti zeeman split sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Unsur istilah yang menyusunnya (zeeman split) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang zeeman split umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur zeeman split diringkas oleh pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi zeeman split pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus zeeman split dari awal sampai akhir: rumusan soal, penerapan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP pada zeeman split, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data zeeman split yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang zeeman split dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang zeeman split. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang zeeman split") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang zeeman split" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil zeeman split sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada zeeman split rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang zeeman split. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam zeeman split</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian batas keabsahan uraian tentang zeeman split. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil zeeman split dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam zeeman split dalam batas keabsahan uraian tentang zeeman split</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: zeeman split dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Pembaca dikenalkan pada kosakata pokoknya — zeeman split — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang zeeman split, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada zeeman split bertumpu pada pakem cabang ini: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal zeeman split dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang zeeman split diambil kasus yang memuat zeeman split, lalu zeeman split dikerjakan mengikuti pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data zeeman split dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga zeeman split harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang zeeman split. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan zeeman split" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang zeeman split untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada zeeman split". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang zeeman split dengan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Beralih ke sintesis analisis di Bab 12-19. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Parameter penentu dan sensitivitasnya pada zeeman split</h2></summary>
+<summary><h2>Bab 12: Protokol Persiapan Sampel dan Pemilihan Tabung EPR</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Spektroskopi EPR: Electron Spin Resonance untuk Radikal" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Spektroskopi). Isi bab bergerak melalui penerapan zeeman split pada kasus nyata; Salah tafsir yang lazim mengenai zeeman split; Pertanyaan terbuka terkait zeeman split; Sejarah singkat pemahaman tentang zeeman split. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada zeeman split sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan teknik preparasi sampel cair, padat, dan gas agar menghasilkan sinyal maksimal tanpa merusak faktor Q rongga.</p>
 
   <details>
-  <summary><h3>A. Penerapan zeeman split pada kasus nyata</h3></summary>
+  <summary><h3>A. Pemilihan tabung kuarsa murni bebas paramagnetik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada zeeman split. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai zeeman split — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan alasan kaca borosilikat biasa tidak cocok dipakai karena mengandung pengotor Fe³⁺ dan memberikan sinyal palsu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan zeeman split pada kasus nyata dalam parameter penentu dan sensitivitasnya pada zeeman split</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gunakan tabung Suprasil (high-purity synthetic quartz)</li>
+    <li>Diameter luar standar X-band: 4 mm untuk padat/pelarut nonpolar</li>
+    <li>Pastikan tabung kosong diuji terlebih dahulu (blanko tabung)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah zeeman split, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — zeeman split — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada zeeman split, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pengotor logam transisi di dalam kaca biasa sering menghasilkan sinyal besar di sekitar g = 2 dan g = 4 yang menutupi analit sampel.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks zeeman split.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada zeeman split, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Cek baseline tabung kosong sebelum mengisi sampel. Langkah: hindari menyentuh area aktif tabung dengan jari berminyak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada zeeman split yang memuat zeeman split: diketahui dan ditanyakan ditulis lebih dulu, pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan diterapkan pada zeeman split baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada zeeman split diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada zeeman split, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Tabung kaca soda biasa memberi sinyal lebar Fe³⁺ raksasa, sementara kuarsa Suprasil memberikan baseline datar bersih. Latihan: Berapa diameter luar tabung sampel standar X-band untuk pelarut nonpolar? Kunci: 4 mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada zeeman split dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Panduan praktis lab.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, zeeman split meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada zeeman split. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada zeeman split ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencegah artefak latar belakang. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai zeeman split</h3></summary>
+  <summary><h3>B. Penanganan sampel berair dengan flat cell dan kapiler</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada zeeman split. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai zeeman split — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Meminimalkan serapan dielektrik air terhadap komponen medan listrik E_1 gelombang mikro.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai zeeman split dalam parameter penentu dan sensitivitasnya pada zeeman split</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Air memiliki konstanta dielektrik besar yang menyerap panas gelombang mikro</li>
+    <li>Gunakan sel datar (flat cell) atau tabung kapiler ID 1 mm</li>
+    <li>Posisikan sampel tepat di bidang simpul E_1 rongga</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah zeeman split, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (zeeman split) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada zeeman split umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dengan menekan ketebalan lapisan air di bawah 0,3 mm, faktor kualitas Q tetap terjaga sehingga analisis biologis berjalan sensitif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks zeeman split.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada zeeman split, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Kapasitas volume flat cell tipikal ~100-150 μL. Langkah: jaga tidak ada gelembung udara di jendela ukur.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada zeeman split yang memuat zeeman split: diketahui dan ditanyakan ditulis lebih dulu, pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR diterapkan pada zeeman split baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada zeeman split diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada zeeman split, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Mengganti tabung 4 mm berisi air (Q anjlok dan gagal tuning) menjadi kapiler 1 mm memulihkan Q dan menghasilkan sinyal tajam. Latihan: Mengapa pelarut heksana aman di tabung 4 mm sedangkan air tidak? Kunci: Konstanta dielektrik heksana sangat rendah (nonpolar).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada zeeman split. Ruang subbab sebelumnya ("Penerapan zeeman split pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Trik wajib analisis biologi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan zeeman split pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada zeeman split ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menjaga performa jembatan gelombang mikro. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait zeeman split</h3></summary>
+  <summary><h3>C. Teknik penghilangan oksigen (freeze-pump-thaw &amp; bubbling)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada zeeman split. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok zeeman split tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan cara mengeluarkan gas O_2 paramagnetik terlarut agar garis hiperfine menjadi setajam mungkin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait zeeman split dalam parameter penentu dan sensitivitasnya pada zeeman split</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Bubbling gas N_2 atau Ar selama 10-20 menit untuk larutan tak volatil</li>
+    <li>Siklus freeze-pump-thaw 3× untuk presisi riset tinggi</li>
+    <li>Segel rapat tabung agar oksigen udara tidak masuk kembali</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: zeeman split dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — zeeman split — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada zeeman split, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Oksigen atmosfer yang terlarut di dalam pelarut organik (hingga ~1-2 mM) cukup parah memperlebar garis EPR radikal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada zeeman split bertumpu pada pakem cabang ini: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal zeeman split dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Amati penyempitan ΔB_pp setelah tiap siklus degassing. Langkah: jangan lupa mengganti penutup karet dengan tutup kedap udara.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada zeeman split diambil kasus yang memuat zeeman split, lalu zeeman split dikerjakan mengikuti pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data zeeman split dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga zeeman split harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada larutan nitroksida dalam toluena, degassing memulihkan resolusi pembelahan superhiperfine proton yang semula kabur. Latihan: Metode mana paling cocok untuk pelarut sangat mudah menguap? Kunci: Freeze-pump-thaw (mengurangi penguapan pelarut).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada zeeman split dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai zeeman split") dan subbab berikutnya ("Sejarah singkat pemahaman tentang zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Prosedur wajib resolusi tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai zeeman split" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada zeeman split dengan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Penerapan langsung Bab 6. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang zeeman split</h3></summary>
+  <summary><h3>D. Preparasi sampel polimer padat dan pengemasan bubuk</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada zeeman split. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok zeeman split tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menetapkan prosedur pemotongan, penyerbukan, dan tinggi pengisian seragam untuk kuantifikasi yang berulang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang zeeman split dalam parameter penentu dan sensitivitasnya pada zeeman split</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Tinggi pengisian optimum: ~10-20 mm tepat di pusat rongga</li>
+    <li>Gunakan ukuran partikel homogen dan hindari pengemasan miring</li>
+    <li>Hindari pemanasan berlebih saat menggiling (mencegah artefak mekanokimia)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti zeeman split sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Unsur istilah yang menyusunnya (zeeman split) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada zeeman split umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Sensitivitas rongga TE_102 memuncak di bagian tengah dan merosot menuju ujung atas/bawah sehingga posisi ketinggian sampel harus seragam.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur zeeman split diringkas oleh pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi zeeman split pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>I ∝ sin²(π z / L) sepanjang rongga. Langkah: selalu tandai garis tengah dan gunakan penyangga posisi konstan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus zeeman split dari awal sampai akhir: rumusan soal, penerapan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm pada zeeman split, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data zeeman split yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang zeeman split dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Mengisi sampel polimer setinggi 15 mm dengan massa terukur 20 mg memungkinkan perbandingan presisi antar batch radiasi. Latihan: Apa bahaya menggiling plastik terlalu cepat saat preparasi? Kunci: Memicu panas dan pemutusan ikatan mekanokimia palsu.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada zeeman split. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait zeeman split") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kunci presisi dosimetri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait zeeman split" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil zeeman split sebagai bahan mentahnya.</p>
+  <p>Menjamin keterulangan kuantitatif. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan zeeman split</h3></summary>
+  <summary><h3>E. Pengukuran suhu rendah dengan kriostat nitrogen/helium</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada zeeman split. Pada akhir subbab, pembaca sanggup membedakan zeeman split dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada zeeman split.</p>
+  <p>Menguraikan langkah pembekuan cepat (flash freezing) sampel larutan ke dalam nitrogen cair 77 K untuk menangkap radikal transien.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan zeeman split dalam parameter penentu dan sensitivitasnya pada zeeman split</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pembekuan cepat mencegah kristalisasi es merusak struktur</li>
+    <li>Menaikkan sinyal melalui faktor Boltzmann 1/T</li>
+    <li>Wajib menjaga kelembapan tidak mengembun di rongga</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti zeeman split sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Unsur istilah yang menyusunnya (zeeman split) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada zeeman split umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pembekuan kriogenik menghentikan peluruhan radikal labil sekaligus memperlambat relaksasi ion logam transisi agar teramati jelas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur zeeman split diringkas oleh pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi zeeman split pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Rasio sinyal ideal: I(77 K) / I(300 K) ≈ 3,9 (bila belum jenuh). Langkah: kurangi daya gelombang mikro saat suhu turun karena T_1 memanjang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus zeeman split dari awal sampai akhir: rumusan soal, penerapan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P pada zeeman split, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data zeeman split yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang zeeman split dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Banyak kompleks Fe³⁺ dan Cu²⁺ hampir tak terlihat di suhu kamar karena T_1 sangat pendek, tetapi memberi sinyal kuat tajam di 10-77 K. Latihan: Mengapa daya microwave wajib diturunkan saat mendinginkan sampel radikal organik? Kunci: T_1 memanjang sehingga sangat mudah saturasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada zeeman split. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang zeeman split" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada zeeman split untuk dipakai pada bab berikutnya, "Pendalaman: g-factor". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil zeeman split sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada zeeman split rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada zeeman split. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem orde ikatan setengah kali (nb-na); He2 berorde nol, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Standar operasional suhu rendah. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Pendalaman: g-factor</h2></summary>
+<summary><h2>Bab 13: Validasi, Kalibrasi, dan Kuantifikasi Spin</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Spektroskopi EPR: Electron Spin Resonance untuk Radikal" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Spektroskopi). Isi bab bergerak melalui pengertian g-factor dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar g-factor; Mekanisme g-factor langkah demi langkah; Batas keabsahan dan kegagalan model g-factor. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: g-factor sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan perhitungan jumlah spin absolut serta prosedur QA/QC spektrometer EPR.</p>
 
   <details>
-  <summary><h3>A. Pengertian g-factor dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Pengukuran konsentrasi spin relatif terhadap standar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan g-factor secara tepat dalam rangkaian pendalaman: g-factor. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok g-factor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung konsentrasi radikal sampel [X] dari rasio double integral terhadap standar kalibrasi [S].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian g-factor dalam pendalaman: g-factor</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>[X] = [S] × (DI_X / DI_S) × (G_S / G_X) × (M_S / M_X) × √(P_S / P_X)</li>
+    <li>G = receiver gain; M = modulasi; P = daya</li>
+    <li>Valid hanya jika kedua sampel terukur di luar zona saturasi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah g-factor, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Unsur istilah yang menyusunnya (g-factor) diurai lebih dulu, sebab kekeliruan pada pendalaman: g-factor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Rumus rasio standar mengoreksi perbedaan setelan instrumen apabila sampel dan standar tidak diukur pada gain atau daya identik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks g-factor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada g-factor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Selalu samakan tabung, volume, posisi, dan suhu untuk hasil terakurat. Langkah: verifikasi nilai Q tidak berubah drastis antar kedua tabung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: g-factor yang memuat g-factor: diketahui dan ditanyakan ditulis lebih dulu, pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm diterapkan pada g-factor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada g-factor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada g-factor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Bila DI_X = 2 DI_S dan seluruh setelan instrumen sama, maka [X] = 2 [S]. Latihan: Jika receiver gain sampel dinaikkan 2 kali lipat untuk DI tampak sama, berapa rasio asli [X]/[S]? Kunci: 0,5.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: g-factor. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar g-factor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Persamaan baku EPR kuantitatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, g-factor meletakkan bekal bagi seluruh rangkaian pendalaman: g-factor. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar g-factor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjamin akurasi dosimetri. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar g-factor</h3></summary>
+  <summary><h3>B. Koreksi faktor pengisian (filling factor) dan Q</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan g-factor secara tepat dalam rangkaian pendalaman: g-factor. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok g-factor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengompensasi perbedaan tinggi kolom atau penyerapan dielektrik antara tabung standar dan sampel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam pendalaman: g-factor</li>
-    <li>Pokok hubungan dasar g-factor pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Faktor Q diukur dari lebar kurva dip</li>
+    <li>Filling factor η bergantung volume sampel di area aktif</li>
+    <li>Standar internal (mis. ruby) mengoreksi variasi Q otomatis</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah g-factor, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Pembaca dikenalkan pada kosakata pokoknya — g-factor — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: g-factor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Saat menganalisis sampel dengan kelembapan bervariasi, perubahan kecil faktor Q bisa menggeser hasil kuantifikasi hingga 20% bila tidak dikoreksi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks g-factor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada g-factor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Sinyal_asli = Sinyal_ukur / (Q × η). Langkah: letakkan kristal rubi tetap di dinding rongga sebagai pemantau Q real-time.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: g-factor yang memuat g-factor: diketahui dan ditanyakan ditulis lebih dulu, pakem orde ikatan setengah kali (nb-na); He2 berorde nol diterapkan pada g-factor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada g-factor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada g-factor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Bila memasukkan sampel baru menurunkan Q dari 4000 ke 3200 (-20%), maka nilai double integral harus dikalikan 1,25 untuk koreksi. Latihan: Apa tanda visual penurunan Q di layar tuning? Kunci: Kurva dip menjadi lebih dangkal dan lebar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: g-factor. Ruang subbab sebelumnya ("Pengertian g-factor dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme g-factor langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Standar laboratorium presisi tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian g-factor dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, g-factor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme g-factor langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada g-factor ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghindari bias sistematis. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme g-factor langkah demi langkah</h3></summary>
+  <summary><h3>C. Uji kurva saturasi daya (power saturation curve)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan g-factor secara tepat dalam rangkaian pendalaman: g-factor. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok g-factor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memetakan log(I/√P) terhadap log(P) untuk menemukan daya operasi aman maksimum tanpa saturasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme g-factor langkah demi langkah dalam pendalaman: g-factor</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Daerah linear: I/√P bernilai datar (konstan)</li>
+    <li>Saat saturasi dimulai: I/√P mulai menurun tajam</li>
+    <li>Pilih daya minimal 6 dB di bawah titik belok saturasi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: g-factor dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Unsur istilah yang menyusunnya (g-factor) diurai lebih dulu, sebab kekeliruan pada pendalaman: g-factor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Memilih daya yang terlalu tinggi memang menambah sinyal sesaat tetapi merusak linearitas perhitungan spin dan melebarkan garis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada g-factor bertumpu pada pakem cabang ini: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal g-factor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>P_1/2 adalah daya ketika sinyal turun separuh dari ekstrapolasi linearnya. Langkah: ukur 6-8 tingkat daya dari 0,02 mW hingga 20 mW.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: g-factor diambil kasus yang memuat g-factor, lalu g-factor dikerjakan mengikuti pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data g-factor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga g-factor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Bila kurva I/√P datar dari 0,05-1,0 mW lalu turun pada 2 mW, maka analisis kuantitatif wajib dijalankan di ≤ 0,5 mW. Latihan: Bagaimana bentuk plot I terhadap √P di daerah bebas saturasi? Kunci: Garis lurus melalui titik asal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: g-factor. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar g-factor") dan subbab berikutnya ("Batas keabsahan dan kegagalan model g-factor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Wajib untuk setiap jenis radikal baru.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar g-factor" sebagai bekal masuk; tanpa bekal itu, g-factor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model g-factor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan pendalaman: g-factor dengan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada g-factor, kekeliruan khas pembaca adalah tertukar antara g-factor dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mencegah galat fatal pada kuantifikasi. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model g-factor</h3></summary>
+  <summary><h3>D. Batas deteksi absolut dan minimum konsentrasi spin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan g-factor secara tepat dalam rangkaian pendalaman: g-factor. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok g-factor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung jumlah spin minimum (S/N = 3) yang masih dapat dideteksi oleh instrumen X-band.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: g-factor</li>
-    <li>Pokok kegagalan model g-factor pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Batas tipikal CW-EPR X-band: ~10^10-10^11 spin/G</li>
+    <li>Dalam larutan 100 μL setara konsentrasi ~1-10 nM</li>
+    <li>Dapat ditingkatkan dengan akumulasi pemindaian (signal averaging)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: g-factor dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — holografi merekam amplitudo dan fase sekaligus. Unsur istilah yang menyusunnya (g-factor) diurai lebih dulu, sebab kekeliruan pada pendalaman: g-factor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Karena derau acak berkurang seiring akar jumlah pemindaian, mengulang 16 kali scan menaikkan rasio S/N sebesar 4 kali lipat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada g-factor bertumpu pada pakem cabang ini: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal g-factor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>S/N ∝ √N_scan. Langkah: seimbangkan waktu akuisisi dengan kestabilan radikal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: g-factor diambil kasus yang memuat g-factor, lalu g-factor dikerjakan mengikuti pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data g-factor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga g-factor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Jika 1 scan memberi S/N = 2, butuh 9 scan agar S/N naik 3× menjadi 6. Latihan: Berapa kali scan diperlukan untuk meningkatkan S/N sebesar 5 kali lipat? Kunci: 25 scan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: g-factor. Ruang subbab sebelumnya ("Mekanisme g-factor langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait g-factor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metrik evaluasi performa alat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme g-factor langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, g-factor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait g-factor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan pendalaman: g-factor dengan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memastikan batas deteksi aplikasi. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait g-factor</h3></summary>
+  <summary><h3>E. Pengurangan baseline dan pemisahan artefak rongga</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan g-factor secara tepat dalam rangkaian pendalaman: g-factor. Pada akhir subbab, pembaca sanggup membedakan g-factor dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: g-factor.</p>
+  <p>Menjalankan prosedur pengurangan spektrum blanko kosong untuk membersihkan garis latar pengotor kecil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait g-factor dalam pendalaman: g-factor</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Rekam spektrum tabung kosong pada parameter identik</li>
+    <li>Kurangkan secara digital dari spektrum sampel</li>
+    <li>Jangan melakukan koreksi polinomial berlebihan pada puncak lebar</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti g-factor sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — g-factor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: g-factor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pengurangan baseline digital membersihkan kurva sebelum integrasi ganda sehingga meminimalkan kesalahan luas total.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur g-factor diringkas oleh pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi g-factor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>DI_bersih = DI(sampel) - DI(blanko). Langkah: selalu periksa bahwa hasil integrasi pertama kembali datar mendekati nol di kedua ujung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus g-factor dari awal sampai akhir: rumusan soal, penerapan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen pada g-factor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data g-factor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang g-factor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Baseline miring kecil 1% dapat memicu kesalahan integrasi ganda lebih dari 15% jika tidak dikoreksi. Latihan: Mengapa kurva integrasi pertama harus mendatar di kedua ujung jendela medan? Kunci: Menandakan seluruh ekor sinyal sudah tercakup penuh.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: g-factor. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model g-factor") dan subbab berikutnya ("Sejarah singkat pemahaman tentang g-factor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model g-factor" sebagai bekal masuk; tanpa bekal itu, g-factor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang g-factor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil g-factor sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang g-factor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan g-factor secara tepat dalam rangkaian pendalaman: g-factor. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok g-factor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang g-factor dalam pendalaman: g-factor</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti g-factor sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Istilah penyusunnya — g-factor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: g-factor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur g-factor diringkas oleh pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi g-factor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus g-factor dari awal sampai akhir: rumusan soal, penerapan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P pada g-factor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data g-factor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang g-factor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: g-factor dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait g-factor") dan subbab berikutnya ("Sintesis sementara mengenai g-factor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait g-factor" sebagai bekal masuk; tanpa bekal itu, g-factor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai g-factor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil g-factor sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai g-factor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan g-factor secara tepat dalam rangkaian pendalaman: g-factor. Pada akhir subbab, pembaca sanggup membedakan g-factor dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: g-factor.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai g-factor dalam pendalaman: g-factor</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dimensi hitung terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah g-factor, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — g-factor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: g-factor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks g-factor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada g-factor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: g-factor yang memuat g-factor: diketahui dan ditanyakan ditulis lebih dulu, pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen diterapkan pada g-factor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada g-factor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada g-factor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: g-factor. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang g-factor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang g-factor" sebagai bekal masuk; tanpa bekal itu, g-factor kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: g-factor untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada hiperfine splitting". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Siap menghadapi latihan interpretasi terpadu. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Besaran dan hubungan kunci pada hiperfine splitting</h2></summary>
+<summary><h2>Bab 14: Studi Kasus Interpretasi Spektrum Radikal Organik</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Spektroskopi EPR: Electron Spin Resonance untuk Radikal" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Spektroskopi). Isi bab bergerak melalui penerapan hiperfine splitting pada kasus nyata; Batas keabsahan dan kegagalan model hiperfine splitting; Salah tafsir yang lazim mengenai hiperfine splitting; Teknik pengukuran yang terkait dengan hiperfine splitting. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada hiperfine splitting sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih pembaca membaca spektrum nyata radikal alkil, aromatik, semikuinon, dan nitroksida dari puncak hingga struktur molekul.</p>
 
   <details>
-  <summary><h3>A. Penerapan hiperfine splitting pada kasus nyata</h3></summary>
+  <summary><h3>A. Identifikasi radikal metil (CH3•) dan etil (CH3CH2•)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian besaran dan hubungan kunci pada hiperfine splitting. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hiperfine splitting dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membaca pola kuartet 1:3:3:1 pada CH_3• dan dua belas garis pada CH_3CH_2• secara sistematis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan hiperfine splitting pada kasus nyata dalam besaran dan hubungan kunci pada hiperfine splitting</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>CH_3•: 3 H setara (I=1/2) ⇒ 4 garis, A=2,30 mT</li>
+    <li>CH_3CH_2•: 2 H_α (A=2,24 mT) dan 3 H_β (A=2,69 mT) ⇒ 12 garis</li>
+    <li>Keduanya memiliki g ≈ 2,0025 khas radikal karbon</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hiperfine splitting sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Unsur istilah yang menyusunnya (hiperfine splitting) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada hiperfine splitting umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Membandingkan pola jarak dan rasio intensitas mengonfirmasi keberadaan dan struktur radikal pendek.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hiperfine splitting diringkas oleh pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hiperfine splitting pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Rentang total = Σ (2 n_k I_k A_k). Langkah: hitung rentang dari ujung kiri ke ujung kanan puncak terluar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hiperfine splitting dari awal sampai akhir: rumusan soal, penerapan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 pada hiperfine splitting, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hiperfine splitting yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hiperfine splitting dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada CH_3•, rentang total = 3 × 2,30 = 6,90 mT. Latihan: Hitung rentang total radikal etil CH_3CH_2•. Kunci: 2(2,24) + 3(2,69) = 12,55 mT.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada hiperfine splitting. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Contoh klasik penguasaan Bab 4.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hiperfine splitting meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada hiperfine splitting. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model hiperfine splitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hiperfine splitting sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hiperfine splitting rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada hiperfine splitting. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengasah ketajaman pembacaan diagram pohon. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model hiperfine splitting</h3></summary>
+  <summary><h3>B. Radikal anion naftalena dan benzena</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian besaran dan hubungan kunci pada hiperfine splitting. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hiperfine splitting — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menerapkan aturan McConnell pada cincin aromatik simetris untuk mengonfirmasi delokalisasi π.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada hiperfine splitting</li>
-    <li>Pokok kegagalan model hiperfine splitting pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Benzena anion C_6H_6•⁻: 6 H setara ⇒ 7 garis (1:6:15:20:15:6:1)</li>
+    <li>Naftalena anion: 4 H_α (A=0,495 mT) + 4 H_β (A=0,183 mT) ⇒ 25 garis</li>
+    <li>Membuktikan simetri orbital molekul terendah (LUMO)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hiperfine splitting sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Unsur istilah yang menyusunnya (hiperfine splitting) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada hiperfine splitting umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pola simetris tinggi pada anion aromatik memberikan bukti visual langsung bentuk distribusi rapat spin yang diprediksi teori Hückel.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hiperfine splitting diringkas oleh pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hiperfine splitting pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>A_H = Q ρ_C (|Q| ≈ 2,3 mT). Langkah: jumlahkan kerapatan seluruh atom karbon untuk memverifikasi Σ ρ_C = 1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hiperfine splitting dari awal sampai akhir: rumusan soal, penerapan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP pada hiperfine splitting, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hiperfine splitting yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hiperfine splitting dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada naftalena, 4×(0,495/2,3) + 4×(0,183/2,3) = 0,86 + 0,32 ≈ 1,18 (mendekati 1, dikoreksi polarisasi spin). Latihan: Berapa garis yang muncul pada radikal dengan 4 proton setara? Kunci: 5 garis (1:4:6:4:1).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada hiperfine splitting. Ruang subbab sebelumnya ("Penerapan hiperfine splitting pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Jembatan ke Teori MO Buku 10.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan hiperfine splitting pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai hiperfine splitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hiperfine splitting sebagai bahan mentahnya.</p>
+  <p>Bukti nyata keberhasilan mekanika kuantum. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai hiperfine splitting</h3></summary>
+  <summary><h3>C. Radikal semikuinon sebagai indikator antioksidan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian besaran dan hubungan kunci pada hiperfine splitting. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hiperfine splitting — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menganalisis triplet/kuintet khas radikal semikuinon dengan g sedikit lebih tinggi (2,0045) akibat keterlibatan oksigen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai hiperfine splitting dalam besaran dan hubungan kunci pada hiperfine splitting</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>p-benzosemikuinon: 4 H setara ⇒ 5 garis (1:4:6:4:1), A=0,237 mT</li>
+    <li>g = 2,0046 lebih tinggi dari radikal karbon murni</li>
+    <li>Banyak dijumpai pada kopi, teh, dan melanin</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hiperfine splitting dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — holografi merekam amplitudo dan fase sekaligus. Unsur istilah yang menyusunnya (hiperfine splitting) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada hiperfine splitting umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Nilai g menengah 2,0046 bersama kopling kecil ~0,24 mT langsung membedakan radikal beroksigen ini dari radikal karbon biasa.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hiperfine splitting bertumpu pada pakem cabang ini: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hiperfine splitting dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Rentang total p-benzosemikuinon = 4 × 0,237 = 0,948 mT. Langkah: periksa ketajaman garis setelah degassing.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada hiperfine splitting diambil kasus yang memuat hiperfine splitting, lalu hiperfine splitting dikerjakan mengikuti pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hiperfine splitting dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hiperfine splitting harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Kehadiran kuartet/kuintet tajam di g = 2,0046 pada ekstrak teh hijau menunjukkan aktivitas antioksidan fenolik. Latihan: Mengapa nilai g semikuinon &gt; 2,0025? Kunci: Delokalisasi sebagian rapat spin ke atom oksigen (λ lebih besar).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada hiperfine splitting. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model hiperfine splitting") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Contoh relevan pangan dan biologi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model hiperfine splitting" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan hiperfine splitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada hiperfine splitting dengan pakem orde ikatan setengah kali (nb-na); He2 berorde nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada hiperfine splitting, kekeliruan khas pembaca adalah tertukar antara hiperfine splitting dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Penerapan nilai g Bab 3. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan hiperfine splitting</h3></summary>
+  <summary><h3>D. Radikal nitroksida dan efek pengikatan protein</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian besaran dan hubungan kunci pada hiperfine splitting. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hiperfine splitting — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membaca perubahan rasio tinggi tiga garis triplet TEMPO saat berpindah dari larutan bebas ke kondisi terikat makromolekul.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan hiperfine splitting dalam besaran dan hubungan kunci pada hiperfine splitting</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Bebas: triplet tajam simetris 1:1:1</li>
+    <li>Terikat parsial: garis kanan (medan tinggi) mengecil tajam</li>
+    <li>Terikat kaku: rentang melebar hingga ~6-7 mT</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hiperfine splitting sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Istilah penyusunnya — hiperfine splitting — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada hiperfine splitting. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Spektrum nitroksida berfungsi seperti pengukur kekentalan molekuler (nanoviscometer) di sekitar lokasi penempelan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hiperfine splitting diringkas oleh pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hiperfine splitting pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tentukan parameter 2A_zz (jarak puncak terluar pada spektrum kaku). Langkah: bandingkan 2A_zz terhadap mobilitas rantai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hiperfine splitting dari awal sampai akhir: rumusan soal, penerapan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen pada hiperfine splitting, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hiperfine splitting yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hiperfine splitting dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada TEMPO dalam air encer rentang 3,4 mT, sedangkan saat membeku kaku dalam membran lipid rentang melebar ke 6,8 mT. Latihan: Jika garis ketiga sangat rendah dibanding garis pertama, apakah gerak rotasi molekul cepat atau lambat? Kunci: Lambat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada hiperfine splitting dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai hiperfine splitting") dan subbab berikutnya ("Sintesis sementara mengenai hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aplikasi populer spin labeling.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai hiperfine splitting" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai hiperfine splitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hiperfine splitting sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hiperfine splitting rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada hiperfine splitting. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem holografi merekam amplitudo dan fase sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Koneksi ke dinamika polimer Bab 9. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai hiperfine splitting</h3></summary>
+  <summary><h3>E. Daftar periksa identifikasi radikal tak dikenal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian besaran dan hubungan kunci pada hiperfine splitting. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hiperfine splitting dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun alur kerja terpadu: cek wide sweep → nilai g → pola hiperfine → rentang total → uji daya &amp; oksigen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai hiperfine splitting dalam besaran dan hubungan kunci pada hiperfine splitting</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>1. Pastikan bukan sinyal pengotor tabung/logam</li>
+    <li>2. Hitung faktor g akurat</li>
+    <li>3. Bangun stick diagram hiperfine dan cek rasio intensitas</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hiperfine splitting dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Istilah penyusunnya — hiperfine splitting — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada hiperfine splitting. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pendekatan bertahap menghindarkan tebakan tergesa-gesa saat menghadapi campuran spesies dalam sampel nyata.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hiperfine splitting bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hiperfine splitting dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Cek: selalu ukur pula sampel kontrol blanko. Langkah: bandingkan nilai g dan A dengan basis data literatur EPR.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada hiperfine splitting diambil kasus yang memuat hiperfine splitting, lalu hiperfine splitting dikerjakan mengikuti pakem holografi merekam amplitudo dan fase sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hiperfine splitting dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hiperfine splitting harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Sinyal kuartet 1:2:2:1 di g = 2,0058 dengan A ≈ 1,49 mT dalam larutan DMPO langsung mengarah ke aduk DMPO-OH•. Latihan: Sebutkan dua parameter utama yang wajib dilaporkan untuk tiap radikal baru. Kunci: Faktor g dan konstanta kopling hiperfine A.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada hiperfine splitting. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rangkuman operasional interpretasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan hiperfine splitting" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada hiperfine splitting untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada zeeman split". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada hiperfine splitting dengan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 14. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Besaran dan hubungan kunci pada zeeman split</h2></summary>
+<summary><h2>Bab 15: Keselamatan Radiasi Gelombang Mikro dan Medan Magnet</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Spektroskopi EPR: Electron Spin Resonance untuk Radikal" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Spektroskopi). Isi bab bergerak melalui pengertian zeeman split dan kedudukannya dalam bab ini; Penerapan zeeman split pada kasus nyata; Batas keabsahan dan kegagalan model zeeman split; Salah tafsir yang lazim mengenai zeeman split. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada zeeman split sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan protokol keselamatan laboratorium saat mengoperasikan elektromagnet kuat dan sumber gelombang mikro.</p>
 
   <details>
-  <summary><h3>A. Pengertian zeeman split dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Bahaya medan magnet statis kuat terhadap implan dan kartu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian besaran dan hubungan kunci pada zeeman split. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai zeeman split — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menetapkan zona aman bagi pengguna alat pacu jantung, implan logam, serta benda feromagnetik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian zeeman split dalam besaran dan hubungan kunci pada zeeman split</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Medan 0,34-3,4 T menarik kuat alat logam (risiko proyektil)</li>
+    <li>Hapus pita magnetik kartu dan merusak jam mekanis</li>
+    <li>Batas aman umum 0,5 mT (5 G) untuk alat pacu jantung</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti zeeman split sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — zeeman split — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada zeeman split, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Meskipun medan X-band tidak sekuat MRI rumah sakit, jarak dekat kutub magnet tetap berpotensi membahayakan implan medis dan elektronik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur zeeman split diringkas oleh pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi zeeman split pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pasang rambu peringatan jelas pada batas 5 Gauss. Langkah: jauhkan gunting, obeng besi, dan telepon seluler dari sela magnet.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus zeeman split dari awal sampai akhir: rumusan soal, penerapan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR pada zeeman split, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data zeeman split yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang zeeman split dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Jarak aman dari tepi elektromagnet X-band berpendingin air biasanya sekitar 0,5-1 meter. Latihan: Berapa batas aman medan statis bagi pengguna alat pacu jantung? Kunci: 0,5 mT (5 G).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada zeeman split. Ruang subbab berikutnya ("Penerapan zeeman split pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Standar K3 wajib lab.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, zeeman split meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada zeeman split. Ke depan, hasilnya diteruskan ke "Penerapan zeeman split pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil zeeman split sebagai bahan mentahnya.</p>
+  <p>Keselamatan dasar operator. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan zeeman split pada kasus nyata</h3></summary>
+  <summary><h3>B. Keselamatan paparan gelombang mikro dan kebocoran pandu gelombang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian besaran dan hubungan kunci pada zeeman split. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok zeeman split tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memastikan seluruh sambungan waveguide tertutup rapat guna mencegah kebocoran energi RF/microwave.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan zeeman split pada kasus nyata dalam besaran dan hubungan kunci pada zeeman split</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Daya bridge X-band umumnya ≤ 200 mW (cukup rendah tetapi jaga jarak)</li>
+    <li>Periksa kerapatan baut flensa pandu gelombang</li>
+    <li>Jangan menatap langsung ke bukaan waveguide aktif</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti zeeman split sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Unsur istilah yang menyusunnya (zeeman split) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada zeeman split umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pencegahan kebocoran gelombang mikro menjaga keselamatan mata operator sekaligus menstabilkan pengukuran dari interferensi luar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur zeeman split diringkas oleh pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi zeeman split pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan detektor kebocoran microwave bila membuka atau merawat sambungan. Langkah: selalu matikan daya ke posisi &#x27;standby&#x27; sebelum mencabut kabel RF.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus zeeman split dari awal sampai akhir: rumusan soal, penerapan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan pada zeeman split, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data zeeman split yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang zeeman split dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pengukuran EPR standar bekerja pada daya &lt; 2 mW di rongga sehingga sangat aman bila sistem tertutup rapat. Latihan: Posisi mana yang wajib dipilih pada jembatan sebelum mengganti sampel? Kunci: Standby / Tune daya rendah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada zeeman split dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian zeeman split dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Prosedur pengoperasian aman.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian zeeman split dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem orde ikatan setengah kali (nb-na); He2 berorde nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil zeeman split sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada zeeman split rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada zeeman split. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mencegah kecelakaan kecil laboratorium. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model zeeman split</h3></summary>
+  <summary><h3>C. Penanganan kriogen nitrogen cair dan helium cair</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian besaran dan hubungan kunci pada zeeman split. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai zeeman split — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menetapkan prosedur sarung tangan kriogenik, kacamata pelindung, dan ventilasi ruang untuk mencegah asfiksia.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada zeeman split</li>
-    <li>Pokok kegagalan model zeeman split pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>N_2 cair bersuhu 77 K (-196°C) memicu luka bakar dingin seketika</li>
+    <li>Penguapan 1 L N_2 cair menghasilkan ~700 L gas N_2 (risiko kekurangan O_2)</li>
+    <li>Gunakan selalu pelindung wajah saat menuang</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti zeeman split sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — zeeman split — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada zeeman split, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kriogen sangat vital untuk EPR suhu rendah namun menuntut disiplin ventilasi agar kadar oksigen ruang tetap di atas 19,5%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur zeeman split diringkas oleh pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi zeeman split pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Ekspansi gas N_2 cair : gas ≈ 1 : 700. Langkah: jangan pernah menutup rapat labu Dewar bertekanan tanpa katup pelepas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus zeeman split dari awal sampai akhir: rumusan soal, penerapan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis pada zeeman split, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data zeeman split yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang zeeman split dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Tumpahan 5 L N_2 cair di ruang kecil tanpa ventilasi dapat mengisi ~3,5 m³ gas nitrogen dan menggeser oksigen. Latihan: Berapa suhu didih nitrogen cair pada 1 atm? Kunci: 77 K (-196°C).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada zeeman split. Ruang subbab sebelumnya ("Penerapan zeeman split pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>K3 kriogenik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan zeeman split pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil zeeman split sebagai bahan mentahnya.</p>
+  <p>Relevan untuk Bab 12. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai zeeman split</h3></summary>
+  <summary><h3>D. Keselamatan kimia radikal dan pelarut mudah terbakar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian besaran dan hubungan kunci pada zeeman split. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil zeeman split dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengelola reagen seperti DPPH, pelarut toluena/heksana, dan sampel iradiasi di dalam lemari asam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai zeeman split dalam besaran dan hubungan kunci pada zeeman split</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gunakan sarung tangan nitril saat menyiapkan DPPH dan DMPO</li>
+    <li>Simpan pelarut organik volatil jauh dari sumber panas magnet</li>
+    <li>Tangani sampel gas beracun (NO) dalam ruang tertutup</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah zeeman split, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Pembaca dikenalkan pada kosakata pokoknya — zeeman split — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada zeeman split, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Disiplin keselamatan kimia melindungi operator dari paparan pelarut dan reagen pembentuk radikal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks zeeman split.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada zeeman split, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Cek SDS (Lembar Data Keselamatan) setiap bahan kimia sebelum masuk lab EPR. Langkah: tutup rapat vial dan beri label lengkap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada zeeman split yang memuat zeeman split: diketahui dan ditanyakan ditulis lebih dulu, pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen diterapkan pada zeeman split baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada zeeman split diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada zeeman split, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Memastikan catu daya elektromagnet memiliki pendingin air berjalan lancar mencegah panas berlebih dekat pelarut. Latihan: Mengapa toluena berpotensi bahaya kebakaran dekat alat elektronik? Kunci: Uap mudah terbakar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada zeeman split. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model zeeman split") dan subbab berikutnya ("Pertanyaan terbuka terkait zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>K3 kimia umum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model zeeman split" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada zeeman split ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melengkapi panduan kerja aman. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait zeeman split</h3></summary>
+  <summary><h3>E. Daftar periksa sebelum memulai sesi pengukuran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian besaran dan hubungan kunci pada zeeman split. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai zeeman split — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merangkum verifikasi air pendingin, daya, keamanan magnet, dan tabung blanko sebelum eksperimen berjalan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait zeeman split dalam besaran dan hubungan kunci pada zeeman split</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>1. Nyalakan pendingin air (chiller) elektromagnet lebih dulu</li>
+    <li>2. Cek tidak ada benda feromagnetik di dekat kutub</li>
+    <li>3. Pemanasan jembatan 20-30 menit sebelum kalibrasi DPPH</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: zeeman split dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Unsur istilah yang menyusunnya (zeeman split) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada zeeman split umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kebiasaan pengecekan 2 menit sebelum pengukuran mencegah kerusakan elektromagnet mahal dan menjamin data stabil sejak menit pertama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada zeeman split bertumpu pada pakem cabang ini: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal zeeman split dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Catat suhu air pendingin, frekuensi bridge, dan Q harian dalam logbook. Langkah: matikan bertahap sesuai urutan kebalikan saat selesai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada zeeman split diambil kasus yang memuat zeeman split, lalu zeeman split dikerjakan mengikuti pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data zeeman split dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga zeeman split harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Menyalakan magnet tanpa aliran air pendingin dapat memicu alarm panas dan merusak lilitan dalam hitungan menit. Latihan: Apa yang harus dinyalakan lebih dulu, elektromagnet atau water chiller? Kunci: Water chiller.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada zeeman split dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai zeeman split" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada zeeman split untuk dipakai pada bab berikutnya, "Keterkaitan g-factor dengan bahasan lain di buku ini". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada zeeman split dengan pakem orde ikatan setengah kali (nb-na); He2 berorde nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Standar operasional laboratorium. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Keterkaitan g-factor dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 16: Pemecahan Masalah (Troubleshooting) Spektrometer EPR</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Spektroskopi EPR: Electron Spin Resonance untuk Radikal" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Spektroskopi). Isi bab bergerak melalui pengertian g-factor dan kedudukannya dalam bab ini; Mekanisme g-factor langkah demi langkah; Bukti, data, dan contoh pendukung g-factor; Penerapan g-factor pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan g-factor dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyediakan panduan diagnostik cepat untuk mengatasi hilangnya sinyal, gagal tuning, dan artefak bentuk garis.</p>
 
   <details>
-  <summary><h3>A. Pengertian g-factor dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Gagal mencapai critical coupling saat tuning</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan g-factor secara tepat dalam rangkaian keterkaitan g-factor dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil g-factor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menelusuri penyebab kurva dip dangkal atau hilang akibat sampel basah berlebih, tabung retak, atau iris macet.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian g-factor dalam keterkaitan g-factor dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Periksa kandungan air/polaritas pelarut sampel</li>
+    <li>Ganti tabung 4 mm ke kapiler 1 mm atau flat cell</li>
+    <li>Periksa posisi fisik sampel di pusat rongga</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: g-factor dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Istilah penyusunnya — g-factor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan g-factor dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Mayoritas kegagalan tuning disebabkan oleh serapan dielektrik sampel yang terlalu besar sehingga menghisap habis energi rongga.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada g-factor bertumpu pada pakem cabang ini: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal g-factor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Uji: keluarkan tabung sampel lalu ulangi tuning rongga kosong; bila normal, masalah pasti di sampel. Langkah: keringkan bagian luar tabung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan g-factor dengan bahasan lain di buku ini diambil kasus yang memuat g-factor, lalu g-factor dikerjakan mengikuti pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data g-factor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga g-factor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Tetesan air di permukaan luar tabung cukup untuk menjatuhkan Q dan menggagalkan penguncian AFC. Latihan: Langkah pertama paling cepat untuk membedakan rusak bridge vs masalah sampel? Kunci: Lepas sampel dan coba tune rongga kosong.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan g-factor dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Mekanisme g-factor langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Panduan meja teknisi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, g-factor meletakkan bekal bagi seluruh rangkaian keterkaitan g-factor dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Mekanisme g-factor langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan keterkaitan g-factor dengan bahasan lain di buku ini dengan pakem orde ikatan setengah kali (nb-na); He2 berorde nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memangkas waktu troubleshooting. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme g-factor langkah demi langkah</h3></summary>
+  <summary><h3>B. Sinyal sangat lemah atau hilang sama sekali</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan g-factor secara tepat dalam rangkaian keterkaitan g-factor dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil g-factor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengecek kesalahan frekuensi, jendela medan terlalu sempit, saturasi daya, atau radikal sudah meluruh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme g-factor langkah demi langkah dalam keterkaitan g-factor dengan bahasan lain di buku ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; kerangka kerja terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Lakukan pemindaian lebar (wide sweep) 50-500 mT</li>
+    <li>Cek apakah daya microwave terlalu tinggi (saturasi)</li>
+    <li>Uji kembali dengan standar DPPH untuk memastikan alat sehat</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti g-factor sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Unsur istilah yang menyusunnya (g-factor) diurai lebih dulu, sebab kekeliruan pada keterkaitan g-factor dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Memverifikasi instrumen dengan sampel DPPH dalam 1 menit langsung memastikan masalah berasal dari sampel atau dari perangkat keras.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur g-factor diringkas oleh pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi g-factor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Cek parameter: phase = 0°, modulasi sesuai ΔB_pp, gain cukup. Langkah: selalu siapkan tabung DPPH referensi permanen di dekat alat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus g-factor dari awal sampai akhir: rumusan soal, penerapan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR pada g-factor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data g-factor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang g-factor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Jika DPPH memberi sinyal normal tetapi sampel kosong, kemungkinan radikal sampel sudah habis bereaksi atau konsentrasinya di bawah LOD. Latihan: Jika sinyal hilang saat daya dinaikkan, fenomena apa yang mungkin terjadi? Kunci: Saturasi daya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan g-factor dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian g-factor dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung g-factor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Diagnostik cepat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian g-factor dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, g-factor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung g-factor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil g-factor sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada g-factor rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan g-factor dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem holografi merekam amplitudo dan fase sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyelamatkan waktu eksperimen. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung g-factor</h3></summary>
+  <summary><h3>C. Garis terdistorsi, melebar, atau tampak asimetris</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan g-factor secara tepat dalam rangkaian keterkaitan g-factor dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok g-factor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membedakan distorsi over-modulation, salah fase detektor, waktu konstan terlalu lambat, dan pelebaran oksigen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam keterkaitan g-factor dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung g-factor pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Over-modulation: amplitudo modulasi &gt; 1/3 ΔB_pp</li>
+    <li>Fase salah: campuran kurva absorpsi dan dispersi</li>
+    <li>Sweep terlalu cepat dibanding time constant (TC)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah g-factor, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Pembaca dikenalkan pada kosakata pokoknya — g-factor — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan g-factor dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Setiap kesalahan pengaturan instrumen meninggalkan jejak bentuk garis yang sangat khas dan mudah diperbaiki.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks g-factor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada g-factor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Syarat kecepatan sapuan: t_sweep ≥ 10 × TC × (lebar_scan / ΔB_pp). Langkah: perkecil TC atau perlambat waktu sapuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan g-factor dengan bahasan lain di buku ini yang memuat g-factor: diketahui dan ditanyakan ditulis lebih dulu, pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding diterapkan pada g-factor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada g-factor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada g-factor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Puncak tajam menjadi condong ke arah sapuan jika waktu konstan terlalu besar dibanding kecepatan sweep. Latihan: Bagaimana cara memperbaiki spektrum turunan yang bentuknya mencampur dispersi? Kunci: Setel ulang fase detektor (phase 0°).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan g-factor dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme g-factor langkah demi langkah") dan subbab berikutnya ("Penerapan g-factor pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Panduan visual bentuk garis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme g-factor langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, g-factor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan g-factor pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Kunci spektrum berkualitas publikasi. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan g-factor pada kasus nyata</h3></summary>
+  <summary><h3>D. Baseline miring atau derau periodik 50/60 Hz</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan g-factor secara tepat dalam rangkaian keterkaitan g-factor dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan g-factor dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan g-factor dengan bahasan lain di buku ini.</p>
+  <p>Menangani gangguan grounding listrik, getaran mekanis tabung sampel, dan gelembung air di flat cell.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan g-factor pada kasus nyata dalam keterkaitan g-factor dengan bahasan lain di buku ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pastikan penyangga tabung terkunci kencang (bebas getar)</li>
+    <li>Cek kabel konektor BNC dan pentanahan listrik</li>
+    <li>Keringkan embun air di luar pipa pendingin</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti g-factor sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Unsur istilah yang menyusunnya (g-factor) diurai lebih dulu, sebab kekeliruan pada keterkaitan g-factor dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Derau periodik dan baseline miring sangat mengganggu akurasi integrasi ganda saat menghitung konsentrasi spin.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur g-factor diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi g-factor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Matikan kipas bergetar kuat di dekat rongga selama akuisisi sensitivitas tinggi. Langkah: jalankan scan blanko dengan posisi identik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus g-factor dari awal sampai akhir: rumusan soal, penerapan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen pada g-factor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data g-factor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang g-factor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Tabung sampel tipis yang bergetar ditiup aliran gas nitrogen menimbulkan modulasi posisi dan derau tajam di layar. Latihan: Apa dampak baseline miring pada nilai double integral? Kunci: Memicu galat besar luas total.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan g-factor dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung g-factor") dan subbab berikutnya ("Batas keabsahan dan kegagalan model g-factor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pemeliharaan kualitas data.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung g-factor" sebagai bekal masuk; tanpa bekal itu, g-factor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model g-factor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem orde ikatan setengah kali (nb-na); He2 berorde nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil g-factor sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada g-factor rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan g-factor dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mendukung Bab 13. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model g-factor</h3></summary>
+  <summary><h3>E. Ringkasan daftar kesalahan umum interpretasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan g-factor secara tepat dalam rangkaian keterkaitan g-factor dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai g-factor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengingatkan jebakan membaca sumbu medan terbalik, salah hitung I inti, atau lupa memeriksa pengotor Mn²⁺.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan g-factor dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model g-factor pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Ingat: medan rendah = g tinggi; medan tinggi = g rendah</li>
+    <li>Jangan mengabaikan pengotor Fe³⁺/Mn²⁺ sampel padat</li>
+    <li>Selalu laporkan ν, B_0, daya, modulasi, dan suhu</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: g-factor dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (g-factor) diurai lebih dulu, sebab kekeliruan pada keterkaitan g-factor dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dokumentasi lengkap parameter akuisisi memungkinkan peneliti lain mengulang dan memverifikasi hasil spektrum dengan tepat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada g-factor bertumpu pada pakem cabang ini: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal g-factor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Periksa ulang rumus g = 71,4484 × ν(GHz) / B(mT). Langkah: simpan file data mentah sebelum integrasi atau penghalusan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan g-factor dengan bahasan lain di buku ini diambil kasus yang memuat g-factor, lalu g-factor dikerjakan mengikuti pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data g-factor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga g-factor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Menghaluskan (smoothing) spektrum terlalu berat dapat menghilangkan pembelahan hiperfine kecil yang sebenarnya penting. Latihan: Apakah garis di sisi kiri (medan rendah) memiliki g lebih besar atau lebih kecil daripada garis kanan? Kunci: Lebih besar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan g-factor dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan g-factor pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam g-factor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 16.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan g-factor pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, g-factor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam g-factor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan keterkaitan g-factor dengan bahasan lain di buku ini dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam g-factor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan g-factor secara tepat dalam rangkaian keterkaitan g-factor dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai g-factor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam g-factor dalam keterkaitan g-factor dengan bahasan lain di buku ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah g-factor, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Istilah penyusunnya — g-factor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan g-factor dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks g-factor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada g-factor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan g-factor dengan bahasan lain di buku ini yang memuat g-factor: diketahui dan ditanyakan ditulis lebih dulu, pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP diterapkan pada g-factor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada g-factor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada g-factor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan g-factor dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model g-factor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model g-factor" sebagai bekal masuk; tanpa bekal itu, g-factor kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan g-factor dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Keterkaitan zeeman split dengan bahasan lain di buku ini". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Disiplin pelaporan ilmiah. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Keterkaitan zeeman split dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 17: Aplikasi Tambahan pada Katalisis dan Ilmu Material</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Spektroskopi EPR: Electron Spin Resonance untuk Radikal" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Spektroskopi). Isi bab bergerak melalui bukti, data, dan contoh pendukung zeeman split; Salah tafsir yang lazim mengenai zeeman split; Pertanyaan terbuka terkait zeeman split; Teknik pengukuran yang terkait dengan zeeman split. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan zeeman split dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas contoh pemanfaatan EPR di luar polimer dan radiasi, yaitu cacat kristal oksida dan situs aktif katalis logam.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung zeeman split</h3></summary>
+  <summary><h3>A. Deteksi kekosongan oksigen (oxygen vacancies) pada TiO2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian keterkaitan zeeman split dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok zeeman split tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengenali sinyal g ≈ 2,003 dari elektron yang terperangkap di cacat kisi fotokatalis semikonduktor.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam keterkaitan zeeman split dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung zeeman split pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>TiO_2 stoikiometrik sempurna bersifat diamagnetik</li>
+    <li>Kekosongan oksigen menangkap elektron membentuk pusat Ti³⁺ (g ≈ 1,96-1,99) atau F-center (g ≈ 2,003)</li>
+    <li>Berkorelasi langsung dengan aktivitas fotokatalitik</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti zeeman split sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Unsur istilah yang menyusunnya (zeeman split) diurai lebih dulu, sebab kekeliruan pada keterkaitan zeeman split dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>EPR adalah teknik paling sensitif untuk memetakan cacat titik paramagnetik yang meningkatkan efisiensi pemisahan muatan pada fotokatalis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur zeeman split diringkas oleh pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi zeeman split pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Suhu rendah (77 K) sering diperlukan untuk mengamati sinyal Ti³⁺ secara jelas. Langkah: bandingkan katalis sebelum dan sesudah perlakuan termal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus zeeman split dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada zeeman split, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data zeeman split yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang zeeman split dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Munculnya sinyal Ti³⁺ kuat di g = 1,98 menandakan meningkatnya cacat kisi pada TiO_2 tereduksi. Latihan: Mengapa TiO_2 murni tanpa cacat tidak memberi sinyal EPR? Kunci: Ion Ti⁴⁺ (3d⁰) bersifat diamagnetik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan zeeman split dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Contoh luas di riset energi terbarukan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, zeeman split meletakkan bekal bagi seluruh rangkaian keterkaitan zeeman split dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil zeeman split sebagai bahan mentahnya.</p>
+  <p>Melengkapi kajian material padat. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai zeeman split</h3></summary>
+  <summary><h3>B. Karakterisasi situs aktif katalis Cu dan V dalam zeolit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian keterkaitan zeeman split dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok zeeman split tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memanfaatkan pola hiperfine g_∥ untuk menentukan bilangan koordinasi ion logam pada pori katalis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai zeeman split dalam keterkaitan zeeman split dengan bahasan lain di buku ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Cu²⁺ (I=3/2) menunjukkan 4 garis aksial g_∥</li>
+    <li>VO²⁺ (I=7/2) menunjukkan 8 garis khas vanadil</li>
+    <li>Perubahan nilai g_∥ dan A_∥ saat gas pereaksi masuk</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah zeeman split, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — zeeman split — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan zeeman split dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Perubahan posisi spektrum EPR secara in-situ menyingkap cara ligan atau molekul gas menempel langsung ke pusat aktif katalis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks zeeman split.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada zeeman split, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Perbandingan rasio g_∥ / A_∥ (satuan cm) menilai distorsi simetri lokal. Langkah: lakukan pengukuran sebelum dan sesudah adsorpsi gas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan zeeman split dengan bahasan lain di buku ini yang memuat zeeman split: diketahui dan ditanyakan ditulis lebih dulu, pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis diterapkan pada zeeman split baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada zeeman split diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada zeeman split, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada katalis vanadil VO²⁺, 8 garis teratur langsung terpisah jelas karena spin inti ⁵¹V bernilai I = 7/2 (2I+1 = 8). Latihan: Berapa banyak garis hiperfine yang diharapkan dari 1 inti ⁵¹V (I=7/2)? Kunci: 8 garis.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan zeeman split dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung zeeman split") dan subbab berikutnya ("Pertanyaan terbuka terkait zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aplikasi penting kimia permukaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung zeeman split" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada zeeman split ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Penerapan langsung Bab 7. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait zeeman split</h3></summary>
+  <summary><h3>C. Deteksi radikal karbon dan kokas pada katalis terdeaktivasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian keterkaitan zeeman split dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok zeeman split tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memantau pembentukan deposit karbon (coke) paramagnetik yang menyumbat pori katalis industri minyak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait zeeman split dalam keterkaitan zeeman split dengan bahasan lain di buku ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kokas karbon menghasilkan satu garis tunggal sempit di g ≈ 2,0028</li>
+    <li>Intensitas garis naik seiring lama pemakaian katalis</li>
+    <li>Hilang setelah proses regenerasi pembakaran oksigen</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti zeeman split sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Pembaca dikenalkan pada kosakata pokoknya — zeeman split — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan zeeman split dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jumlah spin pada garis tunggal kokas berbanding lurus dengan tingkat keracunan katalis padat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur zeeman split diringkas oleh pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi zeeman split pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Cek rasio sinyal kokas terhadap sinyal logam aktif. Langkah: gunakan standar referensi untuk pemantauan kuantitatif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus zeeman split dari awal sampai akhir: rumusan soal, penerapan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP pada zeeman split, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data zeeman split yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang zeeman split dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Kenaikan intensitas sinyal g = 2,0028 hingga 10 kali menandakan katalis cracking sudah jenuh deposit karbon. Latihan: Berapa perkiraan nilai g dari deposit karbon kokas? Kunci: ~2,0028 (dekat elektron bebas).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan zeeman split dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai zeeman split") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aplikasi praktis petrokimia.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai zeeman split" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil zeeman split sebagai bahan mentahnya.</p>
+  <p>Menunjukkan fleksibilitas CW-EPR. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan zeeman split</h3></summary>
+  <summary><h3>D. Cacat radiasi pada semikonduktor dan kaca optik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian keterkaitan zeeman split dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil zeeman split dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengamati pusat warna (color centers) dan elektron terperangkap pada silikon maupun kuarsa teriradiasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan zeeman split dalam keterkaitan zeeman split dengan bahasan lain di buku ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pusat E&#x27; pada SiO_2 (silikon berikatan gantung, g ≈ 2,0005)</li>
+    <li>Pusat P_b di antarmuka Si/SiO_2 menurunkan performa transistor</li>
+    <li>Digunakan untuk memantau keandalan chip antariksa</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah zeeman split, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Pembaca dikenalkan pada kosakata pokoknya — zeeman split — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan zeeman split dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>EPR mampu mengidentifikasi cacat atomik tunggal yang menentukan degradasi optik maupun listrik material elektronik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks zeeman split.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada zeeman split, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pengukuran sering dilakukan pada 4-77 K untuk resolusi optimal. Langkah: cocokkan parameter g dan A terhadap tabel cacat kristal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan zeeman split dengan bahasan lain di buku ini yang memuat zeeman split: diketahui dan ditanyakan ditulis lebih dulu, pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis diterapkan pada zeeman split baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada zeeman split diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada zeeman split, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pembentukan pusat E&#x27; pada serat optik akibat radiasi gamma menyebabkan pelemahan sinyal transmisi cahaya. Latihan: Unsur apa yang terperangkap pada cacat pusat E&#x27; kuarsa? Kunci: Elektron gantung pada atom silikon.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan zeeman split dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait zeeman split") dan subbab berikutnya ("Sintesis sementara mengenai zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Koneksi ke fisika zat padat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait zeeman split" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada zeeman split ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menunjukkan peran EPR di industri elektronik. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai zeeman split</h3></summary>
+  <summary><h3>E. Penandaan bahan dan identifikasi batu permata/geologi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian keterkaitan zeeman split dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok zeeman split tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengenal pemanfaatan EPR untuk penanggalan kuarsa geologi serta identifikasi intan sintetis vs alami.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai zeeman split dalam keterkaitan zeeman split dengan bahasan lain di buku ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Pengotor nitrogen (pusat P1) pada intan memberi triplet khas</li>
+    <li>Radiasi alamiah menciptakan radikal terperangkap proporsional umur batuan</li>
+    <li>Metode non-destruktif menjaga keutuhan spesimen</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti zeeman split sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Pembaca dikenalkan pada kosakata pokoknya — zeeman split — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan zeeman split dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Karena sifatnya yang tidak merusak sampel, EPR ideal untuk menganalisis benda arkeologi, geologi, dan permata bernilai tinggi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur zeeman split diringkas oleh pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi zeeman split pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Dosis total / laju dosis tahunan = taksiran umur sampel. Langkah: kalibrasi ulang dengan iradiasi tambahan terkontrol.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus zeeman split dari awal sampai akhir: rumusan soal, penerapan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen pada zeeman split, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data zeeman split yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang zeeman split dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Intan tipe Ib sintetis menampilkan tiga garis tajam khas dari pengotor nitrogen substitusional tunggal. Latihan: Apa keunggulan utama EPR untuk analisis sampel geologi/permata? Kunci: Non-destruktif (sampel tidak hancur).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan zeeman split dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Wawasan lintas disiplin.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan zeeman split" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan zeeman split dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Elektron tak berpasangan". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil zeeman split sebagai bahan mentahnya.</p>
+  <p>Menutup Bab 17. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Elektron tak berpasangan</h2></summary>
+<summary><h2>Bab 18: Studi Kasus Soal Hitungan Terpadu EPR</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Spektroskopi EPR: Electron Spin Resonance untuk Radikal" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Spektroskopi). Isi bab bergerak melalui bukti, data, dan contoh pendukung elektron tak berpasangan; Pertanyaan terbuka terkait elektron tak berpasangan; Sejarah singkat pemahaman tentang elektron tak berpasangan; Teknik pengukuran yang terkait dengan elektron tak berpasangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan elektron tak berpasangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyatukan perhitungan faktor g, konversi medan-frekuensi, konstanta hiperfine, Boltzmann, dan kuantifikasi spin.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung elektron tak berpasangan</h3></summary>
+  <summary><h3>A. Latihan penentuan faktor g dan posisi medan resonansi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan elektron tak berpasangan secara tepat dalam rangkaian elektron tak berpasangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil elektron tak berpasangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung secara bolak-balik antara ν, B_res, dan faktor g dengan ketelitian 4 angka desimal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam elektron tak berpasangan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung elektron tak berpasangan pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Rumus: g = 71,4484 × ν(GHz) / B_res(mT)</li>
+    <li>Konversi 1 T = 1000 mT = 10.000 G</li>
+    <li>Bandingkan hasil dengan standar DPPH (2,0036)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: elektron tak berpasangan dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Unsur istilah yang menyusunnya (elektron tak berpasangan) diurai lebih dulu, sebab kekeliruan pada elektron tak berpasangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Ketepatan konversi satuan adalah keterampilan wajib pertama dalam mengerjakan analisis spektrum EPR.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada elektron tak berpasangan bertumpu pada pakem cabang ini: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal elektron tak berpasangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Cek: selalu pastikan ν dalam GHz dan B dalam mT pada konstanta 71,4484. Langkah: bulatkan akhir ke 4 desimal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi elektron tak berpasangan diambil kasus yang memuat elektron tak berpasangan, lalu elektron tak berpasangan dikerjakan mengikuti pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data elektron tak berpasangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga elektron tak berpasangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada ν = 9,450 GHz dan B_res = 337,2 mT, g = 71,4484 × 9,450 / 337,2 = 2,0023. Latihan: Hitung B_res (mT) untuk g = 2,015 pada ν = 9,450 GHz. Kunci: 335,1 mT.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam elektron tak berpasangan. Ruang subbab berikutnya ("Pertanyaan terbuka terkait elektron tak berpasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji penguasaan Bab 2-3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, elektron tak berpasangan meletakkan bekal bagi seluruh rangkaian elektron tak berpasangan. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait elektron tak berpasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan elektron tak berpasangan dengan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghindari kesalahan faktor 10 satuan Gauss vs mT. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Pertanyaan terbuka terkait elektron tak berpasangan</h3></summary>
+  <summary><h3>B. Latihan konversi satuan hiperfine mT, G, dan MHz</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan elektron tak berpasangan secara tepat dalam rangkaian elektron tak berpasangan. Pada akhir subbab, pembaca sanggup membedakan elektron tak berpasangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam elektron tak berpasangan.</p>
+  <p>Mengonversi konstanta kopling hiperfine A secara akurat sesuai nilai g lokal spesies.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait elektron tak berpasangan dalam elektron tak berpasangan</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>A(MHz) = 13,9962 × g × A(mT)</li>
+    <li>Pada g = 2,0023 ⇒ 1 mT = 28,025 MHz = 10 G</li>
+    <li>Gunakan selalu nilai g aktual bila jauh dari 2,0</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah elektron tak berpasangan, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Istilah penyusunnya — elektron tak berpasangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam elektron tak berpasangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Konversi satuan tepat sangat penting saat membandingkan data eksperimen CW dengan literatur teori kuantum atau data ENDOR/ESEEM.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks elektron tak berpasangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada elektron tak berpasangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>A(MHz) = 28,025 × (g / 2,0023) × A(mT). Langkah: jangan lupa mengalikan rasio g/g_e bila ion logam memiliki g = 2,2.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang elektron tak berpasangan yang memuat elektron tak berpasangan: diketahui dan ditanyakan ditulis lebih dulu, pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P diterapkan pada elektron tak berpasangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada elektron tak berpasangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada elektron tak berpasangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Untuk radikal karbon (g=2,0025) dengan A = 1,70 mT, A(MHz) = 47,65 MHz. Latihan: Hitung A(MHz) untuk ion Cu²⁺ (g=2,25) dengan A = 16,0 mT. Kunci: 503,9 MHz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini elektron tak berpasangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung elektron tak berpasangan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang elektron tak berpasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji penguasaan Bab 4.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung elektron tak berpasangan" sebagai bekal masuk; tanpa bekal itu, elektron tak berpasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang elektron tak berpasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Presisi angka lintas literatur. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang elektron tak berpasangan</h3></summary>
+  <summary><h3>C. Latihan analisis stick diagram dan rumus McConnell</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan elektron tak berpasangan secara tepat dalam rangkaian elektron tak berpasangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai elektron tak berpasangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merekontruksi struktur radikal dan kerapatan spin lokal dari jumlah garis, rasio tinggi, serta jarak puncak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang elektron tak berpasangan dalam elektron tak berpasangan</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gunakan 2nI+1 untuk mencocokkan jumlah puncak</li>
+    <li>Verifikasi rentang total dari puncak paling kiri ke kanan</li>
+    <li>Hitung ρ_C = |A_H|/2,3 mT</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti elektron tak berpasangan sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Pembaca dikenalkan pada kosakata pokoknya — elektron tak berpasangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di elektron tak berpasangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Keterampilan menerjemahkan data angka ke gambar struktur elektronik merupakan puncak kompetensi spektrum larutan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur elektron tak berpasangan diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi elektron tak berpasangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Σ ρ_C ≈ 1 pada cincin karbon murni. Langkah: mulai analisis dari rasio puncak terkecil di kedua ujung spektrum.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus elektron tak berpasangan dari awal sampai akhir: rumusan soal, penerapan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis pada elektron tak berpasangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data elektron tak berpasangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang elektron tak berpasangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Spektrum 7 garis simetris (1:6:15:20:15:6:1) dengan jarak seragam 0,375 mT mengarah ke 6 H setara (ρ_C = 0,163 tiap karbon). Latihan: Berapa garis yang tampak untuk 4 proton setara? Kunci: 5 garis (1:4:6:4:1).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam elektron tak berpasangan. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait elektron tak berpasangan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan elektron tak berpasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji penguasaan Bab 4 &amp; 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait elektron tak berpasangan" sebagai bekal masuk; tanpa bekal itu, elektron tak berpasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan elektron tak berpasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil elektron tak berpasangan sebagai bahan mentahnya.</p>
+  <p>Keterampilan inti praktisi. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan elektron tak berpasangan</h3></summary>
+  <summary><h3>D. Latihan perhitungan dosis radiasi dan konsentrasi spin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan elektron tak berpasangan secara tepat dalam rangkaian elektron tak berpasangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok elektron tak berpasangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung dosis serap alanina dan jumlah spin sampel dari perbandingan double integral standar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan elektron tak berpasangan dalam elektron tak berpasangan</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>D = D_std × (DI_sampel / DI_std) × (m_std / m_sampel)</li>
+    <li>Koreksi gain, modulasi, dan √P</li>
+    <li>Verifikasi tidak terjadi saturasi daya</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti elektron tak berpasangan sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — elektron tak berpasangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam elektron tak berpasangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Perhitungan kuantitatif yang bersih memungkinkan EPR digunakan sebagai alat metrologi radiasi resmi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur elektron tak berpasangan diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi elektron tak berpasangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pastikan seluruh besaran berada dalam satuan yang sepadan. Langkah: tulis faktor koreksi satu per satu dalam tabel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus elektron tak berpasangan dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada elektron tak berpasangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data elektron tak berpasangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang elektron tak berpasangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pelet alanina standar (100 mg, 5 kGy) memberi DI = 200; pelet uji (120 mg) memberi DI = 480 pada setelan identik ⇒ D = 5 × (480/200) × (100/120) = 10,0 kGy. Latihan: Hitung dosis jika DI pelet uji 120 mg adalah 240. Kunci: 5,0 kGy.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam elektron tak berpasangan. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang elektron tak berpasangan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam elektron tak berpasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji penguasaan Bab 10 &amp; 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang elektron tak berpasangan" sebagai bekal masuk; tanpa bekal itu, elektron tak berpasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam elektron tak berpasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil elektron tak berpasangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada elektron tak berpasangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam elektron tak berpasangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Aplikasi langsung rumah sakit/industri. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam elektron tak berpasangan</h3></summary>
+  <summary><h3>E. Latihan estimasi populasi Boltzmann dan peningkatan sinyal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan elektron tak berpasangan secara tepat dalam rangkaian elektron tak berpasangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil elektron tak berpasangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung perubahan sensitivitas sinyal ketika suhu diturunkan atau frekuensi pita dinaikkan dari X ke W-band.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam elektron tak berpasangan dalam elektron tak berpasangan</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>ΔN/N ∝ ν / T</li>
+    <li>Kenaikan dari 300 K ke 75 K menaikkan ΔN/N faktor 4</li>
+    <li>Kenaikan dari X-band (9,5 GHz) ke W-band (95 GHz) menaikkan faktor 10</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti elektron tak berpasangan sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Unsur istilah yang menyusunnya (elektron tak berpasangan) diurai lebih dulu, sebab kekeliruan pada elektron tak berpasangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Estimasi cepat ini membantu merencanakan apakah sampel berkadar sangat rendah memerlukan fasilitas kriostat atau medan tinggi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur elektron tak berpasangan diringkas oleh pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi elektron tak berpasangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Rasio Sinyal = (ν_2 / ν_1) × (T_1 / T_2). Langkah: asumsikan Q dan jumlah spin tetap sama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus elektron tak berpasangan dari awal sampai akhir: rumusan soal, penerapan pakem orde ikatan setengah kali (nb-na); He2 berorde nol pada elektron tak berpasangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data elektron tak berpasangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang elektron tak berpasangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Menggabungkan pindah ke Q-band (35 vs 9,5 GHz) dan pendinginan ke 77 K (vs 300 K) menaikkan faktor Boltzmann sebesar 3,68 × 3,90 = 14,3 kali. Latihan: Berapa faktor kenaikan jika hanya pindah dari 300 K ke 100 K di X-band? Kunci: 3 kali.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini elektron tak berpasangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan elektron tak berpasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji penguasaan Bab 1-2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan elektron tak berpasangan" sebagai bekal masuk; tanpa bekal itu, elektron tak berpasangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal elektron tak berpasangan untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami zeeman split". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil elektron tak berpasangan sebagai bahan mentahnya.</p>
+  <p>Menutup Bab 18. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 19: Perbandingan pendekatan dalam memahami zeeman split</h2></summary>
+<summary><h2>Bab 19: Sintesis Spektroskopi EPR dan Jembatan ke Fluoresensi</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Spektroskopi EPR: Electron Spin Resonance untuk Radikal" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Spektroskopi). Isi bab bergerak melalui pengertian zeeman split dan kedudukannya dalam bab ini; Mekanisme zeeman split langkah demi langkah; Penerapan zeeman split pada kasus nyata; Salah tafsir yang lazim mengenai zeeman split. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami zeeman split sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup ini merangkum seluruh keunggulan spektroskopi EPR serta mengantar pembaca menuju spektroskopi fluoresensi (Buku 49).</p>
 
   <details>
-  <summary><h3>A. Pengertian zeeman split dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Matriks ringkas parameter kunci EPR</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian perbandingan pendekatan dalam memahami zeeman split. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil zeeman split dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyatukan arti fisis g, A, ΔB_pp, D, T_1, dan T_2 dalam satu panduan rujukan cepat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian zeeman split dalam perbandingan pendekatan dalam memahami zeeman split</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>g: jenis atom &amp; lingkungan elektronik lokal</li>
+    <li>A: identitas dan jumlah inti tetangga (struktur)</li>
+    <li>ΔB_pp / T_2: mobilitas, viskositas, dan kadar oksigen</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti zeeman split sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — zeeman split — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami zeeman split. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Memahami enam parameter utama ini sudah cukup untuk menafsirkan mayoritas spektrum EPR di bidang fisika, kimia, material, dan biologi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur zeeman split diringkas oleh pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi zeeman split pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>H_spin = μ_B B·g·S + S·A·I + S·D·S. Langkah: identifikasi suku mana yang dominan pada spektrum target.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus zeeman split dari awal sampai akhir: rumusan soal, penerapan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 pada zeeman split, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data zeeman split yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang zeeman split dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada radikal bebas organik dalam larutan encer, cukup fokus pada g dan A; pada padatan triplet, tambahkan D. Latihan: Parameter mana yang paling sensitif terhadap kehadiran oksigen terlarut? Kunci: Lebar garis ΔB_pp (relaksasi T_2).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami zeeman split. Ruang subbab berikutnya ("Mekanisme zeeman split langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ringkasan teoretis inti.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, zeeman split meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami zeeman split. Ke depan, hasilnya diteruskan ke "Mekanisme zeeman split langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil zeeman split sebagai bahan mentahnya.</p>
+  <p>Menutup materi teori EPR. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme zeeman split langkah demi langkah</h3></summary>
+  <summary><h3>B. Rangkuman alur kerja lengkap pengukuran CW-EPR</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian perbandingan pendekatan dalam memahami zeeman split. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil zeeman split dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyatukan persiapan tabung, degassing, tuning, uji saturasi, pengukuran standar, hingga integrasi ganda.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme zeeman split langkah demi langkah dalam perbandingan pendekatan dalam memahami zeeman split</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Preparasi &amp; pemilihan tabung → Degassing → Penempatan pusat rongga</li>
+    <li>Tuning dip/iris/AFC → Uji saturasi daya → Akuisisi spektrum</li>
+    <li>Koreksi baseline → Analisis g/A atau integrasi ganda</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti zeeman split sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Pembaca dikenalkan pada kosakata pokoknya — zeeman split — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami zeeman split, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Menjalankan urutan kerja baku menjamin konsistensi hasil antar operator dan antar laboratorium.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur zeeman split diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi zeeman split pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Selalu arsipkan spektrum blanko dan kurva daya bersama data utama. Langkah: cek nilai g DPPH sebelum dan sesudah batch panjang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus zeeman split dari awal sampai akhir: rumusan soal, penerapan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding pada zeeman split, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data zeeman split yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang zeeman split dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Konsistensi nilai DPPH pada 2,0036 ± 0,0002 memastikan kalibrasi medan tidak bergeser sepanjang hari. Latihan: Mengapa uji saturasi daya diletakkan sebelum kuantifikasi akhir? Kunci: Agar sinyal tetap di wilayah linear bebas saturasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami zeeman split. Ruang subbab sebelumnya ("Pengertian zeeman split dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan zeeman split pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rangkuman operasional.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian zeeman split dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan zeeman split pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil zeeman split sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada zeeman split rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami zeeman split. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Panduan praktis lab. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan zeeman split pada kasus nyata</h3></summary>
+  <summary><h3>C. Kelebihan dan batas jangkauan metode EPR</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian perbandingan pendekatan dalam memahami zeeman split. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok zeeman split tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengevaluasi kekuatan non-destruktif dan selektivitas paramagnetik EPR dibanding kebutuhan perangkat keras khusus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan zeeman split pada kasus nyata dalam perbandingan pendekatan dalam memahami zeeman split</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kelebihan: sangat spesifik radikal, transparan terhadap air/matriks diamagnetik</li>
+    <li>Keterbatasan: tidak mendeteksi spesies diamagnetik (S=0)</li>
+    <li>Memerlukan jembatan gelombang mikro dan elektromagnet mahal</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti zeeman split sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Istilah penyusunnya — zeeman split — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami zeeman split. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>EPR adalah alat paling tepat ketika elektron ganjil hadir; untuk molekul diamagnetik berfluoresensi, teknik optik seperti Buku 49 mengambil alih.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur zeeman split diringkas oleh pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi zeeman split pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Sensitivitas tipikal: nanomolar (radikal organik). Langkah: cocokkan teknik analisis dengan sifat magnetik vs optik analit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus zeeman split dari awal sampai akhir: rumusan soal, penerapan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen pada zeeman split, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data zeeman split yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang zeeman split dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Ion Zn²⁺ atau protein diamagnetik biasa tidak terlihat oleh EPR tanpa menambahkan spin label nitroksida. Latihan: Teknik apa di Buku 49 untuk mendeteksi biomolekul beremisi foton? Kunci: Spektroskopi Fluoresensi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami zeeman split. Ruang subbab sebelumnya ("Mekanisme zeeman split langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Evaluasi jujur teknologi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme zeeman split langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil zeeman split sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada zeeman split rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami zeeman split. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memperjelas batas pakai. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai zeeman split</h3></summary>
+  <summary><h3>D. Sinergi EPR dengan spektroskopi optik dan NMR</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian perbandingan pendekatan dalam memahami zeeman split. Pada akhir subbab, pembaca sanggup membedakan zeeman split dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami zeeman split.</p>
+  <p>Menunjukkan cara menggabungkan data EPR (struktur spin) dengan UV-Vis/fluoresensi (keadaan elektronik) dan NMR (struktur diamagnetik).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai zeeman split dalam perbandingan pendekatan dalam memahami zeeman split</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>EPR memantau radikal &amp; logam transisi paramagnetik</li>
+    <li>Fluoresensi memantau emisi foton dan dinamika nanodetik</li>
+    <li>NMR (Buku 45) memetakan kerangka atom diamagnetik</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah zeeman split, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Istilah penyusunnya — zeeman split — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami zeeman split. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pendekatan multi-spektroskopi memberikan potret paling utuh pada sistem biologis dan material canggih.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks zeeman split.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada zeeman split, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pengingat: teori dan praktik NMR dibahas terpisah di Buku 45. Langkah: gunakan EPR bila NMR mengalami pelebaran garis parah akibat paramagnetisme.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami zeeman split yang memuat zeeman split: diketahui dan ditanyakan ditulis lebih dulu, pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding diterapkan pada zeeman split baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada zeeman split diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada zeeman split, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada enzim metaloprotein, NMR memetakan pelipatan protein jauh dari logam, sedangkan EPR memetakan koordinasi tepat di pusat aktif logam. Latihan: Mengapa spesies paramagnetik sering mengganggu spektrum NMR biasa? Kunci: Elektron tunggal memperpendek drastis T_2 inti terdekat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami zeeman split. Ruang subbab sebelumnya ("Penerapan zeeman split pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Integrasi lintas buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan zeeman split pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada zeeman split ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menjaga konsistensi seri Fisika Atom, Molekul, dan Optik. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait zeeman split</h3></summary>
+  <summary><h3>E. Penegasan batas cakupan dan pengantar Buku 49</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian perbandingan pendekatan dalam memahami zeeman split. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai zeeman split — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menutup Blueprint Buku 48 dan mengarahkan pembaca menuju spektroskopi fluoresensi dan citra fluoresensi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait zeeman split dalam perbandingan pendekatan dalam memahami zeeman split</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Tuntas: Zeeman, g-factor, hiperfine, aplikasi polimer &amp; biologi radiasi</li>
+    <li>Tidak membahas NMR (Buku 45)</li>
+    <li>Lanjut ke Buku 49: Spektroskopi Fluoresensi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah zeeman split, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Unsur istilah yang menyusunnya (zeeman split) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami zeeman split umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dengan tuntasnya resonansi spin elektron di sini, buku terakhir kelompok spektroskopi mengulas emisi foton singlet dan pencitraan fluoresensi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks zeeman split.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada zeeman split, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Rute lanjut: AAS (Buku 47) → EPR (Buku 48) → Fluoresensi (Buku 49). Langkah: bawa pemahaman tingkat energi dan aturan seleksi ke bab Jablonski Buku 49.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami zeeman split yang memuat zeeman split: diketahui dan ditanyakan ditulis lebih dulu, pakem orde ikatan setengah kali (nb-na); He2 berorde nol diterapkan pada zeeman split baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada zeeman split diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada zeeman split, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Peralihan dari gelombang mikro (~meV) ke foton optik (~eV) membuka sensitivitas deteksi hingga tingkat molekul tunggal. Latihan: Apa fokus utama Buku 49? Kunci: Diagram Jablonski, lifetime ns, Stokes shift, dan citra fluoresensi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami zeeman split. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai zeeman split") dan subbab berikutnya ("Sejarah singkat pemahaman tentang zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sesuai batas cakupan resmi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai zeeman split" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang zeeman split</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian perbandingan pendekatan dalam memahami zeeman split. Pada akhir subbab, pembaca sanggup membedakan zeeman split dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami zeeman split.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang zeeman split dalam perbandingan pendekatan dalam memahami zeeman split</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah zeeman split, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — zeeman split — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami zeeman split. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks zeeman split.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada zeeman split, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami zeeman split yang memuat zeeman split: diketahui dan ditanyakan ditulis lebih dulu, pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P diterapkan pada zeeman split baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada zeeman split diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada zeeman split, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami zeeman split. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait zeeman split") dan subbab berikutnya ("Sintesis sementara mengenai zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait zeeman split" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai zeeman split", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai zeeman split</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan zeeman split secara tepat dalam rangkaian perbandingan pendekatan dalam memahami zeeman split. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok zeeman split tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai zeeman split dalam perbandingan pendekatan dalam memahami zeeman split</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti zeeman split sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Istilah penyusunnya — zeeman split — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami zeeman split. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur zeeman split diringkas oleh pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi zeeman split pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus zeeman split dari awal sampai akhir: rumusan soal, penerapan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat pada zeeman split, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data zeeman split yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang zeeman split dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami zeeman split. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang zeeman split") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang zeeman split" sebagai bekal masuk; tanpa bekal itu, zeeman split kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami zeeman split untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan hiperfine splitting". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem orde ikatan setengah kali (nb-na); He2 berorde nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil zeeman split sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Contoh penerapan gagasan hiperfine splitting</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Spektroskopi EPR: Electron Spin Resonance untuk Radikal" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Spektroskopi). Isi bab bergerak melalui penerapan hiperfine splitting pada kasus nyata; Batas keabsahan dan kegagalan model hiperfine splitting; Pertanyaan terbuka terkait hiperfine splitting; Sejarah singkat pemahaman tentang hiperfine splitting. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan hiperfine splitting sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Penerapan hiperfine splitting pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian contoh penerapan gagasan hiperfine splitting. Pada akhir subbab, pembaca sanggup membedakan hiperfine splitting dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan hiperfine splitting.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan hiperfine splitting pada kasus nyata dalam contoh penerapan gagasan hiperfine splitting</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hiperfine splitting dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Unsur istilah yang menyusunnya (hiperfine splitting) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan hiperfine splitting umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hiperfine splitting bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hiperfine splitting dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan hiperfine splitting diambil kasus yang memuat hiperfine splitting, lalu hiperfine splitting dikerjakan mengikuti pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hiperfine splitting dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hiperfine splitting harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan hiperfine splitting. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hiperfine splitting meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan hiperfine splitting. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model hiperfine splitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan hiperfine splitting dengan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada hiperfine splitting, kekeliruan khas pembaca adalah tertukar antara hiperfine splitting dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model hiperfine splitting</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian contoh penerapan gagasan hiperfine splitting. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hiperfine splitting tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan hiperfine splitting</li>
-    <li>Pokok kegagalan model hiperfine splitting pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hiperfine splitting dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Pembaca dikenalkan pada kosakata pokoknya — hiperfine splitting — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan hiperfine splitting, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hiperfine splitting bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hiperfine splitting dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan hiperfine splitting diambil kasus yang memuat hiperfine splitting, lalu hiperfine splitting dikerjakan mengikuti pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hiperfine splitting dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hiperfine splitting harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan hiperfine splitting. Ruang subbab sebelumnya ("Penerapan hiperfine splitting pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan hiperfine splitting pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait hiperfine splitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan hiperfine splitting dengan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait hiperfine splitting</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian contoh penerapan gagasan hiperfine splitting. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hiperfine splitting — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait hiperfine splitting dalam contoh penerapan gagasan hiperfine splitting</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hiperfine splitting, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Istilah penyusunnya — hiperfine splitting — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan hiperfine splitting. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hiperfine splitting.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hiperfine splitting, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan hiperfine splitting yang memuat hiperfine splitting: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen diterapkan pada hiperfine splitting baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hiperfine splitting diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hiperfine splitting, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan hiperfine splitting. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model hiperfine splitting") dan subbab berikutnya ("Sejarah singkat pemahaman tentang hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model hiperfine splitting" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang hiperfine splitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang hiperfine splitting</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian contoh penerapan gagasan hiperfine splitting. Pada akhir subbab, pembaca sanggup membedakan hiperfine splitting dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan hiperfine splitting.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang hiperfine splitting dalam contoh penerapan gagasan hiperfine splitting</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hiperfine splitting dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — hiperfine splitting — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan hiperfine splitting, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hiperfine splitting bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hiperfine splitting dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan hiperfine splitting diambil kasus yang memuat hiperfine splitting, lalu hiperfine splitting dikerjakan mengikuti pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hiperfine splitting dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hiperfine splitting harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan hiperfine splitting dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait hiperfine splitting") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait hiperfine splitting" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam hiperfine splitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan hiperfine splitting dengan pakem orde ikatan setengah kali (nb-na); He2 berorde nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam hiperfine splitting</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hiperfine splitting secara tepat dalam rangkaian contoh penerapan gagasan hiperfine splitting. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hiperfine splitting — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam hiperfine splitting dalam contoh penerapan gagasan hiperfine splitting</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hiperfine splitting dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Istilah penyusunnya — hiperfine splitting — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan hiperfine splitting. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hiperfine splitting bertumpu pada pakem cabang ini: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hiperfine splitting dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan hiperfine splitting diambil kasus yang memuat hiperfine splitting, lalu hiperfine splitting dikerjakan mengikuti pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hiperfine splitting dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hiperfine splitting harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan hiperfine splitting. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang hiperfine splitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang hiperfine splitting" sebagai bekal masuk; tanpa bekal itu, hiperfine splitting kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan hiperfine splitting untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan hiperfine splitting dengan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Spektroskopi EPR: Electron Spin Resonance untuk Radikal" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Spektroskopi). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: orde ikatan setengah kali (nb-na); He2 berorde nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal dengan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal dengan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem holografi merekam amplitudo dan fase sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: spektroskopi EPR: Electron Spin Resonance untuk Radikal. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Spektroskopi. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Penutup resmi Blueprint Buku 48. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
 
   </details>
 
