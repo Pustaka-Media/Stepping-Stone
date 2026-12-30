@@ -1,4846 +1,1565 @@
 <h1>Algoritma Shor dan Algoritma Grover</h1>
 
 <h2>Daftar Bab Buku 10</h2>
-
-<p><strong>Batas Cakupan:</strong> Shor: faktorisasi bilangan besar via QFT dan periode finding; Grover: pencarian tak terstruktur O(sqrt(N)); implikasi kriptografi RSA dan AES. TIDAK membahas implementasi fisik (dibahas di Buku 14 (Fisika Kuantum))</p>
+<p><strong>Bidang:</strong> 03. FISIKA | <strong>Cabang:</strong> 04. Fisika Kuantum | <strong>Rumpun:</strong> Informasi Kuantum dan Komputasi Kuantum | <strong>Identitas:</strong> Blueprint Buku 10.md (No. 161)</p>
+<p><strong>Ringkasan Cakupan:</strong> Blueprint ini memetakan 20 bab (106 subbab) yang membahas algoritma Shor (QFT, QPE, pencarian orde, faktorisasi, logaritma diskret, estimasi sumber daya fisik, dan implikasi kriptografi pasca-kuantum NIST) serta algoritma Grover (superposisi, oracle fase, difusi, rotasi bidang 2D, BBHT, amplifikasi dan estimasi amplitudo, batas bawah BBBV, dan implikasi terhadap kriptografi simetris). Materi dasar qubit dan matriks densitas berada pada Buku 08, gerbang dan sirkuit dasar berada pada Buku 09, koreksi kesalahan kuantum pada Buku 11, dan protokol QKD pada Buku 12.</p>
+<ol>
+  <li>Bab 1: Landasan Kompleksitas Kuantum dan Masalah Struktur Tersembunyi (6 subbab)</li>
+  <li>Bab 2: Transformasi Fourier Kuantum (QFT) dan Sifat Uniter (5 subbab)</li>
+  <li>Bab 3: Estimasi Fase Kuantum (QPE) sebagai Mesin Pencari Periode (5 subbab)</li>
+  <li>Bab 4: Teori Bilangan Modular untuk Algoritma Shor (6 subbab)</li>
+  <li>Bab 5: Arsitektur Lengkap Algoritma Shor untuk Faktorisasi Integer (5 subbab)</li>
+  <li>Bab 6: Desain Sirkuit Aritmetika Modular dan Optimasi Register Shor (5 subbab)</li>
+  <li>Bab 7: Logaritma Diskret Kuantum dan Perluasan ke Kurva Eliptik (6 subbab)</li>
+  <li>Bab 8: Estimasi Sumber Daya Fisik Shor pada Komputer Kuantum Toleran-Salah (5 subbab)</li>
+  <li>Bab 9: Implikasi Kriptografi Algoritma Shor dan Migrasi Pasca-Kuantum (5 subbab)</li>
+  <li>Bab 10: Fondasi Algoritma Grover: Pencarian Tak Terstruktur O(sqrt(N)) (6 subbab)</li>
+  <li>Bab 11: Interpretasi Geometri Dua Dimensi dan Jumlah Iterasi Optimal (5 subbab)</li>
+  <li>Bab 12: Pencarian Multi-Solusi dan Jumlah Solusi M Tidak Diketahui (5 subbab)</li>
+  <li>Bab 13: Amplifikasi Amplitudo dan Estimasi Amplitudo Kuantum (QAE) (6 subbab)</li>
+  <li>Bab 14: Optimalitas Grover dan Batas Bawah Kompleksitas Kueri (BBBV) (5 subbab)</li>
+  <li>Bab 15: Konstruksi Oracle Praktis dan Arsitektur Sirkuit Grover (5 subbab)</li>
+  <li>Bab 16: Implikasi Grover terhadap Kriptografi Simetris dan Fungsi Hash (6 subbab)</li>
+  <li>Bab 17: Aplikasi Algoritma Grover di Luar Pencarian Basis Data (5 subbab)</li>
+  <li>Bab 18: Sensitivitas Noise dan Dekoherensi pada Shor dan Grover (5 subbab)</li>
+  <li>Bab 19: Perbandingan Komprehensif dan Peta Jalan Rekayasa Algoritma (5 subbab)</li>
+  <li>Bab 20: Sintesis Kasus Studi, Latihan Integratif, dan Persiapan Naskah (5 subbab)</li>
+</ol>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Algoritma Shor dan Algoritma Grover" (Bidang Fisika, cabang Fisika Kuantum, kelompok Informasi Kuantum dan Komputasi Kuantum). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Landasan Kompleksitas Kuantum dan Masalah Struktur Tersembunyi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membatasi pembahasan pada perbandingan model kompleksitas, peran interferensi, kueri oracle, biaya pemrosesan klasik, serta gambaran awal Shor dan Grover. Dengan prasyarat representasi qubit dan gerbang kuantum dari Buku 08 dan Buku 09, pembaca menilai kapan struktur matematis memungkinkan percepatan eksponensial dan kapan pencarian tak terstruktur hanya memperoleh percepatan kuadratik; konstruksi QFT dan pembuktian sifat uniter diserahkan kepada Bab 2.</p>
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Taksonomi Kelas Kompleksitas BPP, BQP, dan NP</h3></summary>
+  <p><strong>Catatan:</strong> Kelas kompleksitas mengukur sumber daya terhadap panjang masukan, bukan waktu pada satu perangkat tertentu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; kerangka kerja terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Bedakan BPP, BQP, dan NP melalui jenis komputasi, syarat kesalahan, serta arti waktu polinomial dalam panjang masukan n. Tegaskan bahwa BQP memuat masalah keputusan yang dapat diselesaikan komputer kuantum seragam dengan galat terbatas, sedangkan BPP memakai komputasi probabilistik klasik; relasi inklusi yang diketahui tidak menyamakan kelas-kelas tersebut. [S-3], [S-7]</p>
+  <h4>Poin bahasan</h4><p>Untuk BPP dan BQP, algoritma harus memberi jawaban benar dengan probabilitas yang dibatasi menjauhi 1/2, dan waktu O(poly(n)). NP didefinisikan melalui sertifikat yang dapat diverifikasi dalam waktu polinomial klasik; definisi ini tidak berarti setiap masalah NP sulit atau bahwa BQP sama dengan NP. Masalah berstruktur, seperti periodisitas, dapat mengekspos pola yang tidak tersedia pada pencarian tanpa struktur. [S-3], [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>n menyatakan panjang masukan dalam bit; BPP adalah kelas masalah keputusan dengan algoritma probabilistik klasik waktu polinomial dan galat terbatas, BQP adalah padanannya pada model kuantum, dan NP adalah kelas masalah dengan sertifikat klasik yang verifikasinya polinomial. O(poly(n)) menyatakan batas asimtotik oleh suatu polinom dalam n, bukan satu eksponen tetap yang berlaku bagi seluruh algoritma. [S-3], [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Modelkan algoritma sebagai pemetaan masukan x sepanjang n bit menuju bit keluaran b. Syarat galat terbatas dapat ditulis Pr[b benar] ≥ 2/3 untuk tiap masukan; pengulangan independen dan pemungutan suara mayoritas menurunkan galat dengan biaya polinomial. Perbandingan kelas dilakukan pada keluarga algoritma dan pertumbuhan sumber daya saat n membesar, bukan pada satu ukuran masukan. [S-3], [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk n = 100, batas O(n³) memberi skala n³ = 1.000.000 operasi menurut model biaya yang dipilih, sedangkan O(2ⁿ) bertumbuh jauh lebih cepat ketika n meningkat. Latihan: klasifikasikan pengujian sertifikat faktor prima sebagai verifikasi polinomial klasik, lalu jelaskan mengapa fakta itu sendiri tidak membuktikan faktorisasi berada di BPP. [S-1], [S-3]</p>
+  <h4>Batas Cakupan</h4><p>Bagian ini tidak membuktikan pemisahan BPP, BQP, dan NP, sebab relasi tepat di antara kelas tersebut belum ditetapkan oleh hasil yang dirujuk. Istilah “masalah berstruktur” dipakai sebagai panduan algoritmik, bukan kelas kompleksitas formal yang memiliki definisi tunggal. [S-3], [S-7]</p>
+  <h4>Keterkaitan</h4><p>Kerangka kelas ini menyediakan bahasa untuk menilai Shor sebagai algoritma waktu polinomial kuantum bagi faktorisasi dan logaritma diskret, sekaligus menempatkan pencarian Grover dalam model biaya kueri. Bab 2 akan mengembangkan salah satu alat yang memanfaatkan struktur periodik, yaitu QFT. [S-1], [S-2]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan NP ⊆ BQP atau BQP ⊆ NP hanya dari adanya algoritma kuantum untuk beberapa masalah; jangan pula menyamakan “waktu polinomial” dengan “praktis” tanpa menghitung konstanta, memori, galat, dan biaya perangkat. [S-3], [S-7]</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>B. Peran Interferensi Konstruktif dan Destruktif dalam Algoritma</h3></summary>
+  <p><strong>Catatan:</strong> Hasil ukur ditentukan oleh kuadrat modulus amplitudo, sementara interferensi mengatur amplitudo mana yang menguat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; kerangka kerja terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pelanggaran CHSH menyingkirkan variabel tersembunyi lokal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Hubungkan superposisi awal dengan amplitudo probabilitas, fase relatif, dan peluang pengukuran; bedakan fase global dari fase relatif yang dapat memengaruhi interferensi. [S-7]</p>
+  <h4>Poin bahasan</h4><p>Keadaan n-qubit dapat ditulis sebagai |ψ⟩ = ∑ₓ αₓ|x⟩, dengan basis komputasi |x⟩ dan amplitudo kompleks αₓ. Dua lintasan yang berakhir pada hasil sama dapat saling menguatkan bila fasenya selaras atau saling meniadakan bila berbeda π; pengukuran sendiri menghasilkan peluang |αₓ|². [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>ψ menamai vektor keadaan, αₓ ∈ ℂ ialah amplitudo untuk basis x, dan e^(iφ) ialah faktor fase dengan φ ∈ ℝ. Normalisasi mensyaratkan ∑ₓ|αₓ|² = 1; perkalian semua amplitudo oleh fase global e^(iγ) tidak mengubah peluang pengukuran, tetapi fase relatif antar-amplitudo dapat mengubahnya. [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika dua kontribusi menuju hasil y bernilai a dan b, amplitudo gabungannya a + b dan peluangnya |a + b|² = |a|² + |b|² + 2 Re(a*b). Suku silang memuat efek interferensi: untuk a = b dengan fase sama peluangnya 4|a|², sedangkan untuk b = −a peluangnya nol. [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Keadaan (|0⟩ + e^(iφ)|1⟩)/√2 ternormalisasi untuk semua φ. Setelah gerbang Hadamard, peluang mengukur 0 adalah (1 + cos φ)/2; untuk φ = 0 peluangnya 1, sedangkan φ = π peluangnya 0. Latihan: hitung peluang untuk φ = π/2 dan jelaskan mengapa hasilnya bukan akibat perubahan normalisasi. [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Contoh satu qubit ini menerangkan mekanisme amplitudo, tetapi tidak membuktikan percepatan komputasi dengan sendirinya. Algoritma harus merancang urutan gerbang yang mengarahkan interferensi menuju keluaran berguna sambil mempertahankan unitaritas. [S-7]</p>
+  <h4>Keterkaitan</h4><p>Dalam Grover, pembalikan fase pada keadaan sasaran diikuti refleksi terhadap superposisi awal sehingga amplitudo sasaran meningkat. Dalam algoritma berbasis periodisitas, fase dan interferensi membantu memusatkan hasil ukur pada informasi tentang struktur tersembunyi. [S-1], [S-2], [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menjumlahkan peluang lintasan sebelum menggabungkan amplitudo ketika lintasan masih koheren; jangan pula menyebut fase global sebagai informasi terukur tanpa merujuk pada sistem atau lintasan pembanding. [S-7]</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>C. Model Komputasi Kueri dan Kotak Hitam Uniter</h3></summary>
+  <p><strong>Catatan:</strong> Kompleksitas kueri menghitung pemanggilan oracle dan sengaja mengabaikan sebagian biaya implementasi oracle.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover dengan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Formulasikan oracle klasik sebagai operasi kuantum reversibel, bedakan oracle bit-flip dari oracle fase, dan identifikasi register ancilla yang menjaga implementasi uniternya. [S-3], [S-7]</p>
+  <h4>Poin bahasan</h4><p>Untuk fungsi Boolean f, oracle bit-flip memetakan |x⟩|y⟩ menjadi |x⟩|y ⊕ f(x)⟩. Operasi ini mempertahankan informasi x serta dapat dibalik karena menerapkan XOR; pilihan ancilla |−⟩ menghasilkan pembalikan fase pada komponen masukan yang fungsinya bernilai 1. [S-3], [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>O_f menamai oracle fase yang bertindak sebagai O_f|x⟩ = (−1)^{f(x)}|x⟩. U_f menamai oracle bit-flip U_f|x⟩|y⟩ = |x⟩|y ⊕ f(x)⟩; x ialah register masukan, y register target, dan ancilla ialah register tambahan yang mendukung transformasi reversibel. [S-3], [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Siapkan target dalam |−⟩ = (|0⟩ − |1⟩)/√2. Maka U_f|x⟩|−⟩ = (−1)^{f(x)}|x⟩|−⟩, sehingga aksi fase muncul tanpa mengubah ancilla. Kompleksitas kueri menghitung berapa kali U_f atau O_f dipanggil; gerbang lain dapat dihitung terpisah dalam model kueri. [S-3], [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk f(x) = 1 hanya pada satu dari N masukan, superposisi N basis setelah satu kueri memperoleh tanda negatif pada satu komponen. Latihan: tulis aksi U_f untuk x = 3 dan y = 0 ketika f(3) = 1, lalu verifikasi bahwa pemanggilan kedua memulihkan y semula. [S-2], [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Batas kueri tidak otomatis menjadi batas waktu gerbang pada perangkat nyata: biaya membuat, menyimpan, dan mengoreksi oracle dapat mendominasi. Model kotak hitam juga tidak memberi algoritma untuk memperoleh deskripsi f dari implementasi fisik. [S-3], [S-7]</p>
+  <h4>Keterkaitan</h4><p>Grover menggunakan oracle penanda sasaran dalam iterasi amplifikasi amplitudo, sedangkan analisis batas bawah pencarian menilai berapa banyak kueri yang diperlukan tanpa struktur tambahan. Representasi oracle ini juga menjadi dasar untuk membandingkan komputasi kuantum dengan kueri klasik. [S-2], [S-3], [S-5]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap oracle fase dan oracle bit-flip sebagai perangkat fisik yang sama tanpa menyebut transformasi ancilla; jangan menghitung satu kueri sebagai keseluruhan biaya algoritma ketika biaya sirkuit di luar oracle belum dimasukkan. [S-3], [S-7]</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Reduksi Klasik Pra-Pemrosesan dan Pasca-Pemrosesan</h3></summary>
+  <p><strong>Catatan:</strong> Algoritma kuantum dapat menghasilkan petunjuk yang baru menjadi jawaban setelah reduksi klasik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover dengan pakem aturan emas Fermi untuk laju transisi terinduksi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Uraikan pembagian kerja hibrida pada faktorisasi: komputer klasik menyiapkan parameter, subrutin kuantum mengungkap informasi periodik, lalu komputasi klasik memeriksa kandidat hasil. [S-1], [S-7]</p>
+  <h4>Poin bahasan</h4><p>Pada pendekatan Shor, pemilihan basis a yang relatif prima terhadap N mendahului pencarian orde r modulo N. Informasi periode yang diperoleh dari pengukuran diproses dengan pecahan berlanjut untuk mengusulkan r; setelah verifikasi, GCD Euclid membantu memperoleh faktor dari gcd(a^(r/2) − 1, N) atau gcd(a^(r/2) + 1, N) ketika syarat yang sesuai terpenuhi. [S-1]</p>
+  <h4>Definisi &amp; notasi</h4><p>gcd(a,N) ialah pembagi positif terbesar bersama a dan N; p/q menamai pecahan yang muncul sebagai pendekatan rasional bagi hasil pengukuran terskala. “Waktu polinomial klasik” menyatakan biaya tahap klasik tumbuh sebagai O(poly(n)) pada panjang masukan n, dengan rincian biaya bergantung pada representasi bilangan dan algoritma aritmetika. [S-1], [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk N ganjil dan gcd(a,N) = 1, cari orde r terkecil yang memenuhi aʳ ≡ 1 (mod N). Bila r genap dan a^(r/2) ≠ −1 (mod N), hitung gcd(a^(r/2) − 1,N) serta gcd(a^(r/2) + 1,N); faktor nontrivial dapat diperoleh dari hasilnya. Bila syarat gagal, pilih a lain atau ulangi prosedur. [S-1]</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil N = 15 dan a = 2. Karena 2⁴ ≡ 1 (mod 15), orde r = 4; 2^(r/2) = 4, sehingga gcd(4 − 1,15) = 3 dan gcd(4 + 1,15) = 5. Latihan: cek gcd(2,15) dan verifikasi bahwa kedua hasil tersebut merupakan faktor nontrivial N. [S-1]</p>
+  <h4>Batas Cakupan</h4><p>Contoh kecil ini memperlihatkan alur aritmetika, bukan estimasi kecepatan perangkat atau bukti keberhasilan setiap pemilihan a. Pembahasan pecahan berlanjut di sini hanya pada peran pascapemrosesannya; analisis QFT dan distribusi pengukuran masuk Bab 2. [S-1]</p>
+  <h4>Keterkaitan</h4><p>Pemisahan tahap klasik dan kuantum mencegah klaim bahwa pengukuran langsung mengeluarkan faktor prima. Biaya komputasi klasik perlu dijumlahkan dengan biaya sirkuit kuantum ketika algoritma dinilai sebagai sistem menyeluruh. [S-1], [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Jangan memakai rumus GCD tanpa memeriksa r genap dan a^(r/2) ≠ −1 (mod N); jangan pula menyamakan kandidat pecahan p/q dari pengukuran dengan orde r sebelum validasi modular. [S-1]</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>E. Ambang Keunggulan Kuantum Asimtotik versus Konstanta Praktis</h3></summary>
+  <p><strong>Catatan:</strong> Keunggulan asimtotik tidak menjamin waktu penyelesaian lebih singkat pada ukuran masukan yang tersedia.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; kerangka kerja terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover untuk dipakai pada bab berikutnya, "Shor: faktorisasi bilangan besar via QFT dan periode finding". Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: algoritma Shor dan Algoritma Grover dengan pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Bedakan perbandingan laju pertumbuhan kompleksitas dari perkiraan waktu eksekusi, dengan memasukkan overhead fisik, laju koreksi galat, serta ukuran sirkuit. [S-6], [S-7]</p>
+  <h4>Poin bahasan</h4><p>Waktu total T_total dipengaruhi jumlah dan jenis gerbang, waktu siklus gerbang, kedalaman sirkuit, komunikasi, serta koreksi galat. N_qubit fisik dapat jauh melampaui jumlah qubit logis karena redundansi koreksi; karena itu, kompleksitas polinomial tetap harus diterjemahkan menjadi kebutuhan perangkat dan jadwal operasi. [S-6], [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>T_total menamai perkiraan durasi keseluruhan, N_qubit jumlah qubit yang dipakai dengan keterangan apakah fisik atau logis, dan kedalaman sirkuit ialah banyaknya lapisan gerbang yang bergantung secara berurutan. Laju koreksi galat mencakup frekuensi operasi koreksi serta kemampuan skema koreksi mempertahankan informasi logis; nilainya tidak dapat diringkas sebagai faktor universal. [S-6], [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perkiraan sederhana dapat ditulis T_total ≈ D × τ + T_koreksi + T_komunikasi, dengan D kedalaman sirkuit dan τ waktu siklus gerbang rata-rata pada lapisan terkait. Rumus ini hanya model pembukuan: paralelisme, variasi gerbang, kegagalan, dan waktu pengukuran harus dimasukkan sebelum dipakai sebagai estimasi rekayasa. [S-6], [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika kedalaman efektif D = 10⁹ lapisan dan siklus rata-rata τ = 1 mikrodetik, hasil kali Dτ = 10³ detik sebelum biaya koreksi, komunikasi, dan pengukuran. Latihan: jelaskan mengapa hasil tersebut belum memprediksi T_total perangkat tertentu dan sebutkan dua parameter tambahan yang harus diketahui. [S-6], [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Estimasi Gidney dan Ekerå untuk pemfaktoran bilangan RSA 2048 bit melibatkan asumsi perangkat serta protokol koreksi tertentu; angka 20 juta qubit bising dan delapan jam adalah hasil estimasi dalam skenario tersebut, bukan janji kinerja umum. [S-6]</p>
+  <h4>Keterkaitan</h4><p>Pemisahan antara biaya asimtotik dan konstanta praktis melengkapi klaim waktu polinomial Shor: keduanya menjawab pertanyaan berbeda. Dampak kriptografis juga bergantung pada ketersediaan perangkat toleran galat dan parameter implementasi, bukan hanya notasi O(·). [S-1], [S-6]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan qubit fisik dengan qubit logis, mengabaikan waktu koreksi galat, atau membaca notasi O(n³) sebagai ramalan waktu pasti. Tanpa model biaya dan asumsi perangkat, perbandingan angka durasi tidak sahih. [S-6], [S-7]</p>
   </details>
-
+  <details>
+  <summary><h3>F. Perbandingan Awal Algoritma Shor dan Grover sebagai Paradigma</h3></summary>
+  <p><strong>Catatan:</strong> Shor mengeksploitasi struktur aljabar, sedangkan Grover mempercepat pencarian yang hanya menyediakan penanda sasaran.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Bandingkan paradigma struktur tersembunyi abelian pada Shor dengan amplifikasi amplitudo pada Grover, serta bedakan percepatan eksponensial terhadap algoritma klasik terbaik yang diketahui dari percepatan kuadratik dalam model pencarian. [S-1], [S-2], [S-5]</p>
+  <h4>Poin bahasan</h4><p>Shor menggunakan periodisitas yang terkait dengan subgrup tersembunyi abelian untuk faktorisasi dan logaritma diskret; biaya gerbang lazim diringkas sebagai polinomial dalam panjang bit n, dengan O(n³) sebagai skala ilustratif bagi implementasi aritmetika tertentu. Grover memakai iterasi penanda dan refleksi untuk menaikkan peluang sasaran, dengan jumlah kueri berorde √N untuk satu sasaran di antara N kandidat. [S-1], [S-2], [S-5]</p>
+  <h4>Definisi &amp; notasi</h4><p>N adalah banyaknya kandidat pencarian, sedangkan n dapat menyatakan panjang representasi masukan; untuk ruang pencarian biner berukuran N = 2ⁿ, √N = 2^(n/2). O(n³) bukan batas universal untuk semua implementasi Shor, dan batas bawah optimal Grover merujuk pada kompleksitas kueri pencarian tak terstruktur, dengan asumsi oracle yang sesuai. [S-1], [S-3], [S-4]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk Grover dengan M sasaran di antara N kandidat, tulis sin²θ = M/N; setelah k iterasi, peluang ukur sasaran mengikuti sin²((2k + 1)θ). Ketika M = 1 dan N besar, pemilihan k sekitar (π/4)√N memberi peluang keberhasilan tinggi; batas bawah kueri Ω(√N) menunjukkan skala ini optimal secara asimtotik untuk pencarian tak terstruktur. [S-2], [S-4], [S-5]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk N = 1.000.000 dan satu sasaran, skala √N = 1.000 kueri, dibandingkan orde N = 1.000.000 pemeriksaan klasik dalam pencarian tanpa informasi tambahan. Latihan: jika ruang kandidat berukuran N = 2²⁰, hitung √N dan jelaskan mengapa pengurangan kueri ini bukan percepatan eksponensial terhadap panjang bit n = 20. [S-2], [S-4]</p>
+  <h4>Batas Cakupan</h4><p>Label percepatan eksponensial untuk Shor membandingkan algoritma kuantum polinomial dengan algoritma klasik yang diketahui bersifat superpolinomial untuk masalah terkait, bukan bukti bahwa semua masalah berstruktur mendapat keuntungan serupa. Grover tidak mengubah pencarian tak terstruktur menjadi waktu polinomial dalam n ketika N = 2ⁿ. [S-1], [S-3]</p>
+  <h4>Keterkaitan</h4><p>Shor memerlukan ekstraksi periode melalui interferensi dan alat Fourier kuantum yang dibahas pada Bab 2; Grover menjadi konteks untuk amplifikasi amplitudo. Kedua contoh menunjukkan bahwa sumber percepatan berbeda: pemanfaatan relasi matematis pada Shor dan peningkatan probabilitas sasaran pada Grover. [S-1], [S-2], [S-5]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut √N sebagai percepatan eksponensial terhadap N: itu percepatan kuadratik dalam jumlah kandidat. Jangan pula menafsirkan O(n³) sebagai klaim bahwa setiap versi Shor memiliki biaya tepat kubik atau sebagai bukti keunggulan praktis tanpa analisis perangkat. [S-1], [S-2], [S-4]</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Shor: faktorisasi bilangan besar via QFT dan periode finding</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Algoritma Shor dan Algoritma Grover" (Bidang Fisika, cabang Fisika Kuantum, kelompok Informasi Kuantum dan Komputasi Kuantum). Isi bab bergerak melalui bukti, data, dan contoh pendukung shor: faktorisasi bilangan besar via QFT dan periode finding; Penerapan shor: faktorisasi bilangan besar via QFT dan periode finding pada kasus nyata; Salah tafsir yang lazim mengenai shor: faktorisasi bilangan besar via QFT dan periode finding; Pertanyaan terbuka terkait shor: faktorisasi bilangan besar via QFT dan periode finding. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan shor: faktorisasi bilangan besar via QFT dan periode finding sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Transformasi Fourier Kuantum (QFT) dan Sifat Uniter</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membangun QFT pada register berukuran N = 2ⁿ, menurunkan bentuk keluaran dan rangkaian gerbangnya, lalu membandingkan implementasi eksak, hampiran, dan semiklasik. Penekanan dibatasi pada sifat matematis serta biaya sirkuit yang diperlukan untuk mengubah informasi fase menjadi distribusi pengukuran; penggunaan hasil pengukuran untuk menemukan periode dibahas pada Bab 3, bukan di sini.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung shor: faktorisasi bilangan besar via QFT dan periode finding</h3></summary>
-
+  <summary><h3>A. Definisi Matriks Transformasi Fourier Diskret pada Ruang Hilbert</h3></summary>
+  <p><strong>Catatan:</strong> QFT memetakan label basis komputasi menjadi superposisi dengan fase yang ditentukan akar satuan ke-N.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shor: faktorisasi bilangan besar via QFT dan periode finding secara tepat dalam rangkaian shor: faktorisasi bilangan besar via QFT dan periode finding. Pada akhir subbab, pembaca sanggup membedakan shor: faktorisasi bilangan besar via QFT dari periode finding dan memilih pendekatan yang tepat untuk masing-masing di dalam shor: faktorisasi bilangan besar via QFT dan periode finding.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam shor: faktorisasi bilangan besar via QFT dan periode finding</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung shor: faktorisasi bilangan besar via QFT pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shor: faktorisasi bilangan besar via QFT dan periode finding dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — shor: faktorisasi bilangan besar via QFT; periode finding — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam shor: faktorisasi bilangan besar via QFT dan periode finding. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shor: faktorisasi bilangan besar via QFT dan periode finding bertumpu pada pakem cabang ini: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shor: faktorisasi bilangan besar via QFT dan periode finding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi shor: faktorisasi bilangan besar via QFT dan periode finding diambil kasus yang memuat shor: faktorisasi bilangan besar via QFT, lalu shor: faktorisasi bilangan besar via QFT dan periode finding dikerjakan mengikuti pakem aturan emas Fermi untuk laju transisi terinduksi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shor: faktorisasi bilangan besar via QFT dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shor: faktorisasi bilangan besar via QFT dan periode finding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam shor: faktorisasi bilangan besar via QFT dan periode finding. Ruang subbab berikutnya ("Penerapan shor: faktorisasi bilangan besar via QFT dan periode finding pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, shor: faktorisasi bilangan besar via QFT dan periode finding meletakkan bekal bagi seluruh rangkaian shor: faktorisasi bilangan besar via QFT dan periode finding. Ke depan, hasilnya diteruskan ke "Penerapan shor: faktorisasi bilangan besar via QFT dan periode finding pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan shor: faktorisasi bilangan besar via QFT dan periode finding dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan konvensi transformasi pada ruang Hilbert berdimensi N = 2ⁿ, sehingga amplitudo dan tanda fase dapat ditelusuri tanpa ambiguitas saat QFT dipakai dalam penggalian periodisitas [S-7].</p>
+  <h4>Poin bahasan</h4><p>Register n qubit memiliki basis komputasi {|x⟩ : x = 0, …, N−1}; basis Fourier diperoleh sebagai kombinasi berbobot fase dari semua vektor basis tersebut. Transformasi yang didefinisikan di sini memakai tanda positif pada eksponen [S-7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Tetapkan ω_N = e^(2πi/N), akar satuan ke-N. Matriks Fourier F_N memiliki elemen (F_N)_{y,x} = ω_N^(xy)/√N, dan aksi F_N|x⟩ = (1/√N)∑_{y=0}^{N−1}ω_N^(xy)|y⟩. Basis Fourier dapat ditulis |ỹ⟩ = F_N|y⟩; tanda eksponen negatif yang ditemukan pada konvensi lain biasanya menandai transformasi invers [S-7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Unitaritas mengikuti ortogonalitas kolom: ⟨x|F_N†F_N|z⟩ = (1/N)∑_{y=0}^{N−1}ω_N^{y(z−x)} = 1 bila x = z dan 0 bila x ≠ z. Karena itu F_N†F_N = I_N, norma keadaan terjaga, dan F_N⁻¹ = F_N†; pemeriksaan ini bergantung pada penjumlahan lengkap atas N akar satuan [S-7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk n = 2, N = 4 dan ω₄ = i. Hitung F₄|1⟩ = (|0⟩ + i|1⟩ − |2⟩ − i|3⟩)/2, lalu verifikasi bahwa jumlah kuadrat magnitudo amplitudonya adalah 4 × 1/4 = 1. Latihan: buktikan hasil penjumlahan akar satuan untuk x ≠ z dengan deret geometri [S-7].</p>
+  <h4>Batas Cakupan</h4><p>Definisi matriks berlaku pada dimensi N = 2ⁿ untuk register n qubit; pembahasan ini tidak mengasumsikan bahwa pengukuran keluaran langsung mengungkap periode, sebab hal itu memerlukan analisis distribusi dan pascapemrosesan [S-1], [S-7].</p>
+  <h4>Keterkaitan</h4><p>Dalam algoritma Shor, QFT mengubah pola fase yang membawa informasi periodik menjadi peluang pengukuran yang terkonsentrasi pada nilai tertentu; Bab 3 akan menghubungkan mekanisme tersebut dengan estimasi fase kuantum [S-1], [S-7].</p>
+  <h4>Kesalahan umum</h4><p>Jangan menghilangkan faktor 1/√N atau mencampur tanda eksponen tanpa mengganti arah transformasi: keduanya dapat mengubah normalisasi atau menukar F_N dengan F_N†, walaupun masing-masing tetap uniter bila dipakai secara konsisten [S-7].</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan shor: faktorisasi bilangan besar via QFT dan periode finding pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Representasi Produk Tensor Keadaan Keluaran QFT</h3></summary>
+  <p><strong>Catatan:</strong> Ekspansi pecahan biner mengubah satu amplitudo keluaran menjadi faktor-faktor qubit yang membawa fase.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shor: faktorisasi bilangan besar via QFT dan periode finding secara tepat dalam rangkaian shor: faktorisasi bilangan besar via QFT dan periode finding. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai shor: faktorisasi bilangan besar via QFT — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan shor: faktorisasi bilangan besar via QFT dalam shor: faktorisasi bilangan besar via QFT dan periode finding</li>
-    <li>Pokok periode finding pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; kerangka kerja terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shor: faktorisasi bilangan besar via QFT dan periode finding dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (shor: faktorisasi bilangan besar via QFT; periode finding) diurai lebih dulu, sebab kekeliruan pada shor: faktorisasi bilangan besar via QFT dan periode finding umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shor: faktorisasi bilangan besar via QFT dan periode finding bertumpu pada pakem cabang ini: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shor: faktorisasi bilangan besar via QFT dan periode finding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi shor: faktorisasi bilangan besar via QFT dan periode finding diambil kasus yang memuat shor: faktorisasi bilangan besar via QFT, lalu shor: faktorisasi bilangan besar via QFT dan periode finding dikerjakan mengikuti pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shor: faktorisasi bilangan besar via QFT dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shor: faktorisasi bilangan besar via QFT dan periode finding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam shor: faktorisasi bilangan besar via QFT dan periode finding. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung shor: faktorisasi bilangan besar via QFT dan periode finding") dan subbab berikutnya ("Salah tafsir yang lazim mengenai shor: faktorisasi bilangan besar via QFT dan periode finding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung shor: faktorisasi bilangan besar via QFT dan periode finding" sebagai bekal masuk; tanpa bekal itu, shor: faktorisasi bilangan besar via QFT dan periode finding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai shor: faktorisasi bilangan besar via QFT dan periode finding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan shor: faktorisasi bilangan besar via QFT dan periode finding dengan pakem transmisi WKB antar dua titik balik klasik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada shor: faktorisasi bilangan besar via QFT dan periode finding, kekeliruan khas pembaca adalah tertukar antara shor: faktorisasi bilangan besar via QFT dan periode finding, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan bentuk produk tensor untuk F_N|j⟩ agar struktur fase keluaran dapat dibaca per qubit, bukan hanya sebagai penjumlahan atas seluruh N basis [S-7].</p>
+  <h4>Poin bahasan</h4><p>Untuk label masukan j dengan bit j₁j₂…jₙ, fase ω_N^(jy) dipecah menurut bit keluaran y. Tiap bit menghasilkan faktor satu-qubit seimbang dengan fase yang ditulis sebagai fraksi biner [S-7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi 0.j₁j₂…jₙ berarti j₁/2 + j₂/2² + … + jₙ/2ⁿ. Untuk r = 1,…,n, tetapkan α_r = 0.j_{n−r+1}…jₙ; ini memberi urutan keluaran terbalik bila faktor ditulis dari r = 1 sampai n. H_r menyatakan gerbang Hadamard satu qubit [S-7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dengan urutan faktor keluaran terbalik, F_N|j₁…jₙ⟩ = ⊗_{r=1}^{n} (|0⟩ + e^(2πiα_r)|1⟩)/√2. Setiap faktor dapat dibuat dari H|j_{n−r+1}⟩, kemudian rotasi fase bersudut yang sesuai; bentuk produk ini merangkum N amplitudo dengan n faktor qubit [S-7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil n = 3 dan j = 5 = (101)₂. Faktor dengan pecahan 0.101, 0.01, dan 0.1 masing-masing memiliki fase 2π(5/8), 2π(1/4), dan 2π(1/2), dalam urutan keluaran terbalik. Latihan: tuliskan ketiga faktor ternormalisasi dan periksa bahwa hasil kali tensor menghasilkan delapan amplitudo bermagnitudo 1/√8 [S-7].</p>
+  <h4>Batas Cakupan</h4><p>Faktorisasi tersebut dinyatakan untuk masukan basis |j⟩; untuk superposisi masukan, linearitas F_N tetap berlaku, tetapi keluaran umumnya bukan satu produk tensor karena kontribusi dari beberapa nilai j dapat saling bertumpuk [S-7].</p>
+  <h4>Keterkaitan</h4><p>Representasi per qubit memperlihatkan mengapa QFT dapat disusun dengan Hadamard dan rotasi fase terkendali, serta menjelaskan urutan bit terbalik yang harus diperhitungkan ketika keluaran rangkaian dibandingkan dengan definisi matriks [S-7].</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah membaca 0.j₁j₂…jₙ sebagai bilangan desimal biasa atau mengabaikan pembalikan urutan faktor; akibatnya fase dapat salah sebesar satu pangkat dua atau ditempatkan pada qubit yang keliru [S-7].</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai shor: faktorisasi bilangan besar via QFT dan periode finding</h3></summary>
-
+  <summary><h3>C. Dekomposisi Sirkuit QFT dengan Gerbang Hadamard dan Rotasi Fase</h3></summary>
+  <p><strong>Catatan:</strong> Rangkaian QFT eksak merakit fase biner melalui rotasi terkontrol, lalu membetulkan urutan bit dengan SWAP.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shor: faktorisasi bilangan besar via QFT dan periode finding secara tepat dalam rangkaian shor: faktorisasi bilangan besar via QFT dan periode finding. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok shor: faktorisasi bilangan besar via QFT tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai shor: faktorisasi bilangan besar via QFT dalam shor: faktorisasi bilangan besar via QFT dan periode finding</li>
-    <li>Pokok periode finding pada subbab ini</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; kerangka kerja terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shor: faktorisasi bilangan besar via QFT dan periode finding sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — shor: faktorisasi bilangan besar via QFT; periode finding — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam shor: faktorisasi bilangan besar via QFT dan periode finding. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shor: faktorisasi bilangan besar via QFT dan periode finding diringkas oleh pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shor: faktorisasi bilangan besar via QFT dan periode finding pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shor: faktorisasi bilangan besar via QFT dari awal sampai akhir: rumusan soal, penerapan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z pada shor: faktorisasi bilangan besar via QFT dan periode finding, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shor: faktorisasi bilangan besar via QFT yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shor: faktorisasi bilangan besar via QFT dan periode finding dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam shor: faktorisasi bilangan besar via QFT dan periode finding. Ruang subbab sebelumnya ("Penerapan shor: faktorisasi bilangan besar via QFT dan periode finding pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait shor: faktorisasi bilangan besar via QFT dan periode finding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan shor: faktorisasi bilangan besar via QFT dan periode finding pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, shor: faktorisasi bilangan besar via QFT dan periode finding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait shor: faktorisasi bilangan besar via QFT dan periode finding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shor: faktorisasi bilangan besar via QFT dan periode finding sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada shor: faktorisasi bilangan besar via QFT dan periode finding rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam shor: faktorisasi bilangan besar via QFT dan periode finding. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan bagaimana matriks F_N direalisasikan sebagai sirkuit n qubit yang tersusun dari gerbang Hadamard, rotasi fase terkendali, dan pertukaran register [S-7].</p>
+  <h4>Poin bahasan</h4><p>Gerbang R_k memberi fase 2π/2ᵏ pada keadaan |1⟩, sedangkan versi terkontrol menerapkan fase tersebut hanya ketika qubit kontrol bernilai 1. Penyusunan bertahap menghasilkan fraksi biner pada tiap keluaran, dengan jumlah gerbang dua-qubit berorde kuadrat [S-7].</p>
+  <h4>Definisi &amp; notasi</h4><p>R_k = diag(1, e^(2πi/2ᵏ)), untuk k ≥ 2; R₁ = diag(1, −1) dapat diperlakukan sebagai fase Z. CR_k menyatakan R_k yang dikendalikan oleh qubit lain. SWAP menukar keadaan dua qubit tanpa mengubah amplitudonya [S-7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Mulai dari qubit paling signifikan: terapkan H, lalu CR₂, CR₃, … pada qubit yang tersisa untuk menyisipkan kontribusi fase bit; ulangi dengan sasaran berikutnya dan kurangi satu rotasi terkendali pada tiap tahap. Terakhir, lakukan ⌊n/2⌋ gerbang SWAP untuk membalik urutan keluaran. Jumlah rotasi terkendali adalah n(n−1)/2, sehingga hitungan gerbang dan kedalaman serial dasar berorde O(n²) [S-7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk n = 3, rangkaian dasar memakai 3 Hadamard, 3 rotasi terkendali (CR₂ dan dua CR₃), serta satu SWAP. Latihan: telusuri masukan |101⟩ dan cocokkan fase tiap keluaran dengan pecahan biner pada subbab B [S-7].</p>
+  <h4>Batas Cakupan</h4><p>Hitungan O(n²) mengacu pada dekomposisi langsung dengan seluruh rotasi terkendali yang diperlukan dan penjadwalan serial sederhana; perangkat keras dengan konektivitas terbatas dapat memerlukan gerbang tambahan untuk menghubungkan qubit yang berjauhan [S-7].</p>
+  <h4>Keterkaitan</h4><p>Dekomposisi ini memberi jembatan dari definisi uniter F_N ke implementasi sirkuit, sementara pemangkasan rotasi terkecil pada subbab berikutnya menukar ketepatan eksak dengan pengurangan biaya gerbang [S-7].</p>
+  <h4>Kesalahan umum</h4><p>CR_k bukan rotasi lokal yang bekerja tanpa syarat: fase e^(2πi/2ᵏ) hanya muncul pada cabang kontrol aktif. Menghilangkan SWAP juga mengubah konvensi urutan bit meskipun pola amplitudo fase lainnya tampak benar [S-7].</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait shor: faktorisasi bilangan besar via QFT dan periode finding</h3></summary>
-
+  <summary><h3>D. QFT Hampiran (AQFT) dan Pemotongan Rotasi Sudut Kecil</h3></summary>
+  <p><strong>Catatan:</strong> AQFT menyingkirkan rotasi berpenyebut besar dengan mengendalikan galat operator akibat pemotongan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shor: faktorisasi bilangan besar via QFT dan periode finding secara tepat dalam rangkaian shor: faktorisasi bilangan besar via QFT dan periode finding. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok shor: faktorisasi bilangan besar via QFT tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait shor: faktorisasi bilangan besar via QFT dalam shor: faktorisasi bilangan besar via QFT dan periode finding</li>
-    <li>Pokok periode finding pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; kerangka kerja terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah shor: faktorisasi bilangan besar via QFT dan periode finding, dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — shor: faktorisasi bilangan besar via QFT; periode finding — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam shor: faktorisasi bilangan besar via QFT dan periode finding. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks shor: faktorisasi bilangan besar via QFT dan periode finding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada shor: faktorisasi bilangan besar via QFT dan periode finding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang shor: faktorisasi bilangan besar via QFT dan periode finding yang memuat shor: faktorisasi bilangan besar via QFT: diketahui dan ditanyakan ditulis lebih dulu, pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh diterapkan pada shor: faktorisasi bilangan besar via QFT dan periode finding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada shor: faktorisasi bilangan besar via QFT diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada shor: faktorisasi bilangan besar via QFT dan periode finding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini shor: faktorisasi bilangan besar via QFT dan periode finding dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai shor: faktorisasi bilangan besar via QFT dan periode finding") dan subbab berikutnya ("Sejarah singkat pemahaman tentang shor: faktorisasi bilangan besar via QFT dan periode finding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai shor: faktorisasi bilangan besar via QFT dan periode finding" sebagai bekal masuk; tanpa bekal itu, shor: faktorisasi bilangan besar via QFT dan periode finding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang shor: faktorisasi bilangan besar via QFT dan periode finding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Merumuskan kompromi antara ketepatan transformasi dan ukuran rangkaian dengan membuang rotasi terkendali yang sudutnya kecil, sambil menyatakan parameter galat secara eksplisit [S-1], [S-7].</p>
+  <h4>Poin bahasan</h4><p>Rotasi R_k memiliki sudut 2π/2ᵏ; ketika k besar, sudutnya mengecil. Pemotongan pada ambang m mempertahankan rotasi dengan indeks hingga m dan menghapus rotasi yang lebih kecil, sehingga jumlah gerbang dapat turun dari kuadratik menuju O(nm) [S-7].</p>
+  <h4>Definisi &amp; notasi</h4><p>F_N^approx menyatakan sirkuit hasil pemotongan, dan ε_AQFT = ‖F_N − F_N^approx‖_op adalah galat norma operator. Di sini m adalah indeks maksimum rotasi yang dipertahankan, bukan jumlah qubit; ambang tersebut ditentukan oleh toleransi galat yang dikehendaki [S-7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hapus semua CR_k dengan k &gt; m. Batas konservatif dari penjumlahan galat rotasi yang dibuang berbentuk ε_AQFT ≤ Cn·2^(−m), dengan C suatu konstanta yang bergantung pada konvensi dan penghitungan gerbang. Untuk sasaran ε tetap, pemilihan m = O(log n) memberi kompleksitas O(n log n); untuk batas ε yang dinyatakan eksplisit, pilih m sebanding dengan log(n/ε) [S-7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada n = 8, mempertahankan rotasi hingga m = 3 menghapus rotasi dengan k ≥ 4. Estimasi konservatif dengan C = 2 memberi ε_AQFT ≤ 16/16 = 1; latihan: naikkan m menjadi 5 dan hitung batas atas yang sama, lalu jelaskan mengapa batas normatif dapat lebih longgar daripada galat aktual [S-7].</p>
+  <h4>Batas Cakupan</h4><p>Batas tersebut merupakan kendali worst-case pada norma operator, bukan jaminan bahwa setiap keluaran terukur menyimpang tepat sebesar nilai batas. Pernyataan m = O(log n) mengandaikan toleransi galat tetap; toleransi yang makin ketat menambah ketergantungan logaritmik pada 1/ε [S-7].</p>
+  <h4>Keterkaitan</h4><p>Shor memerlukan QFT sebagai bagian dari prosedur periodisitas, dan versi hampiran memungkinkan rancangan sirkuit lebih hemat ketika rotasi kecil tidak perlu dipertahankan secara eksak [S-1], [S-7].</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan pemotongan dengan penghapusan semua gerbang berfase kecil tanpa menghitung akumulasi galat: hingga O(nm) pasangan kendali dapat menyumbang, sehingga ambang m harus dipilih dari batas galat total, bukan dari besar satu sudut saja [S-7].</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang shor: faktorisasi bilangan besar via QFT dan periode finding</h3></summary>
-
+  <summary><h3>E. QFT Semiklasik dan Daur Ulang Qubit Pengukuran</h3></summary>
+  <p><strong>Catatan:</strong> Pengukuran berurutan dan umpan balik klasik dapat menggantikan sebagian register kontrol koheren.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shor: faktorisasi bilangan besar via QFT dan periode finding secara tepat dalam rangkaian shor: faktorisasi bilangan besar via QFT dan periode finding. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok shor: faktorisasi bilangan besar via QFT tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang shor: faktorisasi bilangan besar via QFT dalam shor: faktorisasi bilangan besar via QFT dan periode finding</li>
-    <li>Pokok periode finding pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shor: faktorisasi bilangan besar via QFT dan periode finding sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — shor: faktorisasi bilangan besar via QFT; periode finding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di shor: faktorisasi bilangan besar via QFT dan periode finding, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shor: faktorisasi bilangan besar via QFT dan periode finding diringkas oleh pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shor: faktorisasi bilangan besar via QFT dan periode finding pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shor: faktorisasi bilangan besar via QFT dari awal sampai akhir: rumusan soal, penerapan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal pada shor: faktorisasi bilangan besar via QFT dan periode finding, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shor: faktorisasi bilangan besar via QFT yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shor: faktorisasi bilangan besar via QFT dan periode finding dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam shor: faktorisasi bilangan besar via QFT dan periode finding. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait shor: faktorisasi bilangan besar via QFT dan periode finding") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan shor: faktorisasi bilangan besar via QFT dan periode finding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait shor: faktorisasi bilangan besar via QFT dan periode finding" sebagai bekal masuk; tanpa bekal itu, shor: faktorisasi bilangan besar via QFT dan periode finding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan shor: faktorisasi bilangan besar via QFT dan periode finding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shor: faktorisasi bilangan besar via QFT dan periode finding sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memperkenalkan bentuk semiklasik transformasi Fourier yang mengukur qubit kontrol secara berurutan, lalu memakai hasil klasik untuk mengatur fase pada qubit berikutnya [S-6], [S-7].</p>
+  <h4>Poin bahasan</h4><p>Alih-alih mempertahankan semua kontrol kuantum dalam satu register, rancangan semiklasik mengukur qubit yang telah menjalani langkah Fourier dan mengondisikan rotasi fase berikutnya pada bit hasil ukur. Qubit yang telah diukur dapat digunakan kembali pada tahap selanjutnya [S-7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan b_t ∈ {0,1} adalah hasil pengukuran pada tahap t. Fase terkondisi merupakan rotasi yang besar sudutnya dipilih secara klasik dari b_t; pengukuran berurutan berarti hasil tahap terdahulu tersedia sebelum koreksi fase tahap berikutnya dilakukan [S-7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk inverse-QFT semiklasik yang lazim pada estimasi fase, ukur qubit kontrol paling signifikan, catat b_t, lalu terapkan pada qubit kontrol berikutnya rotasi koreksi dengan sudut bertanda sesuai b_t dan posisi bitnya. Ulangi hingga seluruh bit terukur; secara konseptual, pengukuran serta koreksi bersyarat menggantikan keterikatan koheren yang tidak perlu dipertahankan setelah hasil bit tersedia [S-7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika bit terdahulu b = 1 memerlukan koreksi sebesar −π/2 pada tahap berikutnya, terapkan fase e^(−iπ/2) pada cabang yang ditentukan rangkaian; bila b = 0, koreksi bersyarat itu tidak diterapkan. Latihan: buat tabel dua tahap untuk b₁,b₂ ∈ {0,1} dan tuliskan kapan umpan balik klasik mengaktifkan koreksi [S-7].</p>
+  <h4>Batas Cakupan</h4><p>Penggantian tersebut berlaku bila keluaran yang dicari adalah bit hasil pengukuran dan koreksi adaptif mempertahankan distribusi pengukuran yang relevan; ia bukan kesetaraan untuk mempertahankan keadaan koheren penuh sebagai keluaran. Penghematan terutama menyasar kebutuhan register kontrol, bukan menghapus seluruh biaya rotasi [S-7].</p>
+  <h4>Keterkaitan</h4><p>Rancangan faktorisasi dan daur ulang register pada arsitektur faktorisasi skala besar memperlihatkan relevansi praktis kontrol serta pengelolaan qubit, sementara pembahasan Bab 3 akan menempatkan pengukuran fase dalam alur pencarian periode [S-6], [S-7].</p>
+  <h4>Kesalahan umum</h4><p>Jangan menukar urutan pengukuran atau memakai hasil bit sebelum tersedia: umpan balik klasik bersifat adaptif dan urutan fase menentukan apakah interferensi yang diinginkan tetap terbentuk pada distribusi akhir [S-7].</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan shor: faktorisasi bilangan besar via QFT dan periode finding</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shor: faktorisasi bilangan besar via QFT dan periode finding secara tepat dalam rangkaian shor: faktorisasi bilangan besar via QFT dan periode finding. Pada akhir subbab, pembaca sanggup membedakan shor: faktorisasi bilangan besar via QFT dari periode finding dan memilih pendekatan yang tepat untuk masing-masing di dalam shor: faktorisasi bilangan besar via QFT dan periode finding.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan shor: faktorisasi bilangan besar via QFT dalam shor: faktorisasi bilangan besar via QFT dan periode finding</li>
-    <li>Pokok periode finding pada subbab ini</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shor: faktorisasi bilangan besar via QFT dan periode finding sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — shor: faktorisasi bilangan besar via QFT; periode finding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di shor: faktorisasi bilangan besar via QFT dan periode finding, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shor: faktorisasi bilangan besar via QFT dan periode finding diringkas oleh pakem cabang berikut: aturan emas Fermi untuk laju transisi terinduksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shor: faktorisasi bilangan besar via QFT dan periode finding pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shor: faktorisasi bilangan besar via QFT dari awal sampai akhir: rumusan soal, penerapan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh pada shor: faktorisasi bilangan besar via QFT dan periode finding, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shor: faktorisasi bilangan besar via QFT yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shor: faktorisasi bilangan besar via QFT dan periode finding dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam shor: faktorisasi bilangan besar via QFT dan periode finding. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang shor: faktorisasi bilangan besar via QFT dan periode finding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang shor: faktorisasi bilangan besar via QFT dan periode finding" sebagai bekal masuk; tanpa bekal itu, shor: faktorisasi bilangan besar via QFT dan periode finding kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal shor: faktorisasi bilangan besar via QFT dan periode finding untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shor: faktorisasi bilangan besar via QFT dan periode finding sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada shor: faktorisasi bilangan besar via QFT dan periode finding rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam shor: faktorisasi bilangan besar via QFT dan periode finding. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem aturan emas Fermi untuk laju transisi terinduksi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Algoritma Shor dan Algoritma Grover" (Bidang Fisika, cabang Fisika Kuantum, kelompok Informasi Kuantum dan Komputasi Kuantum). Isi bab bergerak melalui mekanisme implikasi kriptografi RSA dan AES langkah demi langkah; Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES; Salah tafsir yang lazim mengenai implikasi kriptografi RSA dan AES; Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Estimasi Fase Kuantum (QPE) sebagai Mesin Pencari Periode</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menurunkan estimasi fase kuantum dari transformasi Fourier kuantum invers, menjelaskan distribusi hasil ukur dan batas presisinya, lalu menunjukkan bagaimana fase eigen operator perkalian modular mengodekan informasi tentang orde. Pembahasan dibatasi pada analisis ideal rangkaian dan hubungan matematis tersebut; aritmetika modular untuk memperoleh faktor dibahas pada Bab 4.</p>
   <details>
-  <summary><h3>A. Mekanisme implikasi kriptografi RSA dan AES langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Persamaan Nilai Eigen Uniter dan Pengodean Fase Biner</h3></summary>
+  <p><strong>Catatan:</strong> Fase adalah bilangan riil modulo satu, sedangkan informasi yang dapat dibaca dari register terbatas memiliki resolusi biner hingga.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES. Pada akhir subbab, pembaca sanggup membedakan implikasi kriptografi RSA dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme implikasi kriptografi RSA dalam parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES</li>
-    <li>Pokok AES langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; dimensi hitung terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti implikasi kriptografi RSA dan AES sebagaimana dirumuskan pakem cabang Fisika Kuantum: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Istilah penyusunnya — implikasi kriptografi RSA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur implikasi kriptografi RSA dan AES diringkas oleh pakem cabang berikut: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi implikasi kriptografi RSA dan AES pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus implikasi kriptografi RSA dari awal sampai akhir: rumusan soal, penerapan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning pada implikasi kriptografi RSA dan AES, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data implikasi kriptografi RSA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang implikasi kriptografi RSA dan AES dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, implikasi kriptografi RSA dan AES meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil implikasi kriptografi RSA dan AES sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada implikasi kriptografi RSA dan AES rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan hubungan antara nilai eigen uniter dan fase yang akan estimasi oleh QPE, dengan membedakan fase kontinu dari representasi biner berhingga [S-7].</p>
+  <h4>Poin bahasan</h4><p>Operator uniter U mempertahankan norma dan memiliki nilai eigen bermodulus satu. Untuk vektor eigen ternormalisasi |u⟩, tuliskan U|u⟩ = e^(2πiφ)|u⟩, dengan 0 ≤ φ &lt; 1. Register t-qubit dapat mewakili 2ᵗ keadaan basis, sehingga fase tepat dapat direpresentasikan bila φ = b/2ᵗ untuk suatu bilangan bulat b, 0 ≤ b &lt; 2ᵗ [S-7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Keadaan register fase berukuran t adalah ruang berdimensi 2ᵗ dengan basis |0⟩ sampai |2ᵗ−1⟩. Pengodean biner φ = 0.φ₁φ₂…φₜ berarti φ = ∑ⱼ₌₁ᵗ φⱼ2⁻ʲ apabila ekspansi berakhir pada digit ke-t; fase lain memerlukan pembulatan atau estimasi probabilistik [S-7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika U|u⟩ = e^(2πiφ)|u⟩, maka Uʲ|u⟩ = e^(2πijφ)|u⟩ untuk setiap bilangan bulat j ≥ 0. Relasi ini mengubah pangkat operator menjadi pengali fase dan menjadi landasan interaksi antara register kontrol dan register eigen [S-7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk t = 3 dan φ = 5/8 = 0.101₂, register fase dapat menyimpan nilai tepat sebagai |101⟩. Latihan: tentukan fase yang dikodekan |011⟩ dan hitung nilai eigennya e^(2πiφ) [S-7].</p>
+  <h4>Batas Cakupan</h4><p>Asumsi bagian ini ialah U uniter dan |u⟩ merupakan vektor eigen yang tersedia; persiapan eigenstate yang efisien dan galat perangkat tidak dianalisis di sini [S-7].</p>
+  <h4>Keterkaitan</h4><p>Pengodean fase ini menyediakan sasaran bagi register kontrol pada Subbab B dan kelak menjadi masukan bagi pencarian orde modular pada Subbab E [S-7].</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan φ dengan argumen kompleks tanpa faktor 2π: fase dalam notasi ini dinyatakan dalam siklus, sehingga nilai eigen adalah e^(2πiφ), bukan e^(iφ) [S-7].</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES</h3></summary>
-
+  <summary><h3>B. Konstruksi Superposisi dan Perpangkatan Terkontrol U^(2^k)</h3></summary>
+  <p><strong>Catatan:</strong> Kickback fase memindahkan informasi fase ke register kontrol tanpa mengubah vektor eigen sasaran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES. Pada akhir subbab, pembaca sanggup membedakan implikasi kriptografi RSA dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES</li>
-    <li>Pokok kegagalan model implikasi kriptografi RSA pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti implikasi kriptografi RSA dan AES sebagaimana dirumuskan pakem cabang Fisika Kuantum: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Unsur istilah yang menyusunnya (implikasi kriptografi RSA) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur implikasi kriptografi RSA dan AES diringkas oleh pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi implikasi kriptografi RSA dan AES pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus implikasi kriptografi RSA dari awal sampai akhir: rumusan soal, penerapan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z pada implikasi kriptografi RSA dan AES, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data implikasi kriptografi RSA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang implikasi kriptografi RSA dan AES dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES. Ruang subbab sebelumnya ("Mekanisme implikasi kriptografi RSA dan AES langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme implikasi kriptografi RSA dan AES langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil implikasi kriptografi RSA dan AES sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan keadaan sebelum QFT invers dengan menyusun superposisi register fase dan menerapkan pangkat-pangkat U secara terkontrol [S-7].</p>
+  <h4>Poin bahasan</h4><p>Mulai dari |0⟩⊗ᵗ|u⟩, gunakan Hadamard pada setiap qubit kontrol untuk menghasilkan superposisi seragam, lalu terapkan gerbang C-U^(2ᵏ) pada qubit kontrol ke-k. Interferensi fase antarbasis kontrol mengodekan digit biner fase [S-7].</p>
+  <h4>Definisi &amp; notasi</h4><p>C-U^(2ᵏ) berarti operator U^(2ᵏ) bekerja pada register sasaran hanya ketika qubit kontrol bernilai satu. Dengan penomoran k = 0,…,t−1, setiap kontrol menyumbang pangkat dua yang berbeda [S-7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sesudah Hadamard, keadaan menjadi 2⁻ᵗ/²∑ₓ₌₀²ᵗ⁻¹|x⟩|u⟩. Aplikasi semua kontrol menghasilkan 2⁻ᵗ/²∑ₓ₌₀²ᵗ⁻¹e^(2πixφ)|x⟩|u⟩, sebab gabungan kontrol mengaplikasikan Uˣ dan Uˣ|u⟩ = e^(2πixφ)|u⟩ [S-7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk t = 3, kontrol-k menghasilkan U, U², dan U⁴. Jika φ = 1/8, fase relatif pada komponen |x⟩ ialah e^(2πix/8). Latihan: hitung fase relatif pada |5⟩ dan jelaskan kontribusi tiap kontrol [S-7].</p>
+  <h4>Batas Cakupan</h4><p>Analisis menganggap gerbang terkontrol dan pangkat U tersedia secara ideal; biaya implementasi U^(2ᵏ) bergantung pada struktur U dan tidak selalu setara dengan satu gerbang elementer [S-7].</p>
+  <h4>Keterkaitan</h4><p>Keadaan berfase pada register kontrol merupakan masukan langsung bagi QFT invers dalam Subbab C, sementara sifat eigen U mempertahankan register sasaran selama proses [S-7].</p>
+  <h4>Kesalahan umum</h4><p>Jangan mengira kickback fase mengubah |u⟩ menjadi eigenvektor baru: faktor e^(2πixφ) muncul pada amplitudo kontrol karena sasaran semula adalah eigenvektor U [S-7].</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai implikasi kriptografi RSA dan AES</h3></summary>
-
+  <summary><h3>C. Aplikasi QFT Invers dan Distribusi Probabilitas Pengukuran</h3></summary>
+  <p><strong>Catatan:</strong> Bila fase tidak tepat pada kisi 2⁻ᵗ, amplitudo hasil ukur tersebar di sekitar bilangan bulat terdekat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES. Pada akhir subbab, pembaca sanggup membedakan implikasi kriptografi RSA dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai implikasi kriptografi RSA dalam parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; kerangka kerja terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah implikasi kriptografi RSA dan AES, dibaca persis dalam pakem cabang Fisika Kuantum: aturan emas Fermi untuk laju transisi terinduksi. Istilah penyusunnya — implikasi kriptografi RSA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks implikasi kriptografi RSA dan AES.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada implikasi kriptografi RSA dan AES, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES yang memuat implikasi kriptografi RSA: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z diterapkan pada implikasi kriptografi RSA dan AES baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada implikasi kriptografi RSA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada implikasi kriptografi RSA dan AES, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES") dan subbab berikutnya ("Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada implikasi kriptografi RSA dan AES ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ketidakpastian bersumber dari komutator [x,p]=i h-bar); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan bagaimana QFT invers mengubah fase relatif menjadi distribusi hasil ukur P(m), termasuk bentuk puncak Dirichlet ketika φ tidak tepat direpresentasikan [S-7].</p>
+  <h4>Poin bahasan</h4><p>Untuk fase tepat φ = b/2ᵗ, QFT invers memusatkan seluruh probabilitas pada m = b. Jika fase berada di antara titik kisi, amplitudo merupakan jumlah geometri kompleks; interferensi menghasilkan puncak sekitar 2ᵗφ dan ekor di sekitarnya [S-7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Tetapkan δ = φ − b/2ᵗ, dengan b bilangan bulat terdekat terhadap 2ᵗφ. Probabilitas mengukur m dapat ditulis P(m) = 2⁻²ᵗ|∑ₓ₌₀²ᵗ⁻¹e^(2πix(φ−m/2ᵗ))|²; pada selisih bukan kelipatan kisi, bentuk rasio sinusnya ialah P(m) = sin²(π2ᵗ(φ−m/2ᵗ))/(2²ᵗ sin²(π(φ−m/2ᵗ))) [S-7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jalankan QFT invers pada keadaan 2⁻ᵗ/²∑ₓe^(2πixφ)|x⟩, ukur m, lalu gunakan m/2ᵗ sebagai tebakan fase. Untuk fase tepat, suku jumlah berinterferensi konstruktif pada m = b dan saling meniadakan pada seluruh keluaran lain [S-7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil t = 3 dan φ = 1/3; nilai 2ᵗφ = 8/3, sehingga kandidat bilangan bulat terdekat ialah b = 3 dan tebakan binernya 3/8. Latihan: hitung δ = 1/3 − 3/8 dan identifikasi keluaran terdekat berikutnya [S-7].</p>
+  <h4>Batas Cakupan</h4><p>Rumus rasio sinus perlu ditafsirkan melalui limit ketika penyebut nol; distribusi ini mengasumsikan register bersih, QFT invers ideal, dan pengukuran komputasional [S-7].</p>
+  <h4>Keterkaitan</h4><p>Lebar puncak dan probabilitas ekor menetapkan kebutuhan jumlah qubit presisi yang dibahas pada Subbab D [S-7].</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyatakan hasil ukur selalu sama dengan pembulatan 2ᵗφ: pembulatan adalah tebakan pusat distribusi, bukan keluaran deterministik ketika fase tidak tepat pada kisi [S-7].</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES</h3></summary>
-
+  <summary><h3>D. Batas Ketelitian dan Probabilitas Kegagalan Ekor</h3></summary>
+  <p><strong>Catatan:</strong> Penambahan qubit presisi memperhalus kisi fase sekaligus menekan peluang hasil ukur jauh dari nilai sasaran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil implikasi kriptografi RSA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait implikasi kriptografi RSA dalam parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: implikasi kriptografi RSA dan AES dipahami mengikuti pakem cabang Fisika Kuantum — BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Istilah penyusunnya — implikasi kriptografi RSA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada implikasi kriptografi RSA dan AES bertumpu pada pakem cabang ini: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal implikasi kriptografi RSA dan AES dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES diambil kasus yang memuat implikasi kriptografi RSA, lalu implikasi kriptografi RSA dan AES dikerjakan mengikuti pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data implikasi kriptografi RSA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga implikasi kriptografi RSA dan AES harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai implikasi kriptografi RSA dan AES") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai implikasi kriptografi RSA dan AES" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES dengan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan banyaknya qubit register kontrol dengan ketelitian fase dan probabilitas keberhasilan sekurang-kurangnya 1−ε [S-7].</p>
+  <h4>Poin bahasan</h4><p>Jika n digit fase diinginkan, sediakan t qubit dengan digit tambahan untuk memperkecil ekor distribusi. Resolusi kisi adalah 2⁻ᵗ, sedangkan sasaran ketelitian pada n digit biner ialah galat paling banyak sekitar 2⁻ⁿ [S-7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Di sini n menyatakan jumlah digit presisi yang diminta, ε peluang kegagalan maksimum, dan t jumlah total qubit kontrol. Batas desain yang digunakan ialah t = n + ceil(log₂(2 + 1/(2ε))) [S-7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih ε dengan 0 &lt; ε &lt; 1, hitung jumlah digit tambahan ceil(log₂(2 + 1/(2ε))), lalu jumlahkan dengan n. Batas tersebut memberi probabilitas keberhasilan ≥ 1−ε untuk estimasi n digit dalam analisis QPE ideal [S-7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk n = 8 dan ε = 0,01, 2 + 1/(2ε) = 52, sehingga ceil(log₂52) = 6 dan t = 14. Latihan: ulangi perhitungan untuk ε = 0,05 dan bandingkan jumlah digit tambahan [S-7].</p>
+  <h4>Batas Cakupan</h4><p>Jumlah qubit ini adalah batas presisi probabilistik pada model ideal, bukan hitungan menyeluruh biaya gerbang, qubit kerja, kesalahan koherensi, atau koreksi galat [S-7].</p>
+  <h4>Keterkaitan</h4><p>Ketelitian menentukan seberapa informatif pecahan hasil ukur ketika QPE diterapkan pada fase s/r dari operator modular dalam Subbab E [S-1], [S-7].</p>
+  <h4>Kesalahan umum</h4><p>Jangan membaca t sebagai jumlah digit fase yang dijamin tepat: digit tambahan mengendalikan peluang ekor, sedangkan ketepatan tetap bersifat probabilistik bila φ bukan titik kisi [S-7].</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan implikasi kriptografi RSA dan AES</h3></summary>
-
+  <summary><h3>E. Hubungan QPE terhadap Masalah Pencarian Orde Modular</h3></summary>
+  <p><strong>Catatan:</strong> Pada masalah orde, fase eigen muncul sebagai pecahan dengan penyebut yang memuat periode perkalian modular.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai implikasi kriptografi RSA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan implikasi kriptografi RSA dalam parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: implikasi kriptografi RSA dan AES dipahami mengikuti pakem cabang Fisika Kuantum — g-2 elektron menguji QED lewat 1/alfa=137,035999710. Istilah penyusunnya — implikasi kriptografi RSA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada implikasi kriptografi RSA dan AES bertumpu pada pakem cabang ini: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal implikasi kriptografi RSA dan AES dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES diambil kasus yang memuat implikasi kriptografi RSA, lalu implikasi kriptografi RSA dan AES dikerjakan mengikuti pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data implikasi kriptografi RSA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga implikasi kriptografi RSA dan AES harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N))". Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada implikasi kriptografi RSA dan AES dengan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada implikasi kriptografi RSA dan AES, kekeliruan khas pembaca adalah tertukar antara implikasi kriptografi RSA dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menautkan QPE dengan pencarian orde r dari perkalian modular oleh a modulo N, sebagaimana digunakan dalam kerangka algoritma pemfaktoran Shor [S-1], [S-7].</p>
+  <h4>Poin bahasan</h4><p>Untuk a yang relatif prima terhadap N, operator U_a memetakan |y⟩ menjadi |a y mod N⟩ pada ruang constringan yang sesuai. Bila r adalah orde a modulo N, orbit perkalian berulang bersifat periodik; superposisi orbit dapat diuraikan menjadi eigenstate yang fasenya φ = s/r [S-1], [S-7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan U_a|y⟩ = |a y mod N⟩, dengan N bilangan bulat positif dan gcd(a,N) = 1. Orde r ialah bilangan bulat positif terkecil yang memenuhi aʳ ≡ 1 (mod N); indeks s menelusuri nilai fase s/r dalam dekomposisi eigen [S-1], [S-7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika U_a|u_s⟩ = e^(2πis/r)|u_s⟩, QPE menghasilkan pendekatan m/2ᵗ ≈ s/r. Hasil ukur kemudian dapat dipakai sebagai masukan rekonstruksi pecahan untuk memperoleh kandidat penyebut r, dengan syarat ketelitian dan nilai s memungkinkan pemulihan tersebut [S-1], [S-7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk a = 2 dan N = 7, orde r = 3 karena 2³ ≡ 1 (mod 7), sementara 2 dan 4 membentuk orbit nonnol. Nilai fase yang mungkin mencakup 0, 1/3, dan 2/3; latihan: tentukan perkiraan keluaran pusat m untuk t = 6 pada fase 1/3 [S-1], [S-7].</p>
+  <h4>Batas Cakupan</h4><p>QPE hanya menghasilkan informasi fase secara probabilistik; keberhasilan menemukan orde bergantung pula pada pemilihan a, rekonstruksi pecahan, dan kondisi aritmetika, yang penguraiannya menjadi faktor dibahas pada Bab 4 [S-1].</p>
+  <h4>Keterkaitan</h4><p>Subbab ini menyatukan eigenfase, perkalian modular, dan resolusi QPE; Bab 4 melanjutkan dari kandidat orde menuju konsekuensi teori bilangan modular bagi faktorisasi [S-1], [S-7].</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap satu hasil ukur selalu mengungkap r secara langsung: keluaran mengaproksimasi s/r, dan nilai s yang tidak relatif prima terhadap r dapat menghasilkan penyebut pecahan tereduksi yang lebih kecil [S-1], [S-7].</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N))</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Algoritma Shor dan Algoritma Grover" (Bidang Fisika, cabang Fisika Kuantum, kelompok Informasi Kuantum dan Komputasi Kuantum). Isi bab bergerak melalui besaran penentu dan hubungan dasar grover: pencarian tak terstruktur O(sqrt(N)); Mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah; Bukti, data, dan contoh pendukung grover: pencarian tak terstruktur O(sqrt(N)); Penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Teori Bilangan Modular untuk Algoritma Shor</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membangun jembatan dari keluaran estimasi fase kuantum pada Bab 3 menuju pencarian orde yang mendasari faktorisasi Shor: pembahasan dibatasi pada kongruensi, peluang pemilihan basis, kasus yang disaring secara klasik, dan pemulihan orde dari pecahan berlanjut; rangkaian rangkaian kuantum lengkap serta analisis sumber daya implementasinya menjadi cakupan Bab 5.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
+  <summary><h3>A. Aritmetika Kongruensi, Fungsi Totient Euler, dan Orde Elemen</h3></summary>
+  <p><strong>Catatan:</strong> Orde menyatakan panjang periode perkalian modular, bukan besar nilai pangkatnya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grover: pencarian tak terstruktur O(sqrt(N)) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Pokok hubungan dasar grover: pencarian tak terstruktur O(sqrt(N)) pada subbab ini</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; dimensi hitung terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: grover: pencarian tak terstruktur O(sqrt(N)) dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — grover: pencarian tak terstruktur O(sqrt(N)) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada grover: pencarian tak terstruktur O(sqrt(N)) bertumpu pada pakem cabang ini: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal grover: pencarian tak terstruktur O(sqrt(N)) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)) diambil kasus yang memuat grover: pencarian tak terstruktur O(sqrt(N)), lalu grover: pencarian tak terstruktur O(sqrt(N)) dikerjakan mengikuti pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grover: pencarian tak terstruktur O(sqrt(N)) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga grover: pencarian tak terstruktur O(sqrt(N)) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab berikutnya ("Mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, grover: pencarian tak terstruktur O(sqrt(N)) meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)). Ke depan, hasilnya diteruskan ke "Mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)) dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada grover: pencarian tak terstruktur O(sqrt(N)), kekeliruan khas pembaca adalah tertukar antara grover: pencarian tak terstruktur O(sqrt(N)) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan bahasa grup perkalian modulo N agar pencarian periode pada estimasi fase kuantum dapat dinyatakan sebagai pencarian orde elemen, dengan perhatian pada kasus N=pq untuk prima berbeda p dan q. [S-1] [S-7]</p>
+  <h4>Poin bahasan</h4><p>Dua bilangan x dan y kongruen modulo N jika N membagi x−y; kelas yang memiliki invers perkalian membentuk grup Z<sub>N</sub><sup>*</sup>. Untuk N=pq, ukuran grup ialah φ(N)=(p−1)(q−1), sedangkan teorema Euler menjamin a<sup>φ(N)</sup> ≡ 1 (mod N) apabila gcd(a,N)=1. [S-1] [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk gcd(a,N)=1, orde r dari a modulo N ialah bilangan bulat positif terkecil yang memenuhi a<sup>r</sup> mod N = 1; akibatnya barisan a<sup>0</sup>, a<sup>1</sup>, a<sup>2</sup>, … modulo N berulang dengan periode r dan r membagi φ(N). [S-1] [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung gcd(a,N) terlebih dahulu; jika hasilnya 1, cari r terkecil dengan a<sup>r</sup> ≡ 1 (mod N). Teorema Euler memberi batas pencarian r ≤ φ(N), tetapi algoritma Shor tidak perlu menghitung φ(N) untuk memulai pencarian periode. [S-1] [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk a=2 dan N=15, perpangkatan modular menghasilkan 2, 4, 8, 1, sehingga r=4; latihan: verifikasi bahwa 4 membagi φ(15)=8 dan tunjukkan mengapa tidak ada pangkat positif lebih kecil yang kongruen dengan 1. [S-1] [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Rumus φ(N)=(p−1)(q−1) di sini mengasumsikan N adalah hasil kali dua prima berbeda; pembahasan tidak mengembangkan rumus totient untuk semua bentuk faktorisasi N. [S-7]</p>
+  <h4>Keterkaitan</h4><p>Bab 3 menjelaskan bagaimana estimasi fase kuantum memberi informasi tentang pecahan dengan penyebut terkait r; subbab ini mendefinisikan r sebagai besaran aritmetika yang hendak dipulihkan. [S-1] [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap setiap a memiliki orde di Z<sub>N</sub><sup>*</sup>: jika gcd(a,N) ≠ 1, a bukan unsur grup tersebut dan gcd itu sendiri mungkin telah mengungkap faktor N. [S-1] [S-7]</p>
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Reduksi Faktorisasi ke Pencarian Orde Melalui Akar Non-Trivial</h3></summary>
+  <p><strong>Catatan:</strong> Orde genap berguna hanya apabila akar modular yang dihasilkan bukan akar trivial.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grover: pencarian tak terstruktur O(sqrt(N)) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah dalam besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti grover: pencarian tak terstruktur O(sqrt(N)) sebagaimana dirumuskan pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Pembaca dikenalkan pada kosakata pokoknya — grover: pencarian tak terstruktur O(sqrt(N)) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur grover: pencarian tak terstruktur O(sqrt(N)) diringkas oleh pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi grover: pencarian tak terstruktur O(sqrt(N)) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grover: pencarian tak terstruktur O(sqrt(N)) dari awal sampai akhir: rumusan soal, penerapan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning pada grover: pencarian tak terstruktur O(sqrt(N)), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data grover: pencarian tak terstruktur O(sqrt(N)) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang grover: pencarian tak terstruktur O(sqrt(N)) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar grover: pencarian tak terstruktur O(sqrt(N))") dan subbab berikutnya ("Bukti, data, dan contoh pendukung grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar grover: pencarian tak terstruktur O(sqrt(N))" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem transmisi WKB antar dua titik balik klasik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grover: pencarian tak terstruktur O(sqrt(N)) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada grover: pencarian tak terstruktur O(sqrt(N)) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Shor mereduksi faktorisasi ke pencarian periode via QFT, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan bagaimana orde genap mengubah pencarian periode menjadi kandidat faktor melalui dua GCD, serta menentukan kondisi yang membuat kandidat tersebut benar-benar non-trivial. [S-1] [S-7]</p>
+  <h4>Poin bahasan</h4><p>Jika r genap, tetapkan x=a<sup>r/2</sup> mod N; dari a<sup>r</sup> ≡ 1 (mod N) diperoleh x² ≡ 1 (mod N). Jika x ≠ 1 dan x ≠ −1 modulo N, faktor dapat dicari dari gcd(x−1,N) dan gcd(x+1,N). [S-1] [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>Akar kuadrat non-trivial dari 1 modulo N adalah kelas x yang memenuhi x² ≡ 1 (mod N), tetapi x ≠ ±1 (mod N). Untuk N=pq dengan p dan q prima berbeda, akar semacam ini menghasilkan pemisahan kongruensi di antara faktor prima. [S-1] [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Setelah orde r diperoleh, tolak percobaan jika r ganjil atau a<sup>r/2</sup> ≡ −1 (mod N); jika syarat lolos, hitung gcd(a<sup>r/2</sup>−1,N) dan gcd(a<sup>r/2</sup>+1,N). Faktor non-trivial memenuhi 1 &lt; d &lt; N. [S-1] [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk N=15, a=7, r=4, dan 7² mod 15 = 4, maka gcd(4−1,15)=gcd(3,15)=3 serta gcd(4+1,15)=gcd(5,15)=5; keduanya membagi N secara non-trivial. [S-1] [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Reduksi ini menghasilkan faktor bila kondisi orde dan akar non-trivial terpenuhi; satu percobaan yang gagal bukan bukti bahwa N prima atau bahwa metode pencarian orde tidak dapat digunakan. [S-1] [S-7]</p>
+  <h4>Keterkaitan</h4><p>Subbab A mendefinisikan orde, sementara subbab ini memetakan orde genap ke operasi GCD klasik yang mengubah informasi periode menjadi faktor integer. [S-1]</p>
+  <h4>Kesalahan umum</h4><p>Orde genap saja tidak cukup: apabila a<sup>r/2</sup> ≡ −1 (mod N), salah satu GCD dapat bernilai N dan yang lain 1, sehingga tidak memberi faktor non-trivial. [S-1] [S-7]</p>
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
+  <summary><h3>C. Probabilitas Keberhasilan Pemilihan Basis Acak a</h3></summary>
+  <p><strong>Catatan:</strong> Batas peluang keberhasilan menyangkut pemilihan basis, bukan jaminan bagi setiap basis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grover: pencarian tak terstruktur O(sqrt(N)) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung grover: pencarian tak terstruktur O(sqrt(N)) pada subbab ini</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: grover: pencarian tak terstruktur O(sqrt(N)) dipahami mengikuti pakem cabang Fisika Kuantum — BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Unsur istilah yang menyusunnya (grover: pencarian tak terstruktur O(sqrt(N))) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada grover: pencarian tak terstruktur O(sqrt(N)) bertumpu pada pakem cabang ini: Shor mereduksi faktorisasi ke pencarian periode via QFT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal grover: pencarian tak terstruktur O(sqrt(N)) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)) diambil kasus yang memuat grover: pencarian tak terstruktur O(sqrt(N)), lalu grover: pencarian tak terstruktur O(sqrt(N)) dikerjakan mengikuti pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grover: pencarian tak terstruktur O(sqrt(N)) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga grover: pencarian tak terstruktur O(sqrt(N)) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah") dan subbab berikutnya ("Penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)) dengan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menerangkan mengapa pengulangan dengan basis acak dapat menemukan kondisi orde yang berguna dengan peluang terkontrol, setelah terlebih dahulu memeriksa apakah basis berbagi faktor dengan N. [S-1] [S-7]</p>
+  <h4>Poin bahasan</h4><p>Misalkan N memiliki m faktor prima berbeda. Untuk pemilihan basis yang sesuai dalam analisis pencarian orde, batas keberhasilan yang digunakan ialah sekurang-kurangnya 1−1/2<sup>m−1</sup>; pada N=pq, batas tersebut menjadi sekurang-kurangnya 1/2 per percobaan. [S-1] [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>Basis a dipilih modulo N dan diperiksa dengan gcd(a,N). Jika gcd(a,N) adalah faktor non-trivial, faktorisasi sudah diperoleh tanpa estimasi fase; jika gcd(a,N)=1, basis berada di Z<sub>N</sub><sup>*</sup> dan dapat dipakai untuk mencari orde r. [S-1] [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih a, hitung gcd(a,N), lalu jalankan pencarian orde hanya bila gcd(a,N)=1; terapkan uji orde genap dan akar non-trivial sesudahnya. Untuk N=pq, peluang berhasil sekurang-kurangnya 1/2 per percobaan dalam batas yang dinyatakan, sehingga percobaan independen dapat diulang setelah kegagalan. [S-1] [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk N=15, pemilihan a=5 langsung memberi gcd(5,15)=5, sedangkan a=2 relatif prima terhadap 15 dan dapat diteruskan ke pencarian orde; latihan: hitung gcd untuk a=3 dan jelaskan mengapa tahap periode tidak diperlukan. [S-1] [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Batas 1−1/2<sup>m−1</sup> merujuk pada peluang basis menghasilkan kondisi reduksi yang berhasil dalam kerangka teorema terkait; ia bukan klaim bahwa setiap pengukuran fase selalu mengembalikan r dengan tepat. [S-1] [S-7]</p>
+  <h4>Keterkaitan</h4><p>Sesudah subbab B, peluang ini menaksir frekuensi keberhasilan langkah reduksi klasik; kualitas estimasi fase dan pemulihan pecahan dibahas terpisah pada subbab E. [S-1] [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut peluang sekurang-kurangnya 1/2 sebagai peluang memperoleh faktor dari sembarang basis tanpa syarat: basis dengan gcd(a,N) ≠ 1 ditangani langsung, sedangkan basis yang relatif prima dapat tetap gagal pada uji orde. [S-1] [S-7]</p>
   </details>
 
   <details>
-  <summary><h3>D. Penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Penyingkiran Kasus Trivial: Bilangan Genap dan Pangkat Prima</h3></summary>
+  <p><strong>Catatan:</strong> Penyaringan klasik lebih dahulu mencegah pencarian kuantum dipakai pada kasus yang sudah mudah ditangani.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil grover: pencarian tak terstruktur O(sqrt(N)) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata dalam besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah grover: pencarian tak terstruktur O(sqrt(N)), dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — grover: pencarian tak terstruktur O(sqrt(N)) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grover: pencarian tak terstruktur O(sqrt(N)).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada grover: pencarian tak terstruktur O(sqrt(N)), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)) yang memuat grover: pencarian tak terstruktur O(sqrt(N)): diketahui dan ditanyakan ditulis lebih dulu, pakem transmisi WKB antar dua titik balik klasik diterapkan pada grover: pencarian tak terstruktur O(sqrt(N)) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grover: pencarian tak terstruktur O(sqrt(N)) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada grover: pencarian tak terstruktur O(sqrt(N)), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung grover: pencarian tak terstruktur O(sqrt(N))") dan subbab berikutnya ("Batas keabsahan dan kegagalan model grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung grover: pencarian tak terstruktur O(sqrt(N))" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada grover: pencarian tak terstruktur O(sqrt(N)) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan pemeriksaan awal untuk bilangan genap dan pangkat sempurna, sehingga reduksi pencarian orde digunakan pada masukan yang tidak langsung terselesaikan oleh prosedur klasik sederhana. [S-1] [S-7]</p>
+  <h4>Poin bahasan</h4><p>Jika N genap, 2 adalah faktor. Jika N=a<sup>b</sup> dengan bilangan bulat a&gt;1 dan b&gt;1, N memiliki faktorisasi non-trivial yang ditemukan melalui pengujian pangkat; pengujian akar pangkat-k klasik dapat dilakukan dalam kompleksitas O(log³ N) menurut penghitungan operasi bit yang lazim. [S-1] [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>Bilangan pangkat sempurna ialah N yang dapat ditulis sebagai a<sup>b</sup> dengan eksponen bulat b≥2. Uji paritas memeriksa sisa pembagian N oleh 2; uji pangkat sempurna mencari apakah suatu akar pangkat bulat a memenuhi a<sup>b</sup>=N secara tepat. [S-1] [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa N mod 2; jika hasilnya 0, keluarkan faktor 2. Jika N ganjil, uji eksponen b yang relevan dengan pencarian akar bulat dan verifikasi a<sup>b</sup>=N menggunakan aritmetika integer; hanya jika kedua saringan gagal, lanjutkan ke pemilihan basis. [S-1] [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>N=21 lolos uji genap dan bukan pangkat sempurna; sebaliknya, N=81=3⁴ tersaring oleh uji pangkat. Latihan: periksa N=27 dan nyatakan faktor yang tersedia tanpa pencarian orde. [S-1] [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Notasi O(log³ N) mengacu pada uji klasik pangkat sempurna dengan aritmetika bilangan bulat, bukan biaya seluruh algoritma Shor dan bukan biaya fisik perangkat kuantum. [S-1] [S-7]</p>
+  <h4>Keterkaitan</h4><p>Penyaringan ini mendahului subbab C: hanya masukan yang belum terfaktorkan oleh paritas atau pengenalan pangkat sempurna yang memerlukan percobaan basis acak. [S-1]</p>
+  <h4>Kesalahan umum</h4><p>Mengira bahwa N ganjil otomatis bukan pangkat sempurna adalah keliru; 81 ganjil tetapi 81=3⁴, sehingga pemeriksaan pangkat harus tetap dilakukan. [S-1] [S-7]</p>
   </details>
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
+  <summary><h3>E. Algoritma Pecahan Berlanjut (Continued Fractions) untuk Ekstraksi r</h3></summary>
+  <p><strong>Catatan:</strong> Pecahan berlanjut menafsirkan sampel fase sebagai pendekatan rasional, bukan sebagai pembacaan langsung periode.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)). Pada akhir subbab, pembaca sanggup membedakan grover: pencarian tak terstruktur O(sqrt(N)) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Pokok kegagalan model grover: pencarian tak terstruktur O(sqrt(N)) pada subbab ini</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; kerangka kerja terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: grover: pencarian tak terstruktur O(sqrt(N)) dipahami mengikuti pakem cabang Fisika Kuantum — BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Istilah penyusunnya — grover: pencarian tak terstruktur O(sqrt(N)) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada grover: pencarian tak terstruktur O(sqrt(N)) bertumpu pada pakem cabang ini: Shor mereduksi faktorisasi ke pencarian periode via QFT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal grover: pencarian tak terstruktur O(sqrt(N)) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)) diambil kasus yang memuat grover: pencarian tak terstruktur O(sqrt(N)), lalu grover: pencarian tak terstruktur O(sqrt(N)) dikerjakan mengikuti pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grover: pencarian tak terstruktur O(sqrt(N)) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga grover: pencarian tak terstruktur O(sqrt(N)) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)) dengan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan cara mengubah hasil estimasi fase berketelitian terbatas menjadi kandidat pecahan yang penyebutnya dapat mengungkap orde r, serta menandai verifikasi modular yang wajib menyusul. [S-1] [S-7]</p>
+  <h4>Poin bahasan</h4><p>Jika sampel fase mendekati s/r, pecahan berlanjut menghasilkan konvergen p<sub>k</sub>/q<sub>k</sub> yang mengaproksimasi nilai terukur; syarat klasik |s/r−m/2<sup>L</sup>| ≤ 1/(2r²) menjamin s/r muncul sebagai konvergen dengan asumsi pecahan s/r sudah disederhanakan. [S-1] [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>Di sini s adalah pembilang fase, r penyebut periode, m bilangan bulat yang mewakili sampel, dan L jumlah bit presisi sehingga penyebut sampel adalah 2<sup>L</sup>. Konvergen p<sub>k</sub>/q<sub>k</sub> merupakan pecahan antara yang diperoleh dari pemotongan ekspansi pecahan berlanjut. [S-1] [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan L≥2n+1 untuk masukan berukuran n bit sesuai rancangan presisi yang dibahas; hitung pecahan berlanjut bagi m/2<sup>L</sup>, uji penyebut q<sub>k</sub> sebagai kandidat r, lalu verifikasi a<sup>q<sub>k</sub></sup> mod N=1 dan, bila perlu, cari kelipatan atau orde terkecil. Komputasi pecahan berlanjut berlangsung dalam O(n³) operasi bit pada batas yang lazim dipakai. [S-1] [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan r=4, fase s/r=1/4 dapat memberi sampel m/2<sup>L</sup> yang dekat dengan 1/4; konvergen 1/4 menawarkan penyebut kandidat 4. Latihan: jelaskan mengapa penyebut kandidat 8 harus diuji dan tidak langsung dinyatakan sebagai orde terkecil. [S-1] [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Jika s dan r memiliki faktor persekutuan, pecahan tereduksi hanya menampilkan penyebut r/gcd(s,r), bukan selalu r; karena itu satu konvergen dapat memberi pembagi orde, dan pemeriksaan tambahan dapat diperlukan. [S-1] [S-7]</p>
+  <h4>Keterkaitan</h4><p>Bab 3 menyediakan sampel melalui estimasi fase, sedangkan prosedur di sini mengubah sampel itu menjadi kandidat aritmetika yang dipakai subbab B untuk menguji faktor. [S-1] [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan penyebut konvergen dengan orde tanpa verifikasi: penyebut yang tereduksi dapat lebih kecil daripada r, sementara kelipatannya mungkin memenuhi kongruensi a<sup>r</sup> ≡ 1 (mod N). [S-1] [S-7]</p>
   </details>
 
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
+  <summary><h3>F. Contoh Penuh Faktorisasi N=15 dengan Basis a=7 dan a=2</h3></summary>
+  <p><strong>Catatan:</strong> Dua basis pada N yang sama memperlihatkan jalur tabel modular hingga faktor, sekaligus kemungkinan satu sampel fase hanya memberi kandidat pecahan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok grover: pencarian tak terstruktur O(sqrt(N)) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait grover: pencarian tak terstruktur O(sqrt(N)) dalam besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; kerangka kerja terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti grover: pencarian tak terstruktur O(sqrt(N)) sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (grover: pencarian tak terstruktur O(sqrt(N))) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur grover: pencarian tak terstruktur O(sqrt(N)) diringkas oleh pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi grover: pencarian tak terstruktur O(sqrt(N)) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grover: pencarian tak terstruktur O(sqrt(N)) dari awal sampai akhir: rumusan soal, penerapan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal pada grover: pencarian tak terstruktur O(sqrt(N)), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data grover: pencarian tak terstruktur O(sqrt(N)) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang grover: pencarian tak terstruktur O(sqrt(N)) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model grover: pencarian tak terstruktur O(sqrt(N))") dan subbab berikutnya ("Sejarah singkat pemahaman tentang grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model grover: pencarian tak terstruktur O(sqrt(N))" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grover: pencarian tak terstruktur O(sqrt(N)) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyatukan pemeriksaan gcd, tabel perpangkatan modular, kandidat pecahan dari fase, dan ekstraksi faktor untuk N=15 melalui dua basis yang masing-masing memiliki orde 4. [S-1] [S-7]</p>
+  <h4>Poin bahasan</h4><p>Untuk a=7 maupun a=2, pangkat modulo 15 berulang setelah empat langkah. Akar tengahnya adalah 4, sehingga kedua basis menghasilkan gcd(3,15)=3 dan gcd(5,15)=5; tabel juga memperlihatkan bahwa langkah pencarian fase dan langkah GCD menjalankan peran berbeda. [S-1] [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>Tabel mencatat j, a<sup>j</sup> mod 15, dan nilai sisa; kandidat fase ditulis m/2<sup>L</sup>, sedangkan konvergen yang relevan dapat berupa 1/4. Untuk contoh ini N=15 memiliki n=4 bit, dan nilai a dipilih relatif prima terhadap N. [S-1] [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Basis 7: j=0,1,2,3,4 memberi sisa 1,7,4,13,1. Basis 2: j=0,1,2,3,4 memberi sisa 1,2,4,8,1. Pada kedua tabel r=4, a<sup>r/2</sup> mod 15=4, lalu hitung gcd(4−1,15)=gcd(3,15)=3 serta gcd(4+1,15)=gcd(5,15)=5. [S-1] [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil L=9, sehingga penyebut sampel ialah 512. Sampel m=128 tepat sama dengan 1/4 dan pecahan berlanjutnya memuat konvergen 1/4, kandidat dengan penyebut 4; verifikasi 7⁴ mod 15=1 atau 2⁴ mod 15=1, lalu gunakan akar tengah untuk memperoleh 3 dan 5. Latihan: ulangi reduksi GCD untuk setiap basis dan pastikan hasil kalinya 15. [S-1] [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Sampel m=128 dipilih untuk mengilustrasikan keluaran fase yang tepat, bukan klaim bahwa setiap pengukuran menghasilkan m tersebut; hasil yang berbeda perlu dianalisis melalui konvergen dan verifikasi kandidat. [S-1] [S-7]</p>
+  <h4>Keterkaitan</h4><p>Contoh ini merangkum definisi orde pada subbab A, syarat akar non-trivial pada subbab B, serta pengaitan pecahan berlanjut dengan fase yang dibahas pada subbab E; arsitektur lengkap rangkaian Shor diteruskan di Bab 5. [S-1] [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menulis 7² mod 15=49; nilai kongruennya adalah 4. Selain itu, r=4 baru dapat dipakai pada reduksi faktor setelah dikonfirmasi, bukan hanya karena satu pecahan kandidat tampak cocok. [S-1] [S-7]</p>
   </details>
-
-  <details>
-  <summary><h3>G. Sejarah singkat pemahaman tentang grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil grover: pencarian tak terstruktur O(sqrt(N)) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang grover: pencarian tak terstruktur O(sqrt(N)) dalam besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti grover: pencarian tak terstruktur O(sqrt(N)) sebagaimana dirumuskan pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Pembaca dikenalkan pada kosakata pokoknya — grover: pencarian tak terstruktur O(sqrt(N)) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur grover: pencarian tak terstruktur O(sqrt(N)) diringkas oleh pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi grover: pencarian tak terstruktur O(sqrt(N)) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grover: pencarian tak terstruktur O(sqrt(N)) dari awal sampai akhir: rumusan soal, penerapan pakem transmisi WKB antar dua titik balik klasik pada grover: pencarian tak terstruktur O(sqrt(N)), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data grover: pencarian tak terstruktur O(sqrt(N)) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang grover: pencarian tak terstruktur O(sqrt(N)) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait grover: pencarian tak terstruktur O(sqrt(N))" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada grover: pencarian tak terstruktur O(sqrt(N)) untuk dipakai pada bab berikutnya, "Model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grover: pencarian tak terstruktur O(sqrt(N)) sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Algoritma Shor dan Algoritma Grover" (Bidang Fisika, cabang Fisika Kuantum, kelompok Informasi Kuantum dan Komputasi Kuantum). Isi bab bergerak melalui pengertian shor: faktorisasi bilangan besar via QFT dan periode finding dan kedudukannya dalam bab ini; Mekanisme shor: faktorisasi bilangan besar via QFT dan periode finding langkah demi langkah; Bukti, data, dan contoh pendukung shor: faktorisasi bilangan besar via QFT dan periode finding; Penerapan shor: faktorisasi bilangan besar via QFT dan periode finding pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Arsitektur Lengkap Algoritma Shor untuk Faktorisasi Integer</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyatukan alur periode-finding Shor: penyiapan register kontrol dan target, penerapan eksponensiasi modular reversibel, pengukuran untuk memperoleh informasi spektral tentang periode, lalu pemulihan faktor melalui komputasi klasik. Pembahasan mengasumsikan pemilihan N komposit ganjil dan basis a yang memenuhi 1 ≤ a &lt; N; penurunan rangkaian aritmetika modular terperinci, optimasi jumlah qubit, serta analisis perangkat keras dan galat dibatasi untuk Bab 6. [S-1], [S-7]</p>
   <details>
-  <summary><h3>A. Pengertian shor: faktorisasi bilangan besar via QFT dan periode finding dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Inisialisasi Register Kerja dan Register Kontrol Berdimensi L</h3></summary>
+  <p><strong>Catatan:</strong> Pemilihan dimensi register kontrol menetapkan resolusi fase yang kelak dipakai untuk menaksir periode.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shor: faktorisasi bilangan besar via QFT dan periode finding secara tepat dalam rangkaian model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil shor: faktorisasi bilangan besar via QFT dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian shor: faktorisasi bilangan besar via QFT dalam model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding</li>
-    <li>Pokok periode finding pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah shor: faktorisasi bilangan besar via QFT dan periode finding, dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — shor: faktorisasi bilangan besar via QFT; periode finding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks shor: faktorisasi bilangan besar via QFT dan periode finding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada shor: faktorisasi bilangan besar via QFT dan periode finding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding yang memuat shor: faktorisasi bilangan besar via QFT: diketahui dan ditanyakan ditulis lebih dulu, pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning diterapkan pada shor: faktorisasi bilangan besar via QFT dan periode finding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada shor: faktorisasi bilangan besar via QFT diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada shor: faktorisasi bilangan besar via QFT dan periode finding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding. Ruang subbab berikutnya ("Mekanisme shor: faktorisasi bilangan besar via QFT dan periode finding langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, shor: faktorisasi bilangan besar via QFT dan periode finding meletakkan bekal bagi seluruh rangkaian model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding. Ke depan, hasilnya diteruskan ke "Mekanisme shor: faktorisasi bilangan besar via QFT dan periode finding langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem aturan emas Fermi untuk laju transisi terinduksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyiapkan kontrol berukuran t = 2n + 1 qubit dan target n qubit agar fungsi aˣ mod N dapat dievaluasi secara koheren, dengan n = ⌈log₂ N⌉. Untuk keadaan awal |0⟩ᵗ|1⟩, penerapan Hadamard pada tiap qubit kontrol menghasilkan superposisi atas L = 2ᵗ nilai x. [S-1], [S-7]</p>
+  <h4>Poin bahasan</h4><p>Register kontrol menyimpan kandidat eksponen dalam basis komputasi, sedangkan register target berkapasitas 2ⁿ keadaan cukup untuk mengodekan residu modulo N. Setelah Hadamard, keadaan gabungan ialah L⁻¹ᐟ²∑ₓ₌₀ᴸ⁻¹|x⟩|1⟩; pemetaan berikutnya menghubungkan setiap x dengan residu aˣ mod N. [S-1], [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>Ditulis |0⟩ᵗ|1⟩ untuk t qubit kontrol nol dan target bernilai satu, sementara |+⟩ᵗ = L⁻¹ᐟ²∑ₓ₌₀ᴸ⁻¹|x⟩ menyatakan superposisi seragam. Dimensi register kontrol ialah L = 2ᵗ, bukan t; dimensi ruang target ialah 2ⁿ, dengan N ≤ 2ⁿ. [S-1], [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan n = ⌈log₂ N⌉ dan t = 2n + 1, siapkan |0⟩ᵗ|1⟩, lalu terapkan H⊗ᵗ ⊗ I pada register gabungan. Keadaan hasilnya L⁻¹ᐟ²∑ₓ₌₀ᴸ⁻¹|x⟩|1⟩; register target belum berisi hasil eksponensiasi sebelum rangkaian terkendali pada subbab B. [S-1], [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk N = 15, n = 4, t = 9, dan L = 512; keadaan kontrol memuat 512 suku dengan amplitudo 1/√512, sementara target memakai empat qubit. Latihan: hitung n, t, dan L untuk N = 21, lalu nyatakan amplitudo setiap basis kontrol. [S-1], [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan ini mengasumsikan register ideal tanpa galat dan tidak merinci biaya gerbang Hadamard, pembacaan perangkat, atau koreksi kesalahan. Penetapan t = 2n + 1 menyediakan resolusi yang memadai dalam formulasi standar, tetapi bukan klaim bahwa register tersebut paling hemat untuk setiap implementasi. [S-1], [S-7]</p>
+  <h4>Keterkaitan</h4><p>Keadaan |+⟩ᵗ|1⟩ menjadi masukan bagi perkalian modular terkendali; nilai L menentukan kisi hasil pengukuran Fourier pada register kontrol. Uraian konstruksi gerbang aritmetika dan pengurangan kebutuhan ancilla diteruskan pada Bab 6. [S-1], [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan jumlah keadaan L dengan jumlah qubit t: keduanya terkait melalui L = 2ᵗ. Kesalahan lain ialah menginisialisasi target ke |0⟩ alih-alih |1⟩, yang mengubah fungsi periodik yang hendak dianalisis. [S-1], [S-7]</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme shor: faktorisasi bilangan besar via QFT dan periode finding langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Perkalian Modular Reversibel dan Eksponensiasi Kuadrat Berulang</h3></summary>
+  <p><strong>Catatan:</strong> Rangkaian terkendali menghitung residu tanpa membuang informasi yang diperlukan untuk evolusi uniter.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shor: faktorisasi bilangan besar via QFT dan periode finding secara tepat dalam rangkaian model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai shor: faktorisasi bilangan besar via QFT — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme shor: faktorisasi bilangan besar via QFT dalam model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding</li>
-    <li>Pokok periode finding langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah shor: faktorisasi bilangan besar via QFT dan periode finding, dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — shor: faktorisasi bilangan besar via QFT; periode finding — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks shor: faktorisasi bilangan besar via QFT dan periode finding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada shor: faktorisasi bilangan besar via QFT dan periode finding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding yang memuat shor: faktorisasi bilangan besar via QFT: diketahui dan ditanyakan ditulis lebih dulu, pakem aturan emas Fermi untuk laju transisi terinduksi diterapkan pada shor: faktorisasi bilangan besar via QFT dan periode finding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada shor: faktorisasi bilangan besar via QFT diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada shor: faktorisasi bilangan besar via QFT dan periode finding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding. Ruang subbab sebelumnya ("Pengertian shor: faktorisasi bilangan besar via QFT dan periode finding dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung shor: faktorisasi bilangan besar via QFT dan periode finding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian shor: faktorisasi bilangan besar via QFT dan periode finding dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, shor: faktorisasi bilangan besar via QFT dan periode finding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung shor: faktorisasi bilangan besar via QFT dan periode finding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada shor: faktorisasi bilangan besar via QFT dan periode finding ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pelanggaran CHSH menyingkirkan variabel tersembunyi lokal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengubah superposisi kontrol menjadi korelasi antara eksponen x dan residu aˣ mod N menggunakan perkalian modular yang reversibel. Karena x diuraikan ke bit biner, satu rangkaian kuadrat berulang menyediakan konstanta pengali untuk setiap posisi bit. [S-1], [S-7]</p>
+  <h4>Poin bahasan</h4><p>Jika x = ∑ⱼ₌₀ᵗ⁻¹ xⱼ2ʲ, maka aˣ mod N = ∏ⱼ₌₀ᵗ⁻¹(a²ʲ mod N)ˣʲ mod N. Nilai a²ʲ mod N dihitung secara klasik dengan pengkuadratan berulang; gerbang terkendali menerapkan pengali terkait hanya ketika bit xⱼ bernilai satu. [S-1], [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk gcd(a,N) = 1, pemetaan y → ay mod N merupakan permutasi atas residu modulo N dan dapat direalisasikan sebagai operasi reversibel pada register target. Ancilla adalah qubit bantu yang menampung hasil sementara; uncomputation mengembalikannya ke |0⟩ agar tidak tertinggal terentang dengan register utama. [S-1], [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Mulai dari c₀ = a mod N, lalu hitung cⱼ₊₁ = cⱼ² mod N sehingga cⱼ = a²ʲ mod N. Untuk setiap j, kendalikan pemetaan perkalian target dengan cⱼ berdasarkan xⱼ; sesudah aritmetika sementara dipakai, jalankan operasi pembalik yang sesuai untuk membersihkan ancilla tanpa menghapus hasil residu. [S-1], [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil N = 15 dan a = 2: urutan kuadrat modulo N ialah 2, 4, 1, 1, … karena 2² mod 15 = 4 dan 4² mod 15 = 1. Untuk x = 5 = 1 + 4, hasilnya 2¹·4¹ mod 15 = 8; latihan, verifikasi hasil yang sama dari 2⁵ mod 15. [S-1], [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Perkalian dengan konstanta modulo N harus dipandang sebagai permutasi reversibel pada ruang yang valid; implementasi rinci atas keadaan di luar rentang residu dan biaya gerbangnya tidak diturunkan di sini. Klaim uncomputation juga mengandaikan rangkaian pembalik dapat diterapkan dengan tepat, bukan sekadar mengabaikan ancilla. [S-1], [S-7]</p>
+  <h4>Keterkaitan</h4><p>Setelah seluruh bit kontrol diproses, keadaan ideal menjadi L⁻¹ᐟ²∑ₓ|x⟩|aˣ mod N⟩. Karena fungsi eksponen tersebut periodik dengan periode r, pengukuran register target menyeleksi kelas-kelas x yang dianalisis secara spektral pada subbab C. [S-1], [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menghitung aˣ dengan mengalikan a berulang kali secara terpisah untuk tiap nilai x; itu bukan deskripsi rangkaian superposisi yang efisien. Kekeliruan teknis lain ialah menghapus ancilla dengan mengukur atau membuangnya saat masih berkorelasi dengan register utama. [S-1], [S-7]</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung shor: faktorisasi bilangan besar via QFT dan periode finding</h3></summary>
-
+  <summary><h3>C. Analisis Spektral Keadaan Setelah Pengukuran Register Target</h3></summary>
+  <p><strong>Catatan:</strong> Pengukuran target mengungkap kelas residu eksponen, sedangkan transformasi Fourier memusatkan peluang di sekitar kelipatan fase.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shor: faktorisasi bilangan besar via QFT dan periode finding secara tepat dalam rangkaian model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil shor: faktorisasi bilangan besar via QFT dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung shor: faktorisasi bilangan besar via QFT pada subbab ini</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; dimensi hitung terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah shor: faktorisasi bilangan besar via QFT dan periode finding, dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — shor: faktorisasi bilangan besar via QFT; periode finding — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks shor: faktorisasi bilangan besar via QFT dan periode finding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada shor: faktorisasi bilangan besar via QFT dan periode finding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding yang memuat shor: faktorisasi bilangan besar via QFT: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z diterapkan pada shor: faktorisasi bilangan besar via QFT dan periode finding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada shor: faktorisasi bilangan besar via QFT diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada shor: faktorisasi bilangan besar via QFT dan periode finding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding. Ruang subbab sebelumnya ("Mekanisme shor: faktorisasi bilangan besar via QFT dan periode finding langkah demi langkah") dan subbab berikutnya ("Penerapan shor: faktorisasi bilangan besar via QFT dan periode finding pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme shor: faktorisasi bilangan besar via QFT dan periode finding langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, shor: faktorisasi bilangan besar via QFT dan periode finding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan shor: faktorisasi bilangan besar via QFT dan periode finding pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan bagaimana pengukuran register target menghasilkan keadaan kontrol periodik, lalu bagaimana transformasi Fourier kuantum pada kontrol mengubah periodisitas itu menjadi puncak spektral. Posisi puncak memberi pendekatan bagi pecahan s/r yang dipakai untuk memulihkan periode. [S-1], [S-7]</p>
+  <h4>Poin bahasan</h4><p>Dengan periode r bagi f(x) = aˣ mod N, hasil target tertentu muncul untuk eksponen yang berselisih kelipatan r. Jika hasil itu berkorespondensi dengan x₀, keadaan kontrol terkondisi proporsional terhadap ∑ₖ|x₀ + kr⟩, dengan k dibatasi agar x₀ + kr &lt; L; batas ujung dapat membuat jumlah suku tidak seragam. [S-1], [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>Periode r ialah bilangan bulat positif terkecil yang memenuhi aʳ ≡ 1 (mod N), ketika gcd(a,N) = 1. Setelah transformasi Fourier kuantum atas L keadaan kontrol, variabel hasil s mengambil nilai 0, 1, …, r−1 sebagai indeks puncak ideal dan keluaran terukur y berada dekat sL/r; pada L hingga, puncak dapat menyebar ke nilai tetangga. [S-1], [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk barisan periodik ideal dengan panjang tepat kelipatan r, amplitudo Fourier pada y memuat deret geometri ∑ₖ exp(2πi kr y/L). Jumlah ini menguat ketika y dekat sL/r; prosedurnya ialah ukur target, terapkan transformasi Fourier kuantum pada kontrol, lalu ukur y untuk diproses secara klasik. [S-1], [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk N = 15 dan a = 2, periode r = 4. Dengan t = 9, L = 512, sehingga lokasi puncak ideal berada dekat y = s·128 untuk s = 0, 1, 2, 3; latihan, tentukan empat lokasi tersebut dan jelaskan mengapa hasil eksperimen tidak selalu persis berada pada puncak ideal. [S-1], [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Model puncak sederhana mengandaikan transformasi Fourier ideal dan mengabaikan derau gerbang serta pembacaan. Karena L umumnya bukan kelipatan r, bentuk keadaan terkondisi dapat memiliki jumlah suku yang berbeda satu, sehingga distribusi keluaran merupakan pendekatan berpuncak, bukan deret delta sempurna. [S-1], [S-7]</p>
+  <h4>Keterkaitan</h4><p>Rasio y/L menjadi masukan bagi algoritma pecahan berlanjut untuk menguji kandidat penyebut periode. Bila pembilang s dan periode r tidak koprima, penyebut yang teramati dapat lebih kecil daripada r; keadaan inilah yang dibahas pada subbab D. [S-1], [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Jangan mengidentikkan hasil ukur y dengan periode r; y adalah keluaran spektral yang mendekati sL/r. Selain itu, indeks s pada penjelasan puncak tidak berarti setiap pengukuran menghasilkan nilai y tepat sama dengan sL/r. [S-1], [S-7]</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan shor: faktorisasi bilangan besar via QFT dan periode finding pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Penanganan Kasus s dan r Tidak Koprima (gcd(s,r) &gt; 1)</h3></summary>
+  <p><strong>Catatan:</strong> Penyebut pecahan tereduksi dapat menyembunyikan periode penuh tanpa membuat sampel kuantum tidak berguna.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shor: faktorisasi bilangan besar via QFT dan periode finding secara tepat dalam rangkaian model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding. Pada akhir subbab, pembaca sanggup membedakan shor: faktorisasi bilangan besar via QFT dari periode finding dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan shor: faktorisasi bilangan besar via QFT dalam model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding</li>
-    <li>Pokok periode finding pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah shor: faktorisasi bilangan besar via QFT dan periode finding, dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — shor: faktorisasi bilangan besar via QFT; periode finding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks shor: faktorisasi bilangan besar via QFT dan periode finding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada shor: faktorisasi bilangan besar via QFT dan periode finding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding yang memuat shor: faktorisasi bilangan besar via QFT: diketahui dan ditanyakan ditulis lebih dulu, pakem transmisi WKB antar dua titik balik klasik diterapkan pada shor: faktorisasi bilangan besar via QFT dan periode finding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada shor: faktorisasi bilangan besar via QFT diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada shor: faktorisasi bilangan besar via QFT dan periode finding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung shor: faktorisasi bilangan besar via QFT dan periode finding") dan subbab berikutnya ("Salah tafsir yang lazim mengenai shor: faktorisasi bilangan besar via QFT dan periode finding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung shor: faktorisasi bilangan besar via QFT dan periode finding" sebagai bekal masuk; tanpa bekal itu, shor: faktorisasi bilangan besar via QFT dan periode finding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai shor: faktorisasi bilangan besar via QFT dan periode finding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada shor: faktorisasi bilangan besar via QFT dan periode finding ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga Goldstone diserap menjadi massa longitudinal W dan Z); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menangani keluaran ketika pembilang puncak s dan periode r memiliki pembagi bersama, sehingga pecahan s/r yang diperoleh setelah reduksi hanya mengungkap divisor periode. Pengulangan sampel dan penggabungan informasi penyebut memungkinkan pemulihan r secara probabilistik. [S-1], [S-7]</p>
+  <h4>Poin bahasan</h4><p>Jika d = gcd(s,r) &gt; 1, pecahan tereduksi menjadi (s/d)/(r/d), sehingga penyebut yang terbaca ialah r′ = r/d. Untuk s yang seragam pada 0 sampai r−1, peluang gcd(s,r) = 1 ialah φ(r)/r; batas bawah asimtotiknya berorde Ω(1/log log r) untuk r yang cukup besar. [S-1], [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>φ(r) adalah fungsi totient Euler, yakni banyaknya bilangan s dalam satu sistem residu modulo r yang koprima dengan r. r′ menandai penyebut pecahan tereduksi, sementara gcd(s,r) menandai faktor bersama terbesar; r′ membagi r, tetapi tidak harus sama dengannya. [S-1], [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pecahan berlanjut pada y/L untuk memperoleh kandidat u/v, lalu uji v sebagai divisor periode dengan pemeriksaan modular. Jika v &lt; r atau verifikasi gagal, ambil sampel tambahan; gabungkan penyebut kandidat yang konsisten, misalnya melalui kelipatan persekutuan terkecil, kemudian uji kembali aʳ mod N = 1. [S-1], [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika r = 12 dan s = 8, maka gcd(8,12) = 4 dan s/r = 2/3; penyebut yang terukur setelah reduksi hanya r′ = 3. Latihan: untuk s = 5 dan r = 12, tentukan gcd(s,r), pecahan tereduksi, dan apakah penyebutnya mengungkap r penuh. [S-1], [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Peluang φ(r)/r berlaku pada model indeks puncak s yang seragam; distribusi hasil nyata dapat dipengaruhi pembulatan fase dan nilai L terbatas. Pernyataan Ω(1/log log r) menyatakan batas asimtotik, bukan probabilitas numerik seragam untuk semua r kecil. [S-1], [S-7]</p>
+  <h4>Keterkaitan</h4><p>Kasus tak koprima menjelaskan mengapa satu keluaran Fourier tidak selalu cukup untuk mengetahui r. Prosedur iterasi pada subbab E mengulang pengambilan sampel atau mengganti basis ketika kandidat periode tidak memadai. [S-1], [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan r = r′ hanya karena pecahan berlanjut berhasil menemukan penyebut kecil; r′ bisa merupakan divisor sejati. Jangan pula memakai setiap divisor kandidat sebagai periode tanpa memeriksa kongruensi aʳ ≡ 1 (mod N). [S-1], [S-7]</p>
   </details>
-
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai shor: faktorisasi bilangan besar via QFT dan periode finding</h3></summary>
-
+  <summary><h3>E. Prosedur Iterasi Kuantum-Klasik hingga Faktorisasi Tuntas</h3></summary>
+  <p><strong>Catatan:</strong> Keberhasilan faktorisasi ditentukan oleh verifikasi klasik atas keluaran periode, bukan oleh pengukuran kuantum saja.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shor: faktorisasi bilangan besar via QFT dan periode finding secara tepat dalam rangkaian model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai shor: faktorisasi bilangan besar via QFT — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai shor: faktorisasi bilangan besar via QFT dalam model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding</li>
-    <li>Pokok periode finding pada subbab ini</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; kerangka kerja terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shor: faktorisasi bilangan besar via QFT dan periode finding dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — shor: faktorisasi bilangan besar via QFT; periode finding — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shor: faktorisasi bilangan besar via QFT dan periode finding bertumpu pada pakem cabang ini: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shor: faktorisasi bilangan besar via QFT dan periode finding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding diambil kasus yang memuat shor: faktorisasi bilangan besar via QFT, lalu shor: faktorisasi bilangan besar via QFT dan periode finding dikerjakan mengikuti pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shor: faktorisasi bilangan besar via QFT dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shor: faktorisasi bilangan besar via QFT dan periode finding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding. Ruang subbab sebelumnya ("Penerapan shor: faktorisasi bilangan besar via QFT dan periode finding pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan shor: faktorisasi bilangan besar via QFT dan periode finding pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, shor: faktorisasi bilangan besar via QFT dan periode finding kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding untuk dipakai pada bab berikutnya, "Pendalaman: grover: pencarian tak terstruktur O(sqrt(N))". Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan model teoretis untuk shor: faktorisasi bilangan besar via QFT dan periode finding dengan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada shor: faktorisasi bilangan besar via QFT dan periode finding, kekeliruan khas pembaca adalah tertukar antara shor: faktorisasi bilangan besar via QFT dan periode finding, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyatukan percobaan kuantum dan pemrosesan klasik sampai diperoleh faktor prima penuh N. Setiap kandidat faktor wajib diverifikasi melalui perkalian p·q = N; keluaran berupa divisor komposit memerlukan faktorisasi lanjutan. [S-1], [S-7]</p>
+  <h4>Poin bahasan</h4><p>Pilih a secara acak dengan 1 &lt; a &lt; N dan hitung gcd(a,N) lebih dahulu; jika gcd tersebut bukan satu, faktor nontrivial telah ditemukan. Jika tidak, jalankan periode-finding, estimasikan r dari pengukuran, dan bila r genap serta aʳᐟ² ≢ −1 (mod N), hitung gcd(aʳᐟ² − 1,N) dan gcd(aʳᐟ² + 1,N). [S-1], [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktor nontrivial memenuhi 1 &lt; d &lt; N dan d membagi N. Untuk r genap, identitas (aʳᐟ² − 1)(aʳᐟ² + 1) ≡ 0 (mod N) menyediakan calon pembagi; faktor prima penuh berarti seluruh faktor prima N telah ditemukan, termasuk pengulangan jika N memiliki faktor berpangkat. [S-1], [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur klasik-kuantum ialah: uji gcd(a,N), ambil sampel y, peroleh kandidat periode melalui pecahan berlanjut, verifikasi aʳ ≡ 1 (mod N), lalu ekstrak gcd dari aʳᐟ² ± 1. Bila r ganjil, syarat aʳᐟ² ≡ −1 (mod N) berlaku, atau gcd yang diperoleh trivial, ulangi dengan sampel atau basis baru; verifikasi akhir memerlukan p·q = N. [S-1], [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk N = 15 dan a = 2, periode r = 4; aʳᐟ² = 4, sehingga gcd(4−1,15) = 3 dan gcd(4+1,15) = 5. Kedua faktor prima memenuhi 3·5 = 15; latihan, ulangi pemeriksaan gcd untuk basis yang sama dan jelaskan mengapa hasil faktor berbeda dari satu percobaan tidak wajib muncul. [S-1], [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Jumlah percobaan bergantung pada peluang memperoleh periode yang berguna, keberhasilan estimasi pecahan, dan peluang basis menghasilkan pemisahan nontrivial. Analisis Shor memberikan algoritma faktorisasi berwaktu polinomial dalam panjang masukan dengan pengulangan berpeluang berhasil; angka waktu perangkat tertentu dan biaya fisik tidak disimpulkan dari batas asimtotik tersebut. [S-1], [S-7]</p>
+  <h4>Keterkaitan</h4><p>Bab ini menutup alur algoritmik dari register awal hingga pemeriksaan faktor. Bab 6 melanjutkan dengan desain sirkuit perkalian dan eksponensiasi modular, termasuk strategi pengurangan biaya register dan gerbang. [S-1], [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut proses tuntas ketika baru memperoleh r: periode belum tentu genap dan gcd dapat menghasilkan 1 atau N. Hindari pula menerima pasangan faktor berdasarkan hasil ukur saja; perkalian p·q = N dan primalitas setiap faktor merupakan pemeriksaan klasik yang terpisah. [S-1], [S-7]</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Pendalaman: grover: pencarian tak terstruktur O(sqrt(N))</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Algoritma Shor dan Algoritma Grover" (Bidang Fisika, cabang Fisika Kuantum, kelompok Informasi Kuantum dan Komputasi Kuantum). Isi bab bergerak melalui pengertian grover: pencarian tak terstruktur O(sqrt(N)) dan kedudukannya dalam bab ini; Mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah; Penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata; Batas keabsahan dan kegagalan model grover: pencarian tak terstruktur O(sqrt(N)). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: grover: pencarian tak terstruktur O(sqrt(N)) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Desain Sirkuit Aritmetika Modular dan Optimasi Register Shor</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membatasi pembahasan pada implementasi aritmetika modular yang mendominasi biaya sirkuit Shor: penjumlahan dalam basis Fourier, penghematan register melalui QFT semiklasik, teknik pengelompokan operasi, serta pengelolaan ancilla dan estimasi biaya gerbang. Fokusnya adalah kompromi antara jumlah qubit, kedalaman, dan kebutuhan koreksi galat; derivasi algoritma faktorisasi, analisis probabilitas pengukuran, dan perluasan ke logaritma diskret dibahas di bab lain. [S-1] [S-6] [S-7]</p>
   <details>
-  <summary><h3>A. Pengertian grover: pencarian tak terstruktur O(sqrt(N)) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Penjumlah Kuantum Draper dalam Basis Fourier (QFT Adder)</h3></summary>
+  <p><strong>Catatan:</strong> Rotasi fase terkontrol dapat menambahkan bilangan tanpa register carry, tetapi ketelitian sudut dan rangkaian pembalik QFT tetap menentukan biayanya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian pendalaman: grover: pencarian tak terstruktur O(sqrt(N)). Pada akhir subbab, pembaca sanggup membedakan grover: pencarian tak terstruktur O(sqrt(N)) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: grover: pencarian tak terstruktur O(sqrt(N)).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian grover: pencarian tak terstruktur O(sqrt(N)) dalam pendalaman: grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; kerangka kerja terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah grover: pencarian tak terstruktur O(sqrt(N)), dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — grover: pencarian tak terstruktur O(sqrt(N)) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: grover: pencarian tak terstruktur O(sqrt(N)). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grover: pencarian tak terstruktur O(sqrt(N)).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada grover: pencarian tak terstruktur O(sqrt(N)), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: grover: pencarian tak terstruktur O(sqrt(N)) yang memuat grover: pencarian tak terstruktur O(sqrt(N)): diketahui dan ditanyakan ditulis lebih dulu, pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar diterapkan pada grover: pencarian tak terstruktur O(sqrt(N)) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grover: pencarian tak terstruktur O(sqrt(N)) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada grover: pencarian tak terstruktur O(sqrt(N)), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab berikutnya ("Mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, grover: pencarian tak terstruktur O(sqrt(N)) meletakkan bekal bagi seluruh rangkaian pendalaman: grover: pencarian tak terstruktur O(sqrt(N)). Ke depan, hasilnya diteruskan ke "Mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem aturan emas Fermi untuk laju transisi terinduksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Terangkan bagaimana penjumlahan dapat dilakukan dengan mengubah penambahan biner menjadi rotasi fase terkontrol pada basis Fourier, sehingga tidak dibutuhkan rangkaian carry yang menyimpan limpahan pada ancilla terpisah. Kaitkan konstruksi ini dengan aritmetika modular dalam eksponensiasi modular Shor. [S-7]</p>
+  <h4>Poin bahasan</h4><p>Untuk penjumlah Draper, register sasaran berukuran n qubit dipetakan oleh QFT ke superposisi frekuensi; bit pengendali pada penjumlah memberi rotasi fase pada qubit Fourier sasaran. Jelaskan bahwa rangkaian tepat memakai rotasi dengan sudut bertingkat, termasuk gerbang fase terkontrol, dan bahwa sirkuit penambah biasanya mencakup QFT, rotasi, lalu QFT invers. Penghematan ancilla dibayar dengan biaya gerbang fase dan ketergantungan antargerbang yang dapat menambah kedalaman. [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>Tetapkan adder mod N sebagai U_add: |x⟩|y⟩ → |x⟩|x+y mod N⟩ untuk 0 ≤ x,y &lt; N, dengan syarat bahwa implementasi menjaga perilaku koheren pada superposisi masukan. Pada register sasaran berdimensi 2ⁿ, QFT memakai fase exp(2πi xy/2ⁿ); penjumlahan konstanta a menghasilkan faktor fase exp(2πi ay/2ⁿ) pada komponen Fourier berindeks y. [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk penambahan a pada register n qubit, lakukan QFT, terapkan rotasi fase terkendali yang merepresentasikan bit-bit a pada frekuensi sasaran, lalu terapkan QFT invers. Dalam konstruksi Fourier penuh, jumlah rotasi terkontrol bertumbuh kuadratik terhadap n; pemotongan rotasi sudut kecil dapat mengurangi gerbang, tetapi menghasilkan pendekatan dan harus dinilai terhadap galat fase yang ditoleransi. Untuk adder mod N, penjumlahan biasa saja tidak cukup: rangkaian juga perlu menangani pengurangan N atau koreksi bersyarat agar hasil tetap pada rentang residu. [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil n = 3 dan a = 3. Pada register yang merepresentasikan x = 5, adder modulo 8 harus menghasilkan (5+3) mod 8 = 0; minta pembaca menelusuri fase tiap komponen setelah QFT dan memeriksa bahwa QFT invers mengembalikan basis komputasi |000⟩. Latihan lanjutan: bandingkan jumlah rotasi terkontrol untuk n = 3 dan n = 6, lalu jelaskan mengapa jumlah ancilla yang kecil tidak otomatis berarti kedalaman kecil. [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak menurunkan semua identitas matriks QFT dan tidak menetapkan satu implementasi adder modular sebagai yang terbaik untuk setiap arsitektur. Perbandingan perangkat keras perlu memasukkan konektivitas, presisi rotasi, dan biaya sintesis gerbang fase, yang nilainya bergantung pada model gerbang. [S-7]</p>
+  <h4>Keterkaitan</h4><p>Adder Fourier menjadi komponen untuk membangun penggandaan modular terkontrol, sedangkan teknik pengurangan qubit pada Subbab B memanfaatkan pengukuran dan umpan balik untuk bagian transformasi Fourier tertentu. Pembaca perlu membedakan penghematan register dari pengurangan jumlah operasi aritmetika. [S-6] [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan teknis yang harus dihindari ialah menyamakan penjumlahan Fourier dengan adder modular lengkap: reduksi modulo N memerlukan koreksi tersendiri, dan QFT pada dimensi 2ⁿ tidak dengan sendirinya berarti operasi modulo N untuk N yang bukan pangkat dua. Selain itu, membuang rotasi kecil tanpa analisis galat dapat mengubah interferensi yang dibutuhkan algoritma. [S-7]</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Skema Beauregard 2n+3 Qubit dan Trade-Off Kedalaman</h3></summary>
+  <p><strong>Catatan:</strong> Register logis yang ramping dicapai dengan serialisasi operasi, bukan dengan membuat seluruh perkalian modular berlangsung serentak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian pendalaman: grover: pencarian tak terstruktur O(sqrt(N)). Pada akhir subbab, pembaca sanggup membedakan grover: pencarian tak terstruktur O(sqrt(N)) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: grover: pencarian tak terstruktur O(sqrt(N)).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah dalam pendalaman: grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; kerangka kerja terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti grover: pencarian tak terstruktur O(sqrt(N)) sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (grover: pencarian tak terstruktur O(sqrt(N))) diurai lebih dulu, sebab kekeliruan pada pendalaman: grover: pencarian tak terstruktur O(sqrt(N)) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur grover: pencarian tak terstruktur O(sqrt(N)) diringkas oleh pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi grover: pencarian tak terstruktur O(sqrt(N)) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grover: pencarian tak terstruktur O(sqrt(N)) dari awal sampai akhir: rumusan soal, penerapan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing pada grover: pencarian tak terstruktur O(sqrt(N)), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data grover: pencarian tak terstruktur O(sqrt(N)) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang grover: pencarian tak terstruktur O(sqrt(N)) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: grover: pencarian tak terstruktur O(sqrt(N)) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian grover: pencarian tak terstruktur O(sqrt(N)) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian grover: pencarian tak terstruktur O(sqrt(N)) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grover: pencarian tak terstruktur O(sqrt(N)) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada grover: pencarian tak terstruktur O(sqrt(N)) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: grover: pencarian tak terstruktur O(sqrt(N)). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Uraikan gagasan skema Beauregard yang menjalankan faktorisasi dengan 2n+3 qubit logis, serta jelaskan mengapa penghematan ruang tersebut disertai rangkaian aritmetika yang dalam. Tempatkan angka itu sebagai ukuran register logis dalam skema yang dinyatakan, bukan sebagai taksiran lengkap kebutuhan perangkat bising. [S-6]</p>
+  <h4>Poin bahasan</h4><p>Bahas register kontrol untuk estimasi fase, register kerja bagi residu modular, dan bit tambahan yang diperlukan untuk kendali serta penanganan keluaran. QFT semiklasik mengganti sebagian register Fourier dengan pengukuran bertahap dan rotasi umpan balik yang bergantung pada hasil ukur sebelumnya. Perkalian modular terkontrol dilakukan secara sekuensial, sehingga operasi yang dapat diparalelkan pada desain dengan ruang lebih besar menjadi rangkaian berurutan. [S-6] [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan n = ⌈log₂N⌉ untuk lebar representasi modulus N, dan tulis ukuran skema sebagai 2n+3 qubit logis. Kedalaman dinyatakan sebagai jumlah lapisan operasi yang harus dijalankan berurutan; catatan skema ini menggunakan skala O(n³) untuk kedalaman sirkuit aritmetika, bukan jumlah total qubit fisik setelah koreksi galat. [S-6]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Secara konseptual, untuk setiap bit eksponen, kendalikan perkalian residu oleh konstanta yang sesuai modulo N, akumulasikan hasil pada register kerja, dan lanjutkan ke bit berikutnya. Dalam QFT semiklasik, ukur bit Fourier yang telah diproses, kemudian gunakan hasilnya untuk menentukan rotasi koreksi pada tahap berikut; prosedur ini mengurangi kebutuhan menyimpan semua bit Fourier sekaligus. Serialisasi perkalian dan penjumlahan modular menjelaskan mengapa ruang dapat turun menjadi 2n+3 sementara kedalaman bertumbuh hingga O(n³). [S-6] [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk N = 15, n = 4 sehingga hitungan register menurut skema tersebut adalah 2(4)+3 = 11 qubit logis. Minta pembaca mengidentifikasi bahwa angka 11 bukan jumlah qubit fisik termasuk koreksi galat, lalu membandingkan secara kualitatif desain yang menyimpan seluruh register fase dengan desain yang mengukurnya bertahap. [S-6]</p>
+  <h4>Batas Cakupan</h4><p>Angka 2n+3 dan skala kedalaman adalah ciri rancangan yang dibahas, bukan batas universal bagi semua implementasi Shor. Subbab ini tidak menghitung jumlah siklus koreksi galat, waktu umpan balik perangkat, atau overhead distilasi keadaan ajaib. [S-6]</p>
+  <h4>Keterkaitan</h4><p>Skema ini memperjelas konsekuensi desain yang diperkenalkan pada Subbab A: penggunaan sedikit ancilla dapat memaksa rangkaian Fourier dan aritmetika berjalan lebih berurutan. Subbab E akan membedakan kedalaman dari hitungan gerbang, dua ukuran yang tidak boleh dipertukarkan. [S-6] [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa 2n+3 qubit logis berarti faktorisasi ukuran praktis dapat dijalankan dengan jumlah qubit fisik yang sama; galat gerbang, pengukuran, dan koreksi galat menambah kebutuhan sumber daya. Kekeliruan lain ialah menganggap QFT semiklasik menghapus kebutuhan umpan balik klasik atau menghilangkan kedalaman perkalian modular. [S-6] [S-7]</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Windowed Arithmetic dan Lookup Table untuk Pengurangan Gerbang T</h3></summary>
+  <p><strong>Catatan:</strong> Pengelompokan bit dapat mengurangi rangkaian aritmetika berulang, tetapi tabel yang lebih lebar menuntut ruang kerja dan biaya akses.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian pendalaman: grover: pencarian tak terstruktur O(sqrt(N)). Pada akhir subbab, pembaca sanggup membedakan grover: pencarian tak terstruktur O(sqrt(N)) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: grover: pencarian tak terstruktur O(sqrt(N)).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata dalam pendalaman: grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: grover: pencarian tak terstruktur O(sqrt(N)) dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — grover: pencarian tak terstruktur O(sqrt(N)) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: grover: pencarian tak terstruktur O(sqrt(N)). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada grover: pencarian tak terstruktur O(sqrt(N)) bertumpu pada pakem cabang ini: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal grover: pencarian tak terstruktur O(sqrt(N)) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: grover: pencarian tak terstruktur O(sqrt(N)) diambil kasus yang memuat grover: pencarian tak terstruktur O(sqrt(N)), lalu grover: pencarian tak terstruktur O(sqrt(N)) dikerjakan mengikuti pakem aturan emas Fermi untuk laju transisi terinduksi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grover: pencarian tak terstruktur O(sqrt(N)) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga grover: pencarian tak terstruktur O(sqrt(N)) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan pendalaman: grover: pencarian tak terstruktur O(sqrt(N)) dengan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada grover: pencarian tak terstruktur O(sqrt(N)), kekeliruan khas pembaca adalah tertukar antara grover: pencarian tak terstruktur O(sqrt(N)) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Jelaskan prinsip windowing: beberapa bit kontrol diproses sebagai satu kelompok, lalu nilai yang bersesuaian dipakai untuk memilih operasi atau konstanta aritmetika. Kaitkan lookup table terkuantisasi dengan upaya mengurangi gerbang non-Clifford, terutama gerbang T, pada blok aritmetika mahal. [S-6]</p>
+  <h4>Poin bahasan</h4><p>Untuk jendela berukuran w bit, terdapat 2ʷ kemungkinan pola kontrol; tabel dapat menyimpan nilai klasik seperti konstanta pengali atau residu yang telah dihitung modulo N. Bahas perbandingan antara menghitung nilai tersebut berulang kali dengan memilihnya melalui rangkaian tabel, serta konsekuensi lebar decoder, ancilla, kedalaman akses, dan kebutuhan uncomputation. Evaluasi sebaiknya memakai volume ruang-waktu, bukan jumlah T saja. [S-6]</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisikan w sebagai lebar jendela bit kontrol dan 2ʷ sebagai banyak pola indeks tabel. Biaya Toffoli menghitung operasi logis yang lazim dipakai untuk kendali multipel, sedangkan biaya T menghitung gerbang T setelah dekomposisi yang dipilih; keduanya terkait melalui skema sintesis, tetapi tidak identik tanpa menyatakan konvensi dekomposisi. [S-6]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Partisi rangkaian kontrol sepanjang L bit menjadi kira-kira ⌈L/w⌉ jendela. Untuk tiap jendela, indeks kuantum memilih entri tabel klasik terkuantisasi, entri itu mengendalikan operasi modular yang sesuai, lalu register sementara dibersihkan sebelum jendela berikutnya. Nilai w yang meningkat mengurangi jumlah tahap pemrosesan, tetapi ukuran tabel bertumbuh sebagai 2ʷ; karena itu pilihan w menyeimbangkan jumlah gerbang, kedalaman, dan ancilla. [S-6]</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika w = 3, tabel menampung delapan pola kontrol, dari 000 hingga 111. Untuk setiap pola, konstanta pengali dapat dihitung klasik sebagai residu modulo N sebelum sirkuit disusun. Latihan: bandingkan w = 2 dan w = 4 dari sisi jumlah entri tabel, lalu tuliskan alasan mengapa pengurangan jumlah jendela tidak memastikan pengurangan biaya total bila decoder dan pembersihan tabel ikut dihitung. [S-6]</p>
+  <h4>Batas Cakupan</h4><p>Lookup table di sini adalah strategi sirkuit, bukan tabel kuantum yang dapat dibaca tanpa biaya. Pembahasan tidak menetapkan nilai w optimal untuk semua modulus, karena hasilnya bergantung pada struktur konstanta, arsitektur, model gerbang, dan cara menyintesis kendali. [S-6]</p>
+  <h4>Keterkaitan</h4><p>Windowing melengkapi pengurangan register pada Subbab B dengan menukar sebagian ruang tambahan untuk pemrosesan kelompok yang lebih efisien. Dampak akhirnya perlu dinilai bersama pemulihan ancilla pada Subbab D dan metrik T-depth pada Subbab E. [S-6]</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan analisis yang sering terjadi ialah menghitung hanya gerbang T pada operasi tabel, sambil mengabaikan gerbang untuk memilih entri, menyimpan hasil sementara, dan mengembalikan ruang kerja ke keadaan awal. Tabel klasik yang diketahui sebelum komputasi juga tidak menghapus kewajiban menjaga linearitas unitary pada indeks kuantum. [S-6] [S-7]</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
+  <summary><h3>D. Uncomputation Ancilla untuk Menjaga Koherensi Interferensi</h3></summary>
+  <p><strong>Catatan:</strong> Ancilla yang tertinggal berkorelasi dengan hasil dapat membawa informasi yang merusak interferensi ketika jalur komputasi digabungkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian pendalaman: grover: pencarian tak terstruktur O(sqrt(N)). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok grover: pencarian tak terstruktur O(sqrt(N)) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Pokok kegagalan model grover: pencarian tak terstruktur O(sqrt(N)) pada subbab ini</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; kerangka kerja terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti grover: pencarian tak terstruktur O(sqrt(N)) sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — grover: pencarian tak terstruktur O(sqrt(N)) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: grover: pencarian tak terstruktur O(sqrt(N)), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur grover: pencarian tak terstruktur O(sqrt(N)) diringkas oleh pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi grover: pencarian tak terstruktur O(sqrt(N)) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grover: pencarian tak terstruktur O(sqrt(N)) dari awal sampai akhir: rumusan soal, penerapan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing pada grover: pencarian tak terstruktur O(sqrt(N)), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data grover: pencarian tak terstruktur O(sqrt(N)) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang grover: pencarian tak terstruktur O(sqrt(N)) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grover: pencarian tak terstruktur O(sqrt(N)) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Jabarkan alasan register sementara harus dibersihkan setelah dipakai dalam aritmetika kuantum, dan tunjukkan bagaimana pembalikan operasi memulihkan ancilla ke keadaan awal tanpa menghapus informasi yang masih diperlukan. [S-7]</p>
+  <h4>Poin bahasan</h4><p>Jika suatu operasi menghasilkan |x⟩|f(x)⟩ pada register kerja, nilai f(x) dapat terjerat dengan x. Saat f(x) tidak lagi dibutuhkan, gunakan prosedur uncomputation: manfaatkan keluaran yang relevan untuk mengembalikan register sementara, kemudian terapkan invers rangkaian pembangkitnya. Jelaskan bahwa “sampah kuantum” bukan sekadar data yang boleh diabaikan; korelasi yang tertinggal dapat mengurangi koherensi antarjalur. [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>Nyatakan ancilla bersih sebagai |0⟩ᵐ, yaitu m qubit yang masing-masing mula-mula berada pada |0⟩. Sasaran pembersihan ialah transformasi keseluruhan yang mengembalikan register itu ke |0⟩ᵐ sambil mempertahankan keluaran yang dikehendaki, bukan sekadar menghasilkan probabilitas tinggi untuk membaca nol pada satu masukan basis. [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk komputasi reversibel U_f: |x⟩|0⟩ → |x⟩|f(x)⟩, simpan atau gunakan f(x) pada register keluaran, terapkan U_f† pada masukan dan register hasil sementara, lalu periksa bahwa ancilla pulih menjadi |0⟩ᵐ. Jika rangkaian dijalankan pada ∑ₓ αₓ|x⟩, pemulihan harus berlaku koheren untuk semua komponen x; membersihkan hanya tiap keadaan basis secara terpisah tanpa menjaga superposisi ינו מספיק. [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalkan U_f menghitung jumlah dua register ke dalam ancilla: |a⟩|b⟩|0⟩ → |a⟩|b⟩|a+b mod N⟩. Setelah nilai jumlah dipakai untuk memperbarui register sasaran, jalankan U_f† dengan operand yang sama agar ancilla kembali ke |0⟩. Latihan: tuliskan keluaran untuk superposisi (|a₀⟩+|a₁⟩)/√2 dan tunjukkan bagaimana ancilla yang tidak dibersihkan mengaitkan dua cabang dengan residu berbeda. [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Uncomputation ideal mengasumsikan operasi invers dapat diwujudkan secara akurat dan operand yang diperlukan masih tersedia. Pembahasan ini tidak memodelkan kebisingan, kebocoran tingkat energi, atau biaya koreksi galat pada setiap gerbang invers. [S-7]</p>
+  <h4>Keterkaitan</h4><p>Pembersihan ancilla membatasi cara lookup table pada Subbab C digunakan: register indeks dan hasil sementara harus dihapus sebelum dipakai ulang. Prinsip yang sama menjaga agar blok perkalian modular tetap kompatibel dengan interferensi pada keseluruhan sirkuit Shor. [S-6] [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap pengukuran ancilla sebagai pengganti uncomputation apabila pengukuran itu membocorkan informasi tentang jalur komputasi. Kesalahan lain ialah membalik rangkaian setelah operand masukan berubah, sehingga operasi invers tidak lagi membatalkan fungsi yang semula dihitung. [S-7]</p>
   </details>
-
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
+  <summary><h3>E. Estimasi Kompleksitas Gerbang Toffoli, CNOT, dan Kedalaman T</h3></summary>
+  <p><strong>Catatan:</strong> Notasi asimtotik menunjukkan tren skala, sementara ukuran sirkuit nyata ditentukan pula oleh konstanta, dekomposisi, dan strategi paralelisasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian pendalaman: grover: pencarian tak terstruktur O(sqrt(N)). Pada akhir subbab, pembaca sanggup membedakan grover: pencarian tak terstruktur O(sqrt(N)) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: grover: pencarian tak terstruktur O(sqrt(N)).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N)) dalam pendalaman: grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah grover: pencarian tak terstruktur O(sqrt(N)), dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — grover: pencarian tak terstruktur O(sqrt(N)) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: grover: pencarian tak terstruktur O(sqrt(N)), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grover: pencarian tak terstruktur O(sqrt(N)).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada grover: pencarian tak terstruktur O(sqrt(N)), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: grover: pencarian tak terstruktur O(sqrt(N)) yang memuat grover: pencarian tak terstruktur O(sqrt(N)): diketahui dan ditanyakan ditulis lebih dulu, pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% diterapkan pada grover: pencarian tak terstruktur O(sqrt(N)) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grover: pencarian tak terstruktur O(sqrt(N)) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada grover: pencarian tak terstruktur O(sqrt(N)), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model grover: pencarian tak terstruktur O(sqrt(N))") dan subbab berikutnya ("Pertanyaan terbuka terkait grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model grover: pencarian tak terstruktur O(sqrt(N))" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada grover: pencarian tak terstruktur O(sqrt(N)) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Bangun kerangka untuk membaca estimasi sumber daya aritmetika modular dengan memisahkan jumlah gerbang logis, hitungan T, kedalaman T, serta biaya kedalaman keseluruhan. Jelaskan mengapa blok aritmetika menjadi bottleneck ketika operasi modular berulang dalam eksponensiasi Shor. [S-6] [S-7]</p>
+  <h4>Poin bahasan</h4><p>Bandingkan Toffoli sebagai gerbang kendali nonlinear reversibel, CNOT sebagai operasi linear pada bit kuantum, dan gerbang T sebagai sumber biaya non-Clifford dalam model fault-tolerant yang lazim. T-count menghitung banyaknya gerbang T; T-depth menghitung lapisan T yang dapat dijalankan berurutan setelah penjadwalan. Laporkan pula ancilla, kedalaman sirkuit, dan asumsi sintesis agar perbandingan antarrancangan bermakna. [S-6] [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan n = ⌈log₂N⌉ untuk lebar bilangan, T-count untuk jumlah gerbang T, dan T-depth untuk jumlah lapisan T serial. Skala O(n² log n log log n) dapat dipakai sebagai bentuk estimasi kompleksitas aritmetika yang dibahas dalam konteks optimasi, tetapi bukan angka eksak untuk setiap implementasi; konstanta dan fungsi biaya bergantung pada konstruksi serta model gerbang. [S-6]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk menyusun estimasi, hitung dahulu banyaknya operasi penjumlahan dan perkalian modular yang dipanggil oleh eksponensiasi; kalikan dengan biaya tiap blok dalam Toffoli, CNOT, T-count, dan kedalaman; kemudian tambahkan biaya kontrol, koreksi modular, dan uncomputation. Bila beberapa gerbang berjalan paralel, jumlah gerbang tidak sama dengan kedalaman. Laporkan bottleneck aritmetika sebagai kontribusi terbesar pada total serialisasi dan biaya non-Clifford, bukan sekadar blok dengan register paling lebar. [S-6] [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk N = 15, n = 4; substitusi n ke faktor polinomial n² menghasilkan 16, sedangkan faktor logaritmik tetap memerlukan definisi basis dan rentang valid sebelum angka dipakai. Latihan: buat tabel kualitatif yang memisahkan T-count, T-depth, jumlah Toffoli, jumlah CNOT, dan ancilla untuk dua rancangan hipotetis, lalu tandai metrik yang membedakan serialisasi Beauregard dari windowing. [S-6]</p>
+  <h4>Batas Cakupan</h4><p>Skala O(n² log n log log n) tidak memuat faktor konstan, overhead koreksi galat, waktu pengukuran, atau detail konektivitas. Karena itu, ia tidak boleh diperlakukan sebagai prediksi langsung durasi eksekusi maupun kebutuhan qubit fisik tanpa model perangkat dan kode koreksi yang dinyatakan. [S-6]</p>
+  <h4>Keterkaitan</h4><p>Subbab A menjelaskan sumber gerbang fase; Subbab B menunjukkan pengaruh serialisasi terhadap kedalaman; Subbab C menukar ruang untuk mengurangi operasi; dan Subbab D memastikan optimasi itu tetap koheren. Estimasi akhir harus menggabungkan seluruh pilihan tersebut, sebab satu metrik yang membaik dapat membuat metrik lain memburuk. [S-6] [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Hindari menyamakan O(n² log n log log n) dengan T-count universal atau menyebut kedalaman O(n³) sebagai hitungan gerbang. Faktor konstan yang besar, biaya Toffoli setelah dekomposisi, dan lapisan T yang benar-benar dapat diparalelkan bisa mengubah perbandingan praktis antararsitektur secara tajam. [S-6] [S-7]</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian pendalaman: grover: pencarian tak terstruktur O(sqrt(N)). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grover: pencarian tak terstruktur O(sqrt(N)) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait grover: pencarian tak terstruktur O(sqrt(N)) dalam pendalaman: grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti grover: pencarian tak terstruktur O(sqrt(N)) sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — grover: pencarian tak terstruktur O(sqrt(N)) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: grover: pencarian tak terstruktur O(sqrt(N)). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur grover: pencarian tak terstruktur O(sqrt(N)) diringkas oleh pakem cabang berikut: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi grover: pencarian tak terstruktur O(sqrt(N)) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grover: pencarian tak terstruktur O(sqrt(N)) dari awal sampai akhir: rumusan soal, penerapan pakem aturan emas Fermi untuk laju transisi terinduksi pada grover: pencarian tak terstruktur O(sqrt(N)), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data grover: pencarian tak terstruktur O(sqrt(N)) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang grover: pencarian tak terstruktur O(sqrt(N)) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N))" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: grover: pencarian tak terstruktur O(sqrt(N)) untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N))". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grover: pencarian tak terstruktur O(sqrt(N)) sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N))</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Algoritma Shor dan Algoritma Grover" (Bidang Fisika, cabang Fisika Kuantum, kelompok Informasi Kuantum dan Komputasi Kuantum). Isi bab bergerak melalui besaran penentu dan hubungan dasar grover: pencarian tak terstruktur O(sqrt(N)); Mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah; Bukti, data, dan contoh pendukung grover: pencarian tak terstruktur O(sqrt(N)); Penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Logaritma Diskret Kuantum dan Perluasan ke Kurva Eliptik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperluas gagasan periodisitas algoritma Shor dari faktorisasi menuju logaritma diskret pada grup siklik dan grup titik kurva eliptik, lalu menempatkan keduanya dalam kerangka masalah subgrup tersembunyi. Pembahasan berhenti pada perumusan matematis, struktur sirkuit tingkat tinggi, perbandingan estimasi qubit logis, serta batas pendekatan Fourier untuk grup non-Abelian; rincian optimasi aritmetika modular telah dibahas pada Bab 6, sedangkan estimasi sumber daya fisik toleran-salah diserahkan kepada Bab 8. [S-1] [S-7]</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
+  <summary><h3>A. Perumusan Masalah Logaritma Diskret dalam Grup Siklik Z_p^*</h3></summary>
+  <p><strong>Catatan:</strong> Periodisitas fungsi dua variabel mengubah pencarian eksponen menjadi persoalan menemukan relasi kisi pada indeks superposisi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok grover: pencarian tak terstruktur O(sqrt(N)) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Pokok hubungan dasar grover: pencarian tak terstruktur O(sqrt(N)) pada subbab ini</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; dimensi hitung terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: grover: pencarian tak terstruktur O(sqrt(N)) dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (grover: pencarian tak terstruktur O(sqrt(N))) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada grover: pencarian tak terstruktur O(sqrt(N)) bertumpu pada pakem cabang ini: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal grover: pencarian tak terstruktur O(sqrt(N)) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)) diambil kasus yang memuat grover: pencarian tak terstruktur O(sqrt(N)), lalu grover: pencarian tak terstruktur O(sqrt(N)) dikerjakan mengikuti pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grover: pencarian tak terstruktur O(sqrt(N)) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga grover: pencarian tak terstruktur O(sqrt(N)) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab berikutnya ("Mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, grover: pencarian tak terstruktur O(sqrt(N)) meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)). Ke depan, hasilnya diteruskan ke "Mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)) dengan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada grover: pencarian tak terstruktur O(sqrt(N)), kekeliruan khas pembaca adalah tertukar antara grover: pencarian tak terstruktur O(sqrt(N)) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Rumuskan DLP untuk prima p, generator g dari grup perkalian Z_p^* berorde r, dan elemen h dalam subgrup ⟨g⟩; sasaran ialah menentukan s dengan g^s ≡ h mod p, dengan s diambil modulo r. [S-1] [S-7]</p>
+  <h4>Poin bahasan</h4><p>Definisikan fungsi f(a,b)=g^a h^b mod p. Karena h=g^s, nilai fungsi hanya bergantung pada a+sb modulo r. Pergeseran (r,0) dan (−s,1) merupakan periode; dengan mengalikan periode kedua sebesar r, diperoleh periode (r,−sr) yang diminta, meskipun bukan basis periode terkecil. [S-1]</p>
+  <h4>Definisi &amp; notasi</h4><p>Z_p^* memiliki p−1 elemen, dan orde r dari g membagi p−1. Eksponen a,b berada dalam Z_r, sementara periode berarti pasangan pergeseran yang tidak mengubah f. Jika h bukan anggota ⟨g⟩, solusi s tidak ada. [S-1] [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Relasi f(a+u,b+v)=f(a,b) berlaku tepat ketika u+sv ≡ 0 mod r. Perhitungan klasik setelah memperoleh s memverifikasi g^s mod p=h; kompleksitas algoritmik kuantum polinomial dalam panjang bit p, dengan rincian biaya bergantung pada implementasi aritmetika. [S-1]</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil p=23, g=2 yang berorde 11, dan h=8=2^3 mod 23. Maka s=3; fungsi f(a,b)=2^(a+3b) mod 23 tidak berubah di bawah pergeseran (−3,1), sebab −3+3·1 ≡ 0 mod 11. Latihan: tentukan satu periode bebas lain dan verifikasi langsung untuk (a,b)=(1,2). [S-1]</p>
+  <h4>Batas Cakupan</h4><p>Formulasi ini mengasumsikan grup siklik berhingga dan operasi grup yang dapat dihitung secara reversibel; pemilihan parameter kriptografis, serangan implementasi, serta perincian gerbang modular bukan sasaran bagian ini. [S-1] [S-7]</p>
+  <h4>Keterkaitan</h4><p>Struktur relasi u+sv ≡ 0 mod r menjadi dukungan Fourier yang dibaca pada subbab B, sedangkan abstraksi grup siklik akan diganti grup titik kurva eliptik pada subbab C. [S-1]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan p dengan orde r: p−1 adalah orde seluruh Z_p^*, sedangkan r dapat menjadi pembagi p−1; selain itu, pasangan periode (r,−sr) bukan satu-satunya periode dan bukan selalu basis minimal kisi periode. [S-1] [S-7]</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Sirkuit Dua Register Kontrol dan QFT 2D pada Algoritma Shor DLP</h3></summary>
+  <p><strong>Catatan:</strong> Interferensi dua dimensi menyingkap persamaan linear modular yang menyandikan logaritma tak diketahui.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grover: pencarian tak terstruktur O(sqrt(N)) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah dalam batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; dimensi hitung terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti grover: pencarian tak terstruktur O(sqrt(N)) sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — grover: pencarian tak terstruktur O(sqrt(N)) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur grover: pencarian tak terstruktur O(sqrt(N)) diringkas oleh pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi grover: pencarian tak terstruktur O(sqrt(N)) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grover: pencarian tak terstruktur O(sqrt(N)) dari awal sampai akhir: rumusan soal, penerapan pakem aturan emas Fermi untuk laju transisi terinduksi pada grover: pencarian tak terstruktur O(sqrt(N)), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data grover: pencarian tak terstruktur O(sqrt(N)) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang grover: pencarian tak terstruktur O(sqrt(N)) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar grover: pencarian tak terstruktur O(sqrt(N))") dan subbab berikutnya ("Bukti, data, dan contoh pendukung grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar grover: pencarian tak terstruktur O(sqrt(N))" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grover: pencarian tak terstruktur O(sqrt(N)) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada grover: pencarian tak terstruktur O(sqrt(N)) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Jelaskan bagaimana dua register kontrol dalam superposisi dan transformasi Fourier kuantum dua dimensi menghasilkan pasangan indeks yang membawa informasi tentang s. [S-1] [S-7]</p>
+  <h4>Poin bahasan</h4><p>Siapkan superposisi seragam ∑_{a,b}|a⟩|b⟩, hitung f(a,b) secara reversibel ke register keluaran, lalu gunakan interferensi pada kelas-kelas indeks yang mempunyai nilai fungsi sama. Setelah QFT diterapkan pada dua register kontrol, sampel Fourier memenuhi relasi modular tertentu. [S-1]</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan c sebagai indeks Fourier yang berpasangan dengan b dan d sebagai indeks yang berpasangan dengan a. Dengan konvensi urutan ini, dukungan hasil pengukuran memenuhi d+sc ≡ 0 mod r; pertukaran label register Fourier akan menukar bentuk penulisan relasinya. [S-1] [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dari d+sc ≡ 0 mod r, jika invers c^−1 ada modulo r, hitung s ≡ −d c^−1 mod r. Untuk r komposit, invers hanya ada bila gcd(c,r)=1; sampel yang tidak invertibel tidak boleh dipaksakan menjadi solusi dan dapat digabung dengan relasi lain atau ditangani memakai metode klasik yang sesuai. [S-1]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk r=11 dan s=3, pasangan c=2, d=5 memenuhi 5+3·2=11 ≡ 0 mod 11. Karena 2^−1 ≡ 6 mod 11, s ≡ −5·6 ≡ 3 mod 11. Latihan: uji pasangan c=4, d=10 dan pulihkan s dengan invers modular. [S-1]</p>
+  <h4>Batas Cakupan</h4><p>Uraian mengandaikan implementasi QFT dan oracle aritmetika cukup akurat serta ukuran register memadai untuk resolusi periode; galat gerbang, koreksi kesalahan, dan anggaran qubit fisik dibahas pada Bab 8. [S-1] [S-7]</p>
+  <h4>Keterkaitan</h4><p>Prosedur ini merupakan penerapan langsung fase estimasi dan interferensi pada fungsi periodik; bentuk dua kontrolnya menyediakan pola konseptual bagi penggantian operasi pangkat modular dengan penjumlahan titik pada ECDLP. [S-1] [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan teknis yang kerap muncul ialah membalik tanda relasi tanpa mengubah konvensi indeks, menganggap setiap c memiliki invers modulo r, atau menyimpulkan s dari satu sampel yang tidak memenuhi syarat aritmetika. [S-1]</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
+  <summary><h3>C. Logaritma Diskret pada Grup Kurva Eliptik (ECDLP)</h3></summary>
+  <p><strong>Catatan:</strong> Pada ECDLP, operasi pangkat digantikan perkalian skalar terhadap titik-titik yang membentuk grup Abel.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok grover: pencarian tak terstruktur O(sqrt(N)) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung grover: pencarian tak terstruktur O(sqrt(N)) pada subbab ini</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; kerangka kerja terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: grover: pencarian tak terstruktur O(sqrt(N)) dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — grover: pencarian tak terstruktur O(sqrt(N)) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada grover: pencarian tak terstruktur O(sqrt(N)) bertumpu pada pakem cabang ini: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal grover: pencarian tak terstruktur O(sqrt(N)) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)) diambil kasus yang memuat grover: pencarian tak terstruktur O(sqrt(N)), lalu grover: pencarian tak terstruktur O(sqrt(N)) dikerjakan mengikuti pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grover: pencarian tak terstruktur O(sqrt(N)) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga grover: pencarian tak terstruktur O(sqrt(N)) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah") dan subbab berikutnya ("Penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)) dengan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Terangkan pemindahan kerangka Shor ke grup titik kurva eliptik, dengan target menemukan skalar s dari persamaan sP=Q. [S-1] [S-6]</p>
+  <h4>Poin bahasan</h4><p>Titik-titik kurva eliptik di atas medan berhingga, bersama titik identitas, membentuk grup Abel. Perkalian skalar sP berarti menjumlahkan P sebanyak s kali melalui operasi grup; algoritma kuantum memanfaatkan fungsi dua variabel yang memetakan (a,b) ke aP+bQ. [S-1] [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>ECDLP meminta s modulo orde titik P, dengan Q=sP. Koordinat afin biểu diễn titik melalui pasangan (x,y), sedangkan koordinat proyektif memakai beberapa komponen untuk menghindari pembagian medan berulang; keduanya merepresentasikan titik yang sama setelah normalisasi yang tepat. [S-1] [S-6]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bila Q=sP, fungsi F(a,b)=aP+bQ bergantung pada a+sb modulo orde P. Sirkuit harus menghitung penjumlahan titik secara reversibel, mempertahankan informasi agar pemetaan bersifat unitary, lalu menerapkan sampling Fourier untuk memperoleh relasi yang dapat menyelesaikan s. [S-1] [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalkan P berorde 19 dan Q=7P. Untuk indeks a=4, b=3, diperoleh aP+bQ=(4+3·7)P=25P=6P karena 25 ≡ 6 mod 19. Latihan: cari pasangan indeks lain yang menghasilkan titik sama dengan mengubah (a,b) menurut relasi periodik. [S-1]</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan koordinat afin dan proyektif di sini bersifat konseptual; rumus penjumlahan lengkap untuk kasus titik identitas, titik berlawanan, dan titik gandaan khusus serta optimasi lapangan tidak diturunkan. [S-1] [S-6]</p>
+  <h4>Keterkaitan</h4><p>ECDLP mempertahankan strategi periodisitas subbab A dan struktur dua register subbab B, tetapi biaya dominan berpindah ke aritmetika medan serta penjumlahan titik yang harus dibalikkan secara koheren. [S-1] [S-6]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menulis sP sebagai perkalian koordinat biasa; itu operasi grup berulang, dan representasi proyektif tidak berarti setiap tripel koordinat merupakan titik afin yang berbeda. [S-1] [S-7]</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Perbandingan Kebutuhan Qubit: RSA-2048 versus ECC-256</h3></summary>
+  <p><strong>Catatan:</strong> Ukuran masukan yang lebih kecil pada ECC tidak otomatis menetapkan biaya fisik tanpa model sirkuit dan koreksi kesalahan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok grover: pencarian tak terstruktur O(sqrt(N)) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata dalam batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; kerangka kerja terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: grover: pencarian tak terstruktur O(sqrt(N)) dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — grover: pencarian tak terstruktur O(sqrt(N)) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada grover: pencarian tak terstruktur O(sqrt(N)) bertumpu pada pakem cabang ini: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal grover: pencarian tak terstruktur O(sqrt(N)) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)) diambil kasus yang memuat grover: pencarian tak terstruktur O(sqrt(N)), lalu grover: pencarian tak terstruktur O(sqrt(N)) dikerjakan mengikuti pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grover: pencarian tak terstruktur O(sqrt(N)) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga grover: pencarian tak terstruktur O(sqrt(N)) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung grover: pencarian tak terstruktur O(sqrt(N))") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung grover: pencarian tak terstruktur O(sqrt(N))" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)) dengan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada grover: pencarian tak terstruktur O(sqrt(N)), kekeliruan khas pembaca adalah tertukar antara grover: pencarian tak terstruktur O(sqrt(N)) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Bandingkan skala estimasi qubit logis bagi serangan Shor terhadap RSA-2048 dan ECDLP 256 bit, seraya membedakan angka model logis dari jumlah qubit fisik. [S-6]</p>
+  <h4>Poin bahasan</h4><p>Estimasi ilustratif yang digunakan di bagian ini menempatkan ECC-256 di sekitar 2330 qubit logis dan RSA-2048 pada orde 4096 atau lebih. Perbedaan ukuran parameter—256 bit versus 2048 bit—berkaitan dengan operasi aritmetika yang berbeda, bukan rasio biaya yang dapat disimpulkan hanya dari panjang kunci. [S-6] [S-1]</p>
+  <h4>Definisi &amp; notasi</h4><p>Qubit logis adalah unit informasi kuantum yang dilindungi koreksi kesalahan; qubit fisik merupakan perangkat keras aktual yang dipakai untuk mewujudkannya. Notasi RSA-2048 merujuk modulus 2048 bit, sedangkan ECC-256 menandai parameter kurva sekitar 256 bit. [S-6]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perkiraan sumber daya diperoleh dengan menghitung register data, ancilla, dan kebutuhan aritmetika reversibel untuk sirkuit yang dipilih. Angka qubit logis tidak dapat dikonversi menjadi jumlah qubit fisik tanpa asumsi kode koreksi, galat gerbang, laju siklus, dan arsitektur; estimasi RSA Gidney–Ekerå juga menyatakan skenario fisik spesifik, bukan aturan universal. [S-6]</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan angka pembanding di atas, ECC-256 memakai sekitar 2330 qubit logis, sementara RSA-2048 memerlukan 4096+ dalam taksiran yang dicantumkan. Latihan: hitung rasio nominal 4096/2330 ≈ 1,76, kemudian jelaskan mengapa rasio ini bukan prediksi waktu serangan ataupun rasio qubit fisik. [S-6]</p>
+  <h4>Batas Cakupan</h4><p>Angka tersebut bersifat ilustratif dan bergantung pada rancangan sirkuit serta konvensi penghitungan; hasilnya tidak boleh diperlakukan sebagai batas bawah universal atau estimasi perangkat keras tanpa parameter galat dan kode koreksi. [S-6]</p>
+  <h4>Keterkaitan</h4><p>Perbandingan ini menutup konsekuensi praktis perluasan Shor dari faktorisasi ke ECDLP dan mengantar pembahasan berikutnya tentang estimasi sumber daya fisik toleran-salah pada Bab 8. [S-6]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut 2330 atau 4096+ sebagai jumlah qubit fisik; jangan pula menganggap ukuran kunci ECC yang lebih pendek membuktikan biaya serangan selalu turun dengan faktor panjang kunci yang sama. [S-6]</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
+  <summary><h3>E. Keterbatasan Algoritma Shor terhadap Masalah Subgrup Non-Abelian</h3></summary>
+  <p><strong>Catatan:</strong> Keberhasilan Fourier pada struktur Abel tidak serta-merta berpindah ke grup non-Abelian dengan representasi yang jauh lebih rumit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)). Pada akhir subbab, pembaca sanggup membedakan grover: pencarian tak terstruktur O(sqrt(N)) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam grover: pencarian tak terstruktur O(sqrt(N)) dalam batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; dimensi hitung terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti grover: pencarian tak terstruktur O(sqrt(N)) sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (grover: pencarian tak terstruktur O(sqrt(N))) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur grover: pencarian tak terstruktur O(sqrt(N)) diringkas oleh pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi grover: pencarian tak terstruktur O(sqrt(N)) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grover: pencarian tak terstruktur O(sqrt(N)) dari awal sampai akhir: rumusan soal, penerapan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh pada grover: pencarian tak terstruktur O(sqrt(N)), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data grover: pencarian tak terstruktur O(sqrt(N)) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang grover: pencarian tak terstruktur O(sqrt(N)) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grover: pencarian tak terstruktur O(sqrt(N)) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Bedakan kasus DLP yang berlandaskan grup Abel dari masalah seperti isomorfisme graf, yang memiliki formulasi terkait grup simetrik S_n tetapi tidak memperoleh pemecahan polinomial langsung dari algoritma Shor. [S-7]</p>
+  <h4>Poin bahasan</h4><p>Pada grup non-Abelian, urutan perkalian dapat berpengaruh dan teori Fourier memakai representasi irreduksibel, termasuk matriks berdimensi lebih dari satu. Untuk keluarga seperti S_n, pengelolaan representasi berdimensi tinggi dan ekstraksi informasi yang berguna menimbulkan halangan Fourier. [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>Grup simetrik S_n terdiri atas semua permutasi n objek dan berukuran n!. Representasi grup memetakan elemen grup ke transformasi linear; dimensinya dapat meningkat tajam, berbeda dengan karakter satu dimensi yang cukup untuk banyak analisis Fourier Abel. [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dalam HSP, fungsi konstan pada koset subgrup menyimpan struktur tersembunyi. Untuk grup non-Abel, pengukuran hasil transformasi Fourier tidak langsung menghasilkan relasi skalar sederhana seperti d+sc ≡ 0 mod r; algoritma perlu mengolah label representasi dan informasi matriksnya. [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk n=3, S_3 memiliki enam permutasi dan representasi irreduksibel berdimensi 1, 1, dan 2. Latihan: bandingkan jumlah dimensi kuadratnya, 1²+1²+2²=6, dengan ukuran grup, lalu jelaskan mengapa struktur ini belum menyelesaikan masalah isomorfisme graf untuk n besar. [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Bagian ini menguraikan hambatan konseptual, bukan membuktikan ketidakmungkinan algoritma kuantum polinomial untuk isomorfisme graf atau seluruh HSP non-Abelian. [S-7]</p>
+  <h4>Keterkaitan</h4><p>Kontras ini memotivasi subbab F: HSP menyediakan bahasa pemersatu, tetapi efisiensi algoritma sangat bergantung pada struktur grup dan cara informasi koset muncul dalam pengukuran. [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa setiap masalah yang dapat ditulis sebagai HSP otomatis memiliki algoritma kuantum efisien; keberadaan transformasi Fourier saja tidak menjamin sampel dapat ditafsirkan secara efisien. [S-7]</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
+  <summary><h3>F. Pengantar Masalah Subgrup Tersembunyi (HSP) sebagai Payung Umum</h3></summary>
+  <p><strong>Catatan:</strong> HSP merangkum pola periodik lintas algoritma, tetapi bentuk grup menentukan seberapa banyak struktur yang dapat diekstrak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)). Pada akhir subbab, pembaca sanggup membedakan grover: pencarian tak terstruktur O(sqrt(N)) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai grover: pencarian tak terstruktur O(sqrt(N)) dalam batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti grover: pencarian tak terstruktur O(sqrt(N)) sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — grover: pencarian tak terstruktur O(sqrt(N)) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur grover: pencarian tak terstruktur O(sqrt(N)) diringkas oleh pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi grover: pencarian tak terstruktur O(sqrt(N)) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grover: pencarian tak terstruktur O(sqrt(N)) dari awal sampai akhir: rumusan soal, penerapan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning pada grover: pencarian tak terstruktur O(sqrt(N)), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data grover: pencarian tak terstruktur O(sqrt(N)) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang grover: pencarian tak terstruktur O(sqrt(N)) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam grover: pencarian tak terstruktur O(sqrt(N))" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang grover: pencarian tak terstruktur O(sqrt(N)) untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N))". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem aturan emas Fermi untuk laju transisi terinduksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grover: pencarian tak terstruktur O(sqrt(N)) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Kenalkan HSP sebagai kerangka yang menghubungkan faktorisasi, logaritma diskret, dan contoh algoritma kuantum lain melalui fungsi yang menyembunyikan subgrup. [S-1] [S-7]</p>
+  <h4>Poin bahasan</h4><p>Untuk grup Abel berhingga G dan subgrup H ≤ G, oracle HSP menghasilkan nilai yang sama pada setiap koset g+H, dengan koset berbeda diberi keluaran berbeda. Superposisi dan pengukuran keluaran menghasilkan keadaan koset seragam yang selanjutnya dianalisis dengan Fourier. [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>H ≤ G menyatakan H subgrup G; f(g+h)=f(g) untuk h∈H pada notasi aditif, sedangkan syarat pemisahan koset berarti f(g₁)=f(g₂) tepat ketika keduanya berada pada koset yang sama. Keadaan koset seragam berbentuk |g+H⟩=|H|^−1/2∑_{h∈H}|g+h⟩. [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur abstrak menyiapkan superposisi atas G, menghitung f secara koheren, mengukur register keluaran untuk memproyeksikan register masukan ke koset seragam, lalu menerapkan Fourier dan mengumpulkan sampel untuk mengidentifikasi H. Algoritma Shor memanfaatkan bentuk Abel dari strategi ini. [S-1] [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam versi Simon, G=Z₂ⁿ dan dua masukan x,y memberi keluaran sama bila x⊕y sama dengan rahasia s atau nol; sampel Fourier memenuhi z·s=0 mod 2. Deutsch–Jozsa menguji apakah fungsi Boolean konstan atau seimbang melalui interferensi satu langkah, tetapi bukan contoh HSP standar dengan struktur koset tersembunyi yang sama persis. Latihan: untuk n=3 dan s=101₂, verifikasi bahwa z=011₂ memenuhi z·s=0 mod 2. [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Pengantar ini membatasi diri pada grup Abel berhingga dan gambaran koset; varian non-Abel memerlukan representasi lebih kaya, sementara rincian kompleksitas oracle dan jumlah sampel bergantung pada masalah. [S-7]</p>
+  <h4>Keterkaitan</h4><p>HSP merangkum periodisitas DLP pada subbab A–B dan memberi lensa untuk memahami mengapa ECDLP juga mengikuti pola Abel, sebelum keterbatasan non-Abel pada subbab E membatasi generalisasi tersebut. [S-1] [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan algoritma Deutsch–Jozsa dengan pemecah HSP, atau mengira f(g+h)=f(g) sendirian menjamin H telah teridentifikasi tanpa asumsi bahwa nilai f membedakan koset-koset yang berlainan. [S-7]</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N))</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Algoritma Shor dan Algoritma Grover" (Bidang Fisika, cabang Fisika Kuantum, kelompok Informasi Kuantum dan Komputasi Kuantum). Isi bab bergerak melalui penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata; Batas keabsahan dan kegagalan model grover: pencarian tak terstruktur O(sqrt(N)); Salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N)); Pertanyaan terbuka terkait grover: pencarian tak terstruktur O(sqrt(N)). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Estimasi Sumber Daya Fisik Shor pada Komputer Kuantum Toleran-Salah</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengubah kebutuhan algoritmik Shor menjadi perkiraan perangkat keras toleran-salah, dengan menelaah surface code, produksi keadaan ajaib, dan estimasi Gidney–Ekerå untuk RSA-2048. Angka sekitar 20 juta qubit fisik dan delapan jam adalah hasil rancangan bersyarat pada model galat, arsitektur, dan jadwal operasi yang mereka analisis—bukan ukuran mesin yang telah dibangun atau jaminan waktu untuk setiap implementasi. Pembahasan NISQ dibatasi pada demonstrasi faktorisasi kecil dan tidak menyamakan kompilasi khusus dengan pelaksanaan Shor yang dapat diskalakan.</p>
   <details>
-  <summary><h3>A. Penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata</h3></summary>
-
+  <summary><h3>A. Arsitektur Surface Code dan Hubungan Jarak Kode d terhadap Error</h3></summary>
+  <p><strong>Catatan:</strong> Jarak kode mengubah galat fisik yang sering terjadi menjadi galat logis yang lebih jarang, dengan ongkos berupa kisi dan siklus koreksi yang lebih besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)). Pada akhir subbab, pembaca sanggup membedakan grover: pencarian tak terstruktur O(sqrt(N)) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata dalam parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dimensi hitung terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah grover: pencarian tak terstruktur O(sqrt(N)), dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (grover: pencarian tak terstruktur O(sqrt(N))) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: aturan emas Fermi untuk laju transisi terinduksi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grover: pencarian tak terstruktur O(sqrt(N)).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada grover: pencarian tak terstruktur O(sqrt(N)), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)) yang memuat grover: pencarian tak terstruktur O(sqrt(N)): diketahui dan ditanyakan ditulis lebih dulu, pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing diterapkan pada grover: pencarian tak terstruktur O(sqrt(N)) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grover: pencarian tak terstruktur O(sqrt(N)) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada grover: pencarian tak terstruktur O(sqrt(N)), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, grover: pencarian tak terstruktur O(sqrt(N)) meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada grover: pencarian tak terstruktur O(sqrt(N)) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (aturan emas Fermi untuk laju transisi terinduksi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Jelaskan mengapa estimasi faktorisasi skala RSA harus menghitung qubit logis beserta qubit fisik untuk melindunginya, serta bagaimana pilihan jarak kode d mengendalikan galat logis. Bedakan ambang toleransi dari galat logis aktual: berada di bawah ambang memungkinkan penekanan galat melalui kode yang lebih besar, tetapi tidak menjadikan perangkat bebas galat [S-6], [S-7].</p>
+  <h4>Poin bahasan</h4><p>Uraikan kisi surface code, pengukuran sindrom berulang, dan pemetaan satu qubit logis ke sejumlah qubit fisik yang tumbuh kira-kira sebanding dengan d², dengan konstanta yang bergantung pada tata letak dan kebutuhan operasi. Untuk model perkiraan yang dipakai di sini, tetapkan galat fisik p = 10⁻³ dan bahas ambang toleransi sebagai batas model, bukan angka universal bagi semua perangkat. Jarak ganjil lazim dipilih agar konstruksi kode dan batas galat konsisten [S-6], [S-7].</p>
+  <h4>Definisi &amp; notasi</h4><p>p adalah peluang galat fisik per operasi yang relevan; d adalah jarak kode; p_L adalah peluang galat logis per siklus kode dalam pendekatan yang digunakan. Notasi p_L ≈ 0,1 (100p)^((d+1)/2) memberi perkiraan, bukan hukum eksak. Pada p = 10⁻³, faktor 100p = 0,1; jika d = 15, rumus memberi p_L ≈ 0,1 × 0,1⁸ = 10⁻⁹ per siklus, sesuai asumsi model tersebut [S-6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk memperkirakan galat logis, masukkan p dan d ke rumus pendekatan p_L ≈ 0,1 (100p)^((d+1)/2), lalu bandingkan p_L dengan anggaran galat keseluruhan komputasi. Jika ada M kesempatan galat logis yang relevan dan masing-masing kecil serta kira-kira independen, peluang sedikitnya satu kegagalan dapat dihampiri oleh M p_L. Pilih d yang menekan risiko kumulatif ke tingkat yang ditargetkan; hitung kebutuhan fisik dari geometri kode dan jangan menghitung setiap qubit logis sebagai satu qubit fisik [S-6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk p = 10⁻³ dan d = 15, hitung perkiraan p_L = 10⁻⁹. Jika suatu rangkaian memiliki 10⁸ kesempatan galat logis yang sebanding, pendekatan union bound memberi batas kasar 10⁻¹ bagi peluang kegagalan. Latihan: ulangi perhitungan pada d = 17 dan jelaskan mengapa pengurangan galat logis harus ditimbang terhadap tambahan luas kisi serta siklus koreksi [S-6].</p>
+  <h4>Batas Cakupan</h4><p>Rumus p_L di atas merupakan model ringkas untuk memahami penskalaan, bukan pengganti simulasi decoder, model galat perangkat tertentu, atau analisis galat gerbang dan pengukuran yang terpisah. Ambang toleransi bergantung pada kode, decoder, konektivitas, dan model noise; angka p = 10⁻³ tidak membuktikan bahwa semua jenis galat fisik berada pada tingkat tersebut [S-6], [S-7].</p>
+  <h4>Keterkaitan</h4><p>Jarak kode menjadi masukan bagi perhitungan ruang dan waktu pada pabrik keadaan ajaib di subbab B, serta bagi total kebutuhan perangkat pada skenario RSA-2048 di subbab C. Bab 7 menyediakan konteks algoritmik Shor; bab ini mengubah kebutuhan logisnya menjadi estimasi fisik [S-1], [S-6].</p>
+  <h4>Kesalahan umum</h4><p>Jangan menafsirkan d sebagai jumlah qubit logis atau menganggap p_L = p. Kekeliruan lain ialah memakai rumus pendekatan melampaui asumsi modelnya, atau menyebut suatu p sebagai “di bawah ambang” tanpa menyatakan jenis noise dan kode yang dimaksud [S-6], [S-7].</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
+  <summary><h3>B. Pabrik Distilasi Keadaan Ajaib (Magic State Factories)</h3></summary>
+  <p><strong>Catatan:</strong> Pabrik keadaan ajaib menentukan apakah rangkaian non-Clifford dapat diberi pasokan lebih cepat daripada laju komputasi logis yang mengonsumsinya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok grover: pencarian tak terstruktur O(sqrt(N)) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Pokok kegagalan model grover: pencarian tak terstruktur O(sqrt(N)) pada subbab ini</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; kerangka kerja terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: grover: pencarian tak terstruktur O(sqrt(N)) dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — grover: pencarian tak terstruktur O(sqrt(N)) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada grover: pencarian tak terstruktur O(sqrt(N)) bertumpu pada pakem cabang ini: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal grover: pencarian tak terstruktur O(sqrt(N)) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)) diambil kasus yang memuat grover: pencarian tak terstruktur O(sqrt(N)), lalu grover: pencarian tak terstruktur O(sqrt(N)) dikerjakan mengikuti pakem transmisi WKB antar dua titik balik klasik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grover: pencarian tak terstruktur O(sqrt(N)) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga grover: pencarian tak terstruktur O(sqrt(N)) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan grover: pencarian tak terstruktur O(sqrt(N)) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)) dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Terangkan mengapa koreksi galat surface code tidak otomatis menyediakan gerbang non-Clifford berakurasi tinggi, serta bagaimana distilasi keadaan ajaib memasok operasi T atau CCZ untuk rangkaian Shor. Hubungkan kapasitas pabrik dengan waktu jalan dan luas perangkat, bukan hanya dengan jumlah gerbang logis [S-6], [S-7].</p>
+  <h4>Poin bahasan</h4><p>Bedakan gerbang Clifford yang dapat ditangani dengan biaya relatif langsung dalam kerangka kode dari gerbang non-Clifford yang membutuhkan sumber keadaan khusus. Bahas distilasi sebagai proses yang mengonsumsi keadaan masukan berisik dan menghasilkan keadaan keluaran yang lebih bersih, dengan biaya qubit dan siklus surface code. Banyak pabrik yang bekerja paralel dapat menaikkan throughput, tetapi menambah jejak fisik dan kebutuhan kendali [S-6], [S-7].</p>
+  <h4>Definisi &amp; notasi</h4><p>T menyatakan gerbang π/8 non-Clifford; CCZ adalah gerbang terkendali-terkendali-Z. Throughput pabrik dapat dinyatakan sebagai jumlah keadaan CCZ siap pakai per siklus surface code, sedangkan biaya ruang-waktu CCZ adalah hasil kali ruang yang ditempati dan lama produksi atau konsumsi dalam satuan yang dinyatakan. Nilai numerik biaya bergantung pada rancangan pabrik dan asumsi galat [S-6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika rangkaian memerlukan N_CCZ keadaan dan satu pabrik memasok r_CCZ keadaan per siklus, maka waktu pasokan idealnya sekurang-kurangnya N_CCZ/r_CCZ siklus, sebelum memperhitungkan latensi dan penjadwalan. Untuk mengejar waktu komputasi target, tentukan throughput yang diperlukan, pilih jumlah pabrik paralel, lalu tambahkan ruang pabrik ke ruang data. Periksa pula apakah probabilitas galat keluaran pabrik sesuai dengan anggaran galat algoritme [S-6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalkan kebutuhan ilustratif adalah 12.000 keadaan CCZ dan sebuah pabrik memasok 3 keadaan per 10 siklus kode. Abaikan latensi lain: produksi memerlukan sedikitnya 40.000 siklus kode. Latihan: hitung konsekuensi menggandakan jumlah pabrik terhadap waktu pasokan dan jejak ruang, lalu jelaskan mengapa penggandaan itu tidak serta-merta membagi dua keseluruhan waktu Shor [S-6].</p>
+  <h4>Batas Cakupan</h4><p>Bab ini tidak menetapkan rancangan fabrikasi universal, angka keluaran pabrik untuk semua model noise, atau bahwa T dan CCZ selalu memiliki biaya implementasi yang identik. Perbandingan kuantitatif harus menggunakan rancangan pabrik dan konvensi penghitungan siklus yang sama [S-6], [S-7].</p>
+  <h4>Keterkaitan</h4><p>Kebutuhan keadaan non-Clifford menghubungkan biaya gerbang algoritmik dengan sumber daya fisik. Anggaran pabrik masuk ke analisis volume ruang-waktu RSA-2048 di subbab C dan menjadi salah satu alasan jumlah qubit tidak dapat diturunkan hanya dari banyaknya register logis [S-6].</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan jumlah keadaan ajaib dengan jumlah pabrik, atau menghitung throughput tanpa menyebut satuan siklus kode. Mengabaikan keluaran berisik, kegagalan distilasi, serta ruang penyimpanan keadaan siap pakai dapat membuat estimasi waktu dan luas perangkat terlalu optimistis [S-6].</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
+  <summary><h3>C. Analisis Volume Ruang-Waktu Gidney-Ekerå (2021) untuk RSA-2048</h3></summary>
+  <p><strong>Catatan:</strong> Angka 20 juta qubit fisik dan sekitar delapan jam merangkum rancangan komputasi toleran-salah tertentu, bukan perkiraan tanpa syarat bagi semua komputer kuantum.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil grover: pencarian tak terstruktur O(sqrt(N)) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N)) dalam parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; kerangka kerja terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti grover: pencarian tak terstruktur O(sqrt(N)) sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — grover: pencarian tak terstruktur O(sqrt(N)) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur grover: pencarian tak terstruktur O(sqrt(N)) diringkas oleh pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi grover: pencarian tak terstruktur O(sqrt(N)) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grover: pencarian tak terstruktur O(sqrt(N)) dari awal sampai akhir: rumusan soal, penerapan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% pada grover: pencarian tak terstruktur O(sqrt(N)), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data grover: pencarian tak terstruktur O(sqrt(N)) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang grover: pencarian tak terstruktur O(sqrt(N)) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model grover: pencarian tak terstruktur O(sqrt(N))") dan subbab berikutnya ("Pertanyaan terbuka terkait grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model grover: pencarian tak terstruktur O(sqrt(N))" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grover: pencarian tak terstruktur O(sqrt(N)) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada grover: pencarian tak terstruktur O(sqrt(N)) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Ajarkan cara membaca estimasi Gidney–Ekerå sebagai pasangan sumber daya ruang dan waktu untuk memfaktor bilangan RSA-2048, bukan sekadar klaim bahwa Shor berkompleksitas polinomial. Bedakan keuntungan algoritmik dari rincian rekayasa yang menentukan apakah jadwal komputasi dapat dipenuhi [S-1], [S-6].</p>
+  <h4>Poin bahasan</h4><p>Uraikan makna skenario sekitar 20 juta qubit fisik bising dan waktu jalan sekitar delapan jam dalam model yang dilaporkan. Bahas optimasi aritmetika modular dan exponentiation coset, yang memungkinkan pengurangan volume ruang-waktu sekitar 100× dibandingkan pendekatan pembanding dalam analisis tersebut. Tekankan bahwa penghematan volume bukan berarti setiap dimensi—qubit dan waktu—masing-masing turun tepat 100× [S-6].</p>
+  <h4>Definisi &amp; notasi</h4><p>RSA-2048 merujuk pada modulus publik sepanjang 2.048 bit. Volume ruang-waktu dapat dinyatakan sebagai jumlah qubit fisik dikalikan jumlah siklus atau durasi komputasi, dengan satuan yang harus disebutkan. Exponentiation coset adalah teknik representasi dan komputasi aritmetika modular yang digunakan dalam rancangan algoritmik tersebut; angka hasilnya tetap bergantung pada asumsi perangkat dan kode [S-6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk menilai sebuah estimasi, catat jumlah qubit fisik Q, waktu total T, jarak kode d, waktu siklus, dan asumsi galat; kemudian hitung volume Q × T hanya jika satuannya konsisten. Bandingkan rancangan dasar dan rancangan teroptimasi dalam besaran volume, tetapi laporkan Q dan T secara terpisah. Periksa juga kontribusi register data, pabrik keadaan ajaib, serta jadwal operasi yang membatasi laju eksekusi [S-6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Gunakan titik acuan yang dilaporkan: sekitar 20.000.000 qubit fisik dan sekitar 8 jam. Produk sederhana kedua angka tersebut adalah 160.000.000 qubit-jam; ini hanya ukuran ilustratif dan bukan pengganti volume ruang-waktu dalam satuan siklus kode yang dipakai analisis teknis. Latihan: jelaskan mengapa pengurangan volume 100× tidak mengizinkan kesimpulan bahwa waktu turun 100× jika jumlah qubit berubah pula [S-6].</p>
+  <h4>Batas Cakupan</h4><p>Angka tersebut bukan hasil eksperimen faktorisasi RSA-2048 dan tidak menetapkan jumlah qubit untuk semua arsitektur. Perubahan galat fisik, waktu siklus, decoder, rancangan pabrik, atau pemetaan algoritme dapat mengubah estimasi; hasilnya harus dibaca sebagai analisis rekayasa dengan asumsi yang dinyatakan sumber [S-6].</p>
+  <h4>Keterkaitan</h4><p>Subbab A menjelaskan biaya koreksi galat yang mendasari angka fisiknya, sedangkan subbab B menerangkan bagian sumber daya untuk non-Clifford. Sensitivitas terhadap waktu siklus perangkat dibahas berikutnya di subbab D; konsekuensi keamanan dan migrasi kriptografi diteruskan pada Bab 9 [S-6].</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut 20 juta sebagai jumlah qubit logis, delapan jam sebagai waktu universal, atau pengurangan volume 100× sebagai pengurangan yang sama pada setiap komponen. Hindari pula menyamakan keberhasilan Shor secara asimtotik dengan tersedianya perangkat fisik yang memenuhi perkiraan itu [S-1], [S-6].</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
+  <summary><h3>D. Sensitivitas Estimasi terhadap Waktu Siklus Gerbang dan Error Fisik</h3></summary>
+  <p><strong>Catatan:</strong> Waktu siklus yang lebih panjang dapat memperbesar durasi eksekusi tanpa mengubah jumlah operasi logis, sedangkan perubahan galat fisik dapat mengubah jarak kode dan jumlah qubit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok grover: pencarian tak terstruktur O(sqrt(N)) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait grover: pencarian tak terstruktur O(sqrt(N)) dalam parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah grover: pencarian tak terstruktur O(sqrt(N)), dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (grover: pencarian tak terstruktur O(sqrt(N))) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grover: pencarian tak terstruktur O(sqrt(N)).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada grover: pencarian tak terstruktur O(sqrt(N)), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)) yang memuat grover: pencarian tak terstruktur O(sqrt(N)): diketahui dan ditanyakan ditulis lebih dulu, pakem aturan emas Fermi untuk laju transisi terinduksi diterapkan pada grover: pencarian tak terstruktur O(sqrt(N)) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grover: pencarian tak terstruktur O(sqrt(N)) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada grover: pencarian tak terstruktur O(sqrt(N)), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N))") dan subbab berikutnya ("Sejarah singkat pemahaman tentang grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N))" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Bandingkan bagaimana waktu siklus dan galat fisik memengaruhi estimasi sumber daya, dengan menghindari anggapan bahwa satu angka “waktu gerbang” cukup untuk menilai arsitektur. Gunakan contoh 1 μs untuk superkonduktor dan 100 μs untuk ion sebagai skenario perbandingan ilustratif yang harus dibaca bersama asumsi implementasinya [S-6].</p>
+  <h4>Poin bahasan</h4><p>Jika jumlah siklus kode dan jadwal operasi tetap, durasi total ideal berbanding lurus dengan lama satu siklus: perbedaan 1 μs dan 100 μs memberi faktor 100 pada waktu yang berasal dari siklus tersebut. Akan tetapi, perbandingan waktu gerbang fisik saja tidak menentukan waktu siklus kode, paralelisme, waktu pengukuran, atau jeda komunikasi. Galat fisik juga memengaruhi jarak kode yang dibutuhkan dan, akibatnya, kebutuhan qubit fisik [S-6].</p>
+  <h4>Definisi &amp; notasi</h4><p>T_total adalah waktu komputasi total, N_cyc jumlah siklus kode pada jadwal, dan τ_cyc lama satu siklus kode; dalam model sederhana T_total ≈ N_cyc τ_cyc. Q_phys menyatakan kebutuhan qubit fisik. Perbandingan τ_cyc = 1 μs dengan τ_cyc = 100 μs menghasilkan rasio durasi 1:100 hanya jika N_cyc dan aspek penjadwalan lain setara [S-6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk tiap skenario, tentukan p, d, τ_cyc, N_cyc, throughput pabrik, dan Q_phys secara terpisah. Estimasikan T_total dengan mengalikan jumlah siklus pada lintasan kritis dengan τ_cyc, lalu periksa apakah produksi keadaan ajaib atau operasi lain menambah waktu. Ubah p dan hitung ulang kebutuhan d melalui model galat; jangan mengasumsikan bahwa sensitivitas Q_phys sama dengan sensitivitas T_total [S-6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika jadwal membutuhkan 10⁹ siklus kode, waktu siklus 1 μs memberi 10³ detik, sedangkan 100 μs memberi 10⁵ detik, kira-kira 16,7 menit dan 27,8 jam. Ini hitungan skala sederhana, bukan prediksi waktu RSA-2048, sebab jadwal nyata memuat paralelisme, latensi, produksi keadaan ajaib, dan batas sumber daya. Latihan: sebutkan dua alasan hasilnya dapat menyimpang dari rasio 100 [S-6].</p>
+  <h4>Batas Cakupan</h4><p>Nilai 1 μs dan 100 μs di sini berfungsi sebagai perbandingan skenario, bukan pernyataan bahwa setiap mesin superkonduktor atau ion memiliki waktu siklus tersebut. Model tidak memasukkan seluruh perbedaan konektivitas, fidelitas, pengukuran, dan rekayasa kendali; angka qubit juga tidak bisa diturunkan dari waktu siklus saja [S-6], [S-7].</p>
+  <h4>Keterkaitan</h4><p>Analisis ini memperluas pembacaan estimasi RSA-2048 di subbab C dengan memisahkan faktor durasi dari faktor kapasitas perangkat. Parameter p dan d kembali ke hubungan surface code pada subbab A, sementara laju pasokan keadaan non-Clifford menghubungkan hasilnya dengan subbab B [S-6].</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan waktu gerbang satu qubit dengan siklus surface code, atau menyimpulkan bahwa arsitektur dengan siklus lebih cepat selalu membutuhkan lebih sedikit qubit. Kekeliruan lainnya ialah mempertahankan d ketika p berubah tanpa memeriksa ulang target galat logis [S-6].</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
+  <summary><h3>E. Keterbatasan Eksperimen NISQ Faktorisasi Bilangan Kecil (N=15, 21)</h3></summary>
+  <p><strong>Catatan:</strong> Faktorisasi bilangan kecil pada perangkat NISQ menunjukkan operasi kuantum yang dapat dijalankan, tetapi belum merepresentasikan skala sumber daya Shor untuk RSA-2048.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)). Pada akhir subbab, pembaca sanggup membedakan grover: pencarian tak terstruktur O(sqrt(N)) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang grover: pencarian tak terstruktur O(sqrt(N)) dalam parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: grover: pencarian tak terstruktur O(sqrt(N)) dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — grover: pencarian tak terstruktur O(sqrt(N)) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada grover: pencarian tak terstruktur O(sqrt(N)) bertumpu pada pakem cabang ini: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal grover: pencarian tak terstruktur O(sqrt(N)) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)) diambil kasus yang memuat grover: pencarian tak terstruktur O(sqrt(N)), lalu grover: pencarian tak terstruktur O(sqrt(N)) dikerjakan mengikuti pakem transmisi WKB antar dua titik balik klasik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grover: pencarian tak terstruktur O(sqrt(N)) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga grover: pencarian tak terstruktur O(sqrt(N)) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait grover: pencarian tak terstruktur O(sqrt(N))") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait grover: pencarian tak terstruktur O(sqrt(N))" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)) dengan pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Bedakan demonstrasi faktorisasi N = 15 atau N = 21 dari pelaksanaan algoritme Shor umum yang tahan terhadap galat dan dapat diskalakan. Identifikasi peran kompilasi khusus, dekoherensi, dan noise gerbang dua-qubit ketika menilai apa yang dibuktikan oleh eksperimen kecil [S-6], [S-7].</p>
+  <h4>Poin bahasan</h4><p>Jelaskan bahwa bilangan kecil memungkinkan sirkuit disederhanakan dengan memanfaatkan struktur aritmetika yang telah diketahui, sehingga eksperimen dapat menunjukkan sebagian prosedur kuantum tanpa menjalankan rangkaian umum untuk modulus kriptografis. Bandingkan kebutuhan NISQ, yang tidak memiliki koreksi galat skala penuh, dengan estimasi toleran-salah yang mencakup redundansi kode dan pabrik keadaan ajaib. Soroti bahwa noise gerbang dua-qubit dan dekoherensi membatasi kedalaman rangkaian yang dapat dipertahankan [S-6], [S-7].</p>
+  <h4>Definisi &amp; notasi</h4><p>N adalah bilangan yang hendak difaktorkan; N = 15 dan N = 21 adalah contoh berukuran kecil. NISQ merujuk pada perangkat kuantum skala menengah yang bising tanpa koreksi galat toleran-salah penuh. Dekoherensi adalah hilangnya koherensi kuantum akibat interaksi dengan lingkungan; noise gerbang dua-qubit adalah galat yang terkait operasi pada pasangan qubit dan dapat terakumulasi sepanjang sirkuit [S-7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dalam Shor, pemilihan a yang relatif prima terhadap N mengarah pada pencarian periode fungsi modular, lalu informasi periode digunakan untuk memperoleh faktor dengan syarat yang sesuai. Untuk menilai demonstrasi kecil, periksa apakah sirkuit melakukan langkah umum tersebut atau menggunakan dekomposisi khusus yang menyisipkan pengetahuan tentang N dan struktur operasi. Catat kedalaman, jumlah gerbang dua-qubit, waktu koherensi, dan metode ekstraksi faktor sebelum menarik kesimpulan skalabilitas [S-1], [S-6], [S-7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Faktor N = 15 adalah 3 × 5 dan faktor N = 21 adalah 3 × 7. Latihan: buat daftar informasi yang dapat diketahui sebelumnya ketika merancang sirkuit khusus untuk salah satu bilangan tersebut, lalu bandingkan dengan kebutuhan algoritme yang menerima modulus umum sebagai masukan. Jelaskan mengapa mengetahui faktor jawaban saat evaluasi akan merusak klaim bahwa eksperimen menemukan faktor secara independen [S-1], [S-7].</p>
+  <h4>Batas Cakupan</h4><p>Bab ini tidak menilai setiap demonstrasi perangkat atau mengklaim bahwa sirkuit khusus kecil tidak memiliki nilai ilmiah. Batas utamanya ialah bahwa keberhasilan pada N kecil, terutama dengan kompilasi yang memanfaatkan struktur yang diketahui, tidak menetapkan bahwa jumlah qubit, kedalaman, atau galat dapat diskalakan ke RSA-2048 [S-6], [S-7].</p>
+  <h4>Keterkaitan</h4><p>Perbedaan antara demonstrasi NISQ dan estimasi toleran-salah melengkapi subbab C: yang pertama menguji komponen pada skala kecil, sedangkan yang kedua memodelkan sumber daya untuk sasaran kriptografis besar. Implikasi terhadap algoritme Shor dan migrasi pasca-kuantum menjadi pokok Bab 9 [S-6], [S-8].</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa faktorisasi N = 15 atau N = 21 membuktikan kemampuan memfaktor RSA-2048. Jangan pula mengabaikan kompilasi khusus, menganggap noise dua-qubit setara dengan galat satu-qubit, atau menyamakan keluaran faktor yang telah dipakai dalam desain sirkuit dengan hasil yang ditemukan oleh algoritme [S-1], [S-7].</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grover: pencarian tak terstruktur O(sqrt(N)) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan grover: pencarian tak terstruktur O(sqrt(N)) dalam parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah grover: pencarian tak terstruktur O(sqrt(N)), dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (grover: pencarian tak terstruktur O(sqrt(N))) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grover: pencarian tak terstruktur O(sqrt(N)).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada grover: pencarian tak terstruktur O(sqrt(N)), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)) yang memuat grover: pencarian tak terstruktur O(sqrt(N)): diketahui dan ditanyakan ditulis lebih dulu, pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar diterapkan pada grover: pencarian tak terstruktur O(sqrt(N)) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grover: pencarian tak terstruktur O(sqrt(N)) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada grover: pencarian tak terstruktur O(sqrt(N)), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang grover: pencarian tak terstruktur O(sqrt(N))") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang grover: pencarian tak terstruktur O(sqrt(N))" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada grover: pencarian tak terstruktur O(sqrt(N)) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga Goldstone diserap menjadi massa longitudinal W dan Z); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)). Pada akhir subbab, pembaca sanggup membedakan grover: pencarian tak terstruktur O(sqrt(N)) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam grover: pencarian tak terstruktur O(sqrt(N)) dalam parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; kerangka kerja terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah grover: pencarian tak terstruktur O(sqrt(N)), dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — grover: pencarian tak terstruktur O(sqrt(N)) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grover: pencarian tak terstruktur O(sqrt(N)).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada grover: pencarian tak terstruktur O(sqrt(N)), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)) yang memuat grover: pencarian tak terstruktur O(sqrt(N)): diketahui dan ditanyakan ditulis lebih dulu, pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% diterapkan pada grover: pencarian tak terstruktur O(sqrt(N)) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grover: pencarian tak terstruktur O(sqrt(N)) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada grover: pencarian tak terstruktur O(sqrt(N)), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan grover: pencarian tak terstruktur O(sqrt(N))" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada grover: pencarian tak terstruktur O(sqrt(N)) untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Algoritma Shor dan Algoritma Grover" (Bidang Fisika, cabang Fisika Kuantum, kelompok Informasi Kuantum dan Komputasi Kuantum). Isi bab bergerak melalui besaran penentu dan hubungan dasar shor: faktorisasi bilangan besar via QFT dan periode finding; Bukti, data, dan contoh pendukung shor: faktorisasi bilangan besar via QFT dan periode finding; Penerapan shor: faktorisasi bilangan besar via QFT dan periode finding pada kasus nyata; Batas keabsahan dan kegagalan model shor: faktorisasi bilangan besar via QFT dan periode finding. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Implikasi Kriptografi Algoritma Shor dan Migrasi Pasca-Kuantum</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menautkan kemampuan teoretis algoritma Shor dan estimasi sumber daya fisiknya pada Bab 8 dengan risiko terhadap kriptografi kunci publik, keputusan migrasi, serta standar pasca-kuantum NIST yang terbit pada 2024. Cakupannya meliputi RSA, Diffie–Hellman, ECDSA, HNDL, ML-KEM, ML-DSA, SLH-DSA, dan penerapan hibrida pada TLS serta PKI; pembahasan tidak merancang protokol baru atau mengklaim bahwa komputer kuantum kriptografis telah tersedia. Bab 10 beralih ke percepatan pencarian tak terstruktur oleh algoritma Grover.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar shor: faktorisasi bilangan besar via QFT dan periode finding</h3></summary>
-
+  <summary><h3>A. Kerentanan Skema Kunci Publik RSA, Diffie-Hellman, dan ECDSA</h3></summary>
+  <p><strong>Catatan:</strong> Perbedaan ancaman kuantum bagi ketiga skema ini berakar pada reduksi masalah kunci publiknya ke faktorisasi atau logaritma diskret.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shor: faktorisasi bilangan besar via QFT dan periode finding secara tepat dalam rangkaian batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil shor: faktorisasi bilangan besar via QFT dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding</li>
-    <li>Pokok hubungan dasar shor: faktorisasi bilangan besar via QFT pada subbab ini</li>
-    <li>Pokok periode finding pada subbab ini</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; dimensi hitung terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shor: faktorisasi bilangan besar via QFT dan periode finding dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (shor: faktorisasi bilangan besar via QFT; periode finding) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shor: faktorisasi bilangan besar via QFT dan periode finding bertumpu pada pakem cabang ini: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shor: faktorisasi bilangan besar via QFT dan periode finding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding diambil kasus yang memuat shor: faktorisasi bilangan besar via QFT, lalu shor: faktorisasi bilangan besar via QFT dan periode finding dikerjakan mengikuti pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shor: faktorisasi bilangan besar via QFT dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shor: faktorisasi bilangan besar via QFT dan periode finding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung shor: faktorisasi bilangan besar via QFT dan periode finding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, shor: faktorisasi bilangan besar via QFT dan periode finding meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung shor: faktorisasi bilangan besar via QFT dan periode finding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding dengan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada shor: faktorisasi bilangan besar via QFT dan periode finding, kekeliruan khas pembaca adalah tertukar antara shor: faktorisasi bilangan besar via QFT dan periode finding, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Jelaskan mengapa keamanan klasik RSA, Diffie–Hellman (DH), dan ECDSA tidak bertahan terhadap komputer kuantum toleran-salah berskala memadai: Shor memberi algoritma waktu polinomial untuk faktorisasi dan logaritma diskret, bukan sekadar percepatan kuadrat terhadap serangan klasik [S-1].</p>
+  <h4>Poin bahasan</h4><p>RSA-2048 bergantung pada sulitnya memfaktorkan modulus komposit 2048 bit; DH-2048 pada kesulitan logaritma diskret dalam grup yang digunakan; ECC P-256 dan ECDSA pada logaritma diskret kurva eliptik. Perkiraan sumber daya untuk memfaktorkan RSA-2048 oleh Gidney dan Ekerå bersyarat pada model perangkat serta asumsi koreksi galat yang mereka kaji, bukan bukti bahwa serangan praktis sudah berlangsung [S-1] [S-6].</p>
+  <h4>Definisi &amp; notasi</h4><p>RSA-2048 menyatakan ukuran modulus RSA sebesar 2048 bit; DH-2048 menamai kelompok parameter DH berukuran 2048 bit, bukan jaminan bahwa setiap implementasinya memiliki kekuatan identik; ECC P-256 memakai kurva eliptik dengan parameter medan 256 bit. “Polinomial” merujuk pada pertumbuhan biaya algoritma Shor terhadap ukuran masukan, sedangkan tingkat keamanan klasik dinyatakan melalui biaya serangan terbaik yang diketahui dalam model klasik [S-1] [S-6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk RSA, Shor menemukan faktor prima p dan q dari N = pq; dari faktor tersebut, penyerang dapat menghitung φ(N) = (p − 1)(q − 1) lalu memperoleh kunci privat. Untuk DH dan ECDSA, targetnya adalah logaritma diskret, misalnya mencari x dari gˣ = h atau mencari skalar privat dari Q = xG. Rantai analisisnya: identifikasi masalah matematis skema, terapkan hasil Shor yang sesuai, lalu pisahkan kompleksitas asimtotik dari estimasi sumber daya fisik [S-1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Latihan: klasifikasikan RSA-2048 sebagai masalah faktorisasi, DH-2048 sebagai logaritma diskret grup, dan ECDSA pada ECC P-256 sebagai logaritma diskret kurva eliptik; untuk masing-masing, nyatakan keluaran rahasia yang dicari. Kemudian jelaskan mengapa angka “20 juta qubit bising dalam 8 jam” pada kajian Gidney–Ekerå merupakan estimasi dengan asumsi tertentu, bukan tenggat universal bagi semua perangkat [S-1] [S-6].</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membahas konsekuensi algoritmik pada skema kunci publik yang disebutkan, bukan kerentanan perangkat lunak tertentu, implementasi side-channel, ataupun jaminan waktu kapan komputer kuantum relevan akan tersedia. Kompleksitas polinomial tidak dengan sendirinya menentukan biaya fisik, tingkat galat, atau kelayakan operasional [S-1] [S-6].</p>
+  <h4>Keterkaitan</h4><p>Hasil Shor memberi alasan matematis untuk menilai kembali algoritma kunci publik; Bab 8 menyediakan konteks estimasi sumber daya fisik, sedangkan Subbab B mengubah ancaman jangka panjang itu menjadi pertimbangan umur data dan tenggat migrasi [S-1] [S-6].</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut Shor sebagai algoritma kuadrat untuk faktorisasi: percepatan kuadrat berkaitan dengan pencarian Grover, sementara Shor menyelesaikan faktorisasi dan logaritma diskret dalam waktu polinomial kuantum. Jangan pula menyamakan panjang kunci 2048 bit dengan jumlah qubit yang diperlukan [S-1] [S-2] [S-3].</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung shor: faktorisasi bilangan besar via QFT dan periode finding</h3></summary>
-
+  <summary><h3>B. Model Ancaman Panen-Sekarang Dekripsi-Nanti (HNDL)</h3></summary>
+  <p><strong>Catatan:</strong> Nilai risiko HNDL ditentukan oleh berapa lama rahasia harus bertahan dibandingkan dengan waktu menuju kemampuan dekripsi dan durasi migrasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shor: faktorisasi bilangan besar via QFT dan periode finding secara tepat dalam rangkaian batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding. Pada akhir subbab, pembaca sanggup membedakan shor: faktorisasi bilangan besar via QFT dari periode finding dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung shor: faktorisasi bilangan besar via QFT pada subbab ini</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; dimensi hitung terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah shor: faktorisasi bilangan besar via QFT dan periode finding, dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — shor: faktorisasi bilangan besar via QFT; periode finding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks shor: faktorisasi bilangan besar via QFT dan periode finding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada shor: faktorisasi bilangan besar via QFT dan periode finding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding yang memuat shor: faktorisasi bilangan besar via QFT: diketahui dan ditanyakan ditulis lebih dulu, pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% diterapkan pada shor: faktorisasi bilangan besar via QFT dan periode finding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada shor: faktorisasi bilangan besar via QFT diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada shor: faktorisasi bilangan besar via QFT dan periode finding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar shor: faktorisasi bilangan besar via QFT dan periode finding") dan subbab berikutnya ("Penerapan shor: faktorisasi bilangan besar via QFT dan periode finding pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar shor: faktorisasi bilangan besar via QFT dan periode finding" sebagai bekal masuk; tanpa bekal itu, shor: faktorisasi bilangan besar via QFT dan periode finding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan shor: faktorisasi bilangan besar via QFT dan periode finding pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem transmisi WKB antar dua titik balik klasik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Ajarkan pembaca menilai paparan data yang dapat direkam sekarang, tetapi baru didekripsi kemudian apabila komputer kuantum masa depan mampu mematahkan pertukaran kunci klasik yang dipakai untuk melindunginya [S-8].</p>
+  <h4>Poin bahasan</h4><p>Ukur masa simpan rahasia, umur data yang masih bernilai, dan tenggat migrasi organisasi sebagai besaran waktu yang perlu dibandingkan. Risiko dapat muncul sebelum komputer kuantum tersedia: pihak yang menyimpan ciphertext saat ini berpotensi memanfaatkannya kelak, terutama bila kerahasiaan data melampaui masa transisi kriptografi [S-8].</p>
+  <h4>Definisi &amp; notasi</h4><p>HNDL adalah singkatan dari “panen-sekarang, dekripsi-nanti”: pengumpulan ciphertext pada masa kini dengan harapan memperoleh plaintext ketika kemampuan pemecahan kunci tersedia. Gunakan X untuk waktu sampai kemampuan kuantum yang relevan, Y untuk waktu migrasi, dan Z untuk umur kerahasiaan data; bentuk uji Mosca dinyatakan X + Y ≥ Z sebagai sinyal bahwa risiko perlu ditangani segera, dengan asumsi besaran waktu dinilai pada titik awal yang sama [S-8].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah penilaian: tetapkan X, Y, dan Z dalam satuan waktu yang konsisten; hitung selisih W = X + Y − Z; lalu prioritaskan aset dengan W ≤ 0 atau nilai yang mendekati nol. Sebagai ilustrasi, jika X = 8 tahun, Y = 5 tahun, dan Z = 20 tahun, maka X + Y = 13 tahun, lebih kecil daripada Z; karena migrasi tidak mendahului berakhirnya umur rahasia, organisasi perlu mempercepat pengurangan paparan [S-8].</p>
+  <h4>Contoh &amp; latihan</h4><p>Latihan: sebuah arsip diplomatik harus tetap rahasia selama 18 tahun; perkiraan waktu menuju kemampuan kuantum yang relevan adalah 10 tahun dan migrasi sistem diperkirakan memerlukan 6 tahun. Hitung X + Y = 16 tahun, bandingkan dengan Z = 18 tahun, lalu usulkan urutan inventarisasi, pengurangan pengumpulan ciphertext, dan penggantian protokol berdasarkan risiko [S-8].</p>
+  <h4>Batas Cakupan</h4><p>Ketaksamaan tersebut adalah alat penyaringan risiko, bukan prediksi tanggal munculnya komputer kuantum atau probabilitas serangan. Nilainya bergantung pada skenario organisasi dan harus diperbarui ketika asumsi masa simpan data, jadwal migrasi, atau estimasi ancaman berubah [S-8].</p>
+  <h4>Keterkaitan</h4><p>HNDL menerjemahkan ancaman Shor terhadap kunci publik menjadi keputusan berjangka; Subbab C–E membahas pilihan standar dan langkah transisi yang dapat mengurangi jendela paparan [S-1] [S-8].</p>
+  <h4>Kesalahan umum</h4><p>Jangan menilai HNDL hanya dari tanggal perkiraan komputer kuantum: waktu penggantian sertifikat, perangkat, protokol, dan sistem lama ikut menentukan Y. Jangan pula menganggap semua ciphertext memiliki Z yang sama; umur kerahasiaan kontrak dagang dapat berbeda dari arsip medis atau diplomatik [S-8].</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan shor: faktorisasi bilangan besar via QFT dan periode finding pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Standar NIST FIPS 203 (ML-KEM) untuk Enkapsulasi Kunci</h3></summary>
+  <p><strong>Catatan:</strong> ML-KEM mengganti mekanisme pembentukan rahasia bersama, bukan mengenkripsi langsung seluruh berkas aplikasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shor: faktorisasi bilangan besar via QFT dan periode finding secara tepat dalam rangkaian batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil shor: faktorisasi bilangan besar via QFT dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan shor: faktorisasi bilangan besar via QFT dalam batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding</li>
-    <li>Pokok periode finding pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shor: faktorisasi bilangan besar via QFT dan periode finding dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (shor: faktorisasi bilangan besar via QFT; periode finding) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shor: faktorisasi bilangan besar via QFT dan periode finding bertumpu pada pakem cabang ini: aturan emas Fermi untuk laju transisi terinduksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shor: faktorisasi bilangan besar via QFT dan periode finding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding diambil kasus yang memuat shor: faktorisasi bilangan besar via QFT, lalu shor: faktorisasi bilangan besar via QFT dan periode finding dikerjakan mengikuti pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shor: faktorisasi bilangan besar via QFT dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shor: faktorisasi bilangan besar via QFT dan periode finding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung shor: faktorisasi bilangan besar via QFT dan periode finding") dan subbab berikutnya ("Batas keabsahan dan kegagalan model shor: faktorisasi bilangan besar via QFT dan periode finding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung shor: faktorisasi bilangan besar via QFT dan periode finding" sebagai bekal masuk; tanpa bekal itu, shor: faktorisasi bilangan besar via QFT dan periode finding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model shor: faktorisasi bilangan besar via QFT dan periode finding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding dengan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada shor: faktorisasi bilangan besar via QFT dan periode finding, kekeliruan khas pembaca adalah tertukar antara shor: faktorisasi bilangan besar via QFT dan periode finding, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Kenalkan FIPS 203 sebagai standar NIST untuk mekanisme enkapsulasi kunci ML-KEM, yang didasarkan pada kriptografi kisi modul dan dirancang agar pihak-pihak dapat membentuk rahasia bersama melalui operasi enkapsulasi serta dekapsulasi [S-8].</p>
+  <h4>Poin bahasan</h4><p>ML-KEM berasal dari CRYSTALS-Kyber dan memiliki tiga himpunan parameter bernama ML-KEM-512, ML-KEM-768, serta ML-KEM-1024. Dalam susunan nama tersebut, angka menunjukkan kategori parameter, bukan ukuran kunci dalam bit. Ukuran kunci publik dan ciphertext masing-masing adalah 800 dan 768 byte untuk ML-KEM-512, 1184 dan 1088 byte untuk ML-KEM-768, serta 1568 dan 1568 byte untuk ML-KEM-1024 [S-8].</p>
+  <h4>Definisi &amp; notasi</h4><p>ML-KEM berarti Module-Lattice-Based Key-Encapsulation Mechanism; MLWE adalah masalah pembelajaran dengan galat pada kisi modul yang menjadi landasan keamanan konstruksi ini. “Kunci publik” digunakan untuk enkapsulasi, ciphertext KEM dikirim kepada penerima, dan kunci rahasia hasil dekapsulasi dipakai oleh protokol selanjutnya sebagai bahan kunci simetris [S-8].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur abstrak: penerima menjalankan KeyGen untuk menghasilkan kunci publik ek dan kunci rahasia dk; pengirim menjalankan Encaps(ek) untuk memperoleh ciphertext c dan rahasia K; penerima menjalankan Decaps(dk, c) untuk memulihkan rahasia yang cocok. Biaya komunikasi harus memperhitungkan ukuran ek dan c secara terpisah: ML-KEM-768 membawa 1184 + 1088 = 2272 byte untuk dua objek tersebut, di luar sertifikat, metadata, dan overhead protokol [S-8].</p>
+  <h4>Contoh &amp; latihan</h4><p>Latihan: bandingkan jumlah byte kunci publik dan ciphertext untuk ketiga parameter. ML-KEM-512 berjumlah 1568 byte, ML-KEM-768 berjumlah 2272 byte, dan ML-KEM-1024 berjumlah 3136 byte. Jelaskan mengapa perbandingan ukuran saja tidak cukup untuk memilih parameter tanpa mempertimbangkan kebutuhan keamanan, profil protokol, dan batas implementasi [S-8].</p>
+  <h4>Batas Cakupan</h4><p>FIPS 203 menetapkan ML-KEM untuk pembentukan kunci; standar ini bukan skema tanda tangan dan bukan algoritma enkripsi berkas berukuran besar. Angka ukuran di atas hanya mencakup kunci publik dan ciphertext, bukan semua data sertifikat atau pesan jabat tangan [S-8].</p>
+  <h4>Keterkaitan</h4><p>ML-KEM menyediakan calon pengganti komponen pertukaran kunci klasik yang rentan terhadap Shor; Subbab E membahas bagaimana komponen ini dapat dipadukan dalam transisi protokol, sedangkan Subbab D berfokus pada autentikasi tanda tangan [S-1] [S-8].</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut ML-KEM sebagai algoritma enkripsi simetris atau mengartikan MLWE sebagai bukti keamanan tanpa asumsi. Jangan pula membaca angka 768 pada ML-KEM-768 sebagai ukuran ciphertext; ciphertext parameter itu berukuran 1088 byte [S-8].</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model shor: faktorisasi bilangan besar via QFT dan periode finding</h3></summary>
-
+  <summary><h3>D. Standar NIST FIPS 204 (ML-DSA) dan FIPS 205 (SLH-DSA)</h3></summary>
+  <p><strong>Catatan:</strong> Kedua standar tanda tangan ini menawarkan landasan matematis berbeda dan membawa profil ukuran serta implementasi yang berlainan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shor: faktorisasi bilangan besar via QFT dan periode finding secara tepat dalam rangkaian batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai shor: faktorisasi bilangan besar via QFT — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding</li>
-    <li>Pokok kegagalan model shor: faktorisasi bilangan besar via QFT pada subbab ini</li>
-    <li>Pokok periode finding pada subbab ini</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shor: faktorisasi bilangan besar via QFT dan periode finding dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (shor: faktorisasi bilangan besar via QFT; periode finding) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shor: faktorisasi bilangan besar via QFT dan periode finding bertumpu pada pakem cabang ini: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shor: faktorisasi bilangan besar via QFT dan periode finding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding diambil kasus yang memuat shor: faktorisasi bilangan besar via QFT, lalu shor: faktorisasi bilangan besar via QFT dan periode finding dikerjakan mengikuti pakem transmisi WKB antar dua titik balik klasik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shor: faktorisasi bilangan besar via QFT dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shor: faktorisasi bilangan besar via QFT dan periode finding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding. Ruang subbab sebelumnya ("Penerapan shor: faktorisasi bilangan besar via QFT dan periode finding pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan shor: faktorisasi bilangan besar via QFT dan periode finding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan shor: faktorisasi bilangan besar via QFT dan periode finding pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, shor: faktorisasi bilangan besar via QFT dan periode finding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan shor: faktorisasi bilangan besar via QFT dan periode finding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding dengan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Bedakan ML-DSA berbasis kisi dari SLH-DSA berbasis fungsi hash, serta tempatkan keduanya sebagai standar tanda tangan digital pasca-kuantum yang disahkan NIST pada 2024 [S-8].</p>
+  <h4>Poin bahasan</h4><p>ML-DSA, yang berasal dari CRYSTALS-Dilithium, menyediakan parameter ML-DSA-44, ML-DSA-65, dan ML-DSA-87. Ukuran tanda tangannya masing-masing 2420, 3309, dan 4627 byte; kunci publiknya masing-masing 1312, 1952, dan 2592 byte. SLH-DSA, yang berasal dari SPHINCS+, memakai konstruksi berbasis hash stateless; pilihan ukuran tanda tangan bergantung pada parameter yang ditentukan standar [S-8].</p>
+  <h4>Definisi &amp; notasi</h4><p>ML-DSA adalah Module-Lattice-Based Digital Signature Algorithm; SLH-DSA adalah Stateless Hash-Based Digital Signature Algorithm. “Stateless” berarti penandatangan tidak perlu menjaga dan memperbarui keadaan rahasia yang berubah pada setiap tanda tangan, berbeda dengan skema hash berbasis keadaan yang rawan gagal bila keadaan dipakai ulang [S-8].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur tanda tangan terdiri atas KeyGen, Sign(sk, m) → σ, dan Verify(pk, m, σ) → hasil validasi. Dalam implementasi, verifier memeriksa hubungan antara pesan m, kunci publik pk, dan tanda tangan σ; ukuran pesan tidak sama dengan ukuran σ. Untuk ML-DSA-65, setiap tanda tangan berukuran 3309 byte dan kunci publik 1952 byte, sehingga sistem perlu menyediakan ruang untuk kedua objek itu beserta enkapsulasi sertifikat [S-8].</p>
+  <h4>Contoh &amp; latihan</h4><p>Latihan: sebuah layanan membuat 1000 tanda tangan ML-DSA-44. Tanpa menghitung kunci atau metadata, total data tanda tangan ialah 1000 × 2420 = 2.420.000 byte. Bandingkan hasil itu dengan ML-DSA-87, yakni 4.627.000 byte, lalu jelaskan pertukaran antara ukuran tanda tangan, pemilihan parameter, dan kapasitas penyimpanan [S-8].</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membandingkan jenis konstruksi dan ukuran objek, bukan memberikan tolok ukur kinerja lintas perangkat atau rekomendasi universal untuk satu parameter. Ketahanan tanda tangan bergantung pada parameter standar dan implementasi yang benar; label “berbasis hash” tidak berarti biaya tanda tangan selalu kecil [S-8].</p>
+  <h4>Keterkaitan</h4><p>ML-DSA dan SLH-DSA menangani autentikasi serta integritas, sedangkan ML-KEM pada Subbab C menangani pembentukan kunci. Keduanya perlu dipertimbangkan dalam rantai kepercayaan PKI dan desain transisi pada Subbab E [S-8].</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan tanda tangan dengan enkripsi atau menganggap ML-DSA-44/65/87 menunjukkan panjang kunci dalam bit. Jangan menyebut SLH-DSA sebagai stateful: karakteristik stateless justru tercantum pada nama algoritmanya [S-8].</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan shor: faktorisasi bilangan besar via QFT dan periode finding</h3></summary>
-
+  <summary><h3>E. Strategi Penerapan Hibrida Klasik-Pasca-Kuantum pada TLS dan PKI</h3></summary>
+  <p><strong>Catatan:</strong> Migrasi yang dapat diaudit memerlukan interoperabilitas teruji sekaligus jalur pemulihan ketika satu komponen belum siap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shor: faktorisasi bilangan besar via QFT dan periode finding secara tepat dalam rangkaian batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil shor: faktorisasi bilangan besar via QFT dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan shor: faktorisasi bilangan besar via QFT dalam batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding</li>
-    <li>Pokok periode finding pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah shor: faktorisasi bilangan besar via QFT dan periode finding, dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — shor: faktorisasi bilangan besar via QFT; periode finding — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: aturan emas Fermi untuk laju transisi terinduksi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks shor: faktorisasi bilangan besar via QFT dan periode finding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada shor: faktorisasi bilangan besar via QFT dan periode finding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding yang memuat shor: faktorisasi bilangan besar via QFT: diketahui dan ditanyakan ditulis lebih dulu, pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar diterapkan pada shor: faktorisasi bilangan besar via QFT dan periode finding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada shor: faktorisasi bilangan besar via QFT diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada shor: faktorisasi bilangan besar via QFT dan periode finding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model shor: faktorisasi bilangan besar via QFT dan periode finding") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam shor: faktorisasi bilangan besar via QFT dan periode finding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model shor: faktorisasi bilangan besar via QFT dan periode finding" sebagai bekal masuk; tanpa bekal itu, shor: faktorisasi bilangan besar via QFT dan periode finding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam shor: faktorisasi bilangan besar via QFT dan periode finding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada shor: faktorisasi bilangan besar via QFT dan periode finding ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (aturan emas Fermi untuk laju transisi terinduksi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Susun kerangka transisi bertahap yang menggabungkan mekanisme klasik dan pasca-kuantum dalam TLS serta PKI, sambil menjaga kompatibilitas, validasi konfigurasi, dan kemampuan mengganti algoritma [S-8].</p>
+  <h4>Poin bahasan</h4><p>Contoh kombinasi hibrida yang menjadi fokus ialah X25519 + ML-KEM-768 untuk pembentukan rahasia bersama: X25519 menyediakan komponen kurva eliptik klasik, sedangkan ML-KEM-768 menyediakan komponen pasca-kuantum. Hibrida tidak menghapus kebutuhan untuk menetapkan cara penggabungan rahasia, negosiasi parameter, penanganan kegagalan, dan representasi pesan secara konsisten pada protokol [S-8].</p>
+  <h4>Definisi &amp; notasi</h4><p>Hibrida berarti satu mekanisme protokol menggabungkan kontribusi kunci klasik dan pasca-kuantum, dengan tujuan menghindari ketergantungan tunggal pada salah satu keluarga algoritma selama masa transisi. Agilitas kriptografi adalah kemampuan sistem mengganti algoritma, parameter, format sertifikat, dan kebijakan tanpa membangun ulang seluruh layanan [S-8].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan penerapan: inventarisasi penggunaan kriptografi dan dependensi; tentukan profil hibrida yang didukung semua pihak; uji negosiasi serta validasi sertifikat; ukur ukuran pesan dan kegagalan interoperabilitas; jalankan peluncuran bertahap dengan pemantauan; lalu tetapkan prosedur penggantian parameter. Untuk ML-KEM-768, alokasikan sedikitnya 1184 byte bagi kunci publik dan 1088 byte bagi ciphertext, di luar overhead TLS. Validasi pula modul HSM: dukungan algoritma, batas ukuran objek, pembaruan firmware, dan kepatuhan modul harus diperiksa sebelum penggunaan produksi [S-8].</p>
+  <h4>Contoh &amp; latihan</h4><p>Latihan: rancang uji coba layanan TLS internal yang menawarkan X25519 + ML-KEM-768. Catat hasil negosiasi pada klien dan server, ukuran pesan jabat tangan, penanganan klien lama yang tidak mendukung komponen baru, serta hasil pengujian kunci pada HSM. Nyatakan kriteria penghentian uji coba jika validasi sertifikat gagal atau interoperabilitas belum terpenuhi [S-8].</p>
+  <h4>Batas Cakupan</h4><p>Kombinasi X25519 + ML-KEM-768 di sini adalah contoh strategi transisi, bukan pernyataan bahwa setiap versi TLS atau produk telah menetapkannya sebagai satu profil universal. Detail pengodean, negosiasi, dan kebijakan sertifikasi harus mengikuti spesifikasi protokol serta implementasi yang benar-benar dipakai; FIPS 203–205 menetapkan algoritma, bukan seluruh desain TLS atau PKI [S-8].</p>
+  <h4>Keterkaitan</h4><p>Subbab A menjelaskan alasan mengganti mekanisme kunci publik klasik, Subbab B membantu menentukan urgensi berdasarkan umur data, dan Subbab C–D menyediakan keluarga algoritma yang dapat masuk dalam rencana PKI serta TLS [S-1] [S-8].</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap penambahan ML-KEM otomatis membuat TLS hibrida aman jika negosiasi atau penggabungan rahasianya keliru. Jangan pula menyamakan keberhasilan uji perangkat lunak dengan validasi modul HSM, atau mengabaikan ukuran pesan yang bertambah ketika sertifikat dan tanda tangan pasca-kuantum diterapkan [S-8].</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam shor: faktorisasi bilangan besar via QFT dan periode finding</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shor: faktorisasi bilangan besar via QFT dan periode finding secara tepat dalam rangkaian batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil shor: faktorisasi bilangan besar via QFT dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam shor: faktorisasi bilangan besar via QFT dalam batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding</li>
-    <li>Pokok periode finding pada subbab ini</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dimensi hitung terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shor: faktorisasi bilangan besar via QFT dan periode finding sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (shor: faktorisasi bilangan besar via QFT; periode finding) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shor: faktorisasi bilangan besar via QFT dan periode finding diringkas oleh pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shor: faktorisasi bilangan besar via QFT dan periode finding pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shor: faktorisasi bilangan besar via QFT dari awal sampai akhir: rumusan soal, penerapan pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 pada shor: faktorisasi bilangan besar via QFT dan periode finding, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shor: faktorisasi bilangan besar via QFT yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shor: faktorisasi bilangan besar via QFT dan periode finding dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan shor: faktorisasi bilangan besar via QFT dan periode finding") dan subbab berikutnya ("Sintesis sementara mengenai shor: faktorisasi bilangan besar via QFT dan periode finding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan shor: faktorisasi bilangan besar via QFT dan periode finding" sebagai bekal masuk; tanpa bekal itu, shor: faktorisasi bilangan besar via QFT dan periode finding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai shor: faktorisasi bilangan besar via QFT dan periode finding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shor: faktorisasi bilangan besar via QFT dan periode finding sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai shor: faktorisasi bilangan besar via QFT dan periode finding</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shor: faktorisasi bilangan besar via QFT dan periode finding secara tepat dalam rangkaian batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok shor: faktorisasi bilangan besar via QFT tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai shor: faktorisasi bilangan besar via QFT dalam batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding</li>
-    <li>Pokok periode finding pada subbab ini</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shor: faktorisasi bilangan besar via QFT dan periode finding sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — shor: faktorisasi bilangan besar via QFT; periode finding — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shor: faktorisasi bilangan besar via QFT dan periode finding diringkas oleh pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shor: faktorisasi bilangan besar via QFT dan periode finding pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shor: faktorisasi bilangan besar via QFT dari awal sampai akhir: rumusan soal, penerapan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z pada shor: faktorisasi bilangan besar via QFT dan periode finding, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shor: faktorisasi bilangan besar via QFT yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shor: faktorisasi bilangan besar via QFT dan periode finding dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam shor: faktorisasi bilangan besar via QFT dan periode finding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam shor: faktorisasi bilangan besar via QFT dan periode finding" sebagai bekal masuk; tanpa bekal itu, shor: faktorisasi bilangan besar via QFT dan periode finding kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang shor: faktorisasi bilangan besar via QFT dan periode finding untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar implikasi kriptografi RSA dan AES". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shor: faktorisasi bilangan besar via QFT dan periode finding sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Pertanyaan terbuka seputar implikasi kriptografi RSA dan AES</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Algoritma Shor dan Algoritma Grover" (Bidang Fisika, cabang Fisika Kuantum, kelompok Informasi Kuantum dan Komputasi Kuantum). Isi bab bergerak melalui pengertian implikasi kriptografi RSA dan AES dan kedudukannya dalam bab ini; Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES; Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES; Sejarah singkat pemahaman tentang implikasi kriptografi RSA dan AES. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar implikasi kriptografi RSA dan AES sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Fondasi Algoritma Grover: Pencarian Tak Terstruktur O(sqrt(N))</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membangun pencarian kuantum untuk fungsi Boolean f:{0,1}ⁿ → {0,1} dengan tepat satu masukan bertanda, w, pada ruang berukuran N = 2ⁿ. Cakupannya meliputi keadaan seragam, oracle fase, operator difusi, satu siklus iterasi, serta alasan interferensi menghasilkan kebutuhan kueri berorde √N. Analisis mengasumsikan oracle ideal dan satu solusi; penanganan banyak solusi, pembuktian batas bawah, serta penentuan rinci jumlah iterasi optimal ditangguhkan ke bab berikutnya. Prasyaratnya Bab 9 tentang implikasi kriptografi Shor dan migrasi pasca-kuantum; lanjutannya Bab 11 tentang interpretasi geometri dua dimensi dan jumlah iterasi optimal. [S-2] [S-7]</p>
   <details>
-  <summary><h3>A. Pengertian implikasi kriptografi RSA dan AES dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Perumusan Masalah Pencarian Basis Data Tak Terstruktur</h3></summary>
+  <p><strong>Catatan:</strong> Tanpa struktur tambahan, pencarian ditentukan oleh akses ke penanda biner, bukan oleh urutan atau kedekatan nilai masukan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian pertanyaan terbuka seputar implikasi kriptografi RSA dan AES. Pada akhir subbab, pembaca sanggup membedakan implikasi kriptografi RSA dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar implikasi kriptografi RSA dan AES.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian implikasi kriptografi RSA dalam pertanyaan terbuka seputar implikasi kriptografi RSA dan AES</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah implikasi kriptografi RSA dan AES, dibaca persis dalam pakem cabang Fisika Kuantum: aturan emas Fermi untuk laju transisi terinduksi. Pembaca dikenalkan pada kosakata pokoknya — implikasi kriptografi RSA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar implikasi kriptografi RSA dan AES, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks implikasi kriptografi RSA dan AES.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada implikasi kriptografi RSA dan AES, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar implikasi kriptografi RSA dan AES yang memuat implikasi kriptografi RSA: diketahui dan ditanyakan ditulis lebih dulu, pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing diterapkan pada implikasi kriptografi RSA dan AES baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada implikasi kriptografi RSA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada implikasi kriptografi RSA dan AES, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar implikasi kriptografi RSA dan AES dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, implikasi kriptografi RSA dan AES meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar implikasi kriptografi RSA dan AES. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Rumuskan tugas menemukan satu masukan w yang memenuhi f(w)=1, sementara f(x)=0 untuk setiap x ≠ w; tegaskan bahwa percepatan kuantum yang dibahas menghitung biaya kueri oracle, bukan waktu seluruh sistem tanpa syarat. [S-2] [S-7]</p>
+  <h4>Poin bahasan</h4><p>Masukan terdiri atas n bit sehingga terdapat N=2ⁿ kandidat. Untuk pemeriksaan klasik berurutan dengan posisi w seragam, banyak pemeriksaan yang diharapkan sekitar N/2, sedangkan kasus terburuk memerlukan hingga N pemeriksaan. [S-2]</p>
+  <h4>Definisi &amp; notasi</h4><p>Fungsi f:{0,1}ⁿ → {0,1} memberi label 1 hanya pada w. Keadaan basis komputasi |x⟩ mewakili kandidat x, dengan x,w ∈ {0,1}ⁿ; asumsi satu solusi dapat ditulis ∑ₓ f(x)=1. [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Modelkan pencarian dengan kueri terhadap f: pilih masukan x, peroleh bit f(x), lalu berhenti ketika hasilnya 1. Untuk algoritma kuantum, masukan dapat berada dalam superposisi, tetapi jumlah kueri oracle tetap menjadi ukuran kompleksitas yang dibandingkan. [S-2] [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika n=3, maka N=8 dan satu dari delapan string, misalnya w=101, ditandai. Latihan: tuliskan nilai f untuk seluruh string selain 101 dan hitung banyak pemeriksaan pada urutan klasik yang menempatkan 101 di posisi keenam. [S-2]</p>
+  <h4>Batas Cakupan</h4><p>Formulasi ini tidak mengasumsikan akses langsung ke daftar yang tersusun, indeks yang dapat dihitung, atau petunjuk yang mengurangi kandidat; adanya struktur semacam itu dapat mengubah biaya pencarian. [S-2] [S-7]</p>
+  <h4>Keterkaitan</h4><p>Fungsi f menjadi antarmuka yang dipanggil oleh oracle fase pada subbab C, sementara N menentukan amplitudo awal dan skala jumlah iterasi yang dibahas berikutnya. [S-2] [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan biaya klasik rata-rata sekitar N/2 dengan batas terburuk N, atau menyimpulkan bahwa superposisi saja mengungkap seluruh nilai f(x) melalui satu pengukuran. [S-2] [S-7]</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES</h3></summary>
-
+  <summary><h3>B. Konstruksi Superposisi Awal Seragam dengan Transformasi Hadamard</h3></summary>
+  <p><strong>Catatan:</strong> Lapisan Hadamard menyiapkan amplitudo yang sama dan sefase pada seluruh N kandidat tanpa memilih satu kandidat istimewa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian pertanyaan terbuka seputar implikasi kriptografi RSA dan AES. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil implikasi kriptografi RSA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar implikasi kriptografi RSA dan AES</li>
-    <li>Pokok kegagalan model implikasi kriptografi RSA pada subbab ini</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; kerangka kerja terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti implikasi kriptografi RSA dan AES sebagaimana dirumuskan pakem cabang Fisika Kuantum: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Istilah penyusunnya — implikasi kriptografi RSA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar implikasi kriptografi RSA dan AES. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur implikasi kriptografi RSA dan AES diringkas oleh pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi implikasi kriptografi RSA dan AES pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus implikasi kriptografi RSA dari awal sampai akhir: rumusan soal, penerapan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% pada implikasi kriptografi RSA dan AES, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data implikasi kriptografi RSA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang implikasi kriptografi RSA dan AES dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar implikasi kriptografi RSA dan AES dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian implikasi kriptografi RSA dan AES dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian implikasi kriptografi RSA dan AES dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem Shor mereduksi faktorisasi ke pencarian periode via QFT; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil implikasi kriptografi RSA dan AES sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Bangun keadaan awal yang memberi bobot amplitudo seragam pada setiap string n-bit, agar oracle dapat memengaruhi kandidat bertanda tanpa mengubah distribusi awal secara selektif. [S-2] [S-7]</p>
+  <h4>Poin bahasan</h4><p>Gerbang Hadamard satu-qubit memetakan |0⟩ menjadi (|0⟩+|1⟩)/√2. Penerapan serentak pada n qubit menghasilkan 2ⁿ komponen, masing-masing beramplitudo positif 1/√N. [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>Nyatakan H^{⊗n} sebagai produk tensor n gerbang Hadamard dan |s⟩ = H^{⊗n}|0⟩ⁿ. Ekspansinya ialah |s⟩=(1/√N)∑ₓ|x⟩; “seragam fase” di sini berarti amplitudo real awal memiliki fase yang sama. [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Mulai dari |0⟩ⁿ, lalu aplikasikan H pada setiap register: H^{⊗n}|0⟩ⁿ=(1/√N)∑ₓ|x⟩. Normalisasi terjaga karena N|1/√N|²=1. [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk n=2, N=4 dan |s⟩=(|00⟩+|01⟩+|10⟩+|11⟩)/2; setiap hasil pengukuran memiliki peluang 1/4 sebelum oracle digunakan. Latihan: verifikasi jumlah kuadrat amplitudonya sama dengan satu. [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Konstruksi ini mengasumsikan register dapat diinisialisasi pada |0⟩ⁿ dan gerbang Hadamard diterapkan ideal; galat gerbang dan biaya perangkat keras tidak dihitung dalam analisis kueri abstrak. [S-7]</p>
+  <h4>Keterkaitan</h4><p>Keadaan |s⟩ menjadi sumbu refleksi bagi operator difusi U_s dan menyediakan amplitudo awal 1/√N bagi elemen w sebelum penandaan. [S-2] [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Keseragaman peluang tidak berarti amplitudo boleh diabaikan: fase relatif yang sama pada tahap ini adalah kondisi yang memungkinkan interferensi terarah setelah oracle dan difusi. [S-7]</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES</h3></summary>
-
+  <summary><h3>C. Oracle Fase U_w dan Teknik Phase Kickback dari Ancilla |−⟩</h3></summary>
+  <p><strong>Catatan:</strong> Penandaan fase mengubah tanda satu komponen tanpa mengubah besar amplitudo kandidat mana pun.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian pertanyaan terbuka seputar implikasi kriptografi RSA dan AES. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai implikasi kriptografi RSA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait implikasi kriptografi RSA dalam pertanyaan terbuka seputar implikasi kriptografi RSA dan AES</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti implikasi kriptografi RSA dan AES sebagaimana dirumuskan pakem cabang Fisika Kuantum: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Unsur istilah yang menyusunnya (implikasi kriptografi RSA) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar implikasi kriptografi RSA dan AES umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur implikasi kriptografi RSA dan AES diringkas oleh pakem cabang berikut: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi implikasi kriptografi RSA dan AES pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus implikasi kriptografi RSA dari awal sampai akhir: rumusan soal, penerapan pakem aturan emas Fermi untuk laju transisi terinduksi pada implikasi kriptografi RSA dan AES, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data implikasi kriptografi RSA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang implikasi kriptografi RSA dan AES dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar implikasi kriptografi RSA dan AES. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES") dan subbab berikutnya ("Sejarah singkat pemahaman tentang implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil implikasi kriptografi RSA dan AES sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Terangkan bagaimana oracle Boolean dapat diwujudkan sebagai operasi yang memberi faktor −1 pada |w⟩, sehingga informasi penanda masuk ke fase relatif register pencarian. [S-2] [S-7]</p>
+  <h4>Poin bahasan</h4><p>Oracle bit-flip bekerja sebagai |x⟩|y⟩ → |x⟩|y ⊕ f(x)⟩. Dengan ancilla |−⟩=(|0⟩−|1⟩)/√2, pembalikan ancilla saat f(x)=1 menghasilkan phase kickback pada komponen |x⟩. [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk satu solusi w, oracle fase pada register pencarian ialah U_w=I−2|w⟩⟨w|. Maka U_w|w⟩=−|w⟩ dan U_w|x⟩=|x⟩ jika x ≠ w. [S-2] [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Persiapan ancilla memberi U_f(|x⟩|−⟩)=|x⟩(−1)^{f(x)}|−⟩. Setelah penerapan oracle, ancilla tetap |−⟩ dan register pencarian memperoleh tanda negatif tepat pada komponen bertanda. [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk N=4 dengan w=10, keadaan seragam (|00⟩+|01⟩+|10⟩+|11⟩)/2 berubah menjadi (|00⟩+|01⟩−|10⟩+|11⟩)/2. Latihan: tunjukkan bahwa peluang tiap hasil ukur tetap 1/4 sesaat setelah oracle. [S-2] [S-7]</p>
+  <h4>Batas Cakupan</h4><p>U_w adalah bentuk ringkas oracle untuk kasus satu solusi; biaya membuat rangkaian yang mengimplementasikan f dapat bergantung pada persoalan dan tidak otomatis tercakup oleh notasi satu kueri. [S-2] [S-7]</p>
+  <h4>Keterkaitan</h4><p>Perubahan tanda saja belum menaikkan peluang pengukuran; operator difusi pada subbab D mengubah interferensi fase tersebut menjadi penguatan amplitudo |w⟩. [S-2] [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut phase kickback sebagai pembacaan nilai f(x): tidak ada bit hasil yang diukur pada proses ini, dan peluang kandidat belum berubah hanya karena tandanya dibalik. [S-7]</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang implikasi kriptografi RSA dan AES</h3></summary>
-
+  <summary><h3>D. Operator Difusi Grover (Inversi terhadap Rata-Rata Amplitudo)</h3></summary>
+  <p><strong>Catatan:</strong> Difusi memantulkan amplitudo terhadap rata-ratanya, sehingga tanda negatif yang ditanam oracle dapat berbalik menjadi amplitudo positif yang lebih besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian pertanyaan terbuka seputar implikasi kriptografi RSA dan AES. Pada akhir subbab, pembaca sanggup membedakan implikasi kriptografi RSA dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar implikasi kriptografi RSA dan AES.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang implikasi kriptografi RSA dalam pertanyaan terbuka seputar implikasi kriptografi RSA dan AES</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dimensi hitung terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah implikasi kriptografi RSA dan AES, dibaca persis dalam pakem cabang Fisika Kuantum: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Unsur istilah yang menyusunnya (implikasi kriptografi RSA) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar implikasi kriptografi RSA dan AES umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks implikasi kriptografi RSA dan AES.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada implikasi kriptografi RSA dan AES, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar implikasi kriptografi RSA dan AES yang memuat implikasi kriptografi RSA: diketahui dan ditanyakan ditulis lebih dulu, pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 diterapkan pada implikasi kriptografi RSA dan AES baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada implikasi kriptografi RSA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada implikasi kriptografi RSA dan AES, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar implikasi kriptografi RSA dan AES. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem aturan emas Fermi untuk laju transisi terinduksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Definisikan refleksi terhadap keadaan seragam dan hubungkan bentuk operatornya dengan transformasi Hadamard pada register n qubit. [S-2] [S-7]</p>
+  <h4>Poin bahasan</h4><p>Untuk vektor amplitudo a_x dengan rata-rata ā=(1/N)∑ₓa_x, difusi menghasilkan a′_x=2ā−a_x. Operasi ini mempertahankan norma karena merupakan refleksi uniter. [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>Tulis D=2|s⟩⟨s|−I dan U_s=H^{⊗n}(2|0⟩⟨0|−I)H^{⊗n}. Kesetaraan tersebut mengikuti |s⟩=H^{⊗n}|0⟩ⁿ karena H^{⊗n} bersifat Hermitian dan uniter (H^{⊗n}† = H^{⊗n}). [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Komponen matriks D dalam basis komputasi ialah D_{xy}=2/N−δ_{xy}. Terapkan U_s setelah oracle; untuk setiap x, amplitudo baru memenuhi a′_x=2ā−a_x. [S-2] [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika N=4, tiga amplitudo bernilai 1/2 dan amplitudo w bernilai −1/2, maka ā=1/4. Difusi memberi 1/2 untuk tiap kandidat bukan w dan 1 untuk w. Latihan: hitung peluang ukur w setelah transformasi tersebut. [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Formula inversi terhadap rata-rata berlaku pada amplitudo kompleks juga, dengan rata-rata kompleksnya; interpretasi sebagai penguatan menuju satu solusi bergantung pada komposisi khusus refleksi oracle dan refleksi keadaan awal. [S-7]</p>
+  <h4>Keterkaitan</h4><p>U_s adalah langkah kedua dalam G=U_sU_w; secara berurutan, operator paling kanan U_w bekerja lebih dahulu pada keadaan masukan. [S-2] [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Hindari menganggap 2|0⟩⟨0|−I sebagai pembalikan tanda semua basis: operator itu memberi +1 pada |0⟩ dan −1 pada semua keadaan ortogonal terhadapnya. [S-7]</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam implikasi kriptografi RSA dan AES</h3></summary>
-
+  <summary><h3>E. Siklus Iterasi Grover G = U_s U_w dan Evolusi Probabilitas</h3></summary>
+  <p><strong>Catatan:</strong> Satu iterasi menggabungkan penandaan dan difusi, tetapi keberhasilan tidak meningkat tanpa batas jika iterasi diteruskan terlalu lama.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian pertanyaan terbuka seputar implikasi kriptografi RSA dan AES. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok implikasi kriptografi RSA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam implikasi kriptografi RSA dalam pertanyaan terbuka seputar implikasi kriptografi RSA dan AES</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; kerangka kerja terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: implikasi kriptografi RSA dan AES dipahami mengikuti pakem cabang Fisika Kuantum — ketidakpastian bersumber dari komutator [x,p]=i h-bar. Unsur istilah yang menyusunnya (implikasi kriptografi RSA) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar implikasi kriptografi RSA dan AES umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada implikasi kriptografi RSA dan AES bertumpu pada pakem cabang ini: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal implikasi kriptografi RSA dan AES dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar implikasi kriptografi RSA dan AES diambil kasus yang memuat implikasi kriptografi RSA, lalu implikasi kriptografi RSA dan AES dikerjakan mengikuti pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data implikasi kriptografi RSA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga implikasi kriptografi RSA dan AES harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar implikasi kriptografi RSA dan AES dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang implikasi kriptografi RSA dan AES" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar implikasi kriptografi RSA dan AES untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES". Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar implikasi kriptografi RSA dan AES dengan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Satukan dua refleksi menjadi satu siklus Grover dan hitung contoh empat kandidat yang mencapai peluang sukses satu setelah satu iterasi. [S-2] [S-7]</p>
+  <h4>Poin bahasan</h4><p>Dengan G=U_sU_w, keadaan setelah k iterasi adalah Gᵏ|s⟩. Untuk satu solusi, peluang memperoleh w berubah secara osilatif; jumlah iterasi perlu dipilih, bukan dimaksimalkan tanpa batas. [S-2] [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>Nyatakan p_k=|⟨w|Gᵏ|s⟩|² sebagai peluang sukses setelah k siklus ideal. Untuk N=4 dan satu w, p₀=1/4 serta p₁=1. [S-2] [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk kasus umum satu solusi, definisikan sin θ=1/√N; amplitudo pada w selepas k iterasi ialah sin((2k+1)θ), sehingga p_k=sin²((2k+1)θ). [S-2] [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil N=4, sehingga θ=π/6. Maka p₀=sin²(π/6)=1/4 dan p₁=sin²(3π/6)=1, sesuai jejak numerik subbab D. Latihan: hitung p₂ dan jelaskan mengapa pengulangan tambahan tidak mempertahankan peluang puncak. [S-2] [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Persamaan ini mengandaikan satu solusi, oracle serta gerbang difusi ideal, dan pengukuran setelah k iterasi; galat implementasi maupun ketidakpastian jumlah solusi tidak dimodelkan. [S-2] [S-4]</p>
+  <h4>Keterkaitan</h4><p>Subbab F menafsirkan kenaikan p_k melalui interferensi, sedangkan Bab 11 mengembangkan gambaran geometri dua dimensi dan pemilihan jumlah iterasi yang sesuai. [S-2] [S-5]</p>
+  <h4>Kesalahan umum</h4><p>Urutan perkalian operator perlu dibaca dari kanan ke kiri: G=U_sU_w berarti oracle fase diterapkan sebelum difusi, bukan sebaliknya. [S-7]</p>
   </details>
-
+  <details>
+  <summary><h3>F. Asal Fisik Percepatan Kuadratik dari Interferensi Amplitudo</h3></summary>
+  <p><strong>Catatan:</strong> Keunggulan kuadratik muncul karena interferensi menambah amplitudo secara koheren sebelum peluang diperoleh melalui kuadrat modulus.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Bedakan penjumlahan amplitudo kuantum dari penjumlahan peluang klasik, lalu hubungkan peningkatan amplitudo bertanda dengan kompleksitas kueri O(√N). [S-2] [S-5]</p>
+  <h4>Poin bahasan</h4><p>Amplitudo bertanda dapat saling menguatkan atau meniadakan; peluang hasil ukur adalah kuadrat modulus amplitudo. Pada tahap awal amplifikasi, amplitudo solusi berskala kira-kira k/√N, sehingga peluangnya berskala k²/N sebelum mendekati batas satu. [S-5]</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk satu solusi, sin θ=1/√N dan amplitudo sukses tepatnya sin((2k+1)θ). Saat (2k+1)θ kecil, sin u≈u, sehingga P≈(2k+1)²/N; faktor konstanta tidak mengubah orde kueri. [S-2] [S-5]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Mulai dengan amplitudo solusi 1/√N, terapkan oracle fase untuk membalik tandanya, lalu difusi agar kontribusi komponen kembali berinterferensi. Pengulangan koheren memberi amplitudo berorde k/√N; memilih k berorde √N membawa peluang ke orde satu. [S-5]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk N=100, amplitudo awal solusi bernilai 0,1. Perkiraan awal P≈k²/100 memberi 0,25 saat k=5, sebelum pendekatan kecil-sudut mulai kehilangan ketelitian; rumus sinus tepat diperlukan dekat puncak. Latihan: bandingkan perkiraan itu dengan P=sin²((2k+1)arcsin(0,1)). [S-5]</p>
+  <h4>Batas Cakupan</h4><p>Skala k²/N hanya pendekatan ketika sudut akumulasi masih cukup kecil dan peluang belum jenuh; ia bukan hukum pertumbuhan tanpa batas. Keunggulan yang dinyatakan adalah kuadratik terhadap pencarian klasik tak terstruktur, bukan eksponensial. [S-3] [S-5]</p>
+  <h4>Keterkaitan</h4><p>Interferensi merangkum hubungan fisik antara oracle fase pada subbab C dan inversi rata-rata pada subbab D; analisis geometri pada Bab 11 memperjelas rotasi amplitudo yang mendasarinya. [S-5]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyatakan peluang bertambah linier sebesar k/√N: besaran itu adalah skala amplitudo, sedangkan peluang berskala kuadrat dan dibatasi oleh satu. [S-5]</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Algoritma Shor dan Algoritma Grover" (Bidang Fisika, cabang Fisika Kuantum, kelompok Informasi Kuantum dan Komputasi Kuantum). Isi bab bergerak melalui pengertian implikasi kriptografi RSA dan AES dan kedudukannya dalam bab ini; Mekanisme implikasi kriptografi RSA dan AES langkah demi langkah; Penerapan implikasi kriptografi RSA dan AES pada kasus nyata; Salah tafsir yang lazim mengenai implikasi kriptografi RSA dan AES. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian implikasi kriptografi RSA dan AES dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES. Pada akhir subbab, pembaca sanggup membedakan implikasi kriptografi RSA dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian implikasi kriptografi RSA dalam sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; kerangka kerja terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti implikasi kriptografi RSA dan AES sebagaimana dirumuskan pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Pembaca dikenalkan pada kosakata pokoknya — implikasi kriptografi RSA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur implikasi kriptografi RSA dan AES diringkas oleh pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi implikasi kriptografi RSA dan AES pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus implikasi kriptografi RSA dari awal sampai akhir: rumusan soal, penerapan pakem aturan emas Fermi untuk laju transisi terinduksi pada implikasi kriptografi RSA dan AES, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data implikasi kriptografi RSA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang implikasi kriptografi RSA dan AES dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES. Ruang subbab berikutnya ("Mekanisme implikasi kriptografi RSA dan AES langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, implikasi kriptografi RSA dan AES meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES. Ke depan, hasilnya diteruskan ke "Mekanisme implikasi kriptografi RSA dan AES langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil implikasi kriptografi RSA dan AES sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme implikasi kriptografi RSA dan AES langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai implikasi kriptografi RSA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme implikasi kriptografi RSA dalam sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES</li>
-    <li>Pokok AES langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; kerangka kerja terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah implikasi kriptografi RSA dan AES, dibaca persis dalam pakem cabang Fisika Kuantum: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Pembaca dikenalkan pada kosakata pokoknya — implikasi kriptografi RSA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks implikasi kriptografi RSA dan AES.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada implikasi kriptografi RSA dan AES, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES yang memuat implikasi kriptografi RSA: diketahui dan ditanyakan ditulis lebih dulu, pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing diterapkan pada implikasi kriptografi RSA dan AES baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada implikasi kriptografi RSA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada implikasi kriptografi RSA dan AES, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES. Ruang subbab sebelumnya ("Pengertian implikasi kriptografi RSA dan AES dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan implikasi kriptografi RSA dan AES pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian implikasi kriptografi RSA dan AES dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan implikasi kriptografi RSA dan AES pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem transmisi WKB antar dua titik balik klasik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada implikasi kriptografi RSA dan AES ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan implikasi kriptografi RSA dan AES pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok implikasi kriptografi RSA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan implikasi kriptografi RSA dalam sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES</li>
-    <li>Pokok AES pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: implikasi kriptografi RSA dan AES dipahami mengikuti pakem cabang Fisika Kuantum — Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Istilah penyusunnya — implikasi kriptografi RSA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada implikasi kriptografi RSA dan AES bertumpu pada pakem cabang ini: transmisi WKB antar dua titik balik klasik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal implikasi kriptografi RSA dan AES dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES diambil kasus yang memuat implikasi kriptografi RSA, lalu implikasi kriptografi RSA dan AES dikerjakan mengikuti pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data implikasi kriptografi RSA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga implikasi kriptografi RSA dan AES harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES. Ruang subbab sebelumnya ("Mekanisme implikasi kriptografi RSA dan AES langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme implikasi kriptografi RSA dan AES langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada implikasi kriptografi RSA dan AES, kekeliruan khas pembaca adalah tertukar antara implikasi kriptografi RSA dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai implikasi kriptografi RSA dan AES</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai implikasi kriptografi RSA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai implikasi kriptografi RSA dalam sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: implikasi kriptografi RSA dan AES dipahami mengikuti pakem cabang Fisika Kuantum — pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Pembaca dikenalkan pada kosakata pokoknya — implikasi kriptografi RSA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada implikasi kriptografi RSA dan AES bertumpu pada pakem cabang ini: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal implikasi kriptografi RSA dan AES dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES diambil kasus yang memuat implikasi kriptografi RSA, lalu implikasi kriptografi RSA dan AES dikerjakan mengikuti pakem transmisi WKB antar dua titik balik klasik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data implikasi kriptografi RSA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga implikasi kriptografi RSA dan AES harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES. Ruang subbab sebelumnya ("Penerapan implikasi kriptografi RSA dan AES pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan implikasi kriptografi RSA dan AES pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES dengan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada implikasi kriptografi RSA dan AES, kekeliruan khas pembaca adalah tertukar antara implikasi kriptografi RSA dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES. Pada akhir subbab, pembaca sanggup membedakan implikasi kriptografi RSA dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait implikasi kriptografi RSA dalam sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah implikasi kriptografi RSA dan AES, dibaca persis dalam pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Unsur istilah yang menyusunnya (implikasi kriptografi RSA) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: aturan emas Fermi untuk laju transisi terinduksi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks implikasi kriptografi RSA dan AES.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada implikasi kriptografi RSA dan AES, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES yang memuat implikasi kriptografi RSA: diketahui dan ditanyakan ditulis lebih dulu, pakem transmisi WKB antar dua titik balik klasik diterapkan pada implikasi kriptografi RSA dan AES baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada implikasi kriptografi RSA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada implikasi kriptografi RSA dan AES, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai implikasi kriptografi RSA dan AES") dan subbab berikutnya ("Sintesis sementara mengenai implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai implikasi kriptografi RSA dan AES" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai implikasi kriptografi RSA dan AES</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok implikasi kriptografi RSA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai implikasi kriptografi RSA dalam sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; kerangka kerja terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: implikasi kriptografi RSA dan AES dipahami mengikuti pakem cabang Fisika Kuantum — qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Unsur istilah yang menyusunnya (implikasi kriptografi RSA) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada implikasi kriptografi RSA dan AES bertumpu pada pakem cabang ini: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal implikasi kriptografi RSA dan AES dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES diambil kasus yang memuat implikasi kriptografi RSA, lalu implikasi kriptografi RSA dan AES dikerjakan mengikuti pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data implikasi kriptografi RSA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga implikasi kriptografi RSA dan AES harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang implikasi kriptografi RSA dan AES". Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang implikasi kriptografi RSA dan AES dengan pakem Shor mereduksi faktorisasi ke pencarian periode via QFT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h2>Bab 11: Interpretasi Geometri Dua Dimensi dan Jumlah Iterasi Optimal</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menurunkan secara eksak representasi planar operator Grover, menentukan pilihan jumlah iterasi yang mendekati keberhasilan maksimum, dan menjelaskan mengapa iterasi berlebih dapat menurunkan peluang sukses. Analisis memakai model pencarian ideal dengan M elemen bertanda di antara N elemen.</p>
+
+<details>
+<summary><h3>A. Subruang Invarian Dua Dimensi yang Direntang |α⟩ dan |β⟩</h3></summary>
+<p><strong>Catatan:</strong> Keadaan awal seragam diuraikan menjadi komponen pada subruang keadaan buruk dan keadaan baik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan mengapa evolusi Grover dapat dianalisis dalam subruang dua dimensi, sekalipun ruang keadaan keseluruhan berdimensi N. Dekomposisi ini menjadi dasar pembuktian rotasi dan rumus peluang sukses pada subbab berikutnya [S-4], [S-7].</p>
+<h4>Poin bahasan</h4><p>Misalkan terdapat M keadaan bertanda dan N−M keadaan tidak bertanda. Vektor satuan |α⟩ adalah superposisi seragam atas keadaan tidak bertanda, sedangkan |β⟩ adalah superposisi seragam atas keadaan bertanda. Kedua vektor ortogonal karena dukungan basis komputasinya saling terpisah. Keadaan seragam |s⟩ hanya memiliki komponen pada dua arah tersebut; oracle mengubah tanda komponen |β⟩, sementara refleksi difusi mempertahankan bidang yang direntang keduanya [S-4], [S-7].</p>
+<h4>Definisi &amp; notasi</h4><p>Dengan himpunan keadaan baik W berukuran M, tetapkan |β⟩ = 1/√M ∑<sub>x∈W</sub>|x⟩ dan |α⟩ = 1/√(N−M) ∑<sub>x∉W</sub>|x⟩, untuk 0&lt;M&lt;N. Definisikan θ melalui sin(θ/2) = √(M/N), dengan 0&lt;θ&lt;π. Maka |s⟩ = √((N−M)/N)|α⟩ + √(M/N)|β⟩ = cos(θ/2)|α⟩ + sin(θ/2)|β⟩. Kasus M=0 atau M=N perlu ditangani terpisah karena salah satu vektor kelompok tidak terdefinisi [S-4], [S-7].</p>
+<h4>Rumus &amp; prosedur</h4><p>Dalam basis terurut (|α⟩, |β⟩), oracle U<sub>w</sub> bertindak sebagai diag(1,−1). Refleksi difusi U<sub>s</sub> = 2|s⟩⟨s|−I memetakan setiap vektor di bidang tersebut kembali ke bidang yang sama. Karena kedua operator mempertahankan subruang span{|α⟩, |β⟩}, hasil kali Grover G = U<sub>s</sub>U<sub>w</sub> juga mempertahankannya; tidak diperlukan pelacakan amplitudo pada setiap basis secara terpisah [S-4], [S-7].</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk N=8 dan M=1, hitung sin(θ/2)=1/√8, lalu tulis |s⟩ sebagai kombinasi |α⟩ dan |β⟩. Periksa bahwa kuadrat kedua koefisien berjumlah satu dan bahwa ⟨α|β⟩=0. Jelaskan pula mengapa oracle tidak mencampurkan kedua komponen tersebut [S-4], [S-7].</p>
+<h4>Batas Cakupan</h4><p>Pembahasan mengasumsikan oracle menandai tepat M keadaan dan operasi refleksi terlaksana ideal. Biaya implementasi oracle, derau perangkat, serta cara menemukan nilai M tidak dianalisis di sini [S-4], [S-7].</p>
+<h4>Keterkaitan</h4><p>Dekomposisi ini memperhalus gambaran algoritma Grover yang diperkenalkan pada Bab 10: amplitudo awal pada arah baik bernilai √(M/N). Subbab B memakai basis yang sama untuk membuktikan rotasi; Bab 12 membahas strategi saat M tidak diketahui [S-4], [S-7].</p>
+<h4>Kesalahan umum</h4><p>Jangan menyamakan |α⟩ dengan keadaan buruk tunggal: vektor itu adalah superposisi ternormalisasi atas seluruh N−M keadaan buruk. Demikian pula, |β⟩ mewakili kelompok keadaan baik, bukan satu indeks tertentu kecuali M=1 [S-4], [S-7].</p>
 </details>
 
 <details>
-<summary><h2>Bab 12: Batas keabsahan uraian tentang implikasi kriptografi RSA dan AES</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Algoritma Shor dan Algoritma Grover" (Bidang Fisika, cabang Fisika Kuantum, kelompok Informasi Kuantum dan Komputasi Kuantum). Isi bab bergerak melalui mekanisme implikasi kriptografi RSA dan AES langkah demi langkah; Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES; Sejarah singkat pemahaman tentang implikasi kriptografi RSA dan AES; Teknik pengukuran yang terkait dengan implikasi kriptografi RSA dan AES. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang implikasi kriptografi RSA dan AES sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme implikasi kriptografi RSA dan AES langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian batas keabsahan uraian tentang implikasi kriptografi RSA dan AES. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil implikasi kriptografi RSA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme implikasi kriptografi RSA dalam batas keabsahan uraian tentang implikasi kriptografi RSA dan AES</li>
-    <li>Pokok AES langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dimensi hitung terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah implikasi kriptografi RSA dan AES, dibaca persis dalam pakem cabang Fisika Kuantum: aturan emas Fermi untuk laju transisi terinduksi. Unsur istilah yang menyusunnya (implikasi kriptografi RSA) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang implikasi kriptografi RSA dan AES umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks implikasi kriptografi RSA dan AES.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada implikasi kriptografi RSA dan AES, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang implikasi kriptografi RSA dan AES yang memuat implikasi kriptografi RSA: diketahui dan ditanyakan ditulis lebih dulu, pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal diterapkan pada implikasi kriptografi RSA dan AES baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada implikasi kriptografi RSA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada implikasi kriptografi RSA dan AES, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang implikasi kriptografi RSA dan AES. Ruang subbab berikutnya ("Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, implikasi kriptografi RSA dan AES meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang implikasi kriptografi RSA dan AES. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada implikasi kriptografi RSA dan AES ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian batas keabsahan uraian tentang implikasi kriptografi RSA dan AES. Pada akhir subbab, pembaca sanggup membedakan implikasi kriptografi RSA dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang implikasi kriptografi RSA dan AES.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait implikasi kriptografi RSA dalam batas keabsahan uraian tentang implikasi kriptografi RSA dan AES</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti implikasi kriptografi RSA dan AES sebagaimana dirumuskan pakem cabang Fisika Kuantum: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Unsur istilah yang menyusunnya (implikasi kriptografi RSA) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang implikasi kriptografi RSA dan AES umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur implikasi kriptografi RSA dan AES diringkas oleh pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi implikasi kriptografi RSA dan AES pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus implikasi kriptografi RSA dari awal sampai akhir: rumusan soal, penerapan pakem aturan emas Fermi untuk laju transisi terinduksi pada implikasi kriptografi RSA dan AES, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data implikasi kriptografi RSA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang implikasi kriptografi RSA dan AES dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang implikasi kriptografi RSA dan AES. Ruang subbab sebelumnya ("Mekanisme implikasi kriptografi RSA dan AES langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme implikasi kriptografi RSA dan AES langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil implikasi kriptografi RSA dan AES sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang implikasi kriptografi RSA dan AES</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian batas keabsahan uraian tentang implikasi kriptografi RSA dan AES. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai implikasi kriptografi RSA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang implikasi kriptografi RSA dalam batas keabsahan uraian tentang implikasi kriptografi RSA dan AES</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; kerangka kerja terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti implikasi kriptografi RSA dan AES sebagaimana dirumuskan pakem cabang Fisika Kuantum: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Unsur istilah yang menyusunnya (implikasi kriptografi RSA) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang implikasi kriptografi RSA dan AES umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur implikasi kriptografi RSA dan AES diringkas oleh pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi implikasi kriptografi RSA dan AES pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus implikasi kriptografi RSA dari awal sampai akhir: rumusan soal, penerapan pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 pada implikasi kriptografi RSA dan AES, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data implikasi kriptografi RSA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang implikasi kriptografi RSA dan AES dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang implikasi kriptografi RSA dan AES. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil implikasi kriptografi RSA dan AES sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan implikasi kriptografi RSA dan AES</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian batas keabsahan uraian tentang implikasi kriptografi RSA dan AES. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok implikasi kriptografi RSA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan implikasi kriptografi RSA dalam batas keabsahan uraian tentang implikasi kriptografi RSA dan AES</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; kerangka kerja terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: implikasi kriptografi RSA dan AES dipahami mengikuti pakem cabang Fisika Kuantum — ketidakpastian bersumber dari komutator [x,p]=i h-bar. Unsur istilah yang menyusunnya (implikasi kriptografi RSA) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang implikasi kriptografi RSA dan AES umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada implikasi kriptografi RSA dan AES bertumpu pada pakem cabang ini: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal implikasi kriptografi RSA dan AES dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang implikasi kriptografi RSA dan AES diambil kasus yang memuat implikasi kriptografi RSA, lalu implikasi kriptografi RSA dan AES dikerjakan mengikuti pakem aturan emas Fermi untuk laju transisi terinduksi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data implikasi kriptografi RSA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga implikasi kriptografi RSA dan AES harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang implikasi kriptografi RSA dan AES. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang implikasi kriptografi RSA dan AES") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang implikasi kriptografi RSA dan AES" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang implikasi kriptografi RSA dan AES dengan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada implikasi kriptografi RSA dan AES, kekeliruan khas pembaca adalah tertukar antara implikasi kriptografi RSA dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam implikasi kriptografi RSA dan AES</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian batas keabsahan uraian tentang implikasi kriptografi RSA dan AES. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil implikasi kriptografi RSA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam implikasi kriptografi RSA dalam batas keabsahan uraian tentang implikasi kriptografi RSA dan AES</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah implikasi kriptografi RSA dan AES, dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — implikasi kriptografi RSA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang implikasi kriptografi RSA dan AES, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks implikasi kriptografi RSA dan AES.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada implikasi kriptografi RSA dan AES, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang implikasi kriptografi RSA dan AES yang memuat implikasi kriptografi RSA: diketahui dan ditanyakan ditulis lebih dulu, pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% diterapkan pada implikasi kriptografi RSA dan AES baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada implikasi kriptografi RSA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada implikasi kriptografi RSA dan AES, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang implikasi kriptografi RSA dan AES. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan implikasi kriptografi RSA dan AES") dan subbab berikutnya ("Sintesis sementara mengenai implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan implikasi kriptografi RSA dan AES" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem aturan emas Fermi untuk laju transisi terinduksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai implikasi kriptografi RSA dan AES</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian batas keabsahan uraian tentang implikasi kriptografi RSA dan AES. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok implikasi kriptografi RSA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai implikasi kriptografi RSA dalam batas keabsahan uraian tentang implikasi kriptografi RSA dan AES</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dimensi hitung terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah implikasi kriptografi RSA dan AES, dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — implikasi kriptografi RSA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang implikasi kriptografi RSA dan AES, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: aturan emas Fermi untuk laju transisi terinduksi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks implikasi kriptografi RSA dan AES.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada implikasi kriptografi RSA dan AES, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang implikasi kriptografi RSA dan AES yang memuat implikasi kriptografi RSA: diketahui dan ditanyakan ditulis lebih dulu, pakem transmisi WKB antar dua titik balik klasik diterapkan pada implikasi kriptografi RSA dan AES baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada implikasi kriptografi RSA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada implikasi kriptografi RSA dan AES, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang implikasi kriptografi RSA dan AES dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam implikasi kriptografi RSA dan AES" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang implikasi kriptografi RSA dan AES untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan implikasi kriptografi RSA dan AES". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>B. Refleksi Ganda sebagai Rotasi Planar Bersudut θ</h3></summary>
+<p><strong>Catatan:</strong> Urutan refleksi dan konvensi tanda menentukan orientasi matriks, tetapi tidak mengubah peluang pengukuran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membuktikan bentuk matriks operator Grover pada bidang invarian dan memperoleh amplitudo setelah k iterasi. Hasilnya menghubungkan dua refleksi dengan rotasi sudut θ [S-4], [S-7].</p>
+<h4>Poin bahasan</h4><p>Dalam basis (|α⟩, |β⟩), refleksi terhadap |s⟩ memiliki matriks 2|s⟩⟨s|−I, sedangkan oracle membalik tanda komponen baik. Komposisinya menghasilkan matriks rotasi. Vektor awal membentuk sudut θ/2 dari sumbu |α⟩ menuju |β⟩; setiap iterasi menambah sudut θ [S-4], [S-7].</p>
+<h4>Definisi &amp; notasi</h4><p>Gunakan G = U<sub>s</sub>U<sub>w</sub> dengan U<sub>w</sub>|α⟩=|α⟩ dan U<sub>w</sub>|β⟩=−|β⟩. Dengan c=cos(θ/2) dan t=sin(θ/2), matriks U<sub>s</sub> adalah [[cos θ, sin θ],[sin θ, −cos θ]]. Urutan ini menetapkan orientasi positif dari |α⟩ menuju |β⟩ [S-4], [S-7].</p>
+<h4>Rumus &amp; prosedur</h4><p>Mengalikan matriks U<sub>s</sub> dengan U<sub>w</sub> memberi G = [[cos θ, −sin θ],[sin θ, cos θ]]. Ini adalah matriks rotasi planar bersudut θ. Karena |s⟩ memiliki koordinat (cos(θ/2), sin(θ/2)), iterasi k kali memberi G<sup>k</sup>|s⟩ = cos((2k+1)θ/2)|α⟩ + sin((2k+1)θ/2)|β⟩. Maka P<sub>sukses</sub>(k)=sin²((2k+1)θ/2) [S-4], [S-7].</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk k=0, rumus mengembalikan amplitudo awal dan peluang M/N. Untuk k=1, sudutnya menjadi 3θ/2. Verifikasi keduanya dengan mengalikan matriks G satu kali, lalu pastikan jumlah kuadrat amplitudo tetap satu [S-4], [S-7].</p>
+<h4>Batas Cakupan</h4><p>Rotasi tersebut berlaku pada definisi refleksi U<sub>s</sub>=2|s⟩⟨s|−I dan oracle fase yang dinyatakan di atas. Konvensi operator alternatif dapat membalik arah rotasi atau menambahkan fase global, tanpa mengubah prediksi pengukuran [S-4], [S-7].</p>
+<h4>Keterkaitan</h4><p>Rumus tertutup ini menyediakan alat untuk memilih iterasi pada subbab C serta menguji over-rotation pada subbab D. Ia juga menjelaskan percepatan amplitudo sebagai gerak geometris, bukan peningkatan peluang yang terus-menerus [S-4], [S-7].</p>
+<h4>Kesalahan umum</h4><p>Jangan menganggap satu iterasi memutar sebesar 2θ: pada konvensi sudut yang digunakan di sini, satu aplikasi G memutar sebesar θ. Faktor 2 muncul karena sudut awal adalah θ/2 dan sudut setelah k iterasi adalah (2k+1)θ/2 [S-4], [S-7].</p>
 </details>
 
 <details>
-<summary><h2>Bab 13: Contoh penerapan gagasan implikasi kriptografi RSA dan AES</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Algoritma Shor dan Algoritma Grover" (Bidang Fisika, cabang Fisika Kuantum, kelompok Informasi Kuantum dan Komputasi Kuantum). Isi bab bergerak melalui pengertian implikasi kriptografi RSA dan AES dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung implikasi kriptografi RSA dan AES; Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES; Sejarah singkat pemahaman tentang implikasi kriptografi RSA dan AES. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan implikasi kriptografi RSA dan AES sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian implikasi kriptografi RSA dan AES dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian contoh penerapan gagasan implikasi kriptografi RSA dan AES. Pada akhir subbab, pembaca sanggup membedakan implikasi kriptografi RSA dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan implikasi kriptografi RSA dan AES.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian implikasi kriptografi RSA dalam contoh penerapan gagasan implikasi kriptografi RSA dan AES</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: implikasi kriptografi RSA dan AES dipahami mengikuti pakem cabang Fisika Kuantum — pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Pembaca dikenalkan pada kosakata pokoknya — implikasi kriptografi RSA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan implikasi kriptografi RSA dan AES, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada implikasi kriptografi RSA dan AES bertumpu pada pakem cabang ini: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal implikasi kriptografi RSA dan AES dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan implikasi kriptografi RSA dan AES diambil kasus yang memuat implikasi kriptografi RSA, lalu implikasi kriptografi RSA dan AES dikerjakan mengikuti pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data implikasi kriptografi RSA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga implikasi kriptografi RSA dan AES harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan implikasi kriptografi RSA dan AES dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, implikasi kriptografi RSA dan AES meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan implikasi kriptografi RSA dan AES. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan implikasi kriptografi RSA dan AES dengan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung implikasi kriptografi RSA dan AES</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian contoh penerapan gagasan implikasi kriptografi RSA dan AES. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil implikasi kriptografi RSA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan implikasi kriptografi RSA dan AES</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung implikasi kriptografi RSA pada subbab ini</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; kerangka kerja terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah implikasi kriptografi RSA dan AES, dibaca persis dalam pakem cabang Fisika Kuantum: aturan emas Fermi untuk laju transisi terinduksi. Unsur istilah yang menyusunnya (implikasi kriptografi RSA) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan implikasi kriptografi RSA dan AES umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks implikasi kriptografi RSA dan AES.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada implikasi kriptografi RSA dan AES, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan implikasi kriptografi RSA dan AES yang memuat implikasi kriptografi RSA: diketahui dan ditanyakan ditulis lebih dulu, pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal diterapkan pada implikasi kriptografi RSA dan AES baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada implikasi kriptografi RSA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada implikasi kriptografi RSA dan AES, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan implikasi kriptografi RSA dan AES. Ruang subbab sebelumnya ("Pengertian implikasi kriptografi RSA dan AES dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian implikasi kriptografi RSA dan AES dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian contoh penerapan gagasan implikasi kriptografi RSA dan AES. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil implikasi kriptografi RSA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan implikasi kriptografi RSA dan AES</li>
-    <li>Pokok kegagalan model implikasi kriptografi RSA pada subbab ini</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; dimensi hitung terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: implikasi kriptografi RSA dan AES dipahami mengikuti pakem cabang Fisika Kuantum — dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Istilah penyusunnya — implikasi kriptografi RSA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan implikasi kriptografi RSA dan AES. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada implikasi kriptografi RSA dan AES bertumpu pada pakem cabang ini: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal implikasi kriptografi RSA dan AES dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan implikasi kriptografi RSA dan AES diambil kasus yang memuat implikasi kriptografi RSA, lalu implikasi kriptografi RSA dan AES dikerjakan mengikuti pakem Shor mereduksi faktorisasi ke pencarian periode via QFT sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data implikasi kriptografi RSA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga implikasi kriptografi RSA dan AES harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan implikasi kriptografi RSA dan AES. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung implikasi kriptografi RSA dan AES") dan subbab berikutnya ("Sejarah singkat pemahaman tentang implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung implikasi kriptografi RSA dan AES" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan implikasi kriptografi RSA dan AES dengan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang implikasi kriptografi RSA dan AES</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian contoh penerapan gagasan implikasi kriptografi RSA dan AES. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai implikasi kriptografi RSA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang implikasi kriptografi RSA dalam contoh penerapan gagasan implikasi kriptografi RSA dan AES</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dimensi hitung terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: implikasi kriptografi RSA dan AES dipahami mengikuti pakem cabang Fisika Kuantum — g-2 elektron menguji QED lewat 1/alfa=137,035999710. Pembaca dikenalkan pada kosakata pokoknya — implikasi kriptografi RSA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan implikasi kriptografi RSA dan AES, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada implikasi kriptografi RSA dan AES bertumpu pada pakem cabang ini: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal implikasi kriptografi RSA dan AES dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan implikasi kriptografi RSA dan AES diambil kasus yang memuat implikasi kriptografi RSA, lalu implikasi kriptografi RSA dan AES dikerjakan mengikuti pakem Shor mereduksi faktorisasi ke pencarian periode via QFT sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data implikasi kriptografi RSA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga implikasi kriptografi RSA dan AES harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan implikasi kriptografi RSA dan AES. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan implikasi kriptografi RSA dan AES dengan pakem transmisi WKB antar dua titik balik klasik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam implikasi kriptografi RSA dan AES</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian contoh penerapan gagasan implikasi kriptografi RSA dan AES. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok implikasi kriptografi RSA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam implikasi kriptografi RSA dalam contoh penerapan gagasan implikasi kriptografi RSA dan AES</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; kerangka kerja terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah implikasi kriptografi RSA dan AES, dibaca persis dalam pakem cabang Fisika Kuantum: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Istilah penyusunnya — implikasi kriptografi RSA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan implikasi kriptografi RSA dan AES. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks implikasi kriptografi RSA dan AES.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada implikasi kriptografi RSA dan AES, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan implikasi kriptografi RSA dan AES yang memuat implikasi kriptografi RSA: diketahui dan ditanyakan ditulis lebih dulu, pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 diterapkan pada implikasi kriptografi RSA dan AES baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada implikasi kriptografi RSA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada implikasi kriptografi RSA dan AES, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan implikasi kriptografi RSA dan AES. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang implikasi kriptografi RSA dan AES") dan subbab berikutnya ("Sintesis sementara mengenai implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang implikasi kriptografi RSA dan AES" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai implikasi kriptografi RSA dan AES</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian contoh penerapan gagasan implikasi kriptografi RSA dan AES. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil implikasi kriptografi RSA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai implikasi kriptografi RSA dalam contoh penerapan gagasan implikasi kriptografi RSA dan AES</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; kerangka kerja terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah implikasi kriptografi RSA dan AES, dibaca persis dalam pakem cabang Fisika Kuantum: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Pembaca dikenalkan pada kosakata pokoknya — implikasi kriptografi RSA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan implikasi kriptografi RSA dan AES, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks implikasi kriptografi RSA dan AES.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada implikasi kriptografi RSA dan AES, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan implikasi kriptografi RSA dan AES yang memuat implikasi kriptografi RSA: diketahui dan ditanyakan ditulis lebih dulu, pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 diterapkan pada implikasi kriptografi RSA dan AES baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada implikasi kriptografi RSA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada implikasi kriptografi RSA dan AES, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan implikasi kriptografi RSA dan AES dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam implikasi kriptografi RSA dan AES" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan implikasi kriptografi RSA dan AES untuk dipakai pada bab berikutnya, "Keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem transmisi WKB antar dua titik balik klasik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>C. Rumus Tertutup Jumlah Iterasi Optimal k* untuk Sukses Maksimal</h3></summary>
+<p><strong>Catatan:</strong> Iterasi terbaik dalam bilangan bulat dipilih agar sudut keadaan sedekat mungkin dengan arah |β⟩.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menurunkan pilihan k* yang memaksimalkan peluang sukses di antara bilangan iterasi bulat taknegatif, serta membedakan rumus eksak dari pendekatan asimtotik yang lazim [S-4], [S-7].</p>
+<h4>Poin bahasan</h4><p>Keberhasilan maksimum terjadi saat (2k+1)θ/2 mendekati π/2. Karena k harus bulat, nilai riil ideal dibulatkan ke bilangan bulat terdekat, dengan batas bawah nol. Pendekatan √(N/M) merangkum skala kompleksitas, tetapi rumus berbasis arcsin lebih tepat untuk menentukan k dan batas galat [S-4], [S-7].</p>
+<h4>Definisi &amp; notasi</h4><p>Tetapkan φ=θ/2=arcsin√(M/N). Maka P<sub>sukses</sub>(k)=sin²((2k+1)φ), dan nilai riil yang menempatkan sudut tepat di π/2 ialah k<sub>riil</sub>=π/(4φ)−1/2. Ambil k*=max(0, round(k<sub>riil</sub>)) [S-4], [S-7].</p>
+<h4>Rumus &amp; prosedur</h4><p>Pembulatan ke bilangan bulat terdekat membuat galat sudut paling besar φ. Oleh sebab itu P<sub>sukses</sub>(k*) ≥ cos²φ = 1−M/N. Untuk M/N kecil, φ≈√(M/N), sehingga skala iterasi mendekati (π/4)√(N/M). Bentuk floor(π/4·√(N/M)) adalah pendekatan praktis, bukan pengganti rumus eksak untuk semua rasio M/N; jaminan batas galat di atas mengikuti pilihan berbasis φ [S-4], [S-7].</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk N=4 dan M=1, φ=π/6 sehingga k<sub>riil</sub>=1; hasil pembulatan memberi k*=1 dan peluang satu. Untuk N=8, M=1, hitung φ=arcsin(1/√8), bandingkan k* eksak dengan floor(π/4·√8), lalu evaluasi peluang dari rumus sinus kuadrat [S-4], [S-7].</p>
+<h4>Batas Cakupan</h4><p>Jaminan P<sub>sukses</sub> ≥ 1−M/N menggunakan model ideal dan pembulatan terdekat atas k<sub>riil</sub>. Rumus ini bukan klaim bahwa setiap aturan floor berbasis pendekatan akar memberi batas yang sama untuk seluruh N dan M [S-4], [S-7].</p>
+<h4>Keterkaitan</h4><p>Hasil ini melengkapi kompleksitas O(√(N/M)) dengan pilihan iterasi konkret. Saat M tidak tersedia, prosedur adaptif yang lebih luas menjadi pokok Bab 12, bukan asumsi dalam optimasi deterministik ini [S-4], [S-7].</p>
+<h4>Kesalahan umum</h4><p>Jangan membulatkan k<sub>riil</sub> tanpa menyatakan aturan, atau menyebut pendekatan akar sebagai identitas eksak. Selain itu, k* memaksimalkan peluang di antara bilangan iterasi, tetapi peluangnya tidak selalu tepat satu [S-4], [S-7].</p>
 </details>
 
 <details>
-<summary><h2>Bab 14: Keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Algoritma Shor dan Algoritma Grover" (Bidang Fisika, cabang Fisika Kuantum, kelompok Informasi Kuantum dan Komputasi Kuantum). Isi bab bergerak melalui pengertian implikasi kriptografi RSA dan AES dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung implikasi kriptografi RSA dan AES; Penerapan implikasi kriptografi RSA dan AES pada kasus nyata; Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian implikasi kriptografi RSA dan AES dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai implikasi kriptografi RSA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian implikasi kriptografi RSA dalam keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; kerangka kerja terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti implikasi kriptografi RSA dan AES sebagaimana dirumuskan pakem cabang Fisika Kuantum: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Pembaca dikenalkan pada kosakata pokoknya — implikasi kriptografi RSA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur implikasi kriptografi RSA dan AES diringkas oleh pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi implikasi kriptografi RSA dan AES pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus implikasi kriptografi RSA dari awal sampai akhir: rumusan soal, penerapan pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 pada implikasi kriptografi RSA dan AES, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data implikasi kriptografi RSA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang implikasi kriptografi RSA dan AES dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, implikasi kriptografi RSA dan AES meletakkan bekal bagi seluruh rangkaian keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil implikasi kriptografi RSA dan AES sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung implikasi kriptografi RSA dan AES</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok implikasi kriptografi RSA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung implikasi kriptografi RSA pada subbab ini</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; kerangka kerja terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah implikasi kriptografi RSA dan AES, dibaca persis dalam pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Istilah penyusunnya — implikasi kriptografi RSA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks implikasi kriptografi RSA dan AES.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada implikasi kriptografi RSA dan AES, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini yang memuat implikasi kriptografi RSA: diketahui dan ditanyakan ditulis lebih dulu, pakem Shor mereduksi faktorisasi ke pencarian periode via QFT diterapkan pada implikasi kriptografi RSA dan AES baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada implikasi kriptografi RSA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada implikasi kriptografi RSA dan AES, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian implikasi kriptografi RSA dan AES dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan implikasi kriptografi RSA dan AES pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian implikasi kriptografi RSA dan AES dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan implikasi kriptografi RSA dan AES pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem aturan emas Fermi untuk laju transisi terinduksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan implikasi kriptografi RSA dan AES pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil implikasi kriptografi RSA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan implikasi kriptografi RSA dalam keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini</li>
-    <li>Pokok AES pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dimensi hitung terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: implikasi kriptografi RSA dan AES dipahami mengikuti pakem cabang Fisika Kuantum — pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Unsur istilah yang menyusunnya (implikasi kriptografi RSA) diurai lebih dulu, sebab kekeliruan pada keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada implikasi kriptografi RSA dan AES bertumpu pada pakem cabang ini: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal implikasi kriptografi RSA dan AES dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini diambil kasus yang memuat implikasi kriptografi RSA, lalu implikasi kriptografi RSA dan AES dikerjakan mengikuti pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data implikasi kriptografi RSA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga implikasi kriptografi RSA dan AES harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung implikasi kriptografi RSA dan AES") dan subbab berikutnya ("Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung implikasi kriptografi RSA dan AES" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada implikasi kriptografi RSA dan AES, kekeliruan khas pembaca adalah tertukar antara implikasi kriptografi RSA dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan implikasi kriptografi RSA dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model implikasi kriptografi RSA pada subbab ini</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah implikasi kriptografi RSA dan AES, dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (implikasi kriptografi RSA) diurai lebih dulu, sebab kekeliruan pada keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks implikasi kriptografi RSA dan AES.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada implikasi kriptografi RSA dan AES, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini yang memuat implikasi kriptografi RSA: diketahui dan ditanyakan ditulis lebih dulu, pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing diterapkan pada implikasi kriptografi RSA dan AES baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada implikasi kriptografi RSA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada implikasi kriptografi RSA dan AES, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan implikasi kriptografi RSA dan AES pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan implikasi kriptografi RSA dan AES pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok implikasi kriptografi RSA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait implikasi kriptografi RSA dalam keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; dimensi hitung terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah implikasi kriptografi RSA dan AES, dibaca persis dalam pakem cabang Fisika Kuantum: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Istilah penyusunnya — implikasi kriptografi RSA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks implikasi kriptografi RSA dan AES.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada implikasi kriptografi RSA dan AES, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini yang memuat implikasi kriptografi RSA: diketahui dan ditanyakan ditulis lebih dulu, pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 diterapkan pada implikasi kriptografi RSA dan AES baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada implikasi kriptografi RSA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada implikasi kriptografi RSA dan AES, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan implikasi kriptografi RSA dan AES dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Grover: pencarian tak terstruktur O(sqrt(N))". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>D. Fenomena Over-Rotation dan Osilasi Periodik Probabilitas Sukses</h3></summary>
+<p><strong>Catatan:</strong> Grover memperkuat amplitudo baik secara osilatori; lebih banyak iterasi bukan berarti hasil yang selalu lebih baik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menafsirkan secara geometris dan kuantitatif penurunan peluang ketika iterasi diteruskan melewati daerah maksimum. Pembahasan menekankan osilasi, bukan penurunan monoton untuk semua k&gt;k* [S-4], [S-7].</p>
+<h4>Poin bahasan</h4><p>Sudut keadaan setelah k iterasi adalah (2k+1)φ. Ketika sudut melewati π/2, proyeksi pada arah |β⟩ mulai mengecil. Evolusi tetap berputar, sehingga peluang dapat turun, mendekati nol, lalu naik lagi; pola ini berulang secara periodik [S-4], [S-7].</p>
+<h4>Definisi &amp; notasi</h4><p>Over-rotation berarti jumlah iterasi telah membawa keadaan melewati wilayah sudut yang memberikan proyeksi terbesar pada |β⟩. Probabilitasnya tetap P<sub>sukses</sub>(k)=sin²((2k+1)φ), dengan φ=arcsin√(M/N). Karena fungsi sinus kuadrat berosilasi, pernyataan “k&gt;k* menurunkan P<sub>sukses</sub> menuju 0” hanya menggambarkan tren setelah puncak pada sebagian rentang, bukan hukum monoton untuk semua iterasi [S-4], [S-7].</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk memeriksa penalti, hitung sudut (2k+1)φ untuk beberapa k berurutan, lalu evaluasi sin² sudutnya. Grafik ideal terhadap k berupa sampel diskret sinus kuadrat: kenaikan menuju puncak, penurunan setelah puncak, dan osilasi berulang. Titik peluang nol terjadi bila (2k+1)φ merupakan kelipatan π; titik tersebut tidak harus tercapai tepat untuk setiap pasangan N dan M [S-4], [S-7].</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk N=8 dan M=1, gunakan φ=arcsin(1/√8) dan bandingkan P<sub>sukses</sub>(0), P<sub>sukses</sub>(1), serta P<sub>sukses</sub>(2). Gambarkan ketiga nilai sebagai titik pada kurva sinus kuadrat dan jelaskan apakah iterasi kedua masih meningkatkan peluang [S-4], [S-7].</p>
+<h4>Batas Cakupan</h4><p>Kurva ini mengasumsikan jumlah solusi tetap dan semua operasi ideal. Jika M tidak diketahui, keputusan berhenti tidak dapat ditentukan hanya dari k* pada subbab C; variasi strategi pencarian dibahas pada Bab 12 [S-4], [S-7].</p>
+<h4>Keterkaitan</h4><p>Over-rotation adalah konsekuensi langsung representasi rotasi pada subbab B dan alasan pentingnya pemilihan k pada subbab C. Ia mengingatkan bahwa percepatan kuantum memerlukan pengaturan waktu iterasi, bukan sekadar pengulangan oracle sebanyak mungkin [S-4], [S-7].</p>
+<h4>Kesalahan umum</h4><p>Jangan menyatakan bahwa setiap iterasi sesudah k* pasti menurunkan peluang secara terus-menerus. Penurunan berlaku sesudah puncak lokal, sedangkan osilasi selanjutnya dapat menaikkan peluang kembali [S-4], [S-7].</p>
 </details>
 
 <details>
-<summary><h2>Bab 15: Grover: pencarian tak terstruktur O(sqrt(N))</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Algoritma Shor dan Algoritma Grover" (Bidang Fisika, cabang Fisika Kuantum, kelompok Informasi Kuantum dan Komputasi Kuantum). Isi bab bergerak melalui pengertian grover: pencarian tak terstruktur O(sqrt(N)) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar grover: pencarian tak terstruktur O(sqrt(N)); Bukti, data, dan contoh pendukung grover: pencarian tak terstruktur O(sqrt(N)); Salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N)). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan grover: pencarian tak terstruktur O(sqrt(N)) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian grover: pencarian tak terstruktur O(sqrt(N)) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian grover: pencarian tak terstruktur O(sqrt(N)). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grover: pencarian tak terstruktur O(sqrt(N)) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian grover: pencarian tak terstruktur O(sqrt(N)) dalam grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah grover: pencarian tak terstruktur O(sqrt(N)), dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — grover: pencarian tak terstruktur O(sqrt(N)) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di grover: pencarian tak terstruktur O(sqrt(N)), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grover: pencarian tak terstruktur O(sqrt(N)).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada grover: pencarian tak terstruktur O(sqrt(N)), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang grover: pencarian tak terstruktur O(sqrt(N)) yang memuat grover: pencarian tak terstruktur O(sqrt(N)): diketahui dan ditanyakan ditulis lebih dulu, pakem transmisi WKB antar dua titik balik klasik diterapkan pada grover: pencarian tak terstruktur O(sqrt(N)) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grover: pencarian tak terstruktur O(sqrt(N)) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada grover: pencarian tak terstruktur O(sqrt(N)), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, grover: pencarian tak terstruktur O(sqrt(N)) meletakkan bekal bagi seluruh rangkaian grover: pencarian tak terstruktur O(sqrt(N)). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian grover: pencarian tak terstruktur O(sqrt(N)). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok grover: pencarian tak terstruktur O(sqrt(N)) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Pokok hubungan dasar grover: pencarian tak terstruktur O(sqrt(N)) pada subbab ini</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: grover: pencarian tak terstruktur O(sqrt(N)) dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (grover: pencarian tak terstruktur O(sqrt(N))) diurai lebih dulu, sebab kekeliruan pada grover: pencarian tak terstruktur O(sqrt(N)) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada grover: pencarian tak terstruktur O(sqrt(N)) bertumpu pada pakem cabang ini: transmisi WKB antar dua titik balik klasik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal grover: pencarian tak terstruktur O(sqrt(N)) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi grover: pencarian tak terstruktur O(sqrt(N)) diambil kasus yang memuat grover: pencarian tak terstruktur O(sqrt(N)), lalu grover: pencarian tak terstruktur O(sqrt(N)) dikerjakan mengikuti pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grover: pencarian tak terstruktur O(sqrt(N)) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga grover: pencarian tak terstruktur O(sqrt(N)) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini grover: pencarian tak terstruktur O(sqrt(N)) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian grover: pencarian tak terstruktur O(sqrt(N)) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian grover: pencarian tak terstruktur O(sqrt(N)) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan grover: pencarian tak terstruktur O(sqrt(N)) dengan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada grover: pencarian tak terstruktur O(sqrt(N)), kekeliruan khas pembaca adalah tertukar antara grover: pencarian tak terstruktur O(sqrt(N)) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian grover: pencarian tak terstruktur O(sqrt(N)). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grover: pencarian tak terstruktur O(sqrt(N)) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung grover: pencarian tak terstruktur O(sqrt(N)) pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: grover: pencarian tak terstruktur O(sqrt(N)) dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — grover: pencarian tak terstruktur O(sqrt(N)) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam grover: pencarian tak terstruktur O(sqrt(N)). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada grover: pencarian tak terstruktur O(sqrt(N)) bertumpu pada pakem cabang ini: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal grover: pencarian tak terstruktur O(sqrt(N)) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi grover: pencarian tak terstruktur O(sqrt(N)) diambil kasus yang memuat grover: pencarian tak terstruktur O(sqrt(N)), lalu grover: pencarian tak terstruktur O(sqrt(N)) dikerjakan mengikuti pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grover: pencarian tak terstruktur O(sqrt(N)) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga grover: pencarian tak terstruktur O(sqrt(N)) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar grover: pencarian tak terstruktur O(sqrt(N))") dan subbab berikutnya ("Salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar grover: pencarian tak terstruktur O(sqrt(N))" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan grover: pencarian tak terstruktur O(sqrt(N)) dengan pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian grover: pencarian tak terstruktur O(sqrt(N)). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grover: pencarian tak terstruktur O(sqrt(N)) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N)) dalam grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti grover: pencarian tak terstruktur O(sqrt(N)) sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — grover: pencarian tak terstruktur O(sqrt(N)) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam grover: pencarian tak terstruktur O(sqrt(N)). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur grover: pencarian tak terstruktur O(sqrt(N)) diringkas oleh pakem cabang berikut: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi grover: pencarian tak terstruktur O(sqrt(N)) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grover: pencarian tak terstruktur O(sqrt(N)) dari awal sampai akhir: rumusan soal, penerapan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z pada grover: pencarian tak terstruktur O(sqrt(N)), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data grover: pencarian tak terstruktur O(sqrt(N)) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang grover: pencarian tak terstruktur O(sqrt(N)) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung grover: pencarian tak terstruktur O(sqrt(N))") dan subbab berikutnya ("Pertanyaan terbuka terkait grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung grover: pencarian tak terstruktur O(sqrt(N))" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grover: pencarian tak terstruktur O(sqrt(N)) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada grover: pencarian tak terstruktur O(sqrt(N)) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam grover: pencarian tak terstruktur O(sqrt(N)). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian grover: pencarian tak terstruktur O(sqrt(N)). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grover: pencarian tak terstruktur O(sqrt(N)) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait grover: pencarian tak terstruktur O(sqrt(N)) dalam grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; dimensi hitung terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: grover: pencarian tak terstruktur O(sqrt(N)) dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — grover: pencarian tak terstruktur O(sqrt(N)) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di grover: pencarian tak terstruktur O(sqrt(N)), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada grover: pencarian tak terstruktur O(sqrt(N)) bertumpu pada pakem cabang ini: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal grover: pencarian tak terstruktur O(sqrt(N)) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi grover: pencarian tak terstruktur O(sqrt(N)) diambil kasus yang memuat grover: pencarian tak terstruktur O(sqrt(N)), lalu grover: pencarian tak terstruktur O(sqrt(N)) dikerjakan mengikuti pakem transmisi WKB antar dua titik balik klasik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grover: pencarian tak terstruktur O(sqrt(N)) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga grover: pencarian tak terstruktur O(sqrt(N)) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini grover: pencarian tak terstruktur O(sqrt(N)) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N))") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N))" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan grover: pencarian tak terstruktur O(sqrt(N)) dengan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian grover: pencarian tak terstruktur O(sqrt(N)). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok grover: pencarian tak terstruktur O(sqrt(N)) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam grover: pencarian tak terstruktur O(sqrt(N)) dalam grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah grover: pencarian tak terstruktur O(sqrt(N)), dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — grover: pencarian tak terstruktur O(sqrt(N)) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di grover: pencarian tak terstruktur O(sqrt(N)), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grover: pencarian tak terstruktur O(sqrt(N)).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada grover: pencarian tak terstruktur O(sqrt(N)), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang grover: pencarian tak terstruktur O(sqrt(N)) yang memuat grover: pencarian tak terstruktur O(sqrt(N)): diketahui dan ditanyakan ditulis lebih dulu, pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% diterapkan pada grover: pencarian tak terstruktur O(sqrt(N)) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grover: pencarian tak terstruktur O(sqrt(N)) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada grover: pencarian tak terstruktur O(sqrt(N)), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait grover: pencarian tak terstruktur O(sqrt(N))" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal grover: pencarian tak terstruktur O(sqrt(N)) untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N))". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>E. Analisis Khusus Kasus N=4, N=8, dan M=N/4 (Rotasi Eksak)</h3></summary>
+<p><strong>Catatan:</strong> Contoh berukuran kecil memperlihatkan baik penguatan yang tepat maupun kasus yang tidak mencapai peluang satu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menguji rumus rotasi pada contoh konkret, termasuk kasus N=4, M=1 yang mencapai keberhasilan sempurna dalam satu iterasi, serta membandingkannya dengan ukuran N=8 [S-2], [S-7].</p>
+<h4>Poin bahasan</h4><p>Untuk N=4 dan M=1, rasio M/N=1/4 memberi sin(θ/2)=1/2 dan θ=π/3. Keadaan awal berada pada sudut π/6; satu iterasi menambah π/3 sehingga keadaan tepat sejajar dengan |β⟩. Rasio yang sama berlaku untuk M=N/4, sedangkan N=8 dengan M=1 memiliki rasio berbeda dan tidak memberi rotasi eksak yang sama [S-2], [S-7].</p>
+<h4>Definisi &amp; notasi</h4><p>Pakai φ=θ/2 dan P<sub>sukses</sub>(k)=sin²((2k+1)φ). Untuk N=4, M=1, φ=π/6. Untuk N=8, M=1, φ=arcsin(1/√8). Untuk N=8, M=N/4=2, kembali diperoleh φ=π/6 [S-2], [S-7].</p>
+<h4>Rumus &amp; prosedur</h4><p>Pada N=4, M=1, satu iterasi memberi sudut 3φ=π/2 dan P<sub>sukses</sub>(1)=1 tepat. Secara umum, bila M=N/4, θ=π/3 dan satu iterasi juga menghasilkan peluang satu. Namun, untuk N=8, M=1, satu iterasi memberi P<sub>sukses</sub>(1)=sin²(3 arcsin(1/√8)), yang sekitar 0,781 dan bukan satu. Kasus terakhir membedakan keberhasilan tinggi dari rotasi eksak [S-2], [S-7].</p>
+<h4>Contoh &amp; latihan</h4><p>Periksa kasus N=4, M=1 dengan matriks G=[[1/2,−√3/2],[√3/2,1/2]] dan vektor awal (√3/2,1/2). Tunjukkan hasil perkaliannya adalah (0,1). Selanjutnya, ulangi evaluasi peluang untuk N=8, M=2 dan bandingkan dengan N=8, M=1 [S-2], [S-7].</p>
+<h4>Batas Cakupan</h4><p>Contoh M=N/4 mengandaikan N dapat dibagi empat dan M merupakan bilangan bulat. Peluang satu tersebut adalah hasil model ideal; implementasi fisik dengan derau dapat mengubah hasil pengukuran [S-2], [S-7].</p>
+<h4>Keterkaitan</h4><p>Kasus-kasus ini memeriksa rumus tertutup pada subbab B dan pilihan iterasi pada subbab C. Perbandingan N=8, M=1 dengan N=8, M=2 juga menunjukkan bahwa ukuran ruang saja tidak menentukan sudut; rasio M/N turut menentukan rotasi [S-2], [S-7].</p>
+<h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa N=8 selalu menghasilkan rotasi eksak setelah satu iterasi. Kesimpulan itu benar untuk M=N/4, yakni M=2, tetapi tidak untuk M=1. Bedakan pula θ=π/3 dari sudut awal θ/2=π/6 [S-2], [S-7].</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N))</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Algoritma Shor dan Algoritma Grover" (Bidang Fisika, cabang Fisika Kuantum, kelompok Informasi Kuantum dan Komputasi Kuantum). Isi bab bergerak melalui mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah; Batas keabsahan dan kegagalan model grover: pencarian tak terstruktur O(sqrt(N)); Salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N)); Sejarah singkat pemahaman tentang grover: pencarian tak terstruktur O(sqrt(N)). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)) sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 12: Pencarian Multi-Solusi dan Jumlah Solusi M Tidak Diketahui</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pencarian kuantum ketika terdapat banyak keadaan yang memenuhi kriteria, tetapi jumlahnya, M, belum diketahui. Fokusnya adalah strategi adaptif BBHT: memilih jumlah iterasi secara acak, memperbesar rentang pilihan, dan memverifikasi hasil pengukuran. Prasyarat: Bab 11, Interpretasi Geometri Dua Dimensi dan Jumlah Iterasi Optimal. Lanjutan: Bab 13, Amplifikasi Amplitudo dan Estimasi Amplitudo Kuantum.</p>
 
   <details>
-  <summary><h3>A. Mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Skala Iterasi Saat Terdapat M Solusi dalam Ruang N</h3></summary>
+  <p><strong>Catatan:</strong> Bahas hubungan antara banyaknya solusi dan putaran amplifikasi yang diperlukan, termasuk keadaan ketika solusi mencakup sebagian besar ruang pencarian.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil grover: pencarian tak terstruktur O(sqrt(N)) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah dalam salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; dimensi hitung terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: grover: pencarian tak terstruktur O(sqrt(N)) dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (grover: pencarian tak terstruktur O(sqrt(N))) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada grover: pencarian tak terstruktur O(sqrt(N)) bertumpu pada pakem cabang ini: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal grover: pencarian tak terstruktur O(sqrt(N)) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)) diambil kasus yang memuat grover: pencarian tak terstruktur O(sqrt(N)), lalu grover: pencarian tak terstruktur O(sqrt(N)) dikerjakan mengikuti pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grover: pencarian tak terstruktur O(sqrt(N)) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga grover: pencarian tak terstruktur O(sqrt(N)) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, grover: pencarian tak terstruktur O(sqrt(N)) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)) dengan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada grover: pencarian tak terstruktur O(sqrt(N)), kekeliruan khas pembaca adalah tertukar antara grover: pencarian tak terstruktur O(sqrt(N)) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Jelaskan bahwa pencarian multi-solusi memerlukan skala iterasi sekitar √(N/M), bukan √N. Kaitkan hasil ini dengan geometri dua dimensi pada bab sebelumnya. [S-4]</p>
+  <h4>Poin bahasan</h4><p>Nyatakan N sebagai banyaknya kandidat dan M sebagai banyaknya kandidat yang memenuhi predikat. Ketika M bertambah, bobot awal subruang solusi meningkat sehingga lebih sedikit iterasi diperlukan. Bahas degenerasi M ≥ N/2: pengukuran keadaan seragam saja menghasilkan solusi dengan probabilitas sekurang-kurangnya 1/2, sehingga amplifikasi panjang tidak dibutuhkan. [S-4]</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan |G⟩ adalah superposisi seragam keadaan solusi dan |B⟩ superposisi keadaan bukan solusi. Definisikan sin² θ = M/N untuk 0 &lt; M &lt; N. Rotasi Grover bergerak pada bidang yang direntang |G⟩ dan |B⟩. [S-4]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk M yang diketahui dan tidak berada pada kasus degenerat, jumlah iterasi yang mendekati optimum ialah k* ≈ (π/4)√(N/M). Rumus ini merupakan skala pendekatan, bukan instruksi untuk membulatkan sembarang kasus tanpa memperhatikan fase rotasi. Jika M ≥ N/2, pertimbangkan pengukuran langsung sebelum melakukan iterasi tambahan. [S-4]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk N = 10.000 dan M = 100, perkirakan skala √(N/M) = 10 dan nilai pendekatan k* ≈ 7,85. Latihan: bandingkan skala tersebut dengan kasus M = 1, lalu jelaskan mengapa M ≥ N/2 mengubah pilihan strategi. [S-4]</p>
+  <h4>Batas Cakupan</h4><p>Gunakan rumus sebagai gambaran biaya kueri dalam model pencarian, bukan sebagai jaminan bahwa satu nilai iterasi memberi peluang sukses tinggi untuk setiap M. Analisis rinci rotasi dan variasi oracle berada di luar fokus subbab ini. [S-4]</p>
+  <h4>Keterkaitan</h4><p>Subbab ini menerapkan geometri dan iterasi optimal Bab 11, lalu menjadi dasar untuk memahami mengapa BBHT harus menghindari pemilihan jumlah putaran berdasarkan M yang tidak tersedia. [S-4]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan percepatan √(N/M) dengan biaya yang selalu persis sebesar angka tersebut. Jangan pula menerapkan iterasi Grover panjang ketika sebagian besar kandidat sudah merupakan solusi. [S-4]</p>
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
+  <summary><h3>B. Algoritma Pencarian Eksponensial Acak BBHT (1998)</h3></summary>
+  <p><strong>Catatan:</strong> Uraikan mekanisme pemilihan jumlah iterasi acak dan pelebaran rentang pencarian secara bertahap, tanpa mengandaikan bahwa M diketahui.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grover: pencarian tak terstruktur O(sqrt(N)) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Pokok kegagalan model grover: pencarian tak terstruktur O(sqrt(N)) pada subbab ini</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; kerangka kerja terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah grover: pencarian tak terstruktur O(sqrt(N)), dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — grover: pencarian tak terstruktur O(sqrt(N)) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grover: pencarian tak terstruktur O(sqrt(N)).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada grover: pencarian tak terstruktur O(sqrt(N)), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)) yang memuat grover: pencarian tak terstruktur O(sqrt(N)): diketahui dan ditanyakan ditulis lebih dulu, pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning diterapkan pada grover: pencarian tak terstruktur O(sqrt(N)) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grover: pencarian tak terstruktur O(sqrt(N)) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada grover: pencarian tak terstruktur O(sqrt(N)), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme grover: pencarian tak terstruktur O(sqrt(N)) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Terangkan cara algoritma BBHT mengatasi ketidakpastian M melalui percobaan berulang yang rentang iterasinya meningkat secara geometris. [S-4]</p>
+  <h4>Poin bahasan</h4><p>Pada tahap awal, tetapkan m = 1. Pilih j secara seragam dari bilangan bulat dalam [0, m−1], lakukan j iterasi Grover, lalu ukur kandidat. Jika kandidat lolos verifikasi, keluarkan kandidat; jika tidak, perbesar m dengan faktor λ = 6/5 dan lanjutkan. [S-4]</p>
+  <h4>Definisi &amp; notasi</h4><p>m ialah batas atas rentang jumlah iterasi dalam suatu percobaan, sedangkan j adalah jumlah iterasi yang benar-benar dilakukan pada percobaan itu. λ = 6/5 mengendalikan laju peningkatan m; pemilihan j yang acak membantu menghindari keharusan mengetahui fase rotasi yang tepat. [S-4]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Skema ringkasnya: mulai dengan m = 1; pilih j ∈ {0, …, m−1} secara seragam; jalankan j iterasi; ukur dan uji f(x) = 1; apabila gagal, perbarui m ← min(λm, √N) dan ulangi. Batas √N mencegah rentang tumbuh tanpa kendali pada skema standar. Kompleksitas kueri untuk M ≥ 1 adalah O(√(N/M)). [S-4]</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika tahap berjalan dengan m = 6, jumlah putaran yang dipilih mungkin bernilai 0 hingga 5, masing-masing dengan peluang sama. Latihan: tuliskan tiga nilai m berikutnya sebelum pembatas √N diterapkan, lalu jelaskan fungsi pengacakan j. [S-4]</p>
+  <h4>Batas Cakupan</h4><p>Deskripsi ini menyajikan kerangka pencarian BBHT dan bukan spesifikasi perangkat keras atau biaya implementasi oracle. Analisis kompleksitas mengukur kueri terhadap predikat pencarian. [S-4]</p>
+  <h4>Keterkaitan</h4><p>Prosedur ini memakai skala subbab A sebagai sasaran yang hendak dicapai secara adaptif. Analisis ekspektasi keberhasilannya dibahas pada subbab C. [S-4]</p>
+  <h4>Kesalahan umum</h4><p>Jangan memilih j = m secara seragam: rentang yang dimaksud berakhir pada m−1. Jangan menganggap peningkatan m mengungkap nilai M; algoritma hanya memperluas peluang mencoba skala yang sesuai. [S-4]</p>
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
+  <summary><h3>C. Pembuktian Kompleksitas Ekspektasi Kueri BBHT Tanpa Tahu M</h3></summary>
+  <p><strong>Catatan:</strong> Bangun intuisi batas ekspektasi dari perilaku rata-rata pengukuran ketika rentang iterasi telah melampaui skala rotasi yang relevan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grover: pencarian tak terstruktur O(sqrt(N)) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N)) dalam salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; dimensi hitung terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah grover: pencarian tak terstruktur O(sqrt(N)), dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — grover: pencarian tak terstruktur O(sqrt(N)) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grover: pencarian tak terstruktur O(sqrt(N)).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada grover: pencarian tak terstruktur O(sqrt(N)), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)) yang memuat grover: pencarian tak terstruktur O(sqrt(N)): diketahui dan ditanyakan ditulis lebih dulu, pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal diterapkan pada grover: pencarian tak terstruktur O(sqrt(N)) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grover: pencarian tak terstruktur O(sqrt(N)) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada grover: pencarian tak terstruktur O(sqrt(N)), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model grover: pencarian tak terstruktur O(sqrt(N))") dan subbab berikutnya ("Sejarah singkat pemahaman tentang grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model grover: pencarian tak terstruktur O(sqrt(N))" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada grover: pencarian tak terstruktur O(sqrt(N)) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (transmisi WKB antar dua titik balik klasik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Jelaskan mengapa pengacakan jumlah iterasi menyediakan peluang sukses yang memadai tanpa mengetahui θ, lalu hubungkan peluang per tahap dengan kompleksitas kueri total. [S-4]</p>
+  <h4>Poin bahasan</h4><p>Untuk M solusi, sin² θ = M/N. Iterasi Grover mengubah amplitudo solusi menurut sudut rotasi; memilih j secara seragam merata-ratakan efek fase. Ketika m telah melampaui skala 1/sin θ, peluang sukses rata-rata dalam tahap tersebut sekurang-kurangnya 1/2 dalam analisis BBHT. [S-4]</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan θ sebagai sudut yang memenuhi sin² θ = M/N. Nilai 1/sin θ berskala √(N/M) untuk M yang jauh lebih kecil daripada N. “Ekspektasi kueri” berarti rata-rata jumlah kueri oracle sampai algoritma menemukan dan memverifikasi solusi, dengan pengacakan tahap diperhitungkan. [S-4]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Karena m meningkat dengan faktor tetap λ = 6/5, algoritma mencapai rentang sebanding dengan 1/sin θ setelah biaya kumulatif yang berskala √(N/M). Kegagalan suatu tahap memicu tahap berikutnya, sementara peluang sukses yang memadai membatasi biaya pengulangan dalam ekspektasi. Batas atas yang dicantumkan untuk analisis ini ialah 4,5√(N/M) iterasi, dengan konstanta dan konvensi penghitungan mengikuti hasil BBHT. [S-4]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk M/N = 1/100, sin θ = 1/10 sehingga skala 1/sin θ adalah 10. Latihan: jelaskan mengapa batas tahap m yang lebih besar daripada skala ini memberi alasan untuk berhenti memperkecil peluang lewat pengacakan, bukan untuk terus memperbesar m tanpa batas. [S-4]</p>
+  <h4>Batas Cakupan</h4><p>Angka 4,5√(N/M) disajikan sebagai batas analisis kueri BBHT, bukan sebagai waktu dinding universal. Implementasi harus memperhitungkan biaya persiapan keadaan, pengukuran, dan verifikasi secara terpisah bila biaya tersebut relevan. [S-4]</p>
+  <h4>Keterkaitan</h4><p>Hasil ini memberi justifikasi kuantitatif bagi jadwal adaptif pada subbab B. Bab 13 memperluas pembahasan menuju amplifikasi dan estimasi amplitudo. [S-4] [S-5]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menafsirkan peluang rata-rata sekurang-kurangnya 1/2 sebagai jaminan sukses pada setiap pilihan j. Jangan pula menghilangkan kata “ekspektasi” saat menyatakan batas kueri. [S-4]</p>
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
+  <summary><h3>D. Deteksi Kasus Tanpa Solusi (M=0) dan Kriteria Penghentian</h3></summary>
+  <p><strong>Catatan:</strong> Bedakan pencarian yang memiliki solusi dari kasus tanpa solusi, dan tetapkan peran batas waktu serta pemeriksaan kandidat terukur.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grover: pencarian tak terstruktur O(sqrt(N)) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang grover: pencarian tak terstruktur O(sqrt(N)) dalam salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dimensi hitung terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: grover: pencarian tak terstruktur O(sqrt(N)) dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (grover: pencarian tak terstruktur O(sqrt(N))) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada grover: pencarian tak terstruktur O(sqrt(N)) bertumpu pada pakem cabang ini: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal grover: pencarian tak terstruktur O(sqrt(N)) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)) diambil kasus yang memuat grover: pencarian tak terstruktur O(sqrt(N)), lalu grover: pencarian tak terstruktur O(sqrt(N)) dikerjakan mengikuti pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grover: pencarian tak terstruktur O(sqrt(N)) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga grover: pencarian tak terstruktur O(sqrt(N)) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N))") dan subbab berikutnya ("Sintesis sementara mengenai grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai grover: pencarian tak terstruktur O(sqrt(N))" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai grover: pencarian tak terstruktur O(sqrt(N))", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)) dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Rancang aturan penghentian yang mencegah algoritma berulang tanpa akhir saat M = 0 serta memastikan keluaran yang diterima benar-benar solusi. [S-4]</p>
+  <h4>Poin bahasan</h4><p>Jika tidak ada solusi, amplifikasi tidak dapat menghasilkan keadaan yang memenuhi predikat. Algoritma karena itu memerlukan batas waktu berorde O(√N) untuk kasus tanpa solusi. Setiap kandidat hasil pengukuran harus diuji menggunakan predikat klasik f(x) = 1 sebelum diterima. [S-4]</p>
+  <h4>Definisi &amp; notasi</h4><p>M = 0 berarti tidak ada x dalam ruang pencarian yang memenuhi f(x) = 1. False positive adalah kandidat yang tampak sebagai keluaran pencarian tetapi tidak lolos verifikasi predikat; pemeriksaan f(x) mengeliminasi keluaran keliru dari hasil yang dilaporkan. [S-4]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan ambang jumlah percobaan atau kueri dengan skala O(√N) untuk memutuskan bahwa pencarian dihentikan tanpa solusi, sesuai kerangka BBHT. Pada setiap pengukuran, terima x hanya jika evaluasi f(x) menghasilkan 1. Jika ambang tercapai tanpa kandidat terverifikasi, laporkan bahwa prosedur berhenti tanpa menemukan solusi; jangan menyatakan bukti mutlak ketiadaan solusi dari satu kegagalan acak. [S-4]</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah kandidat terukur x menghasilkan f(x) = 0. Latihan: tentukan tindakan berikutnya dan jelaskan mengapa hasil itu tidak boleh dilaporkan sebagai solusi, sekalipun pengukuran berasal dari percobaan Grover. [S-4]</p>
+  <h4>Batas Cakupan</h4><p>Batas O(√N) menyatakan skala penghentian dalam model algoritmik, bukan uji deterministik yang memastikan M = 0 dalam semua keadaan. Jaminan yang tepat bergantung pada aturan penghentian dan probabilitas kegagalan yang ditetapkan. [S-4]</p>
+  <h4>Keterkaitan</h4><p>Aturan verifikasi melengkapi pemilihan j acak pada subbab B: pengacakan mengatur pencarian, sedangkan evaluasi f(x) menentukan validitas jawaban. [S-4]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan “belum menemukan solusi” dengan “tidak ada solusi” tanpa menyebut batas dan jaminan prosedur. Jangan menghapus verifikasi klasik setelah pengukuran. [S-4]</p>
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai grover: pencarian tak terstruktur O(sqrt(N))</h3></summary>
-
+  <summary><h3>E. Perbandingan Strategi Pengukuran Acak versus Pengulangan Tetap</h3></summary>
+  <p><strong>Catatan:</strong> Bandingkan strategi BBHT dengan pemakaian jumlah iterasi tetap, serta tempatkan fixed-point search sebagai pendekatan terkait, bukan identik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grover: pencarian tak terstruktur O(sqrt(N)) secara tepat dalam rangkaian salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)). Pada akhir subbab, pembaca sanggup membedakan grover: pencarian tak terstruktur O(sqrt(N)) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai grover: pencarian tak terstruktur O(sqrt(N)) dalam salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N))</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; dimensi hitung terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti grover: pencarian tak terstruktur O(sqrt(N)) sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (grover: pencarian tak terstruktur O(sqrt(N))) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur grover: pencarian tak terstruktur O(sqrt(N)) diringkas oleh pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi grover: pencarian tak terstruktur O(sqrt(N)) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grover: pencarian tak terstruktur O(sqrt(N)) dari awal sampai akhir: rumusan soal, penerapan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar pada grover: pencarian tak terstruktur O(sqrt(N)), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data grover: pencarian tak terstruktur O(sqrt(N)) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang grover: pencarian tak terstruktur O(sqrt(N)) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang grover: pencarian tak terstruktur O(sqrt(N))") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang grover: pencarian tak terstruktur O(sqrt(N))" sebagai bekal masuk; tanpa bekal itu, grover: pencarian tak terstruktur O(sqrt(N)) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang grover: pencarian tak terstruktur O(sqrt(N)) untuk dipakai pada bab berikutnya, "Studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grover: pencarian tak terstruktur O(sqrt(N)) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Timbang peluang sukses satu percobaan terhadap kinerja rata-rata beberapa percobaan, khususnya saat jumlah solusi tidak diketahui dan risiko osilasi menjadi penting. [S-4] [S-5]</p>
+  <h4>Poin bahasan</h4><p>Pengulangan dengan jumlah iterasi tetap dapat sangat efektif apabila M dan fase yang sesuai diketahui, tetapi ketidakcocokan jumlah putaran dapat membuat amplitudo solusi berosilasi dan menurunkan peluang ukur. BBHT menukar kepastian skala pada satu percobaan dengan pemilihan j acak dan biaya yang baik dalam ekspektasi. Fixed-point search, dalam kerangka yang sesuai, mengurangi risiko penurunan monotonik peluang sukses, tetapi memiliki rancangan dan asumsi tersendiri. [S-4] [S-5]</p>
+  <h4>Definisi &amp; notasi</h4><p>Strategi tetap menggunakan satu nilai k berulang kali; strategi acak mengambil j dari rentang yang berubah; fixed-point mengacu pada keluarga prosedur amplifikasi yang dirancang agar peluang keberhasilan meningkat secara terkendali dalam kondisi tertentu. Ketiganya tidak menjanjikan ukuran kinerja yang sama. [S-4] [S-5]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika M diketahui, pilih iterasi mendekati k* ≈ (π/4)√(N/M), lalu verifikasi kandidat. Jika M tidak diketahui, gunakan pengacakan j dan peningkatan m BBHT, sambil menilai biaya ekspektasi serta batas penghentian. Pilih fixed-point hanya setelah memeriksa model dan sasaran keberhasilannya; jangan menganggapnya sebagai pengulangan tetap biasa. [S-4] [S-5]</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalkan jumlah iterasi yang tepat tidak diketahui. Bandingkan dua rancangan: mengulang k yang sama pada semua percobaan, atau mengambil j acak dari rentang yang meningkat. Latihan: uraikan keuntungan dan kerugian tiap rancangan dari segi osilasi, peluang sukses per percobaan, dan ekspektasi kueri. [S-4] [S-5]</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan bersifat konseptual; nilai peluang dan biaya fixed-point bergantung pada konstruksi spesifik. Subbab ini tidak menyajikan turunan lengkap semua varian amplifikasi. [S-5]</p>
+  <h4>Keterkaitan</h4><p>Kesimpulan perbandingan menjadi jembatan menuju Bab 13, yang membahas amplifikasi amplitudo dan estimasi amplitudo kuantum secara lebih luas. [S-5]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa strategi acak selalu mengungguli strategi tetap; bila M diketahui, iterasi yang disetel tepat dapat lebih sesuai. Jangan pula menyebut fixed-point sebagai metode yang bebas asumsi atau identik dengan BBHT. [S-4] [S-5]</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata</h2></summary>
+<summary><h2>Bab 13: Amplifikasi Amplitudo dan Estimasi Amplitudo Kuantum (QAE)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menggeneralisasi pencarian Grover menjadi kerangka Brassard–Høyer–Mosca–Tapp (BHMT) untuk memperkuat amplitudo keadaan baik dan mengestimasinya. Prasyarat: Bab 12, Pencarian Multi-Solusi dan Jumlah Solusi M Tidak Diketahui. Lanjutan: Bab 14, Optimalitas Grover dan Batas Bawah Kompleksitas Kueri (BBBV).</p>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Algoritma Shor dan Algoritma Grover" (Bidang Fisika, cabang Fisika Kuantum, kelompok Informasi Kuantum dan Komputasi Kuantum). Isi bab bergerak melalui bukti, data, dan contoh pendukung implikasi kriptografi RSA dan AES; Penerapan implikasi kriptografi RSA dan AES pada kasus nyata; Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES; Salah tafsir yang lazim mengenai implikasi kriptografi RSA dan AES. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung implikasi kriptografi RSA dan AES</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan implikasi kriptografi RSA dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung implikasi kriptografi RSA pada subbab ini</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; dimensi hitung terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah implikasi kriptografi RSA dan AES, dibaca persis dalam pakem cabang Fisika Kuantum: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Unsur istilah yang menyusunnya (implikasi kriptografi RSA) diurai lebih dulu, sebab kekeliruan pada studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks implikasi kriptografi RSA dan AES.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada implikasi kriptografi RSA dan AES, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata yang memuat implikasi kriptografi RSA: diketahui dan ditanyakan ditulis lebih dulu, pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh diterapkan pada implikasi kriptografi RSA dan AES baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada implikasi kriptografi RSA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada implikasi kriptografi RSA dan AES, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata. Ruang subbab berikutnya ("Penerapan implikasi kriptografi RSA dan AES pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, implikasi kriptografi RSA dan AES meletakkan bekal bagi seluruh rangkaian studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata. Ke depan, hasilnya diteruskan ke "Penerapan implikasi kriptografi RSA dan AES pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan implikasi kriptografi RSA dan AES pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok implikasi kriptografi RSA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan implikasi kriptografi RSA dalam studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata</li>
-    <li>Pokok AES pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dimensi hitung terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: implikasi kriptografi RSA dan AES dipahami mengikuti pakem cabang Fisika Kuantum — QCD: kebebasan asimtotik dekat, kurungan warna jauh. Istilah penyusunnya — implikasi kriptografi RSA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada implikasi kriptografi RSA dan AES bertumpu pada pakem cabang ini: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal implikasi kriptografi RSA dan AES dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata diambil kasus yang memuat implikasi kriptografi RSA, lalu implikasi kriptografi RSA dan AES dikerjakan mengikuti pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data implikasi kriptografi RSA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga implikasi kriptografi RSA dan AES harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung implikasi kriptografi RSA dan AES") dan subbab berikutnya ("Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung implikasi kriptografi RSA dan AES" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata dengan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada implikasi kriptografi RSA dan AES, kekeliruan khas pembaca adalah tertukar antara implikasi kriptografi RSA dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan implikasi kriptografi RSA dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata</li>
-    <li>Pokok kegagalan model implikasi kriptografi RSA pada subbab ini</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; dimensi hitung terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: implikasi kriptografi RSA dan AES dipahami mengikuti pakem cabang Fisika Kuantum — qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Istilah penyusunnya — implikasi kriptografi RSA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada implikasi kriptografi RSA dan AES bertumpu pada pakem cabang ini: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal implikasi kriptografi RSA dan AES dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata diambil kasus yang memuat implikasi kriptografi RSA, lalu implikasi kriptografi RSA dan AES dikerjakan mengikuti pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data implikasi kriptografi RSA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga implikasi kriptografi RSA dan AES harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata. Ruang subbab sebelumnya ("Penerapan implikasi kriptografi RSA dan AES pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan implikasi kriptografi RSA dan AES pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata dengan pakem aturan emas Fermi untuk laju transisi terinduksi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai implikasi kriptografi RSA dan AES</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil implikasi kriptografi RSA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai implikasi kriptografi RSA dalam studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; dimensi hitung terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti implikasi kriptografi RSA dan AES sebagaimana dirumuskan pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Pembaca dikenalkan pada kosakata pokoknya — implikasi kriptografi RSA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur implikasi kriptografi RSA dan AES diringkas oleh pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi implikasi kriptografi RSA dan AES pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus implikasi kriptografi RSA dari awal sampai akhir: rumusan soal, penerapan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing pada implikasi kriptografi RSA dan AES, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data implikasi kriptografi RSA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang implikasi kriptografi RSA dan AES dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES") dan subbab berikutnya ("Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model implikasi kriptografi RSA dan AES" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil implikasi kriptografi RSA dan AES sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada implikasi kriptografi RSA dan AES rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait implikasi kriptografi RSA dan AES</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi kriptografi RSA dan AES secara tepat dalam rangkaian studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok implikasi kriptografi RSA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait implikasi kriptografi RSA dalam studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; dimensi hitung terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah implikasi kriptografi RSA dan AES, dibaca persis dalam pakem cabang Fisika Kuantum: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Istilah penyusunnya — implikasi kriptografi RSA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks implikasi kriptografi RSA dan AES.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada implikasi kriptografi RSA dan AES, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata yang memuat implikasi kriptografi RSA: diketahui dan ditanyakan ditulis lebih dulu, pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing diterapkan pada implikasi kriptografi RSA dan AES baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada implikasi kriptografi RSA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada implikasi kriptografi RSA dan AES, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai implikasi kriptografi RSA dan AES") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai implikasi kriptografi RSA dan AES" sebagai bekal masuk; tanpa bekal itu, implikasi kriptografi RSA dan AES kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: implikasi kriptografi RSA dan AES pada sistem nyata untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem transmisi WKB antar dua titik balik klasik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details>
+<summary><h3>A. Generalisasi Operator Grover untuk Algoritma Persiapan Keadaan A</h3></summary>
+<p><strong>Catatan:</strong> Transformasi Grover tidak mensyaratkan keadaan awal hasil gerbang Hadamard; sirkuit uniter A dapat menyiapkan keadaan yang amplitudonya hendak diperkuat. [S-5]</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan bagaimana refleksi pada keadaan awal yang disiapkan A menggantikan refleksi terhadap superposisi seragam. Pembaca diharapkan dapat mengenali subruang dua dimensi tempat iterasi bekerja dan memahami peran invers A. [S-5]</p>
+<h4>Poin bahasan</h4><p>Misalkan A menyiapkan |ψ⟩ = A|0⟩. Keadaan ini dapat mencakup register kerja serta ancila, dan tidak harus mempunyai amplitudo yang sama pada setiap basis. Pemisahan ruang ke keadaan baik dan buruk ditentukan oleh predikat yang diuji oracle fase Sχ. Refleksi S₀ terhadap |0⟩, dikonjugasikan oleh A, menjadi refleksi terhadap |ψ⟩. [S-5]</p>
+<h4>Definisi &amp; notasi</h4><p>Proyektor Πχ memilih subruang baik, dan Sχ = I − 2Πχ mengubah tanda komponen baik. Operator S₀ = I − 2|0⟩⟨0| mengubah tanda keadaan awal dasar. Dengan konvensi fase tersebut, operator iterasi ditulis Q = −A S₀ A⁻¹ Sχ. Untuk A uniter, A⁻¹ = A†. Tanda keseluruhan − hanya memberi fase global pada keadaan dan tidak memengaruhi hasil ukur. [S-5]</p>
+<h4>Rumus &amp; prosedur</h4><p>Persiapkan |ψ⟩ = A|0⟩, terapkan Sχ untuk menandai bagian baik, lalu terapkan A S₀ A⁻¹ beserta fase global sesuai definisi Q. Bila a = ⟨ψ|Πχ|ψ⟩, dapat ditulis |ψ⟩ = cos θ |ψ_buruk⟩ + sin θ |ψ_baik⟩ dengan a = sin²θ. Iterasi Q merotasi keadaan dalam bentang kedua komponen itu; setelah k iterasi, peluang baik menjadi sin²((2k+1)θ). [S-5]</p>
+<h4>Contoh &amp; latihan</h4><p>Anggap sirkuit A menyiapkan amplitudo baik sebesar 1/√5, sehingga a = 1/5. Tentukan θ dari sin²θ = 1/5, kemudian hitung peluang baik setelah satu iterasi menggunakan sin²(3θ). Latihan lanjutan: jelaskan mengapa mengganti A dengan transformasi uniter lain mengubah refleksi yang dibutuhkan, bukan definisi predikat baik. [S-5]</p>
+<h4>Batas Cakupan</h4><p>Analisis menganggap A dan A⁻¹ dapat dijalankan secara koheren serta oracle fase dapat diterapkan tanpa kesalahan. Biaya riil mencakup seluruh sirkuit tersebut, bukan hanya jumlah pemanggilan Q. [S-5]</p>
+<h4>Keterkaitan</h4><p>Kasus khusus A = H⊗n menghubungkan konstruksi ini dengan pencarian Grover pada ruang basis seragam. Bentuk umum ini menjadi landasan percepatan Monte Carlo dan estimasi amplitudo pada subbab berikutnya. [S-2] [S-5]</p>
+<h4>Kesalahan umum</h4><p>Jangan menyamakan S₀ dengan refleksi terhadap semua keadaan buruk; ia hanya merefleksikan keadaan dasar |0⟩. Refleksi terhadap keadaan yang disiapkan baru muncul setelah konjugasi oleh A dan A⁻¹. [S-5]</p>
 </details>
 
 <details>
-<summary><h2>Bab 18: Sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Algoritma Shor dan Algoritma Grover" (Bidang Fisika, cabang Fisika Kuantum, kelompok Informasi Kuantum dan Komputasi Kuantum). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem transmisi WKB antar dua titik balik klasik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; dimensi hitung terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem transmisi WKB antar dua titik balik klasik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; dimensi hitung terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem transmisi WKB antar dua titik balik klasik pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; kerangka kerja terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; kerangka kerja terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Informasi Kuantum dan Komputasi Kuantum. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: algoritma Shor dan Algoritma Grover dengan pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>B. Percepatan Kuadratik atas Algoritma Monte Carlo Klasik</h3></summary>
+<p><strong>Catatan:</strong> Amplifikasi amplitudo dapat mengangkat peluang keberhasilan awal p dengan jumlah iterasi berorde 1/√p, dibandingkan pengulangan klasik berorde 1/p. [S-5]</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengaitkan peluang sukses suatu prosedur acak dengan jumlah kueri yang diperlukan untuk memperoleh keluaran baik. Penekanan diberikan pada perbandingan kompleksitas dengan asumsi biaya satu pemanggilan prosedur dihitung secara setara. [S-5]</p>
+<h4>Poin bahasan</h4><p>Dalam pengulangan klasik independen, peluang gagal setelah r percobaan ialah (1 − p)ʳ; agar sukses berpeluang konstan, diperlukan r = O(1/p). Versi kuantum memuat prosedur dalam A, menandai hasil baik secara koheren, lalu menjalankan iterasi Q yang memutar amplitudo menuju subruang baik. [S-5]</p>
+<h4>Definisi &amp; notasi</h4><p>p adalah probabilitas memperoleh keadaan baik ketika prosedur awal dijalankan sekali, sehingga p = sin²θ. Sukses berarti pengukuran keluaran berada pada subruang yang ditandai. Biaya satu iterasi dinyatakan sebagai biaya A, A⁻¹, dan oracle penanda, bukan otomatis satu operasi elementer. [S-5]</p>
+<h4>Rumus &amp; prosedur</h4><p>Dengan p kecil, θ ≈ √p. Setelah k iterasi, peluang baik adalah sin²((2k+1)θ). Memilih k berorde 1/√p membawa amplitudo menuju peluang sukses konstan, sehingga kompleksitas kueri menjadi O(1/√p), sementara pengulangan klasik memerlukan O(1/p). Untuk p tidak diketahui, jadwal iterasi atau metode estimasi diperlukan agar pemilihan k tidak melampaui daerah rotasi yang menguntungkan. [S-5]</p>
+<h4>Contoh &amp; latihan</h4><p>Jika p = 1/10.000, pengulangan klasik membutuhkan sekitar sepuluh ribu percobaan untuk peluang sukses konstan, sedangkan skala iterasi kuantum berorde seratus. Angka ini membandingkan skala asimtotik, bukan menjamin waktu dinding yang sama. Latihan: tentukan pendekatan θ ≈ √p dan jumlah iterasi yang mendekati sudut π/4. [S-5]</p>
+<h4>Batas Cakupan</h4><p>Keuntungan kuadratik berlaku pada kompleksitas kueri di bawah akses koheren ke prosedur dan penanda. Ia tidak menghapus biaya membangun A, membalik A, koreksi galat, atau membaca keluaran. [S-5]</p>
+<h4>Keterkaitan</h4><p>Hasil ini memperluas gagasan pencarian Grover dari ruang pencarian seragam ke algoritma acak apa pun yang dapat dikemas sebagai persiapan keadaan dan pengujian keberhasilan. Penghitungan solusi memanfaatkan hubungan yang sama antara p dan fraksi solusi. [S-2] [S-5]</p>
+<h4>Kesalahan umum</h4><p>Percepatan bukan berarti setiap algoritma Monte Carlo otomatis menjadi lebih cepat dalam waktu praktik. Perbandingan harus memasukkan biaya oracle kuantum yang koheren dan jumlah operasi untuk menjalankan A serta inversnya. [S-5]</p>
 </details>
+
+<details>
+<summary><h3>C. Estimasi Amplitudo Kuantum (QAE) Menggunakan QPE atas Operator Q</h3></summary>
+<p><strong>Catatan:</strong> QAE memakai estimasi fase kuantum pada Q untuk menyimpulkan probabilitas a dari nilai eigen yang terkait dengan rotasi amplifikasi. [S-5]</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerangkan bagaimana estimasi fase mengubah pengukuran probabilitas menjadi persoalan mengestimasi sudut eigen. Pembaca juga akan membedakan galat estimasi amplitudo dari galat fase dan mengenali ketergantungan pada jumlah pemanggilan operator. [S-5]</p>
+<h4>Poin bahasan</h4><p>Keadaan awal memiliki komponen baik dengan peluang a = sin²θₐ. Pada subruang relevan, Q mempunyai nilai eigen e^(±i2θₐ). QPE mengestimasi fase, lalu pemetaan balik melalui sinus kuadrat menghasilkan taksiran a. Karena fase melingkar dan terdapat dua tanda eigen, keluaran perlu ditafsirkan dengan konvensi algoritma, bukan dianggap sebagai amplitudo bertanda. [S-5]</p>
+<h4>Definisi &amp; notasi</h4><p>M menyatakan resolusi atau skala sumber daya QPE dalam konstruksi QAE dasar, sedangkan ã adalah estimasi probabilitas a. θₐ dipilih pada rentang yang konsisten dengan a = sin²θₐ. Galat diukur sebagai |ã − a|. [S-5]</p>
+<h4>Rumus &amp; prosedur</h4><p>Siapkan A|0⟩ dan register fase, jalankan operasi Q terkendali dengan pangkat yang dibutuhkan QPE, ukur register fase, lalu konversikan estimasi fase menjadi ã. Jaminan galat bentuk dasar dapat dinyatakan |ã − a| ≤ 2π√(a(1−a))/M + π²/M² dengan peluang keberhasilan yang ditentukan oleh skema pengukuran dan analisisnya. Biaya kueri Q tumbuh sebanding dengan M pada implementasi standar. [S-5]</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk a = 1/4, sudut yang memenuhi sin²θₐ = 1/4 pada rentang utama ialah θₐ = π/6. Dengan nilai M tertentu, masukkan a ke suku galat untuk memperoleh batas |ã − a|. Latihan: jelaskan mengapa suku π²/M² tetap ada ketika a mendekati 0 atau 1. [S-5]</p>
+<h4>Batas Cakupan</h4><p>Batas galat tersebut tidak berdiri sendiri dari peluang keberhasilan dan konvensi QAE yang digunakan. Implementasi dengan perangkat terbatas, galat gerbang, dan biaya Q terkendali memerlukan analisis tambahan. [S-5]</p>
+<h4>Keterkaitan</h4><p>QAE mengubah amplifikasi yang semula dipakai untuk menemukan keadaan baik menjadi alat kuantitatif untuk mengukur bobotnya. Aplikasi menghitung jumlah solusi dan mengestimasi ekspektasi memanfaatkan interpretasi probabilitas yang sama. [S-5]</p>
+<h4>Kesalahan umum</h4><p>Nilai eigen e^(±i2θₐ) bukan probabilitas itu sendiri. Probabilitas diperoleh setelah fase diubah menjadi sudut dan dihitung melalui sin²θₐ; mengabaikan pemetaan ini menghasilkan interpretasi yang keliru. [S-5]</p>
+</details>
+
+<details>
+<summary><h3>D. Penghitungan Kuantum Perkiraan (Quantum Approximate Counting)</h3></summary>
+<p><strong>Catatan:</strong> Penghitungan perkiraan menggunakan estimasi amplitudo untuk menaksir banyaknya solusi tanpa memeriksa satu per satu seluruh ruang kandidat. [S-5] [S-7]</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menunjukkan hubungan antara fraksi solusi dan jumlah solusi dalam ruang berukuran N. Pembaca akan memahami batas makna “tanpa enumerasi”: algoritma tetap memerlukan oracle yang dapat mengenali solusi. [S-5]</p>
+<h4>Poin bahasan</h4><p>Untuk M solusi di antara N kandidat, persiapan seragam memberi probabilitas baik p = M/N. Estimator QAE menaksir p, kemudian hasilnya dikalikan N untuk memperoleh taksiran M. Prosedur ini menghindari enumerasi seluruh kandidat, tetapi bukan berarti tanpa akses atau biaya untuk mengevaluasi predikat solusi secara koheren. [S-5] [S-7]</p>
+<h4>Definisi &amp; notasi</h4><p>N adalah ukuran ruang pencarian, M jumlah elemen yang memenuhi predikat, dan p = M/N fraksi solusi. T adalah skala kueri amplifikasi atau estimasi. Galat pada fraksi dan galat pada jumlah berbeda dengan faktor N. [S-5]</p>
+<h4>Rumus &amp; prosedur</h4><p>Siapkan superposisi seragam atas N elemen, gunakan oracle fase untuk menandai solusi, lalu estimasi amplitudo p. Skala presisi fraksi solusi dapat ditulis O(√(M/N)/T) dalam rezim yang relevan; taksiran jumlah diperoleh dengan mengalikan hasil fraksi oleh N. Bentuk galat yang lebih lengkap dapat memuat suku tambahan berorde 1/T², terutama ketika M kecil. [S-5] [S-7]</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam ruang N = 1.000.000 dengan M = 100 solusi, p = 10⁻⁴. Estimasi p melalui QAE memberi pendekatan terhadap M tanpa menguji sejuta kandidat secara berurutan. Latihan: jelaskan perubahan skala presisi bila T digandakan, dengan mengabaikan suku galat orde lebih tinggi. [S-5]</p>
+<h4>Batas Cakupan</h4><p>Kinerja bergantung pada ketersediaan oracle predikat dan model biaya kueri. Bila evaluasi predikat mahal atau hanya tersedia secara klasik, keuntungan kueri tidak otomatis menjadi keuntungan waktu keseluruhan. [S-5] [S-7]</p>
+<h4>Keterkaitan</h4><p>Penghitungan perkiraan merupakan penerapan langsung QAE, sedangkan pencarian Grover menggunakan fraksi solusi untuk menentukan jumlah iterasi yang sesuai. Bab 12 membahas persoalan pencarian ketika jumlah solusi belum diketahui. [S-4] [S-5]</p>
+<h4>Kesalahan umum</h4><p>Jangan menyebut taksiran fraksi sebagai taksiran jumlah tanpa mengalikan dengan N. Selain itu, presisi fraksi yang baik tidak selalu berarti galat absolut jumlah kecil apabila ruang kandidat sangat besar. [S-5]</p>
+</details>
+
+<details>
+<summary><h3>E. Varian Pencarian Fixed-Point untuk Menghindari Over-Rotation</h3></summary>
+<p><strong>Catatan:</strong> Pencarian fixed-point mengganti refleksi bertanda π dengan rotasi fase selektif, sehingga keberhasilan dapat meningkat secara monoton tanpa memilih jumlah iterasi yang tepat untuk satu nilai p. [S-5]</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menguraikan cara menghadapi risiko over-rotation ketika peluang awal tidak diketahui secara presisi. Pembaca akan mengenali perbedaan antara pengulangan Grover standar dan rangkaian fase terpilih yang dirancang memberi batas bawah peluang sukses. [S-5]</p>
+<h4>Poin bahasan</h4><p>Iterasi standar merotasi keadaan pada bidang baik-buruk; setelah titik maksimum, iterasi tambahan menurunkan peluang sukses. Varian fixed-point menggunakan sudut fase yang dipilih pada refleksi terhadap keadaan awal dan subruang baik. Rangkaian tersebut dirancang agar peluang mencapai subruang sasaran tidak mengalami osilasi penurunan pada rentang parameter yang dijamin. [S-5]</p>
+<h4>Definisi &amp; notasi</h4><p>Q(φ, varphi) menyatakan iterasi yang memakai fase selektif φ dan varphi pada dua refleksi yang bersesuaian. P adalah ambang bawah peluang keberhasilan yang ditargetkan. Parameter fase dan panjang rangkaian ditentukan berdasarkan batas bawah informasi awal yang tersedia. [S-5]</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan batas bawah yang diketahui bagi peluang awal, pilih urutan fase selektif, kemudian terapkan rangkaian Q(φ, varphi) sesuai konstruksi fixed-point. Jaminan dinyatakan sebagai peluang keberhasilan sekurang-kurangnya P pada rentang asumsi algoritma, dengan konvergensi monoton terhadap penambahan tingkat rangkaian dalam konstruksi tersebut. Fase tidak dapat dipilih sembarang; jaminan bergantung pada urutan yang dirancang. [S-5]</p>
+<h4>Contoh &amp; latihan</h4><p>Misalkan hanya diketahui bahwa p melampaui suatu ambang positif, tetapi nilai tepatnya tidak tersedia. Bandingkan strategi memilih jumlah iterasi Grover berdasarkan tebakan p dengan strategi fixed-point yang menargetkan P. Latihan: uraikan mengapa batas bawah pada p tetap dibutuhkan untuk menentukan sumber daya rangkaian. [S-5]</p>
+<h4>Batas Cakupan</h4><p>Metode ini tidak menjamin biaya optimal untuk setiap distribusi peluang, dan rangkaian fase selektif dapat membutuhkan lebih banyak operasi daripada satu pilihan iterasi Grover yang tepat. Jaminan monoton juga berlaku dalam kondisi dan konstruksi yang dinyatakan, bukan untuk semua urutan fase. [S-5]</p>
+<h4>Keterkaitan</h4><p>Varian fixed-point melengkapi metode pencarian dengan jumlah solusi tak diketahui, tetapi tujuannya berbeda: menghindari penurunan peluang akibat over-rotation, bukan selalu mengestimasi jumlah solusi secara eksplisit. [S-4] [S-5]</p>
+<h4>Kesalahan umum</h4><p>Jangan menafsirkan “fixed-point” sebagai tidak adanya parameter atau kebutuhan sumber daya. Metode tetap membutuhkan batas informasi awal dan pemilihan fase yang mengikuti konstruksi matematisnya. [S-5]</p>
+</details>
+
+<details>
+<summary><h3>F. Aplikasi Amplifikasi Amplitudo pada Keuangan dan Integrasi Numerik</h3></summary>
+<p><strong>Catatan:</strong> Estimasi amplitudo dapat mempercepat pengukuran ekspektasi yang biasanya dihitung dengan Monte Carlo, dengan syarat sampel dan fungsi nilai dapat disiapkan serta dievaluasi secara koheren. [S-5]</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan hubungan antara estimasi ekspektasi, pengodean nilai sebagai amplitudo, dan kebutuhan presisi. Contoh konteks meliputi integrasi numerik serta estimasi besaran finansial yang dapat dinyatakan sebagai nilai harapan. [S-5]</p>
+<h4>Poin bahasan</h4><p>Metode Monte Carlo klasik memperkirakan ekspektasi dengan rerata sampel; untuk galat aditif ε dan asumsi varians terkendali, jumlah sampel berorde O(1/ε²). QAE mengodekan informasi tentang nilai atau peristiwa ke dalam amplitudo, lalu mengestimasi amplitudo dengan skala kueri berorde O(1/ε). Keuntungan ini adalah perbandingan kompleksitas kueri, bukan jaminan percepatan menyeluruh untuk seluruh alur kerja finansial. [S-5]</p>
+<h4>Definisi &amp; notasi</h4><p>ε adalah toleransi galat aditif pada ekspektasi yang hendak dihitung. Fungsi nilai harus diskalakan ke rentang yang dapat direpresentasikan sebagai probabilitas atau amplitudo, dengan transformasi yang diketahui. Biaya oracle mencakup persiapan distribusi, evaluasi fungsi, dan operasi invers yang diperlukan. [S-5]</p>
+<h4>Rumus &amp; prosedur</h4><p>Siapkan superposisi atas variabel acak, hitung fungsi nilai secara koheren, lalu gunakan pengodean amplitudo yang sesuai untuk merepresentasikan ekspektasi ternormalisasi. Jalankan QAE dan ubah estimasi amplitudo kembali ke satuan besaran sasaran. Dalam kondisi model dan galat yang sebanding, kompleksitas kueri kuantum berorde O(1/ε), dibandingkan O(1/ε²) sampel klasik untuk galat Monte Carlo. [S-5]</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk integrasi numerik suatu fungsi terbatas terhadap distribusi yang dapat disiapkan, anggap nilai fungsi telah dinormalisasi ke rentang yang sah bagi pengodean amplitudo. Susun tahapan oracle yang menyiapkan sampel dan mengodekan nilai tersebut. Latihan: identifikasi komponen biaya yang dapat membuat pemanggilan kuantum lebih mahal daripada satu sampel klasik. [S-5]</p>
+<h4>Batas Cakupan</h4><p>Perbandingan orde kompleksitas mengasumsikan akses koheren yang efisien dan model galat yang sesuai; biaya normalisasi, kedalaman sirkuit, koreksi galat, serta pemuatan data dapat mengubah manfaat praktis. Penerapan pada masalah keuangan memerlukan validasi model risiko dan interpretasi hasil di luar analisis kueri. [S-5]</p>
+<h4>Keterkaitan</h4><p>Aplikasi ini memakai QAE sebagai mesin estimasi, bukan sebagai algoritma faktorisasi. Karena itu, percepatan estimasi ekspektasi perlu dibedakan dari konsekuensi Shor terhadap kriptografi atau dari pencarian Grover terhadap ruang kandidat. [S-1] [S-5]</p>
+<h4>Kesalahan umum</h4><p>Jangan menyamakan O(1/ε) dengan waktu eksekusi yang selalu lebih pendek. Klaim tersebut merujuk pada skala kueri dalam asumsi tertentu; persiapan data, evaluasi fungsi, dan galat implementasi harus ikut diperhitungkan. [S-5]</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 14: Optimalitas Grover dan Batas Bawah Kompleksitas Kueri (BBBV)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan batas bawah kompleksitas kueri untuk pencarian tanpa struktur tambahan: algoritma kuantum memerlukan Ω(√N) kueri dalam kasus terburuk. Hasil tersebut menunjukkan bahwa Grover optimal secara asimtotik untuk model pencarian oracle, bukan bahwa setiap masalah pencarian berstruktur memiliki batas yang sama. Prasyarat: Bab 13, Amplifikasi Amplitudo dan Estimasi Amplitudo Kuantum (QAE). Lanjutan: Bab 15, Konstruksi Oracle Praktis dan Arsitektur Sirkuit Grover. [S-2] [S-3] [S-4]</p>
+
+  <details>
+  <summary><h3>A. Metode Hibrida Bennett-Bernstein-Brassard-Vazirani (BBBV 1997)</h3></summary>
+  <p><strong>Catatan:</strong> Argumen hibrida membandingkan evolusi algoritma pada oracle tanpa solusi dengan evolusi ketika indeks y ditandai. Perubahan keadaan dibatasi oleh bobot kueri algoritma pada indeks itu, bukan oleh jumlah basis yang ada dalam superposisi semata. [S-3]</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Merumuskan cara mengukur pengaruh satu indeks bertanda terhadap keadaan algoritma setelah T kueri. Mahasiswa membedakan keadaan acuan |ψ_t⟩ dari keadaan |ψ_t^y⟩ yang memakai oracle dengan solusi y, serta menjelaskan mengapa sedikit bobot kueri pada y membatasi perubahan keadaan. [S-3]</p>
+  <h4>Poin bahasan</h4><p>Algoritma dijalankan dengan oracle acuan yang tidak menandai indeks dan dengan oracle y yang menandainya. Antara kueri, kedua evolusi menerapkan operasi uniter yang sama; perbedaan muncul pada operasi oracle. Jika q_y(t) adalah probabilitas mengajukan kueri pada y dalam evolusi acuan sebelum kueri ke-t, maka perubahan norma L2 pada langkah itu dibatasi oleh 2√q_y(t). Penjumlahan batas langkah demi langkah memberi batas hibrida. [S-3]</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan |ψ_t⟩ untuk keadaan tepat sebelum kueri ke-t pada evolusi acuan, dan |ψ_t^y⟩ untuk keadaan pada waktu yang sama ketika oracle menandai y. q_y(t) ialah massa probabilitas register kueri pada nilai y dalam |ψ_t⟩. Dengan konvensi oracle fase untuk pencarian, jarak keadaan memenuhi ‖|ψ_T⟩ − |ψ_T^y⟩‖₂ ≤ ∑_{t=1}^{T} 2√q_y(t). Pilihan konvensi kueri dapat mengubah faktor konstan, tetapi tidak mengubah orde batas bawah. [S-3]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Mulai dari keadaan awal yang sama. Untuk setiap t, sisipkan dan kurangi evolusi yang hanya berbeda pada kueri ke-t; operasi uniter bersama mempertahankan norma, sedangkan selisih oracle hanya bekerja pada komponen dengan register kueri y. Karena norma komponen itu √q_y(t), kontribusinya paling besar 2√q_y(t). Terapkan ketaksamaan segitiga berulang kali hingga langkah T untuk memperoleh batas hibrida di atas. [S-3]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk latihan, misalkan q_y(t)=1/N pada setiap langkah. Turunkan batas ‖|ψ_T⟩ − |ψ_T^y⟩‖₂ ≤ 2T/√N. Jelaskan mengapa batas ini menjadi informatif saat T jauh lebih kecil daripada √N, dan mengapa batas norma tersebut saja belum menetapkan probabilitas keluaran tanpa menghubungkannya dengan pengukuran akhir. [S-3]</p>
+  <h4>Batas Cakupan</h4><p>Argumen ini membuktikan batas dalam model kueri dan memerlukan perhatian pada definisi oracle, waktu pengukuran, serta normalisasi keadaan. Argumen tersebut tidak langsung menghitung biaya gerbang untuk membangun oracle, dan tidak menetapkan batas yang sama bagi masalah dengan struktur yang dapat dieksploitasi. [S-3]</p>
+  <h4>Keterkaitan</h4><p>Metode hibrida menjadi bahan utama untuk membatasi kemampuan pencarian oracle pada Subbab B. Berbeda dari analisis rotasi bidang Grover pada bab sebelumnya, pendekatan ini membandingkan dua komputasi yang oracle-nya berbeda. [S-2] [S-3]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan |ψ_t⟩ dengan |ψ_t^y⟩: keduanya berasal dari oracle berbeda. Jangan pula mengganti q_y(t) dengan 1/N tanpa alasan; nilai seragam hanya berlaku pada keadaan atau algoritma tertentu. Batas L2 adalah pernyataan tentang keadaan, bukan otomatis persamaan bagi peluang sukses. [S-3]</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Pembuktian Batas Bawah Ω(√N) untuk Pencarian Oracle</h3></summary>
+  <p><strong>Catatan:</strong> Prinsip pigeonhole pada bobot kueri menunjukkan bahwa untuk banyak pilihan indeks y, algoritma tidak cukup sering menanyakan lokasi solusi. Jika algoritma harus berhasil untuk setiap y, keadaan akhir tetap harus cukup berbeda dari keadaan tanpa solusi. Kedua tuntutan itu memaksa jumlah kueri berskala √N. [S-3] [S-4]</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyusun bukti bahwa pencarian satu item bertanda di antara N kemungkinan memerlukan T ≥ c√N kueri untuk suatu konstanta positif c dalam model kueri dengan galat terbatas. Dengan demikian, jumlah kueri O(log N) tidak mencukupi pada kasus terburuk. [S-3]</p>
+  <h4>Poin bahasan</h4><p>Pada setiap waktu t, jumlah q_y(t) atas seluruh indeks y adalah satu, sebab register kueri memiliki distribusi probabilitas yang ternormalisasi. Karena itu, jumlah bobot kueri sepanjang T langkah yang dirata-ratakan atas y tidak melebihi T/N. Penggunaan batas hibrida dan ketaksamaan Cauchy–Schwarz mengubah rata-rata tersebut menjadi batas perubahan keadaan berorde T/√N. Keberhasilan bounded-error mengharuskan perubahan yang konstan untuk membedakan kasus tanpa solusi dari kasus dengan solusi. [S-3]</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan N kemungkinan lokasi, tepat satu lokasi y ditandai, dan algoritma membuat T kueri. q_y(t) menyatakan bobot kueri pada y dalam evolusi acuan. Untuk setiap t berlaku ∑_{y=0}^{N−1} q_y(t)=1, sehingga ∑_y∑_{t=1}^{T}q_y(t)=T. Batas bawah ditulis T ≥ c√N, dengan c bergantung pada ambang galat dan konvensi model. [S-3] [S-4]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rata-rata atas y memberi (1/N)∑_y∑_t q_y(t)=T/N. Dari Cauchy–Schwarz, (1/N)∑_y∑_t√q_y(t) ≤ √(T/N · T)=T/√N. Batas hibrida lalu membatasi jarak keadaan rata-rata oleh 2T/√N. Jika algoritma memiliki peluang sukses terpisah secara konstan antara kasus tanpa solusi dan kasus solusi y, jarak yang relevan tidak dapat menuju nol; akibatnya T harus sekurang-kurangnya c√N. [S-3]</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil T=log N. Substitusi ke batas perubahan keadaan menghasilkan skala 2 log N/√N, yang menuju nol ketika N membesar; hal ini bertentangan dengan pemisahan konstan yang dibutuhkan algoritma pencarian berpeluang sukses tetap. Latihan: tunjukkan bagaimana konstanta c berubah jika ambang galat algoritma diperketat, tanpa mengubah ketergantungan asimtotik pada N. [S-3]</p>
+  <h4>Batas Cakupan</h4><p>Kesimpulan berlaku untuk pencarian oracle buta dengan satu solusi dan kueri yang dihitung sebagai satuan biaya. Untuk M solusi, pencarian kuantum memiliki skala kueri yang bergantung pada N/M; kasus tanpa solusi dan jumlah solusi tak diketahui memerlukan formulasi algoritma serta analisis tersendiri. [S-4]</p>
+  <h4>Keterkaitan</h4><p>Hasil ini berpasangan dengan batas atas Grover yang memakai O(√N) kueri, sehingga kompleksitas pencarian oracle satu solusi adalah Θ(√N). Subbab C memperhalus perbandingan dari orde asimtotik menuju konstanta dan peluang sukses tertentu. [S-2] [S-3] [S-4]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan T ≥ √N dengan konstanta universal tanpa menetapkan model serta galat. Pernyataan O(log N) mustahil berlaku bagi pencarian oracle tak berstruktur dengan galat terbatas, bukan bagi setiap tugas yang kebetulan memiliki N kemungkinan. [S-3]</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Ketatnya Konstanta Optimal (π/4)√N oleh Zalka dan BBHT</h3></summary>
+  <p><strong>Catatan:</strong> Untuk satu solusi dan N besar, jumlah iterasi Grover yang mendekati (π/4)√N mencapai peluang sukses tinggi. Hasil optimalitas menunjukkan bahwa konstanta utama ini tidak dapat diperbaiki dalam model pencarian kueri yang sesuai. Perbandingan angka seperti selisih sekitar 2,62% hanya bermakna jika kasus, peluang sukses, serta ukuran efisiensinya disebutkan. [S-4]</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan arti optimalitas konstanta utama Grover dan membedakan jaminan untuk jumlah solusi diketahui dari strategi ketika jumlah solusi tidak diketahui. Mahasiswa tidak menafsirkan angka 2,62% sebagai keunggulan atau kerugian universal tanpa menetapkan konvensi pembanding. [S-4]</p>
+  <h4>Poin bahasan</h4><p>Dalam ruang dua dimensi yang dibentang oleh komponen bertanda dan tidak bertanda, keadaan awal membentuk sudut θ dengan komponen bertanda, dengan sin²θ=1/N untuk satu solusi. Setiap iterasi Grover memutar keadaan sebesar 2θ. Iterasi yang membawa keadaan dekat sasaran memerlukan sekitar π/(4θ), yang asimtotik terhadap (π/4)√N. Zalka membuktikan optimalitas pencarian kuantum pada tingkat konstanta untuk model dan sasaran keberhasilan yang ditetapkan; BBHT mengembangkan strategi pencarian, termasuk ketika jumlah solusi tidak diketahui. [S-4]</p>
+  <h4>Definisi &amp; notasi</h4><p>N ialah ukuran ruang pencarian, M jumlah solusi, θ memenuhi sin²θ=M/N, dan k jumlah iterasi Grover. Untuk M=1, θ≈1/√N dan k≈π/(4θ)≈(π/4)√N. Istilah “optimalitas asimtotik eksak” di sini merujuk pada konstanta utama dalam jumlah kueri untuk model pencarian yang dianalisis, bukan kesamaan setiap hitungan hingga atau setiap implementasi sirkuit. [S-4]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Peluang sukses setelah k iterasi adalah sin²((2k+1)θ). Pilih k agar (2k+1)θ mendekati π/2; untuk satu solusi, ini menghasilkan k sekitar (π/4)√N, dengan pembulatan bilangan bulat dan koreksi orde lebih rendah. Pada kasus M tak diketahui, prosedur BBHT memilih jumlah iterasi secara bertahap dan mengulang pengujian kandidat; biaya ekspektasinya tetap berskala √(N/M) ketika ada M solusi. [S-4]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk N besar dan satu solusi, hitung perkiraan iterasi menggunakan k≈(π/4)√N, lalu bandingkan dengan metode klasik yang memeriksa lokasi secara acak. Diskusikan klaim selisih efisiensi sekitar 2,62% hanya setelah pembanding dibatasi pada kasus dan metrik tertentu; jangan menganggapnya sebagai perubahan konstanta Grover atau sebagai angka yang berlaku bagi semua N dan M. [S-4]</p>
+  <h4>Batas Cakupan</h4><p>Formula sudut mengasumsikan oracle pencarian ideal dan refleksi yang dapat diterapkan sesuai model. Biaya persiapan keadaan, evaluasi fungsi, koreksi galat, dan pembulatan iterasi tidak tercakup dalam konstanta kueri tersebut. [S-4] [S-7]</p>
+  <h4>Keterkaitan</h4><p>Subbab B menetapkan batas bawah Ω(√N), sedangkan analisis ini memperlihatkan kecocokan konstanta utama untuk pencarian satu solusi. Bab 13 membahas amplifikasi amplitudo yang menggeneralisasi gagasan rotasi tersebut. [S-4] [S-5]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap menjalankan tepat k≈(π/4)√N iterasi selalu memberi peluang sukses satu untuk N berhingga. Jangan pula menyamakan batas kueri optimal Zalka dengan biaya waktu total atau dengan kinerja strategi untuk semua jumlah solusi yang tak diketahui. [S-4] [S-7]</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Mengapa Grover Tidak Membuktikan NP berada di dalam BQP</h3></summary>
+  <p><strong>Catatan:</strong> Grover mempercepat pencarian melalui ruang kandidat yang diakses sebagai oracle, tetapi percepatan kueri kuadratik tidak otomatis memberi algoritma polinomial untuk setiap masalah NP. Hasil relativisasi BBBV menunjukkan keterbatasan argumen oracle: terdapat pemisahan relatif terhadap oracle acak, bukan bukti pemisahan tanpa oracle bagi kelas kompleksitas biasa. [S-3]</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan pencarian buta dari pemanfaatan struktur internal suatu masalah, serta menerangkan mengapa algoritma Grover tidak membuktikan NP ⊆ BQP. Mahasiswa dapat membaca notasi relativisasi tanpa mengubahnya menjadi klaim tak bersyarat tentang BQP dan NP. [S-3]</p>
+  <h4>Poin bahasan</h4><p>Untuk masalah keputusan dengan sertifikat, pencarian kuantum dapat mengurangi jumlah evaluasi kandidat dari skala N menjadi skala √N, tetapi bila N eksponensial terhadap ukuran masukan, √N tetap eksponensial. Lebih jauh, menemukan sertifikat melalui oracle tidak dengan sendirinya menyediakan cara efisien membangun atau mengevaluasi predikat kandidat. Pemisahan oracle acak yang dibahas BBBV menyatakan, dalam formulasi lazim, bahwa NP^A tidak terkandung dalam BQP^A untuk oracle acak A dengan probabilitas satu. [S-3]</p>
+  <h4>Definisi &amp; notasi</h4><p>BQP adalah kelas bahasa yang diputuskan algoritma kuantum waktu polinomial dengan galat terbatas; NP adalah kelas bahasa dengan sertifikat yang dapat diverifikasi secara klasik dalam waktu polinomial. A menandai oracle, sehingga BQP^A dan NP^A adalah kelas relatif terhadap oracle yang sama. Pemisahan relatif berarti ada model oracle yang menggagalkan suatu pembuktian relativisasi; hal itu tidak menyatakan BQP ≠ NP secara tak bersyarat. [S-3]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika ruang sertifikat berukuran 2^{p(n)}, pencarian kuantum generik membutuhkan skala kueri 2^{p(n)/2}, yang masih bukan polinomial dalam n untuk p(n) positif. Untuk menilai klaim kompleksitas, tentukan ukuran ruang pencarian, biaya verifikasi, akses terhadap struktur, lalu tanyakan apakah argumen tetap berlaku ketika semua mesin diberi oracle A. Pemisahan oracle menghalangi pembuktian yang hanya memakai sifat relativistik tersebut, tetapi tidak menutup pembuktian nonrelativistik. [S-3]</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalkan sertifikat memiliki p(n) bit dan satu kueri memeriksa apakah sertifikat memenuhi predikat. Bandingkan 2^{p(n)} pemeriksaan klasik dengan skala 2^{p(n)/2} kueri kuantum. Jelaskan mengapa percepatan kuadratik ini tidak menjadi batas polinomial, lalu nyatakan dengan tepat makna pemisahan NP^A ⊄ BQP^A relatif terhadap oracle acak. [S-3]</p>
+  <h4>Batas Cakupan</h4><p>Argumen oracle tidak menetapkan hubungan akhir antara BQP dan NP tanpa relativisasi. Ia juga tidak menilai algoritma yang mengeksploitasi struktur matematis spesifik yang tidak terwakili oleh pencarian buta. [S-3]</p>
+  <h4>Keterkaitan</h4><p>Subbab ini menempatkan optimalitas Grover pada ruang lingkup yang tepat: pencarian oracle, bukan penyelesaian otomatis seluruh masalah NP. Pembahasan biaya oracle pada Subbab E menunjukkan satu alasan tambahan mengapa kompleksitas kueri perlu dibedakan dari biaya komputasi nyata. [S-3]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menulis NP^A ⊄ BQP^A seolah-olah sama dengan NP ⊄ BQP tanpa oracle. Jangan pula menyimpulkan bahwa Grover menyelesaikan masalah NP dalam waktu polinomial hanya karena jumlah kueri turun secara kuadratik. [S-3]</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Batas Percepatan Ketika Biaya Oracle f(x) Tidak Konstan</h3></summary>
+  <p><strong>Catatan:</strong> Model kueri menghitung setiap pemanggilan oracle sebagai satu langkah, tetapi sirkuit nyata harus menghitung f(x), mengodekan hasilnya secara reversibel, dan biasanya membalikkan komputasi sementara. Jika evaluasi oracle mahal, pengurangan jumlah kueri tidak sama dengan pengurangan biaya total sebesar faktor yang sama. [S-3] [S-7]</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memasukkan biaya evaluasi fungsi ke dalam penilaian percepatan Grover. Mahasiswa membandingkan kompleksitas kueri dengan kedalaman rangkaian dan mengidentifikasi kondisi ketika percepatan kuadratik tetap bermakna pada biaya riil. [S-3] [S-7]</p>
+  <h4>Poin bahasan</h4><p>Oracle pencarian dapat ditulis sebagai transformasi reversibel yang menandai kandidat berdasarkan f(x), misalnya dengan fase (−1)^{f(x)}. Pembangunan oracle biasanya memerlukan rangkaian untuk menghitung f, menggunakan hasilnya, lalu membersihkan register kerja. Jika satu oracle memiliki kedalaman D_f dan Grover memerlukan k kueri, kontribusi kedalaman oracle kira-kira kD_f, di luar refleksi, persiapan, dan overhead perangkat keras. [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>D_f menyatakan kedalaman sirkuit reversibel untuk evaluasi f, sedangkan k jumlah kueri oracle. Dalam model biaya sederhana, biaya oracle total adalah k × depth(O_f), dengan depth(O_f) mencakup komputasi f serta operasi terkait yang diwajibkan implementasi. Jika seluruh rangkaian lain memiliki kedalaman D_lain, kedalaman total kira-kira kD_f + D_lain; ukuran gerbang dan kebutuhan ancilla merupakan metrik tambahan. [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan pencarian klasik yang memerlukan sekitar N evaluasi f dengan Grover yang memerlukan sekitar √N evaluasi f. Bila tiap evaluasi berbiaya D_f yang sama dan overhead lain tidak dominan, biaya dominan berubah dari ND_f menjadi √N D_f, sehingga percepatan kuadratik tetap tampak. Namun, jika D_f bertambah terhadap ukuran masukan atau refleksi dan kontrol mendominasi, evaluasi total harus memasukkan semua suku biaya, bukan hanya k. [S-3] [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk fungsi verifikasi dengan kedalaman D_f(n), tuliskan perkiraan kedalaman pencarian sebagai (π/4)√N · D_f(n) + D_lain(n). Bandingkan dengan pemindaian klasik berbiaya sekitar N·D_f(n). Latihan: jelaskan mengapa faktor D_f yang sama tidak menghapus percepatan relatif, tetapi tetap dapat membuat kedua metode mahal jika D_f sendiri tumbuh cepat. [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Model kedalaman mengabaikan rincian seperti konektivitas, waktu gerbang, koreksi galat, paralelisme, dan biaya memori. Untuk membandingkan implementasi fisik, semua itu perlu dimasukkan; jumlah kueri saja bukan ukuran lengkap sumber daya. [S-7]</p>
+  <h4>Keterkaitan</h4><p>Bab 15 membangun oracle praktis dan sirkuit Grover, sehingga model abstrak k kueri di sini akan diterjemahkan menjadi gerbang dan kedalaman. Analisis kompleksitas oracle juga melengkapi batas BBBV dengan memisahkan batas informasi dari biaya pelaksanaan. [S-3] [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut satu kueri sebagai operasi berbiaya nol pada perangkat nyata. Jangan pula menyimpulkan percepatan total √N secara otomatis tanpa menghitung evaluasi reversibel f, pembalikan komputasi, refleksi, dan sumber daya rangkaian lainnya. [S-7]</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 15: Konstruksi Oracle Praktis dan Arsitektur Sirkuit Grover</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengubah predikat Boolean menjadi oracle fase reversibel, lalu menilai kebutuhan qubit kerja, gerbang, dan kedalaman sirkuit. Estimasi biaya bergantung pada pilihan sintesis, dekomposisi gerbang, serta ketersediaan ancilla. Prasyarat: Bab 14, Optimalitas Grover dan Batas Bawah Kompleksitas Kueri (BBBV). Lanjutan: Bab 16, Implikasi Grover terhadap Kriptografi Simetris dan Fungsi Hash.</p>
+
+<details>
+<summary><h3>A. Sintesis Oracle Boolean ke Gerbang Toffoli, CNOT, dan X</h3></summary>
+<p><strong>Catatan:</strong> Inti subbab ini ialah merealisasikan predikat tanpa menghilangkan informasi yang diperlukan untuk membalik komputasi. Konvensi polaritas literal menentukan letak gerbang X.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Merumuskan pemetaan dari fungsi Boolean f(x) ke rangkaian reversibel yang bertindak sebagai U<sub>f</sub>|x⟩|y⟩ = |x⟩|y ⊕ f(x)⟩. Dengan ancilla fase |−⟩ = (|0⟩ − |1⟩)/√2, operasi ini memberi faktor (−1)<sup>f(x)</sup> pada |x⟩ melalui kickback fase [S-7].</p>
+<h4>Poin bahasan</h4><p>Untuk f dalam bentuk CNF, hitung nilai tiap klausa ke register kerja, gabungkan hasil klausa, gunakan hasilnya untuk mengubah qubit target, kemudian jalankan rangkaian kerja secara terbalik. Untuk DNF, tiap suku konjungtif dapat dihitung sebagai penanda suku, lalu penanda-penanda digabungkan dengan operasi OR reversibel. Gerbang X membalik polaritas literal; CNOT menyalin bit secara terkendali ke target; Toffoli merealisasikan AND terkendali pada bit target yang sesuai [S-7].</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk literal x<sub>i</sub>, komplemennya ¬x<sub>i</sub> direpresentasikan dengan X sebelum dan sesudah pemakaian kontrol. Klausa C<sub>j</sub> adalah disjungsi literal, sedangkan CNF f(x) = ∧<sub>j</sub>C<sub>j</sub>. Ancilla bersih dimulai pada |0⟩ dan wajib dipulihkan ke |0⟩; target y memuat hasil XOR, bukan salinan yang dibuat dengan menghapus masukan [S-7].</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun rangkaian U<sub>compute</sub> yang menghitung klausa ke ancilla, gabungkan penanda klausa menjadi f(x), lalu terapkan CNOT atau operasi terkendali yang membalik y bila f(x)=1. Setelah itu jalankan U<sub>compute</sub><sup>†</sup>. Urutan U<sub>compute</sub> → U<sub>target</sub> → U<sub>compute</sub><sup>†</sup> membersihkan ancilla dan mempertahankan reversibilitas. Untuk oracle fase, siapkan y dalam |−⟩; periksa bahwa tanda yang timbul adalah (−1)<sup>f(x)</sup> [S-7].</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk f(a,b,c)=(a∨¬b)∧c, bentuk penanda klausa pertama dengan membalik b sementara, terapkan OR reversibel, lalu gabungkan penanda tersebut dengan c melalui operasi AND terkendali. Latihan: tulis urutan compute–target–uncompute untuk fungsi yang sama, dengan semua ancilla kembali ke |0⟩ bagi setiap masukan komputasional [S-7].</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan biaya minimum untuk setiap fungsi Boolean. Jumlah Toffoli dan ancilla bergantung pada faktorisasi, penggabungan subekspresi, serta himpunan gerbang dasar yang dipilih [S-7].</p>
+<h4>Keterkaitan</h4><p>Oracle reversibel menjadi blok penanda pada iterasi Grover. Dekomposisi operasi dengan banyak kontrol dibahas pada Subbab B; pengujian seluruh klausa SAT diterapkan pada Subbab C [S-2], [S-7].</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang kerap terjadi ialah menghapus register perantara tanpa uncomputation, sehingga informasi masukan tertinggal pada ancilla dan mengganggu interferensi. Jangan menganggap gerbang AND klasik dapat diterapkan langsung sebagai operasi reversibel tanpa target atau ruang kerja tambahan [S-7].</p>
+</details>
+
+<details>
+<summary><h3>B. Dekomposisi Multi-Controlled Z (MCZ) Tanpa dan Dengan Ancilla</h3></summary>
+<p><strong>Catatan:</strong> MCZ memberi fase −1 hanya ketika seluruh kontrol bernilai 1. Pilihan dekomposisi perlu menyebutkan secara eksplisit apakah ancilla bersih atau kotor tersedia.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan cara membangun MCZ dari gerbang elementer dan bagaimana ruang kerja memengaruhi jumlah gerbang serta kedalaman. Estimasi asimtotik tidak menggantikan spesifikasi biaya untuk pustaka gerbang dan perangkat keras tertentu [S-7].</p>
+<h4>Poin bahasan</h4><p>MCZ ekuivalen dengan Toffoli bertarget fase setelah perubahan basis yang sesuai pada qubit target. Jaringan tangga menghitung AND parsial dari kontrol, menggunakan hasil antara, menerapkan operasi fase akhir, lalu membalik jaringan agar ancilla bersih pulih. Tanpa ancilla, dekomposisi langsung dapat memerlukan lebih banyak gerbang atau kedalaman; dengan ruang kerja, sebagian komputasi dapat diparalelkan [S-7].</p>
+<h4>Definisi &amp; notasi</h4><p>n-qubit kontrol berarti satu operasi fase yang dipicu saat semua n bit kontrol bernilai 1. Ancilla bersih disediakan dalam |0⟩; ancilla kotor boleh berisi keadaan tak diketahui, tetapi rangkaian wajib mengembalikannya tanpa merusak korelasi dengan register lain [S-7].</p>
+<h4>Rumus &amp; prosedur</h4><p>Jaringan tangga dengan ancilla bersih menyusun AND berpasangan sampai penanda semua-kontrol tersedia, menerapkan fase, lalu menjalankan langkah kebalikan. Dalam model dekomposisi tertentu, jumlah gerbang dapat tumbuh O(n) dengan ancilla yang cukup; konstruksi tanpa ancilla dapat memiliki biaya O(n²). Angka tersebut bergantung pada model gerbang dan asumsi ketersediaan ancilla, sehingga bukan batas universal [S-7].</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk tiga kontrol, hitung AND dua kontrol pertama ke ancilla bersih, gabungkan hasil itu dengan kontrol ketiga, gunakan hasil gabungan untuk fase, lalu balik kedua langkah komputasi. Latihan: bandingkan jumlah qubit kerja dan urutan kedalaman untuk empat kontrol pada skema bertangga [S-7].</p>
+<h4>Batas Cakupan</h4><p>Estimasi di sini tidak memasukkan biaya penempatan fisik, gerbang antar-koneksi, koreksi galat, maupun dekomposisi ke gerbang gerbang universal tertentu. Perbandingan yang adil harus menetapkan seluruh asumsi tersebut [S-7].</p>
+<h4>Keterkaitan</h4><p>Operasi MCZ menjadi bagian dari refleksi terhadap keadaan tertentu dan penanda solusi. Oracle SAT pada Subbab C dapat memanfaatkan pola serupa untuk menandai terpenuhinya seluruh klausa [S-2], [S-7].</p>
+<h4>Kesalahan umum</h4><p>Jangan menghitung ancilla kotor seolah-olah selalu bernilai nol. Kesalahan lain ialah melaporkan O(n) tanpa menyebut kebutuhan ruang kerja, atau mengabaikan uncomputation dalam menghitung kedalaman dan biaya [S-7].</p>
+</details>
+
+<details>
+<summary><h3>C. Implementasi Oracle Pemecah Masalah 3-SAT dengan Grover</h3></summary>
+<p><strong>Catatan:</strong> Oracle 3-SAT menandai penugasan yang memuaskan semua klausa. Kompleksitas iterasi Grover ditentukan oleh jumlah solusi, bukan hanya jumlah variabel.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun jalur dari penugasan n variabel hingga oracle fase yang dapat dipakai Grover, dengan membedakan biaya kueri algoritmik dari biaya sirkuit untuk satu kueri [S-2], [S-7].</p>
+<h4>Poin bahasan</h4><p>Setiap variabel direpresentasikan oleh satu qubit; literal positif memakai nilai 1 sebagai benar dan literal negatif memakai nilai 0. Setiap klausa tiga literal dihitung ke penanda klausa. Penanda seluruh klausa digabungkan untuk menghasilkan bit kepuasan, yang kemudian mengubah fase penugasan yang valid [S-7].</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk CNF dengan n variabel dan M penugasan yang memenuhi, ruang pencarian berukuran N=2<sup>n</sup>. Bit z<sub>j</sub> menandai apakah klausa ke-j terpenuhi; oracle menandai x bila ∧<sub>j</sub>z<sub>j</sub>=1. Jika M tidak diketahui, jumlah iterasi yang tepat tidak dapat ditentukan dari n saja [S-2], [S-4].</p>
+<h4>Rumus &amp; prosedur</h4><p>Siapkan superposisi seragam atas 2<sup>n</sup> penugasan. Hitung semua klausa, gabungkan penandanya, lakukan kickback fase pada hasil benar, lalu uncompute seluruh register kerja. Untuk M solusi, jumlah iterasi ideal berada sekitar (π/4)√(N/M) pada rezim M yang kecil dibanding N; kasus satu solusi memberi k<sub>total</sub>=O(√(2<sup>n</sup>)). Langkah Grover mencakup oracle dan refleksi difusi [S-2], [S-4], [S-5].</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk (x₁∨¬x₂∨x₃)∧(¬x₁∨x₂∨x₃), buat satu penanda untuk tiap klausa, kemudian tandai hanya penugasan yang membuat keduanya benar. Latihan: hitung M dengan enumerasi klasik untuk contoh tersebut dan perkirakan iterasi Grover ideal dari N dan M [S-2], [S-7].</p>
+<h4>Batas Cakupan</h4><p>Jumlah kueri Grover tidak menyatakan biaya keseluruhan sirkuit. Oracle yang mahal, ukuran formula, uncomputation, galat, serta pemetaan ke perangkat keras dapat mendominasi sumber daya. Grover memberi percepatan kueri kuadratik, bukan jaminan bahwa setiap instance praktis menjadi mudah [S-2], [S-3], [S-4].</p>
+<h4>Keterkaitan</h4><p>Subbab A menyediakan pola komposisi klausa, sedangkan Subbab B membantu dekomposisi penanda semua-klausa. Batas bawah pencarian pada Bab 14 menjelaskan mengapa skala akar kuadrat relevan [S-3], [S-7].</p>
+<h4>Kesalahan umum</h4><p>Jangan menyamakan banyak variabel dengan banyak solusi. Pernyataan k<sub>total</sub>=O(√(2<sup>n</sup>)) mengandaikan satu solusi atau jumlah solusi konstan; untuk M solusi, skala idealnya berubah mengikuti √(2<sup>n</sup>/M) [S-2], [S-4].</p>
+</details>
+
+<details>
+<summary><h3>D. Implementasi Oracle Pencarian Kunci AES-128 dalam Mode Known-Plaintext</h3></summary>
+<p><strong>Catatan:</strong> Konstruksi ini menjelaskan model pencarian kunci simetris secara konseptual, bukan klaim biaya sumber daya tertentu. Sumber [S-8] membahas standar kriptografi pascakuantum NIST dan tidak menetapkan batas kedalaman untuk sirkuit AES.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menguraikan oracle yang menandai kunci kandidat ketika enkripsi blok plaintext yang diketahui menghasilkan ciphertext yang diketahui. Fokusnya adalah struktur reversibel dan faktor yang menentukan kedalaman [S-2], [S-7].</p>
+<h4>Poin bahasan</h4><p>Register kunci memuat 128 bit kandidat. Sirkuit reversibel AES menerapkan jadwal kunci dan transformasi ronde pada plaintext tetap; hasilnya dibandingkan dengan ciphertext sasaran. S-box harus direalisasikan sebagai transformasi reversibel, biasanya dengan register sementara atau pemetaan permutasi yang mempertahankan informasi. Penanda kecocokan digunakan untuk kickback fase, kemudian seluruh komputasi AES dan perbandingan dibalik [S-7].</p>
+<h4>Definisi &amp; notasi</h4><p>Misalkan P adalah plaintext, C ciphertext sasaran, dan E<sub>K</sub>(P) enkripsi dengan kandidat kunci K. Predikat f(K)=1 bila E<sub>K</sub>(P)=C. MAXDEPTH dapat dipakai sebagai parameter desain atau batas proyek, tetapi bukan nilai baku NIST yang diberikan oleh [S-8] [S-7].</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung jadwal kunci dan E<sub>K</sub>(P) secara reversibel, hitung bit demi bit apakah hasil sama dengan C, gunakan hasil kesamaan untuk mengubah fase, lalu jalankan transformasi balik guna membersihkan register kerja. Kedalaman oracle dipengaruhi dekomposisi S-box, paralelisme antarronde, jumlah ancilla, dan target MAXDEPTH. Total kerja Grover juga mencakup refleksi difusi dan pengulangan oracle; tiap pemanggilan bukan sekadar satu operasi AES abstrak [S-2], [S-5], [S-7].</p>
+<h4>Contoh &amp; latihan</h4><p>Rancang diagram blok untuk P tetap: register K → jadwal kunci → AES reversibel → pembanding C → penanda fase → rangkaian balik. Latihan: tandai blok yang dapat diparalelkan dan jelaskan bagaimana pembatasan ancilla dapat menambah kedalaman [S-7].</p>
+<h4>Batas Cakupan</h4><p>Tidak diberikan angka gerbang atau kedalaman untuk implementasi AES tertentu karena sumber yang tersedia tidak menetapkan sintesis S-box maupun model perangkat yang diperlukan. [S-8] adalah pengumuman standar FIPS 203, FIPS 204, dan FIPS 205, bukan spesifikasi biaya serangan Grover terhadap AES [S-8].</p>
+<h4>Keterkaitan</h4><p>Oracle ini menerapkan prinsip phase marking dari Subbab A dan menjadi konteks bagi pembahasan implikasi pencarian kuantum terhadap kriptografi simetris pada Bab 16 [S-2], [S-7].</p>
+<h4>Kesalahan umum</h4><p>Jangan menyebut MAXDEPTH sebagai batas resmi NIST berdasarkan [S-8]. Jangan pula mengabaikan jadwal kunci, uncomputation, pembanding keluaran, atau biaya refleksi saat membahas kedalaman total [S-5], [S-8].</p>
+</details>
+
+<details>
+<summary><h3>E. Validasi Kebenaran Oracle dan Strategi Debugging Sirkuit Kecil</h3></summary>
+<p><strong>Catatan:</strong> Pengujian menyeluruh untuk contoh kecil dapat menangkap kesalahan polaritas, urutan kontrol, dan pembersihan ancilla sebelum rangkaian disusun lebih besar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan pemeriksaan semantik dan aljabar untuk memastikan oracle merealisasikan fungsi yang dimaksud serta mempertahankan unitaritas [S-7].</p>
+<h4>Poin bahasan</h4><p>Bandingkan keluaran sirkuit dengan tabel kebenaran pada seluruh masukan untuk ukuran kecil. Uji pula keadaan basis dengan ancilla awal bersih, periksa apakah ancilla kembali ke |0⟩, lalu validasi efek fase pada superposisi. Oracle fase ideal berbentuk matriks diagonal dengan entri (−1)<sup>f(x)</sup> [S-7].</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk matriks sirkuit U, pemeriksaan unitarity adalah U†U=I. Untuk oracle fase, D<sub>f</sub>|x⟩=(−1)<sup>f(x)</sup>|x⟩, sehingga D<sub>f</sub> diagonal dalam basis komputasional. Dalam pengujian simulasi, norma vektor keadaan harus tetap satu dalam toleransi numerik yang dipilih [S-7].</p>
+<h4>Rumus &amp; prosedur</h4><p>Enumerasikan semua x pada contoh kecil, jalankan U<sub>f</sub>|x⟩|0…0⟩ dan cocokkan target dengan f(x). Untuk validasi fase, siapkan superposisi berbobot c<sub>x</sub>, lalu pastikan amplitudo tiap basis menjadi (−1)<sup>f(x)</sup>c<sub>x</sub>. Periksa U†U−I dalam norma numerik yang dinyatakan, dan telusuri kembali gerbang X serta urutan uncompute bila hasil berbeda [S-7].</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk f(a,b)=a∧¬b, uji keempat pasangan basis dan pastikan hanya |10⟩ menerima tanda negatif pada oracle fase. Latihan: buat pengujian yang membedakan kesalahan polaritas literal dari kegagalan membersihkan ancilla [S-7].</p>
+<h4>Batas Cakupan</h4><p>Simulasi keadaan penuh memiliki kebutuhan memori yang tumbuh eksponensial terhadap jumlah qubit; karena itu, pemeriksaan lengkap sesuai untuk sirkuit kecil, sedangkan rangkaian lebih besar memerlukan pengujian terpilih dan analisis struktural. Lolos uji numerik tidak membuktikan bebas galat perangkat keras [S-7].</p>
+<h4>Keterkaitan</h4><p>Validasi ini menutup alur sintesis pada Subbab A hingga oracle pencarian pada Subbab C dan D. Pemeriksaan fase amat penting karena Grover bergantung pada interferensi, bukan sekadar keluaran Boolean yang benar [S-2], [S-7].</p>
+<h4>Kesalahan umum</h4><p>Jangan menguji hanya bit keluaran sambil mengabaikan fase relatif. Norma yang tetap satu saja tidak membuktikan oracle benar, sebab sirkuit uniter yang keliru tetap dapat mempertahankan norma. Cocokkan fungsi, fase, dan keadaan ancilla secara terpisah [S-7].</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 16: Implikasi Grover terhadap Kriptografi Simetris dan Fungsi Hash</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas bagaimana percepatan kuadratik pencarian kuantum mengubah estimasi keamanan pencarian kunci dan preimage, serta bagaimana batas perangkat keras dan memori memengaruhi estimasi tersebut. Angka kueri asimtotik bukan prediksi waktu serangan praktis: biaya oracle, kedalaman sirkuit, koreksi galat, dan perangkat keras ikut menentukan kelayakannya. [S-2] [S-4] [S-7]</p>
+<p><strong>Prasyarat:</strong> Bab 15, Konstruksi Oracle Praktis dan Arsitektur Sirkuit Grover. <strong>Lanjutan:</strong> Bab 17, Aplikasi Algoritma Grover di Luar Pencarian Basis Data.</p>
+
+<details>
+<summary><h3>A. Pengurangan Keamanan Kunci Simetris dari 2<sup>k</sup> menjadi 2<sup>k/2</sup></h3></summary>
+<p><strong>Catatan:</strong> Perbandingan di sini memakai jumlah kueri oracle ideal bagi pencarian exhaustive kunci, bukan waktu nyata untuk memecahkan cipher tertentu. [S-2] [S-8]</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan mengapa pencarian kuantum atas ruang kunci berukuran 2<sup>k</sup> memerlukan orde 2<sup>k/2</sup> kueri, serta membedakan jumlah kueri itu dari biaya keseluruhan sirkuit. Grover memberi percepatan kuadratik, bukan pengurangan eksponensial tanpa batas. [S-2] [S-4]</p>
+<h4>Poin bahasan</h4><p>Untuk kunci simetris k-bit, pencarian klasik exhaustive memeriksa hingga orde 2<sup>k</sup> kandidat. Dalam model pencarian kuantum, Grover memerlukan orde √(2<sup>k</sup>) = 2<sup>k/2</sup> iterasi oracle. Dengan demikian, AES-128 mempunyai skala ideal sekitar 2<sup>64</sup> kueri oracle, sedangkan AES-256 sekitar 2<sup>128</sup>. AES-192 berada pada skala sekitar 2<sup>96</sup>. Nilai tersebut adalah kompleksitas kueri, bukan jumlah gerbang atau estimasi durasi serangan. [S-2] [S-4] [S-8]</p>
+<h4>Definisi &amp; notasi</h4><p>k menyatakan panjang kunci dalam bit; N = 2<sup>k</sup> adalah banyaknya kunci yang mungkin; Q adalah jumlah kueri oracle. Oracle pencarian menandai kunci yang konsisten dengan pasangan teks-terang dan teks-sandi yang diketahui. Notasi Q = O(√N) menyatakan skala asimtotik; konstanta, konstruksi oracle, dan peluang keberhasilan tidak ditampilkan dalam pangkat tersebut. [S-2] [S-5]</p>
+<h4>Rumus &amp; prosedur</h4><p>Estimasi idealnya ialah Q ≈ (π/4)√(N) untuk satu solusi pada ruang pencarian besar, sehingga Q ≈ (π/4)2<sup>k/2</sup>. Dalam penerapan, tentukan dahulu kondisi verifikasi kandidat kunci, bangun oracle reversibel yang menguji kondisi tersebut, lalu hitung biaya seluruh iterasi Grover. Oracle perlu mengimplementasikan cipher dan pemeriksaan hasil secara kuantum; biayanya tidak tercakup hanya dengan menuliskan 2<sup>k/2</sup>. [S-2] [S-5] [S-7]</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk AES-128, N = 2<sup>128</sup>, sehingga skala kueri idealnya sekitar 2<sup>64</sup>. Untuk AES-256, N = 2<sup>256</sup>, sehingga skalanya sekitar 2<sup>128</sup>. Latihan: jelaskan mengapa angka kedua tidak berarti serangan praktis terhadap AES-256 hanya membutuhkan 2<sup>128</sup> operasi fisik, dan sebutkan sekurangnya dua komponen biaya tambahan. [S-2] [S-4]</p>
+<h4>Batas Cakupan</h4><p>Perhitungan mengandaikan oracle yang benar, kandidat solusi yang dapat dikenali, serta kondisi pencarian sesuai model Grover. Serangan nyata dapat dipengaruhi jumlah pasangan data, banyaknya kunci yang lolos uji, kesalahan implementasi, dan kebutuhan koreksi galat kuantum. Bab ini tidak menyajikan rancangan sirkuit AES atau estimasi jumlah qubit untuk serangan spesifik. [S-4] [S-7]</p>
+<h4>Keterkaitan</h4><p>Kerangka oracle dan iterasi yang diperlukan untuk memahami biaya per kunci dikembangkan pada Bab 15. Bab 17 memperluas gagasan pencarian kuantum ke masalah yang tidak sekadar enumerasi kunci. Hasil pencarian Grover berlandaskan batas dan konstruksi pencarian kuantum. [S-2] [S-4]</p>
+<h4>Kesalahan umum</h4><p>Jangan menyamakan 2<sup>k/2</sup> kueri dengan keamanan efektif yang sudah memperhitungkan semua biaya; jangan pula menyebutnya percepatan eksponensial atas pencarian klasik. Faktor percepatannya kuadratik terhadap ukuran ruang pencarian, sementara implementasi oracle bisa sangat mahal. [S-3] [S-4]</p>
+</details>
+
+<details>
+<summary><h3>B. Kategori Keamanan NIST (1 hingga 5) Berbasis Biaya Sirkuit Grover</h3></summary>
+<p><strong>Catatan:</strong> Ambang MAXDEPTH di bawah dipakai sebagai skenario pembahasan biaya sirkuit, bukan definisi resmi kategori keamanan NIST. FIPS 203, FIPS 204, dan FIPS 205 menetapkan standar kriptografi pascakuantum yang berbeda; pengumuman FIPS tersebut bukan spesifikasi pemetaan kategori AES ke ambang kedalaman Grover. [S-8]</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengajarkan cara membandingkan pencarian kunci terhadap batas kedalaman sirkuit, sambil mencegah penyamaan batas analitis atau asumsi sumber daya dengan kategori keamanan formal. [S-4] [S-8]</p>
+<h4>Poin bahasan</h4><p>MAXDEPTH menyatakan kedalaman sirkuit maksimum yang diizinkan dalam suatu model serangan. Ambang 2<sup>40</sup>, 2<sup>64</sup>, dan 2<sup>96</sup> dapat dipakai sebagai titik uji untuk mengilustrasikan bagaimana batas sumber daya mengubah penilaian kelayakan. Kedalaman bergantung pada desain oracle, paralelisme dalam sirkuit, model gerbang, dan strategi koreksi galat; karena itu, ambang tersebut tidak otomatis menjadi kategori NIST 1 hingga 5. [S-4] [S-7] [S-8]</p>
+<h4>Definisi &amp; notasi</h4><p>MAXDEPTH = D<sub>max</sub> adalah batas jumlah lapisan operasi berurutan. Q menyatakan jumlah iterasi atau kueri Grover, sedangkan d<sub>O</sub> adalah kedalaman implementasi oracle. Untuk oracle berulang secara serial, kedalaman kasar dapat dimodelkan sebagai D ≈ Q × d<sub>O</sub>, dengan tambahan biaya difusi dan operasi pendukung. [S-7]</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan urutan analisis berikut: hitung Q ≈ (π/4)2<sup>k/2</sup>; estimasikan d<sub>O</sub> untuk pemeriksaan satu kandidat; hitung kedalaman total termasuk difusi; lalu bandingkan D dengan MAXDEPTH yang dinyatakan secara eksplisit. Jika hanya Q diketahui, tidak cukup dasar untuk menyimpulkan D. Ambang 2<sup>40</sup>, 2<sup>64</sup>, dan 2<sup>96</sup> harus dilabeli sebagai skenario atau asumsi, bukan ukuran kategori NIST. [S-2] [S-4] [S-7]</p>
+<h4>Contoh &amp; latihan</h4><p>Misalkan sebuah estimasi menghasilkan Q sekitar 2<sup>64</sup>, tetapi oracle memerlukan kedalaman d<sub>O</sub> yang besar. Bandingkan D ≈ Q × d<sub>O</sub> terhadap masing-masing ambang MAXDEPTH 2<sup>40</sup>, 2<sup>64</sup>, dan 2<sup>96</sup>. Latihan: tuliskan data tambahan yang diperlukan sebelum menyatakan apakah pencarian AES-128 memenuhi suatu batas MAXDEPTH. [S-4] [S-7]</p>
+<h4>Batas Cakupan</h4><p>Tidak ada pemetaan resmi AES-128, AES-192, atau AES-256 ke kategori NIST 1 hingga 5 yang dapat disimpulkan dari daftar sumber bab ini. Sumber FIPS yang tercantum mengumumkan standar ML-KEM, ML-DSA, dan SLH-DSA; sumber itu tidak menetapkan ambang MAXDEPTH untuk serangan Grover terhadap AES. [S-8]</p>
+<h4>Keterkaitan</h4><p>Subbab A memberi skala kueri yang menjadi masukan analisis kedalaman. Subbab C membahas perubahan biaya ketika pencarian dibagi ke beberapa prosesor. Penilaian pascakuantum formal juga perlu membedakan standar dan parameter yang memang ditetapkan dari ilustrasi analitis. [S-4] [S-8]</p>
+<h4>Kesalahan umum</h4><p>Jangan menyebut ambang 2<sup>40</sup>, 2<sup>64</sup>, atau 2<sup>96</sup> sebagai ambang resmi NIST tanpa rujukan yang menetapkannya. Jangan pula menyimpulkan kategori hanya dari jumlah kueri: kedalaman sirkuit, biaya oracle, dan model komputasi perlu disertakan. [S-7] [S-8]</p>
+</details>
+
+<details>
+<summary><h3>C. Batasan Paralelisasi Algoritma Grover Secara Fisik</h3></summary>
+<p><strong>Catatan:</strong> Analisis ini mengasumsikan pembagian ruang pencarian ke S prosesor kuantum independen dengan pembagian kerja yang seimbang. Keuntungan tersebut tidak menghapus biaya perangkat keras dan koordinasi. [S-4] [S-8]</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan paralelisasi Grover dari pembagian linear pencarian klasik, dan menunjukkan bahwa S prosesor memberi percepatan faktor sekitar √S dalam model ideal tertentu. [S-4]</p>
+<h4>Poin bahasan</h4><p>Jika satu prosesor mencari dalam ruang N, biaya kuantumnya berorde √N. Dengan membagi ruang ke S bagian, tiap prosesor mencari kira-kira N/S kandidat dan memerlukan orde √(N/S) iterasi. Maka pengurangan waktu pencarian ideal adalah faktor √S dibanding satu prosesor, bukan faktor S seperti pembagian exhaustive klasik yang ideal. [S-4]</p>
+<h4>Definisi &amp; notasi</h4><p>N adalah jumlah kandidat; S adalah banyaknya prosesor kuantum; Q<sub>1</sub> adalah jumlah iterasi pada satu prosesor dan Q<sub>S</sub> adalah iterasi per prosesor setelah pembagian. Asumsi satu solusi tersebar merata memberi Q<sub>S</sub> ≈ √(N/S), sehingga Q<sub>1</sub>/Q<sub>S</sub> ≈ √S. [S-4]</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk perbandingan ideal, hitung Q<sub>1</sub> ≈ √N dan Q<sub>S</sub> ≈ √(N/S). Rasio percepatan menjadi √N / √(N/S) = √S. Berikutnya, periksa apakah setiap bagian memiliki solusi, bagaimana hasil digabungkan, dan berapa biaya komunikasi, persiapan, serta verifikasi. Rumus ini mengukur iterasi pencarian, bukan seluruh waktu operasional sistem. [S-4] [S-7]</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan S = 2<sup>20</sup> prosesor ideal, faktor percepatan iterasi menurut model ini sekitar √(2<sup>20</sup>) = 2<sup>10</sup>, bukan 2<sup>20</sup>. Latihan: jelaskan mengapa menggandakan jumlah prosesor tidak otomatis memangkas jumlah iterasi menjadi setengah. [S-4]</p>
+<h4>Batas Cakupan</h4><p>Rumus mengabaikan kegagalan gerbang, ketidakseragaman pembagian, latensi komunikasi, keterbatasan jumlah qubit, dan overhead koreksi galat. Kinerja fisik tidak dapat dipastikan hanya dari S; model implementasi dan sumber daya aktual diperlukan. [S-7] [S-8]</p>
+<h4>Keterkaitan</h4><p>Paralelisasi mengubah estimasi praktis dari subbab A dan analisis kedalaman pada subbab B. Prinsip batas pencarian kuantum menyediakan dasar untuk memahami mengapa menambah prosesor memberi keuntungan sublinear pada model pembagian ruang ini. [S-3] [S-4]</p>
+<h4>Kesalahan umum</h4><p>Jangan menerapkan faktor S secara langsung pada kecepatan Grover; faktor itu menggambarkan pembagian linear pekerjaan klasik ideal, bukan pembagian pencarian kuantum dalam model ini. Jangan menganggap prosesor tambahan gratis atau independen dari kebutuhan sinkronisasi dan validasi. [S-4]</p>
+</details>
+
+<details>
+<summary><h3>D. Dampak pada Pencarian Preimage dan Kolisi Fungsi Hash</h3></summary>
+<p><strong>Catatan:</strong> Eksponen di bawah menggambarkan kompleksitas kueri dalam model abstrak. Batas memori dan biaya sirkuit kuantum dapat mengubah kelayakan praktis, sedangkan pencarian preimage dan pencarian kolisi adalah masalah berbeda. [S-4] [S-8]</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membandingkan skala kuantum pencarian preimage dengan algoritma kolisi kuantum BHT, serta menerapkan perbandingan itu secara hati-hati pada SHA-256 dan SHA3-256. [S-4] [S-7]</p>
+<h4>Poin bahasan</h4><p>Untuk fungsi hash dengan keluaran m bit, ruang keluaran berukuran 2<sup>m</sup>. Pencarian preimage generik memakai Grover dengan skala kueri O(2<sup>m/2</sup>). Algoritma Brassard–Høyer–Tapp (BHT) mencari kolisi dengan skala kueri O(2<sup>m/3</sup>) dalam model yang memakai memori kuantum. Karena kebutuhan memori menjadi sumber daya penting, eksponen kueri saja tidak menggambarkan seluruh biaya. [S-4]</p>
+<h4>Definisi &amp; notasi</h4><p>Preimage untuk digest y berarti menemukan x sehingga H(x) = y. Kolisi berarti menemukan x ≠ x′ dengan H(x) = H(x′). m adalah panjang digest; SHA-256 dan SHA3-256 masing-masing menghasilkan 256 bit. BHT merujuk pada metode kuantum pencarian kolisi dengan pertukaran antara kueri dan memori. [S-4] [S-7]</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk digest m-bit, estimasi generik preimage adalah O(2<sup>m/2</sup>); untuk m = 256, skalanya O(2<sup>128</sup>). Estimasi BHT untuk kolisi adalah O(2<sup>m/3</sup>) kueri dengan memori kuantum yang juga berskala eksponensial terhadap m/3 dalam formulasi tersebut; pada m = 256, eksponen kuerinya 256/3. Saat menilai klaim, catat secara terpisah panjang digest, jumlah kueri, memori, kedalaman, dan model akses fungsi hash. [S-4] [S-7]</p>
+<h4>Contoh &amp; latihan</h4><p>SHA-256 dan SHA3-256 sama-sama memiliki m = 256, sehingga estimasi generik preimage Grover untuk keduanya berada pada skala O(2<sup>128</sup>) kueri. Latihan: bandingkan tujuan menemukan x untuk digest tertentu dengan tujuan menemukan sembarang pasangan kolisi, lalu jelaskan mengapa O(2<sup>m/2</sup>) dan O(2<sup>m/3</sup>) tidak boleh dipertukarkan. [S-4]</p>
+<h4>Batas Cakupan</h4><p>Notasi asimtotik tidak memberi estimasi gerbang untuk implementasi reversibel SHA-2 atau SHA-3. Biaya memori BHT, koreksi galat, pembatasan sirkuit, serta struktur masukan hash dapat menentukan apakah serangan masuk akal. Bab ini tidak mengklaim bahwa batas kueri generik merupakan serangan praktis terhadap SHA-256 atau SHA3-256. [S-4] [S-7]</p>
+<h4>Keterkaitan</h4><p>Subbab A menerapkan Grover pada kandidat kunci, sementara bagian ini menerapkannya pada masukan fungsi hash. Subbab B dan C menyediakan kerangka untuk memasukkan kedalaman dan paralelisme ke penilaian sumber daya. [S-4] [S-7]</p>
+<h4>Kesalahan umum</h4><p>Jangan menyebut pencarian preimage sebagai pencarian kolisi; syarat keberhasilannya berbeda. Jangan mengabaikan memori pada BHT atau mengubah kompleksitas kueri menjadi waktu nyata tanpa model implementasi. [S-4]</p>
+</details>
+
+<details>
+<summary><h3>E. Perbandingan Daya Tahan Kripto Simetris versus Asimetris</h3></summary>
+<p><strong>Catatan:</strong> Grover dan Shor memiliki dampak yang berlainan. Perbandingan ini bersifat konseptual dan tidak menyatakan bahwa setiap sistem asimetris mempunyai implementasi serangan yang sama. [S-1] [S-2] [S-6]</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan mengapa dampak Grover terhadap pencarian kunci simetris sering ditanggapi dengan penambahan panjang kunci, sedangkan algoritma Shor menuntut migrasi dari RSA dan sistem kurva eliptik yang bergantung pada faktorisasi atau logaritma diskret. [S-1] [S-2]</p>
+<h4>Poin bahasan</h4><p>Grover menurunkan skala pencarian exhaustive kunci k-bit dari orde 2<sup>k</sup> menjadi orde 2<sup>k/2</sup>; penambahan panjang kunci dapat mengimbangi pengurangan eksponen tersebut dalam model kueri. Sebaliknya, Shor memberikan algoritma waktu polinomial untuk faktorisasi bilangan bulat dan logaritma diskret pada komputer kuantum, sehingga fondasi RSA dan ECC yang relevan tidak cukup dipulihkan hanya dengan menggandakan panjang kunci. [S-1] [S-2] [S-6]</p>
+<h4>Definisi &amp; notasi</h4><p>Kripto simetris menggunakan rahasia bersama untuk enkripsi atau autentikasi; RSA bergantung pada kesulitan faktorisasi, sedangkan banyak skema ECC bergantung pada logaritma diskret pada kurva eliptik. Istilah “menggandakan panjang kunci” adalah aturan praktis untuk menyamakan skala eksponen pencarian Grover, bukan hukum universal bagi semua konstruksi atau model serangan. [S-1] [S-2]</p>
+<h4>Rumus &amp; prosedur</h4><p>Jika sasaran klasik adalah skala pencarian 2<sup>n</sup>, ruang kunci simetris dengan panjang sekitar 2n bit memberi biaya Grover sekitar 2<sup>n</sup> kueri ideal. Untuk RSA/ECC, prosedur migrasi berbeda: identifikasi skema dan protokol yang terdampak, lalu ganti dengan mekanisme tahan kuantum yang sesuai, bukan sekadar memperbesar parameter RSA atau kurva. Rujukan FIPS 203–205 mencakup ML-KEM, ML-DSA, dan SLH-DSA sebagai standar pascakuantum yang disetujui NIST pada 2024. [S-1] [S-6] [S-8]</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam model pencarian kunci ideal, AES-256 memerlukan sekitar 2<sup>128</sup> kueri oracle Grover. Untuk RSA-2048, hasil Gidney dan Ekerå membahas estimasi sumber daya kuantum untuk faktorisasi, bukan strategi menambah ukuran RSA sebagai solusi permanen. Latihan: uraikan mengapa kedua contoh memerlukan tanggapan migrasi yang berbeda. [S-6]</p>
+<h4>Batas Cakupan</h4><p>Keberadaan algoritma Shor tidak berarti komputer kuantum skala besar yang mampu menyerang semua implementasi telah tersedia. Studi sumber daya RSA-2048 merupakan estimasi model tertentu; jangan menyamakannya dengan kapasitas perangkat aktual. Bab ini tidak menetapkan jadwal migrasi atau menilai seluruh protokol asimetris. [S-1] [S-6]</p>
+<h4>Keterkaitan</h4><p>Subbab A dan F membahas penyesuaian kriptografi simetris. Standar FIPS pascakuantum pada subbab ini memberi konteks bagi migrasi asimetris, sementara Bab 10 hingga 14 dan Bab 17 dapat menempatkan algoritma kuantum dalam cakupan yang lebih luas. [S-1] [S-8]</p>
+<h4>Kesalahan umum</h4><p>Jangan menganggap Grover meruntuhkan AES dengan cara yang sama seperti Shor menyerang dasar matematis RSA/ECC. Jangan pula menyimpulkan bahwa menggandakan panjang kunci RSA atau ECC menyelesaikan dampak algoritma Shor. [S-1] [S-2]</p>
+</details>
+
+<details>
+<summary><h3>F. Rekomendasi Panjang Kunci Simetris dan Hash pada Standar Modern</h3></summary>
+<p><strong>Catatan:</strong> AES-256 dan digest 384 bit dapat dipertimbangkan untuk margin jangka panjang, tetapi pilihan parameter perlu mengikuti profil, kebijakan, dan analisis risiko yang berlaku. Daftar sumber bab ini tidak memuat dokumen CNSA 2.0 yang menetapkan rekomendasi spesifik AES atau hash; FIPS 203–205 yang dirujuk berisi standar PQC, bukan pedoman tersebut. [S-8]</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Merangkum cara membaca margin keamanan kuantum untuk kunci simetris dan digest, serta menempatkan AES-256, SHA-384, dan SHA3-384 sebagai opsi pembahasan tanpa menyandarkan rekomendasi kelembagaan yang tidak tercakup oleh sumber. [S-2] [S-4] [S-8]</p>
+<h4>Poin bahasan</h4><p>Pencarian Grover atas kunci AES-256 memiliki skala ideal sekitar 2<sup>128</sup> kueri, sedangkan AES-128 sekitar 2<sup>64</sup>. Untuk preimage digest 384 bit, skala generik Grover ialah O(2<sup>192</sup>) kueri; untuk kolisi BHT, skala kueri ideal ialah O(2<sup>128</sup>) dengan kebutuhan memori kuantum. Angka tersebut tidak mencakup biaya sirkuit atau batas perangkat keras. [S-2] [S-4]</p>
+<h4>Definisi &amp; notasi</h4><p>Margin keamanan kuantum adalah jarak antara biaya serangan kuantum yang diperkirakan dan sumber daya penyerang yang dianggap masuk akal dalam model tertentu. SHA-384 dan SHA3-384 adalah fungsi hash dengan keluaran 384 bit; ketahanan preimage dan kolisi tidak mempunyai eksponen kuantum yang sama. [S-4] [S-7]</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk pencarian kunci k-bit, gunakan Q ≈ 2<sup>k/2</sup> sebagai skala awal. Untuk hash m-bit, catat terpisah preimage O(2<sup>m/2</sup>) dan kolisi BHT O(2<sup>m/3</sup>) dengan memori. Selanjutnya masukkan biaya oracle, kedalaman, koreksi galat, memori, paralelisme, dan horizon perlindungan data sebelum menetapkan parameter. Jangan memperlakukan pangkat asimtotik sebagai ambang standar universal. [S-2] [S-4] [S-7]</p>
+<h4>Contoh &amp; latihan</h4><p>Sebagai perbandingan teoretis, AES-256 memberi sekitar 2<sup>128</sup> kueri pencarian kunci; preimage untuk digest 384 bit memberi sekitar 2<sup>192</sup> kueri; dan kolisi BHT untuk digest tersebut berada pada skala kueri 2<sup>128</sup> disertai kebutuhan memori kuantum. Latihan: jelaskan mengapa ketiga angka ini mengukur masalah dan sumber daya yang berbeda. [S-2] [S-4]</p>
+<h4>Batas Cakupan</h4><p>Sumber [S-8] hanya mengidentifikasi FIPS 203, FIPS 204, dan FIPS 205 dalam pengumuman persetujuan standar PQC tahun 2024. Sumber yang disediakan tidak membuktikan bahwa CNSA 2.0 menetapkan AES-256 atau SHA-384/SHA3-384, sehingga bab ini tidak mengatribusikan anjuran tersebut kepada CNSA 2.0. Verifikasi rekomendasi kelembagaan melalui dokumen kebijakan primer yang sesuai sebelum penerapan. [S-8]</p>
+<h4>Keterkaitan</h4><p>Kesimpulan panjang kunci mengandalkan analisis Grover pada subbab A, sedangkan pilihan digest perlu mempertimbangkan perbedaan preimage dan kolisi pada subbab D. Untuk transisi kriptografi asimetris, gunakan pembahasan subbab E dan bedakan standar PQC dari panduan parameter simetris. [S-2] [S-4] [S-8]</p>
+<h4>Kesalahan umum</h4><p>Jangan menyatakan bahwa AES-256 atau digest 384 bit otomatis memberi keamanan tertentu tanpa mendefinisikan model serangan. Hindari menyamakan batas kueri dengan batas memori atau kedalaman, serta jangan mengutip FIPS 203–205 sebagai sumber rekomendasi CNSA 2.0 untuk AES dan fungsi hash. [S-4] [S-8]</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 17: Aplikasi Algoritma Grover di Luar Pencarian Basis Data</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memetakan penggunaan pencarian kuantum dan amplifikasi amplitudo pada optimasi kombinatorial, persoalan graf, pencocokan pola, serta masalah statistik dasar. Fokusnya ialah membedakan percepatan jumlah kueri dari biaya membentuk dan menjalankan oracle. Prasyarat: Bab 16, “Implikasi Grover terhadap Kriptografi Simetris dan Fungsi Hash”. Lanjutan: Bab 18, “Sensitivitas Noise dan Dekoherensi pada Shor dan Grover”.</p>
+
+  <details>
+  <summary><h3>A. Pencarian Nilai Minimum Eksak (Algoritma Dürr–Høyer)</h3></summary>
+  <p><strong>Catatan:</strong> Minimum dicari melalui oracle adaptif yang menandai kandidat lebih baik daripada ambang terbaik sementara. “Eksak” di sini merujuk pada sasaran keluaran berupa indeks minimum, bukan jaminan bahwa setiap pelaksanaan kuantum berhasil tanpa pengulangan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan bagaimana pencarian kuantum dapat menemukan nilai minimum di antara N kandidat dengan jumlah pembandingan berorde O(√N), dengan memperhitungkan bahwa ambang oracle berubah sepanjang prosedur. [S-4]</p>
+  <h4>Poin bahasan</h4><p>Mulai dari kandidat acak sebagai ambang, lalu cari kandidat yang nilainya lebih kecil. Setiap temuan memperbarui ambang; pengulangan pencarian mempersempit himpunan kandidat yang ditandai. Kompleksitas pembandingan yang diharapkan berorde O(√N), sedangkan biaya menghitung atau membalik oracle perlu dihitung tersendiri. [S-4]</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan f(i) adalah nilai kandidat berindeks i, dengan i ∈ {0, …, N−1}. Ambang τ menentukan fungsi penanda χτ(i)=1 apabila f(i) &lt; τ dan χτ(i)=0 selainnya. Oracle fase Uχτ mengubah tanda amplitudo kandidat yang memenuhi syarat. Nilai terbaik sementara diperbarui setelah kandidat yang ditandai teridentifikasi. [S-4]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Siapkan superposisi atas indeks, gunakan pencarian Grover terhadap χτ, ukur kandidat, lalu bandingkan nilainya dengan τ. Jika f(i) &lt; τ, tetapkan τ ← f(i); lanjutkan dengan ambang baru sampai prosedur berhenti. Untuk formulasi Dürr–Høyer, jumlah pembandingan yang diharapkan berskala O(√N); pencarian dengan banyaknya kandidat bertanda yang belum diketahui memerlukan penanganan probabilistik yang sesuai. [S-4]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk daftar nilai f(i) = {12, 5, 9, 2, 8}, telusuri bagaimana penemuan nilai 5 kemudian 2 mengubah ambang. Latihan: jelaskan mengapa oracle perlu dibangun ulang atau dikonfigurasi ulang setelah ambang berubah, dan sebutkan biaya klasik yang tetap muncul saat mengevaluasi f(i). [S-4]</p>
+  <h4>Batas Cakupan</h4><p>Hasil berorde O(√N) menghitung pembandingan atau kueri dalam model yang menganggap oracle tersedia; ia tidak otomatis mencakup biaya memperoleh data, menghitung f, atau mengimplementasikan oracle reversibel. Klaim ini juga bukan jaminan percepatan untuk setiap prosedur optimasi lengkap. [S-4]</p>
+  <h4>Keterkaitan</h4><p>Subbab ini menerapkan pencarian kuantum pada tujuan optimasi, dan menjadi landasan untuk menilai pencarian konfigurasi graf pada subbab berikutnya. Amplifikasi amplitudo menyediakan kerangka umum untuk memperbesar peluang keluaran yang memenuhi kriteria oracle. [S-5]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap ambang tetap sepanjang algoritma, menyamakan jumlah kueri dengan waktu total, atau menyimpulkan bahwa keluaran minimum selalu diperoleh deterministik dalam satu pelaksanaan. [S-4]</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Pencarian Jalur, Siklus, dan Pelemahan Graf dengan Grover</h3></summary>
+  <p><strong>Catatan:</strong> Grover dapat digunakan untuk menyaring ruang kandidat graf apabila suatu konfigurasi dapat dikodekan dan validitasnya diperiksa oleh oracle. Percepatan bergantung pada jumlah kandidat yang benar-benar diperiksa, bukan semata-mata ukuran gambar graf.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menunjukkan cara merumuskan pengecekan pewarnaan graf dan pencarian rute TSP brute-force sebagai pencarian kandidat bertanda. Notasi N menyatakan jumlah kandidat konfigurasi dalam ruang yang dipilih. [S-2], [S-7]</p>
+  <h4>Poin bahasan</h4><p>Untuk pewarnaan graf, kandidat memetakan warna ke setiap simpul dan oracle memeriksa apakah setiap sisi menghubungkan simpul dengan warna berbeda. Untuk TSP, kandidat dapat berupa urutan kunjungan kota; pemeriksa menguji kendala rute dan, bila perlu, membandingkan panjangnya dengan ambang. Pencarian Grover memberi pengurangan jumlah kueri dari N menjadi berorde √N ketika terdapat kandidat yang ditandai. [S-2], [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>Graf G=(V,E) memiliki himpunan simpul V dan sisi E. Suatu pewarnaan c:V→{1,…,k} valid jika c(u) ≠ c(v) untuk setiap sisi (u,v) ∈ E. Untuk pencarian rute, N adalah banyaknya urutan atau konfigurasi yang dienkode, bukan jumlah kota itu sendiri; oracle bernilai satu bagi kandidat yang memenuhi syarat. [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bangun superposisi atas N konfigurasi, terapkan oracle validitas, lalu lakukan iterasi Grover yang sesuai dengan jumlah solusi bertanda. Secara ideal, kebutuhan kueri berorde O(√(N/M)) bila ada M solusi dan jumlahnya diketahui; untuk satu solusi, skalanya O(√N). Pemeriksaan kendala, pembuatan kandidat reversibel, serta pengodean tetap menimbulkan biaya. [S-2], [S-5]</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada graf kecil, enumerasikan seluruh pewarnaan dengan tiga warna, lalu tandai pewarnaan yang memenuhi syarat sisi. Untuk TSP dengan sejumlah kecil kota, tentukan ruang urutan rute dan tulis kondisi oracle yang menerima rute dengan panjang di bawah ambang yang diberikan. [S-2], [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Penggunaan Grover tidak membuat ruang kandidat yang sangat besar menjadi murah secara keseluruhan: ukuran oracle dan biaya pemuatan representasi graf dapat mendominasi. Istilah “pelemahan graf” di sini dibatasi pada penyaringan kandidat dan pemeriksaan kendala graf, bukan klaim bahwa algoritma menyelesaikan semua persoalan graf secara efisien. [S-7]</p>
+  <h4>Keterkaitan</h4><p>Contoh ini memakai pencarian tak terstruktur sebagai komponen dalam masalah kombinatorial. Jika pencarian diarahkan pada rute dengan biaya minimum, pendekatan ambang adaptif pada subbab A relevan untuk mengatur kriteria oracle. [S-2], [S-4]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut percepatan kueri sebagai percepatan eksponensial, mengabaikan banyaknya solusi, atau mengasumsikan bahwa validasi graf gratis hanya karena dapat dirumuskan sebagai oracle. [S-2], [S-7]</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Masalah Element Distinctness dan Collision Finding Dasar</h3></summary>
+  <p><strong>Catatan:</strong> Masalah ini menanyakan apakah terdapat dua posisi berbeda dengan nilai sama. Pencarian pasangan secara langsung dapat ditulis memakai oracle, tetapi biaya ruang pencarian pasangan perlu dibedakan dari metode kuantum yang memanfaatkan struktur atau penyimpanan tambahan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memformalkan pencarian pasangan identik dalam array tak terurut dan menilai trade-off ruang-waktu kuantum tanpa menyamakan pencarian pasangan naif dengan batas terbaik untuk semua algoritma. [S-4], [S-7]</p>
+  <h4>Poin bahasan</h4><p>Untuk array a[0],…,a[N−1], sasaran ialah menemukan i ≠ j dengan a[i]=a[j]. Oracle pasangan dapat menguji kesamaan nilai pada dua indeks. Enumerasi pasangan memiliki ruang kandidat berorde N², sehingga pencarian Grover langsung atas pasangan memerlukan kueri berorde N dalam kasus satu pasangan. Penyimpanan dan akses terstruktur dapat mengubah trade-off, tetapi mempunyai biaya sendiri. [S-4], [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>Element distinctness menanyakan apakah semua nilai array berbeda; collision finding mencari dua masukan berbeda yang dipetakan ke keluaran sama. Dalam model pasangan, ruang kandidat dapat ditulis {(i,j): 0 ≤ i &lt; j &lt; N}. Trade-off ruang-waktu menyatakan bahwa penggunaan memori atau tabel antara dapat memengaruhi jumlah kueri, tanpa menghapus biaya akses dan persiapan. [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Oracle pasangan menandai (i,j) bila a[i]=a[j]. Dengan sekitar N(N−1)/2 pasangan dan satu pasangan solusi, pencarian Grover langsung memiliki skala kueri O(√(N²)) = O(N), dengan asumsi oracle perbandingan tersedia. Prosedur yang memakai penyimpanan antara perlu menghitung biaya membangun, menyimpan, serta mengakses tabel tersebut secara terpisah. [S-4], [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk array [4, 7, 2, 7, 9], pasangan indeks yang bertabrakan ialah posisi bernilai 7. Latihan: bandingkan jumlah pasangan yang harus diuji secara klasik dengan banyaknya kueri pencarian kuantum langsung, lalu jelaskan informasi apa yang harus disimpan bila pasangan pertama dipakai sebagai tabel sementara. [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan dibatasi pada collision finding dasar dan formulasi pencarian pasangan. Tidak setiap batas kompleksitas element distinctness dapat diturunkan dari Grover biasa; hasil untuk model algoritma yang lebih canggih memerlukan asumsi dan analisis tersendiri. [S-4], [S-7]</p>
+  <h4>Keterkaitan</h4><p>Subbab ini memperluas gagasan oracle dari predikat satu kandidat ke predikat yang menerima pasangan indeks. Ia juga menegaskan bahwa representasi data dan memori merupakan bagian dari model komputasi, sejalan dengan pembahasan qRAM pada subbab E. [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut pencarian pasangan berukuran N² menghasilkan O(√N) kueri, sebab akar dari jumlah pasangan berorde N² adalah berorde N. Jangan pula mengabaikan biaya penyimpanan ketika membahas trade-off ruang-waktu. [S-4]</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Masalah Pencocokan Pola String dalam Teks Panjang</h3></summary>
+  <p><strong>Catatan:</strong> Pencocokan substring dapat dipandang sebagai pencarian posisi awal yang memenuhi predikat kecocokan. Kompleksitas kueri bergantung pada model oracle jendela karakter dan pada biaya pemeriksaan pola.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Merumuskan pencarian pola sepanjang m dalam teks sepanjang n sebagai pencarian Grover atas posisi jendela, dengan notasi kompleksitas O(√n + √m) sesuai model ringkas yang digunakan dalam bab ini. [S-7]</p>
+  <h4>Poin bahasan</h4><p>Setiap posisi awal yang sah menjadi kandidat; oracle membaca atau menguji jendela teks sepanjang pola dan menandai posisi bila seluruh karakternya cocok. Grover mengurangi jumlah posisi yang diuji, tetapi biaya pemeriksaan sebuah jendela dan cara akses teks harus dinyatakan secara eksplisit. [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan teks T memiliki panjang n dan pola P memiliki panjang m. Kandidat posisi awal i memenuhi 0 ≤ i ≤ n−m. Predikat kecocokan bernilai satu jika T[i+j]=P[j] untuk setiap j dari 0 sampai m−1. Oracle jendela karakter mengimplementasikan predikat tersebut secara reversibel. [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Siapkan superposisi atas posisi awal yang sah, tandai posisi dengan oracle kecocokan, lalu lakukan amplifikasi amplitudo dan ukur kandidat. Dalam model biaya ringkas yang menggabungkan pencarian posisi dan penanganan pola, notasi yang dipakai ialah O(√n + √m). Jika satu evaluasi oracle membutuhkan pemeriksaan m karakter, kompleksitas waktu gerbang dapat berbeda dari jumlah kueri; rincian model akses menentukan faktor biaya tersebut. [S-5], [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk teks “KOMPUTASI KUANTUM” dan pola “KUANTUM”, identifikasi posisi awal yang cocok dengan memperlakukan spasi sebagai karakter. Latihan: tuliskan predikat oracle untuk posisi i dan bedakan jumlah posisi kandidat dari jumlah operasi karakter yang diperlukan untuk memeriksa satu posisi. [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Notasi O(√n + √m) bukan klaim bebas model mengenai seluruh biaya pencocokan string. Implementasi oracle yang membaca karakter satu per satu, akses acak, penyimpanan teks, serta kebutuhan menemukan semua kemunculan dapat mengubah kompleksitas keseluruhan. [S-7]</p>
+  <h4>Keterkaitan</h4><p>Masalah ini menyerupai pencarian konfigurasi graf karena keduanya memakai oracle untuk memeriksa kandidat. Perbedaannya, oracle string bergantung pada jendela data yang berurutan dan biaya pemeriksaan pola. [S-2], [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap satu posisi cocok berarti semua kemunculan telah ditemukan, mengabaikan posisi akhir yang sah, atau menyamakan kompleksitas kueri dengan jumlah operasi karakter pada oracle. [S-7]</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Batas Nyata Keunggulan Basis Data Fisik dan Masalah qRAM</h3></summary>
+  <p><strong>Catatan:</strong> Analisis pencarian kuantum kerap menganggap data sudah tersedia dalam bentuk oracle. Pada sistem nyata, memasukkan data klasik ke keadaan yang dapat diakses secara koheren dapat menjadi biaya dominan, sehingga keunggulan pencarian harus dinilai bersama arsitektur input-output.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memisahkan percepatan pencarian dari biaya pemuatan basis data, serta menjelaskan mengapa qRAM sering muncul sebagai asumsi penting dalam penilaian aplikasi Grover. [S-3], [S-7]</p>
+  <h4>Poin bahasan</h4><p>Dalam model oracle, kueri dapat dianggap tersedia sebagai operasi yang memetakan indeks ke data atau menandai solusi. Namun, menyiapkan N entri klasik ke superposisi secara langsung dapat membutuhkan biaya O(N). Jika setiap permintaan juga harus melibatkan pemindahan data klasik, bottleneck dapat berada pada input-output, bukan pada langkah pencarian kuantumnya. [S-3], [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>qRAM adalah model akses memori yang diharapkan dapat menerima superposisi alamat dan menghasilkan data terkait secara koheren. N menyatakan banyaknya entri. Perbedaan penting ialah antara jumlah kueri oracle setelah data tersedia dan biaya menyiapkan serta mempertahankan mekanisme akses tersebut. [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk pencarian dengan satu solusi dalam ruang berukuran N, kompleksitas kueri ideal Grover berorde O(√N). Jika pemuatan data klasik memerlukan O(N), biaya total dapat didominasi persiapan itu: secara skematis, Ctotal = Cmuat + Cpencarian, dengan Cmuat berorde O(N) pada skenario pemuatan langsung dan Cpencarian berorde O(√N) kueri oracle. [S-2], [S-3]</p>
+  <h4>Contoh &amp; latihan</h4><p>Bayangkan daftar N catatan disimpan sebagai data klasik dan hanya satu catatan memenuhi kriteria. Bandingkan dua situasi: oracle telah tersedia secara koheren, atau seluruh daftar mesti dimuat terlebih dahulu untuk setiap pencarian. Latihan: nyatakan bagian mana dari biaya yang mendapat pengurangan kueri Grover dan bagian mana yang tidak. [S-3], [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Biaya O(N) menggambarkan skenario pemuatan klasik langsung, bukan hukum universal bagi setiap rancangan memori kuantum. qRAM sendiri merupakan asumsi arsitektural yang harus dinilai berdasarkan biaya konstruksi, akses, kendali, dan skalabilitas; percepatan kueri tidak membuktikan seluruh sistem lebih cepat. [S-3], [S-7]</p>
+  <h4>Keterkaitan</h4><p>Catatan ini memberi kerangka realistis untuk membaca kompleksitas pada seluruh subbab sebelumnya: oracle adaptif, validasi graf, perbandingan pasangan, dan pemeriksaan jendela string semuanya memerlukan akses data. [S-3], [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa pencarian basis data fisik otomatis memperoleh percepatan kuadrat hanya dari jumlah kueri, atau memperlakukan akses qRAM sebagai sumber daya tanpa biaya. Bedakan pula biaya pemuatan satu kali dari biaya yang berulang pada banyak kueri. [S-3], [S-7]</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 18: Sensitivitas Noise dan Dekoherensi pada Shor dan Grover</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas bagaimana noise gerbang, dekoherensi, dan kesalahan pengukuran mengubah fidelitas serta distribusi keluaran algoritma Shor dan Grover pada perangkat keras yang belum memiliki koreksi kesalahan penuh. Pembahasan melanjutkan aplikasi Grover pada Bab 17 dan menyiapkan perbandingan rekayasa algoritma pada Bab 19. Hubungan antara banyaknya operasi dan penurunan kinerja diperlakukan sebagai model pendekatan; angka aktual bergantung pada perangkat, rangkaian, dan model noise.</p>
+
+  <details>
+  <summary><h3>A. Dampak Error Fase dan Depolarisasi pada Akurasi QFT Shor</h3></summary>
+  <p><strong>Catatan:</strong> Tekankan bahwa informasi periode dalam Shor diperoleh melalui interferensi, sehingga noise dapat mengaburkan pola keluaran tanpa selalu menghapus seluruh sinyal sekaligus. Rujukan utama: [S-1], [S-6], [S-7].</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Jelaskan mengapa error fase dan kanal depolarisasi menurunkan ketajaman puncak distribusi hasil transformasi Fourier kuantum (QFT), serta bagaimana dampaknya merambat ke estimasi periode. Kaitkan struktur penghitungan periode Shor dengan kerentanan rangkaian nyata [S-1], [S-7].</p>
+  <h4>Poin bahasan</h4><p>Dalam subrangkaian estimasi fase, QFT mengubah relasi fase menjadi puncak probabilitas yang dapat ditafsirkan sebagai pendekatan pecahan terkait periode. Error fase acak mengganggu penjumlahan amplitudo yang semestinya saling menguatkan pada lokasi puncak; depolarisasi mencampurkan keadaan dan mengurangi kontras interferensi. Hasilnya dapat berupa puncak lebih rendah, pelebaran spektrum, atau distribusi yang lebih rata. Besarnya dampak ditentukan juga oleh lokasi error, struktur rangkaian, dan korelasi noise, bukan hanya jumlah gerbang [S-1], [S-7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Nyatakan kanal satu-qubit dengan model depolarisasi sederhana sebagai 𝓔(ρ) = (1 − p)ρ + pI/2, dengan ρ keadaan, I operator identitas, dan p peluang pencampuran dalam model tersebut. Untuk error fase, gunakan galat sudut δφ pada gerbang fase ideal. Jika terdapat L lokasi gerbang yang masing-masing memiliki peluang error kecil p, perkiraan peluang tidak terjadi error pada satu lintasan adalah (1 − p)<sup>L</sup>; pendekatan orde pertama memberi akumulasi error sebanding Lp. Ini model ilustratif, bukan hukum universal bagi semua perangkat [S-7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan distribusi ideal P<sub>ideal</sub>(y) dengan distribusi terukur P<sub>noise</sub>(y), lalu catat tinggi puncak, lebar puncak, dan peluang memperoleh keluaran yang masih mendukung pecahan periode. Dalam pendekatan error kecil, fidelitas lintasan dapat ditaksir sebagai F ≈ (1 − p)<sup>L</sup> ≈ 1 − Lp untuk Lp yang kecil. Prosedurnya: tetapkan rangkaian QFT dan model noise; hitung atau ukur distribusi ideal; ukur distribusi bernoise; kemudian bandingkan indikator puncak dan keberhasilan pasca-pemrosesan. Jangan menyamakan pelebaran spektrum dengan satu nilai fidelitas tanpa menyatakan metrik yang dipakai [S-1], [S-7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalkan simulasi memperlihatkan bahwa puncak dominan pada distribusi ideal menjadi lebih rendah dan tetangga puncaknya meningkat sesudah error fase ditambahkan. Minta pembaca menjelaskan perubahan itu melalui interferensi, lalu menguji apakah hasil pecahan berlanjut masih mengarah pada kandidat periode. Latihan lanjutan: bandingkan noise fase dan depolarisasi dengan jumlah lokasi gerbang sama, tetapi jangan menganggap keduanya menghasilkan distribusi identik [S-1], [S-7].</p>
+  <h4>Batas Cakupan</h4><p>Bagian ini tidak menurunkan ambang toleransi noise universal, tidak mengklaim satu bentuk kanal mewakili seluruh perangkat, dan tidak merinci simulasi sirkuit modular untuk faktorisasi skala besar. Penerapan Shor yang berguna secara praktis memerlukan pertimbangan sumber daya dan mitigasi noise yang jauh melampaui ilustrasi QFT ini [S-6], [S-7].</p>
+  <h4>Keterkaitan</h4><p>Subbab ini menghubungkan prinsip interferensi pada Shor dengan pembahasan pengukuran pada Subbab C. Analisis kedalaman serta koreksi kesalahan pada Subbab D memperluas gagasan bahwa banyak operasi berurutan meningkatkan paparan noise [S-1], [S-6], [S-7].</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyatakan setiap error fase pasti menggeser semua puncak dengan cara yang sama; dampaknya bergantung pada posisi dan sifat error. Jangan pula menyimpulkan bahwa satu puncak yang masih tampak berarti estimasi periode tetap andal: evaluasi distribusi dan keberhasilan pasca-pemrosesan secara terpisah [S-1], [S-7].</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Penurunan Amplitudo Puncak Grover akibat Gate Error per Iterasi</h3></summary>
+  <p><strong>Catatan:</strong> Fokuskan penjelasan pada akumulasi noise sepanjang iterasi Grover dan bedakan laju penurunan fidelitas dari peluang keberhasilan ideal algoritma. Rujukan utama: [S-2], [S-4], [S-5], [S-7].</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Terangkan mengapa pengulangan operator Grover yang terlalu banyak dapat menghapus manfaat peningkatan amplitudo saat gate error hadir, serta definisikan batas iterasi efektif sebagai kompromi antara amplifikasi dan noise [S-2], [S-4], [S-5].</p>
+  <h4>Poin bahasan</h4><p>Dalam kasus ideal, iterasi Grover memutar keadaan awal menuju subruang solusi, dan jumlah iterasi yang sesuai bergantung pada banyaknya solusi. Pada perangkat bernoise, setiap siklus operator G menambah kesempatan terjadinya error. Karena itu, puncak probabilitas solusi dapat mula-mula meningkat, lalu menurun ketika manfaat iterasi tambahan kalah oleh degradasi keadaan. Laju penurunan nyata ditentukan oleh gerbang penyusun G, konektivitas perangkat, dan karakter noise [S-2], [S-4], [S-5], [S-7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Tuliskan ε sebagai laju error efektif per siklus G dan k sebagai jumlah iterasi. Dalam pendekatan independen dan seragam, fidelitas terhadap lintasan ideal dapat dimodelkan F(k) ≈ (1 − ε)<sup>k</sup>. Untuk ε kecil, F(k) ≈ 1 − kε selama kε masih kecil. Ini bukan rumus universal bagi peluang menemukan solusi: probabilitas keluaran juga dipengaruhi oleh geometri amplifikasi ideal dan jenis error [S-4], [S-5], [S-7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk satu solusi di antara N kandidat, peluang ideal setelah k iterasi dapat ditulis sin²((2k + 1)θ), dengan sin²θ = 1/N. Gunakan rumus tersebut sebagai acuan ideal, lalu ukur peluang solusi untuk beberapa nilai k pada rangkaian bernoise. Bandingkan puncak peluang terukur dengan acuan ideal dan periksa titik ketika penambahan iterasi tidak lagi meningkatkan hasil. Pilih k efektif berdasarkan data dan tujuan tugas, bukan hanya berdasarkan optimum ideal [S-2], [S-4], [S-5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Rancang perbandingan eksperimen dengan jumlah iterasi k yang bertambah bertahap. Catat peluang keluaran benar serta estimasi fidelitas tiap konfigurasi, lalu tentukan apakah kurva menunjukkan puncak keberhasilan yang bergeser atau menurun. Dalam latihan, jelaskan mengapa dua perangkat dengan ε efektif berbeda dapat memiliki jumlah iterasi praktis yang berbeda, meskipun pencarian idealnya sama [S-4], [S-5], [S-7].</p>
+  <h4>Batas Cakupan</h4><p>Model F(k) ≈ (1 − ε)<sup>k</sup> mengasumsikan penyederhanaan tertentu dan tidak menggambarkan korelasi antargerbang, error bergantung keadaan, atau mitigasi noise secara lengkap. Batas iterasi efektif harus diperlakukan sebagai besaran empiris untuk rangkaian dan perangkat yang diuji [S-5], [S-7].</p>
+  <h4>Keterkaitan</h4><p>Bab 17 memperluas penggunaan Grover; subbab ini menambahkan kendala implementasi yang muncul saat operator pencarian diulang. Perbandingan dengan kedalaman Shor pada Subbab D membantu menilai kapan iterasi algoritmik dan biaya perangkat menjadi faktor penentu [S-2], [S-4], [S-5].</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut ε sebagai probabilitas gagal menemukan solusi setelah seluruh algoritma; di sini ε adalah parameter model error per siklus. Hindari pula menyimpulkan bahwa lebih banyak iterasi selalu memperbaiki hasil, sebab amplifikasi ideal bersifat osilatif dan noise mengubah kinerja terukur [S-4], [S-5], [S-7].</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Pengaruh Kesalahan Pengukuran pada Pasca-Pemrosesan</h3></summary>
+  <p><strong>Catatan:</strong> Bedakan error readout dari noise yang terjadi selama evolusi kuantum. Bahas khusus bagaimana bit keluaran yang keliru mengganggu rekonstruksi periode Shor, serta bagaimana pengulangan dan kalibrasi readout dapat membantu. Rujukan utama: [S-1], [S-6], [S-7].</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Jelaskan rantai dari pengukuran register Shor menuju pecahan berlanjut, dan tunjukkan bahwa kesalahan bit pada nilai terukur s/r dapat mengubah pecahan kandidat atau membuatnya tidak berguna. Kenalkan pengulangan eksperimen dan koreksi readout sebagai langkah evaluasi, bukan pengganti koreksi kesalahan kuantum [S-1], [S-7].</p>
+  <h4>Poin bahasan</h4><p>Setelah pengukuran register fase, nilai integer s dipakai bersama ukuran register r untuk membentuk rasio s/r yang mendekati kelipatan tertentu dari kebalikan periode. Kesalahan pada bit s dapat mengubah nilai rasio, sehingga konvergen pecahan berlanjut yang diperoleh dapat berbeda atau gagal menghasilkan kandidat periode. Pengulangan sampel memberi peluang memperoleh keluaran informatif, sedangkan kalibrasi readout mengestimasi kecenderungan salah klasifikasi bit. Keduanya tidak menjamin pemulihan setiap hasil [S-1], [S-7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan s sebagai bilangan bulat hasil pengukuran register fase dan r sebagai ukuran register atau penyebut normalisasi yang digunakan dalam estimasi fase, sesuai konstruksi rangkaian. Nyatakan probabilitas salah baca bit ke-i sebagai q<sub>i</sub>. Matriks readout C dapat memetakan distribusi ideal ke distribusi teramati, P<sub>obs</sub> = C P<sub>true</sub>, dengan konvensi vektor yang dinyatakan secara eksplisit. Koreksi readout berusaha mengestimasi kembali distribusi sebelum pembacaan bernoise [S-1], [S-7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur yang disarankan: kumpulkan sampel pengukuran berulang; gunakan kalibrasi untuk memperkirakan C; terapkan mitigasi readout yang sesuai; lalu jalankan pecahan berlanjut pada nilai s/r dan verifikasi kandidat periode melalui pemeriksaan klasik. Untuk bit readout independen, peluang seluruh n bit terbaca benar dalam model sederhana adalah ∏<sub>i=1</sub><sup>n</sup>(1 − q<sub>i</sub>). Rumus ini memperlihatkan bahwa pengulangan dapat diperlukan, tetapi tidak menggambarkan korelasi antarkesalahan [S-1], [S-7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil beberapa nilai s hasil pengukuran dan bandingkan konvergen pecahan berlanjut sebelum serta sesudah mitigasi readout. Minta pembaca menandai kandidat periode yang lolos pemeriksaan klasik dan menghitung berapa sampel yang memberi informasi berguna. Latihan tambahan: jelaskan mengapa memperbaiki model readout tidak menghilangkan error fase yang telah mengubah keadaan sebelum pengukuran [S-1], [S-7].</p>
+  <h4>Batas Cakupan</h4><p>Kalibrasi readout bergantung pada kestabilan perangkat dan ukuran ruang bit; pembalikan matriks dapat memperkuat ketidakpastian data. Bagian ini tidak menjanjikan pemulihan sempurna distribusi, dan tidak membahas rancangan decoder koreksi kesalahan penuh [S-7].</p>
+  <h4>Keterkaitan</h4><p>Subbab A menjelaskan bagaimana noise sebelum pengukuran merusak puncak QFT, sedangkan bagian ini mengisolasi pengaruh tahap pembacaan dan pemrosesan klasik. Pengukuran terkalibrasi juga menjadi salah satu unsur dalam tolok ukur eksperimen pada Subbab E [S-1], [S-7].</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap sampel berulang otomatis memperbaiki bias sistematis pada readout. Jangan pula memperlakukan setiap nilai s sebagai estimasi periode yang benar; kandidat dari pecahan berlanjut harus diuji secara klasik dan dapat memerlukan hasil pengukuran tambahan [S-1], [S-7].</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Perbedaan Toleransi Noise antara Algoritma Dalam dan Dangkal</h3></summary>
+  <p><strong>Catatan:</strong> Bandingkan akumulasi operasi dan kebutuhan sumber daya tanpa menyederhanakan kompleksitas kueri sebagai kedalaman fisik perangkat. Shor memiliki rangkaian dengan biaya polinomial pada ukuran input dalam model algoritmik, tetapi implementasi aritmetika dapat sangat dalam; Grover membutuhkan jumlah iterasi sebanding √N untuk ruang pencarian berukuran N. Rujukan utama: [S-1], [S-2], [S-3], [S-6], [S-7].</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Terangkan mengapa rangkaian yang panjang lebih rentan terhadap noise tanpa koreksi penuh, dan bedakan kedalaman sirkuit, jumlah kueri, serta kompleksitas terhadap panjang representasi masukan. Hubungkan skala kebutuhan tersebut dengan kewajiban koreksi kesalahan kuantum (QEC) untuk komputasi yang menuntut reliabilitas tinggi [S-1], [S-2], [S-3], [S-6].</p>
+  <h4>Poin bahasan</h4><p>Shor memberi algoritma waktu polinomial untuk faktorisasi dalam model komputasi kuantum, tetapi transformasi aritmetika dan estimasi fase dapat memerlukan rangkaian besar serta presisi yang memadai. Grover memerlukan sekitar √N kueri pada pencarian tak terstruktur; bila N tumbuh eksponensial terhadap panjang deskripsi masalah, jumlah iterasi juga dapat tumbuh eksponensial terhadap panjang tersebut. Kedua pernyataan ini memakai ukuran biaya yang berbeda dan tidak menetapkan kedalaman fisik tanpa rincian kompilasi rangkaian [S-1], [S-2], [S-3], [S-7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan D adalah kedalaman setelah kompilasi, g jumlah lokasi gerbang, dan p peluang error rata-rata per lokasi dalam model sederhana. Peluang lintasan tanpa error dapat diperkirakan (1 − p)<sup>g</sup>, sedangkan fidelitas aktual bergantung pada struktur noise dan metrik. QEC adalah metode untuk melindungi informasi kuantum melalui pengodean, pengukuran sindrom, dan pemulihan yang sesuai; penerapannya menambah overhead qubit dan operasi [S-6], [S-7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi toleransi noise dengan menyusun tabel untuk tiap algoritma: kedalaman terkompilasi D, jumlah gerbang dua-qubit, jumlah pengukuran, serta fidelitas komponen yang relevan. Gunakan (1 − p)<sup>g</sup> hanya sebagai perkiraan awal paparan error independen; kemudian ukur keluaran rangkaian. Jika target reliabilitas tidak tercapai ketika ukuran tugas meningkat, kaji penggunaan QEC dan biaya tambahannya, bukan sekadar mengurangi jumlah pengulangan algoritma [S-6], [S-7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Bandingkan eksperimen Shor berskala demonstrasi dengan Grover pada ruang pencarian yang sama-sama dapat dijalankan dalam anggaran gerbang terbatas. Catat ukuran masalah, D, g, dan peluang keberhasilan; jelaskan mengapa perbandingan yang hanya memakai jumlah iterasi dapat menyesatkan. Latihan: uraikan bagaimana kompilasi dan konektivitas perangkat dapat mengubah kedalaman fisik tanpa mengubah algoritma abstrak [S-1], [S-2], [S-6], [S-7].</p>
+  <h4>Batas Cakupan</h4><p>Bagian ini tidak menetapkan satu ambang noise yang berlaku bagi semua perangkat dan algoritma. Pernyataan tentang kebutuhan QEC bersifat rekayasa: tuntutan reliabilitas skala besar perlu dinilai bersama kode, perangkat, jadwal operasi, dan overhead sumber daya. Estimasi faktorisasi berskala besar oleh Gidney dan Ekerå merupakan analisis sumber daya, bukan klaim bahwa komputer bernoise tanpa QEC penuh telah menjalankan faktorisasi tersebut [S-6], [S-7].</p>
+  <h4>Keterkaitan</h4><p>Subbab B mengkaji pengulangan G pada Grover, sementara bagian ini menempatkannya dalam konteks skala total rangkaian dan perlindungan informasi. Bab 19 dapat memakai perbedaan antara kedalaman, jumlah kueri, dan overhead QEC sebagai sumbu perbandingan algoritma [S-2], [S-6], [S-7].</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut Grover selalu memiliki kedalaman eksponensial: jumlah iterasinya sebanding √N, dan pertumbuhan eksponensial hanya muncul ketika N sendiri eksponensial terhadap ukuran deskripsi masalah. Jangan pula menyamakan kompleksitas polinomial Shor dengan rangkaian dangkal atau bebas noise [S-1], [S-2], [S-3], [S-7].</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Tolok Ukur Eksperimental untuk Menguji Integritas Kedua Algoritma</h3></summary>
+  <p><strong>Catatan:</strong> Sajikan tolok ukur sebagai alat diagnosis dengan ruang lingkup berbeda, bukan sebagai pengganti pengujian algoritma pada tugasnya. Hubungkan hasil eksperimen dengan kebutuhan karakterisasi perangkat dan kode koreksi kesalahan yang dibahas dalam Buku 11. Rujukan utama: [S-6], [S-7].</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Kenalkan quantum volume, fidelitas distribusi keluaran, dan cross-entropy benchmarking (XEB) sebagai ukuran yang dapat membantu menilai kemampuan perangkat, lalu jelaskan mengapa integritas Shor dan Grover tetap harus diuji dengan metrik yang sesuai keluaran masing-masing [S-7].</p>
+  <h4>Poin bahasan</h4><p>Quantum volume merangkum kemampuan menjalankan rangkaian acak dengan ukuran dan kedalaman tertentu di bawah prosedur penilaian yang ditetapkan. Fidelitas distribusi membandingkan distribusi eksperimen dengan distribusi rujukan. XEB menggunakan skor berbasis probabilitas ideal keluaran sampel untuk menguji perilaku rangkaian tertentu. Ketiganya memberi informasi berbeda; nilai baik pada satu tolok ukur tidak menjamin keberhasilan rangkaian Shor atau Grover yang memiliki struktur dan kebutuhan berbeda [S-7].</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk distribusi terukur P dan rujukan Q, fidelitas distribusi dapat didefinisikan, misalnya, sebagai F<sub>cl</sub>(P,Q) = (∑<sub>x</sub>√(P(x)Q(x)))²; sebutkan definisi yang digunakan saat melaporkan hasil. XEB memiliki beberapa konvensi, sehingga laporan harus menyatakan rumus, distribusi ideal, serta prosedur sampling. Quantum volume adalah tolok ukur perangkat, bukan probabilitas keberhasilan universal algoritma [S-7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun protokol: tetapkan rangkaian dan ukuran masalah; tentukan distribusi rujukan yang dapat dihitung; kumpulkan sampel dengan jumlah memadai; terapkan prosedur pengolahan yang dinyatakan; lalu laporkan fidelitas distribusi, skor XEB bila relevan, tingkat keberhasilan tugas, serta ketidakpastian statistik. Untuk Grover, sertakan peluang mengukur solusi yang ditandai. Untuk Shor, laporkan mutu keluaran register fase dan keberhasilan kandidat periode setelah verifikasi klasik. Catat pula quantum volume perangkat secara terpisah [S-1], [S-2], [S-7].</p>
+  <h4>Contoh &amp; latihan</h4><p>Rancang laporan mini untuk kedua algoritma pada perangkat yang sama. Sajikan jumlah qubit, kedalaman, konfigurasi pengukuran, distribusi keluaran, dan metrik yang dipilih. Latihan: berikan contoh hasil dengan XEB yang baik tetapi keberhasilan tugas rendah, lalu jelaskan bagaimana perbedaan struktur rangkaian atau pasca-pemrosesan dapat menghasilkan keadaan tersebut tanpa menyamakan metrik-metrik itu [S-7].</p>
+  <h4>Batas Cakupan</h4><p>Tolok ukur tidak membuktikan bahwa perangkat telah mencapai komputasi fault-tolerant, dan perbandingan angka antarprotokol memerlukan definisi serta kondisi eksperimen yang konsisten. XEB dan quantum volume juga tidak menggantikan validasi langsung atas keluaran algoritma yang diuji [S-7].</p>
+  <h4>Keterkaitan</h4><p>Bab 19 dapat memakai tolok ukur ini untuk membandingkan kebutuhan perangkat, tetapi harus mempertahankan metrik keberhasilan khusus algoritma. Buku 11 melanjutkan pembahasan menuju kode koreksi kesalahan kuantum, dengan tolok ukur sebagai jembatan dari karakterisasi perangkat ke evaluasi perlindungan logis [S-6], [S-7].</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut quantum volume sebagai ukuran langsung fidelitas algoritma tertentu. Jangan membandingkan skor XEB tanpa menyatakan konvensi dan rangkaian uji, serta jangan menafsirkan fidelitas distribusi tinggi sebagai bukti bahwa kandidat periode Shor atau solusi Grover selalu benar [S-7].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 19: Perbandingan Komprehensif dan Peta Jalan Rekayasa Algoritma</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merangkum perbedaan struktur, percepatan, dan kebutuhan sumber daya Shor serta Grover, lalu mengubahnya menjadi kerangka pemilihan metode. Bab 18 menjadi prasyarat: dampak noise dan dekoherensi perlu dipertimbangkan sebelum menafsirkan estimasi biaya. Bab 20 melanjutkan pembahasan melalui studi kasus, latihan integratif, dan persiapan naskah. Notasi kompleksitas harus dibaca dengan memperhatikan ukuran masukan dan model komputasi yang digunakan. [S-1] [S-2] [S-3] [S-6]</p>
+  <details>
+  <summary><h3>A. Matriks Perbandingan Asimtotik, Struktur, dan Jenis Percepatan</h3></summary>
+  <p><strong>Catatan:</strong> Shor memanfaatkan struktur aljabar dalam faktorisasi dan logaritma diskret, sedangkan Grover memberi percepatan pencarian pada ruang kandidat yang aksesnya dirumuskan sebagai oracle. Karena model masalahnya berbeda, membandingkan notasi tanpa menyamakan ukuran masukan dapat menyesatkan. [S-1] [S-2] [S-3]</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menetapkan cara membandingkan biaya asimtotik dengan memisahkan ukuran representasi bilangan dari jumlah kandidat pencarian. Untuk bilangan bulat berukuran n bit, Shor berjalan dalam waktu polinomial terhadap n pada model komputasi kuantum; algoritma klasik terbaik yang diketahui untuk faktorisasi umum tidak memiliki kompleksitas polinomial yang diketahui. Grover memerlukan O(√N) kueri untuk mencari satu solusi dalam ruang N kandidat tanpa struktur tambahan, dibandingkan O(N) pemeriksaan klasik dalam model pencarian tak terstruktur. [S-1] [S-2] [S-3]</p>
+  <h4>Poin bahasan</h4><p>Percepatan Shor bersumber dari reduksi faktorisasi ke pencarian periode dan transformasi Fourier kuantum, bukan sekadar pemeriksaan kandidat lebih cepat. Grover meningkatkan peluang mengukur keadaan solusi melalui iterasi oracle dan difusi. Istilah “eksponensial” untuk keunggulan Shor lazim merujuk pada perbandingan dengan algoritma klasik terbaik yang diketahui untuk faktorisasi, bukan pada klaim bahwa setiap masalah mendapat percepatan eksponensial. [S-1] [S-2] [S-3]</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan n untuk panjang masukan dalam bit, N untuk banyaknya kandidat, dan Q untuk jumlah kueri oracle. Bentuk O(n³) dapat dipakai sebagai ilustrasi suatu implementasi aritmetika modular dengan biaya polinomial, tetapi bukan batas universal untuk semua rangkaian Shor. Sebaliknya, O(√N) menyatakan kompleksitas kueri pencarian Grover, bukan otomatis jumlah gerbang atau waktu fisik keseluruhan. [S-1] [S-2] [S-3]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk pencarian dengan M solusi yang ditandai, jumlah iterasi Grover berada pada skala Θ(√(N/M)) dalam kondisi yang sesuai. Prosedur perbandingan: (1) nyatakan ukuran masukan; (2) tetapkan apakah biaya yang dihitung adalah kueri, gerbang, atau waktu; (3) uraikan struktur masalah; (4) bandingkan terhadap algoritma klasik relevan. Jangan menafsirkan O(n³) dan O(√N) sebagai dua biaya untuk satu masukan yang sama tanpa pemetaan n dan N. [S-2] [S-3] [S-4]</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk pencarian satu item dalam N = 2²⁰ kandidat, skala kueri Grover sekitar √N = 2¹⁰, sedangkan pencarian klasik tak terstruktur memerlukan hingga orde N pemeriksaan. Latihan: jelaskan mengapa contoh tersebut tidak membuktikan bahwa Grover mempercepat faktorisasi dengan faktor yang sama, lalu tuliskan ukuran masukan yang tepat untuk analisis Shor. [S-1] [S-2] [S-4]</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan ini tidak menetapkan waktu eksekusi perangkat nyata dan tidak memasukkan biaya koreksi galat, kompilasi, atau akses memori. Kompleksitas kueri Grover juga mengandaikan oracle yang dapat dipanggil secara koheren dengan biaya yang diperhitungkan terpisah. [S-2] [S-3] [S-6]</p>
+  <h4>Keterkaitan</h4><p>Kerangka ini menjadi landasan bagi subbab B untuk menilai sumber daya rangkaian, dan bagi subbab C untuk memilih metode menurut struktur masalah. Analisis batas pencarian merujuk pula pada hasil batas ketat pencarian kuantum. [S-3] [S-4]</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah menyebut Grover sebagai algoritma eksponensial, menganggap semua masalah Shor memiliki biaya tepat O(n³), atau menyamakan jumlah kueri dengan biaya total komputasi. Nyatakan selalu model dan variabel kompleksitasnya. [S-1] [S-2] [S-3]</p>
+  </details>
+  <details>
+  <summary><h3>B. Perbandingan Profil Qubit Logis, Kedalaman, dan Rasio T-Gate</h3></summary>
+  <p><strong>Catatan:</strong> Biaya algoritma yang relevan untuk perangkat terkoreksi-galat mencakup qubit logis, kedalaman rangkaian, operasi non-Clifford, dan biaya realisasi qubit logis. Shor menuntut komputasi aritmetika modular yang besar; Grover mengulang oracle dan refleksi difusi, sehingga biaya oracle menentukan kelayakannya. [S-6] [S-7]</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengarahkan estimasi dari notasi asimtotik menuju anggaran sumber daya yang dapat dibandingkan: jumlah qubit logis, kedalaman, jumlah T-gate, serta overhead koreksi galat. Estimasi Gidney dan Ekerå memperlihatkan bagaimana rancangan faktorisasi RSA-2048 dapat diterjemahkan menjadi skenario sumber daya fisik dengan asumsi perangkat dan kode tertentu. [S-6]</p>
+  <h4>Poin bahasan</h4><p>Rangkaian Shor memerlukan register dan operasi untuk eksponensiasi modular reversibel, pengendalian, serta transformasi kuantum yang mendukung estimasi periode. Rangkaian Grover memerlukan oracle yang menandai solusi dan operator difusi; jika oracle memuat perhitungan reversibel, biayanya dapat mendominasi iterasi. Dalam surface code, jarak kode dan tingkat galat fisik berpengaruh pada jumlah qubit fisik serta waktu siklus yang dibutuhkan bagi qubit logis. [S-6] [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>Q<sub>L</sub> menyatakan banyak qubit logis, D kedalaman logis, T jumlah T-gate, dan Q<sub>P</sub> banyak qubit fisik. Rasio T-gate dapat dinyatakan sebagai bagian operasi non-Clifford atau sebagai jumlah T per keluaran, dengan definisi yang dinyatakan jelas. Trade-off ruang-waktu berarti pengurangan salah satu biaya dapat menaikkan biaya yang lain, misalnya melalui paralelisasi atau pemilihan jadwal distilasi keadaan ajaib. [S-6] [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun anggaran sebagai vektor (Q<sub>L</sub>, D, T, Q<sub>P</sub>, waktu). Untuk estimasi tingkat tinggi, hitung biaya satu blok aritmetika atau satu oracle, kalikan dengan jumlah pemanggilan, lalu tambahkan operasi kendali dan koreksi galat. Dalam pendekatan permukaan, hubungan Q<sub>P</sub> terhadap Q<sub>L</sub> bergantung pada jarak kode, tata letak, tingkat galat, dan kebutuhan pabrik keadaan ajaib; tidak ada faktor pengali universal yang berlaku pada semua rancangan. [S-6] [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Bandingkan dua rancangan Grover: oracle pertama membutuhkan sedikit qubit tetapi kedalaman besar, sedangkan oracle kedua memakai lebih banyak ancilla untuk menghitung beberapa bagian secara paralel. Latihan: tulis empat besaran yang perlu dicatat sebelum menyatakan rancangan kedua “lebih cepat”, dan jelaskan peran tingkat galat fisik dalam menafsirkan Q<sub>P</sub>. [S-6] [S-7]</p>
+  <h4>Batas Cakupan</h4><p>Angka sumber daya suatu studi kasus bukan spesifikasi universal bagi komputer kuantum masa depan. Estimasi bergantung pada pilihan rangkaian, kode koreksi galat, model perangkat, target keberhasilan, dan asumsi waktu operasi; perbandingan harus menyebutkan asumsi tersebut. [S-6]</p>
+  <h4>Keterkaitan</h4><p>Subbab ini menggunakan hasil analisis noise dan dekoherensi Bab 18 sebagai konteks untuk memahami mengapa kedalaman serta koreksi galat penting. Anggaran sumber daya juga menjadi masukan pohon keputusan pada subbab C. [S-6] [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut jumlah qubit fisik sebagai jumlah qubit algoritmik, mengabaikan biaya oracle Grover, atau membandingkan jumlah T dari satu rancangan dengan jumlah gerbang total rancangan lain. Bedakan besaran logis, fisik, dan asumsi galat. [S-6] [S-7]</p>
+  </details>
+  <details>
+  <summary><h3>C. Kapan Memilih Metode Klasik, Hibrida, Shor, atau Grover</h3></summary>
+  <p><strong>Catatan:</strong> Pemilihan metode dimulai dari struktur masalah dan sumber daya yang tersedia, bukan dari label “kuantum” semata. Masalah berstruktur aljabar dapat sesuai untuk Shor; pencarian tak terstruktur dengan oracle yang efisien dapat sesuai untuk Grover. Biaya membangun oracle dan mempertahankan koherensi bisa mengubah kesimpulan praktis. [S-3] [S-6]</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyediakan alur keputusan yang menghindari penerapan algoritma kuantum pada masalah yang tidak memenuhi asumsi dasarnya. Analisis mempertimbangkan ukuran masukan, keberadaan struktur yang dapat dieksploitasi, biaya oracle atau qRAM, serta anggaran galat dan sumber daya. [S-3] [S-6]</p>
+  <h4>Poin bahasan</h4><p>Metode klasik menjadi pilihan awal jika sudah efisien, data tidak dapat diakses secara koheren, atau estimasi kuantum melampaui batas perangkat. Metode hibrida berguna ketika komputasi klasik menyiapkan atau memverifikasi komponen, sementara subrutin kuantum menjalankan bagian yang memberi keuntungan terukur. Shor layak dianalisis untuk faktorisasi atau logaritma diskret dengan ukuran yang sesuai; Grover dipertimbangkan untuk pencarian kandidat yang dapat dinyatakan melalui oracle reversibel. [S-1] [S-2] [S-3]</p>
+  <h4>Definisi &amp; notasi</h4><p>N menyatakan ukuran ruang pencarian, n panjang deskripsi masukan, C<sub>O</sub> biaya satu pemanggilan oracle, dan E anggaran galat keseluruhan. qRAM berarti akses memori kuantum yang mendukung pemanggilan koheren; keberadaan model qRAM dalam analisis tidak dengan sendirinya menjamin implementasi murah. [S-2] [S-3] [S-6]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pohon keputusan berikut: (1) periksa apakah metode klasik sudah memadai; (2) identifikasi struktur aljabar atau pencarian; (3) untuk struktur faktorisasi/periode, telaah kecocokan Shor; (4) untuk pencarian, estimasi Θ(√(N/M)) pemanggilan oracle; (5) kalikan jumlah pemanggilan dengan C<sub>O</sub>; (6) uji kebutuhan qRAM, qubit, kedalaman, dan galat terhadap anggaran; (7) pilih pendekatan hibrida bila pembagian kerja mengurangi biaya total. [S-1] [S-2] [S-3] [S-6]</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah pencarian memiliki N kandidat, tetapi oracle memerlukan perhitungan besar dan akses koheren ke basis data yang belum tersedia. Latihan: gunakan langkah keputusan di atas untuk menyusun tiga pertanyaan kelayakan sebelum memilih Grover. Bandingkan dengan kasus faktorisasi, tempat struktur periode menjadi alasan utama menilai Shor. [S-1] [S-2] [S-3]</p>
+  <h4>Batas Cakupan</h4><p>Pohon keputusan ini adalah panduan konseptual, bukan kalkulator performa. Nilai ambang kelayakan bergantung pada perangkat, biaya data, target keberhasilan, model oracle, dan algoritma klasik pembanding. [S-3] [S-6]</p>
+  <h4>Keterkaitan</h4><p>Hasil estimasi pada subbab B mengisi pemeriksaan sumber daya dalam pohon ini. Subbab D memperluas pilihan ke subrutin kuantum lain, sedangkan konteks transisi kriptografi dibahas secara terbatas melalui standar pascakuantum NIST. [S-6] [S-8]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap keberadaan oracle sebagai bukti bahwa oracle itu murah, atau menghitung √N tanpa memasukkan biaya pemanggilan dan pembalikan oracle. Hindari pula menyamakan ancaman algoritmik kuantum dengan kesiapan perangkat praktis. [S-2] [S-3] [S-6]</p>
+  </details>
+  <details>
+  <summary><h3>D. Sinergi dengan Subrutin Kuantum Lain: Walk Kuantum, QSVT, dan QAOA</h3></summary>
+  <p><strong>Catatan:</strong> Amplifikasi amplitudo bukan algoritma yang berdiri sendiri untuk semua tugas; ia merupakan teknik yang dapat memperkuat peluang suatu subrutin menghasilkan keluaran yang ditandai. Dalam ekosistem algoritma modern, komposisi modular menuntut perhatian pada biaya implementasi, presisi, dan syarat keberhasilan tiap blok. [S-5] [S-7]</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menempatkan Grover dan amplifikasi amplitudo sebagai bagian dari perangkat komposisi algoritmik, serta membedakan penggunaannya dari walk kuantum, transformasi singular-value kuantum (QSVT), dan algoritma optimasi aproksimatif kuantum (QAOA). [S-5] [S-7]</p>
+  <h4>Poin bahasan</h4><p>Amplifikasi amplitudo dapat meningkatkan peluang sukses subrutin yang memiliki prosedur persiapan dan penandaan koheren. Walk kuantum memanfaatkan evolusi pada struktur graf atau rantai transisi; QSVT menyediakan kerangka pemrosesan spektrum melalui polinomial; QAOA menggunakan lapisan operator yang bergantian untuk menangani persoalan optimasi. Teknik-teknik ini dapat hadir dalam alur modular, tetapi tidak dapat dipertukarkan tanpa syarat. [S-5] [S-7]</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika keadaan awal mempunyai amplitudo sukses sin θ, iterasi amplifikasi ideal mengubah amplitudo sukses menjadi sin((2k + 1)θ) setelah k iterasi. Komposisi modular berarti keluaran satu blok menjadi masukan blok lain dengan antarmuka, ketepatan, dan biaya yang dinyatakan. [S-5]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk menilai amplifikasi dalam algoritma gabungan: (1) ukur peluang sukses awal; (2) identifikasi operator persiapan dan refleksi yang diperlukan; (3) hitung biaya satu iterasi lengkap, termasuk pembalikan subrutin; (4) tentukan jumlah iterasi dan efek galat fase; (5) bandingkan dengan pengulangan langsung. Untuk QSVT atau QAOA, masukkan amplifikasi hanya bila asumsi konstruksi dan manfaatnya dapat dibuktikan bagi tugas terkait. [S-5] [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalkan suatu subrutin menghasilkan keadaan sukses dengan peluang p dan dapat dibalik secara koheren. Latihan: nyatakan θ melalui sin²θ = p, lalu jelaskan mengapa pengurangan jumlah pengulangan tidak otomatis mengurangi total biaya jika refleksi memerlukan rangkaian mahal. [S-5]</p>
+  <h4>Batas Cakupan</h4><p>Bab ini tidak menurunkan teori lengkap walk kuantum, QSVT, atau QAOA, dan tidak menyatakan bahwa semua algoritma dari keluarga tersebut memperoleh percepatan melalui amplifikasi. Pembahasan dibatasi pada prinsip komposisi dan penghitungan biaya. [S-5] [S-7]</p>
+  <h4>Keterkaitan</h4><p>Subbab A membedakan pencarian tak terstruktur dari algoritma yang mengeksploitasi struktur; bagian ini menunjukkan bagaimana teknik pencarian dapat berfungsi sebagai subrutin dalam rancangan yang lebih luas. [S-5] [S-7]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menghitung amplifikasi hanya dari peluang sukses awal sambil mengabaikan invers subrutin, refleksi, dan presisi. Jangan pula menyamakan pencarian Grover dengan seluruh metode walk atau optimasi kuantum. [S-5] [S-7]</p>
+  </details>
+  <details>
+  <summary><h3>E. Arah Riset Terkini: Reduksi Overhead dan Algoritma Tahan-Noise</h3></summary>
+  <p><strong>Catatan:</strong> Pengurangan biaya Shor dan Grover mencakup optimasi rangkaian, jadwal komputasi, serta toleransi terhadap galat. Gidney dan Ekerå memberikan analisis sumber daya faktorisasi skala besar dengan rancangan tertentu; laporan itu merupakan titik acuan, bukan batas akhir perkembangan. NIST menerbitkan standar kriptografi pascakuantum pada 2024 sebagai bagian dari respons keamanan, bukan sebagai bukti bahwa perangkat Shor skala besar telah tersedia. [S-6] [S-8]</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memetakan arah rekayasa yang menurunkan sumber daya tanpa mengaburkan asumsi, serta membedakan optimasi algoritmik dari strategi mitigasi risiko kriptografi. Fokusnya mencakup aritmetika modular windowed, pengelolaan ancilla, amplifikasi fixed-point, dan perencanaan komputasi tahan-galat. [S-5] [S-6] [S-8]</p>
+  <h4>Poin bahasan</h4><p>Optimasi windowed mengelompokkan operasi atau tabel konstanta untuk memperdagangkan memori, jumlah operasi, dan paralelisme dalam aritmetika modular. Pendekatan fixed-point dapat mengurangi ketergantungan pada pemilihan jumlah iterasi yang presisi dalam skenario tertentu, dengan biaya tambahan yang perlu dihitung. Perkembangan pasca-2021 harus dinilai melalui publikasi dan model sumber daya yang terverifikasi; sumber yang tercantum di sini memberi dasar bagi rancangan 2021 serta konteks standar pascakuantum 2024. [S-5] [S-6] [S-8]</p>
+  <h4>Definisi &amp; notasi</h4><p>Window w menunjukkan banyaknya bit atau operasi yang diproses bersama dalam suatu skema pengelompokan; pemilihannya mengubah biaya ruang dan waktu. Amplifikasi fixed-point merujuk pada keluarga prosedur yang meningkatkan keberhasilan secara bertahap tanpa memerlukan satu jumlah iterasi optimal yang sangat sensitif pada parameter awal, dengan rincian kinerja bergantung pada konstruksi. [S-5] [S-6]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk mengevaluasi optimasi: (1) tetapkan baseline rangkaian; (2) pilih nilai window dan hitung biaya tabel serta operasi; (3) hitung perubahan Q<sub>L</sub>, D, dan T; (4) masukkan tingkat galat dan overhead koreksi; (5) uji probabilitas sukses dan biaya pengulangan; (6) laporkan asumsi perangkat. Untuk kebijakan kriptografi, pisahkan analisis risiko kuantum dari penerapan standar NIST FIPS 203, 204, dan 205. [S-5] [S-6] [S-8]</p>
+  <h4>Contoh &amp; latihan</h4><p>Susun tabel dua rancangan aritmetika modular dengan ukuran window berbeda. Catat perubahan penggunaan ancilla, kedalaman, dan jumlah operasi, lalu tentukan data tambahan yang diperlukan untuk memperkirakan biaya fisik. Latihan lanjutan: jelaskan mengapa adopsi standar pascakuantum dapat dimulai sebelum komputer kuantum relevan secara kriptografis tersedia. [S-6] [S-8]</p>
+  <h4>Batas Cakupan</h4><p>Rujukan yang tersedia tidak mencakup seluruh literatur setelah 2021 mengenai optimasi windowed, algoritma fixed-point, atau rancangan tahan-noise. Karena itu, bagian ini menyajikan kerangka evaluasi dan tidak mengklaim daftar lengkap hasil riset terkini. [S-5] [S-6] [S-8]</p>
+  <h4>Keterkaitan</h4><p>Subbab ini menutup peta jalan dengan menghubungkan perbandingan algoritma, anggaran sumber daya, dan pertimbangan keamanan. Bab 20 dapat menerapkan kerangka tersebut pada kasus studi dan latihan terpadu. [S-6] [S-8]</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa suatu optimasi mengurangi semua sumber daya sekaligus, atau menyebut standar pascakuantum sebagai teknik untuk memperbaiki algoritma kuantum. Laporkan pertukaran biaya dan pisahkan kesiapan rekayasa dari keputusan migrasi kriptografi. [S-6] [S-8]</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 20: Sintesis Kasus Studi, Latihan Integratif, dan Persiapan Naskah</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup Buku 10 ini menyatukan penelusuran matematis Shor dan Grover, audit dampak kriptografi, serta validasi simulasi menjadi bahan yang siap diperiksa dan diserahkan dalam produksi naskah. Prasyaratnya ialah Bab 19, “Perbandingan Komprehensif dan Peta Jalan Rekayasa Algoritma”. Pembahasan dibatasi pada algoritma, contoh, validasi, dan batas cakupan; koreksi kesalahan kuantum serta QKD menjadi jembatan ke buku berikutnya. [S-1] [S-2] [S-7]</p>
+<details>
+<summary><h3>A. Studi Kasus Lengkap Faktorisasi N=21 dari Register hingga GCD</h3></summary>
+<p><strong>Catatan:</strong> Kasus ini menelusuri faktorisasi 21 dengan basis a=2 dari pemilihan register sampai pemeriksaan hasil GCD. Periode enam berhasil memberi faktor tak trivial; kasus yang gagal menunjukkan mengapa pengukuran periode belum menjamin faktorisasi berhasil. [S-1] [S-7]</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jabarkan reduksi faktorisasi kepada pencarian periode, hubungan pengukuran register dengan pecahan rasionya, dan ekstraksi faktor melalui algoritma Euclid. Bedakan hasil pengukuran yang berguna dari pengulangan yang harus ditolak. [S-1]</p>
+<h4>Poin bahasan</h4><p>Untuk N=21 dan a=2, syarat awal terpenuhi karena gcd(2,21)=1. Urutan residu modularnya ialah 2⁰ mod 21=1, 2¹ mod 21=2, 2² mod 21=4, 2³ mod 21=8, 2⁴ mod 21=16, 2⁵ mod 21=11, lalu 2⁶ mod 21=1. Maka periode terkecil r=6. Pemilihan register fase dengan Q=2ᵐ dan N²≤Q<2N² dapat memakai Q=512; estimasi fase menghasilkan sampel dekat kelipatan Q/r, yang dianalisis melalui pecahan berlanjut. [S-1] [S-7]</p>
+<h4>Definisi &amp; notasi</h4><p>N ialah bilangan yang akan difaktorkan, a basis yang relatif prima terhadap N, r periode terkecil dengan aʳ ≡ 1 (mod N), dan Q ukuran register fase. Sampel c dari pengukuran register fase diperlakukan sebagai pendekatan c/Q ≈ s/r untuk suatu bilangan bulat s. Untuk hasil yang dapat dipakai, pecahan berlanjut perlu memulihkan penyebut r; sampel tunggal tidak selalu cukup. [S-1] [S-7]</p>
+<h4>Rumus &amp; prosedur</h4><p>Karena r=6 genap, hitung aʳᐟ² mod N = 2³ mod 21 = 8. Lalu gunakan x=8: gcd(x−1,N)=gcd(7,21)=7 dan gcd(x+1,N)=gcd(9,21)=3. Keduanya faktor tak trivial, dan 7×3=21 memverifikasi hasil. Secara umum, langkah ini berguna bila r genap dan aʳᐟ² ≠ −1 (mod N); hitung kedua GCD dengan algoritma Euclid. [S-1]</p>
+<h4>Contoh &amp; latihan</h4><p>Telusuri kembali residu dari 2⁰ sampai 2⁶ dan tunjukkan bahwa tak ada eksponen positif yang lebih kecil dari enam yang menghasilkan residu 1. Sebagai kasus gagal, jika pemulihan periode menghasilkan r ganjil, rumus ekstraksi di atas tidak dapat diterapkan; ulangi pengukuran atau pilih basis lain. Bahkan untuk r genap, bila aʳᐟ² ≡ −1 (mod N), salah satu GCD dapat menjadi N dan yang lain 1, sehingga hasilnya tidak memecah N. [S-1] [S-7]</p>
+<h4>Batas Cakupan</h4><p>Contoh register ini menjelaskan alur dan pemulihan periode secara konseptual, bukan klaim bahwa satu sampel tertentu pasti menghasilkan r=6. Peluang pengukuran, biaya implementasi, dan koreksi kesalahan tidak dihitung sebagai estimasi perangkat berskala besar. [S-1] [S-6]</p>
+<h4>Keterkaitan</h4><p>Kasus ini menerapkan peta rekayasa algoritma dari Bab 19 dalam bentuk perhitungan yang dapat diaudit: rangkaian memberi data, analisis klasik menyaring periode, lalu GCD menghasilkan faktor. Skalabilitas faktorisasi kuantum dibahas terpisah dalam kajian sumber tentang RSA. [S-1] [S-6]</p>
+<h4>Kesalahan umum</h4><p>Jangan menyamakan sampel c dengan periode r, menerima penyebut pecahan berlanjut tanpa pemeriksaan, atau menganggap setiap periode genap pasti menghasilkan faktor. Verifikasi kembali 2ʳ mod 21=1, minimalitas r, kedua nilai GCD, dan hasil kali faktor. [S-1] [S-7]</p>
+</details>
+<details>
+<summary><h3>B. Studi Kasus Lengkap Grover pada Pencarian 3-Bit dengan Dua Solusi</h3></summary>
+<p><strong>Catatan:</strong> Contoh ini memaparkan keadaan setelah setiap iterasi Grover untuk ruang pencarian tiga bit dengan dua keadaan bertanda. Formulasi sudut membuat probabilitas keberhasilan dapat diperiksa langsung, tanpa mengandalkan uraian verbal tentang amplifikasi. [S-2] [S-4]</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Bangun keadaan awal seragam, terapkan oracle dan difusi, lalu buktikan bahwa satu iterasi menempatkan seluruh amplitudo pada dua solusi. Kenali pula bahwa jumlah iterasi optimal bergantung pada banyaknya solusi. [S-2] [S-4]</p>
+<h4>Poin bahasan</h4><p>Ambil solusi bertanda sebagai |101⟩ dan |110⟩, sehingga M=2 dan N=8. Definisikan |good⟩=(|101⟩+|110⟩)/√2 dan |bad⟩ sebagai superposisi ternormalisasi enam keadaan lainnya. Keadaan awal |s⟩=1/√8 ∑ₓ|x⟩ dapat ditulis sebagai cos θ |bad⟩ + sin θ |good⟩, dengan sin²(θ/2)=M/N=1/4 dan θ=π/3. [S-2] [S-4]</p>
+<h4>Definisi &amp; notasi</h4><p>Oracle mengubah tanda amplitudo solusi; operator difusi mencerminkan keadaan terhadap |s⟩. Dalam bidang yang direntang |good⟩ dan |bad⟩, iterasi Grover memutar keadaan sebesar 2θ. Dengan konvensi sudut di atas, probabilitas sukses sesudah k iterasi ialah sin²((2k+1)θ). [S-2] [S-4] [S-5]</p>
+<h4>Rumus &amp; prosedur</h4><p>Keadaan awal memiliki amplitudo 1/√8 pada setiap basis komputasi. Setelah oracle, amplitudo |101⟩ dan |110⟩ menjadi −1/√8, sedangkan enam amplitudo lain tetap 1/√8. Sesudah difusi, amplitudo tiap solusi menjadi 3/√8 dan tiap keadaan bukan solusi menjadi 1/√8. Jadi keadaan akhir ialah √(3/4)|good⟩ + 1/2|bad⟩, setara dengan amplitudo 1/√2 pada masing-masing solusi dan nol pada enam keadaan lain. Karena θ=π/3, P(k=1)=sin²(3θ)=1. [S-2] [S-4]</p>
+<h4>Contoh &amp; latihan</h4><p>Verifikasi tahap difusi dengan rata-rata amplitudo setelah oracle, yakni 1/(2√8). Refleksi 2 kali rata-rata dikurangi amplitudo lama memberi 3/√8 untuk setiap solusi dan 1/√8 untuk setiap keadaan lain. Periksa normalisasi awal dan akhir melalui jumlah kuadrat amplitudo; lalu ulangi perhitungan untuk k=0 menggunakan P(0)=M/N=1/4. [S-2] [S-4]</p>
+<h4>Batas Cakupan</h4><p>Keberhasilan tepat pada k=1 berlaku untuk parameter kecil yang dipilih, M=2 dan N=8. Tidak berarti satu iterasi selalu optimal, atau hasil unit peluang bertahan pada rangkaian bising dan implementasi fisik. [S-4] [S-5]</p>
+<h4>Keterkaitan</h4><p>Pembuktian ini melengkapi pengantar pencarian Grover dengan vektor keadaan eksplisit. Batas dan variasi jumlah iterasi perlu dibaca bersama analisis pencarian kuantum dan amplifikasi amplitudo. [S-2] [S-4] [S-5]</p>
+<h4>Kesalahan umum</h4><p>Jangan mencampuradukkan definisi sudut: di sini sin²(θ/2)=M/N, sehingga θ=π/3. Mengganti definisi itu tanpa mengubah rumus iterasi mengacaukan hasil. Pastikan pula P=1 berasal dari dua amplitudo solusi, bukan dari satu keadaan solusi saja. [S-4] [S-5]</p>
+</details>
+<details>
+<summary><h3>C. Audit Dampak Kriptografi untuk Organisasi Berbasis Inventaris Kunci</h3></summary>
+<p><strong>Catatan:</strong> Audit ini mengubah pemahaman dampak algoritma kuantum menjadi proses inventarisasi dan prioritas migrasi. Fokusnya ialah membedakan primitive yang rentan terhadap Shor dari primitive simetris dan hash, serta memetakan fungsi standar pascakuantum NIST tanpa menganggap seluruh sistem dapat diganti dengan satu algoritma. [S-1] [S-6] [S-8]</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Susun inventaris kunci dan dependensi, tandai risiko kriptografi yang dapat dipengaruhi komputasi kuantum, lalu prioritaskan sistem yang perlu transisi. Kaitkan kebutuhan penggantian kunci-berbagi dan tanda tangan dengan FIPS 203, FIPS 204, dan FIPS 205. [S-8]</p>
+<h4>Poin bahasan</h4><p>Kelompokkan aset menurut penggunaan RSA, ECC, AES, dan SHA: sertifikat, tanda tangan, pertukaran kunci, penyimpanan, perangkat, protokol, serta masa berlaku data. Shor mengancam dasar faktorisasi RSA dan logaritma diskret yang menopang ECC; AES dan SHA bukan pengganti langsung bagi mekanisme tersebut. Audit keduanya tetap perlu menilai ukuran parameter dan kebijakan keamanan, bukan menyimpulkan bahwa primitive itu kebal tanpa syarat. [S-1] [S-7]</p>
+<h4>Definisi &amp; notasi</h4><p>HNDL, atau “harvest now, decrypt later”, ialah risiko ketika pihak mengumpulkan ciphertext sekarang dengan harapan dapat membukanya kelak. Prioritas migrasi HNDL meningkat bagi data bernilai tinggi yang harus tetap rahasia dalam jangka panjang dan memakai pertukaran kunci rentan. FIPS 203 menetapkan ML-KEM untuk enkapsulasi kunci; FIPS 204 menetapkan ML-DSA dan FIPS 205 menetapkan SLH-DSA untuk tanda tangan digital. [S-8]</p>
+<h4>Rumus &amp; prosedur</h4><p>Bangun tabel aset berisi pemilik, fungsi kriptografi, algoritma, ukuran kunci, lokasi kunci, pihak lawan komunikasi, umur data, dan tanggal kedaluwarsa sertifikat. Beri prioritas lebih dahulu pada RSA/ECC yang melindungi pertukaran kunci atau data berumur rahasia panjang; rencanakan penggantian fungsi terkait dengan ML-KEM sesuai konteks. Petakan tanda tangan RSA/ECC menuju evaluasi ML-DSA atau SLH-DSA. Catat AES dan SHA sebagai pekerjaan penilaian parameter serta interoperabilitas tersendiri, bukan sebagai target penggantian otomatis oleh ketiga FIPS tersebut. [S-6] [S-8]</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk setiap alur data, tandai apakah kerahasiaan harus bertahan setelah masa penyimpanan, apakah kunci dapat diputar, dan apakah seluruh pihak dapat memperbarui perangkat lunak. Buat urutan kerja yang memisahkan uji interoperabilitas, inventaris dependensi tersembunyi, uji pemulihan, dan pemantauan pascamigrasi. Jelaskan mengapa sistem arsip rahasia jangka panjang dapat lebih mendesak daripada data publik yang segera kedaluwarsa. [S-6] [S-8]</p>
+<h4>Batas Cakupan</h4><p>Bab ini bukan panduan konfigurasi produk, rekomendasi ukuran parameter, atau penetapan jadwal migrasi universal. FIPS 203–205 mencakup ML-KEM, ML-DSA, dan SLH-DSA; pemetaan ini tidak menyatakan bahwa AES atau SHA tercakup dalam standar tersebut. [S-8]</p>
+<h4>Keterkaitan</h4><p>Estimasi sumber daya faktorisasi memberi konteks teknis, sementara keputusan organisasi tetap memerlukan inventaris dan tata kelola. Standar NIST yang dirujuk menyediakan titik pemetaan bagi fungsi kriptografi pascakuantum. [S-6] [S-8]</p>
+<h4>Kesalahan umum</h4><p>Jangan menyebut ML-KEM sebagai tanda tangan atau menganggap ML-DSA dan SLH-DSA sebagai mekanisme enkapsulasi kunci. Jangan pula menyamakan risiko RSA/ECC dengan AES/SHA atau mengabaikan umur kerahasiaan data dalam urutan HNDL. [S-1] [S-8]</p>
+</details>
+<details>
+<summary><h3>D. Daftar Periksa Validasi Matematis dan Reprodusibilitas Kode Simulasi</h3></summary>
+<p><strong>Catatan:</strong> Daftar ini membantu pembaca memeriksa kesesuaian antara persamaan, sirkuit, hasil simulator, dan klaim naskah. Contoh dapat dibuat mandiri di Qiskit atau Cirq, tetapi hasil simulasi harus selalu diberi konteks batas sumber daya dan asumsi perangkat lunak. [S-7]</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pastikan operasi yang diklaim benar secara matematis, sirkuit dapat direproduksi, dan distribusi pengukuran konsisten dengan prediksi. Bedakan simulasi ideal dari perilaku perangkat fisik. [S-7]</p>
+<h4>Poin bahasan</h4><p>Arsipkan versi pustaka, versi Python, seed acak, urutan gerbang, konvensi endianness, jumlah shot, serta cara memperoleh keadaan atau probabilitas. Untuk contoh kecil, buat implementasi sirkuit secara mandiri di Qiskit atau Cirq, lalu bandingkan vektor keadaan simulator dengan perhitungan analitis. Batas qubit simulator bergantung pada memori, jenis simulasi, dan perangkat keras; jangan menyatakan satu angka sebagai batas universal. [S-7]</p>
+<h4>Definisi &amp; notasi</h4><p>Gerbang ideal direpresentasikan oleh matriks uniter U yang memenuhi U†U=I. Vektor keadaan ternormalisasi memenuhi ⟨ψ|ψ⟩=1. Distribusi hasil ukur dihitung dari kuadrat modulus amplitudo dalam basis pengukuran; frekuensi empiris dari shot terbatas dapat berbeda dari probabilitas teoretis. [S-7]</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa setiap matriks gerbang dengan menghitung U†U dan membandingkannya dengan I dalam toleransi numerik yang dinyatakan. Periksa normalisasi keadaan sebelum pengukuran, hitung p(x)=|⟨x|ψ⟩|², lalu verifikasi ∑ₓp(x)=1. Jalankan sirkuit dengan konfigurasi terdokumentasi, bandingkan distribusi empiris dengan distribusi teoretis, dan laporkan jumlah shot serta ukuran selisih yang dipakai. [S-7]</p>
+<h4>Contoh &amp; latihan</h4><p>Implementasikan satu iterasi Grover untuk delapan keadaan dengan dua solusi. Cocokkan amplitudo akhirnya dengan hasil analitis: amplitudo 1/√2 pada tiap solusi dan nol pada keadaan lainnya. Ulangi dengan beberapa seed atau jumlah shot berbeda, lalu jelaskan mengapa hitungan sampel dapat berubah sementara probabilitas ideal tidak berubah. [S-2] [S-7]</p>
+<h4>Batas Cakupan</h4><p>Validasi simulator tidak membuktikan ketahanan terhadap noise, kesalahan kalibrasi, atau keterbatasan perangkat kuantum nyata. Ukuran simulasi juga tidak dapat langsung ditafsirkan sebagai kapasitas universal karena representasi keadaan, operator, dan perangkat yang digunakan berbeda. [S-7]</p>
+<h4>Keterkaitan</h4><p>Praktik ini menyatukan bukti matematis kasus Shor dan Grover dengan kebiasaan reproduksibilitas yang diperlukan untuk naskah teknis. Dokumentasi eksplisit memudahkan pembaca membedakan klaim teori, hasil kode, dan batas simulasi. [S-7]</p>
+<h4>Kesalahan umum</h4><p>Hindari mengabaikan konvensi urutan bit, menguji normalisasi saja tanpa memeriksa distribusi, atau menganggap banyak shot membuktikan rangkaian benar. Catat pula apakah simulator menghasilkan keadaan ideal, sampling, atau model noise. [S-7]</p>
+</details>
+<details>
+<summary><h3>E. Batas Akhir Cakupan Buku 10 dan Jembatan ke Buku 11 serta 12</h3></summary>
+<p><strong>Catatan:</strong> Penutup ini menandai apa yang sudah dicakup Buku 10 dan menyerahkan topik berdekatan kepada buku lain. Peta kesinambungan menjaga pembahasan komputasi, koreksi kesalahan, dan komunikasi kuantum tetap saling terhubung tanpa mengulang materi inti. [S-7]</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Tegaskan batas materi Algoritma Shor dan Algoritma Grover, rumuskan bahan yang perlu diserahkan ke Buku 11 tentang Koreksi Kesalahan Kuantum, dan tempatkan QKD sebagai jembatan menuju Buku 12. [S-7]</p>
+<h4>Poin bahasan</h4><p>Buku 10 berakhir pada prinsip, analisis, contoh, dan evaluasi algoritma Shor serta Grover, termasuk konsekuensi kriptografi dan validasi simulasi. Buku 11 menerima pertanyaan tentang bagaimana informasi kuantum dilindungi dari kesalahan selama komputasi. Buku 12 menerima pembahasan protokol dan penggunaan QKD dalam komunikasi kuantum. [S-7]</p>
+<h4>Definisi &amp; notasi</h4><p>Peta kesinambungan rumpun kuantum dapat dibaca sebagai tiga jalur terkait: algoritma dan komputasi → koreksi kesalahan kuantum → komunikasi kuantum dan QKD. Panah menunjukkan arah pengembangan materi, bukan bahwa ketiganya merupakan satu algoritma atau satu prosedur yang sama. [S-7]</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk penyerahan ke Buku 11, dokumentasikan asumsi rangkaian, sumber kesalahan yang belum dimodelkan, dan klaim yang memerlukan pembahasan koreksi kesalahan; jangan memasukkan uraian kode koreksi ke bab ini. Untuk penghubung ke Buku 12, tandai pertanyaan komunikasi dan QKD sebagai rujukan silang, tanpa mencampurkannya dengan faktorisasi Shor atau pencarian Grover. [S-7]</p>
+<h4>Contoh &amp; latihan</h4><p>Buat ringkasan satu halaman yang mencatat hasil kasus N=21, amplitudo Grover untuk M=2 dan N=8, serta status validasi simulasi. Di kolom terpisah, tulis pertanyaan terbuka untuk Buku 11 tentang reliabilitas operasi dan untuk Buku 12 tentang QKD; jangan menjawabnya dengan materi yang belum dibahas di sini. [S-7]</p>
+<h4>Batas Cakupan</h4><p>Bab ini tidak mengajarkan konstruksi kode koreksi kesalahan, ambang toleransi kesalahan, atau protokol QKD. Rujukan tersebut berfungsi sebagai batas editorial dan jalur bacaan lanjutan, bukan sebagai isi teknis yang dikembangkan dalam Buku 10. [S-7]</p>
+<h4>Keterkaitan</h4><p>Penyerahan ke Buku 11 memperluas perhatian dari algoritma ideal menuju keandalan komputasi kuantum. Arah ke Buku 12 memperluas rumpun dari pemrosesan informasi menuju komunikasi kuantum dan QKD. Keduanya mempertahankan kesinambungan kurikulum tanpa mengaburkan tujuan buku ini. [S-7]</p>
+<h4>Kesalahan umum</h4><p>Jangan menjanjikan bahwa simulasi ideal menggantikan koreksi kesalahan, menyebut QKD sebagai algoritma pencarian, atau menambahkan materi buku lanjutan seolah telah dibuktikan di sini. Pertahankan rujukan silang yang jelas dan batas topik yang konsisten. [S-7]</p>
+</details>
+</details>
+
+<h2>Daftar Pustaka Terverifikasi</h2>
+<ul>
+  <li><strong>[S-1]</strong> Shor, P. W. (1997). Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer. SIAM Journal on Computing, 26(5), 1484–1509. DOI: 10.1137/S0097539795293172. https://epubs.siam.org/doi/10.1137/S0097539795293172</li>
+  <li><strong>[S-2]</strong> Grover, L. K. (1996). A fast quantum mechanical algorithm for database search. Proceedings of the 28th Annual ACM Symposium on Theory of Computing (STOC), hlm. 212–219. DOI: 10.1145/237814.237866. https://arxiv.org/abs/quant-ph/9605043</li>
+  <li><strong>[S-3]</strong> Bennett, C. H., Bernstein, E., Brassard, G., dan Vazirani, U. (1997). Strengths and Weaknesses of Quantum Computing. SIAM Journal on Computing, 26(5), 1510–1523. DOI: 10.1137/S0097539796300933. https://epubs.siam.org/doi/10.1137/S0097539796300933</li>
+  <li><strong>[S-4]</strong> Boyer, M., Brassard, G., Høyer, P., dan Tapp, A. (1998). Tight Bounds on Quantum Searching. Fortschritte der Physik, 46(4–5), 493–505. arXiv:quant-ph/9605034. https://arxiv.org/abs/quant-ph/9605034</li>
+  <li><strong>[S-5]</strong> Brassard, G., Høyer, P., Mosca, M., dan Tapp, A. (2002). Quantum Amplitude Amplification and Estimation. AMS Contemporary Mathematics, 305, 53–74. DOI: 10.1090/conm/305/05215. https://arxiv.org/abs/quant-ph/0005055</li>
+  <li><strong>[S-6]</strong> Gidney, C., dan Ekerå, M. (2021). How to factor 2048 bit RSA integers in 8 hours using 20 million noisy qubits. Quantum, 5, 433. DOI: 10.22331/q-2021-04-15-433. https://quantum-journal.org/papers/q-2021-04-15-433/</li>
+  <li><strong>[S-7]</strong> Nielsen, M. A., dan Chuang, I. L. (2010). Quantum Computation and Quantum Information (10th Anniversary Edition). Cambridge University Press. ISBN 978-1-107-00217-3. DOI: 10.1017/CBO9780511976667. https://www.cambridge.org/highereducation/books/quantum-computation-and-quantum-information/01E10196D0A682A6AEFFEA52D53BE9AE</li>
+  <li><strong>[S-8]</strong> NIST (2024). Post-Quantum Cryptography FIPS Approved: FIPS 203 (ML-KEM), FIPS 204 (ML-DSA), dan FIPS 205 (SLH-DSA). National Institute of Standards and Technology, 13 Agustus 2024. https://csrc.nist.gov/news/2024/postquantum-cryptography-fips-approved</li>
+</ul>
