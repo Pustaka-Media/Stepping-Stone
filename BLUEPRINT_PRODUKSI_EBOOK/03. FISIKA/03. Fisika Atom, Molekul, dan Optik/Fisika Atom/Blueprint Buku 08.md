@@ -198,7 +198,7 @@
   <h4>Poin bahasan</h4><p>Persamaan gerak m_e d^2(delta_r)/dt^2 = -e E_vac; integrasi per mode menghasilkan &lt;(delta_r)^2&gt;_omega = (e^2 / (m_e^2 omega^4)) &lt;E^2&gt;_omega; divergensi logaritmik ln(omega_max / omega_min).</p>
   <h4>Definisi &amp; notasi</h4><p>&lt;(delta_r)^2&gt; = (2 alpha / pi) (hbar / (m_e c))^2 ln(omega_max / omega_min).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah hitung: (1) gunakan batas atas omega_max ~ m_e c^2 / hbar (skala Compton); (2) gunakan batas bawah omega_min ~ energi ikat rata-rata Bethe; (3) evaluasi akar kuadrat &lt;(delta_r)^2&gt;^(1/2).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan ln(omega_max / omega_min) ~ 7,6, amplitudo getaran elektron akibat vakum berkisar ~0,004 nm (sekitar 4000 fm) — kira-kira 5000 kali lebih besar dari jari-jari proton namun ~1/13 jari-jari Bohr. Latihan: hitung nilai numerik (2 alpha / pi)^(1/2) * (hbar / (m_e c)) dalam satuan femtometer.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan ln(omega_max / omega_min) ~ 7,6, amplitudo getaran elektron akibat vakum berkisar ~0,073 pm (sekitar 73 fm) — kira-kira 86 kali lebih besar dari jari-jari proton (0,84 fm) namun ~1/730 jari-jari Bohr (52.918 fm). Latihan: hitung nilai numerik (2 alpha / pi)^(1/2) * (hbar / (m_e c)) dalam satuan femtometer.</p>
   <h4>Batas Cakupan</h4><p>Model Welton mengabaikan efek spin, polarisasi vakum, dan sifat relativistik penuh.</p>
   <h4>Keterkaitan</h4><p>Langsung digunakan untuk menghitung pergeseran energi potensial Coulomb pada Subbab C.</p>
   <h4>Kesalahan umum</h4><p>Menganggap elektron benar-benar melompat keluar dari orbit Bohr akibat getaran vakum. Sumber: [S1], [S3].</p>
@@ -234,7 +234,7 @@
   <p><strong>Catatan:</strong> Mengulas di mana intuisi getaran klasik gagal menangkap koreksi spin dan polarisasi vakum.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menyebut tiga fenomena QED yang tidak dapat dihitung secara tepat hanya dari model Welton.</p>
-  <h4>Poin bahasan</h4><p>Ketidakmampuan mereproduksi tanda negatif polarisasi vakum Uehling (-27 MHz); kurang tepatnya kontribusi momen magnetik anomali pada keadaan 2P (~ -13 MHz dan +24 MHz); perlunya teori medan kovarian penuh.</p>
+  <h4>Poin bahasan</h4><p>Ketidakmampuan mereproduksi tanda negatif polarisasi vakum Uehling (-27 MHz); kurang tepatnya kontribusi momen magnetik anomali pada keadaan 2P (~ -13 MHz pada 2P_1/2 dan +12,5 MHz pada 2P_3/2); perlunya teori medan kovarian penuh.</p>
   <h4>Definisi &amp; notasi</h4><p>Pergeseran total Lamb merupakan jumlah energi diri elektron, polarisasi vakum, momen anomali, recoil inti, dan ukuran proton.</p>
   <h4>Rumus &amp; prosedur</h4><p>Checklist perbandingan: tandai suku mana yang berasal dari getaran posisi (Welton), mana yang berasal dari penyaringan muatan (Uehling), dan mana yang berasal dari struktur inti.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: meskipun model Welton meramalkan pergeseran 2P nol tepat, eksperimen dan QED penuh menunjukkan pergeseran kecil ~ -13 MHz pada 2P_1/2 dan +12,5 MHz pada 2P_3/2. Latihan: jelaskan mengapa getaran acak Welton gagal menangkap efek polarisasi vakum.</p>
@@ -291,7 +291,7 @@
   <p><strong>Catatan:</strong> Menganalisis bagaimana efek QED menurun drastis pada tingkat energi yang lebih tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memperkirakan pergeseran Lamb pada sembarang tingkat nS dari data 2S.</p>
-  <h4>Poin bahasan</h4><p>Proporsionalitas |psi_ns(0)|^2 terhadap Z^3 / n^3; faktor konstanta Z^4 alpha^5; perbandingan Lamb shift 1S (~8172 MHz) [S5/Indico], 2S (~1058 MHz), dan 3S (~315 MHz).</p>
+  <h4>Poin bahasan</h4><p>Proporsionalitas |psi_ns(0)|^2 terhadap Z^3 / n^3; faktor konstanta Z^4 alpha^5; perbandingan Lamb shift 1S (~8172 MHz) [S5], 2S (~1058 MHz), dan 3S (~315 MHz).</p>
   <h4>Definisi &amp; notasi</h4><p>L(nS) ~ (2/n)^3 * L(2S) dengan koreksi kecil perbedaan logaritma Bethe tiap tingkat n.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur estimasi cepat: (1) ketahui L(2S) ~ 1057,85 MHz; (2) kalikan (2/n)^3; (3) catat mengapa spektroskopi 1S–2S (Bab 10) jauh lebih peka terhadap efek QED daripada transisi tingkat tinggi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: L(1S) ~ 8 * 1057 MHz ~ 8,4 GHz (nilai presisi sekitar 8,17 GHz) — hampir delapan kali lebih besar dari L(2S) sehingga menjadi primadona pengukuran jari-jari proton! Latihan: hitung rasio kasar pergeseran Lamb pada 4S terhadap 1S.</p>
@@ -515,7 +515,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membandingkan ukuran galat QED murni terhadap galat yang berasal dari jari-jari muatan proton r_p.</p>
   <h4>Poin bahasan</h4><p>Ketika ketelitian eksperimen dan teori QED mencapai skala kHz pada 1S–2S dan 2S–2P, suku ukuran berhingga proton (~0,14 MHz pada 2S dan ~1,1 MHz pada 1S) menjadi sumber ketidakpastian terbesar.</p>
-  <h4>Definisi &amp; notasi</h4><p>L_1S = 8171,626(4) + 1,5645 r_p^2 MHz (dengan r_p dalam fm) [S4/Indico].</p>
+  <h4>Definisi &amp; notasi</h4><p>L_1S = 8171,626(4) + 1,5645 r_p^2 MHz (dengan r_p dalam fm) [S4].</p>
   <h4>Rumus &amp; prosedur</h4><p>Uji sensitivitas: hitung perubahan frekuensi L_1S ketika r_p bergeser dari 0,84 fm ke 0,88 fm (sekitar 0,11 MHz = 110 kHz!).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: perubahan jari-jari proton hanya sebesar 0,04 fm (4% dari ukuran proton) menggeser frekuensi transisi 1S sebesar lebih dari 100 kHz — ribuan kali lebih lebar daripada ketidakpastian spektroskopi laser 1S–2S! Latihan: hitung delta_L_1S jika r_p berubah dari 0,841 fm ke 0,842 fm.</p>
   <h4>Batas Cakupan</h4><p>Panjang gelombang dan detail eksperimen proton radius dibahas khusus di Bab 8 dan Bab 12.</p>
