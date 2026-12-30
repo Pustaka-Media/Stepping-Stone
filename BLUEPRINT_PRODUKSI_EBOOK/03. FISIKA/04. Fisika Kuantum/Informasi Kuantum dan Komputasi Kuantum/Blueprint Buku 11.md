@@ -14,7 +14,7 @@
   <h4>Poin bahasan</h4><p>Bukti tidak-mengklon Wootters-Zurek-Dieks; perbedaan salinan produk terhadap keadaan terbelit GHZ; konsekuensi langsung terhadap mayoritas suara klasik.</p>
   <h4>Definisi &amp; notasi</h4><p>Keadaan qubit $|\psi\rangle = \alpha|0\rangle + \beta|1\rangle$; operator uniter penyalin $U$; enkoding logis $|0_L\rangle, |1_L\rangle$ pada ruang kode $\mathcal{C} \subset \mathcal{H}_2^{\otimes n}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Uji linieritas: jika $U|\psi\rangle|0\rangle = |\psi\rangle|\psi\rangle$ untuk $|0\rangle$ dan $|1\rangle$, maka $U(\alpha|0\rangle+\beta|1\rangle)|0\rangle = \alpha|00\rangle+\beta|11\rangle \neq (\alpha|0\rangle+\beta|1\rangle)^{\otimes 2}$ kecuali $\alpha\beta = 0$. Ganti penyalinan dengan isometri $V: \alpha|0\rangle+\beta|1\rangle \mapsto \alpha|0_L\rangle+\beta|1_L\rangle$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung selisih norma antara keadaan GHZ $\frac{1}{\sqrt{2}}(|000\rangle+|111\rangle)$ dan keadaan produk $|+\rangle^{\otimes 3}$ untuk kasus $\alpha=\beta=1/\sqrt{2}$. Latihan: buktikan bahwa jika $|\langle\psi|\phi\rangle| \notin \{0,1\}$, tidak ada uniter universal yang menduplikasi keduanya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $\alpha=\beta=1/\sqrt{2}$, hasil dalam antara keadaan GHZ $\frac{1}{\sqrt{2}}(|000\rangle+|111\rangle)$ dan keadaan produk $|+\rangle^{\otimes 3}$ bernilai $\langle\mathrm{GHZ}|+\rangle^{\otimes 3} = \frac{1}{\sqrt{2}}\cdot\frac{2}{2\sqrt{2}} = \frac{1}{2}$, sehingga selisih normanya adalah $\||\mathrm{GHZ}\rangle - |+\rangle^{\otimes 3}\| = \sqrt{2 - 2(1/2)} = 1$. Latihan: buktikan bahwa jika $|\langle\psi|\phi\rangle| \notin \{0,1\}$, tidak ada uniter universal yang menduplikasi keduanya.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada implikasi teoretis terhadap desain kode kuantum; rincian protokol kriptografi kuantum dibahas di Buku 12, sedangkan representasi Bloch dasar di Buku 08.</p>
   <h4>Keterkaitan</h4><p>Prasyarat: superposisi dan unitaritas (Buku 08). Menjadi landasan bagi Subbab 1B mengenai destruksi superposisi oleh pengukuran langsung. Sumber: Nielsen & Chuang (2010), *Quantum Computation and Quantum Information*, Cambridge University Press, Bab 10, ISBN 9781107002173; doi:10.1017/CBO9780511976667.</p>
   <h4>Kesalahan umum</h4><p>Menganggap enkoding $|\psi\rangle \mapsto \alpha|000\rangle+\beta|111\rangle$ sebagai tiga salinan identik qubit.</p>
@@ -136,7 +136,7 @@
   <h4>Poin bahasan</h4><p>Faktor supresi galat $\Lambda = \varepsilon_d / \varepsilon_{d+2}$; jarak $d=29$; peristiwa galat berkorelasi langka.</p>
   <h4>Definisi &amp; notasi</h4><p>Skala asimptotik $\varepsilon_d \propto C \Lambda^{-(d+1)/2}$ pada rezim di bawah ambang.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tarik regresi linier pada plot $\log(\varepsilon_d)$ terhadap $d$; kemiringan negatif membuktikan supresi eksponensial, sementara pembelokan mendatar menandakan peristiwa berkorelasi di luar model independen.</p>
-  <h4>Contoh &amp; latihan</h4><p>Mengacu laporan Google Quantum AI (*Nature* 638, 2025), pada kode repetisi hingga $d=29$, peristiwa galat berkorelasi langka muncul kira-kira sekali setiap jam ($\sim 3\times 10^9$ siklus dengan waktu siklus $1{,}1\,\mu\text{s}$). Latihan: estimasi rasio antara laju galat eksponensial murni pada $d=29$ dan lantai galat tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kurva supresi kode repetisi 1D eksperimental dengan faktor $\Lambda = 2{,}14$ per kenaikan jarak $\Delta d = 2$, menaikkan jarak dari $d=5$ ke $d=15$ ($\Delta d = 10$, yakni 5 langkah) secara teoritis menekan laju galat logis sebesar $2{,}14^5 \approx 45\times$. Latihan: identifikasi gejala pada plot $\log(\varepsilon_d)$ terhadap $d$ yang menandakan galat tidak lagi independen.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup kode permukaan 2D penuh; pembahasan eksperimen Willow distance-7 berada di Bab 15.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan kode repetisi sederhana ke riset mutakhir. Sumber: Shor (1995), Phys. Rev. A 52, R2493, doi:10.1103/PhysRevA.52.R2493; Google Quantum AI (2025), Nature 638(8052), 920–926, doi:10.1038/s41586-024-08449-y.</p>
   <h4>Kesalahan umum</h4><p>Menafsirkan supresi kode repetisi 1D sebagai bukti bahwa qubit logis telah terlindungi dari galat $X$ dan $Z$ sekaligus.</p>
@@ -659,7 +659,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Sketsa bukti: jika himpunan gerbang transversal rapat di grup uniter logis $U(2^k)$, maka penutup topologisnya adalah grup Lie kontinu yang tidak mungkin beraksi nontrivial pada kode dengan jarak $d \ge 2$.</p>
   <h4>Contoh &amp; latihan</h4><p>Uji implikasi teorema pada pasangan $\{H, T\}$: mereka menghasilkan grup tak hingga rapat di $SU(2)$, sehingga tidak mungkin keduanya serentak transversal dalam satu kode stabilizer $d \ge 2$. Latihan: sebutkan empat cara standar untuk mengakali teorema Eastin-Knill (distilasi, *code switching*, *gauge fixing*, *lattice surgery*).</p>
   <h4>Batas Cakupan</h4><p>Bukti disajikan secara struktural untuk kode dimensi berhingga; perluasan ke kode kontinu dibahas terpisah.</p>
-  <h4>Keterkaitan</h4><p>Secara langsung memotivasi teknik distilasi keadaan sihir di Subbab 10C. Sumber: Nielsen & Chuang (2010), ISBN 9781107002173; Aliferis, Gottesman & Preskill (2006), doi:10.48550/arXiv.quant-ph/0504218.</p>
+  <h4>Keterkaitan</h4><p>Secara langsung memotivasi teknik distilasi keadaan sihir di Subbab 10C. Sumber: Eastin & Knill (2009), Phys. Rev. Lett. 102, 110502, doi:10.1103/PhysRevLett.102.110502; Nielsen & Chuang (2010), ISBN 9781107002173.</p>
   <h4>Kesalahan umum</h4><p>Menganggap teorema Eastin-Knill melarang tercapainya komputasi kuantum universal toleran galat sama sekali.</p>
   </details>
   <details>
@@ -672,7 +672,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah protokol: (1) siapkan 15 salinan $|T\rangle$ mentah; (2) ukur stabilizer kode $[[15,1,3]]$; (3) buang jika sindrom nontrivial; (4) terapkan $T_L$ transversal dan dekode menghasilkan 1 keadaan $|T\rangle$ bersih; (5) suntikkan ke sirkuit target via teleportasi Clifford.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika $\epsilon = 10^{-3}$, satu putaran 15-ke-1 menurunkan galat menjadi $\epsilon_{\mathrm{out}} \approx 35(10^{-3})^3 = 3{,}5 \times 10^{-8}$. Putaran kedua menurunkannya ke $35(3{,}5\times 10^{-8})^3 \approx 1{,}5 \times 10^{-21}$! Latihan: hitung ambang masukan maksimum agar $35\epsilon^3 < \epsilon$ ($\epsilon < 1/\sqrt{35} \approx 0{,}169$ sebelum memperhitungkan galat gerbang Clifford).</p>
   <h4>Batas Cakupan</h4><p>Hanya mengevaluasi protokol klasik 15-ke-1; protokol *magic state cultivation* modern dan optimasi pabrik permukaan diulas pada Bab 19.</p>
-  <h4>Keterkaitan</h4><p>Menjadi komponen biaya dominan pada estimasi sumber daya komputer kuantum toleran galat. Sumber: Nielsen & Chuang (2010), ISBN 9781107002173; Aliferis, Gottesman & Preskill (2006), doi:10.48550/arXiv.quant-ph/0504218.</p>
+  <h4>Keterkaitan</h4><p>Menjadi komponen biaya dominan pada estimasi sumber daya komputer kuantum toleran galat. Sumber: Bravyi & Kitaev (2005), Phys. Rev. A 71, 022316, doi:10.1103/PhysRevA.71.022316; Nielsen & Chuang (2010), ISBN 9781107002173.</p>
   <h4>Kesalahan umum</h4><p>Melupakan bahwa gerbang Clifford pada pabrik distilasi sendiri harus terlindungi dengan jarak kode memadai.</p>
   </details>
   <details>
@@ -755,7 +755,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jika flag bernilai $0$, gunakan aturan dekoding standar. Jika flag bernilai $1$, periksa apakah sindrom putaran berikutnya cocok dengan galat *hook* ($X_3 X_4$ atau $X_4$); terapkan koreksi yang tepat untuk mencegah galat logis.</p>
   <h4>Contoh &amp; latihan</h4><p>Kode $[[5,1,3]]$ dan $[[7,1,3]]$ masing-masing dapat diekstrak secara toleran galat hanya dengan $2$ qubit ancilla (1 sindrom + 1 flag), turun dari 4–7 qubit pada skema Shor/Steane. Latihan: gambar diagram sirkuit flag untuk stabilizer $X_1 X_2 X_3 X_4$.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada kode jarak 3 dan 5; pengembangan flag pada kode qLDPC dibahas di Bab 16.</p>
-  <h4>Keterkaitan</h4><p>Salah satu inovasi efisiensi terbesar untuk perangkat keras berjumlah qubit terbatas (NISQ awal ke FTQC). Sumber: Fowler et al. (2012), Phys. Rev. A 86, 032324, doi:10.1103/PhysRevA.86.032324; Aliferis, Gottesman & Preskill (2006), doi:10.48550/arXiv.quant-ph/0504218.</p>
+  <h4>Keterkaitan</h4><p>Salah satu inovasi efisiensi terbesar untuk perangkat keras berjumlah qubit terbatas (NISQ awal ke FTQC). Sumber: Chao & Reichardt (2018), Phys. Rev. Lett. 121, 050502, doi:10.1103/PhysRevLett.121.050502; Aliferis, Gottesman & Preskill (2006), doi:10.48550/arXiv.quant-ph/0504218.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan pembacaan ulang seluruh stabilizer sesudah flag terpicu sehingga galat *hook* disalahartikan sebagai galat bobot-1.</p>
   </details>
   <details>
@@ -893,7 +893,7 @@
   <h4>Poin bahasan</h4><p>Matching sempurna berbobot minimum; algoritma Edmonds; kompleksitas kasus rata-rata hampir linier pada *Sparse Blossom* (PyMatching).</p>
   <h4>Definisi &amp; notasi</h4><p>Tujuan optimasi: $\min_M \sum_{(u,v)\in M} d(u,v)$ dengan seluruh simpul defek $u$ terpasang tepat satu kali ke defek lain atau ke batas virtual.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jalankan pencarian jalur pendek terarah pada graf detektor, bentuk *blossom* jika muncul siklus ganjil pada wilayah pencarian, lalu pilih pencocokan minimum untuk menentukan rantai koreksi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa MWPM tidak menghitung dekoding *maximum-likelihood* sejati (hanya mencari satu rantai galat paling mungkin, bukan menjumlahkan peluang semua rantai dalam satu kelas homologi). Latihan: hitung perbedaan akurasi pada *most likely error* vs *maximum likelihood* di dekat titik ambang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bandingkan dua kelas homologi pada kisi kecil: Kelas A memiliki tepat 1 rantai bobot 2 (peluang $p^2$), sedangkan Kelas B memiliki 3 rantai terpisah berbobot 3 (peluang total $3p^3$). *Most-likely-error* (MWPM) selalu memilih Kelas A karena $p^2 > p^3$ untuk semua $p<1$; sebaliknya *maximum-likelihood* sejati beralih memilih Kelas B saat $3p^3 > p^2$, yakni $p > 1/3$. Latihan: hitung perbedaan akurasi pada *most likely error* vs *maximum likelihood* di dekat titik ambang.</p>
   <h4>Batas Cakupan</h4><p>Kurang efisien untuk galat berkorelasi $Y$ tanpa reweighting antara subgraf $X$ dan $Z$.</p>
   <h4>Keterkaitan</h4><p>Dekoder acuan utama pada simulasi dan eksperimen Google Quantum AI. Sumber: Fowler et al. (2012), Phys. Rev. A 86, 032324, doi:10.1103/PhysRevA.86.032324; Google Quantum AI (2025), Nature 638(8052), 920–926, doi:10.1038/s41586-024-08449-y.</p>
   <h4>Kesalahan umum</h4><p>Menjalankan MWPM langsung pada subgraf $X$ dan $Z$ secara terpisah tanpa korelasi sehingga kehilangan informasi galat $Y$.</p>
@@ -908,7 +908,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Tumbuhkan semua klaster defek ganjil secara serentak sejauh setengah tepi per iterasi; gabungkan klaster yang bertumbukan; setelah seluruh klaster valid, konstruksi *spanning forest* dan lakukan *peeling* dari daun ke akar untuk memperoleh koreksi.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada jarak $d=15$, Union-Find berjalan jauh lebih cepat dari MWPM standar di perangkat keras tertanam (FPGA/ASIC) dengan penurunan ambang kode permukaan yang sangat kecil (sekitar $\sim 0{,}05\text{--}0{,}1\%$ poin absolut). Latihan: gambar dua iterasi penumbuhan klaster pada 4 defek di kisi $5\times 5$.</p>
   <h4>Batas Cakupan</h4><p>Hanya bekerja optimal untuk kode berbasis graf/permukaan; ekstensi ke hypergraph butuh modifikasi.</p>
-  <h4>Keterkaitan</h4><p>Sangat relevan untuk kendala latensi waktu-nyata (Subbab 13E). Sumber: Fowler et al. (2012), Phys. Rev. A 86, 032324, doi:10.1103/PhysRevA.86.032324; Google Quantum AI (2025), Nature 638(8052), 920–926, doi:10.1038/s41586-024-08449-y.</p>
+  <h4>Keterkaitan</h4><p>Sangat relevan untuk kendala latensi waktu-nyata (Subbab 13E). Sumber: Delfosse & Nickerson (2021), Quantum 5, 595, doi:10.22331/q-2021-12-02-595; Fowler et al. (2012), doi:10.1103/PhysRevA.86.032324.</p>
   <h4>Kesalahan umum</h4><p>Menghentikan pertumbuhan klaster saat semua defek saling tersambung tanpa mengecek apakah tiap klaster sudah berparitas genap.</p>
   </details>
   <details>
@@ -1002,7 +1002,7 @@
   <h4>Poin bahasan</h4><p>Subset sampling berdasarkan berat galat $w$; bobot eksak binomial $P(w) = \binom{M}{w} p^w (1-p)^{M-w}$; ketidakpastian terkontrol.</p>
   <h4>Definisi &amp; notasi</h4><p>$\varepsilon_L = \sum_{w=w_{\min}}^{M} P(w) \cdot P(\text{fail} \mid w)$, di mana $w_{\min} = \lceil d/2 \rceil$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Alih-alih menyampel $p$ kecil langsung, sampellah tepat $w$ kesalahan secara paksa untuk $w = w_{\min}, w_{\min}+1, \dots$, ukur peluang kegagalan bersyaratnya, lalu jumlahkan dengan bobot binomial eksak.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk $M = 1000$ lokasi dan $p = 10^{-4}$, kejadian $w=4$ hanya terjadi 1 kali dari $\sim 2{,}4\times 10^8$ sampel polos, namun dapat diestimasi akurat hanya dalam $10^4$ sampel *subset sampling*! Latihan: periksa kapan metode ini bias jika mengabaikan suku $w > w_{\max}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $M = 1000$ lokasi dan $p = 10^{-4}$, peluang eksak kejadian $w=4$ adalah $P(w=4) = \binom{1000}{4}(10^{-4})^4(1-10^{-4})^{996} \approx 3{,}75\times 10^{-6}$, yaitu rata-rata 1 kali setiap $\sim 2{,}67\times 10^5$ sampel polos, namun dapat diestimasi jauh lebih hemat variansi hanya dalam beberapa ribu sampel *subset sampling*! Latihan: periksa kapan metode ini bias jika mengabaikan suku $w > w_{\max}$.</p>
   <h4>Batas Cakupan</h4><p>Mengasumsikan seluruh lokasi galat memiliki peluang seragam atau terkelompok ke beberapa kelas bobot.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 14 dan membuka tinjauan eksperimen QEC historis dan mutakhir di Bab 15. Sumber: Fowler et al. (2012), Phys. Rev. A 86, 032324, doi:10.1103/PhysRevA.86.032324; Google Quantum AI (2025), Nature 638(8052), 920–926, doi:10.1038/s41586-024-08449-y.</p>
   <h4>Kesalahan umum</h4><p>Menganggap simulasi Monte Carlo standar memadai untuk menguji target kegagalan algoritma kriptografi $10^{-12}$.</p>
@@ -1020,7 +1020,7 @@
   <h4>Poin bahasan</h4><p>Pengukuran aktif berulang; definisi ketat *break-even* ($\tau_L > \max \tau_{\mathrm{phys}}$); kontrol umpan balik waktu-nyata.</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio peningkatan *gain* $G = \frac{\varepsilon_{\mathrm{phys}}}{\varepsilon_L}$ atau $\frac{\tau_L}{\tau_{\mathrm{phys,best}}}$; syarat *break-even*: $G > 1$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi setiap klaim eksperimen terhadap tiga kriteria: (1) apakah sindrom dibaca aktif berulang kali; (2) apakah koreksi/Pauli frame diterapkan waktu-nyata; (3) apakah laju galat logis mengalahkan qubit fisik terbaiknya di chip yang sama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Catat perbedaan besar antara *error detection* post-selected (membuang tembakan gagal) dan koreksi aktif yang mengembalikan semua tembakan. Latihan: identifikasi prasyarat perangkat keras yang dulu belum terpenuhi hingga dekade 2020-an.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh perhitungan *break-even*: jika sebuah qubit logis mempertahankan masa koherensi $\tau_L = 1{,}2\,\text{ms}$ dengan siklus koreksi aktif tanpa membuang tembakan, sementara qubit fisik terbaiknya di chip yang sama hanya bertahan $\tau_{\mathrm{phys,best}} = 0{,}8\,\text{ms}$, maka *gain* yang dicapai adalah $G = \tau_L / \tau_{\mathrm{phys,best}} = 1{,}5 > 1$ (melampaui titik impas). Latihan: identifikasi prasyarat perangkat keras yang dulu belum terpenuhi hingga dekade 2020-an.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada interpretasi pencapaian QEC; rincian mekanisme fisik ion/superkonduktor dibahas di Buku 14.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan konteks historis bagi lompatan Willow di Subbab 15B. Sumber: Google Quantum AI / Acharya et al. (2025), Nature 638(8052), 920–926, doi:10.1038/s41586-024-08449-y; Fowler et al. (2012), doi:10.1103/PhysRevA.86.032324.</p>
   <h4>Kesalahan umum</h4><p>Menyebut demonstrasi satu siklus kode 3-qubit sebagai pembuktian *fault-tolerant quantum computing*.</p>
@@ -1175,7 +1175,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Sangat cocok untuk perangkat keras yang memiliki gerbang pengukuran paritas dua qubit bawaan (seperti arsitektur Majorana/fotonik atau kopler khusus).</p>
   <h4>Contoh &amp; latihan</h4><p>Bandingkan bobot cek pengukuran pada *honeycomb code* ($w=2$) dengan surface code ($w=4$) dan color code ($w=6$). Latihan: jelaskan bagaimana operator logis harus ikut berevolusi antar langkah siklus waktu agar tetap berada di normalizer ISG.</p>
   <h4>Batas Cakupan</h4><p>Tingkat rincian dibatasi pada pengantar konseptual tanpa pembuktian homologi kisi periodik.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi pilihan alternatif di luar kode stabilizer statis. Sumber: Google Quantum AI (2025), Nature 638(8052), 920–926, doi:10.1038/s41586-024-08449-y; Gottesman (1997), doi:10.48550/arXiv.quant-ph/9705052.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pilihan alternatif di luar kode stabilizer statis. Sumber: Hastings & Haah (2021), Quantum 5, 564, doi:10.22331/q-2021-10-19-564; Gottesman (1997), doi:10.48550/arXiv.quant-ph/9705052.</p>
   <h4>Kesalahan umum</h4><p>Menganalisis *honeycomb code* seolah-olah semua operator pengukurnya saling berkomutasi pada waktu yang sama.</p>
   </details>
   <details>
@@ -1199,7 +1199,7 @@
   <h4>Poin bahasan</h4><p>Quasipartikel fonon; peristiwa *error burst*; laju kejadian $\sim 10^{-4}\,\text{Hz}$ (sekali tiap beberapa jam atau menit pada chip berbeda).</p>
   <h4>Definisi &amp; notasi</h4><p>Apabila satu *burst* membalik seluruh qubit dalam radius $R > d/2$, probabilitas kegagalan logis tidak lagi meluruh saat $d$ ditambah, melainkan jenuh di lantai $p_{\mathrm{burst}}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Mitigasi gabungan perangkat keras dan lunak: perangkap fonon/superkonduktor *gap engineering*, pelindung timbal bawah tanah, dan desain perangkat lunak terdistribusi antar modul yang tidak berbagi substrat tunggal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada jarak $d=7$ (chip Willow), kejadian ini membatasi kode repetisi $d=29$ pada lantai sekali tiap $\sim 1$ jam ($\sim 3\times 10^9$ siklus). Latihan: hitung mengapa membagi komputasi ke banyak chip kecil yang dihubungkan tautan optik mengurangi risiko kegagalan berkorelasi serentak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalkan sebuah tumbukan partikel berenergi tinggi pada substrat silikon memancarkan fonon akustik yang merusak quasipartikel dalam radius propagasi $R \approx 1\text{--}2\,\text{mm}$ di sekitar titik tumbukan. Bila jarak kisi antar-qubit transmon adalah $0{,}25\,\text{mm}$, maka satu kejadian langsung mengganggu $\pi (R/0{,}25)^2 \approx 50\text{--}200$ qubit secara bersamaan; perangkap *gap engineering* bertujuan memangkas radius efektif $R$ hingga di bawah setengah jarak kode.</p>
   <h4>Batas Cakupan</h4><p>Mekanisme mikroskopis fonon di substrat silikon dirujuk ke Buku 15.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan teori pelanggaran threshold (Subbab 9E) ke data empiris terkini. Sumber: Google Quantum AI (2025), Nature 638(8052), 920–926, doi:10.1038/s41586-024-08449-y; Gottesman (1997), doi:10.48550/arXiv.quant-ph/9705052.</p>
   <h4>Kesalahan umum</h4><p>Menganggap penumpukan banyak qubit tambahan dalam satu keping chip tunggal selalu terus menurunkan laju galat logis tanpa batas.</p>
@@ -1245,7 +1245,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Ganti setiap plaquette $X$ dan $Z$ dengan operator identik $X_N Z_E Z_W X_S$. Untuk derau bias tinggi, dekoder langsung memperoleh manfaat orientasi rantai tanpa menambah satu pun qubit fisik.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada bias $\eta = 100$, ambang kapasitas kode XZZX melonjak jauh melampaui kode permukaan CSS standar ($\sim 10{,}9\%$), memungkinkan penghematan jumlah qubit fisik untuk target $\varepsilon_L$ sama. Latihan: buktikan bahwa dua plaquette XZZX bersebelahan saling berkomutasi karena berbagi satu $X$ dan satu $Z$ yang saling antikomutasi sebanyak dua kali.</p>
   <h4>Batas Cakupan</h4><p>Kunci sukses implementasi praktis terletak pada *bias-preserving gates* (CNOT biasa merusak bias!); dibahas di Subbab 18C.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani qubit Cat (Subbab 18A) dengan kode planar (Bab 12). Sumber: Gottesman (1997), doi:10.48550/arXiv.quant-ph/9705052; Fowler et al. (2012), doi:10.1103/PhysRevA.86.032324; Google Quantum AI (2025), doi:10.1038/s41586-024-08449-y.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani qubit Cat (Subbab 18A) dengan kode planar (Bab 12). Sumber: Bonilla Ataides et al. (2021), Nature Communications 12, 2172, doi:10.1038/s41467-021-22274-1; Fowler et al. (2012), doi:10.1103/PhysRevA.86.032324.</p>
   <h4>Kesalahan umum</h4><p>Menganggap penggunaan gerbang Hadamard atau CNOT standar pada qubit bias tinggi masih mempertahankan nilai bias $\eta$.</p>
   </details>
   <details>
@@ -1282,7 +1282,7 @@
   <h4>Poin bahasan</h4><p>Trade-off jumlah mode vs kompleksitas pulsa; metrik total sumber daya fisik (bukan hanya jumlah chip).</p>
   <h4>Definisi &amp; notasi</h4><p>Target perbandingan: kode permukaan transmon standar ($d \approx 17\text{--}27$), Cat + repetisi luar (membutuhkan stabilisasi 2-foton), dan dual-rail/atom netral (membutuhkan pemeriksaan erasure).</p>
   <h4>Rumus &amp; prosedur</h4><p>Nilai setiap kandidat dengan mempertimbangkan tidak hanya jumlah qubit, tetapi juga saluran kontrol gelombang mikro/laser, daya pendinginan, dan waktu siklus.</p>
-  <h4>Contoh &amp; latihan</h4><p>Susun tabel keputusan pemilihan arsitektur apabila tim riset menargetkan demonstrasi gerbang logis $10^{-6}$ dalam waktu $< 5$ tahun. Latihan: identifikasi hambatan rekayasa terbesar yang masih tersisa pada masing-masing ketiga pendekatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh perbandingan sumber daya untuk satu memori logis berfidelitas $\varepsilon_L \approx 10^{-6}$ per siklus: kode permukaan transmon jarak $d=27$ membutuhkan $2(27)^2 - 1 = 1{.}457$ qubit fisik (data + ancilla), sedangkan ilustrasi arsitektur Cat-Repetition dengan supresi bit-flip internal ($|\alpha|^2=8$, $\Gamma_X \sim 10^{-7}$) hanya memerlukan satu rantai repetisi 1D fase berjarak $d_Z \approx 11$ ($\sim 21$ mode/ancilla linier), dengan syarat gerbang CNOT melestarikan bias. Latihan: identifikasi hambatan rekayasa terbesar yang masih tersisa pada masing-masing ketiga pendekatan.</p>
   <h4>Batas Cakupan</h4><p>Evaluasi berfokus pada sudut pandang QEC; proyeksi komersial industri tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 18 dan mengantar sintesis akhir estimasi sumber daya FTQC skala penuh di Bab 19. Sumber: Gottesman (1997), doi:10.48550/arXiv.quant-ph/9705052; Fowler et al. (2012), doi:10.1103/PhysRevA.86.032324; Google Quantum AI (2025), doi:10.1038/s41586-024-08449-y.</p>
   <h4>Kesalahan umum</h4><p>Membandingkan jumlah *bosonic modes* langsung dengan jumlah qubit transmon tanpa memperhitungkan kerumitan resonator dan pompa parametriknya.</p>
@@ -1339,7 +1339,7 @@
   <h4>Poin bahasan</h4><p>Molekul FeMoco; estimasi energi ground-state dengan presisi kimia ($1{,}6\,\text{mHa}$); kuantifikasi gerbang Toffoli.</p>
   <h4>Definisi &amp; notasi</h4><p>Target presisi kimia menuntut $\epsilon_{\mathrm{alg}} \approx 1{,}6\times 10^{-3}$ Hartree; kompresi Hamiltonian (*tensor hypercontraction*) berperan menekan jumlah Toffoli beberapa orde besaran.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan profil ruang-waktu kimia kuantum terhadap Shor: kimia cenderung membutuhkan lebih sedikit qubit logis namun kedalaman $T$ sangat padat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Diskusikan bagaimana menurunkan biaya $T$ lewat teknik kompresi algoritma dan menurunkan biaya fisik lewat kode qLDPC saling mengalikan untuk mempercepat datangnya komputasi kuantum praktis. Latihan: buat daftar 3 perbedaan utama profil QEC antara Shor dan simulasi kimia.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ilustrasi perbandingan orde besaran sumber daya FeMoco versus RSA-2048: apabila estimasi simulasi FeMoco menuntut $\sim 2{.}000$ qubit logis dengan $\sim 10^{10}$ gerbang Toffoli dan laju produksi pabrik mencapai $10^5$ Toffoli/detik, maka waktu eksekusi dibatasi bawah oleh $\sim 10^{10}/10^5 = 10^5\,\text{s}$ ($\approx 28\,\text{jam}$), menunjukkan dominasi biaya kedalaman $T$. Latihan: buat daftar 3 perbedaan utama profil QEC antara Shor dan simulasi kimia.</p>
   <h4>Batas Cakupan</h4><p>Rincian algoritma kimia kuantum (*quantum phase estimation*) berada di luar cakupan buku.</p>
   <h4>Keterkaitan</h4><p>Menunjukkan keluasan dampak koreksi kesalahan di luar kriptografi. Sumber: Fowler et al. (2012), Phys. Rev. A 86, 032324, doi:10.1103/PhysRevA.86.032324; Google Quantum AI (2025), Nature 638(8052), 920–926, doi:10.1038/s41586-024-08449-y; Bravyi et al. (2024), Nature 627, doi:10.1038/s41586-024-07107-7.</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan masalah dengan jumlah qubit logis kecil otomatis mudah dijalankan tanpa mengecek kedalaman gerbang $T$-nya.</p>
@@ -1373,4 +1373,10 @@
   <li>Nielsen, M. A., &amp; Chuang, I. L. (2010). <em>Quantum Computation and Quantum Information</em> (10th Anniversary Edition). Cambridge University Press. ISBN 9781107002173. https://doi.org/10.1017/CBO9780511976667</li>
   <li>Shor, P. W. (1995). Scheme for reducing decoherence in quantum computer memory. <em>Physical Review A</em>, 52(4), R2493–R2496. https://doi.org/10.1103/PhysRevA.52.R2493</li>
   <li>Steane, A. M. (1996). Error Correcting Codes in Quantum Theory. <em>Physical Review Letters</em>, 77(5), 793–797. https://doi.org/10.1103/PhysRevLett.77.793</li>
+  <li>Bonilla Ataides, J. P., Tuckett, D. K., Bartlett, S. D., Flammia, S. T., &amp; Brown, B. J. (2021). The XZZX surface code. <em>Nature Communications</em>, 12, 2172. https://doi.org/10.1038/s41467-021-22274-1</li>
+  <li>Bravyi, S., &amp; Kitaev, A. (2005). Universal quantum computation with ideal Clifford gates and noisy ancillas. <em>Physical Review A</em>, 71(2), 022316. https://doi.org/10.1103/PhysRevA.71.022316</li>
+  <li>Chao, R., &amp; Reichardt, B. W. (2018). Quantum Error Correction with Only Two Extra Qubits. <em>Physical Review Letters</em>, 121(5), 050502. https://doi.org/10.1103/PhysRevLett.121.050502</li>
+  <li>Delfosse, N., &amp; Nickerson, N. H. (2021). Almost-linear time decoding algorithm for topological codes. <em>Quantum</em>, 5, 595. https://doi.org/10.22331/q-2021-12-02-595</li>
+  <li>Eastin, B., &amp; Knill, E. (2009). Restrictions on Transversal Encoded Quantum Gate Sets. <em>Physical Review Letters</em>, 102(11), 110502. https://doi.org/10.1103/PhysRevLett.102.110502</li>
+  <li>Hastings, M. B., &amp; Haah, J. (2021). Dynamically Generated Logical Qubits. <em>Quantum</em>, 5, 564. https://doi.org/10.22331/q-2021-10-19-564</li>
 </ul>
