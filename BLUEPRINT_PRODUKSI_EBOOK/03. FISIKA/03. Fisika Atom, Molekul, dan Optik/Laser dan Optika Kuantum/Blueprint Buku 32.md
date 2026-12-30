@@ -598,7 +598,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>(1) Substitusi ekspansi sum c_n |n&gt; ke a|alpha&gt; = alpha|alpha&gt;; (2) dapatkan relasi rekurensi c_n = (alpha/sqrt(n)) c_(n-1); (3) normalisasi agar sum |c_n|^2 = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk alpha = 2, P(3) = P(4) = e^-4 x 16/6 = 0,1954. Latihan: Berapa rata-rata jumlah foton untuk alpha = 3i? Jawaban: |3i|^2 = 9 foton.</p>
+  <p>Contoh: Untuk alpha = 2 (n_bar = 4), P(3) = e^-4 x 64/6 = 0,1954 dan P(4) = e^-4 x 256/24 = 0,1954. Latihan: Berapa rata-rata jumlah foton untuk alpha = 3i? Jawaban: |3i|^2 = 9 foton.</p>
   <h4>Batas Cakupan</h4>
   <p>Batas fisis derau tembak laser nyata dibahas pada Bab 7.</p>
   <h4>Keterkaitan</h4>
@@ -1169,7 +1169,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>(1) Hitung V_1, V_2, dan C_12; (2) evaluasi V_1 V_2 - C_12^2; (3) konfirmasi nilai &gt;= 1/16.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk r = 0,693 dan sudut theta = pi/2 (miring 45 derajat), V_1 = V_2 = 0,625 dan C_12 = 0,375 sehingga V_1 V_2 - C_12^2 = 0,3906 - 0,1406 = 0,2500/4 = 0,0625. Latihan: Berapa nilai C_12 saat theta = 0? Jawaban: 0.</p>
+  <p>Contoh: Untuk r = 0,693 (cosh 2r = 2,125; sinh 2r = 1,875) dan sudut theta = pi/2 (miring 45 derajat), V_1 = V_2 = 0,25 x 2,125 = 0,53125 dan C_12 = 0,25 x 1,875 = 0,46875 sehingga V_1 V_2 - C_12^2 = 0,2822 - 0,2197 = 0,0625. Latihan: Berapa nilai C_12 saat theta = 0? Jawaban: 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Formalisme umum untuk keadaan campuran dibahas singkat di Bab 11.E.</p>
   <h4>Keterkaitan</h4>
