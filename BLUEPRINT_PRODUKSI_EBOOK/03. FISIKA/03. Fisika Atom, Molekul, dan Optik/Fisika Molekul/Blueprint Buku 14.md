@@ -816,9 +816,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Energi lokalisasi kation Wheland A_r^+ (satuan |β|); energi aktivasi relatif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>A_r^+ = [E_π(sistem N atom, N e⁻) - E_π(sisa N-1 atom terkonjugasi, N-2 e⁻)] - α. Semakin kecil nilai A_r^+, semakin stabil kompleks σ dan semakin cepat reaksinya.</p>
+  <p>A_r^+ = [E_π(sistem N atom, N e⁻) - E_π(sisa N-1 atom terkonjugasi, N-2 e⁻)] - 2α. Semakin kecil nilai A_r^+, semakin stabil kompleks σ dan semakin cepat reaksinya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk benzena, menghilangkan satu atom C dari sistem π menyisakan kation pentadienil terbuka (E_π = 5α + 5,464β), sehingga A^+ = 8,000 - 5,464 = 2,536|β| [S1]. Latihan: bandingkan A_9^+ antrasena (sisa 2 benzil/fenil = 2×2,000β? Gunakan sistem dua cincin benzena terpisah dengan satu atom ujung!) terhadap benzena.</p>
+  <p>Contoh: untuk benzena, menghilangkan satu atom C dari sistem π menyisakan kation pentadienil terbuka (5 atom C, 4 e⁻ π dengan E_π = 4α + 5,464β), sehingga A^+ = (6α + 8,000β) - (4α + 5,464β) - 2α = 2,536|β| [S1]. Latihan: hitung A_9^+ antrasena (menghilangkan C9 menyisakan kation difenilmetil terkonjugasi 13 atom C, 12 e⁻ dengan E_π ≈ 12α + 17.301β; antrasena netral 14α + 19.314β) dan bandingkan terhadap benzena (2,536|β|) untuk menjelaskan tingginya reaktivitas posisi 9 antrasena.</p>
   <h4>Batas Cakupan</h4>
   <p>Mengasumsikan langkah penentu laju adalah pembentukan kompleks σ (tidak memperhitungkan efek halangan sterik peri).</p>
   <h4>Keterkaitan</h4>
