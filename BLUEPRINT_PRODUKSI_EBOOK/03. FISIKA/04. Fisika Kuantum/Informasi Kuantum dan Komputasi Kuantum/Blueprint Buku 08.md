@@ -595,7 +595,7 @@
   <p>1. Susun keempat vektor $4$-elemen; 2. Cek $\langle B_i|B_j\rangle = \delta_{ij}$; 3. Terapkan operasi Pauli lokal ($X, Z$) untuk berpindah antar-keadaan Bell.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Verifikasi operasi Pauli lokal apa yang mengubah $|\Phi^+\rangle$ menjadi $|\Psi^-\rangle$! <em>Kunci singkat:</em> $(Z \otimes X)|\Phi^+\rangle = \frac{1}{\sqrt{2}}(-|01\rangle + |10\rangle) = -|\Psi^-\rangle$ (identik hingga fase global). <em>Latihan:</em> Operasi Pauli lokal mana pada qubit pertama yang mengubah $|\Phi^+\rangle$ menjadi $|\Phi^-\rangle$?</p>
+  <p>Verifikasi operasi Pauli lokal apa yang mengubah $|\Phi^+\rangle$ menjadi $|\Psi^-\rangle$! <em>Kunci singkat:</em> $(Z \otimes X)|\Phi^+\rangle = \frac{1}{\sqrt{2}}(|01\rangle - |10\rangle) = |\Psi^-\rangle$ (identik hingga fase global). <em>Latihan:</em> Operasi Pauli lokal mana pada qubit pertama yang mengubah $|\Phi^+\rangle$ menjadi $|\Phi^-\rangle$?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas basis Bell dua qubit tanpa menguraikan pengukuran Bell optik (Buku 09).</p>
@@ -2362,7 +2362,7 @@
   <ul><li>Cakupan inti dan motivasi fisis topik <em>Mengapa pengulangan klasik gagal pada qubit (no-cloning & galat fase)</em>.</li><li>Pendalaman materi mengenai subbab ini mengenalkan konsep kode kuantum.</li><li>Kewaspadaan konseptual untuk mencegah kekeliruan berupa mengira galat sudut kecil kontinu tidak dapat dikoreksi karena jumlah kemungkinan sudutnya tak-hingga.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tiga kendala utama: (1) no-cloning melarang salin langsung $|\\psi\\rangle \\to |\\psi\\psi\\psi\\rangle$; (2) galat bersifat kontinu (bukan hanya bit flip); (3) pengukuran langsung menghancurkan superposisi.</p>
+  <p>Tiga kendala utama: (1) no-cloning melarang salin langsung $|\psi\rangle \to |\psi\psi\psi\rangle$; (2) galat bersifat kontinu (bukan hanya bit flip); (3) pengukuran langsung menghancurkan superposisi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Gunakan keterbelitan alih-alih penyalinan; 2. Diskretisasi galat lewat pengukuran sindrom Pauli; 3. Pulihkan keadaan memakai gerbang koreksi.</p>
@@ -2394,7 +2394,7 @@
   <ul><li>Cakupan inti dan motivasi fisis topik <em>Kode pengulangan tiga-qubit untuk bit-flip ($[[3,1,1]]$)</em>.</li><li>Pendalaman materi mengenai kode $3$-qubit khusus galat $X$.</li><li>Kewaspadaan konseptual untuk mencegah kekeliruan berupa mengukur tiap qubit fisik satu per satu ($Z_1, Z_2, Z_3$) alih-alih paritas ($Z_1Z_2, Z_2Z_3$), sehingga meruntuhkan superposisi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pemetaan $|0_L\\rangle = |000\\rangle$ dan $|1_L\\rangle = |111\\rangle$ memiliki dua operator sindrom $Z_1 Z_2$ dan $Z_2 Z_3$ yang melokalisasi galat $X_1, X_2,$ atau $X_3$ tanpa membaca informasi logis.</p>
+  <p>Pemetaan $|0_L\rangle = |000\rangle$ dan $|1_L\rangle = |111\rangle$ memiliki dua operator sindrom $Z_1 Z_2$ dan $Z_2 Z_3$ yang melokalisasi galat $X_1, X_2,$ atau $X_3$ tanpa membaca informasi logis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Sandikan keadaan $\alpha|000\rangle + \beta|111\rangle$; 2. Ukur paritas $Z_1 Z_2$ dan $Z_2 Z_3$; 3. Terapkan $X$ pada qubit yang ditunjuk sindrom.</p>
