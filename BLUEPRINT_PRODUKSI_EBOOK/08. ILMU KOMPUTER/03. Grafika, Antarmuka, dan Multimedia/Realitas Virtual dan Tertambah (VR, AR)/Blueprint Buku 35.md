@@ -285,7 +285,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk menggeser pengguna sejauh vektor t = (dx, 0, dz), offset ruang referensi yang diterapkan pada XRReferenceSpace adalah inverse(t) = (-dx, 0, -dz).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pengguna berdiri di posisi fisik lokal (0,4; 1,6; -0,2) dan melakukan teleportasi sejauh +3,0 m di sumbu X dan -4,5 m di sumbu Z. Offset ruang referensi baru bernilai (-3,0; 0; 4,5) sehingga posisi dunia efektif pengguna menjadi (3,4; 1,6; 4,3). Latihan: Hitung offset ruang referensi baru jika pengguna ingin berpindah dari (0, 0, 0) ke (2,5; 0; -6,0).</p>
+<p>Contoh: Pengguna berdiri di posisi fisik lokal (0,4; 1,6; -0,2) dan melakukan teleportasi sejauh +3,0 m di sumbu X dan -4,5 m di sumbu Z. Offset ruang referensi baru bernilai (-3,0; 0; 4,5) sehingga posisi dunia efektif pengguna menjadi (3,4; 1,6; -4,7). Latihan: Hitung offset ruang referensi baru jika pengguna ingin berpindah dari (0, 0, 0) ke (2,5; 0; -6,0).</p>
 <h4>Batas Cakupan</h4>
 <p>Evaluasi psikofisika cybersickness akibat vestibulo-ocular conflict dibahas lebih dalam di Buku 33.</p>
 <h4>Keterkaitan</h4>
@@ -1943,7 +1943,7 @@
 <h4>Tujuan</h4>
 <p>Pembaca dapat menerapkan teks alternatif, teks tertutup (caption), mode duduk, dan kontrol kontras tinggi (W3C, 2026).</p>
 <h4>Poin bahasan</h4>
-<p>Dukungan navigasi keyboard/mouse untuk mode inline; penyediaan takarir (subtitles) bagi narasi audio spasial; penyesuaian tinggi mata nyaman untuk pengguna kursi roda atau mode duduk; penghindaran kilatan cahaya cepat (&lt; 3 Hz).</p>
+<p>Dukungan navigasi keyboard/mouse untuk mode inline; penyediaan takarir (subtitles) bagi narasi audio spasial; penyesuaian tinggi mata nyaman untuk pengguna kursi roda atau mode duduk; penghindaran kilatan cahaya cepat (&gt; 3 Hz).</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Aksesibilitas WebXR adalah prinsip perancangan pengalaman imersif agar tetap dapat digunakan secara setara oleh beragam kemampuan fisik dan sensorik pengguna.</p>
 <h4>Rumus &amp; prosedur</h4>
