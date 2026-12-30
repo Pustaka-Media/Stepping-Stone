@@ -97,7 +97,7 @@
   <h4>Poin bahasan</h4><p>IR/Raman: gugus fungsi dan ikatan vibrasi; MS: massa molekul dan rumus empiris; NMR: konektivitas atom–atom, simetri lingkungan, dan geometri 3D larutan [S5].</p>
   <h4>Definisi &amp; notasi</h4><p>Tiga parameter inti NMR: pergeseran kimia (delta), kopling spin–spin (J), dan waktu relaksasi (T1, T2) [S5].</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan alur analitik: (1) MS menentukan rumus molekul; (2) IR mendeteksi gugus fungsi utama (C=O, O–H); (3) NMR memetakan kerangka karbon dan posisi setiap hidrogen.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: etanol (CH3CH2OH) dan dimetil eter (CH3OCH3) memiliki rumus molekul sama C2H6O, tetapi mudah dibedakan oleh NMR 1H karena jumlah sinyal dan pola pemecahannya berbeda total. Latihan: sebutkan satu keunggulan utama NMR dibandingkan kristalografi sinar-X.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: etanol (CH3CH2OH) dan dimetil eter (CH3OCH3) memiliki rumus molekul sama C2H6O, tetapi mudah dibedakan oleh NMR 1H karena jumlah sinyal dan pola pemecahannya berbeda total. Misalnya, etanol memperlihatkan 3 sinyal 1H (rasio integral 3:2:1 pada ~1,2, ~3,7, dan ~2,6 ppm dengan triplet–kuartet J ≈ 7,0 Hz), sedangkan dimetil eter hanya 1 singlet (6H, ~3,3 ppm). Latihan: sebutkan satu keunggulan utama NMR dibandingkan kristalografi sinar-X.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas teknik interpretasi spektrum IR atau pola fragmentasi MS.</p>
   <h4>Keterkaitan</h4><p>Mencegah tumpang tindih dengan Blueprint Buku 44 (IR/Raman) dan menyiapkan integrasi Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Berusaha menebak seluruh struktur senyawa kompleks hanya dari satu jenis spektrum saja. Sumber: [S5].</p>
@@ -139,7 +139,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menghubungkan besar M_0 dengan kerapatan spin, suhu, gamma, dan medan B_0.</p>
   <h4>Poin bahasan</h4><p>Penjumlahan vektor seluruh dipol per satuan volume: M_0 = (N gamma^2 hbar^2 I(I+1) / (3 k_B T)) B_0; komponen transversal rata-rata nol karena fasa acak; ketergantungan berbanding terbalik terhadap suhu (Hukum Curie).</p>
-  <h4>Definisi &amp; notasi</h4><p>M_0 berbanding lurus dengan gamma^2 B_0 / T; sinyal NMR terinduksi berbanding lurus lagi dengan omega_0 = gamma B_0 sehingga SNR total ~ gamma^3 B_0^(3/2)!</p>
+  <h4>Definisi &amp; notasi</h4><p>M_0 berbanding lurus dengan gamma^2 B_0 / T; sinyal NMR terinduksi berbanding lurus lagi dengan omega_0 = gamma B_0 sehingga sinyal ~ gamma^3 B_0^2 / T; jika derau kumparan Johnson ~ omega_0^(1/2) = (gamma B_0)^(1/2), maka SNR ~ gamma^(5/2) B_0^(3/2) / T.</p>
   <h4>Rumus &amp; prosedur</h4><p>Analisis pendorong SNR: bandingkan faktor sensitivitas relatif (gamma_1H / gamma_13C)^3 ~ 63 kali lipat untuk jumlah inti sama.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: jika kelimpahan alami 13C yang hanya 1,1% dikalikan penurunan intrinsik ~63 kali, sensitivitas NMR 13C sekitar 5.700 kali lebih lemah daripada 1H pada jumlah mol sampel yang sama! Latihan: hitung peningkatan teoritis SNR apabila medan magnet dinaikkan dari 400 MHz ke 800 MHz.</p>
   <h4>Batas Cakupan</h4><p>Mengasumsikan sampel cair isotropik non-paramagnetik.</p>
@@ -277,7 +277,7 @@
   <summary><h3>C. Mekanisme Relaksasi Transversal (Spin–Spin / T2)</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan hilangnya koherensi fasa antar spin di bidang xy baik dengan maupun tanpa pertukaran energi ke kisi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menerangkan mengapa selalu berlaku batas fundamental T2 &lt;= T1 (dan sering T2 &lt;= 2 T1).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerangkan mengapa selalu berlaku batas fundamental T2 &lt;= 2 T1 (dan dalam praktik larutan nyata umumnya T2 &lt;= T1).</p>
   <h4>Poin bahasan</h4><p>Dephasing akibat fluktuasi lambat medan magnet lokal antar tetangga spin; tidak perlu membuang energi ke kisi (kontribusi adiabatik); konsekuensi pada makromolekul (tau_c besar -&gt; T2 sangat pendek -&gt; garis spektrum sangat lebar!).</p>
   <h4>Definisi &amp; notasi</h4><p>1 / T2 = 1 / T2_adiabatik + 1 / (2 T1); umumnya T2 &lt;= T1 pada sistem larutan nyata.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah evaluasi: (1) bandingkan berat molekul analit; (2) untuk molekul kecil (air/aseton) T1 hampir sama dengan T2; (3) untuk protein besar, T2 jauh lebih pendek daripada T1.</p>
@@ -587,7 +587,7 @@
   <h4>Poin bahasan</h4><p>Sistem AB vs AX: saat rasio delta_nu / J mengecil (&lt; 6), garis bagian dalam saling meninggi dan garis luar mengecil ('efek atap' saling menunjuk ke pasangan koplingnya); perbedaan ekuivalensi kimia vs ekuivalensi magnetik (contoh klasik AA'BB' cincin aromatik para-disubstitusi).</p>
   <h4>Definisi &amp; notasi</h4><p>Pada sistem dua spin AB, rasio intensitas garis dalam/luar mengarah ke pasangan J-coupled.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah pengenalan: gunakan pola roofing sebagai petunjuk visual cepat untuk menemukan mana dua multiplet yang saling berkopling sebelum menjalankan 2D COSY.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dua doublet aromatik dari cincin benzena para-tersubstitusi hampir selalu menunjukkan kemiringan atap (roofing) kuat saling menunjuk ke tengah di antara keduanya. Latihan: hitung rasio delta_nu / J untuk dua proton berjarak 0,05 ppm dengan J = 8 Hz pada alat 300 MHz vs 800 MHz.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dua doublet aromatik dari cincin benzena para-tersubstitusi hampir selalu menunjukkan kemiringan atap (roofing) kuat saling menunjuk ke tengah di antara keduanya. Misalnya, dua doublet pada 7,28 ppm dan 7,20 ppm di spektrometer 500 MHz (Δν = 40 Hz) dengan J = 8,0 Hz memiliki rasio Δν/J = 5,0 sehingga efek roofing tampak jelas. Latihan: hitung rasio delta_nu / J untuk dua proton berjarak 0,05 ppm dengan J = 8 Hz pada alat 300 MHz vs 800 MHz.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan analitik penuh sistem AB tidak dijabarkan secara aljabar.</p>
   <h4>Keterkaitan</h4><p>Menunjukkan kembali keuntungan besar membeli spektrometer medan tinggi (B_0 besar memperbesar delta_nu/J sehingga spektrum kembali ke orde pertama!).</p>
   <h4>Kesalahan umum</h4><p>Mengira efek kemiringan atap pada dua doublet menandakan kerusakan phasing instrumen. Sumber: [S5].</p>
@@ -618,7 +618,7 @@
   <h4>Poin bahasan</h4><p>Proton homotopik (terhubung rotasi C_n) selalu ekuivalen; enantiotopik (terhubung cermin) ekuivalen di pelarut akiral; diastereotopik (di sebelah pusat kiral) selalu TIDAK ekuivalen dan memiliki delta berbeda bahkan tanpa pelarut kiral!</p>
   <h4>Definisi &amp; notasi</h4><p>Jumlah sinyal = jumlah set lingkungan kimia unik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Uji penggantian atom imajiner: ganti masing-masing proton secara bergantian dengan gugus uji X; jika produk sama -&gt; homotopik; enantiomer -&gt; enantiotopik; diastereomer -&gt; diastereotopik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: kedua proton –CH2– pada alkohol di sebelah pusat kiral (R-CH(OH)-CH2-CH3) bersifat diastereotopik sehingga menghasilkan dua sinyal berbeda yang juga saling berkopling geminal! Latihan: tentukan jumlah sinyal 1H untuk masing-masing isomer diklorobenzena (orto, meta, para).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kedua proton –CH2– pada alkohol di sebelah pusat kiral (R-CH(OH)-CH2-CH3) bersifat diastereotopik sehingga menghasilkan dua sinyal berbeda yang juga saling berkopling geminal! Misalnya, kedua proton –CH2– diastereotopik berkopling geminal khas ²J ≈ 11–14 Hz pada rentang 3,5–3,8 ppm. Latihan: tentukan jumlah sinyal 1H untuk masing-masing isomer diklorobenzena (orto, meta, para).</p>
   <h4>Batas Cakupan</h4><p>Penambahan reagen pergeseran kiral untuk memisahkan enantiomer hanya dirujuk singkat.</p>
   <h4>Keterkaitan</h4><p>Mencegah kebingungan saat menjumpai jumlah sinyal lebih banyak daripada perkiraan kasar.</p>
   <h4>Kesalahan umum</h4><p>Mengira dua proton yang menempel pada karbon CH2 yang sama selalu identik pergeseran kimianya. Sumber: [S5].</p>
@@ -799,7 +799,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah kontrol mutu: ambil beberapa data NOESY pada waktu pencampuran berbeda (mis. 50 ms, 100 ms, 200 ms) dan pastikan linearitas awal pertumbuhan sinyal.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada penentuan struktur protein NMR, jarak NOE biasanya diklasifikasikan secara konservatif menjadi tiga rentang: kuat (1,8–2,7 A), sedang (1,8–3,5 A), dan lemah (1,8–5,0 A). Latihan: mengapa memilih mixing time terlalu pendek menurunkan rasio sinyal-terhadap-derau secara tajam?</p>
   <h4>Batas Cakupan</h4><p>Pemodelan dinamika molekul terbatasi jarak (restrained MD) berada di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menutup konsep NOE sebelum memasuki keluarga lengkap eksperimen 2D NMR di Bab 12 (Sumber: [S5]).</p>
+  <h4>Keterkaitan</h4><p>Menutup konsep NOE sebelum memasuki keluarga lengkap eksperimen 2D NMR di Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menganggap setiap puncak silang NOESY pada mixing time sangat panjang pasti menandakan jarak kontak langsung kurang dari 3 Angstrom. Sumber: [S5].</p>
   </details>
 </details>
@@ -911,7 +911,7 @@
   <h4>Poin bahasan</h4><p>Pada DMF (HCON(CH3)2), struktur resonansi memberi ikatan C–N karakter ikatan rangkap parsial sehingga kedua gugus metil tidak ekuivalen di suhu kamar (2 singlet); pemanasan di atas ~90°C menyatukannya menjadi 1 singlet.</p>
   <h4>Definisi &amp; notasi</h4><p>Skala waktu NMR berkisar dari 10^-1 hingga 10^-4 detik (ideal untuk konformer dan reaksi cepat).</p>
   <h4>Rumus &amp; prosedur</h4><p>Uji kualitatif: panaskan sampel perlahan dalam probe VT (variabel suhu) dan catat pergeseran posisi serta lebar kedua puncak sebelum dan sesudah T_c.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dibandingkan IR yang melihat getaran picosekon (snapshot cepat), NMR melihat rata-rata gerak milidetik–mikrodetik sehingga bisa memisahkan dua konformer hanya bila penghalang energinya cukup tinggi. Latihan: sebutkan mengapa dua puncak DMF kembali terpisah tajam saat sampel didinginkan kembali ke suhu kamar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dibandingkan IR yang melihat getaran picosekon (snapshot cepat), NMR melihat rata-rata gerak milidetik–mikrodetik sehingga bisa memisahkan dua konformer hanya bila penghalang energinya cukup tinggi. Untuk dua konformer berjarak Δν = 100 Hz, titik koalesensi terjadi pada laju pertukaran k_c = π Δν / √2 ≈ 222 s⁻¹. Latihan: sebutkan mengapa dua puncak DMF kembali terpisah tajam saat sampel didinginkan kembali ke suhu kamar.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulas dinamika domain protein mikrodetik (CPMG relaxation dispersion).</p>
   <h4>Keterkaitan</h4><p>Menutup contoh konformasi klasik sebelum membahas NMR skala difusi pada Subbab D.</p>
   <h4>Kesalahan umum</h4><p>Mengira kedua gugus metil pada DMF identik secara permanen pada suhu kamar. Sumber: [S5].</p>
@@ -924,7 +924,7 @@
   <h4>Poin bahasan</h4><p>Urutan pulsa PFG-echo: molekul kecil berdifusi cepat sehingga sinyalnya meluruh tajam seiring naiknya kekuatan gradien G; molekul besar berdifusi lambat; plot pseudo-2D (ppm vs log D) memisahkan campuran tanpa kolom fisik!</p>
   <h4>Definisi &amp; notasi</h4><p>Persamaan Stejskal–Tanner: I / I_0 = exp(-D * gamma^2 * G^2 * delta^2 * (Delta - delta/3)); koefisien difusi D = k_B T / (6 pi eta r_H).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur baca: tarik garis horizontal pada satu nilai D di peta DOSY; seluruh puncak yang sejajar berasal dari satu spesies molekul atau agregat yang sama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dalam campuran produk reaksi dan pelarut kecil, molekul produk yang jauh lebih besar langsung terpisah rapi di pita nilai D lebih rendah dibandingkan pelarut. Latihan: jelaskan mengapa peningkatan viskositas pelarut (eta) memperkecil nilai koefisien difusi D.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dalam campuran produk reaksi dan pelarut kecil, molekul produk yang jauh lebih besar langsung terpisah rapi di pita nilai D lebih rendah dibandingkan pelarut. Pada CDCl3 (η ≈ 0,54 mPa·s, T = 298,15 K), molekul kecil ber-D ≈ 1,5 × 10⁻⁹ m²/s memiliki jari-jari hidrodinamik r_H = k_B T/(6π η D) ≈ 0,27 nm, sedangkan makromolekul ber-D ≈ 1,5 × 10⁻¹⁰ m²/s memiliki r_H ≈ 2,7 nm. Latihan: jelaskan mengapa peningkatan viskositas pelarut (eta) memperkecil nilai koefisien difusi D.</p>
   <h4>Batas Cakupan</h4><p>Efek konveksi termal di dalam tabung NMR harus ditekan agar nilai D tidak bias.</p>
   <h4>Keterkaitan</h4><p>Menerapkan prinsip dephasing gradien medan yang juga dipakai dalam MRI (Bab 17).</p>
   <h4>Kesalahan umum</h4><p>Mengira pemisahan DOSY secara fisik memisahkan cairan di dalam tabung menjadi dua lapisan. Sumber: [S5].</p>
@@ -1051,7 +1051,7 @@
   <h4>Poin bahasan</h4><p>Pulsa awal 90_x diikuti rangkaian berulang (tau – 180_y – tau)_n; jarak antar echo rapat (t_e pendek) mencegah difusi molekul berpindah jauh di antara pulsa; fasa 90° tergeser (180_y) membuat galat kecil sudut flip saling mengompensasi alih-alih menumpuk!</p>
   <h4>Definisi &amp; notasi</h4><p>Peluruhan amplop puncak gema ke-n mengikuti M(n TE) = M_0 exp(-n TE / T2) [S3].</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah analisis: rekam satu rangkaian kereta gema CPMG, petakan amplitudo setiap gema terhadap waktu n TE, dan cocokkan eksponensial tunggal untuk mengekstrak T2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dalam geologi pori batuan dan industri minyak, rangkaian CPMG dapat merekam ribuan echo dalam satu scan untuk mengungkap distribusi ukuran pori lewat inversi Laplace [S3/OUP]. Latihan: sebutkan mengapa CPMG menggunakan pulsa 180_y setelah 90_x (mengapa bukan 180_x?).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dalam geologi pori batuan dan industri minyak, rangkaian CPMG dapat merekam ribuan echo dalam satu scan untuk mengungkap distribusi ukuran pori lewat inversi Laplace [S3]. Latihan: sebutkan mengapa CPMG menggunakan pulsa 180_y setelah 90_x (mengapa bukan 180_x?).</p>
   <h4>Batas Cakupan</h4><p>Inversi Laplace multieksponensial 2D T1–T2 dirujuk pada konteks penelitian lanjutan.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan langsung pengukuran laboratorium dengan studi media berpori dan MRI.</p>
   <h4>Kesalahan umum</h4><p>Mengira jarak waktu tau yang panjang pada CPMG selalu memberi hasil T2 lebih akurat. Sumber: [S3].</p>
@@ -1235,7 +1235,7 @@
   <h4>Poin bahasan</h4><p>Tahap 1: MS -&gt; rumus molekul &amp; DoU; Tahap 2: IR -&gt; gugus fungsi utama; Tahap 3: 1H + 13C/DEPT -&gt; inventaris fragmen; Tahap 4: HSQC -&gt; pasangan C–H langsung; Tahap 5: COSY + HMBC -&gt; perakitan kerangka utuh; Tahap 6: NOESY/ROESY + Karplus -&gt; stereokimia 3D.</p>
   <h4>Definisi &amp; notasi</h4><p>Setiap usulan struktur harus lulus uji konsistensi 100% tanpa satu pun puncak utama yang tak terjelaskan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan checklist verifikasi enam tahap sebelum memublikasikan atau mengesahkan identitas suatu produk sintesis.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: ketika menganalisis produk reaksi sintesis obat baru, langkah pertama selalu menguji rumus molekul dan DoU agar tidak membuang waktu menyusun fragmen yang melanggar jumlah atom. Latihan: sebutkan metode NMR mana yang paling cepat membuktikan koneksi melintasi atom oksigen ester.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: ketika menganalisis produk reaksi sintesis obat baru, langkah pertama selalu menguji rumus molekul dan DoU agar tidak membuang waktu menyusun fragmen yang melanggar jumlah atom. Untuk rumus C8H10O, DoU = (2×8 + 2 − 10)/2 = 4 yang langsung mengarah pada dugaan cincin aromatik. Latihan: sebutkan metode NMR mana yang paling cepat membuktikan koneksi melintasi atom oksigen ester.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas teknik kristalografi sinar-X sebagai pembanding penuh.</p>
   <h4>Keterkaitan</h4><p>Merupakan sintesis akhir dari Bab 7 hingga Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Langsung menyimpulkan struktur tanpa mengonfirmasi konektivitas fragmen dengan HMBC. Sumber: [S5].</p>
@@ -1248,7 +1248,7 @@
   <h4>Poin bahasan</h4><p>1H (inventaris H, J, rasio); 13C (inventaris C, karbonil); DEPT (klasifikasi CH/CH2/CH3/C); COSY (H–H lewat ikatan); HSQC (C–H 1-ikatan); HMBC (C–H 2–3 ikatan); NOESY/ROESY (jarak ruang &lt;= 5 A).</p>
   <h4>Definisi &amp; notasi</h4><p>Perhatikan urutan sensitivitas: 1H &gt; HSQC &gt; COSY &gt; HMBC &gt; 13C langsung.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan matriks keputusan untuk merancang urutan antrean waktu mesin semalam (mis. 1H 5 menit -&gt; HSQC 20 menit -&gt; HMBC 45 menit).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk mengidentifikasi kemurnian sampel cepat &lt; 10 menit, cukup jalankan 1H qNMR; untuk senyawa alam baru yang tak diketahui, jalankan paket lengkap 1D + 2D. Latihan: eksperimen mana yang akan Anda jalankan terlebih dahulu untuk mengetahui apakah suatu puncak 13C adalah CH2 atau CH3?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk mengidentifikasi kemurnian sampel cepat &lt; 10 menit, cukup jalankan 1H qNMR; untuk senyawa alam baru yang tak diketahui, jalankan paket lengkap 1D + 2D. Misalnya, 1H qNMR 16 scan dengan d1 = 20 s dan akuisisi 3 s memerlukan waktu (20 + 3) × 16 ≈ 368 s (6,1 menit). Latihan: eksperimen mana yang akan Anda jalankan terlebih dahulu untuk mengetahui apakah suatu puncak 13C adalah CH2 atau CH3?</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup eksperimen 3D/4D protein (HNCA, HNCACB) yang membutuhkan pelabelan isotop ganda 13C/15N.</p>
   <h4>Keterkaitan</h4><p>Menjadi lembar rujukan ringkas seluruh buku.</p>
   <h4>Kesalahan umum</h4><p>Menjalankan eksperimen 13C langsung berjam-jam sebelum memastikan kemurnian dan kelarutan lewat 1H singkat. Sumber: [S5].</p>
@@ -1261,7 +1261,7 @@
   <h4>Poin bahasan</h4><p>Skrining fragmen obat (SAR by NMR) dan stabilitas polimorf tablet (solid-state MAS); metabolomik urin/plasma untuk penanda penyakit; autentikasi keaslian madu, minyak zaitun, dan jus buah dari sidik jari spektrum.</p>
   <h4>Definisi &amp; notasi</h4><p>Sifat non-destruktif dan reproduksibilitas antar laboratorium membuat NMR unggul sebagai alat kontrol kualitas resmi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Contoh evaluasi industri: bandingkan rasio integrasi trigliserida dan asam lemak bebas pada minyak zaitun murni vs oplosan dalam waktu kurang dari 5 menit.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dalam pengembangan obat, qNMR dan solid-state NMR dipakai untuk memastikan kadar bahan aktif serta mencegah perubahan bentuk kristal yang memengaruhi kelarutan tablet. Latihan: sebutkan satu keunggulan NMR dibanding kromatografi cair saat melakukan autentikasi madu asli.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dalam pengembangan obat, qNMR dan solid-state NMR dipakai untuk memastikan kadar bahan aktif serta mencegah perubahan bentuk kristal yang memengaruhi kelarutan tablet. Contoh hitung qNMR: sampel 20,0 mg dengan standar internal 10,0 mg (kemurnian 99,8%) dan rasio area/proton 1,92:1,00 pada massa molar sama memberi kadar (10,0/20,0) × 1,92 × 99,8% ≈ 95,8%. Latihan: sebutkan satu keunggulan NMR dibanding kromatografi cair saat melakukan autentikasi madu asli.</p>
   <h4>Batas Cakupan</h4><p>Standar regulasi FDA/BPOM spesifik tidak dijabarkan.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan qNMR (Bab 16) dan MAS (Bab 17) ke aplikasi nyata.</p>
   <h4>Kesalahan umum</h4><p>Mengira NMR hanya cocok untuk menguji senyawa tunggal murni dan gagal total untuk menganalisis campuran alami. Sumber: [S5].</p>
@@ -1287,7 +1287,7 @@
   <h4>Poin bahasan</h4><p>Prediksi pergeseran kimia 1H dan 13C menggunakan DFT untuk membedakan diastereomer yang mirip; algoritma pemrosesan derau dan dekonvolusi otomatis; verifikasi manusia berbasis prinsip fisika tetap wajib mencegah halusinasi struktur.</p>
   <h4>Definisi &amp; notasi</h4><p>Metode probabilistik DP4+ menggabungkan kecocokan galat delta_1H dan delta_13C untuk menilai kandidat stereoisomer.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah validasi: (1) hitung spektrum DFT kandidat A dan B; (2) bandingkan MAE (Mean Absolute Error) terhadap data eksperimen; (3) periksa silang konsistensi dengan konstanta J dan NOE.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: ketika suatu produk alam memiliki beberapa pusat kiral berjauhan yang sulit dijangkau NOE, kombinasi prediksi DFT DP4+ dan pengukuran 13C presisi sering menjadi penentu akhir. Latihan: sebutkan mengapa verifikasi eksperimental tetap tak tergantikan meskipun perangkat lunak AI mengusulkan struktur dengan probabilitas tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: ketika suatu produk alam memiliki beberapa pusat kiral berjauhan yang sulit dijangkau NOE, kombinasi prediksi DFT DP4+ dan pengukuran 13C presisi sering menjadi penentu akhir. Pergeseran 13C antar-stereoisomer sebesar 0,8–1,5 ppm dapat dibedakan bila kalibrasi internal mencapai ±0,05 ppm dengan probabilitas DP4+ > 95%. Latihan: sebutkan mengapa verifikasi eksperimental tetap tak tergantikan meskipun perangkat lunak AI mengusulkan struktur dengan probabilitas tinggi.</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan arsitektur jaringan saraf tiruan secara pemrograman.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan pembaca untuk alur kerja riset kimia dan fisika modern.</p>
   <h4>Kesalahan umum</h4><p>Mempercayai bulat-bulat hasil prediksi spektrum otomatis tanpa mengecek integrasi, DoU, atau J-coupling. Sumber: [S5].</p>
@@ -1314,5 +1314,7 @@
   <li><strong>[S3]</strong> University of Minnesota Open Textbook. The Bloch Equations (Persamaan gerak vektor magnetisasi, kerangka berputar, relaksasi T1/T2, dan Inversion Recovery). URL: https://open.lib.umn.edu/app/uploads/sites/538/2020/09/MRImagingBasics_BlochEquations.pdf</li>
   <li><strong>[S4]</strong> MRI-Q. Bloch equations (Solusi Mx, My, Mz pasca pulsa 90 derajat, definisi peluruhan 1/e, dan rujukan Bloch Phys. Rev. 1946). URL: https://mri-q.com/bloch-equations.html</li>
   <li><strong>[S5]</strong> Wikipedia. Nuclear magnetic resonance spectroscopy (Pergeseran kimia TMS, J-coupling, multiplet Pascal, kopling orto/meta/para, dan rentang spektrum inti). URL: https://en.wikipedia.org/wiki/Nuclear_magnetic_resonance_spectroscopy</li>
+  <li><strong>[S6]</strong> Keeler, J. (2010). <em>Understanding NMR Spectroscopy</em>, 2nd Edition. John Wiley &amp; Sons. ISBN 978-0-470-74609-7. URL: https://www.wiley.com/en-us/shop/general-chemistry/understanding-nmr-spectroscopy-2nd-edition-p-9780470746097</li>
+  <li><strong>[S7]</strong> Levitt, M. H. (2008). <em>Spin Dynamics: Basics of Nuclear Magnetic Resonance</em>, 2nd Edition. John Wiley &amp; Sons. ISBN 978-0-470-51117-6. URL: https://www.wiley.com/en-us/shop/general-chemistry/spin-dynamics-basics-of-nuclear-magnetic-resonance-2nd-edition-p-9780470511176</li>
 </ol>
 <p><strong>Catatan Penutup:</strong> Seluruh angka contoh telah diverifikasi ulang secara numerik menggunakan Python berdasarkan rasio giromagnetik standar [S1], [S2]. Diperbarui pada 2026-12-30.</p>
