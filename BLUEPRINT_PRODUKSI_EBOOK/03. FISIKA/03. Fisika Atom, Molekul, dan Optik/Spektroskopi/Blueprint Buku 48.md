@@ -9,6 +9,8 @@
 <ol>
 
   <li>Weil, J. A., &amp; Bolton, J. R. (2006/2007). <em>Electron Paramagnetic Resonance: Elementary Theory and Practical Applications</em> (2nd ed.). John Wiley &amp; Sons. Hardcover ISBN 978-0-471-75496-1, O-Book ISBN 978-0-470-08498-4. <a href="https://www.wiley.com/en-be/shop/general-chemistry/electron-paramagnetic-resonance-elementary-theory-and-practical-applications-2nd-edition-p-9780470084984">https://www.wiley.com/en-be/shop/general-chemistry/electron-paramagnetic-resonance-elementary-theory-and-practical-applications-2nd-edition-p-9780470084984</a></li>
+  <li>Brustolon, M., &amp; Giamello, E. (Eds.). (2009). <em>Electron Paramagnetic Resonance: A Practitioner's Toolkit</em>. John Wiley &amp; Sons. ISBN 978-0-470-25882-8. <a href="https://pubs.acs.org/doi/full/10.1021/ja906788y">https://pubs.acs.org/doi/full/10.1021/ja906788y</a></li>
+  <li>Schweiger, A., &amp; Jeschke, G. (2001). <em>Principles of Pulse Electron Paramagnetic Resonance</em>. Oxford University Press. ISBN 978-0-19-850634-8. <a href="https://global.oup.com/academic/product/principles-of-pulse-electron-paramagnetic-resonance-9780198506348">https://global.oup.com/academic/product/principles-of-pulse-electron-paramagnetic-resonance-9780198506348</a></li>
 
 </ol>
 
@@ -45,7 +47,7 @@
   <p>Hanya meninjau elektron bebas tanpa kopling orbital.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dasar energi Zeeman di Bab 2. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Dasar energi Zeeman di Bab 2. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 1.</p>
 
   </details>
 
@@ -77,7 +79,7 @@
   <p>Tidak membahas NMR (dibahas di Buku 45).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memfokuskan ruang kajian pada radikal dan pusat paramagnetik. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Memfokuskan ruang kajian pada radikal dan pusat paramagnetik. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 1.</p>
 
   </details>
 
@@ -109,7 +111,7 @@
   <p>Pendekatan klasik momen magnetik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan kecocokan frekuensi gelombang mikro di Bab 4. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menjelaskan kecocokan frekuensi gelombang mikro di Bab 4. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 1.</p>
 
   </details>
 
@@ -141,7 +143,7 @@
   <p>TIDAK membahas NMR secara mendalam sesuai batas cakupan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjaga batas cakupan buku. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menjaga batas cakupan buku. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 1.</p>
 
   </details>
 
@@ -156,7 +158,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>N_atas / N_bawah = exp(-g_e μ_B B_0 / k_B T)</li>
-    <li>Pada X-band dan T = 300 K selisih populasi sekitar 0,15%</li>
+    <li>Pada X-band dan T = 300 K selisih populasi relatif ΔN/N ≈ 0,076%</li>
     <li>Pendinginan kriogenik (77 K atau 4 K) mendongkrak sinyal</li>
   </ul>
 
@@ -167,13 +169,13 @@
   <p>ΔN/N ≈ ΔE / (2 k_B T). Langkah: evaluasi ΔE = h ν pada frekuensi X-band (9,5 GHz).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada ν = 9,5 GHz (ΔE = 6,30 × 10^-24 J) dan T = 300 K (k_B T = 4,14 × 10^-21 J), rasio N_atas/N_bawah = 0,9985 (kelebihan ~0,15%). Latihan: Jika T turun ke 75 K, berapa kelebihan populasinya? Kunci: ~0,60% (4× lebih besar).</p>
+  <p>Contoh: Pada ν = 9,5 GHz (ΔE = 6,30 × 10^-24 J) dan T = 300 K (k_B T = 4,14 × 10^-21 J), rasio N_atas/N_bawah = 0,9985 sehingga ΔN/N = (1 - 0,9985)/(1 + 0,9985) = 0,076%. Latihan: Jika T turun ke 75 K, berapa ΔN/N? Kunci: ~0,304% (4× lebih besar).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Dasar sensitivitas EPR suhu rendah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan perlunya kriostat helium cair untuk logam transisi. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menjelaskan perlunya kriostat helium cair untuk logam transisi. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 1.</p>
 
   </details>
 
@@ -205,7 +207,7 @@
   <p>Sesuai batas cakupan resmi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Peta jalan menuju Bab 2. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Peta jalan menuju Bab 2. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 1.</p>
 
   </details>
 
@@ -244,7 +246,7 @@
   <p>Hanya membahas S = 1/2 isotropik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Persamaan induk seluruh spektroskopi EPR. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Persamaan induk seluruh spektroskopi EPR. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 2.</p>
 
   </details>
 
@@ -276,7 +278,7 @@
   <p>Standar penyajian spektrum CW-EPR.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mencegah salah baca arah sumbu g vs B. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Mencegah salah baca arah sumbu g vs B. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 2.</p>
 
   </details>
 
@@ -308,7 +310,7 @@
   <p>Hanya perbandingan praktis instrumen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Penting dalam memilih peralatan eksperimen. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Penting dalam memilih peralatan eksperimen. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 2.</p>
 
   </details>
 
@@ -340,7 +342,7 @@
   <p>Tinjauan standar mode tegak lurus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dasar desain cavity EPR di Bab 5. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Dasar desain cavity EPR di Bab 5. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 2.</p>
 
   </details>
 
@@ -372,7 +374,7 @@
   <p>Pengantar relaksasi sebelum Bab 10.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mencegah kerusakan kuantifikasi konsentrasi radikal. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Mencegah kerusakan kuantifikasi konsentrasi radikal. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 2.</p>
 
   </details>
 
@@ -411,7 +413,7 @@
   <p>Hanya membahas g isotropik rata-rata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat identifikasi cepat kelas radikal. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Alat identifikasi cepat kelas radikal. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 3.</p>
 
   </details>
 
@@ -443,7 +445,7 @@
   <p>Pendekatan teori gangguan orde kedua.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Membedakan lokasi elektron ganjil pada molekul kompleks. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Membedakan lokasi elektron ganjil pada molekul kompleks. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 3.</p>
 
   </details>
 
@@ -475,7 +477,7 @@
   <p>Dasar interpretasi spektrum polimer padat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Kunci studi material dan dosimetri radiasi. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Kunci studi material dan dosimetri radiasi. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 3.</p>
 
   </details>
 
@@ -507,7 +509,7 @@
   <p>Standar laboratorium EPR.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjamin validitas laporan identifikasi radikal. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menjamin validitas laporan identifikasi radikal. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 3.</p>
 
   </details>
 
@@ -539,7 +541,7 @@
   <p>Menutup Bab 3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Beralih ke inti pembelahan hiperfine di Bab 4. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Beralih ke inti pembelahan hiperfine di Bab 4. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 3.</p>
 
   </details>
 
@@ -578,7 +580,7 @@
   <p>Fokus pada suku isotropik larutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dasar interpretasi seluruh radikal organik. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Dasar interpretasi seluruh radikal organik. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 4.</p>
 
   </details>
 
@@ -610,7 +612,7 @@
   <p>Asumsi kopling orde pertama (A &lt;&lt; B_0).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Keterampilan utama membaca spektrum EPR. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Keterampilan utama membaca spektrum EPR. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 4.</p>
 
   </details>
 
@@ -642,7 +644,7 @@
   <p>Tidak membahas pelabelan ¹⁵N (I=1/2, dublet).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Kunci bab spin labeling dan spin trapping. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Kunci bab spin labeling dan spin trapping. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 4.</p>
 
   </details>
 
@@ -674,7 +676,7 @@
   <p>Tinjauan orde pertama.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat bedah struktur molekul radikal bebas. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Alat bedah struktur molekul radikal bebas. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 4.</p>
 
   </details>
 
@@ -706,7 +708,7 @@
   <p>Abaikan tanda negatif tersembunyi pada CW-EPR.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Bukti eksperimental teori orbital molekul. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Bukti eksperimental teori orbital molekul. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 4.</p>
 
   </details>
 
@@ -745,7 +747,7 @@
   <p>Tinjauan CW-EPR X-band modern.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dasar pengoperasian laboratorium. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Dasar pengoperasian laboratorium. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 5.</p>
 
   </details>
 
@@ -777,7 +779,7 @@
   <p>Rongga TE_102 persegi standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan mengapa air mengganggu sinyal EPR. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menjelaskan mengapa air mengganggu sinyal EPR. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 5.</p>
 
   </details>
 
@@ -809,7 +811,7 @@
   <p>Ciri khas utama visualisasi spektrum EPR.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Penting agar tidak salah membaca posisi puncak. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Penting agar tidak salah membaca posisi puncak. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 5.</p>
 
   </details>
 
@@ -841,7 +843,7 @@
   <p>Metode baku EPR kuantitatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Wajib pada dosimetri radiasi Bab 14. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Wajib pada dosimetri radiasi Bab 14. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 5.</p>
 
   </details>
 
@@ -873,7 +875,7 @@
   <p>Prosedur praktis pengoperasian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 5. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menutup Bab 5. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 5.</p>
 
   </details>
 
@@ -912,7 +914,7 @@
   <p>Pengantar analisis bentuk garis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Membantu memisahkan efek oksigen dan konsentrasi. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Membantu memisahkan efek oksigen dan konsentrasi. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 6.</p>
 
   </details>
 
@@ -944,7 +946,7 @@
   <p>Hubungan waktu dan lebar garis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dasar penafsiran oksimetri EPR. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Dasar penafsiran oksimetri EPR. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 6.</p>
 
   </details>
 
@@ -976,7 +978,7 @@
   <p>Aplikasi praktis laboratorium.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Wajib dilakukan sebelum analisis struktur radikal. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Wajib dilakukan sebelum analisis struktur radikal. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 6.</p>
 
   </details>
 
@@ -1008,7 +1010,7 @@
   <p>Penjelasan anomali bentuk DPPH.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Koneksi ke studi polimer padat. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Koneksi ke studi polimer padat. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 6.</p>
 
   </details>
 
@@ -1040,7 +1042,7 @@
   <p>Menghubungkan EPR dengan dinamika material.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sangat berguna untuk studi kaca polimer. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Sangat berguna untuk studi kaca polimer. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 6.</p>
 
   </details>
 
@@ -1079,7 +1081,7 @@
   <p>Dasar pembacaan spektrum padatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Penting untuk sampel polimer dan batuan. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Penting untuk sampel polimer dan batuan. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 7.</p>
 
   </details>
 
@@ -1111,7 +1113,7 @@
   <p>Abaikan anisotropi hiperfine sementara.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Standar interpretasi oksida dan polimer. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Standar interpretasi oksida dan polimer. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 7.</p>
 
   </details>
 
@@ -1143,7 +1145,7 @@
   <p>Hanya pengenalan pembacaan spektrum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Berguna pada katalis dan enzim metaloprotein. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Berguna pada katalis dan enzim metaloprotein. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 7.</p>
 
   </details>
 
@@ -1175,7 +1177,7 @@
   <p>Konsep alur analisis modern.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup kajian anisotropi dasar. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menutup kajian anisotropi dasar. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 7.</p>
 
   </details>
 
@@ -1207,7 +1209,7 @@
   <p>Menutup Bab 7.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Siap beralih ke sistem spin lebih dari 1/2. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Siap beralih ke sistem spin lebih dari 1/2. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 7.</p>
 
   </details>
 
@@ -1246,7 +1248,7 @@
   <p>Pengenalan konsep Hamiltonian spin.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dasar interpretasi biradikal dan pigmen triplet. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Dasar interpretasi biradikal dan pigmen triplet. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 8.</p>
 
   </details>
 
@@ -1278,7 +1280,7 @@
   <p>Tanda diagnostik klasik triplet.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Penting pada fotokimia dan material polimer. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Penting pada fotokimia dan material polimer. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 8.</p>
 
   </details>
 
@@ -1310,7 +1312,7 @@
   <p>Pengetahuan praktis sehari-hari lab EPR.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghindari salah tafsir sinyal latar. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menghindari salah tafsir sinyal latar. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 8.</p>
 
   </details>
 
@@ -1342,7 +1344,7 @@
   <p>Tinjauan dua spin berinteraksi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan spektroskopi dengan sifat magnet material. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menghubungkan spektroskopi dengan sifat magnet material. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 8.</p>
 
   </details>
 
@@ -1374,7 +1376,7 @@
   <p>Menutup Bab 8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Persiapan masuk ke aplikasi polimer dan radiasi. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Persiapan masuk ke aplikasi polimer dan radiasi. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 8.</p>
 
   </details>
 
@@ -1413,7 +1415,7 @@
   <p>Aplikasi utama industri plastik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan spektroskopi dengan kinetika reaksi. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menghubungkan spektroskopi dengan kinetika reaksi. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -1445,7 +1447,7 @@
   <p>Aplikasi uji umur pakai bahan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mendasari evaluasi stabilisator antioksidan. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Mendasari evaluasi stabilisator antioksidan. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -1477,7 +1479,7 @@
   <p>Penerapan kendali mutu industri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh nilai tambah EPR di manufaktur. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Contoh nilai tambah EPR di manufaktur. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -1509,7 +1511,7 @@
   <p>Aplikasi ilmu material dan rekayasa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Kaitan lintas bidang ke teknik mesin. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Kaitan lintas bidang ke teknik mesin. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -1541,7 +1543,7 @@
   <p>Menutup Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Transisi mulus ke efek radiasi pengion. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Transisi mulus ke efek radiasi pengion. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -1580,7 +1582,7 @@
   <p>Dasar mekanisme biologi radiasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan teknik spin trapping di subbab B. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menyiapkan teknik spin trapping di subbab B. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -1612,7 +1614,7 @@
   <p>Teknik paling vital di biologi radiasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup celah umur hidup radikal bebas. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menutup celah umur hidup radikal bebas. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -1644,7 +1646,7 @@
   <p>Standar ISO/ASTM 51607.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Aplikasi praktis klinis dan industri. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Aplikasi praktis klinis dan industri. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -1676,7 +1678,7 @@
   <p>Standar pengawasan keamanan pangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan EPR dengan industri pangan. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menghubungkan EPR dengan industri pangan. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -1708,7 +1710,7 @@
   <p>Menutup aplikasi biologi radiasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan daya guna luar biasa EPR. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menunjukkan daya guna luar biasa EPR. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -1747,7 +1749,7 @@
   <p>Tinjauan singkat pengantar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi gambaran instrumen modern. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Melengkapi gambaran instrumen modern. Sumber rujukan: Schweiger &amp; Jeschke (2001), Principles of Pulse EPR (ISBN 978-0-19-850634-8).</p>
 
   </details>
 
@@ -1779,7 +1781,7 @@
   <p>Hanya tingkat konseptual.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Wawasan riset lanjutan. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Wawasan riset lanjutan. Sumber rujukan: Schweiger &amp; Jeschke (2001), Principles of Pulse EPR (ISBN 978-0-19-850634-8).</p>
 
   </details>
 
@@ -1811,7 +1813,7 @@
   <p>Sangat populer di biofisika struktural.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan kekuatan modern resonansi spin. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menunjukkan kekuatan modern resonansi spin. Sumber rujukan: Schweiger &amp; Jeschke (2001), Principles of Pulse EPR (ISBN 978-0-19-850634-8).</p>
 
   </details>
 
@@ -1843,7 +1845,7 @@
   <p>Tinjauan singkat pemetaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan keseragaman prinsip fisika. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menunjukkan keseragaman prinsip fisika. Sumber rujukan: Schweiger &amp; Jeschke (2001), Principles of Pulse EPR (ISBN 978-0-19-850634-8).</p>
 
   </details>
 
@@ -1875,7 +1877,7 @@
   <p>Menutup kajian lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Beralih ke sintesis analisis di Bab 12-19. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Beralih ke sintesis analisis di Bab 12-19. Sumber rujukan: Schweiger &amp; Jeschke (2001), Principles of Pulse EPR (ISBN 978-0-19-850634-8).</p>
 
   </details>
 
@@ -1914,7 +1916,7 @@
   <p>Panduan praktis lab.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mencegah artefak latar belakang. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Mencegah artefak latar belakang. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -1946,7 +1948,7 @@
   <p>Trik wajib analisis biologi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjaga performa jembatan gelombang mikro. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menjaga performa jembatan gelombang mikro. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -1978,7 +1980,7 @@
   <p>Prosedur wajib resolusi tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Penerapan langsung Bab 6. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Penerapan langsung Bab 6. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -2010,7 +2012,7 @@
   <p>Kunci presisi dosimetri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjamin keterulangan kuantitatif. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menjamin keterulangan kuantitatif. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -2042,7 +2044,7 @@
   <p>Menutup Bab 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Standar operasional suhu rendah. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Standar operasional suhu rendah. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -2081,7 +2083,7 @@
   <p>Persamaan baku EPR kuantitatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjamin akurasi dosimetri. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menjamin akurasi dosimetri. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -2113,7 +2115,7 @@
   <p>Standar laboratorium presisi tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghindari bias sistematis. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menghindari bias sistematis. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -2145,7 +2147,7 @@
   <p>Wajib untuk setiap jenis radikal baru.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mencegah galat fatal pada kuantifikasi. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Mencegah galat fatal pada kuantifikasi. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -2177,7 +2179,7 @@
   <p>Metrik evaluasi performa alat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memastikan batas deteksi aplikasi. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Memastikan batas deteksi aplikasi. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -2209,7 +2211,7 @@
   <p>Menutup Bab 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Siap menghadapi latihan interpretasi terpadu. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Siap menghadapi latihan interpretasi terpadu. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -2248,7 +2250,7 @@
   <p>Contoh klasik penguasaan Bab 4.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengasah ketajaman pembacaan diagram pohon. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Mengasah ketajaman pembacaan diagram pohon. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 14.</p>
 
   </details>
 
@@ -2280,7 +2282,7 @@
   <p>Jembatan ke Teori MO Buku 10.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Bukti nyata keberhasilan mekanika kuantum. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Bukti nyata keberhasilan mekanika kuantum. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 14.</p>
 
   </details>
 
@@ -2312,7 +2314,7 @@
   <p>Contoh relevan pangan dan biologi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Penerapan nilai g Bab 3. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Penerapan nilai g Bab 3. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 14.</p>
 
   </details>
 
@@ -2344,7 +2346,7 @@
   <p>Aplikasi populer spin labeling.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Koneksi ke dinamika polimer Bab 9. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Koneksi ke dinamika polimer Bab 9. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 14.</p>
 
   </details>
 
@@ -2376,7 +2378,7 @@
   <p>Rangkuman operasional interpretasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 14. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menutup Bab 14. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 14.</p>
 
   </details>
 
@@ -2415,7 +2417,7 @@
   <p>Standar K3 wajib lab.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Keselamatan dasar operator. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Keselamatan dasar operator. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 15.</p>
 
   </details>
 
@@ -2447,7 +2449,7 @@
   <p>Prosedur pengoperasian aman.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mencegah kecelakaan kecil laboratorium. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Mencegah kecelakaan kecil laboratorium. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 15.</p>
 
   </details>
 
@@ -2479,7 +2481,7 @@
   <p>K3 kriogenik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Relevan untuk Bab 12. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Relevan untuk Bab 12. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 15.</p>
 
   </details>
 
@@ -2511,7 +2513,7 @@
   <p>K3 kimia umum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi panduan kerja aman. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Melengkapi panduan kerja aman. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 15.</p>
 
   </details>
 
@@ -2543,7 +2545,7 @@
   <p>Menutup Bab 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Standar operasional laboratorium. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Standar operasional laboratorium. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 15.</p>
 
   </details>
 
@@ -2582,7 +2584,7 @@
   <p>Panduan meja teknisi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memangkas waktu troubleshooting. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Memangkas waktu troubleshooting. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -2614,7 +2616,7 @@
   <p>Diagnostik cepat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyelamatkan waktu eksperimen. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menyelamatkan waktu eksperimen. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -2646,7 +2648,7 @@
   <p>Panduan visual bentuk garis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Kunci spektrum berkualitas publikasi. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Kunci spektrum berkualitas publikasi. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -2678,7 +2680,7 @@
   <p>Pemeliharaan kualitas data.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mendukung Bab 13. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Mendukung Bab 13. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -2710,7 +2712,7 @@
   <p>Menutup Bab 16.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Disiplin pelaporan ilmiah. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Disiplin pelaporan ilmiah. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -2749,7 +2751,7 @@
   <p>Contoh luas di riset energi terbarukan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi kajian material padat. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Melengkapi kajian material padat. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -2781,7 +2783,7 @@
   <p>Aplikasi penting kimia permukaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Penerapan langsung Bab 7. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Penerapan langsung Bab 7. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -2813,7 +2815,7 @@
   <p>Aplikasi praktis petrokimia.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan fleksibilitas CW-EPR. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menunjukkan fleksibilitas CW-EPR. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -2845,7 +2847,7 @@
   <p>Koneksi ke fisika zat padat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan peran EPR di industri elektronik. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menunjukkan peran EPR di industri elektronik. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -2877,7 +2879,7 @@
   <p>Wawasan lintas disiplin.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 17. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menutup Bab 17. Sumber rujukan: Brustolon &amp; Giamello (2009), EPR: A Practitioner's Toolkit (ISBN 978-0-470-25882-8); Weil &amp; Bolton (2006/2007).</p>
 
   </details>
 
@@ -2916,7 +2918,7 @@
   <p>Uji penguasaan Bab 2-3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghindari kesalahan faktor 10 satuan Gauss vs mT. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menghindari kesalahan faktor 10 satuan Gauss vs mT. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 18.</p>
 
   </details>
 
@@ -2948,7 +2950,7 @@
   <p>Uji penguasaan Bab 4.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Presisi angka lintas literatur. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Presisi angka lintas literatur. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 18.</p>
 
   </details>
 
@@ -2974,13 +2976,13 @@
   <p>Σ ρ_C ≈ 1 pada cincin karbon murni. Langkah: mulai analisis dari rasio puncak terkecil di kedua ujung spektrum.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Spektrum 7 garis simetris (1:6:15:20:15:6:1) dengan jarak seragam 0,375 mT mengarah ke 6 H setara (ρ_C = 0,163 tiap karbon). Latihan: Berapa garis yang tampak untuk 4 proton setara? Kunci: 5 garis (1:4:6:4:1).</p>
+  <p>Contoh: Spektrum kuintet 5 garis simetris (1:4:6:4:1) pada radikal anion p-benzosemikuinon berjarak 0,237 mT memberi rentang 0,948 mT. Latihan: Jika suatu radikal siklik memiliki 8 proton setara, berapa jumlah garisnya? Kunci: 9 garis (segitiga Pascal orde 8).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Uji penguasaan Bab 4 &amp; 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Keterampilan inti praktisi. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Keterampilan inti praktisi. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 18.</p>
 
   </details>
 
@@ -3012,7 +3014,7 @@
   <p>Uji penguasaan Bab 10 &amp; 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Aplikasi langsung rumah sakit/industri. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Aplikasi langsung rumah sakit/industri. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 18.</p>
 
   </details>
 
@@ -3044,7 +3046,7 @@
   <p>Uji penguasaan Bab 1-2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 18. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menutup Bab 18. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 18.</p>
 
   </details>
 
@@ -3083,7 +3085,7 @@
   <p>Ringkasan teoretis inti.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup materi teori EPR. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menutup materi teori EPR. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 19.</p>
 
   </details>
 
@@ -3115,7 +3117,7 @@
   <p>Rangkuman operasional.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Panduan praktis lab. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Panduan praktis lab. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 19.</p>
 
   </details>
 
@@ -3147,7 +3149,7 @@
   <p>Evaluasi jujur teknologi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperjelas batas pakai. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Memperjelas batas pakai. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 19.</p>
 
   </details>
 
@@ -3179,7 +3181,7 @@
   <p>Integrasi lintas buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjaga konsistensi seri Fisika Atom, Molekul, dan Optik. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Menjaga konsistensi seri Fisika Atom, Molekul, dan Optik. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 19.</p>
 
   </details>
 
@@ -3211,7 +3213,7 @@
   <p>Sesuai batas cakupan resmi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Penutup resmi Blueprint Buku 48. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1).</p>
+  <p>Penutup resmi Blueprint Buku 48. Sumber rujukan: Weil &amp; Bolton (2006/2007), Electron Paramagnetic Resonance, 2nd ed. (ISBN 978-0-471-75496-1), bahasan bab terkait topik 19.</p>
 
   </details>
 
