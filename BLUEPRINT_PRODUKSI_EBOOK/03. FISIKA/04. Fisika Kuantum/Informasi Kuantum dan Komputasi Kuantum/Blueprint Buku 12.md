@@ -784,7 +784,7 @@
   <h4>Poin bahasan</h4><p>Perbandingan BB84 terhadap MDI-QKD; peran relai Charles; ketahanan penuh terhadap <em>detector side-channel attacks</em>.</p>
   <h4>Definisi &amp; notasi</h4><p>Keadaan sinyal $|\psi_A\rangle, |\psi_B\rangle$; empat keadaan Bell $|\Phi^\pm\rangle, |\Psi^\pm\rangle$; transmisi saluran $\eta_A, \eta_B$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Alice dan Bob masing-masing menyiapkan pulsa polarisasi atau <em>time-bin</em> acak, mengirimnya ke Charles yang melakukan interferensi Hong-Ou-Mandel (HOM) dan mengumumkan klik detektor. Pengumuman Charles hanya mengkorelasikan bit tanpa mengungkap nilainya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika Charles jujur dan menggunakan BSM optik linier, laju sukses proyeksi ke $|\Psi^-\rangle$ dan $|\Psi^+\rangle$ dibatasi oleh $50\%$ dari insiden dua foton yang tiba bersama. Pada jarak simetris $L = 100\,\text{km}$ ($\eta_A = \eta_B = 10^{-1}$ untuk $50\,\text{km}$ masing-masing), probabilitas koinsidensi berskala $\eta_A \eta_B = 10^{-2}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika Charles jujur dan menggunakan BSM optik linier, laju sukses proyeksi ke $|\Psi^-\rangle$ dan $|\Psi^+\rangle$ dibatasi oleh $50\%$ dari insiden dua foton yang tiba bersama. Pada jarak simetris $L = 100\,\text{km}$ ($\eta_A = \eta_B = 10^{-1}$ untuk $50\,\text{km}$ masing-masing), probabilitas koinsidensi berskala $\eta_A \eta_B = 10^{-2}$. Latihan: hitung ulang probabilitas koinsidensi $\eta_A\eta_B$ jika jarak Alice–Charles $30\,\text{km}$ dan Bob–Charles $70\,\text{km}$ pada serat $0{,}2\,\text{dB/km}$.</p>
   <h4>Batas Cakupan</h4><p>MDI-QKD hanya menutup celah sisi detektor; keamanan sumber laser Alice dan Bob tetap harus dijamin melalui karakterisasi pulsa dan decoy state.</p>
   <h4>Keterkaitan</h4><p>Menjawab seluruh serangan detektor pada Bab 10 dan menjadi fondasi untuk Twin-Field QKD di Bab 13. Rujukan: Lo, Curty & Qi (2012), Phys. Rev. Lett. 108, 130503, doi:10.1103/PhysRevLett.108.130503.</p>
   <h4>Kesalahan umum</h4><p>Mengira bahwa Charles mampu membaca kunci rahasia karena ia menerima kedua pulsa kuantum dari Alice dan Bob.</p>
@@ -797,7 +797,7 @@
   <h4>Poin bahasan</h4><p>Transformasi <em>beam splitter</em> seimbang; simetri ruang-spin dua foton; keterbatasan $50\%$ diskriminasi Bell linier.</p>
   <h4>Definisi &amp; notasi</h4><p>Operator kreasi $a_H^\dagger, a_V^\dagger, b_H^\dagger, b_V^\dagger$; pemetaan $\hat{a}^\dagger \to (\hat{c}^\dagger + \hat{d}^\dagger)/\sqrt{2}$, $\hat{b}^\dagger \to (\hat{c}^\dagger - \hat{d}^\dagger)/\sqrt{2}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Keadaan antisimetris $|\Psi^-\rangle$ menghasilkan klik koinsidensi di dua port keluaran berbeda ($c_H^\dagger d_V^\dagger - c_V^\dagger d_H^\dagger$), sedangkan $|\Psi^+\rangle$ keluar di port sama dengan polarisasi ortogonal ($c_H^\dagger c_V^\dagger - d_H^\dagger d_V^\dagger$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan visibilitas interferensi HOM $V = 0{,}98$, probabilitas galat fase basis $X$ akibat ketidaksempurnaan tumpang-tindih mode adalah $e_X \approx (1 - V)/2 = 1\%$, cukup jauh di bawah ambang kunci positif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan visibilitas interferensi HOM $V = 0{,}98$, probabilitas galat fase basis $X$ akibat ketidaksempurnaan tumpang-tindih mode adalah $e_X \approx (1 - V)/2 = 1\%$, cukup jauh di bawah ambang kunci positif. Latihan: berapa visibilitas interferensi HOM minimum yang dibutuhkan agar galat fase $e_X$ tetap di bawah $2{,}5\%$?</p>
   <h4>Batas Cakupan</h4><p>Pengukuran penuh empat keadaan Bell tidak mungkin dicapai hanya dengan optik linier dan deteksi pasif tanpa foton tambahan.</p>
   <h4>Keterkaitan</h4><p>Mendukung perhitungan QBER basis $X$ pada Subbab 12C. Rujukan: Lo, Curty & Qi (2012), Phys. Rev. Lett. 108, 130503, doi:10.1103/PhysRevLett.108.130503.</p>
   <h4>Kesalahan umum</h4><p>Menganggap interferensi HOM tetap terjadi meskipun dua laser pengirim memiliki selisih frekuensi di luar lebar pita koherensi pulsa.</p>
@@ -810,46 +810,46 @@
   <h4>Poin bahasan</h4><p>Intensitas $(\mu, \nu, \omega)$ independen; batas bawah $Y_{11}^Z$; batas atas galat fase $e_{11}^X$.</p>
   <h4>Definisi &amp; notasi</h4><p>Laju kunci $R \ge P_{11}^Z Y_{11}^Z [1 - h_2(e_{11}^X)] - Q_{\mu\mu}^Z f_{\text{EC}} h_2(E_{\mu\mu}^Z)$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Basis $Z$ digunakan untuk ekstraksi kunci sedangkan basis $X$ dipakai untuk memantau galat fase $e_{11}^X$ melalui koinsidensi pasangan pulsa sinyal dan <em>decoy</em>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk $P_{11}^Z = \mu^2 e^{-2\mu}$ pada $\mu = 0{,}5$, diperoleh $P_{11}^Z = 0{,}25 \times e^{-1} \approx 0{,}0920$. Jika $Y_{11}^Z = 10^{-2}$, $e_{11}^X = 0{,}03$ ($h_2 \approx 0{,}1944$), $E_{\mu\mu}^Z = 0{,}02$ ($h_2 \approx 0{,}1414$), dan $f_{\text{EC}} = 1{,}16$, suku kerahasiaan tunggal $P_{11}^Z Y_{11}^Z(1-h_2(e_{11}^X)) \approx 7{,}41\times 10^{-4}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $P_{11}^Z = \mu^2 e^{-2\mu}$ pada $\mu = 0{,}5$, diperoleh $P_{11}^Z = 0{,}25 \times e^{-1} \approx 0{,}0920$. Jika $Y_{11}^Z = 10^{-2}$, $e_{11}^X = 0{,}03$ ($h_2 \approx 0{,}1944$), $E_{\mu\mu}^Z = 0{,}02$ ($h_2 \approx 0{,}1414$), dan $f_{\text{EC}} = 1{,}16$, suku kerahasiaan tunggal $P_{11}^Z Y_{11}^Z(1-h_2(e_{11}^X)) \approx 7{,}41\times 10^{-4}$. Latihan: hitung nilai $P_{11}^Z$ pada $\mu = 0{,}3$ dan bandingkan terhadap $\mu = 0{,}5$.</p>
   <h4>Batas Cakupan</h4><p>Model ini mengasumsikan modulasi intensitas Alice dan Bob bebas korelasi kebocoran fase maupun <em>Trojan-horse</em>.</p>
   <h4>Keterkaitan</h4><p>Menggeneralisasi decoy-state satu pengirim pada Bab 9. Rujukan: Lo, Curty & Qi (2012), Phys. Rev. Lett. 108, 130503, doi:10.1103/PhysRevLett.108.130503.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan efisiensi deteksi total $Q_{\mu\mu}$ seolah seluruhnya berasal dari pasangan $(1,1)$ tanpa memisahkan kontribusi multifoton.</p>
   </details>
   <details>
   <summary><h3>D. Penyelarasan Mode Spektral, Temporal, dan Polarisasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 12D: Penyelarasan Mode Spektral, Temporal, dan Polarisasi.</p>
+  <p><strong>Catatan:</strong> Membedah kendala rekayasa praktis untuk menyamakan dua sumber laser independen di stasiun Charles.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis kendala rekayasa praktis untuk menyamakan dua sumber laser independen di stasiun Charles.</p>
   <h4>Poin bahasan</h4><p>Menghitung toleransi waktu tiba, selisih frekuensi, dan drift polarisasi agar visibilitas HOM tetap tinggi.</p>
   <h4>Definisi &amp; notasi</h4><p>Tumpang-tindih mode gelombang; <em>polarization feedback</em>; <em>laser frequency locking</em> dan sinkronisasi jam.</p>
   <h4>Rumus &amp; prosedur</h4><p>Visibilitas HOM $V(\Delta t, \Delta \omega) = \exp[-\Delta t^2/(4\sigma_t^2) - \Delta\omega^2 \sigma_t^2]$ untuk pulsa Gaussian murni.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bila lebar pulsa Gaussian $\sigma_t = 100\,\text{ps}$, toleransi agar $\Delta t^2/(4\sigma_t^2) \le 0{,}02$ adalah $|\Delta t| \le 28{,}3\,\text{ps}$, sedangkan stabilitas frekuensi harus memenuhi $|\Delta\nu| = |\Delta\omega|/(2\pi) \le 225\,\text{MHz}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila lebar pulsa Gaussian $\sigma_t = 100\,\text{ps}$, toleransi agar $\Delta t^2/(4\sigma_t^2) \le 0{,}02$ adalah $|\Delta t| \le 28{,}3\,\text{ps}$, sedangkan stabilitas frekuensi harus memenuhi $|\Delta\nu| = |\Delta\omega|/(2\pi) \le 225\,\text{MHz}$. Latihan: jika lebar pulsa dipersempit menjadi $\sigma_t = 50\,\text{ps}$, berapa batas maksimum $|\Delta t|$ dan $|\Delta \nu|$ untuk toleransi eksponen $0{,}02$?</p>
   <h4>Batas Cakupan</h4><p>Stabilitas serat lapangan pada rentang ratusan kilometer membutuhkan kompensasi aktif polarisasi dan <em>delay</em> kontinu.</p>
   <h4>Keterkaitan</h4><p>Menjadi dasar perancangan eksperimen lapangan pada Subbab 12F dan stabilisasi fase TF-QKD di Bab 13. Rujukan: Lo, Curty & Qi (2012), Phys. Rev. Lett. 108, 130503, doi:10.1103/PhysRevLett.108.130503.</p>
   <h4>Kesalahan umum</h4><p>Menghitung anggaran rugi serat saja tanpa menyertakan penalti ketidaksamaan waktu tiba dan drift polarisasi.</p>
   </details>
   <details>
   <summary><h3>E. Asimetri Saluran dan Optimasi Intensitas Asimetris</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 12E: Asimetri Saluran dan Optimasi Intensitas Asimetris.</p>
+  <p><strong>Catatan:</strong> Membahas kinerja MDI-QKD ketika jarak Alice–Charles berbeda jauh dari jarak Bob–Charles.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membahas kinerja MDI-QKD ketika jarak Alice–Charles berbeda jauh dari jarak Bob–Charles.</p>
   <h4>Poin bahasan</h4><p>Merancang pemilihan intensitas $(\mu_A, \mu_B)$ berbeda untuk memaksimalkan laju kunci jaringan bintang.</p>
   <h4>Definisi &amp; notasi</h4><p>Rugi asimetris $\eta_A \ne \eta_B$; optimasi <em>joint decoy</em> 4-intensitas; topologi <em>star-network</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Rasio optimal mendekati $\mu_A / \mu_B \approx \eta_B / \eta_A$ guna menyeimbangkan fluks foton tiba di <em>beam splitter</em> Charles.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika $L_A = 20\,\text{km}$ ($4\,\text{dB}$, $\eta_A = 0{,}398$) dan $L_B = 80\,\text{km}$ ($16\,\text{dB}$, $\eta_B = 0{,}025$), rasio $\eta_A/\eta_B \approx 15{,}8$. Menyetel $\mu_A$ lebih rendah daripada $\mu_B$ mencegah pasangan $(2,0)$ mendominasi koinsidensi di Charles.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika $L_A = 20\,\text{km}$ ($4\,\text{dB}$, $\eta_A = 0{,}398$) dan $L_B = 80\,\text{km}$ ($16\,\text{dB}$, $\eta_B = 0{,}025$), rasio $\eta_A/\eta_B \approx 15{,}8$. Menyetel $\mu_A$ lebih rendah daripada $\mu_B$ mencegah pasangan $(2,0)$ mendominasi koinsidensi di Charles. Latihan: tentukan rasio $\eta_A/\eta_B$ bila $L_A = 10\,\text{km}$ dan $L_B = 90\,\text{km}$ pada redaman $0{,}2\,\text{dB/km}$.</p>
   <h4>Batas Cakupan</h4><p>Optimasi asimetris penuh memerlukan analisis kunci berhingga dengan jumlah parameter korelasi yang lebih besar.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan MDI-QKD dengan arsitektur jaringan banyak-ke-satu di Bab 19. Rujukan: Lo, Curty & Qi (2012), Phys. Rev. Lett. 108, 130503, doi:10.1103/PhysRevLett.108.130503.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan $\mu_A = \mu_B$ pada tautan asimetris sehingga QBER melonjak akibat banjir pulsa multifoton dari simpul terdekat.</p>
   </details>
   <details>
   <summary><h3>F. Kelebihan Relai dan Batas Jarak Maksimum MDI-QKD</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 12F: Kelebihan Relai dan Batas Jarak Maksimum MDI-QKD.</p>
+  <p><strong>Catatan:</strong> Mengevaluasi kurva laju-jarak MDI-QKD terhadap batas SKC tanpa <em>repeater</em> dan pencapaian serat 400+ km.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi kurva laju-jarak MDI-QKD terhadap batas SKC tanpa <em>repeater</em> dan pencapaian serat 400+ km.</p>
   <h4>Poin bahasan</h4><p>Membandingkan kebutuhan daya komputasi pasca-pemrosesan serta skalabilitas jaringan MDI-QKD.</p>
   <h4>Definisi &amp; notasi</h4><p>Penskalaan $R \propto \eta = \eta_A \eta_B$; perbandingan terhadap <em>repeaterless bound</em> Pirandola-Laurenza-Ottaviani-Banchi (PLOB).</p>
   <h4>Rumus &amp; prosedur</h4><p>Kapasitas saluran <em>lossy</em> murni PLOB: $C_{\text{PLOB}}(\eta) = -\log_2(1 - \eta) \approx 1{,}443\,\eta$ untuk $\eta \ll 1$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada serat $L = 200\,\text{km}$ ($\alpha = 0{,}2\,\text{dB/km}$, rugi total $40\,\text{dB}$, $\eta = 10^{-4}$), batas PLOB adalah $1{,}443\times 10^{-4}\,\text{bit/pulsa}$. MDI-QKD tetap berskala linier terhadap $\eta$, bukan $\sqrt{\eta}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada serat $L = 200\,\text{km}$ ($\alpha = 0{,}2\,\text{dB/km}$, rugi total $40\,\text{dB}$, $\eta = 10^{-4}$), batas PLOB adalah $1{,}443\times 10^{-4}\,\text{bit/pulsa}$. MDI-QKD tetap berskala linier terhadap $\eta$, bukan $\sqrt{\eta}$. Latihan: hitung batas PLOB untuk serat $L = 150\,\text{km}$ ($\alpha = 0{,}2\,\text{dB/km}$) dalam bit per pulsa.</p>
   <h4>Batas Cakupan</h4><p>MDI-QKD tidak melampaui batas PLOB secara asimptotik; lompatan ke penskalaan $\sqrt{\eta}$ dicapai melalui Twin-Field QKD.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 12 dan mengantar langsung ke Twin-Field QKD di Bab 13. Rujukan: Lo, Curty & Qi (2012), Phys. Rev. Lett. 108, 130503, doi:10.1103/PhysRevLett.108.130503.</p>
   <h4>Kesalahan umum</h4><p>Mengklaim MDI-QKD sebagai <em>quantum repeater</em> yang mampu melipatgandakan jarak eksponensial.</p>
@@ -861,78 +861,78 @@
 <p><strong>Catatan:</strong> Bab ini mengulas protokol interferensi medan tunggal yang mencapai penskalaan laju kunci sebanding dengan akar kuadrat transmitansi serat.</p>
   <details>
   <summary><h3>A. Prinsip Interferensi Foton Tunggal pada Stasiun Tengah</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 13A: Prinsip Interferensi Foton Tunggal pada Stasiun Tengah.</p>
+  <p><strong>Catatan:</strong> Menguraikan mengapa interferensi orde-pertama menggantikan koinsidensi dua-foton sehingga laju kunci berskala $\sqrt{\eta}$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa interferensi orde-pertama menggantikan koinsidensi dua-foton sehingga laju kunci berskala $\sqrt{\eta}$.</p>
   <h4>Poin bahasan</h4><p>Merumuskan mekanisme penyandian fase kembar Alice dan Bob pada pulsa koheren redup di stasiun Charlie.</p>
   <h4>Definisi &amp; notasi</h4><p>Interferensi foton tunggal (<em>single-photon interference</em>); <em>twin fields</em>; pelampauan batas PLOB.</p>
   <h4>Rumus &amp; prosedur</h4><p>Amplitudo tiba di Charlie $\sqrt{\eta_A}\alpha_A$ dan $\sqrt{\eta_B}\alpha_B$; laju klik tunggal berskala $\sqrt{\eta} = 10^{-\alpha L/20}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada serat $L = 400\,\text{km}$ ($\alpha = 0{,}2\,\text{dB/km}$, rugi total $80\,\text{dB}$), transmitansi ujung-ke-ujung adalah $\eta = 10^{-8}$, tetapi dari tiap ujung ke Charlie hanya $40\,\text{dB}$ sehingga $\sqrt{\eta} = 10^{-4}$—empat orde besaran lebih tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada serat $L = 400\,\text{km}$ ($\alpha = 0{,}2\,\text{dB/km}$, rugi total $80\,\text{dB}$), transmitansi ujung-ke-ujung adalah $\eta = 10^{-8}$, tetapi dari tiap ujung ke Charlie hanya $40\,\text{dB}$ sehingga $\sqrt{\eta} = 10^{-4}$—empat orde besaran lebih tinggi. Latihan: bandingkan $\eta$ dan $\sqrt{\eta}$ pada serat $L = 300\,\text{km}$ dengan redaman $0{,}2\,\text{dB/km}$.</p>
   <h4>Batas Cakupan</h4><p>TF-QKD tetap membutuhkan stabilitas fase optik antara dua jalur serat panjang, bukan sekadar visibilitas intensitas.</p>
   <h4>Keterkaitan</h4><p>Melanjutkan arsitektur stasiun tengah tak tepercaya dari Bab 12. Rujukan: Lucamarini et al. (2018), Nature 557, 400–403, doi:10.1038/s41586-018-0066-6.</p>
   <h4>Kesalahan umum</h4><p>Menyangka bahwa TF-QKD mengkloning atau memperkuat sinyal kuantum di tengah saluran serat.</p>
   </details>
   <details>
   <summary><h3>B. Varian Sending-or-Not-Sending (SNS) dan Phase-Matching (PM)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 13B: Varian Sending-or-Not-Sending (SNS) dan Phase-Matching (PM).</p>
+  <p><strong>Catatan:</strong> Menimbang dua keluarga bukti keamanan TF-QKD paling mapan pasca makalah Lucamarini et al. (2018).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan dua keluarga bukti keamanan TF-QKD paling mapan pasca makalah Lucamarini et al. (2018).</p>
   <h4>Poin bahasan</h4><p>Menyajikan aturan penyandian bit dan pemeriksaan galat fase pada SNS-TF-QKD dan PM-QKD.</p>
   <h4>Definisi &amp; notasi</h4><p>SNS-TF-QKD (bit 1 = kirim pulsa, bit 0 = vakum); PM-QKD (penyandian fase $0/\pi$ dengan pencocokan irisan fase).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada PM-QKD, Alice dan Bob mengacak fase $\rho_A, \rho_B \in [0, 2\pi)$ lalu memilih irisan $M$ sehingga $|\rho_A - \rho_B| \le 2\pi/M$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika $M = 16$ irisan fase dipakai, peluang pencocokan kasar adalah $1/16$ tetapi penalti <em>phase misalignment</em> intrinsik akibat ketidakcocokan fase terbatas pada $\sin^2(\pi/M) = \sin^2(\pi/16) \approx 3{,}8\%$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika $M = 16$ irisan fase dipakai, peluang pencocokan kasar adalah $1/16$ tetapi penalti <em>phase misalignment</em> intrinsik akibat ketidakcocokan fase terbatas pada $\sin^2(\pi/M) = \sin^2(\pi/16) \approx 3{,}8\%$. Latihan: hitung penalti <em>phase misalignment</em> intrinsik $\sin^2(\pi/M)$ jika jumlah irisan fase dinaikkan menjadi $M = 32$.</p>
   <h4>Batas Cakupan</h4><p>SNS-TF-QKD lebih toleran terhadap <em>phase misalignment</em> besar dibanding PM-QKD, namun membutuhkan karakterisasi rasio vakum yang ketat.</p>
   <h4>Keterkaitan</h4><p>Menjadi dasar analisis keamanan formal pada Subbab 13C. Rujukan: Lucamarini et al. (2018), Nature 557, 400–403, doi:10.1038/s41586-018-0066-6.</p>
   <h4>Kesalahan umum</h4><p>Menggabungkan rumus decoy-state BB84 langsung ke protokol TF-QKD tanpa memodifikasi keterikatan fase global.</p>
   </details>
   <details>
   <summary><h3>C. Bukti Keamanan dan Ketahanan terhadap Serangan Stasiun Tengah</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 13C: Bukti Keamanan dan Ketahanan terhadap Serangan Stasiun Tengah.</p>
+  <p><strong>Catatan:</strong> Membahas reduksi keamanan TF-QKD menjadi protokol berbasis keterbelitan ekuivalen terhadap seluruh serangan koheren.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membahas reduksi keamanan TF-QKD menjadi protokol berbasis keterbelitan ekuivalen terhadap seluruh serangan koheren.</p>
   <h4>Poin bahasan</h4><p>Menjelaskan peran pulsa referensi/decoy untuk membatasi galat fase akibat Eve yang mengendalikan Charlie.</p>
   <h4>Definisi &amp; notasi</h4><p>Keadaan koheren terkunci fase (<em>phase-locked coherent states</em>); batas atas kebocoran informasi; <em>universal composability</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Komponen sinyal diekspansi dalam basis Fock: $|\sqrt{\mu}e^{i\phi}\rangle = e^{-\mu/2}\sum_n \frac{\mu^{n/2}e^{in\phi}}{\sqrt{n!}}|n\rangle$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk $\mu = 0{,}05$ pada TF-QKD, probabilitas vakum adalah $e^{-0{,}05} = 0{,}9512$, satu foton $0{,}0476$, dan dua foton ke atas hanya $0{,}0012$, membatasi ketat potensi serangan pemisahan foton.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $\mu = 0{,}05$ pada TF-QKD, probabilitas vakum adalah $e^{-0{,}05} = 0{,}9512$, satu foton $0{,}0476$, dan dua foton ke atas hanya $0{,}0012$, membatasi ketat potensi serangan pemisahan foton. Latihan: hitung peluang vakum, 1-foton, dan $\ge 2$-foton untuk pulsa koheren berintensitas $\mu = 0{,}02$.</p>
   <h4>Batas Cakupan</h4><p>Keamanan mengasumsikan sumber laser Alice dan Bob bebas kebocoran informasi korelasi fase ke saluran publik.</p>
   <h4>Keterkaitan</h4><p>Memanfaatkan perangkat analitis Shor-Preskill (Bab 6) dan decoy state (Bab 9). Rujukan: Lucamarini et al. (2018), Nature 557, 400–403, doi:10.1038/s41586-018-0066-6.</p>
   <h4>Kesalahan umum</h4><p>Menganggap pengumuman indeks irisan fase tidak membocorkan informasi kepada Charlie bila jumlah irisan terlalu besar.</p>
   </details>
   <details>
   <summary><h3>D. Penguncian Frekuensi Laser dan Kompensasi Drift Fase Serat</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 13D: Penguncian Frekuensi Laser dan Kompensasi Drift Fase Serat.</p>
+  <p><strong>Catatan:</strong> Menguraikan tantangan teknis menjaga beda fase kedua lengan serat di bawah puluhan miliradian per milidetik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan tantangan teknis menjaga beda fase kedua lengan serat di bawah puluhan miliradian per milidetik.</p>
   <h4>Poin bahasan</h4><p>Merancang sistem <em>optical frequency locking</em>, <em>dual-band stabilization</em>, dan estimasi laju <em>phase drift</em>.</p>
   <h4>Definisi &amp; notasi</h4><p>Stabilitas laser $< 1\,\text{Hz}$; drift fase serat $\sigma_{\dot\phi}$; teknik <em>optical phase-locked loop</em> (OPLL).</p>
   <h4>Rumus &amp; prosedur</h4><p>Menurut pengukuran lapangan Lucamarini et al. (2018), standar deviasi laju drift fase pada gulungan serat $550\,\text{km}$ sekitar $6{,}0\,\text{rad\,ms}^{-1}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Agar pergeseran fase antar-pulsa referensi tetap di bawah $0{,}1\,\text{rad}$, jeda pengiriman pulsa koreksi fase tidak boleh melampaui $\Delta t \le 0{,}1 / 6{,}0 \approx 16{,}7\,\mu\text{s}$ (frekuensi koreksi $\ge 60\,\text{kHz}$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Agar pergeseran fase antar-pulsa referensi tetap di bawah $0{,}1\,\text{rad}$, jeda pengiriman pulsa koreksi fase tidak boleh melampaui $\Delta t \le 0{,}1 / 6{,}0 \approx 16{,}7\,\mu\text{s}$ (frekuensi koreksi $\ge 60\,\text{kHz}$). Latihan: jika laju drift fase lapangan mencapai $12\,\text{rad\,ms}^{-1}$, berapa frekuensi koreksi fase minimum agar pergeseran $< 0{,}1\,\text{rad}$?</p>
   <h4>Batas Cakupan</h4><p>Pada serat bawah tanah atau udara yang bergetar akibat lalu lintas dan cuaca, drift fase dapat jauh lebih cepat dibandingkan gulungan laboratorium.</p>
   <h4>Keterkaitan</h4><p>Berinteraksi langsung dengan desain perangkat keras laser dan detektor Bab 16. Rujukan: Lucamarini et al. (2018), Nature 557, 400–403, doi:10.1038/s41586-018-0066-6.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan fluktuasi akustik dan termal serat sehingga visibilitas interferensi runtuh dalam hitungan detik.</p>
   </details>
   <details>
   <summary><h3>E. Evaluasi Eksperimen Jarak Jauh dan Perbandingan Kurva PLOB</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 13E: Evaluasi Eksperimen Jarak Jauh dan Perbandingan Kurva PLOB.</p>
+  <p><strong>Catatan:</strong> Memetakan metodologi membandingkan laju kunci TF-QKD aktual terhadap batas teoritis PLOB pada $L = 300\text{--}550\,\text{km}$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan metodologi membandingkan laju kunci TF-QKD aktual terhadap batas teoritis PLOB pada $L = 300\text{--}550\,\text{km}$.</p>
   <h4>Poin bahasan</h4><p>Menghitung rasio pelampauan batas PLOB dan mengidentifikasi rugi dominan pada sistem eksperimen.</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio $R_{\text{TF}} / C_{\text{PLOB}}$; <em>dark count rate</em> (DCR) SNSPD; <em>effective attenuation</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada $L = 500\,\text{km}$ ($\alpha = 0{,}2\,\text{dB/km}$, rugi $100\,\text{dB}$), batas PLOB hanya $1{,}443\times 10^{-10}\,\text{bit/pulsa}$, sedangkan skala $\sqrt{\eta} = 10^{-5}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika laju pengulangan laser $1\,\text{GHz}$, batas PLOB pada $500\,\text{km}$ hanya menghasilkan sekitar $0{,}14\,\text{bps}$, sementara TF-QKD yang melampaui batas satu orde besaran dapat mencapai $> 1\,\text{bps}$ dengan DCR SNSPD di bawah $10\,\text{Hz}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika laju pengulangan laser $1\,\text{GHz}$, batas PLOB pada $500\,\text{km}$ hanya menghasilkan sekitar $0{,}14\,\text{bps}$, sementara TF-QKD yang melampaui batas satu orde besaran dapat mencapai $> 1\,\text{bps}$ dengan DCR SNSPD di bawah $10\,\text{Hz}$. Latihan: hitung batas PLOB dalam bps pada $L = 400\,\text{km}$ ($\alpha = 0{,}2\,\text{dB/km}$) untuk laju laser $500\,\text{MHz}$.</p>
   <h4>Batas Cakupan</h4><p>Evaluasi harus memakai efisiensi detektor dan rugi kopling aktual, bukan mengasumsikan detektor ideal.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 13 dan membandingkannya dengan arsitektur <em>quantum repeater</em> sesungguhnya di Buku 13. Rujukan: Lucamarini et al. (2018), Nature 557, 400–403, doi:10.1038/s41586-018-0066-6.</p>
   <h4>Kesalahan umum</h4><p>Menganggap pelampauan PLOB di laboratorium dengan serat ultra-low-loss ($0{,}16\,\text{dB/km}$) otomatis berlaku pada serat telekomunikasi tua ($0{,}25\,\text{dB/km}$).</p>
   </details>
   <details>
   <summary><h3>F. Keterbatasan Operasional dan Trade-Off TF-QKD</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 13F: Keterbatasan Operasional dan Trade-Off TF-QKD.</p>
+  <p><strong>Catatan:</strong> Menimbang kompleksitas stabilisasi fase terhadap kebutuhan jaringan metropolitan vs tulang punggung antarkota.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menimbang kompleksitas stabilisasi fase terhadap kebutuhan jaringan metropolitan vs tulang punggung antarkota.</p>
   <h4>Poin bahasan</h4><p>Menyusun kriteria pemilihan antara BB84 decoy, MDI-QKD, dan TF-QKD berdasarkan jarak serta lingkungan fisik.</p>
   <h4>Definisi &amp; notasi</h4><p>Matriks keputusan arsitektur QKD; biaya laser <em>ultra-narrow linewidth</em>; waktu <em>uptime</em> stabilisasi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi multi-kriteria: jarak tautan $L$, tingkat getaran serat, anggaran sumber daya, dan syarat model kepercayaan detektor.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk tautan metro $L < 50\,\text{km}$ (rugi $< 10\,\text{dB}$), BB84 decoy menawarkan laju kunci ratusan kbps hingga Mbps dengan kompleksitas jauh lebih rendah daripada TF-QKD.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk tautan metro $L < 50\,\text{km}$ (rugi $< 10\,\text{dB}$), BB84 decoy menawarkan laju kunci ratusan kbps hingga Mbps dengan kompleksitas jauh lebih rendah daripada TF-QKD. Latihan: susun satu alasan kuantitatif mengapa BB84 decoy lebih tepat daripada TF-QKD untuk tautan kampus sepanjang $8\,\text{km}$.</p>
   <h4>Batas Cakupan</h4><p>Pemilihan protokol harus berbasis total biaya kepemilikan dan ketersediaan tautan, bukan semata rekor jarak puncak.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan teori TF-QKD dengan perencanaan jaringan QKD di Bab 19. Rujukan: Lucamarini et al. (2018), Nature 557, 400–403, doi:10.1038/s41586-018-0066-6.</p>
   <h4>Kesalahan umum</h4><p>Memaksakan implementasi TF-QKD untuk tautan antar-gedung pendek padahal stabilisasi fase hanya menambah titik kegagalan.</p>
@@ -944,65 +944,65 @@
 <p><strong>Catatan:</strong> Bab ini mengulas paradigma keamanan tertinggi di mana keabsahan kunci diverifikasi murni dari pelanggaran ketaksamaan Bell tanpa mempercayai spesifikasi internal perangkat.</p>
   <details>
   <summary><h3>A. Konsep Keamanan Bebas-Perangkat dan Asumsi Minimum</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 14A: Konsep Keamanan Bebas-Perangkat dan Asumsi Minimum.</p>
+  <p><strong>Catatan:</strong> Memetakan asumsi yang tetap diperlukan dalam DI-QKD meski perangkat diperlakukan sebagai kotak hitam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan asumsi yang tetap diperlukan dalam DI-QKD meski perangkat diperlakukan sebagai kotak hitam.</p>
   <h4>Poin bahasan</h4><p>Membedakan <em>measurement independence</em>, isolasi laboratorium, dan keabsahan teori kuantum dalam model keamanan.</p>
   <h4>Definisi &amp; notasi</h4><p>DI-QKD; <em>black-box model</em>; <em>no-signaling</em>; penutupan celah lokalitas dan celah deteksi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Korelasi teramati $P(a,b \mid x,y)$; nilai CHSH $S = E(0,0) + E(0,1) + E(1,0) - E(1,1)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bila $S = 2{,}8284$ (nilai maksimum Tsirelson $2\sqrt{2}$) dan QBER $Q = 0$, informasi Eve terbatas penuh sehingga laju kunci asimptotik mencapai $1\,\text{bit/pasangan}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila $S = 2{,}8284$ (nilai maksimum Tsirelson $2\sqrt{2}$) dan QBER $Q = 0$, informasi Eve terbatas penuh sehingga laju kunci asimptotik mencapai $1\,\text{bit/pasangan}$. Latihan: jelaskan mengapa nilai $S = 2{,}5$ saja tidak otomatis menjamin keamanan jika laboratorium Alice tidak terisolasi secara fisik.</p>
   <h4>Batas Cakupan</h4><p>Asumsi laboratorium terisolasi (tidak ada pemancar tersembunyi di dalam kotak Alice/Bob) tetap mutlak diperlukan dan tidak dapat digantikan oleh uji Bell.</p>
   <h4>Keterkaitan</h4><p>Memperluas protokol E91 (Bab 4) dengan bukti keamanan kuantitatif modern. Rujukan: Acín et al. (2007), Phys. Rev. Lett. 98, 230501, doi:10.1103/PhysRevLett.98.230501; Scarani et al. (2009), doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Mengira DI-QKD tidak membutuhkan asumsi apa pun termasuk kebebasan pemilihan basis acak (QRNG) atau keamanan fisik ruangan.</p>
   </details>
   <details>
   <summary><h3>B. Batas Keamanan Acín et al. (2007) untuk Serangan Kolektif</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 14B: Batas Keamanan Acín et al. (2007) untuk Serangan Kolektif.</p>
+  <p><strong>Catatan:</strong> Menurunkan kaitan eksplisit antara pelanggaran CHSH $S$, QBER $Q$, dan kapasitas informasi Eve.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan kaitan eksplisit antara pelanggaran CHSH $S$, QBER $Q$, dan kapasitas informasi Eve.</p>
   <h4>Poin bahasan</h4><p>Menghitung ambang nilai $S$ dan $Q$ minimum agar laju kunci DI-QKD tetap positif.</p>
   <h4>Definisi &amp; notasi</h4><p>Batas entropi Holevo $\chi(B:E)$ sebagai fungsi $S$; teorema Acín et al. (2007).</p>
   <h4>Rumus &amp; prosedur</h4><p>Laju kunci DI-QKD: $r \ge 1 - h_2(Q) - h_2\!\left(\frac{1 + \sqrt{(S/2)^2 - 1}}{2}\right)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk $S = 2{,}4$ dan $Q = 2\%$ ($h_2(0{,}02) \approx 0{,}1414$), diperoleh $\sqrt{1{,}2^2 - 1} = \sqrt{0{,}44} \approx 0{,}6633$, sehingga $h_2((1+0{,}6633)/2) = h_2(0{,}8317) \approx 0{,}6539$, menyisakan laju kunci positif $r \approx 0{,}2047\,\text{bit/pasangan}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $S = 2{,}4$ dan $Q = 2\%$ ($h_2(0{,}02) \approx 0{,}1414$), diperoleh $\sqrt{1{,}2^2 - 1} = \sqrt{0{,}44} \approx 0{,}6633$, sehingga $h_2((1+0{,}6633)/2) = h_2(0{,}8317) \approx 0{,}6539$, menyisakan laju kunci positif $r \approx 0{,}2047\,\text{bit/pasangan}$. Latihan: hitung laju kunci DI-QKD asimptotik pada $S = 2{,}6$ dan $Q = 1\%$ menggunakan batas Acín et al. (2007).</p>
   <h4>Batas Cakupan</h4><p>Rumus ini berlaku pada batas asimptotik terhadap serangan kolektif dengan perangkat i.i.d.; versi <em>entropy accumulation theorem</em> (EAT) diperlukan untuk serangan koheren berhingga.</p>
   <h4>Keterkaitan</h4><p>Membandingkan efisiensi kunci DI-QKD terhadap BB84 (Bab 6). Rujukan: Acín et al. (2007), Phys. Rev. Lett. 98, 230501, doi:10.1103/PhysRevLett.98.230501; Scarani et al. (2009), doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan $S > 2$ saja sebagai syarat cukup tanpa memeriksa apakah suku $h_2(Q) + \chi(S)$ sudah melampaui $1$.</p>
   </details>
   <details>
   <summary><h3>C. Ambang Efisiensi Deteksi dan Celah Fair-Sampling</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 14C: Ambang Efisiensi Deteksi dan Celah Fair-Sampling.</p>
+  <p><strong>Catatan:</strong> Menguraikan mengapa celah deteksi (<em>detection loophole</em>) jauh lebih mematikan pada DI-QKD dibandingkan QKD standar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa celah deteksi (<em>detection loophole</em>) jauh lebih mematikan pada DI-QKD dibandingkan QKD standar.</p>
   <h4>Poin bahasan</h4><p>Menghitung efisiensi deteksi total minimum agar uji Bell CHSH bebas-celah dapat dicapai.</p>
   <h4>Definisi &amp; notasi</h4><p>Efisiensi ujung-ke-ujung $\eta_{\text{tot}}$; strategi <em>local deterministic assignment</em> untuk peristiwa tak terdeteksi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk keadaan terbelit maksimal CHSH, ambang bebas-celah adalah $\eta_{\text{tot}} > 2/(\sqrt{2}+1) \approx 82{,}8\%$; untuk keadaan terbelit parsial Eberhard dapat turun menuju $\approx 66{,}7\%$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika efisiensi saluran serat $\eta_{\text{ch}} = 0{,}5$ ($L \approx 15\,\text{km}$ pada $0{,}2\,\text{dB/km}$) dan efisiensi detektor $\eta_d = 0{,}95$, efisiensi total hanya $0{,}475 < 0{,}667$ sehingga DI-QKD murni langsung tanpa <em>heralding</em> gagal menutup celah deteksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika efisiensi saluran serat $\eta_{\text{ch}} = 0{,}5$ ($L \approx 15\,\text{km}$ pada $0{,}2\,\text{dB/km}$) dan efisiensi detektor $\eta_d = 0{,}95$, efisiensi total hanya $0{,}475 < 0{,}667$ sehingga DI-QKD murni langsung tanpa <em>heralding</em> gagal menutup celah deteksi. Latihan: berapa jarak serat maksimum ($0{,}2\,\text{dB/km}$) agar efisiensi total $\eta_{\text{ch}}\eta_d$ tetap melampaui $0{,}667$ bila $\eta_d = 0{,}98$?</p>
   <h4>Batas Cakupan</h4><p>Penerapan DI-QKD jarak jauh mensyaratkan <em>event-ready</em> (<em>heralded</em>) entanglement untuk memisahkan kerugian saluran dari efisiensi baca detektor.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan keterbatasan saluran dengan protokol <em>entanglement swapping</em> pada Buku 13. Rujukan: Acín et al. (2007), Phys. Rev. Lett. 98, 230501, doi:10.1103/PhysRevLett.98.230501; Scarani et al. (2009), doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Menerapkan pascaseleksi (<em>post-selection</em>) pada klik detektor sambil tetap mengklaim keamanan bebas-perangkat.</p>
   </details>
   <details>
   <summary><h3>D. Serangan Memori dan Komposabilitas dalam DI-QKD</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 14D: Serangan Memori dan Komposabilitas dalam DI-QKD.</p>
+  <p><strong>Catatan:</strong> Membahas bahaya perangkat yang menyimpan riwayat bit kunci lama lalu membocorkannya pada sesi uji publik berikutnya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membahas bahaya perangkat yang menyimpan riwayat bit kunci lama lalu membocorkannya pada sesi uji publik berikutnya.</p>
   <h4>Poin bahasan</h4><p>Merumuskan pembatasan ketat penggunaan ulang perangkat keras dalam standar komposabilitas universal.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Memory attack</em> Barrett-Colbeck-Kent; isolasi perangkat; <em>fresh-device assumption</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika perangkat dipakai ulang tanpa sanitasi total, kebocoran 1 bit pada pengumuman publik sesi ke-2 dapat mengungkap informasi kunci sesi ke-1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dalam protokol dengan $N$ ronde berturut-turut, kegagalan mengisolasi memori perangkat mereduksi <em>universally composable security</em> menjadi tidak berlaku meskipun statistik CHSH setiap blok terlihat ideal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam protokol dengan $N$ ronde berturut-turut, kegagalan mengisolasi memori perangkat mereduksi <em>universally composable security</em> menjadi tidak berlaku meskipun statistik CHSH setiap blok terlihat ideal. Latihan: usulkan satu prosedur sanitasi fisik atau penghentian sesi untuk memitigasi serangan memori pada perangkat DI-QKD.</p>
   <h4>Batas Cakupan</h4><p>Masalah memori bukan celah teori Bell, melainkan konsekuensi tidak adanya pengawasan atas saluran samping fisik saat perangkat digunakan ulang.</p>
   <h4>Keterkaitan</h4><p>Beririsan dengan kajian keamanan saluran samping pada Bab 10. Rujukan: Acín et al. (2007), Phys. Rev. Lett. 98, 230501, doi:10.1103/PhysRevLett.98.230501; Scarani et al. (2009), doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Menganggap sebuah kotak DI-QKD yang sudah lulus uji sekali aman digunakan selamanya tanpa isolasi elektromagnetik.</p>
   </details>
   <details>
   <summary><h3>E. Demonstrasi Eksperimen Modern dan Kesiapan Komersial</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 14E: Demonstrasi Eksperimen Modern dan Kesiapan Komersial.</p>
+  <p><strong>Catatan:</strong> Meninjau posisi DI-QKD terkini menggunakan atom/ion terjebak dan pasangan foton <em>heralded</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meninjau posisi DI-QKD terkini menggunakan atom/ion terjebak dan pasangan foton <em>heralded</em>.</p>
   <h4>Poin bahasan</h4><p>Menilai celah antara laju kunci eksperimen DI-QKD (bps) terhadap kebutuhan industri (kbps–Mbps).</p>
   <h4>Definisi &amp; notasi</h4><p>Platform atom netral, ion terjebak, pusat NV intan; laju kunci berhingga; batas jarak demonstrasi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Perbandingan kuantitatif orde besaran: laju kunci eksperimen DI-QKD berada pada kisaran beberapa bit per detik dengan jarak puluhan hingga ratusan meter (serat/ruang bebas pendek).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk mengenkripsi aliran data $1\,\text{Mbps}$ dengan OTP, dibutuhkan laju kunci $10^6$ kali lebih tinggi dari eksperimen DI-QKD saat ini; karena itu DI-QKD terutama ditujukan untuk distribusi kunci benih (<em>seed</em>) berkeamanan ekstrem.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk mengenkripsi aliran data $1\,\text{Mbps}$ dengan OTP, dibutuhkan laju kunci $10^6$ kali lebih tinggi dari eksperimen DI-QKD saat ini; karena itu DI-QKD terutama ditujukan untuk distribusi kunci benih (<em>seed</em>) berkeamanan ekstrem. Latihan: jika laju kunci DI-QKD eksperimen $10\,\text{bps}$, berapa lama waktu yang dibutuhkan untuk mengumpulkan satu kunci benih AES-256?</p>
   <h4>Batas Cakupan</h4><p>Kemajuan detektor SNSPD dan <em>heralding</em> efisiensi tinggi dapat mempercepat adopsi DI-QKD di lingkungan kampus/laboratorium sebelum jaringan kota.</p>
   <h4>Keterkaitan</h4><p>Menutup blok protokol variabel-diskret (DV-QKD) dan mengantar ke variabel-kontinu (CV-QKD) di Bab 15. Rujukan: Acín et al. (2007), Phys. Rev. Lett. 98, 230501, doi:10.1103/PhysRevLett.98.230501; Scarani et al. (2009), doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Merekomendasikan DI-QKD sebagai pengganti langsung BB84 komersial saat ini untuk tautan antarkota.</p>
@@ -1014,78 +1014,78 @@
 <p><strong>Catatan:</strong> Bab ini mengulas pengkodean kunci pada kuadratur amplitudo dan fase cahaya menggunakan detektor homodin/heterodin yang kompatibel dengan infrastruktur telekomunikasi klasik.</p>
   <details>
   <summary><h3>A. Kuadratur Medan Optik dan Prinsip Ketidakpastian Heisenberg</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 15A: Kuadratur Medan Optik dan Prinsip Ketidakpastian Heisenberg.</p>
+  <p><strong>Catatan:</strong> Menurunkan representasi ruang fase keadaan koheren dalam kuadratur $(\hat{q}, \hat{p})$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan representasi ruang fase keadaan koheren dalam kuadratur $(\hat{q}, \hat{p})$.</p>
   <h4>Poin bahasan</h4><p>Menjelaskan bagaimana batas <em>shot-noise</em> mencegah penyadap mengukur kedua kuadratur sekaligus secara sempurna.</p>
   <h4>Definisi &amp; notasi</h4><p>Operator anihilasi $\hat{a}$; kuadratur $\hat{q}, \hat{p}$; satuan <em>shot-noise unit</em> (SNU).</p>
   <h4>Rumus &amp; prosedur</h4><p>$\hat{q} = \hat{a} + \hat{a}^\dagger$, $\hat{p} = -i(\hat{a} - \hat{a}^\dagger)$, dengan $[\hat{q}, \hat{p}] = 2i$ dan $\Delta q^2 \Delta p^2 \ge 1$ (variansi vakum $V_0 = 1\,\text{SNU}$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Keadaan koheren $|x_A + ip_A\rangle$ memiliki sebaran Gaussian isotropik bervariansi $1\,\text{SNU}$ di setiap arah kuadratur; penyadap tidak dapat membedakan dua keadaan yang berjarak $\Delta\alpha \le 1$ tanpa menimbulkan gangguan terukur.</p>
+  <h4>Contoh &amp; latihan</h4><p>Keadaan koheren $|x_A + ip_A\rangle$ memiliki sebaran Gaussian isotropik bervariansi $1\,\text{SNU}$ di setiap arah kuadratur; penyadap tidak dapat membedakan dua keadaan yang berjarak $\Delta\alpha \le 1$ tanpa menimbulkan gangguan terukur. Latihan: periksa apakah sepasang keadaan koheren dengan selisih amplitudo $\Delta\alpha = 0{,}5$ memenuhi batas ketidakpastian $\Delta q^2\Delta p^2 \ge 1$.</p>
   <h4>Batas Cakupan</h4><p>Konvensi faktor $2$ pada definisi kuadratur dapat berbeda antar-literatur ($V_0 = 1/4, 1/2$, atau $1$); konsistensi satuan SNU wajib dijaga.</p>
   <h4>Keterkaitan</h4><p>Menjadi fondasi kontras antara DV-QKD (Bab 2–14) dan CV-QKD. Rujukan: Scarani et al. (2009), Rev. Mod. Phys. 81, 1301, doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan variansi vakum $V_0$ dengan <em>dark count rate</em> pada detektor foton tunggal.</p>
   </details>
   <details>
   <summary><h3>B. Protokol GG02 dengan Modulasi Gaussian</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 15B: Protokol GG02 dengan Modulasi Gaussian.</p>
+  <p><strong>Catatan:</strong> Merinci alur pengiriman, pengukuran, dan penyandian kunci protokol Grosshans-Grangier (GG02).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merinci alur pengiriman, pengukuran, dan penyandian kunci protokol Grosshans-Grangier (GG02).</p>
   <h4>Poin bahasan</h4><p>Menghitung variansi modulasi $V_A$, daya rata-rata sinyal, dan parameter saluran $(T, \varepsilon)$.</p>
   <h4>Definisi &amp; notasi</h4><p>Modulasi Gaussian kontinyu; <em>homodyne detection</em> (ukur 1 kuadratur) vs <em>heterodyne detection</em> (ukur 2 kuadratur sekaligus).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jumlah foton rata-rata per pulsa $\bar{n} = V_A/4$ (konvensi $V_0=1$); variansi total keluaran Bob $V_B = T(V_A + 1 + \varepsilon) + \text{noise detektor}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika $V_A = 4\,\text{SNU}$, maka rata-rata hanya $\bar{n} = 1\,\text{foton/pulsa}$. Pada transmisi $T = 0{,}1$ ($10\,\text{dB}$) dan <em>excess noise</em> $\varepsilon = 0{,}01\,\text{SNU}$, kontribusi sinyal di Bob adalah $TV_A = 0{,}4\,\text{SNU}$ di atas noise vakum $1\,\text{SNU}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika $V_A = 4\,\text{SNU}$, maka rata-rata hanya $\bar{n} = 1\,\text{foton/pulsa}$. Pada transmisi $T = 0{,}1$ ($10\,\text{dB}$) dan <em>excess noise</em> $\varepsilon = 0{,}01\,\text{SNU}$, kontribusi sinyal di Bob adalah $TV_A = 0{,}4\,\text{SNU}$ di atas noise vakum $1\,\text{SNU}$. Latihan: hitung kontribusi sinyal $TV_A$ di keluaran Bob bila $V_A = 6\,\text{SNU}$ dan rugi saluran $15\,\text{dB}$ ($T \approx 0{,}0316$).</p>
   <h4>Batas Cakupan</h4><p>CV-QKD sangat sensitif terhadap <em>excess noise</em> $\varepsilon$; peningkatan beberapa persen SNU dapat memangkas jarak aman secara drastis.</p>
   <h4>Keterkaitan</h4><p>Mendukung derivasi laju kunci dengan <em>reverse reconciliation</em> pada Subbab 15D. Rujukan: Scarani et al. (2009), Rev. Mod. Phys. 81, 1301, doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Menaikkan $V_A$ setinggi mungkin tanpa batas dengan mengira laju kunci selalu naik monoton; nyatanya <em>phase noise</em> laser turut membesar sebanding dengan $V_A$.</p>
   </details>
   <details>
   <summary><h3>C. Deteksi Homodin Seimbang dan Local Oscillator (LO)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 15C: Deteksi Homodin Seimbang dan Local Oscillator (LO).</p>
+  <p><strong>Catatan:</strong> Menguraikan prinsip penguatan optik sinyal lemah melalui pencampuran dengan <em>local oscillator</em> kuat pada fotodioda PIN standar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan prinsip penguatan optik sinyal lemah melalui pencampuran dengan <em>local oscillator</em> kuat pada fotodioda PIN standar.</p>
   <h4>Poin bahasan</h4><p>Membandingkan arsitektur <em>transmitted LO</em> (TLO) terhadap <em>local LO</em> (LLO) dalam perspektif keamanan.</p>
   <h4>Definisi &amp; notasi</h4><p>Detektor homodin seimbang (<em>balanced homodyne detector</em>); CMRR; <em>wavelength/polarization multiplexing</em>; kerentanan serangan LO.</p>
   <h4>Rumus &amp; prosedur</h4><p>Arus selisih $i_-(t) \propto |\alpha_{\text{LO}}| (\hat{q}\cos\theta + \hat{p}\sin\theta)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan daya LO $1\,\text{mW}$ dan efisiensi kuantum fotodioda $\eta_d = 0{,}8$, <em>shot-noise</em> LO mendominasi <em>electronic noise</em> amplifier sehingga sinyal sub-foton tetap terbaca pada suhu ruang tanpa kriogenik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan daya LO $1\,\text{mW}$ dan efisiensi kuantum fotodioda $\eta_d = 0{,}8$, <em>shot-noise</em> LO mendominasi <em>electronic noise</em> amplifier sehingga sinyal sub-foton tetap terbaca pada suhu ruang tanpa kriogenik. Latihan: jelaskan secara singkat mengapa arsitektur <em>local LO</em> menghilangkan celah serangan kalibrasi intensitas LO.</p>
   <h4>Batas Cakupan</h4><p>Pada arsitektur TLO, Eve dapat memanipulasi intensitas LO (serangan kalibrasi) untuk menyembunyikan <em>excess noise</em>; LLO menghilangkan celah tersebut namun membutuhkan estimasi fase yang cermat.</p>
   <h4>Keterkaitan</h4><p>Berinteraksi dengan diskusi keamanan saluran samping pada Bab 10. Rujukan: Scarani et al. (2009), Rev. Mod. Phys. 81, 1301, doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Menganggap deteksi homodin kebal terhadap seluruh serangan fisik karena tidak menggunakan detektor APD/SNSPD.</p>
   </details>
   <details>
   <summary><h3>D. Reverse Reconciliation dan Pelampauan Batas 3 dB</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 15D: Reverse Reconciliation dan Pelampauan Batas 3 dB.</p>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa <em>reverse reconciliation</em> (RR) memungkinkan CV-QKD melampaui batas rugi $3\,\text{dB}$ milik <em>direct reconciliation</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan mengapa <em>reverse reconciliation</em> (RR) memungkinkan CV-QKD melampaui batas rugi $3\,\text{dB}$ milik <em>direct reconciliation</em>.</p>
   <h4>Poin bahasan</h4><p>Menghitung laju kunci rahasia asimptotik $K = \beta I_{AB} - \chi_{BE}$ untuk serangan kolektif.</p>
   <h4>Definisi &amp; notasi</h4><p>Efisiensi rekonsiliasi $\beta$; informasi mutual Shannon $I_{AB}$; batas Holevo $\chi_{BE}$ antara Bob dan Eve.</p>
   <h4>Rumus &amp; prosedur</h4><p>$I_{AB} = \frac{1}{2}\log_2\frac{V_B}{V_{B \mid A}}$ (homodin); laju kunci $K = \beta I_{AB} - \chi_{BE}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada rugi saluran $10\,\text{dB}$ ($T = 0{,}1$), <em>direct reconciliation</em> selalu menghasilkan $I_{AB} < \chi_{AE}$ (kunci nol). Dengan <em>reverse reconciliation</em>, Alice mengoreksi datanya agar cocok dengan Bob, sehingga $K > 0$ tetap bertahan melewati $50\text{--}100\,\text{km}$ asalkan $\beta \ge 0{,}95$ dan $\varepsilon$ kecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada rugi saluran $10\,\text{dB}$ ($T = 0{,}1$), <em>direct reconciliation</em> selalu menghasilkan $I_{AB} < \chi_{AE}$ (kunci nol). Dengan <em>reverse reconciliation</em>, Alice mengoreksi datanya agar cocok dengan Bob, sehingga $K > 0$ tetap bertahan melewati $50\text{--}100\,\text{km}$ asalkan $\beta \ge 0{,}95$ dan $\varepsilon$ kecil. Latihan: hitung $I_{AB}$ homodin jika $V_B = 1{,}4\,\text{SNU}$ dan variansi bersyarat $V_{B\mid A} = 1{,}01\,\text{SNU}$.</p>
   <h4>Batas Cakupan</h4><p>Mendekati efisiensi $\beta \ge 0{,}95$ pada rasio sinyal-terhadap-derau (SNR) sangat rendah membutuhkan kode LDPC multi-edge-type berpanjang blok besar.</p>
   <h4>Keterkaitan</h4><p>Membandingkan peran rekonsiliasi CV-QKD dengan LDPC/Cascade DV-QKD di Bab 7. Rujukan: Scarani et al. (2009), Rev. Mod. Phys. 81, 1301, doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan faktor $\beta < 1$ dalam simulasi sehingga jarak maksimum CV-QKD tampak dua kali lebih jauh dari realitas.</p>
   </details>
   <details>
   <summary><h3>E. Modulasi Diskret (DM-CV-QKD) dan Kompatibilitas DSP</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 15E: Modulasi Diskret (DM-CV-QKD) dan Kompatibilitas DSP.</p>
+  <p><strong>Catatan:</strong> Meninjau pergeseran dari modulasi Gaussian ideal ke konstelasi QPSK/QAM yang ramah perangkat telekomunikasi komersial.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meninjau pergeseran dari modulasi Gaussian ideal ke konstelasi QPSK/QAM yang ramah perangkat telekomunikasi komersial.</p>
   <h4>Poin bahasan</h4><p>Menjelaskan tantangan pembuktian keamanan ketat untuk jumlah titik konstelasi terbatas.</p>
   <h4>Definisi &amp; notasi</h4><p>Konstelasi 4-state (QPSK), 16-QAM, 64-QAM; <em>semidefinite programming</em> (SDP) untuk batas Holevo numerik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pemetaan simbol diskret $k \in \{0,\dots,M-1\}$ ke keadaan koheren $|\alpha_k\rangle$ berprobabilitas $p_k$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan menggunakan $16$-QAM berbentuk Gaussian probabilistik, laju kunci mendekati lebih dari $90\%$ kinerja modulasi Gaussian kontinyu dengan kompleksitas DAC/DSP yang jauh lebih rendah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan menggunakan $16$-QAM berbentuk Gaussian probabilistik, laju kunci mendekati lebih dari $90\%$ kinerja modulasi Gaussian kontinyu dengan kompleksitas DAC/DSP yang jauh lebih rendah. Latihan: sebutkan satu risiko keamanan utama jika batas Holevo Gaussian diterapkan langsung pada konstelasi QPSK diskret.</p>
   <h4>Batas Cakupan</h4><p>Klaim keamanan DM-CV-QKD membutuhkan pembuktian numerik SDP yang akurat dan analisis kunci berhingga khusus.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan CV-QKD dengan koeksistensi jaringan serat DWDM pada Bab 20. Rujukan: Scarani et al. (2009), Rev. Mod. Phys. 81, 1301, doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Menerapkan rumus analitis $\chi_{BE}$ Gaussian murni langsung pada konstelasi QPSK 4-keadaan.</p>
   </details>
   <details>
   <summary><h3>F. Perbandingan Strategis DV-QKD dan CV-QKD</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 15F: Perbandingan Strategis DV-QKD dan CV-QKD.</p>
+  <p><strong>Catatan:</strong> Menyusun perbandingan kuantitatif kedua keluarga protokol berdasarkan detektor, jarak, koeksistensi WDM, dan kematangan standar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun perbandingan kuantitatif kedua keluarga protokol berdasarkan detektor, jarak, koeksistensi WDM, dan kematangan standar.</p>
   <h4>Poin bahasan</h4><p>Menentukan skenario optimal penggunaan CV-QKD dibanding DV-QKD di lingkungan operator telekomunikasi.</p>
   <h4>Definisi &amp; notasi</h4><p>Suhu operasi (suhu ruang vs kriogenik); ketahanan terhadap Raman <em>background noise</em>; kecepatan simbol.</p>
   <h4>Rumus &amp; prosedur</h4><p>Matriks kriteria: jarak target, biaya detektor, toleransi cahaya liar klasik, dan ketersediaan ASIC/FPGA telekomunikasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada tautan metro $L = 10\text{--}40\,\text{km}$ yang padat lalu lintas klasik DWDM, deteksi homodin CV-QKD bekerja seperti filter spektral sangat sempit yang menekan noise Raman secara alami tanpa memerlukan detektor SNSPD kriogenik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada tautan metro $L = 10\text{--}40\,\text{km}$ yang padat lalu lintas klasik DWDM, deteksi homodin CV-QKD bekerja seperti filter spektral sangat sempit yang menekan noise Raman secara alami tanpa memerlukan detektor SNSPD kriogenik. Latihan: pilih antara DV-QKD dan CV-QKD untuk tautan metro $25\,\text{km}$ di serat padat DWDM tanpa ruang kriogenik, disertai alasannya.</p>
   <h4>Batas Cakupan</h4><p>Untuk jarak ekstrem $> 100\,\text{km}$, DV-QKD (decoy BB84/MDI/TF-QKD) masih unggul dalam jangkauan maksimum.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 15 dan menjadi dasar pemilihan komponen fisik Bab 16 serta integrasi serat Bab 20. Rujukan: Scarani et al. (2009), Rev. Mod. Phys. 81, 1301, doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Menganggap CV-QKD selalu lebih murah dan lebih baik dari DV-QKD di semua panjang tautan.</p>
@@ -1097,65 +1097,65 @@
 <p><strong>Catatan:</strong> Bab ini mengulas perangkat keras inti pembangkitan dan pendeteksian foton tunggal beserta metrik kinerjanya yang menentukan laju kunci dan jarak aman QKD.</p>
   <details>
   <summary><h3>A. Metrik Kinerja Detektor Foton Tunggal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 16A: Metrik Kinerja Detektor Foton Tunggal.</p>
+  <p><strong>Catatan:</strong> Mendefinisikan parameter teknis utama yang masuk langsung ke persamaan simulasi QBER dan laju kunci.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendefinisikan parameter teknis utama yang masuk langsung ke persamaan simulasi QBER dan laju kunci.</p>
   <h4>Poin bahasan</h4><p>Menghitung kontribusi <em>dark count</em> dan efisiensi deteksi terhadap QBER efektif pada jarak jauh.</p>
   <h4>Definisi &amp; notasi</h4><p>Efisiensi deteksi ($\eta_d$); <em>dark count rate</em> (DCR); <em>dead time</em> ($\tau_d$); <em>timing jitter</em>; <em>afterpulsing probability</em> ($p_a$).</p>
   <h4>Rumus &amp; prosedur</h4><p>$\text{QBER}_{\text{dark}} \approx \frac{Y_0 / 2}{\eta_{\text{ch}}\eta_d \mu + Y_0}$, dengan $Y_0 = \text{DCR} \cdot \Delta t_{\text{gate}}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika $\Delta t_{\text{gate}} = 1\,\text{ns}$ dan $\text{DCR} = 100\,\text{Hz}$, maka $Y_0 = 10^{-7}\,\text{klik/pulsa}$. Pada $\mu = 0{,}5$, $\eta_d = 0{,}8$, dan jarak di mana $\eta_{\text{ch}} = 10^{-6}$, laju sinyal hanya $4\times 10^{-7}$, sehingga $\text{QBER}_{\text{dark}} \approx 0{,}5\times 10^{-7}/(5\times 10^{-7}) = 10\%$—mendekati batas mati BB84.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika $\Delta t_{\text{gate}} = 1\,\text{ns}$ dan $\text{DCR} = 100\,\text{Hz}$, maka $Y_0 = 10^{-7}\,\text{klik/pulsa}$. Pada $\mu = 0{,}5$, $\eta_d = 0{,}8$, dan jarak di mana $\eta_{\text{ch}} = 10^{-6}$, laju sinyal hanya $4\times 10^{-7}$, sehingga $\text{QBER}_{\text{dark}} \approx 0{,}5\times 10^{-7}/(5\times 10^{-7}) = 10\%$—mendekati batas mati BB84. Latihan: hitung ulang $\text{QBER}_{\text{dark}}$ pada $\eta_{\text{ch}} = 10^{-6}$ jika jendela waktu gerbang dipersempit menjadi $\Delta t_{\text{gate}} = 200\,\text{ps}$.</p>
   <h4>Batas Cakupan</h4><p>Pengurangan <em>timing jitter</em> memungkinkan penyempitan jendela waktu gerbang sehingga $Y_0$ turun drastis tanpa menurunkan $\eta_d$.</p>
   <h4>Keterkaitan</h4><p>Menyediakan parameter perangkat keras bagi seluruh simulasi Bab 9, 12, dan 13. Rujukan: Scarani et al. (2009), Rev. Mod. Phys. 81, 1301, doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Membandingkan dua detektor hanya dari efisiensi puncak $\eta_d$ sambil mengabaikan perbedaan DCR empat orde besaran.</p>
   </details>
   <details>
   <summary><h3>B. Detektor InGaAs/InP SPAD untuk Panjang Gelombang Telekomunikasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 16B: Detektor InGaAs/InP SPAD untuk Panjang Gelombang Telekomunikasi.</p>
+  <p><strong>Catatan:</strong> Membahas prinsip kerja <em>avalanche photodiode</em> mode Geiger pada $1550\,\text{nm}$ serta teknik <em>gating</em> kecepatan tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membahas prinsip kerja <em>avalanche photodiode</em> mode Geiger pada $1550\,\text{nm}$ serta teknik <em>gating</em> kecepatan tinggi.</p>
   <h4>Poin bahasan</h4><p>Menganalisis trade-off antara <em>dead time</em>, <em>afterpulsing</em>, dan laju pencacahan maksimum SPAD.</p>
   <h4>Definisi &amp; notasi</h4><p>Tegangan <em>excess bias</em>; <em>sine-wave gating</em> GHz; pendinginan termoelektrik (TEC) $-30$ s.d. $-90^\circ\text{C}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Laju klik teramati akibat saturasi <em>dead time</em> tak dapat diperpanjang: $R_{\text{obs}} = R_{\text{true}} / (1 + R_{\text{true}} \tau_d)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika <em>dead time</em> diatur $\tau_d = 10\,\mu\text{s}$ guna menekan <em>afterpulsing</em>, maka laju deteksi maksimum tidak dapat melampaui $1/\tau_d = 100\,\text{kHz}$, bahkan bila pulsa datang jauh lebih cepat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika <em>dead time</em> diatur $\tau_d = 10\,\mu\text{s}$ guna menekan <em>afterpulsing</em>, maka laju deteksi maksimum tidak dapat melampaui $1/\tau_d = 100\,\text{kHz}$, bahkan bila pulsa datang jauh lebih cepat. Latihan: hitung laju klik teramati $R_{\text{obs}}$ SPAD jika laju foton datang sejati $R_{\text{true}} = 50\,\text{kHz}$ dan <em>dead time</em> $\tau_d = 10\,\mu\text{s}$.</p>
   <h4>Batas Cakupan</h4><p>SPAD kompak dan murah dibanding kriostat SNSPD, menjadikannya pilihan utama untuk sistem QKD komersial jarak pendek-menengah.</p>
   <h4>Keterkaitan</h4><p>Dipersandingkan langsung dengan SNSPD pada Subbab 16C. Rujukan: Scarani et al. (2009), Rev. Mod. Phys. 81, 1301, doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Menurunkan suhu SPAD terlalu rendah secara membabi buta tanpa menyadari <em>afterpulsing</em> bisa meningkat akibat masa hidup jebakan muatan yang memanjang.</p>
   </details>
   <details>
   <summary><h3>C. SNSPD: Mekanisme Superkonduktor dan Kinerja Ekstrem</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 16C: SNSPD: Mekanisme Superkonduktor dan Kinerja Ekstrem.</p>
+  <p><strong>Catatan:</strong> Menguraikan deteksi foton berbasis pembentukan <em>hotspot</em> resistif pada kawat nano superkonduktor (NbN, WSi, MoSi).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan deteksi foton berbasis pembentukan <em>hotspot</em> resistif pada kawat nano superkonduktor (NbN, WSi, MoSi).</p>
   <h4>Poin bahasan</h4><p>Menilai keunggulan $\eta_d > 90\%$, DCR $< 10\,\text{Hz}$, dan <em>jitter</em> puluhan pikodetik terhadap kebutuhan pendinginan kriogenik.</p>
   <h4>Definisi &amp; notasi</h4><p>Kawat nano NbN/WSi; suhu kerja $0{,}8\text{--}2{,}5\,\text{K}$; <em>closed-cycle cryocooler</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Energi foton $1550\,\text{nm}$ adalah $E = hc/\lambda \approx 0{,}80\,\text{eV}$, cukup untuk memecahkan ratusan pasangan Cooper pada lebar pita energi superkonduktor $\Delta \sim 1\,\text{meV}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada sistem dengan <em>jitter</em> $30\,\text{ps}$ dan DCR $1\,\text{Hz}$, penggunaan jendela $100\,\text{ps}$ menekan probabilitas <em>dark count</em> menjadi $Y_0 = 10^{-10}$ per pulsa—tiga orde besaran lebih rendah daripada SPAD biasa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada sistem dengan <em>jitter</em> $30\,\text{ps}$ dan DCR $1\,\text{Hz}$, penggunaan jendela $100\,\text{ps}$ menekan probabilitas <em>dark count</em> menjadi $Y_0 = 10^{-10}$ per pulsa—tiga orde besaran lebih rendah daripada SPAD biasa. Latihan: berapa banyak pasangan Cooper yang secara teoretis dapat dipecahkan satu foton $1550\,\text{nm}$ ($0{,}80\,\text{eV}$) pada superkonduktor berlebar pita $\Delta = 1\,\text{meV}$?</p>
   <h4>Batas Cakupan</h4><p>Biaya awal, ukuran rak, dan konsumsi daya kriostat ($\sim 1\text{--}5\,\text{kW}$) membatasi penyebaran SNSPD di perangkat ujung kompak.</p>
   <h4>Keterkaitan</h4><p>Kunci keberhasilan demonstrasi MDI-QKD, TF-QKD (Bab 13), dan DI-QKD (Bab 14). Rujukan: Scarani et al. (2009), Rev. Mod. Phys. 81, 1301, doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan efisiensi sistem SNSPD identik dengan efisiensi penyerapan kawat nano tanpa memperhitungkan rugi kopling serat-ke-chip.</p>
   </details>
   <details>
   <summary><h3>D. Sumber Foton Tunggal Deterministik vs SPDC dan WCP</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 16D: Sumber Foton Tunggal Deterministik vs SPDC dan WCP.</p>
+  <p><strong>Catatan:</strong> Menimbang sumber pulsa koheren lemah (WCP), pasangan foton SPDC, dan titik kuantum (<em>quantum dot</em>).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan sumber pulsa koheren lemah (WCP), pasangan foton SPDC, dan titik kuantum (<em>quantum dot</em>).</p>
   <h4>Poin bahasan</h4><p>Menghitung nilai korelasi orde kedua $g^{(2)}(0)$ dan konsekuensinya pada laju kunci jarak jauh.</p>
   <h4>Definisi &amp; notasi</h4><p>Fungsi korelasi $g^{(2)}(0)$; kemurnian foton tunggal; efisiensi ekstraksi; <em>indistinguishability</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk sumber WCP Poisson $g^{(2)}(0) = 1$; untuk sumber foton tunggal ideal $g^{(2)}(0) = 0$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sumber <em>quantum dot</em> dengan $g^{(2)}(0) = 0{,}01$ dapat dioperasikan pada probabilitas emisi jauh lebih tinggi daripada WCP ($\mu \le 0{,}5$) tanpa memperbesar kerentanan terhadap serangan PNS, karena fraksi multifoton tertekan dua orde besaran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sumber <em>quantum dot</em> dengan $g^{(2)}(0) = 0{,}01$ dapat dioperasikan pada probabilitas emisi jauh lebih tinggi daripada WCP ($\mu \le 0{,}5$) tanpa memperbesar kerentanan terhadap serangan PNS, karena fraksi multifoton tertekan dua orde besaran. Latihan: bandingkan keunggulan $g^{(2)}(0) = 0{,}01$ terhadap $g^{(2)}(0) = 1$ ketika probabilitas emisi ditingkatkan pada tautan jarak jauh.</p>
   <h4>Batas Cakupan</h4><p>Tantangan utama <em>quantum dot</em> saat ini adalah operasi suhu kriogenik dan kesesuaian panjang gelombang emisi ke pita C telekomunikasi ($1550\,\text{nm}$).</p>
   <h4>Keterkaitan</h4><p>Melengkapi pembahasan keterbatasan sumber laser lemah pada Bab 9. Rujukan: Scarani et al. (2009), Rev. Mod. Phys. 81, 1301, doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Mengira SPDC adalah sumber foton tunggal deterministik padahal statistik pasangan fotonnya bersifat termal/Poisson.</p>
   </details>
   <details>
   <summary><h3>E. Modulator Fasa, Intensitas, dan Ketidakstabilan Termal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 16E: Modulator Fasa, Intensitas, dan Ketidakstabilan Termal.</p>
+  <p><strong>Catatan:</strong> Membedah perangkat penyiapan keadaan (<em>state preparation</em>) berkecepatan GHz beserta distorsi praktisnya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis perangkat penyiapan keadaan (<em>state preparation</em>) berkecepatan GHz beserta distorsi praktisnya.</p>
   <h4>Poin bahasan</h4><p>Merumuskan protokol kalibrasi tegangan $V_\pi$ dan mitigasi <em>drift</em> interferometer chip terintegrasi.</p>
   <h4>Definisi &amp; notasi</h4><p>Modulator elektro-optik $\text{LiNbO}_3$; <em>quantum photonics integrated circuits</em> (PIC); rasio ekstingsi (ER).</p>
   <h4>Rumus &amp; prosedur</h4><p>Rasio ekstingsi terbatas $\text{ER} = 20\,\text{dB}$ menghasilkan galat dasar minimum $e_{\text{opt}} = 10^{-\text{ER}/10} = 1\%$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika modulator intensitas mengalami <em>drift</em> termal sehingga ER turun dari $30\,\text{dB}$ ($0{,}1\%$) ke $15\,\text{dB}$ ($3{,}16\%$), estimasi intensitas pulsa vakum decoy berubah signifikan dan dapat menggugurkan batas bawah $Y_1^L$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika modulator intensitas mengalami <em>drift</em> termal sehingga ER turun dari $30\,\text{dB}$ ($0{,}1\%$) ke $15\,\text{dB}$ ($3{,}16\%$), estimasi intensitas pulsa vakum decoy berubah signifikan dan dapat menggugurkan batas bawah $Y_1^L$. Latihan: hitung galat dasar optik minimum $e_{\text{opt}}$ apabila rasio ekstingsi modulator turun menjadi $\text{ER} = 18\,\text{dB}$.</p>
   <h4>Batas Cakupan</h4><p>Pengujian karakterisasi perangkat wajib diulang berkala selama operasi lapangan agar parameter masukan analisis kunci berhingga tetap valid.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan stabilitas modulator dengan pencegahan serangan saluran samping Bab 10. Rujukan: Scarani et al. (2009), Rev. Mod. Phys. 81, 1301, doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan spesifikasi datasheet <em>room temperature</em> modulator tanpa kompensasi bias otomatis.</p>
@@ -1167,78 +1167,78 @@
 <p><strong>Catatan:</strong> Bab ini membahas penghapusan batas rugi eksponensial serat optik melalui tautan satelit-ke-darat serta teknik akuisisi, pengarahan, dan pelacakan optik presisi.</p>
   <details>
   <summary><h3>A. Mengapa Rugi Ruang Bebas Mengungguli Serat pada Jarak > 1000 km</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 17A: Mengapa Rugi Ruang Bebas Mengungguli Serat pada Jarak > 1000 km.</p>
+  <p><strong>Catatan:</strong> Menimbang penskalaan rugi difraksi kuadrat terbalik ($1/L^2$) terhadap redaman serat eksponensial ($10^{-\alpha L/10}$).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan penskalaan rugi difraksi kuadrat terbalik ($1/L^2$) terhadap redaman serat eksponensial ($10^{-\alpha L/10}$).</p>
   <h4>Poin bahasan</h4><p>Menentukan jarak <em>crossover</em> ketika komunikasi kuantum via satelit LEO jauh lebih efisien daripada serat optik.</p>
   <h4>Definisi &amp; notasi</h4><p>Rugi difraksi geometri; ketebalan efektif atmosfer ($\sim 10\,\text{km}$); orbit LEO ($500\text{--}1200\,\text{km}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Transmitansi difraksi aproksimasi medan jauh: $\eta_{\text{diff}} \approx \left(\frac{\pi D_t D_r}{4 \lambda L}\right)^2$ (atau dibatasi faktor <em>pointing</em> dan turbulensi).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada eksperimen Micius ($L = 1200\,\text{km}$), diameter berkas mengembang hingga $\sim 10\,\text{m}$ sehingga teleskop penerima $1\,\text{m}$ mencatat rugi difraksi sekitar $22\,\text{dB}$, jauh lebih rendah dibanding $240\,\text{dB}$ pada $1200\,\text{km}$ serat ($0{,}2\,\text{dB/km}$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada eksperimen Micius ($L = 1200\,\text{km}$), diameter berkas mengembang hingga $\sim 10\,\text{m}$ sehingga teleskop penerima $1\,\text{m}$ mencatat rugi difraksi sekitar $22\,\text{dB}$, jauh lebih rendah dibanding $240\,\text{dB}$ pada $1200\,\text{km}$ serat ($0{,}2\,\text{dB/km}$). Latihan: hitung rugi redaman serat total untuk jarak $1000\,\text{km}$ pada $\alpha = 0{,}2\,\text{dB/km}$ dan bandingkan dengan rugi difraksi satelit $22\,\text{dB}$.</p>
   <h4>Batas Cakupan</h4><p>Tautan satelit tidak menggantikan serat metro lokal, melainkan bertindak sebagai jembatan <em>backbone</em> lintas benua.</p>
   <h4>Keterkaitan</h4><p>Menyelesaikan hambatan jarak serat Bab 12–13 dengan dimensi fisika ruang bebas. Rujukan: Liao et al. (2017), Nature 549, 43–47, doi:10.1038/nature23655.</p>
   <h4>Kesalahan umum</h4><p>Menganggap rugi atmosfer berlaku merata di seluruh $1200\,\text{km}$ lintasan padahal sebagian besar ruang lintasannya adalah vakum.</p>
   </details>
   <details>
   <summary><h3>B. Arsitektur Misi Micius (Liao et al., 2017)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 17B: Arsitektur Misi Micius (Liao et al., 2017).</p>
+  <p><strong>Catatan:</strong> Membedah desain eksperimen QKD satelit-ke-darat pertama yang menggunakan <em>decoy-state</em> BB84 pada jarak hingga $1200\,\text{km}$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedah desain eksperimen QKD satelit-ke-darat pertama yang menggunakan <em>decoy-state</em> BB84 pada jarak hingga $1200\,\text{km}$.</p>
   <h4>Poin bahasan</h4><p>Mengidentifikasi parameter operasional penting seperti kecepatan orbit, bukaan teleskop, dan panjang gelombang.</p>
   <h4>Definisi &amp; notasi</h4><p>Satelit LEO <em>Micius</em> (QUESS); kecepatan $\sim 7{,}6\,\text{km/s}$; teleskop darat Ritchey-Chrétien $1\,\text{m}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pergeseran Doppler, durasi jendela lintasan malam ($\sim 300\,\text{s}$), dan anggaran rugi total tautan <em>downlink</em>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada jarak miring $645\text{--}1200\,\text{km}$, satelit Micius menghasilkan laju kunci terukur orde kilobit per detik menggunakan <em>decoy-state</em> BB84 berkecepatan $100\,\text{MHz}$, melampaui laju tautan serat setara lebih dari $20$ orde besaran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada jarak miring $645\text{--}1200\,\text{km}$, satelit Micius menghasilkan laju kunci terukur orde kilobit per detik menggunakan <em>decoy-state</em> BB84 berkecepatan $100\,\text{MHz}$, melampaui laju tautan serat setara lebih dari $20$ orde besaran. Latihan: berapa total pulsa laser yang dipancarkan satelit Micius pada $100\,\text{MHz}$ selama satu lintasan efektif $300\,\text{s}$?</p>
   <h4>Batas Cakupan</h4><p>Kinerja sangat bergantung pada cuaca cerah dan operasi malam hari untuk menekan latar belakang cahaya matahari.</p>
   <h4>Keterkaitan</h4><p>Memanfaatkan langsung protokol decoy-state BB84 (Bab 9) dan analisis kunci berhingga (Bab 11). Rujukan: Liao et al. (2017), Nature 549, 43–47, doi:10.1038/nature23655.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan laju kunci puncak saat elevasi zenit dengan laju kunci rata-rata satu hari penuh termasuk lintasan terhalang awan.</p>
   </details>
   <details>
   <summary><h3>C. Sistem Acquisition, Pointing, and Tracking (APT)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 17C: Sistem Acquisition, Pointing, and Tracking (APT).</p>
+  <p><strong>Catatan:</strong> Menguraikan rantai kendali opto-mekanis bertingkat untuk mengunci berkas foton selebar beberapa mikroradian dari satelit bergerak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan rantai kendali opto-mekanis bertingkat untuk mengunci berkas foton selebar beberapa mikroradian dari satelit bergerak.</p>
   <h4>Poin bahasan</h4><p>Menghitung toleransi galat pengarahan sudut terhadap penurunan daya terima teleskop.</p>
   <h4>Definisi &amp; notasi</h4><p>Gimbal kasar (<em>coarse pointing</em>); cermin <em>fast-steering</em> (FSM); <em>beacon laser</em>; presisi mikroradian.</p>
   <h4>Rumus &amp; prosedur</h4><p>Galat lateral pada jarak $L$: $\Delta x = L \cdot \Delta\theta$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada $L = 1200\,\text{km}$, ketidakpastian orbit awal $200\,\text{m}$ dan kontrol sikap satelit $\sim 0{,}5^\circ$ harus diperhalus lewat APT bertingkat hingga orde beberapa mikroradian ($\Delta\theta = 5\,\mu\text{rad} \Rightarrow \Delta x = 6\,\text{m}$) agar berkas tetap mengenai teleskop $1\,\text{m}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $L = 1200\,\text{km}$, ketidakpastian orbit awal $200\,\text{m}$ dan kontrol sikap satelit $\sim 0{,}5^\circ$ harus diperhalus lewat APT bertingkat hingga orde beberapa mikroradian ($\Delta\theta = 5\,\mu\text{rad} \Rightarrow \Delta x = 6\,\text{m}$) agar berkas tetap mengenai teleskop $1\,\text{m}$. Latihan: hitung deviasi lateral berkas $\Delta x$ pada jarak $L = 800\,\text{km}$ apabila galat pengarahan sudut $\Delta\theta = 3\,\mu\text{rad}$.</p>
   <h4>Batas Cakupan</h4><p>Getaran mikro satelit (<em>micro-vibration</em>) dan <em>point-ahead angle</em> akibat gerak relatif bumi-satelit wajib dikompensasi.</p>
   <h4>Keterkaitan</h4><p>Menentukan besarnya fluktuasi rugi saluran (<em>fading</em>) yang memengaruhi QBER. Rujukan: Liao et al. (2017), Nature 549, 43–47, doi:10.1038/nature23655.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan sudut <em>point-ahead</em> akibat keterbatasan kecepatan cahaya ketika mengirim foton balik ke satelit.</p>
   </details>
   <details>
   <summary><h3>D. Turbulensi Atmosfer, Fading, dan QKD Siang Hari</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 17D: Turbulensi Atmosfer, Fading, dan QKD Siang Hari.</p>
+  <p><strong>Catatan:</strong> Membedah efek <em>beam wandering</em>, sintilasi, serta strategi penekanan derau latar belakang matahari.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis efek <em>beam wandering</em>, sintilasi, serta strategi penekanan derau latar belakang matahari.</p>
   <h4>Poin bahasan</h4><p>Merancang filter spektral, spasial, dan temporal untuk mendukung operasi QKD di luar malam gelap.</p>
   <h4>Definisi &amp; notasi</h4><p>Parameter Fried $r_0$; <em>downlink</em> vs <em>uplink</em>; filter Fabry-Pérot pita sempit; panjang gelombang $1550\,\text{nm}$ vs $850\,\text{nm}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pola fluktuasi transmitansi <em>fading</em> menyebabkan <em>yield</em> rata-rata mengikuti distribusi <em>log-normal</em> atau <em>Rice-Nakagami</em>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Tautan <em>downlink</em> jauh lebih tahan turbulensi daripada <em>uplink</em>, sebab turbulensi hanya ditemui di $10\,\text{km}$ terakhir sebelum teleskop sehingga pelebaran sudut oleh <em>beam wandering</em> jauh lebih kecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tautan <em>downlink</em> jauh lebih tahan turbulensi daripada <em>uplink</em>, sebab turbulensi hanya ditemui di $10\,\text{km}$ terakhir sebelum teleskop sehingga pelebaran sudut oleh <em>beam wandering</em> jauh lebih kecil. Latihan: jelaskan mengapa <em>downlink</em> satelit-ke-darat memiliki rugi <em>beam wandering</em> jauh lebih kecil dibandingkan <em>uplink</em>.</p>
   <h4>Batas Cakupan</h4><p>Awan tebal tetap memblokir total tautan optik; jaringan satelit praktis memerlukan diversitas beberapa stasiun bumi.</p>
   <h4>Keterkaitan</h4><p>Membandingkan efek <em>background noise</em> ruang bebas dengan noise Raman serat pada Bab 20. Rujukan: Liao et al. (2017), Nature 549, 43–47, doi:10.1038/nature23655.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan rata-rata aritmetika transmitansi untuk mengestimasi QBER tanpa menghitung lonjakan galat pada saat <em>deep fading</em>.</p>
   </details>
   <details>
   <summary><h3>E. Trusted Satellite Relay dan Jaringan Global Antarbenua</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 17E: Trusted Satellite Relay dan Jaringan Global Antarbenua.</p>
+  <p><strong>Catatan:</strong> Membahas arsitektur satelit sebagai simpul kunci tepercaya (<em>trusted relay</em>) versus distribusi keterbelitan langsung.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membahas arsitektur satelit sebagai simpul kunci tepercaya (<em>trusted relay</em>) versus distribusi keterbelitan langsung.</p>
   <h4>Poin bahasan</h4><p>Menilai batas keamanan kriptografis pada skenario pertukaran kunci antar-stasiun darat melalui satelit.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Trusted node</em> di orbit; XOR kunci $K_{AG} = K_{AS} \oplus K_{SB}$; distribusi <em>entanglement-based</em> tanpa kepercayaan satelit.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika satelit memiliki kunci $K_{AS}$ dengan Alice dan $K_{BS}$ dengan Bob, pengumuman publik $K_{AS} \oplus K_{BS}$ memungkinkan keduanya berbagi kunci, tetapi satelit mengetahui isi kunci tersebut.</p>
-  <h4>Contoh &amp; latihan</h4><p>Model ini telah mendemonstrasikan konferensi video terenkripsi lintas benua (Tiongkok–Austria, jarak $> 7600\,\text{km}$) dengan syarat integritas fisik dan keamanan siber satelit sepenuhnya terjamin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Model ini telah mendemonstrasikan konferensi video terenkripsi lintas benua (Tiongkok–Austria, jarak $> 7600\,\text{km}$) dengan syarat integritas fisik dan keamanan siber satelit sepenuhnya terjamin. Latihan: tuliskan ekspresi XOR yang harus diumumkan satelit tepercaya agar stasiun bumi A dan B memperoleh kunci bersama dari $K_{AS}$ dan $K_{BS}$.</p>
   <h4>Batas Cakupan</h4><p>Penggantian <em>trusted satellite</em> dengan distribusi pasangan terbelit langsung atau memori kuantum orbit tetap menjadi target jangka panjang.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan arsitektur satelit dengan konsep <em>trusted node</em> terestrial di Bab 19. Rujukan: Liao et al. (2017), Nature 549, 43–47, doi:10.1038/nature23655.</p>
   <h4>Kesalahan umum</h4><p>Mengklaim tautan <em>trusted satellite</em> bebas asumsi kepercayaan sama seperti distribusi keterbelitan E91.</p>
   </details>
   <details>
   <summary><h3>F. Anggaran Tautan (Link Budget) QKD Satelit</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 17F: Anggaran Tautan (Link Budget) QKD Satelit.</p>
+  <p><strong>Catatan:</strong> Menyusun lembar kerja rekayasa lengkap menghitung total rugi dalam dB dari pemancar orbit hingga detektor darat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun lembar kerja rekayasa lengkap menghitung total rugi dalam dB dari pemancar orbit hingga detektor darat.</p>
   <h4>Poin bahasan</h4><p>Mengevaluasi sensitivitas jumlah kunci per lintasan terhadap panjang gelombang, ukuran teleskop, dan elevasi.</p>
   <h4>Definisi &amp; notasi</h4><p>Komponen <em>link budget</em>: difraksi, optik internal, pointing, atmosfer, efisiensi detektor, dan margin cuaca.</p>
   <h4>Rumus &amp; prosedur</h4><p>$L_{\text{tot}}\,(\text{dB}) = L_{\text{diff}} + L_{\text{atm}} + L_{\text{point}} + L_{\text{opt}} + L_{\text{det}}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh tautan <em>downlink</em> $1200\,\text{km}$: $L_{\text{diff}} = 22\,\text{dB}$, $L_{\text{atm}} = 4\,\text{dB}$, $L_{\text{point}} = 3\,\text{dB}$, $L_{\text{opt}} = 5\,\text{dB}$, $L_{\text{det}} = 3\,\text{dB}$ ($\eta_d=50\%$), sehingga total rugi $37\,\text{dB}$ ($\eta \approx 2{,}0\times 10^{-4}$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh tautan <em>downlink</em> $1200\,\text{km}$: $L_{\text{diff}} = 22\,\text{dB}$, $L_{\text{atm}} = 4\,\text{dB}$, $L_{\text{point}} = 3\,\text{dB}$, $L_{\text{opt}} = 5\,\text{dB}$, $L_{\text{det}} = 3\,\text{dB}$ ($\eta_d=50\%$), sehingga total rugi $37\,\text{dB}$ ($\eta \approx 2{,}0\times 10^{-4}$). Latihan: hitung total rugi <em>link budget</em> bila $L_{\text{diff}} = 20\,\text{dB}$, $L_{\text{atm}} = 3\,\text{dB}$, $L_{\text{point}} = 2\,\text{dB}$, $L_{\text{opt}} = 4\,\text{dB}$, dan $\eta_d = 80\%$ ($L_{\text{det}} \approx 1\,\text{dB}$).</p>
   <h4>Batas Cakupan</h4><p>Ukuran blok berhingga per lintasan sangat terbatas; strategi penggabungan data lintas hari harus diuji secara ketat terhadap variasi QBER.</p>
   <h4>Keterkaitan</h4><p>Memanfaatkan analisis kunci berhingga dari Bab 11 pada perhitungan <em>link budget</em> akhir. Rujukan: Liao et al. (2017), Nature 549, 43–47, doi:10.1038/nature23655.</p>
   <h4>Kesalahan umum</h4><p>Menghilangkan rugi kopling optik internal dan efisiensi detektor saat merangkum anggaran tautan.</p>
@@ -1250,65 +1250,65 @@
 <p><strong>Catatan:</strong> Bab ini mengulas sumber keacakan sejati berbasis fisika kuantum yang menjadi prasyarat mutlak keamanan pemilihan basis, bit, dan intensitas decoy pada seluruh protokol QKD.</p>
   <details>
   <summary><h3>A. Peran Keacakan Sejati terhadap Keamanan QKD</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 18A: Peran Keacakan Sejati terhadap Keamanan QKD.</p>
+  <p><strong>Catatan:</strong> Menguraikan bagaimana kelemahan pembangkit bilangan acak semu (PRNG) dapat meruntuhkan bukti keamanan QKD meskipun fisika salurannya sempurna.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana kelemahan pembangkit bilangan acak semu (PRNG) dapat meruntuhkan bukti keamanan QKD meskipun fisika salurannya sempurna.</p>
   <h4>Poin bahasan</h4><p>Membedakan PRNG deterministik, TRNG termal klasik, dan QRNG berbasis ketidakpastian intrinsik kuantum.</p>
   <h4>Definisi &amp; notasi</h4><p>Entropi Shannon vs entropi min ($H_{\min}$); <em>predictability</em>; <em>forward/backward secrecy</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Entropi min: $H_{\min}(X) = -\log_2 \max_x P(X=x)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika sebuah PRNG memiliki <em>seed</em> hanya $64\,\text{bit}$ atau membiarkan bias pemilihan basis $P(Z) = 0{,}6$ diketahui Eve tanpa dikompensasi, laju ekstraksi kunci sejati menyusut dan berpotensi dieksploitasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika sebuah PRNG memiliki <em>seed</em> hanya $64\,\text{bit}$ atau membiarkan bias pemilihan basis $P(Z) = 0{,}6$ diketahui Eve tanpa dikompensasi, laju ekstraksi kunci sejati menyusut dan berpotensi dieksploitasi. Latihan: hitung entropi min $H_{\min}(X)$ untuk sumber bit bias dengan $P(0) = 0{,}75$ dan $P(1) = 0{,}25$.</p>
   <h4>Batas Cakupan</h4><p>QRNG harus diperlakukan sebagai subsistem keamanan kritis yang bebas akses eksternal dan terisolasi dari gangguan elektromagnetik.</p>
   <h4>Keterkaitan</h4><p>Menutup asumsi keacakan tersembunyi pada Bab 2, 4, 9, dan 14. Rujukan: Scarani et al. (2009), Rev. Mod. Phys. 81, 1301, doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Mengira distribusi output yang tampak seragam pada uji statistik NIST SP 800-22 membuktikan suatu sumber benar-benar acak kuantum.</p>
   </details>
   <details>
   <summary><h3>B. Arsitektur QRNG Optik: Path-Splitting dan Vacuum Shot-Noise</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 18B: Arsitektur QRNG Optik: Path-Splitting dan Vacuum Shot-Noise.</p>
+  <p><strong>Catatan:</strong> Menimbang sumber entropi diskret (foton tunggal pada <em>beam splitter</em>) dengan sumber kontinu (fluktuasi vakum homodin).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan sumber entropi diskret (foton tunggal pada <em>beam splitter</em>) dengan sumber kontinu (fluktuasi vakum homodin).</p>
   <h4>Poin bahasan</h4><p>Menghitung laju generasi bit mentah dan batas saturasi masing-masing arsitektur.</p>
   <h4>Definisi &amp; notasi</h4><p>QRNG <em>path-splitting</em>; QRNG <em>vacuum fluctuation</em>; QRNG <em>phase noise</em> laser.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada QRNG vakum, sinyal keluaran homodin dimodelkan sebagai $V = V_{\text{q}} + V_{\text{cl}}$, sehingga entropi kondisional dihitung hanya dari komponen kuantum $V_{\text{q}}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bila rasio <em>quantum-to-classical noise</em> (QCNR) adalah $10\,\text{dB}$ ($V_{\text{q}} = 10 V_{\text{cl}}$), maka lebih dari $90\%$ variansi berasal dari vakum kuantum; dengan laju pencuplikan ADC $1\,\text{GS/s}$ dan ekstraksi $4\,\text{bit/sampel}$, laju bit acak terjamin mencapai $4\,\text{Gbps}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila rasio <em>quantum-to-classical noise</em> (QCNR) adalah $10\,\text{dB}$ ($V_{\text{q}} = 10 V_{\text{cl}}$), maka lebih dari $90\%$ variansi berasal dari vakum kuantum; dengan laju pencuplikan ADC $1\,\text{GS/s}$ dan ekstraksi $4\,\text{bit/sampel}$, laju bit acak terjamin mencapai $4\,\text{Gbps}$. Latihan: hitung laju bit acak mentah QRNG vakum bila ADC beroperasi pada $500\,\text{MS/s}$ dengan ekstraksi $3\,\text{bit/sampel}$.</p>
   <h4>Batas Cakupan</h4><p>Perangkat keras QRNG tetap rentan terhadap serangan manipulasi suhu, tegangan catu, atau injeksi cahaya eksternal bila tidak dimonitor.</p>
   <h4>Keterkaitan</h4><p>Menerapkan konsep deteksi homodin yang sama dengan Bab 15. Rujukan: Scarani et al. (2009), Rev. Mod. Phys. 81, 1301, doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Menghitung laju bit QRNG langsung dari lebar bit ADC (misal 12 bit) tanpa memisahkan <em>classical electronic noise</em>.</p>
   </details>
   <details>
   <summary><h3>C. Ekstraksi Keacakan dengan Toeplitz Hashing</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 18C: Ekstraksi Keacakan dengan Toeplitz Hashing.</p>
+  <p><strong>Catatan:</strong> Mengonversi bit mentah yang mungkin bias atau berkorelasi menjadi untaian bit hampir seragam dengan jaminan matematis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengonversi bit mentah yang mungkin bias atau berkorelasi menjadi untaian bit hampir seragam dengan jaminan matematis.</p>
   <h4>Poin bahasan</h4><p>Menghitung panjang output aman berdasarkan estimasi entropi min dan parameter kegagalan $\varepsilon_{\text{ext}}$.</p>
   <h4>Definisi &amp; notasi</h4><p>Ekstraktor <em>2-universal hash</em>; matriks Toeplitz $m \times n$; <em>Leftover Hash Lemma</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>$m \le H_{\min}(X \mid E) - 2\log_2(1/(2\varepsilon_{\text{ext}}))$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk blok mentah $n = 4096\,\text{bit}$ dengan $H_{\min} = 0{,}6 \cdot 4096 = 2457\,\text{bit}$ dan $\varepsilon_{\text{ext}} = 10^{-10}$ ($2\log_2(5\times 10^9) \approx 64{,}4\,\text{bit}$), ekstraktor Toeplitz menghasilkan maksimal $m \approx 2392\,\text{bit}$ acak murni.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk blok mentah $n = 4096\,\text{bit}$ dengan $H_{\min} = 0{,}6 \cdot 4096 = 2457\,\text{bit}$ dan $\varepsilon_{\text{ext}} = 10^{-10}$ ($2\log_2(5\times 10^9) \approx 64{,}4\,\text{bit}$), ekstraktor Toeplitz menghasilkan maksimal $m \approx 2392\,\text{bit}$ acak murni. Latihan: hitung panjang output aman Toeplitz untuk $n = 8192\,\text{bit}$, $H_{\min} = 0{,}5\,n$, dan $\varepsilon_{\text{ext}} = 10^{-10}$.</p>
   <h4>Batas Cakupan</h4><p>Operasi matriks Toeplitz dapat dipercepat hingga $O(n\log n)$ menggunakan transformasi Fourier cepat (FFT) atau implementasi FPGA pipelined.</p>
   <h4>Keterkaitan</h4><p>Berbagi kerangka matematis yang persis sama dengan amplifikasi privasi QKD pada Bab 8. Rujukan: Scarani et al. (2009), Rev. Mod. Phys. 81, 1301, doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan hash kriptografis tanpa mengkuantifikasi entropi min masukan fisik sebelumnya.</p>
   </details>
   <details>
   <summary><h3>D. Self-Testing dan Semi-Device-Independent QRNG</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 18D: Self-Testing dan Semi-Device-Independent QRNG.</p>
+  <p><strong>Catatan:</strong> Mengulas desain QRNG yang mendeteksi otomatis apabila sumber entropi gagal atau mengalami bias di lapangan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengulas desain QRNG yang mendeteksi otomatis apabila sumber entropi gagal atau mengalami bias di lapangan.</p>
   <h4>Poin bahasan</h4><p>Menilai trade-off antara kompleksitas uji mandiri real-time dan kecepatan generasi bit.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Source-device-independent</em> QRNG; <em>health tests</em> kontinu; alarm kegagalan otomatis (<em>fail-stop</em>).</p>
   <h4>Rumus &amp; prosedur</h4><p>Uji kesehatan waktu-nyata mencakup <em>Repetition Count Test</em> (RCT) dan <em>Adaptive Proportion Test</em> (APT) sesuai kerangka NIST SP 800-90B.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika rata-rata entropi min jatuh di bawah ambang $H_{\min} = 4\,\text{bit/sampel}$ karena laser padam, uji APT langsung memicu penghentian QKD sebelum bit basis terprediksi sempat dipakai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika rata-rata entropi min jatuh di bawah ambang $H_{\min} = 4\,\text{bit/sampel}$ karena laser padam, uji APT langsung memicu penghentian QKD sebelum bit basis terprediksi sempat dipakai. Latihan: rancang satu tindakan otomatis sistem QKD ketika uji <em>Adaptive Proportion Test</em> QRNG mendeteksi kegagalan entropi.</p>
   <h4>Batas Cakupan</h4><p>QRNG bebas-perangkat penuh berbasis uji Bell memiliki kecepatan jauh lebih rendah sehingga umumnya dipakai sebagai <em>seed</em> bagi QRNG kecepatan tinggi.</p>
   <h4>Keterkaitan</h4><p>Menjembatani konsep verifikasi bebas-perangkat Bab 14 dengan kebutuhan operasional perangkat keras. Rujukan: Scarani et al. (2009), Rev. Mod. Phys. 81, 1301, doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Membiarkan sistem QKD terus mengirim kunci ketika modul QRNG gagal tanpa mekanisme <em>fail-stop</em>.</p>
   </details>
   <details>
   <summary><h3>E. Standarisasi dan Pengujian Sumber Entropi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 18E: Standarisasi dan Pengujian Sumber Entropi.</p>
+  <p><strong>Catatan:</strong> Memetakan dokumen rujukan untuk audit keamanan QRNG pada sistem kriptografi produksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan dokumen rujukan untuk audit keamanan QRNG pada sistem kriptografi produksi.</p>
   <h4>Poin bahasan</h4><p>Menyusun daftar periksa verifikasi fisik, model noise, dan uji ketahanan lingkungan.</p>
   <h4>Definisi &amp; notasi</h4><p>NIST SP 800-90B (<em>Entropy Sources</em>); AIS 20/31 (BSI); ISO/IEC 20543.</p>
   <h4>Rumus &amp; prosedur</h4><p>Alur evaluasi: pemodelan stokastik fisik $\to$ batas bawah $H_{\min}$ $\to$ validasi ekstraktor $\to$ uji statistik pendukung.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pengujian hanya memakai <em>Dieharder</em> atau NIST SP 800-22 tidak mencukupi untuk sertifikasi BSI AIS 31 karena uji statistik murni dapat diloloskan oleh AES-CTR deterministik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengujian hanya memakai <em>Dieharder</em> atau NIST SP 800-22 tidak mencukupi untuk sertifikasi BSI AIS 31 karena uji statistik murni dapat diloloskan oleh AES-CTR deterministik. Latihan: sebutkan dua alasan mengapa uji statistik NIST SP 800-22 saja tidak cukup untuk mensertifikasi sumber acak kuantum.</p>
   <h4>Batas Cakupan</h4><p>Sertifikasi resmi memfokuskan pemeriksaan pada model fisik dan desain mekanisme pemantauan kesehatan perangkat.</p>
   <h4>Keterkaitan</h4><p>Mendukung pembahasan sertifikasi sistem QKD lengkap pada Bab 22. Rujukan: Scarani et al. (2009), Rev. Mod. Phys. 81, 1301, doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Mengutip kelulusan uji statistik sebagai bukti tunggal ketahanan terhadap serangan kriptanalisis.</p>
@@ -1320,65 +1320,65 @@
 <p><strong>Catatan:</strong> Bab ini mengangkat QKD dari tautan titik-ke-titik tunggal menjadi arsitektur jaringan banyak simpul yang mampu melayani aplikasi enterprise dan infrastruktur kritis.</p>
   <details>
   <summary><h3>A. Topologi Jaringan QKD: Titik-ke-Titik, Bintang, dan Mesh</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 19A: Topologi Jaringan QKD: Titik-ke-Titik, Bintang, dan Mesh.</p>
+  <p><strong>Catatan:</strong> Menimbang keunggulan dan batas skalabilitas setiap topologi fisik untuk skala kampus maupun antarkota.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan keunggulan dan batas skalabilitas setiap topologi fisik untuk skala kampus maupun antarkota.</p>
   <h4>Poin bahasan</h4><p>Menghitung kebutuhan jumlah pasangan perangkat QKD pada jaringan penuh $N$ simpul.</p>
   <h4>Definisi &amp; notasi</h4><p>Topologi <em>point-to-point</em>; <em>optical switch</em>; <em>star network</em> (MDI); <em>mesh trusted node</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jaringan <em>mesh</em> penuh membutuhkan $N(N-1)/2$ tautan, sedangkan topologi bintang hanya memerlukan $N$ tautan ke simpul pusat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk kota dengan $N = 10$ gedung penting, <em>mesh</em> penuh menuntut $45$ pasang QKD terpisah; penggunaan arsitektur bintang/cincin dengan <em>optical switch</em> memangkas kebutuhan menjadi $10$ tautan ujung dengan penjadwalan bagi-waktu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk kota dengan $N = 10$ gedung penting, <em>mesh</em> penuh menuntut $45$ pasang QKD terpisah; penggunaan arsitektur bintang/cincin dengan <em>optical switch</em> memangkas kebutuhan menjadi $10$ tautan ujung dengan penjadwalan bagi-waktu. Latihan: hitung jumlah tautan QKD yang dibutuhkan jaringan <em>mesh</em> penuh untuk $N = 15$ simpul dibandingkan topologi bintang.</p>
   <h4>Batas Cakupan</h4><p>Sakelar optik pasif menambah rugi penyisipan ($1\text{--}3\,\text{dB}$) yang mengurangi jangkauan efektif tautan.</p>
   <h4>Keterkaitan</h4><p>Memanfaatkan konsep MDI-QKD asimetris (Bab 12) pada simpul konsentrator. Rujukan: Wehner, Elkouss & Hanson (2018), Science 362, eaam9288, doi:10.1126/science.aam9288.</p>
   <h4>Kesalahan umum</h4><p>Memasang <em>optical repeater</em> klasik EDFA di tengah jaringan QKD dengan mengira sinyal foton tunggal dapat diperkuat.</p>
   </details>
   <details>
   <summary><h3>B. Mekanisme Trusted Node dan Key Relay</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 19B: Mekanisme Trusted Node dan Key Relay.</p>
+  <p><strong>Catatan:</strong> Menguraikan bagaimana dua simpul yang tak terhubung serat langsung tetap berbagi kunci menggunakan rantai XOR melalui simpul tepercaya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana dua simpul yang tak terhubung serat langsung tetap berbagi kunci menggunakan rantai XOR melalui simpul tepercaya.</p>
   <h4>Poin bahasan</h4><p>Menganalisis risiko titik kompromi tunggal (<em>single point of failure</em>) pada arsitektur <em>trusted node</em>.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Key relay</em>; <em>one-time pad forwarding</em>; keamanan fisik ruangan server simpul perantara.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk rute $A \to T_1 \to T_2 \to B$, simpul $T_1$ mengumumkan $K_{AT_1} \oplus K_{T_1T_2}$ dan $T_2$ mengumumkan $K_{T_1T_2} \oplus K_{T_2B}$, sehingga diperoleh kunci ujung-ke-ujung $K_{AB}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika satu saja dari dua simpul perantara ($T_1$ atau $T_2$) disusupi penyerang, seluruh kunci $K_{AB}$ yang melewatinya terungkap seketika meskipun tautan optik QKD sendiri tetap utuh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika satu saja dari dua simpul perantara ($T_1$ atau $T_2$) disusupi penyerang, seluruh kunci $K_{AB}$ yang melewatinya terungkap seketika meskipun tautan optik QKD sendiri tetap utuh. Latihan: identifikasi satu risiko utama rute <em>trusted node</em> tunggal dan cara mitigasi menggunakan dua rute fisik terpisah.</p>
   <h4>Batas Cakupan</h4><p>Strategi <em>multi-path key relay</em> (membagi kunci pada dua rute fisik berbeda) dapat mengurangi ketergantungan pada satu <em>trusted node</em> tunggal.</p>
   <h4>Keterkaitan</h4><p>Menjadi perbandingan penting terhadap <em>quantum internet</em> berbasis <em>entanglement swapping</em> (Buku 13). Rujukan: Wehner, Elkouss & Hanson (2018), Science 362, eaam9288, doi:10.1126/science.aam9288.</p>
   <h4>Kesalahan umum</h4><p>Mengklaim jaringan <em>trusted node</em> metro memiliki keamanan tanpa syarat ujung-ke-ujung setara satu tautan langsung.</p>
   </details>
   <details>
   <summary><h3>C. Key Management System (KMS) dan Antarmuka ETSI GS QKD 014</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 19C: Key Management System (KMS) dan Antarmuka ETSI GS QKD 014.</p>
+  <p><strong>Catatan:</strong> Menguraikan pemisahan lapisan fisik kuantum dari lapisan aplikasi kriptografi melalui API manajemen kunci standar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan pemisahan lapisan fisik kuantum dari lapisan aplikasi kriptografi melalui API manajemen kunci standar.</p>
   <h4>Poin bahasan</h4><p>Merancang alur permintaan kunci, <em>buffering</em>, rotasi kunci, dan audit pemakaian.</p>
   <h4>Definisi &amp; notasi</h4><p>KMS (<em>Key Management Layer</em>); ETSI GS QKD 014 (RESTful API); <em>Key ID</em>; <em>key pool</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Operasi standar ETSI 014 mencakup `get_status`, `get_key` (peminta utama), dan `get_key_with_key_IDs` (pihak pasangan).</p>
-  <h4>Contoh &amp; latihan</h4><p>Aplikasi VPN IPsec meminta kunci AES-256 setiap $60\,\text{s}$ ($\approx 4{,}3\,\text{bps}$), sehingga <em>key pool</em> berkapasitas $1\,\text{MB}$ sanggup menopang operasi selama lebih dari $20$ hari bila tautan optik QKD sempat terputus untuk pemeliharaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Aplikasi VPN IPsec meminta kunci AES-256 setiap $60\,\text{s}$ ($\approx 4{,}3\,\text{bps}$), sehingga <em>key pool</em> berkapasitas $1\,\text{MB}$ sanggup menopang operasi selama lebih dari $20$ hari bila tautan optik QKD sempat terputus untuk pemeliharaan. Latihan: berapa hari <em>key pool</em> $512\,\text{kB}$ mampu menopang VPN yang meminta kunci AES-256 setiap $30\,\text{s}$?</p>
   <h4>Batas Cakupan</h4><p>Keamanan kanal komunikasi API lokal antara modul KMS dan perangkat enkripsi (SAE) wajib diamankan secara fisik maupun otentikasi kuat.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan sistem QKD dengan integrasi kriptografi hibrida pada Bab 21. Rujukan: Wehner, Elkouss & Hanson (2018), Science 362, eaam9288, doi:10.1126/science.aam9288.</p>
   <h4>Kesalahan umum</h4><p>Menyimpan kunci QKD mentah dalam <em>log</em> aplikasi tanpa kebijakan penghapusan setelah dipakai (<em>zeroization</em>).</p>
   </details>
   <details>
   <summary><h3>D. Penjadwalan Kunci, Ketersediaan Layanan, dan Redundansi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 19D: Penjadwalan Kunci, Ketersediaan Layanan, dan Redundansi.</p>
+  <p><strong>Catatan:</strong> Membahas rekayasa keandalan untuk menjaga aliran kunci stabil di tengah gangguan serat dan fluktuasi cuaca.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membahas rekayasa keandalan untuk menjaga aliran kunci stabil di tengah gangguan serat dan fluktuasi cuaca.</p>
   <h4>Poin bahasan</h4><p>Merumuskan kebijakan <em>Quality of Service</em> (QoS) ketika beberapa aplikasi berbagi satu tautan QKD.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Key budget</em>; <em>key starvation</em>; <em>failover</em> rute cadangan; pemantauan QBER dan laju kunci waktu-nyata.</p>
   <h4>Rumus &amp; prosedur</h4><p>Margin ketersediaan: laju produksi rata-rata $\bar{R}_{\text{QKD}} \ge \gamma \sum_i R_{\text{app},i}$ dengan faktor aman $\gamma \ge 2$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika tiga jalur data terenkripsi masing-masing mengganti kunci $256\,\text{bit}$ setiap detik (total $768\,\text{bps}$), tautan QKD perlu dirancang minimal $1{,}54\,\text{kbps}$ agar <em>buffer</em> tetap terisi penuh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika tiga jalur data terenkripsi masing-masing mengganti kunci $256\,\text{bit}$ setiap detik (total $768\,\text{bps}$), tautan QKD perlu dirancang minimal $1{,}54\,\text{kbps}$ agar <em>buffer</em> tetap terisi penuh. Latihan: hitung laju produksi QKD minimum ($\gamma = 2$) untuk lima jalur enkripsi yang masing-masing mengganti kunci $256\,\text{bit}$ tiap $0{,}5\,\text{s}$.</p>
   <h4>Batas Cakupan</h4><p>Untuk enkripsi <em>One-Time Pad</em> penuh pada kecepatan $1\,\text{Gbps}$, <em>key buffering</em> tidak ekonomis sehingga QKD dipadukan dengan sandi simetris AES-256 berrotasi cepat.</p>
   <h4>Keterkaitan</h4><p>Menerapkan disiplin rekayasa sistem jaringan nyata. Rujukan: Wehner, Elkouss & Hanson (2018), Science 362, eaam9288, doi:10.1126/science.aam9288.</p>
   <h4>Kesalahan umum</h4><p>Menghubungkan QKD langsung ke sakelar beban produksi tanpa mekanisme antrean dan prioritas kunci.</p>
   </details>
   <details>
   <summary><h3>E. Jaringan QKD Nasional dan Visi Internet Kuantum</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 19E: Jaringan QKD Nasional dan Visi Internet Kuantum.</p>
+  <p><strong>Catatan:</strong> Menempatkan jaringan QKD saat ini dalam peta jalan tahapan <em>Quantum Internet</em> menurut Wehner, Elkouss, dan Hanson (2018).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menempatkan jaringan QKD saat ini dalam peta jalan tahapan <em>Quantum Internet</em> menurut Wehner, Elkouss, dan Hanson (2018).</p>
   <h4>Poin bahasan</h4><p>Membedakan jaringan <em>trusted repeater</em> (Tahap 1) dari jaringan <em>prepare-and-measure</em> ujung-ke-ujung hingga <em>entanglement</em> penuh.</p>
   <h4>Definisi &amp; notasi</h4><p>Tahapan <em>Quantum Internet</em> Wehner et al. (2018); contoh jaringan uji coba (Beijing–Shanghai, EuroQCI, Tokyo QKD Network).</p>
   <h4>Rumus &amp; prosedur</h4><p>Enam tahap fungsional: <em>trusted repeater</em> $\to$ <em>prepare-and-measure</em> $\to$ <em>entanglement distribution</em> $\to$ <em>quantum memory</em> $\to$ <em>few-qubit fault-tolerant</em> $\to$ <em>quantum computing network</em>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Mayoritas jaringan QKD metropolitan dan nasional yang beroperasi hingga kini masih berada di Tahap 1 (<em>trusted repeater</em>), karena distribusi keterbelitan jarak jauh lintas kota belum mencapai laju operasional tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mayoritas jaringan QKD metropolitan dan nasional yang beroperasi hingga kini masih berada di Tahap 1 (<em>trusted repeater</em>), karena distribusi keterbelitan jarak jauh lintas kota belum mencapai laju operasional tinggi. Latihan: klasifikasikan jaringan QKD metropolitan berbasis <em>trusted relay</em> ke dalam enam tahap <em>Quantum Internet</em> Wehner et al. (2018).</p>
   <h4>Batas Cakupan</h4><p>Perpindahan ke tahap berikutnya sangat bergantung pada kematangan <em>quantum repeater</em> dan memori kuantum yang dibahas mendalam pada Buku 13.</p>
   <h4>Keterkaitan</h4><p>Menjadi jembatan konseptual menuju Buku 13 (<em>Teleportasi Kuantum dan Entanglement Swapping</em>). Rujukan: Wehner, Elkouss & Hanson (2018), Science 362, eaam9288, doi:10.1126/science.aam9288.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan jaringan QKD <em>trusted node</em> dengan internet kuantum penuh yang mampu menjalankan komputasi kuantum terdistribusi.</p>
@@ -1390,65 +1390,65 @@
 <p><strong>Catatan:</strong> Bab ini mengulas teknik penggabungan sinyal QKD bersama lalu lintas data klasik DWDM dalam satu serat optik tunggal untuk menekan biaya sewa <em>dark fiber</em>.</p>
   <details>
   <summary><h3>A. Skenario Dark Fiber vs Koeksistensi WDM</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 20A: Skenario Dark Fiber vs Koeksistensi WDM.</p>
+  <p><strong>Catatan:</strong> Menimbang penghematan biaya infrastruktur serat tunggal terhadap penalti kenaikan QBER akibat cahaya liar klasik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menimbang penghematan biaya infrastruktur serat tunggal terhadap penalti kenaikan QBER akibat cahaya liar klasik.</p>
   <h4>Poin bahasan</h4><p>Mengidentifikasi sumber gangguan utama: <em>Spontaneous Raman Scattering</em> (SpRS) dan <em>four-wave mixing</em> (FWM).</p>
   <h4>Definisi &amp; notasi</h4><p><em>Dark fiber</em>; <em>wavelength-division multiplexing</em> (WDM); <em>Raman scattering</em> Stokes dan anti-Stokes.</p>
   <h4>Rumus &amp; prosedur</h4><p>Intensitas derau SpRS berbanding lurus dengan daya peluncuran klasik $P_{\text{cl}}$ dan efisiensi kopling serat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sewa <em>dark fiber</em> khusus di pusat kota berbiaya tinggi; koeksistensi pada satu serat DWDM memangkas biaya operasional namun menuntut penekanan daya klasik dari beberapa dBm ke sekitar $-15$ hingga $-25\,\text{dBm}$ pada skenario tertentu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sewa <em>dark fiber</em> khusus di pusat kota berbiaya tinggi; koeksistensi pada satu serat DWDM memangkas biaya operasional namun menuntut penekanan daya klasik dari beberapa dBm ke sekitar $-15$ hingga $-25\,\text{dBm}$ pada skenario tertentu. Latihan: sebutkan dua mekanisme gangguan optik utama ketika kanal kuantum berbagi serat dengan lalu lintas DWDM klasik.</p>
   <h4>Batas Cakupan</h4><p>Pada jarak pendek dengan daya klasik sangat terkendali, QKD dapat berbagi serat bersama tautan $10\text{--}100\,\text{Gbps}$ tanpa merusak layanan.</p>
   <h4>Keterkaitan</h4><p>Menentukan apakah sistem DV-QKD atau CV-QKD (Bab 15) lebih cocok untuk serat operator. Rujukan: Scarani et al. (2009), Rev. Mod. Phys. 81, 1301, doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Meluncurkan sinyal klasik $10\,\text{dBm}$ pada saluran DWDM bersebelahan langsung dengan sinyal kuantum $1550\,\text{nm}$ tanpa attenuator atau filter.</p>
   </details>
   <details>
   <summary><h3>B. Pemilihan Pita Panjang Gelombang: O-Band vs C-Band</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 20B: Pemilihan Pita Panjang Gelombang: O-Band vs C-Band.</p>
+  <p><strong>Catatan:</strong> Membedah pertukaran antara rugi serat lebih tinggi di O-band ($1310\,\text{nm}$) dan noise Raman anti-Stokes yang jauh lebih rendah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis pertukaran antara rugi serat lebih tinggi di O-band ($1310\,\text{nm}$) dan noise Raman anti-Stokes yang jauh lebih rendah.</p>
   <h4>Poin bahasan</h4><p>Menghitung anggaran daya optimum untuk menentukan pita kerja QKD pada tautan koeksistensi.</p>
   <h4>Definisi &amp; notasi</h4><p>O-band ($1260\text{--}1360\,\text{nm}$, $\alpha \approx 0{,}35\,\text{dB/km}$); C-band ($1530\text{--}1565\,\text{nm}$, $\alpha \approx 0{,}20\,\text{dB/km}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pergeseran spektral $> 200\,\text{nm}$ menjauhkan sinyal kuantum O-band dari puncak Raman Stokes/anti-Stokes sinyal klasik C-band.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada jarak $L = 20\,\text{km}$, selisih rugi serat O-band terhadap C-band hanya $(0{,}35 - 0{,}20)\times 20 = 3\,\text{dB}$, namun penurunan derau Raman mencapai lebih dari $15\text{--}20\,\text{dB}$ sehingga menguntungkan tautan metro berdaya klasik tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada jarak $L = 20\,\text{km}$, selisih rugi serat O-band terhadap C-band hanya $(0{,}35 - 0{,}20)\times 20 = 3\,\text{dB}$, namun penurunan derau Raman mencapai lebih dari $15\text{--}20\,\text{dB}$ sehingga menguntungkan tautan metro berdaya klasik tinggi. Latihan: hitung selisih rugi serat antara O-band ($0{,}35\,\text{dB/km}$) dan C-band ($0{,}20\,\text{dB/km}$) pada tautan $L = 30\,\text{km}$.</p>
   <h4>Batas Cakupan</h4><p>Untuk tautan panjang $> 60\text{--}80\,\text{km}$, penalti rugi serat O-band ($> 9\,\text{dB}$ ekstra) mulai mengalahkan manfaat isolasi spektralnya.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan sifat optik serat dengan pemilihan panjang gelombang detektor Bab 16. Rujukan: Scarani et al. (2009), Rev. Mod. Phys. 81, 1301, doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Menganggap C-band selalu menjadi pilihan terbaik untuk semua tautan QKD koeksistensi.</p>
   </details>
   <details>
   <summary><h3>C. Filter Spektral, Temporal, dan Polarisasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 20C: Filter Spektral, Temporal, dan Polarisasi.</p>
+  <p><strong>Catatan:</strong> Menyusun sistem penyaringan bertingkat untuk mengisolasi foton kuantum tunggal dari puluhan kanal klasik berdaya jutaan kali lebih kuat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merancang sistem penyaringan bertingkat untuk mengisolasi foton kuantum tunggal dari puluhan kanal klasik berdaya jutaan kali lebih kuat.</p>
   <h4>Poin bahasan</h4><p>Menghitung total isolasi yang dibutuhkan (umumnya $> 100\,\text{dB}$) pada kanal penerima.</p>
   <h4>Definisi &amp; notasi</h4><p>Filter DWDM pita sempit; Fiber Bragg Grating (FBG); gerbang temporal sub-nanodetik; <em>out-of-band isolation</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Rasio daya klasik terhadap satu foton/pulsa: $P_{\text{cl}} / P_{\text{q}}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sinyal klasik $0\,\text{dBm}$ ($1\,\text{mW}$) dibandingkan pulsa kuantum $0{,}5\,\text{foton}$ pada $1\,\text{GHz}$ ($\approx 6{,}4\times 10^{-11}\,\text{W}$, $-72\,\text{dBm}$) memerlukan isolasi <em>crosstalk</em> minimal $> 90\text{--}110\,\text{dB}$ agar kebocoran klasik berada jauh di bawah laju foton kuantum yang tiba.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sinyal klasik $0\,\text{dBm}$ ($1\,\text{mW}$) dibandingkan pulsa kuantum $0{,}5\,\text{foton}$ pada $1\,\text{GHz}$ ($\approx 6{,}4\times 10^{-11}\,\text{W}$, $-72\,\text{dBm}$) memerlukan isolasi <em>crosstalk</em> minimal $> 90\text{--}110\,\text{dB}$ agar kebocoran klasik berada jauh di bawah laju foton kuantum yang tiba. Latihan: hitung rasio daya $P_{\text{cl}}/P_{\text{q}}$ dalam dB jika daya klasik adalah $-10\,\text{dBm}$ dan sinyal kuantum tiba pada $-72\,\text{dBm}$.</p>
   <h4>Batas Cakupan</h4><p>Setiap filter tambahan menyisipkan rugi $0{,}5\text{--}2\,\text{dB}$ yang harus dimasukkan dalam perhitungan anggaran tautan.</p>
   <h4>Keterkaitan</h4><p>Melengkapi teknik penekanan derau latar ruang bebas di Bab 17. Rujukan: Scarani et al. (2009), Rev. Mod. Phys. 81, 1301, doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan satu filter DWDM standar ($25\text{--}30\,\text{dB}$) saja untuk memisahkan kanal kuantum dan klasik.</p>
   </details>
   <details>
   <summary><h3>D. Manajemen Daya Kanal Klasik dan Arah Propagasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 20D: Manajemen Daya Kanal Klasik dan Arah Propagasi.</p>
+  <p><strong>Catatan:</strong> Menimbang efek <em>co-propagation</em> (searah) terhadap <em>counter-propagation</em> (berlawanan arah) terhadap puncak derau Raman.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan efek <em>co-propagation</em> (searah) terhadap <em>counter-propagation</em> (berlawanan arah) terhadap puncak derau Raman.</p>
   <h4>Poin bahasan</h4><p>Menghitung profil daya sepanjang serat untuk meminimalkan hamburan balik ke detektor Bob.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Co-propagation</em>; <em>counter-propagation</em>; <em>Rayleigh backscattering</em>; persamaan pertumbuhan SpRS.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada <em>counter-propagation</em>, cahaya klasik paling kuat justru masuk di dekat ujung Bob sehingga hamburan Raman langsung membanjiri detektor tanpa teredam serat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Karena itu, pada jarak menengah-panjang ($> 30\,\text{km}$), penempatan kanal kuantum searah (<em>co-propagation</em>) dengan daya klasik teratur umumnya menghasilkan QBER jauh lebih rendah dibanding berlawanan arah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Karena itu, pada jarak menengah-panjang ($> 30\,\text{km}$), penempatan kanal kuantum searah (<em>co-propagation</em>) dengan daya klasik teratur umumnya menghasilkan QBER jauh lebih rendah dibanding berlawanan arah. Latihan: jelaskan mengapa konfigurasi <em>co-propagation</em> biasanya mengungguli <em>counter-propagation</em> terhadap derau SpRS pada jarak $40\,\text{km}$.</p>
   <h4>Batas Cakupan</h4><p>Tautan <em>classical service channel</em> QKD sendiri tetap wajib dioptimalkan dayanya agar tidak meracuni kanal kuantumnya sendiri.</p>
   <h4>Keterkaitan</h4><p>Berinteraksi langsung dengan desain komunikasi klasik autentikasi Bab 2. Rujukan: Scarani et al. (2009), Rev. Mod. Phys. 81, 1301, doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Menempatkan pemancar layanan klasik berdaya maksimum tepat di sebelah input detektor foton tunggal penerima.</p>
   </details>
   <details>
   <summary><h3>E. Uji Penerimaan Lapangan dan Pemantauan Serat Aktif</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 20E: Uji Penerimaan Lapangan dan Pemantauan Serat Aktif.</p>
+  <p><strong>Catatan:</strong> Menyusun prosedur komisioning tautan serat koeksistensi sebelum produksi kunci aktif.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun prosedur komisioning tautan serat koeksistensi sebelum produksi kunci aktif.</p>
   <h4>Poin bahasan</h4><p>Mengidentifikasi artefak reflektansi konektor (ORL) dan sambungan fusi buruk yang menaikkan noise.</p>
   <h4>Definisi &amp; notasi</h4><p>OTDR; <em>Optical Return Loss</em> (ORL); pembersihan konektor APC; verifikasi spektrum SpRS <em>baseline</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah uji: ukur rugi total dB $\to$ aktifkan kanal klasik bertahap $\to$ ukur laju klik latar pada Bob $\to$ verifikasi QBER stabil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Konektor <em>PC/UPC</em> kotor dengan pantulan $-35\,\text{dB}$ pada kanal <em>counter-propagation</em> mampu melipatgandakan derau balik dibanding konektor <em>APC</em> ($-60\,\text{dB}$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Konektor <em>PC/UPC</em> kotor dengan pantulan $-35\,\text{dB}$ pada kanal <em>counter-propagation</em> mampu melipatgandakan derau balik dibanding konektor <em>APC</em> ($-60\,\text{dB}$). Latihan: bandingkan pantulan balik konektor <em>APC</em> ($-60\,\text{dB}$) terhadap <em>UPC</em> ($-35\,\text{dB}$) dalam kelipatan daya linier.</p>
   <h4>Batas Cakupan</h4><p>Perubahan konfigurasi jaringan operator di masa depan (misal penambahan panjang gelombang klasik baru) dapat merusak kinerja QKD tanpa pemberitahuan.</p>
   <h4>Keterkaitan</h4><p>Menutup aspek lapisan fisik dan mengantar ke integrasi kriptografi Bab 21. Rujukan: Scarani et al. (2009), Rev. Mod. Phys. 81, 1301, doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Melakukan uji kelayakan QKD hanya pada serat kosong sebelum lalu lintas klasik sesungguhnya dihidupkan.</p>
@@ -1460,65 +1460,65 @@
 <p><strong>Catatan:</strong> Bab ini mengulas arsitektur pertahanan berlapis yang memadukan distribusi kunci fisik QKD dengan algoritma matematika tahan-kuantum hasil standardisasi NIST.</p>
   <details>
   <summary><h3>A. Mengapa QKD dan PQC Bersifat Saling Melengkapi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 21A: Mengapa QKD dan PQC Bersifat Saling Melengkapi.</p>
+  <p><strong>Catatan:</strong> Membantah narasi biner 'QKD vs PQC' dengan membandingkan asumsi keamanan, ketergantungan infrastruktur, dan cakupan layanan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membantah narasi biner 'QKD vs PQC' dengan membandingkan asumsi keamanan, ketergantungan infrastruktur, dan cakupan layanan.</p>
   <h4>Poin bahasan</h4><p>Memetakan posisi masing-masing teknologi dalam perlindungan <em>harvest-now, decrypt-later</em> (HNDL).</p>
   <h4>Definisi &amp; notasi</h4><p>FIPS 203 (ML-KEM/Kyber); FIPS 204 (ML-DSA/Dilithium); HNDL; keamanan berbasis fisika vs komputasional.</p>
   <h4>Rumus &amp; prosedur</h4><p>Keamanan total skema hibrida bergantung pada prinsip <em>AND-hardening</em>: penyerang harus mematahkan kedua lapisan (QKD dan PQC) secara bersamaan.</p>
-  <h4>Contoh &amp; latihan</h4><p>QKD tidak dapat menyediakan tanda tangan digital atau otentikasi awal tanpa kunci <em>pre-shared</em>, sehingga PQC seperti ML-DSA (FIPS 204) sangat cocok mengamankan kanal autentikasi klasik QKD pada jangka panjang.</p>
+  <h4>Contoh &amp; latihan</h4><p>QKD tidak dapat menyediakan tanda tangan digital atau otentikasi awal tanpa kunci <em>pre-shared</em>, sehingga PQC seperti ML-DSA (FIPS 204) sangat cocok mengamankan kanal autentikasi klasik QKD pada jangka panjang. Latihan: sebutkan satu fungsi kriptografis penting yang dapat dipenuhi ML-DSA (FIPS 204) tetapi tidak dapat disediakan QKD murni.</p>
   <h4>Batas Cakupan</h4><p>PQC lebih mudah disebarkan di internet publik dan perangkat seluler tanpa serat optik khusus, sedangkan QKD unggul untuk tautan backbone tetap bernilai kerahasiaan puluhan tahun.</p>
   <h4>Keterkaitan</h4><p>Melengkapi pembahasan autentikasi kanal klasik yang dirintis pada Bab 2 dan Bab 8. Rujukan: Wehner, Elkouss & Hanson (2018), Science 362, eaam9288, doi:10.1126/science.aam9288.</p>
   <h4>Kesalahan umum</h4><p>Menyatakan bahwa PQC membuat QKD usang atau sebaliknya bahwa QKD menggantikan seluruh kebutuhan tanda tangan digital.</p>
   </details>
   <details>
   <summary><h3>B. Pola Penggabungan Kunci Hibrida (Key Combiners)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 21B: Pola Penggabungan Kunci Hibrida (Key Combiners).</p>
+  <p><strong>Catatan:</strong> Menyusun metode penggabungan kunci sesi $K_{\text{QKD}}$ dan $K_{\text{PQC}}$ agar tidak melemahkan entropi masing-masing.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merancang metode penggabungan kunci sesi $K_{\text{QKD}}$ dan $K_{\text{PQC}}$ agar tidak melemahkan entropi masing-masing.</p>
   <h4>Poin bahasan</h4><p>Menuliskan skema KDF aman sesuai rekomendasi IETF/ETSI untuk protokol VPN dan TLS hibrida.</p>
   <h4>Definisi &amp; notasi</h4><p>HKDF (HMAC-based KDF); penggabungan XOR vs KDF; <em>domain separation</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>$K_{\text{hybrid}} = \text{HKDF-Expand}(\text{HKDF-Extract}(\text{salt}, K_{\text{QKD}} \,\|\, K_{\text{PQC}}), \text{info})$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika $K_{\text{PQC}}$ di kemudian hari terpecahkan oleh terobosan kriptanalisis matematika tetapi $K_{\text{QKD}}$ tetap rahasia, keluaran $K_{\text{hybrid}}$ tetap memiliki kerahasiaan penuh setara entropi $K_{\text{QKD}}$ (dan sebaliknya).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika $K_{\text{PQC}}$ di kemudian hari terpecahkan oleh terobosan kriptanalisis matematika tetapi $K_{\text{QKD}}$ tetap rahasia, keluaran $K_{\text{hybrid}}$ tetap memiliki kerahasiaan penuh setara entropi $K_{\text{QKD}}$ (dan sebaliknya). Latihan: jelaskan mengapa HKDF atas konkatenasi $K_{\text{QKD}} \,\|\, K_{\text{PQC}}$ mempertahankan sifat <em>AND-hardening</em> jika salah satu kunci bocor.</p>
   <h4>Batas Cakupan</h4><p>Implementasi hibrida wajib melindungi manajemen memori agar kedua bahan kunci asli segera dihapus setelah $K_{\text{hybrid}}$ terbentuk.</p>
   <h4>Keterkaitan</h4><p>Terintegrasi langsung dengan antarmuka KMS ETSI GS QKD 014 pada Bab 19. Rujukan: Wehner, Elkouss & Hanson (2018), Science 362, eaam9288, doi:10.1126/science.aam9288.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan kunci hibrida hanya dari hasil satu sumber saat sumber lainnya gagal tanpa mencatat penurunan tingkat jaminan (<em>downgrade</em>).</p>
   </details>
   <details>
   <summary><h3>C. Autentikasi Kanal Klasik QKD Berbasis PQC</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 21C: Autentikasi Kanal Klasik QKD Berbasis PQC.</p>
+  <p><strong>Catatan:</strong> Mengganti atau melapisi <em>pre-shared key</em> (PSK) manual dengan tanda tangan digital pasca-kuantum pada saat inisialisasi sesi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengganti atau melapisi <em>pre-shared key</em> (PSK) manual dengan tanda tangan digital pasca-kuantum pada saat inisialisasi sesi.</p>
   <h4>Poin bahasan</h4><p>Menganalisis jaminan keamanan jangka panjang ketika tanda tangan PQC hanya perlu bertahan selama sesi pertukaran berlangsung.</p>
   <h4>Definisi &amp; notasi</h4><p>Autentikasi Wegman-Carter; <em>forward security</em> tanda tangan PQC; <em>everlasting security</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika penyerang tidak mampu memalsukan tanda tangan ML-DSA saat sesi QKD berlangsung (aktif), maka setelah sesi berakhir, pemecahan ML-DSA di masa depan tidak dapat mendekripsi kunci QKD yang sudah disepakati (<em>everlasting security</em>).</p>
-  <h4>Contoh &amp; latihan</h4><p>Prinsip ini secara drastis menurunkan beban logistik distribusi PSK fisik pada jaringan QKD dengan puluhan simpul baru.</p>
+  <h4>Contoh &amp; latihan</h4><p>Prinsip ini secara drastis menurunkan beban logistik distribusi PSK fisik pada jaringan QKD dengan puluhan simpul baru. Latihan: uraikan mengapa pemecahan tanda tangan PQC sepuluh tahun setelah sesi berakhir tidak membuka kunci sesi QKD yang sudah disepakati.</p>
   <h4>Batas Cakupan</h4><p>Keamanan <em>everlasting</em> hanya bertahan jika otoritas sertifikat PQC tidak disusupi sebelum maupun selama fase autentikasi berlangsung.</p>
   <h4>Keterkaitan</h4><p>Memperkuat fondasi protokol otentikasi klasik Bab 2. Rujukan: Wehner, Elkouss & Hanson (2018), Science 362, eaam9288, doi:10.1126/science.aam9288.</p>
   <h4>Kesalahan umum</h4><p>Mengira bahwa jika PQC jebol sepuluh tahun mendatang, seluruh kunci QKD yang pernah diautentikasi PQC ikut terbongkar mundur.</p>
   </details>
   <details>
   <summary><h3>D. Crypto-Agility dan Transisi Bertahap Enterprise</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 21D: Crypto-Agility dan Transisi Bertahap Enterprise.</p>
+  <p><strong>Catatan:</strong> Menyusun arsitektur perangkat lunak yang memungkinkan penggantian algoritma maupun modul QKD tanpa merombak aplikasi utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun arsitektur perangkat lunak yang memungkinkan penggantian algoritma maupun modul QKD tanpa merombak aplikasi utama.</p>
   <h4>Poin bahasan</h4><p>Memetakan inventaris aset kriptografis berdasarkan umur kerahasiaan data (<em>shelf life</em>).</p>
   <h4>Definisi &amp; notasi</h4><p><em>Crypto-agility</em>; teori $X + Y > Z$ Mosca (masa simpan data + waktu migrasi vs waktu datangnya komputer kuantum toleran galat).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika data kesehatan atau rahasia negara harus aman selama $X = 25\,\text{tahun}$ dan migrasi sistem butuh $Y = 5\,\text{tahun}$, risiko HNDL sudah mendesak jika $Z < 30\,\text{tahun}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Organisasi dapat segera menerapkan PQC di seluruh titik akhir (<em>endpoints</em>) sambil menempatkan QKD hibrida pada tautan tulang punggung antar-pusat data yang menyimpan aset paling sensitif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Organisasi dapat segera menerapkan PQC di seluruh titik akhir (<em>endpoints</em>) sambil menempatkan QKD hibrida pada tautan tulang punggung antar-pusat data yang menyimpan aset paling sensitif. Latihan: gunakan kriteria Mosca $X + Y > Z$ untuk menilai urgensi migrasi jika data harus rahasia $15\,\text{tahun}$ dan migrasi butuh $4\,\text{tahun}$.</p>
   <h4>Batas Cakupan</h4><p>Riset ini harus dipasangkan dengan tata kelola manajemen kunci dan rotasi sertifikat otomatis.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan implikasi komputasi kuantum Buku 10 (Algoritma Shor) dengan mitigasi nyata. Rujukan: Wehner, Elkouss & Hanson (2018), Science 362, eaam9288, doi:10.1126/science.aam9288.</p>
   <h4>Kesalahan umum</h4><p>Menunda perencanaan transisi kriptografi sampai komputer kuantum toleran galat pertama diumumkan ke publik.</p>
   </details>
   <details>
   <summary><h3>E. Keamanan Tingkat Sistem dan Ancaman Implementasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 21E: Keamanan Tingkat Sistem dan Ancaman Implementasi.</p>
+  <p><strong>Catatan:</strong> Mengukur risiko nyata bahwa kebocoran terjadi pada perangkat lunak aplikasi, <em>endpoint</em>, atau <em>supply chain</em>, bukan di serat optik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menilai risiko nyata bahwa kebocoran terjadi pada perangkat lunak aplikasi, <em>endpoint</em>, atau <em>supply chain</em>, bukan di serat optik.</p>
   <h4>Poin bahasan</h4><p>Menempatkan investasi QKD/PQC secara proporsional terhadap kontrol keamanan siber konvensional.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Defense-in-depth</em>; <em>endpoint compromise</em>; <em>side-channel</em> implementasi perangkat lunak PQC.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi permukaan serangan: saluran optik, modul KMS, <em>hardware security module</em> (HSM), dan aplikasi pengguna akhir.</p>
-  <h4>Contoh &amp; latihan</h4><p>Menghabiskan anggaran besar pada tautan QKD sambil membiarkan server aplikasi rentan eksploitasi perangkat lunak memberikan penguatan keamanan total yang minim.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menghabiskan anggaran besar pada tautan QKD sambil membiarkan server aplikasi rentan eksploitasi perangkat lunak memberikan penguatan keamanan total yang minim. Latihan: beri satu contoh risiko keamanan <em>endpoint</em> yang tetap harus dimitigasi meski tautan jaringan sudah memakai QKD hibrida.</p>
   <h4>Batas Cakupan</h4><p>Arsitektur hibrida ideal menggabungkan HSM terakreditasi, rotasi kunci KMS, enkripsi PQC-QKD, dan kontrol akses nol-kepercayaan (<em>zero-trust</em>).</p>
   <h4>Keterkaitan</h4><p>Menutup aspek integrasi teknis sebelum masuk ke tata kelola dan standar Bab 22. Rujukan: Wehner, Elkouss & Hanson (2018), Science 362, eaam9288, doi:10.1126/science.aam9288.</p>
   <h4>Kesalahan umum</h4><p>Menjadikan label 'aman kuantum' sebagai pengganti audit keamanan aplikasi, <em>patching</em>, dan segmentasi jaringan.</p>
@@ -1530,65 +1530,65 @@
 <p><strong>Catatan:</strong> Bab penutup ini merangkum ekosistem standar internasional, persyaratan evaluasi keamanan, posisi resmi lembaga siber pemerintah, dan analisis keekonomian penyebaran QKD.</p>
   <details>
   <summary><h3>A. Lanskap Standar Internasional: ETSI, ITU-T, dan ISO/IEC</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 22A: Lanskap Standar Internasional: ETSI, ITU-T, dan ISO/IEC.</p>
+  <p><strong>Catatan:</strong> Memetakan dokumen standar kunci yang mengatur arsitektur, antarmuka KMS, terminologi, dan persyaratan keamanan QKD.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan dokumen standar kunci yang mengatur arsitektur, antarmuka KMS, terminologi, dan persyaratan keamanan QKD.</p>
   <h4>Poin bahasan</h4><p>Menjelaskan peran masing-masing badan standar dalam menjamin interoperabilitas antar-vendor.</p>
   <h4>Definisi &amp; notasi</h4><p>ETSI ISG QKD (004, 014, 016); ITU-T Y.3800 series; ISO/IEC 23837 (Evaluasi Keamanan QKD).</p>
   <h4>Rumus &amp; prosedur</h4><p>ISO/IEC 23837 terdiri atas dua bagian: spesifikasi persyaratan keamanan (Part 1) dan metode pengujian/evaluasi (Part 2).</p>
-  <h4>Contoh &amp; latihan</h4><p>Antarmuka ETSI GS QKD 014 memungkinkan perangkat enkripsi vendor A mengambil kunci secara mulus dari perangkat QKD vendor B tanpa <em>vendor lock-in</em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Antarmuka ETSI GS QKD 014 memungkinkan perangkat enkripsi vendor A mengambil kunci secara mulus dari perangkat QKD vendor B tanpa <em>vendor lock-in</em>. Latihan: pasangkan ETSI GS QKD 014 dan ISO/IEC 23837 masing-masing dengan fungsi utamanya (interoperabilitas API vs evaluasi keamanan).</p>
   <h4>Batas Cakupan</h4><p>Standarisasi QKD masih berevolusi cepat; spesifikasi baru untuk MDI-QKD dan TF-QKD belum sematang BB84 decoy.</p>
   <h4>Keterkaitan</h4><p>Mengaitkan standar antarmuka ETSI 014 yang digunakan pada Bab 19. Rujukan: Wehner, Elkouss & Hanson (2018), Science 362, eaam9288, doi:10.1126/science.aam9288; Scarani et al. (2009), doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Menganggap kepatuhan terhadap API interoperabilitas (ETSI 014) otomatis berarti perangkat telah tersertifikasi aman secara kriptografis.</p>
   </details>
   <details>
   <summary><h3>B. Kerangka Sertifikasi dan Pengujian Keamanan Implementasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 22B: Kerangka Sertifikasi dan Pengujian Keamanan Implementasi.</p>
+  <p><strong>Catatan:</strong> Menguraikan tahapan evaluasi <em>Common Criteria</em> (<em>Protection Profile</em> PP-QKD) terhadap perangkat keras QKD komersial.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan tahapan evaluasi <em>Common Criteria</em> (<em>Protection Profile</em> PP-QKD) terhadap perangkat keras QKD komersial.</p>
   <h4>Poin bahasan</h4><p>Menyusun checklist bukti pengujian yang wajib disiapkan produsen terhadap serangan saluran samping.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Common Criteria</em> (ISO/IEC 15408); <em>Protection Profile</em>; pengujian penetrasi kuantum (<em>quantum hacking lab</em>).</p>
   <h4>Rumus &amp; prosedur</h4><p>Fokus uji meliputi: kebocoran cahaya <em>Trojan-horse</em>, kestabilan intensitas <em>decoy</em>, resistansi <em>detector blinding</em>, dan keutuhan entropi QRNG.</p>
-  <h4>Contoh &amp; latihan</h4><p>Evaluasi formal memastikan tidak ada selisih berbahaya antara model matematis di bukti keamanan (misal asumsi fase acak sempurna) dengan perilaku nyata komponen elektro-optik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Evaluasi formal memastikan tidak ada selisih berbahaya antara model matematis di bukti keamanan (misal asumsi fase acak sempurna) dengan perilaku nyata komponen elektro-optik. Latihan: sebutkan tiga jenis uji saluran samping fisik yang wajib masuk dalam evaluasi <em>Protection Profile</em> perangkat QKD.</p>
   <h4>Batas Cakupan</h4><p>Biaya dan lamanya proses sertifikasi <em>Common Criteria</em> untuk sistem QKD masih menjadi hambatan masuk bagi <em>startup</em> kecil.</p>
   <h4>Keterkaitan</h4><p>Mengintegrasikan uji serangan Bab 10 dan evaluasi QRNG Bab 18 ke jalur sertifikasi formal. Rujukan: Wehner, Elkouss & Hanson (2018), Science 362, eaam9288, doi:10.1126/science.aam9288; Scarani et al. (2009), doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Membeli sistem QKD komersial hanya berdasarkan brosur laju kunci tanpa laporan evaluasi keamanan pihak ketiga.</p>
   </details>
   <details>
   <summary><h3>C. Posisi Kritis Lembaga Keamanan Siber (NSA, BSI, ANSSI, NCSC)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 22C: Posisi Kritis Lembaga Keamanan Siber (NSA, BSI, ANSSI, NCSC).</p>
+  <p><strong>Catatan:</strong> Membedah secara objektif mengapa beberapa badan siber Barat mengutamakan PQC dibanding QKD untuk perlindungan luas saat ini.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis secara objektif mengapa beberapa badan siber Barat mengutamakan PQC dibanding QKD untuk perlindungan luas saat ini.</p>
   <h4>Poin bahasan</h4><p>Memilah kritik teknis yang valid (biaya, <em>trusted node</em>, autentikasi, <em>denial of service</em>) dari keputusan kebijakan penyebaran.</p>
   <h4>Definisi &amp; notasi</h4><p>Keberatan operasional: ketiadaan otentikasi bawaan, kerentanan DoS pada serat optik, biaya infrastruktur khusus, risiko implementasi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Posisi kebijakan bersifat kontekstual: beberapa lembaga menunda dukungan QKD murni untuk sistem pertahanan umum sambil tetap membiayai riset dan pilot proyek seperti EuroQCI.</p>
-  <h4>Contoh &amp; latihan</h4><p>Satu serangan fisik berupa pemotongan serat optik atau penyuntikan noise terang dapat memutus layanan QKD (<em>denial of service</em>) secara lokal—sesuatu yang tidak meruntuhkan komunikasi PQC yang mudah dialihkan lewat rute internet mana pun.</p>
+  <h4>Contoh &amp; latihan</h4><p>Satu serangan fisik berupa pemotongan serat optik atau penyuntikan noise terang dapat memutus layanan QKD (<em>denial of service</em>) secara lokal—sesuatu yang tidak meruntuhkan komunikasi PQC yang mudah dialihkan lewat rute internet mana pun. Latihan: rangkum dua keberatan operasional utama yang sering diajukan otoritas keamanan siber terhadap penyebaran QKD murni.</p>
   <h4>Batas Cakupan</h4><p>Membahas sudut pandang skeptis secara berimbang meningkatkan kredibilitas teknis rancangan arsitektur hibrida.</p>
   <h4>Keterkaitan</h4><p>Menyeimbangkan narasi teknis Bab 21 dengan realitas regulasi dan kebijakan siber. Rujukan: Wehner, Elkouss & Hanson (2018), Science 362, eaam9288, doi:10.1126/science.aam9288; Scarani et al. (2009), doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Menyajikan QKD secara sepihak sebagai solusi mutlak tanpa menanggapi kritik resmi otoritas keamanan siber.</p>
   </details>
   <details>
   <summary><h3>D. Analisis Biaya-Manfaat dan Kasus Penggunaan Utama</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 22D: Analisis Biaya-Manfaat dan Kasus Penggunaan Utama.</p>
+  <p><strong>Catatan:</strong> Membangun kerangka evaluasi <em>Total Cost of Ownership</em> (TCO) untuk membandingkan proyek QKD terhadap alternatif PQC.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membangun kerangka evaluasi <em>Total Cost of Ownership</em> (TCO) untuk membandingkan proyek QKD terhadap alternatif PQC.</p>
   <h4>Poin bahasan</h4><p>Mengidentifikasi sektor industri dengan profil nilai aset tinggi yang paling masuk akal mengadopsi QKD lebih dulu.</p>
   <h4>Definisi &amp; notasi</h4><p>CapEx perangkat QKD/SNSPD; OpEx sewa serat dan perawatan; profil sektor perbankan, pusat data, pemerintahan, dan utilitas energi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Batas kelayakan ekonomi: nilai risiko kehilangan kerahasiaan data dikalikan probabilitas ancaman HNDL dibandingkan TCO jaringan QKD selama $5\text{--}10\,\text{tahun}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Institusi keuangan yang sudah menyewa <em>dark fiber</em> pendek ($< 40\,\text{km}$) antar-dua <em>data center</em> inti memiliki biaya inkremental jauh lebih rendah untuk memasang QKD hibrida dibanding operator telekomunikasi nasional.</p>
+  <h4>Contoh &amp; latihan</h4><p>Institusi keuangan yang sudah menyewa <em>dark fiber</em> pendek ($< 40\,\text{km}$) antar-dua <em>data center</em> inti memiliki biaya inkremental jauh lebih rendah untuk memasang QKD hibrida dibanding operator telekomunikasi nasional. Latihan: buat satu perbandingan TCO kualitatif antara menyewa <em>dark fiber</em> baru untuk QKD vs memasang PQC pada tautan internet eksisting.</p>
   <h4>Batas Cakupan</h4><p>Penurunan harga melalui integrasi fotonika chip (PIC) dan detektor suhu ruang akan memperluas kurva adopsi secara bertahap.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan keputusan bisnis dengan pilihan arsitektur fisik di Bab 15, 16, dan 20. Rujukan: Wehner, Elkouss & Hanson (2018), Science 362, eaam9288, doi:10.1126/science.aam9288; Scarani et al. (2009), doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Memproyeksikan biaya QKD per tautan tunggal secara linier tanpa memperhitungkan biaya operasional KMS, pemeliharaan, dan pelatihan tim.</p>
   </details>
   <details>
   <summary><h3>E. Ringkasan Peta Jalan dan Jembatan ke Babak Berikutnya</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab 22E: Ringkasan Peta Jalan dan Jembatan ke Babak Berikutnya.</p>
+  <p><strong>Catatan:</strong> Menyintesis evolusi QKD dari BB84 (1984) hingga TF-QKD, DI-QKD, satelit, dan integrasi PQC-QKD.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyintesis evolusi QKD dari BB84 (1984) hingga TF-QKD, DI-QKD, satelit, dan integrasi PQC-QKD.</p>
   <h4>Poin bahasan</h4><p>Menunjukkan pertanyaan terbuka besar yang membuka jalan ke teknologi <em>entanglement swapping</em> dan <em>quantum repeater</em>.</p>
   <h4>Definisi &amp; notasi</h4><p>Garis waktu 40 tahun QKD; masalah terbuka (<em>repeaterless limit</em>, integrasi chip, sertifikasi); prasyarat Buku 13.</p>
   <h4>Rumus &amp; prosedur</h4><p>Peta integrasi: DV-QKD (Bab 2–14) $\cup$ CV-QKD (Bab 15) $+$ perangkat keras/satelit (Bab 16–18) $+$ jaringan/hibrida (Bab 19–22).</p>
-  <h4>Contoh &amp; latihan</h4><p>Tantangan terbesar komunikasi kuantum pasca-QKD adalah mengganti <em>trusted node</em> terestrial dan satelit dengan <em>quantum repeater</em> bebas-kepercayaan menggunakan teleportasi kuantum dan <em>entanglement swapping</em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tantangan terbesar komunikasi kuantum pasca-QKD adalah mengganti <em>trusted node</em> terestrial dan satelit dengan <em>quantum repeater</em> bebas-kepercayaan menggunakan teleportasi kuantum dan <em>entanglement swapping</em>. Latihan: rumuskan satu kendala teknis terbesar yang menjelaskan mengapa <em>entanglement swapping</em> (Buku 13) dibutuhkan setelah jaringan QKD <em>trusted node</em>.</p>
   <h4>Batas Cakupan</h4><p>Kemajuan QKD komersial maupun riset fundamental terus bergerak; pembaca disarankan memantau revisi standar ETSI/ISO/ITU-T terbaru.</p>
   <h4>Keterkaitan</h4><p>Menutup seluruh rangkaian 22 bab Buku 12 dan mengantar langsung ke Buku 13 (<em>Teleportasi Kuantum dan Entanglement Swapping</em>). Rujukan: Wehner, Elkouss & Hanson (2018), Science 362, eaam9288, doi:10.1126/science.aam9288; Scarani et al. (2009), doi:10.1103/RevModPhys.81.1301.</p>
   <h4>Kesalahan umum</h4><p>Menutup kajian kriptografi kuantum dengan kesimpulan bahwa masalah keamanan siber masa depan telah selesai sepenuhnya.</p>
