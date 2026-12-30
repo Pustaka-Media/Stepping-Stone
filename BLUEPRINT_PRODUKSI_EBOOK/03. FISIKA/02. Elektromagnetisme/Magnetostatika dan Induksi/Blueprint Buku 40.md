@@ -112,7 +112,7 @@
 
 <details>
 <summary><h2>Bab 2: Garis Gaya Magnet dan Visualisasi Medan B</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memfokuskan garis gaya magnet dan visualisasi medan b dalam ruang lingkup gaya magnet dan medan B statis.</p>
+<p><strong>Catatan:</strong> Bab ini memfokuskan garis gaya magnet dan visualisasi medan B dalam ruang lingkup gaya magnet dan medan B statis.</p>
   <details>
   <summary><h3>A. Aturan Menggambar Garis Gaya Magnet</h3></summary>
   <p><strong>Catatan:</strong> Membedakan kerapatan garis medan sebagai penanda kuat medan B.</p>
@@ -147,9 +147,9 @@
   <h4>Poin bahasan</h4><p>Kutub utara geografis berada dekat kutub selatan magnetik Bumi; deklinasi (sudut terhadap utara sejati) dan inklinasi (sudut celup).</p>
   <h4>Definisi &amp; notasi</h4><p>B_H = B cos I; B_V = B sin I (Purcell &amp; Morin, 2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan komponen horizontal B_H saat menghitung torsi jarum kompas datar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Di lokasi dengan B = 50 µT dan inklinasi I = 30°, komponen mendatar B_H = 43.3 µT dan vertikal B_V = 25,0 µT. Latihan: Hitung B_H dan B_V di kutub magnetik (I = 90°).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Di lokasi dengan B = 50 µT dan inklinasi I = 30°, komponen mendatar B_H = 43,3 µT dan vertikal B_V = 25,0 µT. Latihan: Hitung B_H dan B_V di kutub magnetik (I = 90°).</p>
   <h4>Batas Cakupan</h4><p>Model dinamo inti cair Bumi dibahas di Geofisika.</p>
-  <h4>Keterkaitan</h4><p>Contoh aplikasi dipol Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Contoh aplikasi dipol Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan arah utara kompas dengan arah utara geografis tepat.</p>
   </details>
   <details>
@@ -161,7 +161,7 @@
   <h4>Definisi &amp; notasi</h4><p>Arah kutub tidak dapat ditentukan hanya dari serbuk besi tanpa kompas uji (Purcell &amp; Morin, 2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan kompas kecil atau sensor Hall untuk membaca arah panah dan besaran |B|.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pola serbuk besi di atas magnet batang menunjukkan garis melengkung simetris antara kedua kutub, namun perlu kompas kecil untuk memastikan arah panah keluar dari kutub U. Latihan: Mengapa ketukan ringan pada kertas membantu serbuk besi membentuk garis rapi?</p>
-  <h4>Batas Cakupan</h4><p>Kalibrasi detail sensor Hall dibahas di Bab 17.</p>
+  <h4>Batas Cakupan</h4><p>Kalibrasi detail sensor Hall dibahas di Bab 14 (khususnya Bab 14.A).</p>
   <h4>Keterkaitan</h4><p>Melengkapi pemahaman visual Bab 2.</p>
   <h4>Kesalahan umum</h4><p>Menganggap garis serbuk besi adalah partikel fisik yang mengalir.</p>
   </details>
@@ -173,9 +173,9 @@
   <h4>Poin bahasan</h4><p>B_tot = B₁ + B₂; teorema Pythagoras untuk komponen ortogonal.</p>
   <h4>Definisi &amp; notasi</h4><p>Prinsip superposisi linier berlaku pada ruang hampa (Griffiths, 2024).</p>
   <h4>Rumus &amp; prosedur</h4><p>Uraikan setiap vektor ke komponen x, y, z sebelum menjumlahkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Medan Bumi mendatar B_B = 40 µT (utara) dan medan pengganggu B_g = 30 µT (timur) menghasilkan B_tot = 50.0 µT pada sudut arctan(30/40) = 36,9° timur dari utara. Latihan: Hitung sudut jarum kompas bila B_g = 40 µT ke arah barat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Medan Bumi mendatar B_B = 40 µT (utara) dan medan pengganggu B_g = 30 µT (timur) menghasilkan B_tot = 50,0 µT pada sudut arctan(30/40) = 36,9° timur dari utara. Latihan: Hitung sudut jarum kompas bila B_g = 40 µT ke arah barat.</p>
   <h4>Batas Cakupan</h4><p>Bahan feromagnetik nonlinier melanggar superposisi sederhana.</p>
-  <h4>Keterkaitan</h4><p>Dipakai di eksperimen kompas–kawat Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Dipakai di eksperimen kompas–kawat Bab 18.A.</p>
   <h4>Kesalahan umum</h4><p>Menjumlahkan besar |B₁| + |B₂| secara skalar tanpa arah vektor.</p>
   </details>
 </details>
@@ -215,11 +215,11 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menentukan arah B di sekeliling kawat lurus dan pusat loop arus.</p>
   <h4>Poin bahasan</h4><p>Aturan genggaman tangan kanan: jempol searah arus I, lengkungan jari searah B; pada loop arus, jari melengkung searah I dan jempol menunjuk kutub U.</p>
-  <h4>Definisi &amp; notasi</h4><p>Bentuk kualitatif sejalan dengan hukum Biot–Savart (Bab 41) (Purcell &amp; Morin, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Bentuk kualitatif sejalan dengan hukum Biot–Savart (Buku 41) (Purcell &amp; Morin, 2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan selalu arah arus konvensional (bukan arah gerak elektron).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kawat vertikal membawa arus ke atas (+z) menghasilkan garis B melingkar berlawanan jarum jam dilihat dari atas. Latihan: Tentukan arah B di pusat kumparan berarus searah jarum jam.</p>
   <h4>Batas Cakupan</h4><p>Rumus magnitudo B(r) dari kawat dibahas lengkap pada Buku 41.</p>
-  <h4>Keterkaitan</h4><p>Landasan visual loop dipol Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Landasan visual loop dipol Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan arah aliran elektron dengan tangan kanan tanpa membalik arah.</p>
   </details>
   <details>
@@ -252,7 +252,7 @@
 
 <details>
 <summary><h2>Bab 4: Fluks Magnetik (Φ_B) dan Permukaan Tertutup</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memfokuskan fluks magnetik (φ_b) dan permukaan tertutup dalam ruang lingkup gaya magnet dan medan B statis.</p>
+<p><strong>Catatan:</strong> Bab ini memfokuskan fluks magnetik (Φ_B) dan permukaan tertutup dalam ruang lingkup gaya magnet dan medan B statis.</p>
   <details>
   <summary><h3>A. Definisi Fluks Magnetik dan Satuan Weber (Wb)</h3></summary>
   <p><strong>Catatan:</strong> Mengukur banyaknya garis medan B yang menembus luas A.</p>
@@ -261,7 +261,7 @@
   <h4>Poin bahasan</h4><p>Sudut θ diukur terhadap vektor NORMAL permukaan (bukan terhadap bidang!); 1 Wb = 1 T · m².</p>
   <h4>Definisi &amp; notasi</h4><p>Φ_B = ∫ B · dA; untuk medan seragam datar: Φ_B = B A cos θ (Griffiths, 2024; Purcell &amp; Morin, 2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan mengubah satuan cm² ke m² (1 cm² = 10⁻⁴ m²).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Kumparan luas A = 0,04 m² berada dalam medan B = 0,25 T dengan sudut normal θ = 60°. Fluksnya adalah Φ_B = 0,25 × 0,04 × cos 60° = 0.0050 Wb (5,0 mWb). Latihan: Hitung Φ_B bila bidang kumparan sejajar medan (θ = 90°).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kumparan luas A = 0,04 m² berada dalam medan B = 0,25 T dengan sudut normal θ = 60°. Fluksnya adalah Φ_B = 0,25 × 0,04 × cos 60° = 0,0050 Wb (5,0 mWb). Latihan: Hitung Φ_B bila bidang kumparan sejajar medan (θ = 90°).</p>
   <h4>Batas Cakupan</h4><p>Hukum Faraday dΦ_B/dt dibahas di bab induksi buku berikutnya.</p>
   <h4>Keterkaitan</h4><p>Mendasari kerapatan fluks dan magnet permanen.</p>
   <h4>Kesalahan umum</h4><p>Mengukur θ terhadap permukaan bidang sehingga memakai sin padahal normal memakai cos.</p>
@@ -331,7 +331,7 @@
   <h4>Poin bahasan</h4><p>Ketergantungan pada q, v, B, dan sin θ; nol saat diam (v=0) atau sejajar (θ=0).</p>
   <h4>Definisi &amp; notasi</h4><p>F_m = q (v × B); total F = q (E + v × B) (Griffiths, 2024).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan SI penuh: q (C), v (m/s), B (T) → F (N).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Proton (q = 1,602×10⁻¹⁹ C) bergerak v = 2×10⁶ m/s pada θ = 30° terhadap B = 0,4 T mengalami F = 6.41e-14 N. Latihan: Hitung gaya pada proton yang diam di dalam B = 10 T.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Proton (q = 1,602×10⁻¹⁹ C) bergerak v = 2×10⁶ m/s pada θ = 30° terhadap B = 0,4 T mengalami F = 6,41×10⁻¹⁴ N. Latihan: Hitung gaya pada proton yang diam di dalam B = 10 T.</p>
   <h4>Batas Cakupan</h4><p>Gerak relativistik tinggi (v ≈ c) memerlukan momentum p = γmv.</p>
   <h4>Keterkaitan</h4><p>Dasar gerak siklotron Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Menulis rumus gaya Lorentz tanpa sin θ.</p>
@@ -385,14 +385,14 @@
   <h4>Rumus &amp; prosedur</h4><p>Tanda polaritas V_H membedakan pembawa elektron (−) dari hole (+).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pelat semikonduktor tipis t = 0,2 mm, I = 10 mA, B = 0,5 T, n = 10²² m⁻³ menghasilkan V_H = (0,01×0,5)/(10²²×1,6×10⁻¹⁹×0,0002) ≈ 15,6 mV. Latihan: Mengapa sensor Hall dibuat dari semikonduktor bukan tembaga murni?</p>
   <h4>Batas Cakupan</h4><p>Efek Hall kuantum suhu ultra-rendah berada di fisika zat padat.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan konsep teori ke alat ukur Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan konsep teori ke alat ukur Bab 14 (khususnya Bab 14.A).</p>
   <h4>Kesalahan umum</h4><p>Mengira tembaga menghasilkan tegangan Hall lebih besar dari semikonduktor.</p>
   </details>
 </details>
 
 <details>
 <summary><h2>Bab 6: Gerak Partikel Bermuatan dalam Medan B (Siklotron &amp; Heliks)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memfokuskan gerak partikel bermuatan dalam medan b (siklotron &amp; heliks) dalam ruang lingkup gaya magnet dan medan B statis.</p>
+<p><strong>Catatan:</strong> Bab ini memfokuskan gerak partikel bermuatan dalam medan B (siklotron &amp; heliks) dalam ruang lingkup gaya magnet dan medan B statis.</p>
   <details>
   <summary><h3>A. Jari-Jari Siklotron (Gyroradius) r = mv / (qB)</h3></summary>
   <p><strong>Catatan:</strong> Menurunkan lintasan lingkaran partikel tegak lurus medan seragam.</p>
@@ -401,7 +401,7 @@
   <h4>Poin bahasan</h4><p>Gaya Lorentz sebagai gaya sentripetal qvB = mv²/r.</p>
   <h4>Definisi &amp; notasi</h4><p>r = m v / (|q| B) (Griffiths, 2024; Purcell &amp; Morin, 2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan massa diam non-relativistik hanya bila v ≪ c.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Elektron (m = 9,11×10⁻³¹ kg) melaju v = 10⁷ m/s tegak lurus B = 0,01 T memiliki radius r = 5.69 mm. Latihan: Hitung r untuk proton dengan v dan B sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Elektron (m = 9,11×10⁻³¹ kg) melaju v = 10⁷ m/s tegak lurus B = 0,01 T memiliki radius r = 5,69 mm. Latihan: Hitung r untuk proton dengan v dan B sama.</p>
   <h4>Batas Cakupan</h4><p>Koreksi momentum relativistik γmv dibahas terpisah.</p>
   <h4>Keterkaitan</h4><p>Dipakai pada spektrometer massa Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Lupa mengkuadratkan atau menghapus v pada persamaan sentripetal.</p>
@@ -414,7 +414,7 @@
   <h4>Poin bahasan</h4><p>T = 2πm / (|q|B) — dasar prinsip kerja pemercepat siklotron.</p>
   <h4>Definisi &amp; notasi</h4><p>ω_c = |q| B / m (Griffiths, 2024).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa satuan rad/s (ω_c) vs Hz (f_c).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Proton dalam B = 1,0 T memiliki f_c = 15.25 MHz. Latihan: Hitung f_c elektron dalam B = 0,05 T.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Proton dalam B = 1,0 T memiliki f_c = 15,25 MHz. Latihan: Hitung f_c elektron dalam B = 0,05 T.</p>
   <h4>Batas Cakupan</h4><p>Pada kecepatan relativistik, massa efektif γm naik sehingga perlu sinkrotron.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Bab 6.A ke aplikasi medis.</p>
   <h4>Kesalahan umum</h4><p>Mengira partikel lebih cepat butuh waktu lebih lama menyelesaikan 1 putaran.</p>
@@ -453,7 +453,7 @@
   <h4>Poin bahasan</h4><p>p = q B R; K = p² / (2m).</p>
   <h4>Definisi &amp; notasi</h4><p>Konversi Joule ke eV dengan membagi 1,602 × 10⁻¹⁹ (Griffiths, 2024).</p>
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi kondisi non-relativistik K ≪ m c².</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Proton (m = 1,673×10⁻²⁷ kg) membentuk busur R = 0,20 m dalam B = 0,5 T → K = 0.48 MeV. Latihan: Hitung energi jika R digandakan menjadi 0,40 m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Proton (m = 1,673×10⁻²⁷ kg) membentuk busur R = 0,20 m dalam B = 0,5 T → K = 0,48 MeV. Latihan: Hitung energi jika R digandakan menjadi 0,40 m.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas koreksi rugi energi radiasi sinkrotron.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan rumus klasik K = p²/2m pada elektron energi GeV.</p>
@@ -532,7 +532,7 @@
 
 <details>
 <summary><h2>Bab 8: Gaya Magnet pada Kawat Berarus (F = I L × B)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memfokuskan gaya magnet pada kawat berarus (f = i l × b) dalam ruang lingkup gaya magnet dan medan B statis.</p>
+<p><strong>Catatan:</strong> Bab ini memfokuskan gaya magnet pada kawat berarus (F = I L × B) dalam ruang lingkup gaya magnet dan medan B statis.</p>
   <details>
   <summary><h3>A. Penurunan F = I L × B dari Kecepatan Drift</h3></summary>
   <p><strong>Catatan:</strong> Menghubungkan gerak mikroskopik elektron dengan gaya makroskopik kawat.</p>
@@ -683,7 +683,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hitung luas A = panjang × lebar dalam m² terlebih dahulu.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Loop N = 50 lilitan, A = 0,02 m², I = 2 A, B = 0,3 T, θ = 90° menghasilkan τ = 50×2×0,02×0,3 = 0,60 N·m. Latihan: Hitung τ saat θ = 30°.</p>
   <h4>Batas Cakupan</h4><p>Geometri kumparan miring non-seragam dibahas di Bab 11.</p>
-  <h4>Keterkaitan</h4><p>Dasar motor DC Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Dasar motor DC Bab 11 dan Studi Kasus 1 Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Mengukur sudut θ terhadap bidang kawat alih-alih vektor normal.</p>
   </details>
   <details>
@@ -742,7 +742,7 @@
 
 <details>
 <summary><h2>Bab 11: Motor Listrik DC Dasar dan Komutator</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memfokuskan motor listrik dc dasar dan komutator dalam ruang lingkup gaya magnet dan medan B statis.</p>
+<p><strong>Catatan:</strong> Bab ini memfokuskan motor listrik DC dasar dan komutator dalam ruang lingkup gaya magnet dan medan B statis.</p>
   <details>
   <summary><h3>A. Mengapa Loop Tunggal Berhenti Tanpa Komutator?</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan kebutuhan pembalikan arah arus tiap setengah putaran (180°).</p>
@@ -882,7 +882,7 @@
 
 <details>
 <summary><h2>Bab 13: Magnet Permanen dan Kurva Histeresis B–H</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memfokuskan magnet permanen dan kurva histeresis b–h dalam ruang lingkup gaya magnet dan medan B statis.</p>
+<p><strong>Catatan:</strong> Bab ini memfokuskan magnet permanen dan kurva histeresis B–H dalam ruang lingkup gaya magnet dan medan B statis.</p>
   <details>
   <summary><h3>A. Membaca Kurva Histeresis B–H (B_r, H_c, Saturasi)</h3></summary>
   <p><strong>Catatan:</strong> Mengenal parameter mutu terpenting pada katalog magnet.</p>
@@ -952,7 +952,7 @@
 
 <details>
 <summary><h2>Bab 14: Pengukuran Medan B dan Eksperimen Magnetostatika</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memfokuskan pengukuran medan b dan eksperimen magnetostatika dalam ruang lingkup gaya magnet dan medan B statis.</p>
+<p><strong>Catatan:</strong> Bab ini memfokuskan pengukuran medan B dan eksperimen magnetostatika dalam ruang lingkup gaya magnet dan medan B statis.</p>
   <details>
   <summary><h3>A. Prinsip Alat Ukur Gaussmeter Berbasis Sensor Hall</h3></summary>
   <p><strong>Catatan:</strong> Menggunakan efek Hall Bab 5.E untuk membaca besaran dan polaritas B.</p>
@@ -1022,7 +1022,7 @@
 
 <details>
 <summary><h2>Bab 15: Studi Kasus 1: Perancangan Motor DC Mini dan Loudspeaker</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memfokuskan studi kasus 1: perancangan motor dc mini dan loudspeaker dalam ruang lingkup gaya magnet dan medan B statis.</p>
+<p><strong>Catatan:</strong> Bab ini memfokuskan studi kasus 1: perancangan motor DC mini dan loudspeaker dalam ruang lingkup gaya magnet dan medan B statis.</p>
   <details>
   <summary><h3>A. Target Spesifikasi Motor DC Mini (Torsi &amp; Laju)</h3></summary>
   <p><strong>Catatan:</strong> Menetapkan tegangan, arus, medan B, dan torsi start motor DC 12 V.</p>
@@ -1092,7 +1092,7 @@
 
 <details>
 <summary><h2>Bab 16: Studi Kasus 2: Gerak Partikel di Medan Magnet Bumi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memfokuskan studi kasus 2: gerak partikel di medan magnet bumi dalam ruang lingkup gaya magnet dan medan B statis.</p>
+<p><strong>Catatan:</strong> Bab ini memfokuskan studi kasus 2: gerak partikel di medan magnet Bumi dalam ruang lingkup gaya magnet dan medan B statis.</p>
   <details>
   <summary><h3>A. Sabuk Radiasi Van Allen sebagai Botol Magnetik Raksasa</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan tiga gerak partikel: girasi, pantulan kutub, dan drift longitudinal.</p>
