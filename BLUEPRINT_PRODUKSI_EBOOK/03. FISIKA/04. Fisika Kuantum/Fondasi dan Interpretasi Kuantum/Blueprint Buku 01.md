@@ -148,7 +148,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Proyeksikan |ψ⟩ dengan P̂_a, lalu bagi dengan akar probabilitas Born P(a) = ⟨ψ|P̂_a|ψ⟩. Jika degenerasi tidak dipecahkan oleh detektor, koherensi antar-indeks k wajib dipertahankan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada sistem dua qubit |ψ⟩ = (|00⟩ + |01⟩ + |10⟩)/√3, mengukur paritas saja dan memperoleh hasil genap memproyeksikan keadaan untuk hasil paritas ganjil (jumlah bit 1): P̂_1 = |01⟩⟨01| + |10⟩⟨10| menghasilkan |ψ'⟩ = (|01⟩ + |10⟩)/√2, mempertahankan keterbelitan Bell [S4]. Latihan: verifikasi normalisasi |ψ'⟩ dan peluang memperoleh hasil ganjil.</p>
+  <p>Contoh: pada sistem dua qubit |ψ⟩ = (|00⟩ + |01⟩ + |10⟩)/√3, mengukur paritas saja dan memperoleh hasil ganjil (jumlah bit 1) menerapkan proyektor P̂_1 = |01⟩⟨01| + |10⟩⟨10| sehingga menghasilkan |ψ'⟩ = (|01⟩ + |10⟩)/√2, mempertahankan keterbelitan Bell [S4]. Latihan: verifikasi normalisasi |ψ'⟩ dan peluang memperoleh hasil ganjil.</p>
   <h4>Batas Cakupan</h4>
   <p>Berbeda dari von Neumann awal yang memperbolehkan keruntuhan penuh ke basis pilihan detektor, aturan Lüders bersifat unik dan minimal mengganggu (least disturbing).</p>
   <h4>Keterkaitan</h4>
@@ -265,7 +265,7 @@
   <summary><h3>C. Eksperimen Stern-Gerlach berantai: SG-z, SG-x, dan SG-z kedua</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Membuktikan sifat ketidakkomutasian operator spin [S_x, S_z] = iħS_y melalui tiga konfigurasi magnet seri.</p>
+  <p>Membuktikan sifat ketidakkomutasian operator spin [S_x, S_z] = −iħS_y melalui tiga konfigurasi magnet seri.</p>
   <h4>Poin bahasan</h4>
   <p>Skenario 1 (SG-z+ → SG-z): 100% muncul di +z; Skenario 2 (SG-z+ → SG-x → SG-z): memilih +x menghancurkan informasi z sehingga luaran akhir terbelah 50% +z dan 50% −z; Skenario 3 (SG-z+ → SG-x kedua berkas digabung → SG-z): koherensi pulih dan 100% kembali ke +z [S1] [S2].</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1198,7 +1198,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Evaluasi bagian riil dan imajiner A_w: Re(A_w) menggeser posisi rata-rata jarum ⟨q⟩ = λ Re(A_w), sedangkan Im(A_w) menggeser momentum rata-rata jarum ⟨p⟩ = 2 λ Im(A_w) (Δp₀)² / ħ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada spin-½ dengan |ψ_i⟩ = cos(θ)|+x⟩ + sin(θ)|−x⟩, Â = σ_z, dan |ψ_f⟩ = |+x⟩, nilai lemah σ_x? Untuk Â = σ_z, |ψ_i⟩ = |+x⟩ dan |ψ_f⟩ = cos(ε)|−x⟩ + sin(ε)|+x⟩ (ε sangat kecil), maka (σ_x)_w = ⟨ψ_f|σ_x|ψ_i⟩/⟨ψ_f|ψ_i⟩ = 1; atau untuk |ψ_i⟩ = |+z⟩, |ψ_f⟩ = sin(α)|−z⟩ + cos(α)|+z⟩ dengan Â = σ_x memberi (σ_x)_w = tan(α), yang bernilai +100 saat α ≈ 89,4° [S4]. Latihan: hitung nilai lemah (σ_x)_w bila |ψ_i⟩ = |+z⟩ dan |ψ_f⟩ = |+x⟩.</p>
+  <p>Contoh: pada spin-½ dengan keadaan awal |ψ_i⟩ = |+z⟩, pasca-seleksi |ψ_f⟩ = sin(α)|−z⟩ + cos(α)|+z⟩, dan observabel Â = σ_x, diperoleh nilai lemah (σ_x)_w = ⟨ψ_f|σ_x|ψ_i⟩/⟨ψ_f|ψ_i⟩ = tan(α), yang bernilai +100 saat α ≈ 89,4° (jauh di luar spektrum eigen ±1) [S4]. Latihan: hitung nilai lemah (σ_x)_w bila |ψ_i⟩ = |+z⟩ dan |ψ_f⟩ = |+x⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Rumus linear AAV hanya sah pada rezim kopling sangat lemah di mana |λ A_w| lebih kecil daripada lebar awal pointer Δq₀; saat terlalu besar, jarum terpecah menjadi dua puncak.</p>
   <h4>Keterkaitan</h4>
@@ -1553,7 +1553,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk dua bola bermassa M dan berjari-jari R yang tergeser sedikit sebesar d, estimasi skala energi-diri gravitasi E_G dan hitung waktu kolaps τ_DP = ħ / E_G.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk proton tunggal dalam superposisi, τ_DP melampaui usia alam semesta; untuk butiran debu berdiameter 1 μm (M ≈ 10⁻¹⁵ kg) terpisah selebar diameternya, E_G ≈ 10⁻³² J sehingga τ_DP ≈ ħ/E_G ≈ 10⁻² detik (10 ms) — sangat cepat [S4]. Latihan: hitung perkiraan orde magnitudo τ_DP untuk bola silika bermassa 10⁻¹² kg jika E_G ≈ 10⁻²⁶ J.</p>
+  <p>Contoh: untuk proton tunggal dalam superposisi, τ_DP melampaui usia alam semesta; untuk butiran silika berdiameter ~2 μm (M ≈ 10⁻¹⁴ kg) terpisah selebar diameternya, E_G ≈ 10⁻³² J sehingga τ_DP ≈ ħ/E_G ≈ 10⁻² detik (10 ms) — sangat cepat [S4]. Latihan: hitung perkiraan orde magnitudo τ_DP untuk bola silika bermassa 10⁻¹² kg jika E_G ≈ 10⁻²⁶ J.</p>
   <h4>Batas Cakupan</h4>
   <p>Parameter potong R₀ (radius distribusi massa nukleus) wajib disesuaikan: jika dipilih terlalu kecil (radius inti ~10⁻¹⁵ m), prediksi pemanasan spontan DP sudah disisihkan oleh detektor bawah tanah.</p>
   <h4>Keterkaitan</h4>
@@ -1571,7 +1571,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Ekor fungsi gelombang (tails) ψ(x) ≠ 0; laju pemanasan energi dE/dt = (3 ħ² λ) / (4 m r_C²).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung laju kenaikan suhu akibat pemanasan GRW: untuk massa nukleon m ≈ 1,67 × 10⁻²⁷ kg, r_C = 10⁻⁷ m, dan λ = 10⁻¹⁶ s⁻¹, laju pemanasan hanya ~10⁻¹⁵ K/tahun (tak teramati pada gas biasa).</p>
+  <p>Hitung laju kenaikan suhu akibat pemanasan GRW: untuk massa nukleon m ≈ 1,67 × 10⁻²⁷ kg, r_C = 10⁻⁷ m, dan λ = 10⁻¹⁶ s⁻¹, laju pemanasan gas monoatomik hanya ~10⁻¹³ K/tahun (tak teramati pada gas biasa).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pada eksperimen ultradingin atau kristal germanium kriogenik, versi non-disipatif DP dan CSL kuat mulai dibatasi oleh ketiadaan emisi sinar-X berlebih maupun kenaikan suhu anomali [S4]. Latihan: jelaskan mengapa penambahan suku disipasi (gesekan) pada dCSL menekan kenaikan energi tanpa menghentikan proses kolaps.</p>
   <h4>Batas Cakupan</h4>
