@@ -144,111 +144,111 @@
 
 <details>
 <summary><h2>Bab 2: Statistik Foton dan Distribusi Probabilitas Kuantum</h2></summary>
-<p><strong>Catatan:</strong> Membandingkan distribusi Bose-Einstein, Poisson, dan binomial dalam deteksi foton.</p>
+<p><strong>Catatan:</strong> Membandingkan distribusi Poisson, Bose-Einstein, dan sub-Poisson serta efek efisiensi detektor.</p>
   <details>
   <summary><h3>A. Distribusi Poisson pada Sumber Cahaya Stabil</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 2.A: P(n) = e^-n_bar n_bar^n / n! dan sifat (Delta n)^2 = n_bar.</p>
+  <p><strong>Catatan:</strong> P(n) untuk keadaan koheren</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menguasai formulasi distribusi poisson pada sumber cahaya stabil pada topik statistik foton dan distribusi probabilitas kuantum.</p>
+  <p>Menurunkan distribusi Poisson jumlah foton pada berkas laser stabil.</p>
   <h4>Poin bahasan</h4>
-  <p>Materi Bab 2.A membahas P(n) = e^-n_bar n_bar^n / n! dan sifat (Delta n)^2 = n_bar dengan verifikasi metrik.</p>
+  <p>P(n) = e^(-n_bar) n_bar^n / n!; kesamaan rata-rata dan varians; interpretasi kejadian independen.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter squeezing r dan efisiensi eta mengatur distribusi poisson pada sumber cahaya stabil.</p>
+  <p>n_bar = |alpha|^2 (rata-rata foton); varians (Delta n)^2 = n_bar; probabilitas diskrit P(n).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Metode Bab 2.A: uji prediksi P(n) = e^-n_bar n_bar^n / n! dan sifat (Delta n)^2 = n_bar terhadap shot noise.</p>
+  <p>(1) Tentukan nilai n_bar dari daya dan durasi pulsa; (2) substitusikan ke P(n) = e^(-n_bar) n_bar^n / n!; (3) cek jumlah sum P(n) = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Laser stabil rata-rata n_bar = 2,0 foton per pulsa memiliki peluang 0 foton P(0) = e^-2 = 0,1353 dan peluang 1 foton P(1) = 0,2707. Latihan: Berapa peluang mendapatkan tepat 2 foton pada pulsa tersebut? Jawaban: P(2) = 0,2707.</p>
+  <p>Contoh: Laser n_bar = 2,0 memberi P(0) = e^-2 = 0,1353 dan P(1) = 0,2707. Latihan: Hitung P(2) untuk n_bar = 2,0. Jawaban: 0,2707.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup teleportasi kuantum penuh pada Bab 2.A.</p>
+  <p>Terbatas pada cahaya koheren mode tunggal; statistik termal dibahas pada Bab 2.B.</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 5; Gerry dan Knight (2023), Bab 3 (Bab 2.A, distribusi poisson pada sumber cahaya stabil).</p>
+  <p>Fox (2006), Bab 5.1; Gerry dan Knight (2023), Bab 3.2. Melanjutkan Bab 1.E menuju Bab 2.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Gunakan 10 log10 untuk rasio varians dalam distribusi poisson pada sumber cahaya stabil.</p>
+  <p>Mengira distribusi Poisson memiliki varians sama dengan akar rata-rata, padahal akar rata-rata adalah simpangan baku Delta n.</p>
   </details>
   <details>
   <summary><h3>B. Statistik Termal (Bose-Einstein)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 2.B: P(n) = n_bar^n / (n_bar + 1)^(n+1) dengan varians n_bar + n_bar^2.</p>
+  <p><strong>Catatan:</strong> Fluktuasi super-Poisson sumber kacau</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menganalisis dasar fisis statistik termal (bose-einstein) untuk statistik foton dan distribusi probabilitas kuantum.</p>
+  <p>Menganalisis probabilitas foton cahaya termal satu mode dan fenomena super-Poisson.</p>
   <h4>Poin bahasan</h4>
-  <p>Fokus Bab 2.B mencakup P(n) = n_bar^n / (n_bar + 1)^(n+1) dengan varians n_bar + n_bar^2 dan kendala eksperimen.</p>
+  <p>Distribusi geometris Bose-Einstein; varians n_bar + n_bar^2; perbandingan lebar puncak terhadap Poisson.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Energi foton hbar omega membentuk statistik termal (bose-einstein).</p>
+  <p>n_bar = 1/(e^(hbar omega/k_B T) - 1); varians (Delta n)^2 = n_bar + n_bar^2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap Bab 2.B: turunkan P(n) = n_bar^n / (n_bar + 1)^(n+1) dengan varians n_bar + n_bar^2 lalu periksa normalisasi.</p>
+  <p>(1) Hitung n_bar dari suhu T; (2) terapkan P(n) = n_bar^n / (n_bar + 1)^(n+1); (3) evaluasi g^(2)(0) = 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Lampu termal rata-rata n_bar = 1,0 foton memberi P(0) = 0,50, P(1) = 0,25, dan varians 2,0 (dua kali Poisson). Latihan: Hitung nilai g^(2)(0) untuk cahaya termal mode tunggal. Jawaban: 2,0.</p>
+  <p>Contoh: Mode termal n_bar = 1,0 memberi P(0) = 0,50, P(1) = 0,25, dan varians 2,0. Latihan: Hitung P(0) untuk n_bar = 3,0. Jawaban: 0,25.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus Bab 2.B pada rezim optika kuantum mode tunggal/dua mode.</p>
+  <p>Hanya berlaku untuk satu mode termal; spektrum multi-mode meredam varians menuju Poisson.</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 5; Gerry dan Knight (2023), Bab 3 (Bab 2.B, statistik termal (bose-einstein)).</p>
+  <p>Fox (2006), Bab 5.2; Scully dan Zubairy (1997), Bab 1.3. Berlanjut ke statistik sub-Poisson di Bab 2.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Perhatikan efek redaman optik eta terhadap statistik termal (bose-einstein).</p>
+  <p>Menyimpulkan nilai P(n) termal memuncak di sekitar n_bar seperti Poisson, padahal maksimumnya selalu di n = 0.</p>
   </details>
   <details>
   <summary><h3>C. Statistik Sub-Poisson dan Antibunching</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 2.C: varians lebih kecil daripada rata-rata pada emisi atom tunggal.</p>
+  <p><strong>Catatan:</strong> Varians di bawah rata-rata</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memverifikasi sifat statistik sub-poisson dan antibunching sepanjang statistik foton dan distribusi probabilitas kuantum.</p>
+  <p>Menjelaskan ciri kuantum statistik sub-Poisson pada pemancar atom tunggal.</p>
   <h4>Poin bahasan</h4>
-  <p>Bahasan Bab 2.C menelaah varians lebih kecil daripada rata-rata pada emisi atom tunggal secara kuantitatif.</p>
+  <p>Definisi (Delta n)^2 &lt; n_bar; faktor Fano F &lt; 1; hubungan dengan waktu jeda emisi antar foton.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Operator a, a_dagger, dan n melandasi statistik sub-poisson dan antibunching.</p>
+  <p>Faktor Fano F = (Delta n)^2 / n_bar; nilai F &lt; 1 menandai cahaya sub-Poisson.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah Bab 2.C: evaluasi varians lebih kecil daripada rata-rata pada emisi atom tunggal pada kondisi batas.</p>
+  <p>(1) Ukur distribusi hitung foton; (2) hitung n_bar dan (Delta n)^2; (3) bandingkan F terhadap 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sumber nonklasik memberi n_bar = 3,0 dengan varians 0,60; faktor Fano F = 0,20 menunjukkan fluktuasi ditekan 80% di bawah batas tembak. Latihan: Apakah cahaya laser teredam dapat menjadi sub-Poisson? Jawaban: Tidak, tetap mengikuti Poisson.</p>
+  <p>Contoh: Pemancar memberi n_bar = 3,0 dan varians 0,60 sehingga F = 0,20 (80% di bawah Poisson). Latihan: Berapa nilai F jika varians = 1,5 dan n_bar = 3,0? Jawaban: 0,50.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya membahas fisika cahaya nonklasik tanpa protokol QKD penuh di Bab 2.C.</p>
+  <p>Tidak membahas detail eksperimen HBT yang diuraikan pada Bab 3.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 5; Gerry dan Knight (2023), Bab 3 (Bab 2.C, statistik sub-poisson dan antibunching).</p>
+  <p>Fox (2006), Bab 6.1; Gerry dan Knight (2023), Bab 5.4. Menyiapkan konsep efisiensi detektor di Bab 2.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari mencampur normalisasi varians vakum 1/4 dan 1/2 di statistik sub-poisson dan antibunching.</p>
+  <p>Menganggap pelemahan intensitas laser dengan filter netral dapat mengubah cahaya Poisson menjadi sub-Poisson.</p>
   </details>
   <details>
   <summary><h3>D. Efek Efisiensi Detektor eta terhadap Statistik Foton</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 2.D: transformasi distribusi binomial saat foton hilang (eta &lt; 1).</p>
+  <p><strong>Catatan:</strong> Transformasi binomial saat kehilangan foton</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menilai implikasi efek efisiensi detektor eta terhadap statistik foton terhadap statistik foton dan distribusi probabilitas kuantum.</p>
+  <p>Menghitung bagaimana efisiensi detektor eta &lt; 1 menggeser parameter Mandel Q terukur.</p>
   <h4>Poin bahasan</h4>
-  <p>Sorotan Bab 2.D: transformasi distribusi binomial saat foton hilang (eta &lt; 1) disertai uji batas vakum.</p>
+  <p>Model kanal Bernoulli; hubungan n_det = eta n; peluruhan nilai negatif Q menuju nol.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kuadratur X_1, X_2 serta varians menyusun efek efisiensi detektor eta terhadap statistik foton.</p>
+  <p>eta (0 sampai 1): efisiensi kuantum detektor; Q_det = eta Q; varians deteksi eta^2 (Delta n)^2 + eta(1 - eta) n_bar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Skema Bab 2.D: hitung transformasi distribusi binomial saat foton hilang (eta &lt; 1) kemudian cek skala dB.</p>
+  <p>(1) Tentukan nilai Q sumber; (2) kalikan dengan efisiensi optik total eta; (3) hitung F_det = 1 + eta Q.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Foton tunggal ideal (Q = -1) yang dibaca detektor efisiensi eta = 0,40 memiliki parameter Mandel terukur Q_det = eta Q = -0,40. Latihan: Apa yang terjadi pada Q_det saat eta mendekati nol? Jawaban: Mendekati 0 (tampak seperti Poisson klasik).</p>
+  <p>Contoh: Foton tunggal (Q = -1) pada detektor eta = 0,40 memberi Q_det = -0,40 dan F_det = 0,60. Latihan: Hitung Q_det jika eta = 0,75 dan Q = -0,80. Jawaban: -0,60.</p>
   <h4>Batas Cakupan</h4>
-  <p>Efek rugi optik dimodelkan secara linier sederhana pada Bab 2.D.</p>
+  <p>Dibatasi pada statistik hitung foton; dampak rugi optik terhadap squeezing kuadratur dibahas pada Bab 9.E dan Bab 17.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 5; Gerry dan Knight (2023), Bab 3 (Bab 2.D, efek efisiensi detektor eta terhadap statistik foton).</p>
+  <p>Fox (2006), Bab 5.3; Gerry dan Knight (2023), Bab 6.1. Mengantar parameter Mandel Q di Bab 2.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyamakan laser lemah dengan foton tunggal murni pada efek efisiensi detektor eta terhadap statistik foton.</p>
+  <p>Mengira rugi optik hanya menurunkan laju hitung tanpa mengubah sifat nonklasik rasio varians.</p>
   </details>
   <details>
   <summary><h3>E. Parameter Mandel Q dan Pengujian Nonklasikalitas</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 2.E: interpretasi nilai negatif Q terhadap distribusi P Glauber.</p>
+  <p><strong>Catatan:</strong> Kriteria Q &lt; 0</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami parameter mandel q dan pengujian nonklasikalitas di dalam kajian statistik foton dan distribusi probabilitas kuantum.</p>
+  <p>Menggunakan parameter Mandel Q untuk mengklasifikasikan berbagai keadaan cahaya.</p>
   <h4>Poin bahasan</h4>
-  <p>Uraian Bab 2.E memuat interpretasi nilai negatif Q terhadap distribusi P Glauber serta tafsir fisis.</p>
+  <p>Definisi Q = F - 1; kaitan Q negatif dengan singularitas representasi P Glauber.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Fungsi korelasi g^(2)(0) dan Q hadir di parameter mandel q dan pengujian nonklasikalitas.</p>
+  <p>Q = ((Delta n)^2 - n_bar) / n_bar; tak berdimensi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur Bab 2.E: substitusi operator untuk memperoleh interpretasi nilai negatif Q terhadap distribusi P Glauber.</p>
+  <p>(1) Hitung n_bar dan (Delta n)^2; (2) kurangkan n_bar dari varians; (3) bagi dengan n_bar lalu cek tanda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika pulsa diukur memiliki rata-rata 50 foton dan varians 35, maka Q = (35 - 50)/50 = -0,30 membuktikan sifat nonklasik. Latihan: Rentang nilai Q yang mungkin untuk keadaan Fock sempurna? Jawaban: Q = -1.</p>
+  <p>Contoh: Data n_bar = 50 dan varians 35 menghasilkan Q = (35 - 50)/50 = -0,30 (nonklasik). Latihan: Hitung Q untuk keadaan Fock n = 4. Jawaban: -1,0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku pada pendekatan medan elektromagnetik terkuantisasi di Bab 2.E.</p>
+  <p>Tidak mencakup distribusi fase; representasi ruang fase dibahas di Bab 5.</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 5; Gerry dan Knight (2023), Bab 3 (Bab 2.E, parameter mandel q dan pengujian nonklasikalitas).</p>
+  <p>Gerry dan Knight (2023), Bab 5.4; Scully dan Zubairy (1997), Bab 4.2. Menjadi jembatan ke fungsi korelasi Bab 3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Sertakan port vakum beam splitter saat menghitung parameter mandel q dan pengujian nonklasikalitas.</p>
+  <p>Menyimpulkan sumber pasti klasik jika Q &gt;= 0, padahal squeezed vacuum memiliki Q &gt; 0 namun tetap nonklasik.</p>
   </details>
 </details>
 
@@ -257,108 +257,108 @@
 <p><strong>Catatan:</strong> Merumuskan fungsi korelasi orde pertama g^(1) dan orde kedua g^(2).</p>
   <details>
   <summary><h3>A. Fungsi Korelasi Orde Pertama g^(1)(tau)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 3.A: visibilitas frinji interferensi dan waktu koherensi tau_c.</p>
+  <p><strong>Catatan:</strong> Visibilitas frinji dan waktu koherensi</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menilai implikasi fungsi korelasi orde pertama g^(1)(tau) terhadap fungsi korelasi koherensi kuantum glauber.</p>
+  <p>Menentukan derajat koherensi temporal dari fungsi autokorelasi medan listrik.</p>
   <h4>Poin bahasan</h4>
-  <p>Sorotan Bab 3.A: visibilitas frinji interferensi dan waktu koherensi tau_c disertai uji batas vakum.</p>
+  <p>Definisi g^(1)(tau); hubungan dengan visibilitas interferensi Michelson; profil spektral Lorentzian dan Gaussian.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kuadratur X_1, X_2 serta varians menyusun fungsi korelasi orde pertama g^(1)(tau).</p>
+  <p>g^(1)(tau) = &lt;E^-(t) E^+(t+tau)&gt; / &lt;E^-(t) E^+(t)&gt;; waktu koherensi tau_c (s).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Skema Bab 3.A: hitung visibilitas frinji interferensi dan waktu koherensi tau_c kemudian cek skala dB.</p>
+  <p>(1) Ambil bentuk spektrum daya; (2) transformasi Fourier untuk memperoleh g^(1)(tau); (3) baca tau_c pada peluruhan 1/e.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk spektrum Lorentzian lebar garis Delta omega = 1,0e8 rad/s, g^(1)(tau) = exp(-Delta omega |tau| / 2) memberi waktu koherensi orde 20 ns. Latihan: Pada tau = 0, berapa nilai g^(1)(0) untuk mode tunggal? Jawaban: 1,0.</p>
+  <p>Contoh: Garis Lorentzian Delta omega = 1,0e8 rad/s memberi g^(1)(tau) = exp(-5e7 |tau|), sehingga tau_c = 20 ns. Latihan: Berapa |g^(1)(tau)| pada tau = 20 ns? Jawaban: e^-1 = 0,368.</p>
   <h4>Batas Cakupan</h4>
-  <p>Efek rugi optik dimodelkan secara linier sederhana pada Bab 3.A.</p>
+  <p>Dibatasi pada koherensi temporal mode tunggal; tidak membahas koherensi spasial sudut jauh.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 5; Scully dan Zubairy (1997), Bab 4 (Bab 3.A, fungsi korelasi orde pertama g^(1)(tau)).</p>
+  <p>Gerry dan Knight (2023), Bab 5.2; Fox (2006), Bab 4.1. Mengantar korelasi orde kedua di Bab 3.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Sertakan port vakum beam splitter saat menghitung fungsi korelasi orde pertama g^(1)(tau).</p>
+  <p>Mengira g^(1)(tau) membedakan laser ideal dari cahaya termal sempit, padahal keduanya bisa memiliki g^(1) identik.</p>
   </details>
   <details>
   <summary><h3>B. Fungsi Korelasi Orde Kedua g^(2)(tau)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 3.B: relasi normal-ordered &lt;a^dagger(0) a^dagger(tau) a(tau) a(0)&gt; / &lt;n&gt;^2.</p>
+  <p><strong>Catatan:</strong> Korelasi intensitas normal-ordered</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami fungsi korelasi orde kedua g^(2)(tau) di dalam kajian fungsi korelasi koherensi kuantum glauber.</p>
+  <p>Menghitung fungsi korelasi intensitas orde kedua pada keadaan koheren dan termal.</p>
   <h4>Poin bahasan</h4>
-  <p>Uraian Bab 3.B memuat relasi normal-ordered &lt;a^dagger(0) a^dagger(tau) a(tau) a(0)&gt; / &lt;n&gt;^2 serta tafsir fisis.</p>
+  <p>Normal ordering operator a^dagger dan a; interpretasi peluang bersyarat deteksi foton kedua setelah waktu tunda tau.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Fungsi korelasi g^(2)(0) dan Q hadir di fungsi korelasi orde kedua g^(2)(tau).</p>
+  <p>g^(2)(tau) = &lt;a^dagger(t) a^dagger(t+tau) a(t+tau) a(t)&gt; / &lt;a^dagger(t) a(t)&gt;^2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur Bab 3.B: substitusi operator untuk memperoleh relasi normal-ordered &lt;a^dagger(0) a^dagger(tau) a(tau) a(0)&gt; / &lt;n&gt;^2.</p>
+  <p>(1) Susun operator dalam urutan normal; (2) evaluasi nilai harap pada keadaan input; (3) periksa nilai batas di tau = 0 dan tau -&gt; tak hingga.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada sumber termal chaotic, g^(2)(tau) = 1 + |g^(1)(tau)|^2 sehingga g^(2)(0) = 2 dan meluruh ke 1 untuk tau &gt;&gt; tau_c. Latihan: Berapa nilai g^(2)(tau) untuk cahaya koheren pada semua nilai tau? Jawaban: 1,0.</p>
+  <p>Contoh: Pada cahaya koheren |alpha&gt;, a|alpha&gt; = alpha|alpha&gt; sehingga g^(2)(tau) = |alpha|^4 / |alpha|^4 = 1,0 untuk semua tau. Latihan: Hitung g^(2)(0) untuk keadaan Fock |2&gt;. Jawaban: (2 x 1)/4 = 0,50.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku pada pendekatan medan elektromagnetik terkuantisasi di Bab 3.B.</p>
+  <p>Tidak membahas pengukuran eksperimen tiga detektor untuk korelasi orde tiga g^(3).</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 5; Scully dan Zubairy (1997), Bab 4 (Bab 3.B, fungsi korelasi orde kedua g^(2)(tau)).</p>
+  <p>Gerry dan Knight (2023), Bab 5.3; Scully dan Zubairy (1997), Bab 4.1. Berlanjut ke relasi Siegert di Bab 3.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Gunakan 10 log10 untuk rasio varians dalam fungsi korelasi orde kedua g^(2)(tau).</p>
+  <p>Lupa menempatkan operator dalam urutan normal sehingga muncul suku komutator ekstra yang salah.</p>
   </details>
   <details>
   <summary><h3>C. Hubungan Siegert antara g^(1) dan g^(2)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 3.C: syarat keabsahan untuk cahaya Gaussian termal.</p>
+  <p><strong>Catatan:</strong> Syarat cahaya termal Gaussian</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menguasai formulasi hubungan siegert antara g^(1) dan g^(2) pada topik fungsi korelasi koherensi kuantum glauber.</p>
+  <p>Menghubungkan koherensi medan orde pertama dengan korelasi intensitas untuk cahaya termal.</p>
   <h4>Poin bahasan</h4>
-  <p>Materi Bab 3.C membahas syarat keabsahan untuk cahaya Gaussian termal dengan verifikasi metrik.</p>
+  <p>Penurunan g^(2)(tau) = 1 + |g^(1)(tau)|^2; batas atas g^(2)(0) = 2; kegagalan pada cahaya non-Gaussian.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter squeezing r dan efisiensi eta mengatur hubungan siegert antara g^(1) dan g^(2).</p>
+  <p>g^(1)(tau) (kompleks); g^(2)(tau) (riil tak negatif); asumsi statistik Gaussian sirkular.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Metode Bab 3.C: uji prediksi syarat keabsahan untuk cahaya Gaussian termal terhadap shot noise.</p>
+  <p>(1) Pastikan sumber bersifat termal Gaussian; (2) hitung |g^(1)(tau)|^2; (3) tambahkan 1 untuk mendapatkan g^(2)(tau).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Saat |g^(1)(tau)| = 0,60 pada sumber termal, relasi Siegert memprediksi g^(2)(tau) = 1 + 0,36 = 1,36. Latihan: Apakah relasi Siegert berlaku pada sumber foton tunggal? Jawaban: Tidak, karena statistiknya tidak Gaussian.</p>
+  <p>Contoh: Ketika |g^(1)(tau)| = 0,60 pada lampu termal terfilter, relasi Siegert memberi g^(2)(tau) = 1 + 0,36 = 1,36. Latihan: Berapa |g^(1)(tau)| jika g^(2)(tau) = 1,25? Jawaban: 0,50.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup teleportasi kuantum penuh pada Bab 3.C.</p>
+  <p>Hanya berlaku untuk sumber termal kacau; gagal pada cahaya koheren maupun foton tunggal.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 5; Scully dan Zubairy (1997), Bab 4 (Bab 3.C, hubungan siegert antara g^(1) dan g^(2)).</p>
+  <p>Fox (2006), Bab 5.2; Gerry dan Knight (2023), Bab 5.3. Memperjelas beda bunching vs antibunching di Bab 3.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Perhatikan efek redaman optik eta terhadap hubungan siegert antara g^(1) dan g^(2).</p>
+  <p>Menerapkan relasi Siegert pada pulsa laser koheren sehingga keliru memprediksi g^(2)(0) = 2.</p>
   </details>
   <details>
   <summary><h3>D. Photon Bunching vs Photon Antibunching</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 3.D: analisis tanda kemiringan awal dg^(2)/dtau di tau = 0.</p>
+  <p><strong>Catatan:</strong> Tanda kemiringan awal di tau = 0</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menganalisis dasar fisis photon bunching vs photon antibunching untuk fungsi korelasi koherensi kuantum glauber.</p>
+  <p>Membedakan kecenderungan foton tiba berkelompok dari foton tiba terpisah.</p>
   <h4>Poin bahasan</h4>
-  <p>Fokus Bab 3.D mencakup analisis tanda kemiringan awal dg^(2)/dtau di tau = 0 dan kendala eksperimen.</p>
+  <p>Bunching: g^(2)(0) &gt; g^(2)(tau); antibunching: g^(2)(0) &lt; g^(2)(tau); contoh fluoresensi atom tunggal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Energi foton hbar omega membentuk photon bunching vs photon antibunching.</p>
+  <p>Turunan awal dg^(2)/dtau saat tau -&gt; 0+; waktu pemulihan atom tau_1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap Bab 3.D: turunkan analisis tanda kemiringan awal dg^(2)/dtau di tau = 0 lalu periksa normalisasi.</p>
+  <p>(1) Evaluasi g^(2)(0); (2) bandingkan dengan limit tak hingga (= 1); (3) periksa tanda kemiringan kurva dekat tau = 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada emisi fluoresensi resonansi atom tunggal, g^(2)(0) = 0 dan naik menuju 1 seiring waktu pemompaan ulang atom, ciri khas antibunching. Latihan: Berapa ambang batas g^(2)(0) yang menandai pemancar foton tunggal murni di lab? Jawaban: g^(2)(0) &lt; 0,5.</p>
+  <p>Contoh: Atom tunggal terpicu memberi g^(2)(tau) = 1 - e^(-gamma tau); dengan gamma = 1,0e8 s^-1, di tau = 10 ns nilai g^(2) = 0,632. Latihan: Berapa nilai g^(2)(0) ideal pemancar dua tingkat? Jawaban: 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus Bab 3.D pada rezim optika kuantum mode tunggal/dua mode.</p>
+  <p>Pembahasan rinci sumber foton tunggal titik kuantum dilanjutkan pada Bab 13.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 5; Scully dan Zubairy (1997), Bab 4 (Bab 3.D, photon bunching vs photon antibunching).</p>
+  <p>Fox (2006), Bab 6.2; Gerry dan Knight (2023), Bab 5.4. Menuju setup eksperimen HBT di Bab 3.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari mencampur normalisasi varians vakum 1/4 dan 1/2 di photon bunching vs photon antibunching.</p>
+  <p>Menganggap g^(2)(0) &lt; 1 selalu otomatis berarti antibunching tanpa memeriksa apakah kurva naik di sekitar tau = 0.</p>
   </details>
   <details>
   <summary><h3>E. Pengukuran g^(2)(0) dengan Hanbury Brown-Twiss</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 3.E: koreksi latar gelap (dark counts) pada detektor avalanche.</p>
+  <p><strong>Catatan:</strong> Interferometer intensitas dua detektor</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memverifikasi sifat pengukuran g^(2)(0) dengan hanbury brown-twiss sepanjang fungsi korelasi koherensi kuantum glauber.</p>
+  <p>Menjelaskan prinsip kerja dan koreksi latar gelap pada setup Hanbury Brown-Twiss.</p>
   <h4>Poin bahasan</h4>
-  <p>Bahasan Bab 3.E menelaah koreksi latar gelap (dark counts) pada detektor avalanche secara kuantitatif.</p>
+  <p>Beam splitter 50:50 membagi berkas ke dua APD; histogram selisih waktu tiba; koreksi dark count.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Operator a, a_dagger, dan n melandasi pengukuran g^(2)(0) dengan hanbury brown-twiss.</p>
+  <p>Laju koinsidensi N_c(tau); rasio puncak terhadap lantai tak hingga; dark count rate (DCR).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah Bab 3.E: evaluasi koreksi latar gelap (dark counts) pada detektor avalanche pada kondisi batas.</p>
+  <p>(1) Bagi cahaya dengan BS 50:50; (2) catat selisih waktu start-stop dua detektor; (3) normalisasi jumlah koinsidensi di tau = 0 terhadap tau &gt;&gt; tau_c.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dengan dua detektor APD dan beam splitter 50:50, rasio koinsidensi di tau = 0 dibanding tau jauh memberi g^(2)(0) = 0,12 untuk quantum dot. Latihan: Mengapa beam splitter dibutuhkan dalam eksperimen HBT? Jawaban: Untuk menghindari waktu mati (dead time) satu detektor.</p>
+  <p>Contoh: Jika koinsidensi di tau = 0 tercatat 24 klik dan rata-rata pada tau jauh 200 klik, maka g^(2)(0) = 24/200 = 0,12 (&lt; 0,5, foton tunggal). Latihan: Berapa g^(2)(0) jika tercatat 180 klik pada lantai 100? Jawaban: 1,80 (bunched).</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya membahas fisika cahaya nonklasik tanpa protokol QKD penuh di Bab 3.E.</p>
+  <p>Pengaruh waktu jitter dan PNR dibahas lebih dalam pada Bab 15.D-15.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 5; Scully dan Zubairy (1997), Bab 4 (Bab 3.E, pengukuran g^(2)(0) dengan hanbury brown-twiss).</p>
+  <p>Fox (2006), Bab 6.2; Gerry dan Knight (2023), Bab 5.4. Membuka kajian beam splitter di Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyamakan laser lemah dengan foton tunggal murni pada pengukuran g^(2)(0) dengan hanbury brown-twiss.</p>
+  <p>Memakai satu detektor saja untuk mengukur g^(2)(0) sehingga gagal menangkap pasangan foton selama waktu mati (dead time).</p>
   </details>
 </details>
 
@@ -367,108 +367,108 @@
 <p><strong>Catatan:</strong> Memodelkan elemen optik pasif utama sebagai transformasi uniter dua mode.</p>
   <details>
   <summary><h3>A. Matriks Transformasi Uniter Beam Splitter 50:50</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 4.A: masukan port vakum yang wajib ikut dikuantisasi.</p>
+  <p><strong>Catatan:</strong> Peran port vakum masuk</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menganalisis dasar fisis matriks transformasi uniter beam splitter 50:50 untuk beam splitter dan interferometri kuantum.</p>
+  <p>Menurunkan aturan transformasi operator masuk ke operator keluar pada beam splitter simetris.</p>
   <h4>Poin bahasan</h4>
-  <p>Fokus Bab 4.A mencakup masukan port vakum yang wajib ikut dikuantisasi dan kendala eksperimen.</p>
+  <p>Syarat unitaritas mempertahankan relasi komutasi; beda fase pi/2 antara pantul dan terus; masuknya fluktuasi vakum.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Energi foton hbar omega membentuk matriks transformasi uniter beam splitter 50:50.</p>
+  <p>Operator masuk a_in, b_in; keluar a_out, b_out; transmitansi T = |t|^2 dan reflektansi R = |r|^2 dengan R + T = 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap Bab 4.A: turunkan masukan port vakum yang wajib ikut dikuantisasi lalu periksa normalisasi.</p>
+  <p>(1) Tulis a_out = (a_in + i b_in)/sqrt(2); (2) tulis b_out = (i a_in + b_in)/sqrt(2); (3) verifikasi [a_out, a_out^dagger] = 1 dan [a_out, b_out^dagger] = 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk beam splitter 50:50, a_out = (a_in + i b_in)/sqrt(2) dan b_out = (i a_in + b_in)/sqrt(2) menjaga [a_out, a_out^dagger] = 1. Latihan: Mengapa port kosong b_in tidak boleh diabaikan dalam mekanika kuantum? Jawaban: Karena akan melanggar relasi komutasi operator.</p>
+  <p>Contoh: Jika |1,0&gt; masuk ke BS 50:50, keluaran menjadi (|1,0&gt; + i|0,1&gt;)/sqrt(2) dengan peluang 0,50 di tiap port. Latihan: Untuk BS tak simetris T = 0,80 dan R = 0,20, berapa peluang foton terdeteksi di port transmisi? Jawaban: 0,80.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus Bab 4.A pada rezim optika kuantum mode tunggal/dua mode.</p>
+  <p>Rugi penyerapan kaca BS dimodelkan terpisah pada Bab 4.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 6; Fox (2006), Bab 6 (Bab 4.A, matriks transformasi uniter beam splitter 50:50).</p>
+  <p>Gerry dan Knight (2023), Bab 6.2; Fox (2006), Bab 6.3. Dipakai langsung pada efek HOM di Bab 4.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyamakan laser lemah dengan foton tunggal murni pada matriks transformasi uniter beam splitter 50:50.</p>
+  <p>Mengabaikan port kosong b_in sehingga melanggar relasi komutasi operator [a_out, a_out^dagger] = 1.</p>
   </details>
   <details>
   <summary><h3>B. Efek Hong-Ou-Mandel (HOM Dip)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 4.B: interferensi destruktif dua foton identik keluar bersamaan.</p>
+  <p><strong>Catatan:</strong> Interferensi dua foton identik</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memverifikasi sifat efek hong-ou-mandel (hom dip) sepanjang beam splitter dan interferometri kuantum.</p>
+  <p>Membuktikan lenyapnya koinsidensi keluaran saat dua foton tak terbedakan bertemu di BS 50:50.</p>
   <h4>Poin bahasan</h4>
-  <p>Bahasan Bab 4.B menelaah interferensi destruktif dua foton identik keluar bersamaan secara kuantitatif.</p>
+  <p>Pembatalan amplitudo refleksi-refleksi terhadap transmisi-transmisi; keadaan NOON (|2,0&gt; + |0,2&gt;)/sqrt(2); visibilitas dip.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Operator a, a_dagger, dan n melandasi efek hong-ou-mandel (hom dip).</p>
+  <p>Visibilitas V = (R_max - R_min) / R_max; keterlambatan waktu tiba delta tau.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah Bab 4.B: evaluasi interferensi destruktif dua foton identik keluar bersamaan pada kondisi batas.</p>
+  <p>(1) Masukkan |1,1&gt; = a_in^dagger b_in^dagger |0&gt;; (2) substitusikan transformasi BS 50:50; (3) batalkan suku a_out^dagger b_out^dagger yang saling berlawanan tanda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dua foton tak terbedakan yang masuk bersamaan di dua port BS 50:50 menghasilkan keadaan (|2,0&gt; + |0,2&gt;)/sqrt(2) sehingga koinsidensi turun ke nol. Latihan: Apa syarat agar visibilitas HOM dip mendekati 100%? Jawaban: Polarisasi, frekuensi, waktu tiba, dan mode spasial kedua foton wajib identik.</p>
+  <p>Contoh: Koinsidensi jauh R_max = 1000 cps turun ke R_min = 40 cps saat tunda nol sehingga visibilitas HOM adalah (1000 - 40)/1000 = 0,96 (96%). Latihan: Jika R_min = 250 cps pada R_max = 1000 cps, berapa visibilitasnya? Jawaban: 0,75 (75%).</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya membahas fisika cahaya nonklasik tanpa protokol QKD penuh di Bab 4.B.</p>
+  <p>Tidak mengulas pemakaian efek HOM untuk gerbang CNOT fotonik pada komputasi kuantum.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 6; Fox (2006), Bab 6 (Bab 4.B, efek hong-ou-mandel (hom dip)).</p>
+  <p>Gerry dan Knight (2023), Bab 6.3; Fox (2006), Bab 6.4. Menuju interferometer Mach-Zehnder di Bab 4.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Sertakan port vakum beam splitter saat menghitung efek hong-ou-mandel (hom dip).</p>
+  <p>Mengira dua foton selalu keluar terpisah seperti kelereng klasik jika masuk dari port berbeda.</p>
   </details>
   <details>
   <summary><h3>C. Interferometer Mach-Zehnder dengan Satu Foton</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 4.C: probabilitas deteksi P_1 = cos^2(phi/2) dan P_2 = sin^2(phi/2).</p>
+  <p><strong>Catatan:</strong> Interferensi amplitudo jalur tunggal</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menilai implikasi interferometer mach-zehnder dengan satu foton terhadap beam splitter dan interferometri kuantum.</p>
+  <p>Menghitung probabilitas deteksi di kedua port keluaran Mach-Zehnder sebagai fungsi beda fase.</p>
   <h4>Poin bahasan</h4>
-  <p>Sorotan Bab 4.C: probabilitas deteksi P_1 = cos^2(phi/2) dan P_2 = sin^2(phi/2) disertai uji batas vakum.</p>
+  <p>Transformasi BS1, pergeseran fase e^(i phi n), dan BS2; komplementaritas informasi jalur dan frinji.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kuadratur X_1, X_2 serta varians menyusun interferometer mach-zehnder dengan satu foton.</p>
+  <p>Beda fase phi (rad); probabilitas P_1 = cos^2(phi/2) dan P_2 = sin^2(phi/2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Skema Bab 4.C: hitung probabilitas deteksi P_1 = cos^2(phi/2) dan P_2 = sin^2(phi/2) kemudian cek skala dB.</p>
+  <p>(1) Transformasikan operator melalui BS pertama; (2) terapkan geser fase e^(i phi n) pada satu lengan; (3) transformasikan melalui BS kedua lalu hitung nilai harap &lt;n_1&gt; dan &lt;n_2&gt;.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Saat beda fase phi = pi/3 (60 derajat), probabilitas foton keluar di port 1 adalah cos^2(30 derajat) = 0,75 dan di port 2 adalah 0,25. Latihan: Jika salah satu jalur ditutup oleh detektor mana-jalur, apa yang terjadi pada frinji? Jawaban: Pola interferensi hilang menjadi 50:50.</p>
+  <p>Contoh: Pada beda fase phi = pi/3 (60 derajat), P_1 = cos^2(30 derajat) = 0,75 dan P_2 = sin^2(30 derajat) = 0,25. Latihan: Hitung P_1 dan P_2 pada phi = pi/2. Jawaban: Keduanya 0,50.</p>
   <h4>Batas Cakupan</h4>
-  <p>Efek rugi optik dimodelkan secara linier sederhana pada Bab 4.C.</p>
+  <p>Terbatas pada satu foton murni; batas presisi multi-foton dikaji pada Bab 4.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 6; Fox (2006), Bab 6 (Bab 4.C, interferometer mach-zehnder dengan satu foton).</p>
+  <p>Gerry dan Knight (2023), Bab 6.4; Fox (2006), Bab 6.5. Melengkapi batas sensitivitas fase Bab 4.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Gunakan 10 log10 untuk rasio varians dalam interferometer mach-zehnder dengan satu foton.</p>
+  <p>Menghitung probabilitas port sebagai cos(phi) alih-alih cos^2(phi/2) sehingga muncul nilai negatif tak fisis.</p>
   </details>
   <details>
   <summary><h3>D. Batas Kuantum Standar (SQL) pada Fase Interferometer</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 4.D: skala ketidakpastian fase Delta phi = 1/sqrt(N) untuk keadaan koheren.</p>
+  <p><strong>Catatan:</strong> Skala ketidakpastian 1/sqrt(N)</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami batas kuantum standar (sql) pada fase interferometer di dalam kajian beam splitter dan interferometri kuantum.</p>
+  <p>Menurunkan batas presisi fase minimum untuk cahaya koheren dalam interferometer.</p>
   <h4>Poin bahasan</h4>
-  <p>Uraian Bab 4.D memuat skala ketidakpastian fase Delta phi = 1/sqrt(N) untuk keadaan koheren serta tafsir fisis.</p>
+  <p>Propagasi kesalahan dari varians foton Poisson; perbandingan SQL (1/sqrt(N)) terhadap batas Heisenberg (1/N).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Fungsi korelasi g^(2)(0) dan Q hadir di batas kuantum standar (sql) pada fase interferometer.</p>
+  <p>Delta phi (rad): ketidakpastian fase; N = &lt;n&gt; rata-rata jumlah foton per pengukuran.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur Bab 4.D: substitusi operator untuk memperoleh skala ketidakpastian fase Delta phi = 1/sqrt(N) untuk keadaan koheren.</p>
+  <p>(1) Nyatakan intensitas keluar I(phi) = I_0 sin^2(phi/2); (2) hitung turunan |dI/dphi|; (3) bagi simpangan baku Delta I = sqrt(N) dengan |dI/dphi|.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dengan N = 1,0e4 foton koheren, ketidakpastian fase SQL adalah 1/100 = 0,010 rad. Latihan: Berapa N yang diperlukan agar Delta phi turun menjadi 1,0e-3 rad? Jawaban: 1,0e6 foton.</p>
+  <p>Contoh: Dengan N = 1,0e4 foton koheren, Delta phi_SQL = 1/sqrt(1e4) = 0,010 rad. Latihan: Berapa N yang dibutuhkan agar Delta phi_SQL = 0,001 rad? Jawaban: 1,0e6 foton.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku pada pendekatan medan elektromagnetik terkuantisasi di Bab 4.D.</p>
+  <p>Peningkatan melewati SQL dengan squeezing dibahas pada Bab 9 dan Bab 12.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 6; Fox (2006), Bab 6 (Bab 4.D, batas kuantum standar (sql) pada fase interferometer).</p>
+  <p>Gerry dan Knight (2023), Bab 11.2; Fox (2006), Bab 7.5. Terhubung ke model rugi BS di Bab 4.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Perhatikan efek redaman optik eta terhadap batas kuantum standar (sql) pada fase interferometer.</p>
+  <p>Mengira menaikkan daya 2 kali melipatgandakan presisi fase, padahal hanya meningkat faktor sqrt(2).</p>
   </details>
   <details>
   <summary><h3>E. Kompensasi Kerugian Beam Splitter dengan Model Kanal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 4.E: pemodelan absorpsi sebagai beam splitter fiktif ke mode lingkungan.</p>
+  <p><strong>Catatan:</strong> Model absorpsi sebagai BS fiktif</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menguasai formulasi kompensasi kerugian beam splitter dengan model kanal pada topik beam splitter dan interferometri kuantum.</p>
+  <p>Memodelkan rugi optik linier menggunakan beam splitter fiktif yang mencampur derau vakum.</p>
   <h4>Poin bahasan</h4>
-  <p>Materi Bab 4.E membahas pemodelan absorpsi sebagai beam splitter fiktif ke mode lingkungan dengan verifikasi metrik.</p>
+  <p>Transmitansi T = eta; pencampuran mode lingkungan |0&gt;_env; konsekuensi terhadap SNR dan kemurnian keadaan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter squeezing r dan efisiensi eta mengatur kompensasi kerugian beam splitter dengan model kanal.</p>
+  <p>Transmitansi eta (0 sampai 1); operator lingkungan c_in dalam keadaan vakum.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Metode Bab 4.E: uji prediksi pemodelan absorpsi sebagai beam splitter fiktif ke mode lingkungan terhadap shot noise.</p>
+  <p>(1) Tulis a_out = sqrt(eta) a_in + sqrt(1 - eta) c_in; (2) hitung &lt;n_out&gt; = eta &lt;n_in&gt;; (3) hitung varians keluaran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: BS dengan transmitansi T = 0,80 meneruskan sinyal sebesar 0,80 dan mencampur derau vakum sebesar 0,20 ke keluaran. Latihan: Apakah kerugian optik selalu menghancurkan sifat squeezing? Jawaban: Melemahkan squeezing menuju batas vakum.</p>
+  <p>Contoh: Berkas n_bar = 10 melewati filter T = 0,80 memberi &lt;n_out&gt; = 8,0 foton dengan kontribusi mode vakum 20%. Latihan: Hitung &lt;n_out&gt; jika dua filter T = 0,80 dipasang seri. Jawaban: 6,4 foton.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup teleportasi kuantum penuh pada Bab 4.E.</p>
+  <p>Model ini diterapkan lebih lanjut pada rugi squeezing di Bab 9.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 6; Fox (2006), Bab 6 (Bab 4.E, kompensasi kerugian beam splitter dengan model kanal).</p>
+  <p>Gerry dan Knight (2023), Bab 8.2; Scully dan Zubairy (1997), Bab 8. Menutup Blok I dengan representasi ruang fase Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari mencampur normalisasi varians vakum 1/4 dan 1/2 di kompensasi kerugian beam splitter dengan model kanal.</p>
+  <p>Hanya mengalikan sinyal dengan sqrt(eta) tanpa menambahkan suku derau vakum sqrt(1 - eta) c_in.</p>
   </details>
 </details>
 
@@ -477,108 +477,108 @@
 <p><strong>Catatan:</strong> Menggambarkan keadaan cahaya menggunakan fungsi kuasi-probabilitas.</p>
   <details>
   <summary><h3>A. Fungsi Wigner W(x, p) untuk Vakum dan Koheren</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 5.A: distribusi Gaussian positif di ruang fase.</p>
+  <p><strong>Catatan:</strong> Distribusi Gaussian positif</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami fungsi wigner w(x, p) untuk vakum dan koheren di dalam kajian representasi ruang fase: wigner, p, dan q.</p>
+  <p>Mengevaluasi bentuk analitik fungsi Wigner untuk keadaan vakum dan keadaan koheren.</p>
   <h4>Poin bahasan</h4>
-  <p>Uraian Bab 5.A memuat distribusi Gaussian positif di ruang fase serta tafsir fisis.</p>
+  <p>Fungsi Wigner riil namun dapat bernilai negatif pada keadaan non-Gaussian; distribusi marginal memberi probabilitas kuadratur.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Fungsi korelasi g^(2)(0) dan Q hadir di fungsi wigner w(x, p) untuk vakum dan koheren.</p>
+  <p>W(x, p) pada ruang fase tak berdimensi; pusat (x_0, p_0); integral total int W dx dp = 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur Bab 5.A: substitusi operator untuk memperoleh distribusi Gaussian positif di ruang fase.</p>
+  <p>(1) Masukkan keadaan vakum ke rumus W(x, p) = (1/pi) exp(-(x^2 + p^2)); (2) geser pusat sebesar (sqrt(2) Re alpha, sqrt(2) Im alpha) untuk keadaan koheren; (3) verifikasi marginal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Fungsi Wigner keadaan koheren berpusat di (alpha_r, alpha_i) dengan lebar tetap seperti vakum di semua sudut fase. Latihan: Apa ciri utama fungsi Wigner keadaan Fock |1&gt;? Jawaban: Memiliki nilai negatif di dekat titik asal.</p>
+  <p>Contoh: Pada keadaan vakum di titik asal (0,0), W(0,0) = 1/pi = 0,3183; pada jari-jari r = 1, nilainya turun menjadi 0,3183 e^-1 = 0,1171. Latihan: Berapa nilai puncak W untuk keadaan Fock |1&gt; di titik asal? Jawaban: -1/pi = -0,3183.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku pada pendekatan medan elektromagnetik terkuantisasi di Bab 5.A.</p>
+  <p>Detail tomografi pengukuran Wigner dibahas pada Bab 5.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 3.6; Scully dan Zubairy (1997), Bab 3 (Bab 5.A, fungsi wigner w(x, p) untuk vakum dan koheren).</p>
+  <p>Gerry dan Knight (2023), Bab 3.6; Scully dan Zubairy (1997), Bab 3.3. Berlanjut ke fungsi P di Bab 5.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari mencampur normalisasi varians vakum 1/4 dan 1/2 di fungsi wigner w(x, p) untuk vakum dan koheren.</p>
+  <p>Menganggap fungsi Wigner adalah distribusi probabilitas klasik biasa padahal dapat bernilai negatif.</p>
   </details>
   <details>
   <summary><h3>B. Representasi P Glauber-Sudarshan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 5.B: kriteria nonklasikalitas ketika P menjadi singular atau negatif.</p>
+  <p><strong>Catatan:</strong> Kriteria nonklasikalitas P</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menguasai formulasi representasi p glauber-sudarshan pada topik representasi ruang fase: wigner, p, dan q.</p>
+  <p>Menjelaskan penguraian matriks densitas rho dalam basis keadaan koheren diagonal.</p>
   <h4>Poin bahasan</h4>
-  <p>Materi Bab 5.B membahas kriteria nonklasikalitas ketika P menjadi singular atau negatif dengan verifikasi metrik.</p>
+  <p>Bentuk rho = int P(alpha) |alpha&gt;&lt;alpha| d^2 alpha; sifat positif untuk cahaya klasik dan singular untuk cahaya kuantum.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter squeezing r dan efisiensi eta mengatur representasi p glauber-sudarshan.</p>
+  <p>P(alpha): fungsi kuasi-probabilitas Glauber-Sudarshan; distribusi delta Dirac pada laser ideal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Metode Bab 5.B: uji prediksi kriteria nonklasikalitas ketika P menjadi singular atau negatif terhadap shot noise.</p>
+  <p>(1) Uji apakah rho dapat ditulis sebagai campuran cembung |alpha&gt;&lt;alpha|; (2) periksa kenegatifan P; (3) tandai keadaan sebagai nonklasik jika P negatif atau lebih singular dari delta.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk cahaya termal dan koheren, P(alpha) selalu non-negatif seperti distribusi klasik; untuk squeezed state, P tidak lagi berupa fungsi positif biasa. Latihan: Keadaan mana yang memiliki P(alpha) berupa fungsi delta Dirac tunggal? Jawaban: Keadaan koheren |alpha&gt;.</p>
+  <p>Contoh: Untuk cahaya termal n_bar = 2,0, P(alpha) = (1/(pi n_bar)) exp(-|alpha|^2 / n_bar) sehingga puncak di alpha = 0 bernilai 1/(2pi) = 0,1592. Latihan: Hitung puncak P(0) termal untuk n_bar = 5,0. Jawaban: 1/(5pi) = 0,0637.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup teleportasi kuantum penuh pada Bab 5.B.</p>
+  <p>Tidak mengulas perhitungan distribusi P teregularisasi untuk simulasi numerik kompleks.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 3.6; Scully dan Zubairy (1997), Bab 3 (Bab 5.B, representasi p glauber-sudarshan).</p>
+  <p>Gerry dan Knight (2023), Bab 3.5; Scully dan Zubairy (1997), Bab 3.1. Berbanding terbalik dengan fungsi Q di Bab 5.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyamakan laser lemah dengan foton tunggal murni pada representasi p glauber-sudarshan.</p>
+  <p>Menganggap P(alpha) selalu dapat digambarkan sebagai kurva mulus seperti Gaussian pada keadaan Fock atau squeezed.</p>
   </details>
   <details>
   <summary><h3>C. Fungsi Q Husimi yang Selalu Positif</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 5.C: definisi Q(alpha) = (1/pi)|&lt;alpha|psi&gt;|^2 dan pelebaran ketidakpastian.</p>
+  <p><strong>Catatan:</strong> Pengukuran heterodin langsung</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menganalisis dasar fisis fungsi q husimi yang selalu positif untuk representasi ruang fase: wigner, p, dan q.</p>
+  <p>Menghitung fungsi Q Husimi sebagai tumpang tindih langsung dengan keadaan koheren.</p>
   <h4>Poin bahasan</h4>
-  <p>Fokus Bab 5.C mencakup definisi Q(alpha) = (1/pi)|&lt;alpha|psi&gt;|^2 dan pelebaran ketidakpastian dan kendala eksperimen.</p>
+  <p>Sifat selalu riil dan non-negatif; pelebaran ketidakpastian akibat konvolusi Gaussian dengan vakum.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Energi foton hbar omega membentuk fungsi q husimi yang selalu positif.</p>
+  <p>Q(alpha) = (1/pi) |&lt;alpha|psi&gt;|^2; batas nilai 0 &lt;= Q(alpha) &lt;= 1/pi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap Bab 5.C: turunkan definisi Q(alpha) = (1/pi)|&lt;alpha|psi&gt;|^2 dan pelebaran ketidakpastian lalu periksa normalisasi.</p>
+  <p>(1) Hitung inner product &lt;alpha|psi&gt;; (2) kuadratkan modulusnya; (3) bagi dengan pi lalu integralkan untuk cek normalisasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Fungsi Q selalu real dan non-negatif sehingga mudah diukur melalui deteksi heterodin, meski resolusinya terhalus oleh fluktuasi vakum. Latihan: Berapa nilai puncak Q(0) untuk keadaan vakum |0&gt;? Jawaban: 1/pi ~ 0,3183.</p>
+  <p>Contoh: Pada keadaan Fock |1&gt;, Q(alpha) = (1/pi) |alpha|^2 exp(-|alpha|^2) mencapai puncak pada |alpha| = 1 sebesar 1/(pi e) = 0,1171. Latihan: Berapa nilai Q(0) untuk keadaan Fock |1&gt;? Jawaban: 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus Bab 5.C pada rezim optika kuantum mode tunggal/dua mode.</p>
+  <p>Resolusi negatif Wigner tidak terlihat langsung pada fungsi Q karena sudah terhalus.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 3.6; Scully dan Zubairy (1997), Bab 3 (Bab 5.C, fungsi q husimi yang selalu positif).</p>
+  <p>Gerry dan Knight (2023), Bab 3.5; Scully dan Zubairy (1997), Bab 3.2. Membuka visualisasi elips squeezing di Bab 5.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Sertakan port vakum beam splitter saat menghitung fungsi q husimi yang selalu positif.</p>
+  <p>Mencoba mengidentifikasi sifat nonklasik hanya dari tanda negatif fungsi Q (mustahil karena Q &gt;= 0).</p>
   </details>
   <details>
   <summary><h3>D. Visualisasi Squeezed State sebagai Elips</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 5.D: sumbu minor tertekan e^-r dan sumbu mayor memanjang e^+r.</p>
+  <p><strong>Catatan:</strong> Sumbu minor tertekan</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memverifikasi sifat visualisasi squeezed state sebagai elips sepanjang representasi ruang fase: wigner, p, dan q.</p>
+  <p>Menggambarkan penyempitan satu sumbu kuadratur sambil menjaga luas elips ruang fase.</p>
   <h4>Poin bahasan</h4>
-  <p>Bahasan Bab 5.D menelaah sumbu minor tertekan e^-r dan sumbu mayor memanjang e^+r secara kuantitatif.</p>
+  <p>Rasio sumbu e^-r dan e^+r; orientasi sudut fase theta/2; perbandingan terhadap lingkaran vakum.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Operator a, a_dagger, dan n melandasi visualisasi squeezed state sebagai elips.</p>
+  <p>Sumbu minor Delta X_1 = (1/2) e^-r; sumbu mayor Delta X_2 = (1/2) e^+r; luas elips pi Delta X_1 Delta X_2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah Bab 5.D: evaluasi sumbu minor tertekan e^-r dan sumbu mayor memanjang e^+r pada kondisi batas.</p>
+  <p>(1) Hitung faktor squeezing r dari target dB; (2) skalakan sumbu minor dengan e^-r dan sumbu mayor dengan e^+r; (3) putar elips sebesar theta/2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dengan r = 0,693 (e^r = 2), sumbu varians tertekan menyusut faktor 4 (-6 dB) sementara sumbu ortogonal melebar faktor 4 (+6 dB). Latihan: Apakah luas elips ketidakpastian berubah pada squeezing murni? Jawaban: Tetap konstan memenuhi batas minimum Heisenberg.</p>
+  <p>Contoh: Pada squeezing 6,02 dB (e^2r = 4, r = 0,693), Delta X_1 menyusut dari 0,50 menjadi 0,25 dan Delta X_2 melebar menjadi 1,00. Latihan: Hitung luas elips pi Delta X_1 Delta X_2 tersebut. Jawaban: 0,25 pi (tetap sama dengan vakum).</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya membahas fisika cahaya nonklasik tanpa protokol QKD penuh di Bab 5.D.</p>
+  <p>Persamaan operator squeezing S(xi) diturunkan lengkap pada Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 3.6; Scully dan Zubairy (1997), Bab 3 (Bab 5.D, visualisasi squeezed state sebagai elips).</p>
+  <p>Gerry dan Knight (2023), Bab 7.1; Fox (2006), Bab 7.2. Mengantar rekonstruksi tomografi di Bab 5.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Gunakan 10 log10 untuk rasio varians dalam visualisasi squeezed state sebagai elips.</p>
+  <p>Menggambar kedua sumbu elips menyusut secara bersamaan, yang melanggar batas ketidakpastian Heisenberg.</p>
   </details>
   <details>
   <summary><h3>E. Tomografi Optik Kuantum Dasar</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 5.E: rekonstruksi fungsi Wigner melalui transformasi Radon terbalik.</p>
+  <p><strong>Catatan:</strong> Transformasi Radon terbalik</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menilai implikasi tomografi optik kuantum dasar terhadap representasi ruang fase: wigner, p, dan q.</p>
+  <p>Menjelaskan rekonstruksi fungsi Wigner dari data pengukuran homodin pada banyak sudut fase.</p>
   <h4>Poin bahasan</h4>
-  <p>Sorotan Bab 5.E: rekonstruksi fungsi Wigner melalui transformasi Radon terbalik disertai uji batas vakum.</p>
+  <p>Histograms kuadratur P(X_theta); proyeksi garis ruang fase; transformasi filtered back-projection.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kuadratur X_1, X_2 serta varians menyusun tomografi optik kuantum dasar.</p>
+  <p>Sudut fase LO theta (0 sampai pi); distribusi marginal P(X_theta) = int W(x, p) dp'.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Skema Bab 5.E: hitung rekonstruksi fungsi Wigner melalui transformasi Radon terbalik kemudian cek skala dB.</p>
+  <p>(1) Pindai sudut fase LO dalam puluhan langkah; (2) rekam histogram arus selisih homodin; (3) terapkan invers transformasi Radon untuk membangun peta W(x, p).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Data histogram kuadratur dari banyak sudut fase lokal oscillator theta diubah secara komputasi menjadi peta W(x, p). Latihan: Minimal berapa sudut fase yang diukur agar rekonstruksi elips akurat? Jawaban: Puluhan sudut fase merata dari 0 sampai pi.</p>
+  <p>Contoh: Dengan 18 langkah sudut terpisah 10 derajat (0 sampai 170 derajat) dan 10.000 sampel per sudut, total akuisisi mencapai 180.000 titik data. Latihan: Berapa lebar langkah sudut jika digunakan 36 sudut merata pada rentang [0, pi)? Jawaban: 5 derajat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Efek rugi optik dimodelkan secara linier sederhana pada Bab 5.E.</p>
+  <p>Tidak membahas estimasi maximum likelihood (MLE) komputasi lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 3.6; Scully dan Zubairy (1997), Bab 3 (Bab 5.E, tomografi optik kuantum dasar).</p>
+  <p>Gerry dan Knight (2023), Bab 7.4; Fox (2006), Bab 7.4. Menutup Blok I sebelum masuk ke Blok II Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Perhatikan efek redaman optik eta terhadap tomografi optik kuantum dasar.</p>
+  <p>Hanya mengukur pada dua sudut ortogonal (0 dan 90 derajat) sehingga gagal mendeteksi elips miring.</p>
   </details>
 </details>
 
@@ -586,109 +586,109 @@
 <summary><h2>Bab 6: Keadaan Koheren dan Operator Pergeseran</h2></summary>
 <p><strong>Catatan:</strong> Menurunkan sifat dasar eigenstate operator anihilasi a|alpha&gt; = alpha|alpha&gt;.</p>
   <details>
-  <summary><h3>A. Ekspansi |alpha&gt; dalam Basis Bilangan Fock</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 6.A: |alpha&gt; = e^(-|alpha|^2/2) sum (alpha^n / sqrt(n!)) |n&gt;.</p>
+  <summary><h3>A. Ekspansi dalam Basis Bilangan Fock</h3></summary>
+  <p><strong>Catatan:</strong> Koefisien Poisson kompleks</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memverifikasi sifat ekspansi |alpha&gt; dalam basis bilangan fock sepanjang keadaan koheren dan operator pergeseran.</p>
+  <p>Menguraikan keadaan koheren |alpha&gt; sebagai superposisi seluruh keadaan bilangan Fock.</p>
   <h4>Poin bahasan</h4>
-  <p>Bahasan Bab 6.A menelaah |alpha&gt; = e^(-|alpha|^2/2) sum (alpha^n / sqrt(n!)) |n&gt; secara kuantitatif.</p>
+  <p>Sifat eigenstate a|alpha&gt; = alpha|alpha&gt;; hubungan amplitudo kompleks alpha dengan rata-rata foton |alpha|^2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Operator a, a_dagger, dan n melandasi ekspansi |alpha&gt; dalam basis bilangan fock.</p>
+  <p>c_n = e^(-|alpha|^2/2) alpha^n / sqrt(n!); probabilitas P(n) = |c_n|^2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah Bab 6.A: evaluasi |alpha&gt; = e^(-|alpha|^2/2) sum (alpha^n / sqrt(n!)) |n&gt; pada kondisi batas.</p>
+  <p>(1) Substitusi ekspansi sum c_n |n&gt; ke a|alpha&gt; = alpha|alpha&gt;; (2) dapatkan relasi rekurensi c_n = (alpha/sqrt(n)) c_(n-1); (3) normalisasi agar sum |c_n|^2 = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk |alpha| = 2 (n_bar = 4), koefisien Fock terbesar terletak di n = 3 dan n = 4 dengan probabilitas masing-masing 0,1954. Latihan: Berapa rata-rata jumlah foton pada keadaan koheren |alpha = 3i&gt;? Jawaban: |3i|^2 = 9 foton.</p>
+  <p>Contoh: Untuk alpha = 2, P(3) = P(4) = e^-4 x 16/6 = 0,1954. Latihan: Berapa rata-rata jumlah foton untuk alpha = 3i? Jawaban: |3i|^2 = 9 foton.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya membahas fisika cahaya nonklasik tanpa protokol QKD penuh di Bab 6.A.</p>
+  <p>Batas fisis derau tembak laser nyata dibahas pada Bab 7.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 3.1-3.3; Fox (2006), Bab 7 (Bab 6.A, ekspansi |alpha&gt; dalam basis bilangan fock).</p>
+  <p>Gerry dan Knight (2023), Bab 3.1; Fox (2006), Bab 7.1. Menuju operator pergeseran di Bab 6.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Perhatikan efek redaman optik eta terhadap ekspansi |alpha&gt; dalam basis bilangan fock.</p>
+  <p>Menghilangkan faktor normalisasi e^(-|alpha|^2/2) saat menghitung probabilitas P(n).</p>
   </details>
   <details>
-  <summary><h3>B. Operator Pergeseran D(alpha) = exp(alpha a^dagger - alpha* a)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 6.B: membangkitkan |alpha&gt; langsung dari vakum D(alpha)|0&gt;.</p>
+  <summary><h3>B. Operator Pergeseran D(alpha)</h3></summary>
+  <p><strong>Catatan:</strong> Pembangkitan |alpha&gt; dari vakum</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menilai implikasi operator pergeseran d(alpha) = exp(alpha a^dagger - alpha* a) terhadap keadaan koheren dan operator pergeseran.</p>
+  <p>Menggunakan operator uniter D(alpha) = exp(alpha a^dagger - alpha* a) untuk menggeser keadaan vakum.</p>
   <h4>Poin bahasan</h4>
-  <p>Sorotan Bab 6.B: membangkitkan |alpha&gt; langsung dari vakum D(alpha)|0&gt; disertai uji batas vakum.</p>
+  <p>Teorema Baker-Campbell-Hausdorff; identitas D^dagger a D = a + alpha; invers D^(-1)(alpha) = D(-alpha).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kuadratur X_1, X_2 serta varians menyusun operator pergeseran d(alpha) = exp(alpha a^dagger - alpha* a).</p>
+  <p>D(alpha) uniter; parameter kompleks alpha.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Skema Bab 6.B: hitung membangkitkan |alpha&gt; langsung dari vakum D(alpha)|0&gt; kemudian cek skala dB.</p>
+  <p>(1) Bentuk eksponen anti-Hermitian alpha a^dagger - alpha* a; (2) terapkan identitas BCH dengan [a, a^dagger] = 1; (3) hasilkan D(alpha)|0&gt; = |alpha&gt;.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Transformasi uniter D^dagger(alpha) a D(alpha) = a + alpha menggeser titik asal lingkaran vakum tanpa mengubah jari-jarinya. Latihan: Apa nilai D(alpha) ketika alpha = 0? Jawaban: Operator identitas I.</p>
+  <p>Contoh: Pergeseran berturut D(1) D(i) menghasilkan fase global exp(i Im(1 x -i)) = e^-i kali D(1 + i). Latihan: Berapa nilai rata-rata foton dari D(2) D(1)|0&gt;? Jawaban: |3|^2 = 9 foton.</p>
   <h4>Batas Cakupan</h4>
-  <p>Efek rugi optik dimodelkan secara linier sederhana pada Bab 6.B.</p>
+  <p>Kombinasi D(alpha) dengan operator squeezing S(xi) dikaji di Bab 10.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 3.1-3.3; Fox (2006), Bab 7 (Bab 6.B, operator pergeseran d(alpha) = exp(alpha a^dagger - alpha* a)).</p>
+  <p>Gerry dan Knight (2023), Bab 3.2; Scully dan Zubairy (1997), Bab 2.2. Berlanjut ke ketidakortogonalan di Bab 6.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari mencampur normalisasi varians vakum 1/4 dan 1/2 di operator pergeseran d(alpha) = exp(alpha a^dagger - alpha* a).</p>
+  <p>Menganggap dua operator pergeseran D(alpha) dan D(beta) selalu saling komut tanpa faktor fase.</p>
   </details>
   <details>
   <summary><h3>C. Ketidakortogonalan Keadaan Koheren</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 6.C: tumpang tindih |&lt;beta|alpha&gt;|^2 = exp(-|alpha - beta|^2).</p>
+  <p><strong>Catatan:</strong> Tumpang tindih eksponensial</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami ketidakortogonalan keadaan koheren di dalam kajian keadaan koheren dan operator pergeseran.</p>
+  <p>Menghitung besar tumpang tindih dua keadaan koheren berbeda dalam ruang Hilbert.</p>
   <h4>Poin bahasan</h4>
-  <p>Uraian Bab 6.C memuat tumpang tindih |&lt;beta|alpha&gt;|^2 = exp(-|alpha - beta|^2) serta tafsir fisis.</p>
+  <p>Rumus |&lt;beta|alpha&gt;|^2 = e^(-|alpha - beta|^2); sifat overcomplete resolution of identity.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Fungsi korelasi g^(2)(0) dan Q hadir di ketidakortogonalan keadaan koheren.</p>
+  <p>Inner product kompleks &lt;beta|alpha&gt;; jarak ruang fase |alpha - beta|.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur Bab 6.C: substitusi operator untuk memperoleh tumpang tindih |&lt;beta|alpha&gt;|^2 = exp(-|alpha - beta|^2).</p>
+  <p>(1) Masukkan ekspansi Fock kedua keadaan; (2) jumlahkan deret eksponensial; (3) ambil kuadrat modulus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dua keadaan koheren |1&gt; dan |-1&gt; memiliki jarak 2 sehingga tumpang tindihnya exp(-4) = 0,0183 (hampir ortogonal). Latihan: Apakah himpunan |alpha&gt; membentuk basis lengkap? Jawaban: Ya, bahkan berlebih (overcomplete).</p>
+  <p>Contoh: Untuk alpha = 1 dan beta = -1, jarak |alpha - beta| = 2 sehingga |&lt;-1|1&gt;|^2 = e^-4 = 0,0183. Latihan: Berapa tumpang tindih untuk alpha = 3 dan beta = 0? Jawaban: e^-9 = 1,23e-4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku pada pendekatan medan elektromagnetik terkuantisasi di Bab 6.C.</p>
+  <p>Dampak ketidakortogonalan terhadap pemisahan sinyal QKD berada di luar lingkup buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 3.1-3.3; Fox (2006), Bab 7 (Bab 6.C, ketidakortogonalan keadaan koheren).</p>
+  <p>Gerry dan Knight (2023), Bab 3.1; Scully dan Zubairy (1997), Bab 2.1. Menuju evolusi waktu di Bab 6.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyamakan laser lemah dengan foton tunggal murni pada ketidakortogonalan keadaan koheren.</p>
+  <p>Memperlakukan |alpha&gt; dan |-alpha&gt; sebagai dua basis ortogonal sempurna pada |alpha| kecil.</p>
   </details>
   <details>
   <summary><h3>D. Evolusi Waktu dan Fase Optik Koheren</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 6.D: |alpha(t)&gt; = |alpha e^(-i omega t)&gt; yang berputar di ruang fase.</p>
+  <p><strong>Catatan:</strong> Rotasi lingkaran di ruang fase</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menguasai formulasi evolusi waktu dan fase optik koheren pada topik keadaan koheren dan operator pergeseran.</p>
+  <p>Menganalisis bagaimana keadaan koheren berevolusi di bawah Hamiltonian osilator harmonik.</p>
   <h4>Poin bahasan</h4>
-  <p>Materi Bab 6.D membahas |alpha(t)&gt; = |alpha e^(-i omega t)&gt; yang berputar di ruang fase dengan verifikasi metrik.</p>
+  <p>Sifat tetap koheren |alpha(t)&gt; = |alpha e^(-i omega t)&gt;; nilai harap medan listrik sinusoidal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter squeezing r dan efisiensi eta mengatur evolusi waktu dan fase optik koheren.</p>
+  <p>Frekuensi sudut mode omega (rad/s); operator evolusi U(t) = exp(-i omega n t).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Metode Bab 6.D: uji prediksi |alpha(t)&gt; = |alpha e^(-i omega t)&gt; yang berputar di ruang fase terhadap shot noise.</p>
+  <p>(1) Terapkan U(t) pada ekspansi Fock |alpha&gt;; (2) gabungkan faktor e^(-i n omega t) ke alpha^n; (3) hitung &lt;E(t)&gt; proporsional Re(alpha e^(-i omega t)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Di bawah Hamiltonian harmonik, lingkaran ketidakpastian keadaan koheren mengorbit titik asal tanpa mengalami dispersi bentuk. Latihan: Bagaimana perilaku nilai harap medan listrik &lt;E(t)&gt; terhadap waktu? Jawaban: Bergetar sinusoidal persis seperti gelombang klasik.</p>
+  <p>Contoh: Untuk alpha = 2 (fase awal 0) dan omega = 3,0e15 rad/s, pada t = pi/(2 omega) = 0,524 fs keadaan menjadi |-2i&gt;. Latihan: Berapa besar rata-rata jumlah foton |alpha(t)|^2 sepanjang evolusi bebas? Jawaban: Tetap 4 foton.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup teleportasi kuantum penuh pada Bab 6.D.</p>
+  <p>Evolusi dalam medium nonlinier Kerr dibahas terpisah pada Bab 12.B.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 3.1-3.3; Fox (2006), Bab 7 (Bab 6.D, evolusi waktu dan fase optik koheren).</p>
+  <p>Gerry dan Knight (2023), Bab 3.3; Fox (2006), Bab 7.1. Menutup dasar ke keadaan minimum Bab 6.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Sertakan port vakum beam splitter saat menghitung evolusi waktu dan fase optik koheren.</p>
+  <p>Mengira paket koheren melebar seperti paket gelombang partikel bebas terhadap waktu.</p>
   </details>
   <details>
   <summary><h3>E. Keadaan Ketidakpastian Minimum untuk |alpha&gt;</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 6.E: verifikasi Delta X_1 = Delta X_2 = 1/2 di semua nilai alpha.</p>
+  <p><strong>Catatan:</strong> Derau isotropik di semua fase</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menganalisis dasar fisis keadaan ketidakpastian minimum untuk |alpha&gt; untuk keadaan koheren dan operator pergeseran.</p>
+  <p>Membuktikan bahwa Delta X_1 = Delta X_2 = 1/2 berlaku untuk setiap nilai kompleks alpha.</p>
   <h4>Poin bahasan</h4>
-  <p>Fokus Bab 6.E mencakup verifikasi Delta X_1 = Delta X_2 = 1/2 di semua nilai alpha dan kendala eksperimen.</p>
+  <p>Evaluasi nilai harap &lt;a^2&gt; = alpha^2; kesamaan fluktuasi dengan vakum; alasan keadaan koheren paling klasik.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Energi foton hbar omega membentuk keadaan ketidakpastian minimum untuk |alpha&gt;.</p>
+  <p>Varians (Delta X_1)^2 = &lt;X_1^2&gt; - &lt;X_1&gt;^2; produk Heisenberg minimal 1/4.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap Bab 6.E: turunkan verifikasi Delta X_1 = Delta X_2 = 1/2 di semua nilai alpha lalu periksa normalisasi.</p>
+  <p>(1) Hitung &lt;X_1&gt; = Re(alpha); (2) hitung &lt;X_1^2&gt; memakai komutator [a, a^dagger] = 1; (3) buktikan selisihnya konstan 1/4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Terlepas dari besar amplitudo alpha, fluktuasi kuadratur keadaan koheren selalu isotropik dan tepat menyamai derau tembak vakum. Latihan: Mengapa laser stabil di atas ambang sangat dekat dengan keadaan koheren? Jawaban: Karena fase stabil dan derau amplitudonya didominasi shot noise.</p>
+  <p>Contoh: Baik pada alpha = 0,1 maupun alpha = 1000, varians kedua kuadratur tetap tepat 0,25 sehingga Delta X_1 Delta X_2 = 0,25. Latihan: Berapa rasio sinyal terhadap derau (SNR) amplitudo untuk alpha = 100? Jawaban: 100 / 0,5 = 200.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus Bab 6.E pada rezim optika kuantum mode tunggal/dua mode.</p>
+  <p>Penekanan varians di bawah 0,25 memerlukan squeezing (Bab 9-10).</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 3.1-3.3; Fox (2006), Bab 7 (Bab 6.E, keadaan ketidakpastian minimum untuk |alpha&gt;).</p>
+  <p>Gerry dan Knight (2023), Bab 3.1; Fox (2006), Bab 7.1. Membuka kajian shot noise Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Gunakan 10 log10 untuk rasio varians dalam keadaan ketidakpastian minimum untuk |alpha&gt;.</p>
+  <p>Mengira fluktuasi absolut kuadratur membesar saat intensitas laser dinaikkan, padahal hanya fluktuasi intensitas Delta n yang naik sebagai sqrt(n).</p>
   </details>
 </details>
 
@@ -697,218 +697,218 @@
 <p><strong>Catatan:</strong> Menghubungkan sifat Poisson keadaan koheren dengan limit pengukuran fotodioda.</p>
   <details>
   <summary><h3>A. Asal Kuantum Derau Tembak pada Fotodioda</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 7.A: varians arus i_sn^2 = 2 e I_dc B_w.</p>
+  <p><strong>Catatan:</strong> Varians arus 2 e I_dc B_w</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menguasai formulasi asal kuantum derau tembak pada fotodioda pada topik batas derau tembak (shot noise) dan laser nyata.</p>
+  <p>Menghitung arus derau tembak rms pada detektor fotodioda akibat statistik Poisson foton.</p>
   <h4>Poin bahasan</h4>
-  <p>Materi Bab 7.A membahas varians arus i_sn^2 = 2 e I_dc B_w dengan verifikasi metrik.</p>
+  <p>Konversi foton ke fotoelektron; spektrum derau putih Schottky; hubungan terhadap lebar pita elektronik.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter squeezing r dan efisiensi eta mengatur asal kuantum derau tembak pada fotodioda.</p>
+  <p>e = 1,602e-19 C; arus searah I_dc (A); lebar pita deteksi B_w (Hz); i_sn rms (A).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Metode Bab 7.A: uji prediksi varians arus i_sn^2 = 2 e I_dc B_w terhadap shot noise.</p>
+  <p>(1) Tentukan I_dc dari daya dan responsivitas fotodioda; (2) kalikan 2 e I_dc B_w; (3) tarik akar kuadrat untuk arus rms.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Arus fotodioda I_dc = 1,0 mA pada lebar pita B_w = 1,0 MHz menghasilkan arus derau tembak rms sqrt(2 x 1,6e-19 x 1e-3 x 1e6) = 17,9 nA. Latihan: Bagaimana rasio signal-to-noise (SNR) berubah jika daya laser dinaikkan 4 kali? Jawaban: SNR daya naik 4 kali (SNR amplitudo naik 2 kali).</p>
+  <p>Contoh: Untuk I_dc = 1,0 mA dan B_w = 1,0 MHz, i_sn = sqrt(2 x 1,602e-19 x 1e-3 x 1e6) = 17,9 nA. Latihan: Berapa i_sn jika lebar pita diperkecil ke 250 kHz? Jawaban: 8,95 nA.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup teleportasi kuantum penuh pada Bab 7.A.</p>
+  <p>Tidak membahas derau termal Johnson-Nyquist resistor penguat secara lengkap.</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 5 dan Bab 7; Gerry dan Knight (2023), Bab 3 (Bab 7.A, asal kuantum derau tembak pada fotodioda).</p>
+  <p>Fox (2006), Bab 5.4; Gerry dan Knight (2023), Bab 3.2. Melanjutkan Bab 6.E menuju Bab 7.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Gunakan 10 log10 untuk rasio varians dalam asal kuantum derau tembak pada fotodioda.</p>
+  <p>Memakai lebar pita penuh osiloskop tanpa memfilter sehingga derau terukur membengkak.</p>
   </details>
   <details>
   <summary><h3>B. Fluktuasi Jumlah Foton vs Fluktuasi Fase</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 7.B: ketidakpastian fase Delta phi ~ 1/(2 sqrt(n_bar)) untuk n_bar &gt;&gt; 1.</p>
+  <p><strong>Catatan:</strong> Batas angka-fase n_bar besar</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menganalisis dasar fisis fluktuasi jumlah foton vs fluktuasi fase untuk batas derau tembak (shot noise) dan laser nyata.</p>
+  <p>Menurunkan trade-off antara ketelitian jumlah foton dan ketelitian fase pada laser kuat.</p>
   <h4>Poin bahasan</h4>
-  <p>Fokus Bab 7.B mencakup ketidakpastian fase Delta phi ~ 1/(2 sqrt(n_bar)) untuk n_bar &gt;&gt; 1 dan kendala eksperimen.</p>
+  <p>Pendekatan tangen lingkaran ruang fase; Delta n = sqrt(n_bar); Delta phi = 1/(2 sqrt(n_bar)).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Energi foton hbar omega membentuk fluktuasi jumlah foton vs fluktuasi fase.</p>
+  <p>Delta n (foton); Delta phi (rad); syarat n_bar &gt;&gt; 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap Bab 7.B: turunkan ketidakpastian fase Delta phi ~ 1/(2 sqrt(n_bar)) untuk n_bar &gt;&gt; 1 lalu periksa normalisasi.</p>
+  <p>(1) Hitung Delta n = sqrt(n_bar); (2) bagi jari-jari vakum 1/2 dengan |alpha| = sqrt(n_bar); (3) cek hasil kali Delta n Delta phi = 1/2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk pulsa koheren berisi n_bar = 1,0e8 foton, ketidakpastian jumlah foton 10^4 (0,01%) dan ketidakpastian fase 5,0e-5 rad. Latihan: Berapa hasil kali Delta n Delta phi di batas n_bar besar? Jawaban: 1/2 (minimum Heisenberg angka-fase).</p>
+  <p>Contoh: Pada n_bar = 1,0e8 foton, Delta n = 1,0e4 (0,01%) dan Delta phi = 5,0e-5 rad. Latihan: Berapa Delta phi jika n_bar = 2,5e7? Jawaban: 1,0e-4 rad.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus Bab 7.B pada rezim optika kuantum mode tunggal/dua mode.</p>
+  <p>Untuk keadaan amplitudo sangat lemah dibahas terpisah pada Bab 8.B.</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 5 dan Bab 7; Gerry dan Knight (2023), Bab 3 (Bab 7.B, fluktuasi jumlah foton vs fluktuasi fase).</p>
+  <p>Gerry dan Knight (2023), Bab 2.7; Fox (2006), Bab 7.1. Berlanjut ke derau teknis RIN di Bab 7.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Perhatikan efek redaman optik eta terhadap fluktuasi jumlah foton vs fluktuasi fase.</p>
+  <p>Menganggap ketidakpastian fase tetap berlaku presisi sebagai 1/(2 sqrt(n_bar)) saat n_bar &lt; 1.</p>
   </details>
   <details>
   <summary><h3>C. Derau Teknis Laser (RIN) vs Shot Noise</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 7.C: pemisahan frekuensi tinggi agar terbebas dari getaran mekanik.</p>
+  <p><strong>Catatan:</strong> Jendela frekuensi quantum-limited</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memverifikasi sifat derau teknis laser (rin) vs shot noise sepanjang batas derau tembak (shot noise) dan laser nyata.</p>
+  <p>Membedakan derau teknis klasik dari lantai derau tembak kuantum pada spektrum frekuensi.</p>
   <h4>Poin bahasan</h4>
-  <p>Bahasan Bab 7.C menelaah pemisahan frekuensi tinggi agar terbebas dari getaran mekanik secara kuantitatif.</p>
+  <p>Sumber RIN (getaran rongga, fluktuasi arus pompa); ketergantungan RIN proporsional P^2 vs shot noise proporsional P.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Operator a, a_dagger, dan n melandasi derau teknis laser (rin) vs shot noise.</p>
+  <p>RIN (dBc/Hz): Relative Intensity Noise; frekuensi sudut analisis Omega (MHz).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah Bab 7.C: evaluasi pemisahan frekuensi tinggi agar terbebas dari getaran mekanik pada kondisi batas.</p>
+  <p>(1) Ukur rapat spektrum daya derau terhadap frekuensi; (2) identifikasi penurunan tajam di bawah beberapa MHz; (3) periksa apakah daya derau naik linear terhadap daya laser (tanda shot noise).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada frekuensi audio 100 Hz, derau intensitas relatif (RIN) mendominasi; di atas beberapa megahertz, spektrum turun menyentuh lantai shot noise. Latihan: Teknik apa yang sering dipakai untuk mencapai pengamatan quantum-noise limited? Jawaban: Modulasi frekuensi tinggi dan deteksi lock-in atau balanced homodyne.</p>
+  <p>Contoh: Jika daya laser digandakan dan lantai derau di 5 MHz naik tepat 3,0 dB (faktor 2), pengukuran sudah quantum-noise limited; jika naik 6,0 dB (faktor 4), derau klasik masih dominan. Latihan: Berapa dB kenaikan shot noise saat daya naik 10 kali? Jawaban: 10 dB.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya membahas fisika cahaya nonklasik tanpa protokol QKD penuh di Bab 7.C.</p>
+  <p>Prosedur balanced homodyne untuk menghapus RIN diuraikan pada Bab 12.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 5 dan Bab 7; Gerry dan Knight (2023), Bab 3 (Bab 7.C, derau teknis laser (rin) vs shot noise).</p>
+  <p>Fox (2006), Bab 5.4 dan Bab 7.3. Menuju pulsa teredam di Bab 7.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari mencampur normalisasi varians vakum 1/4 dan 1/2 di derau teknis laser (rin) vs shot noise.</p>
+  <p>Mencari squeezing di frekuensi rendah ratusan hertz tanpa memodulasi atau menstabilkan rongga.</p>
   </details>
   <details>
   <summary><h3>D. Keadaan Koheren Berpulsa dan Atenuasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 7.D: pengurangan |alpha|^2 oleh filter neutral density.</p>
+  <p><strong>Catatan:</strong> Peluang multi-foton n &gt;= 2</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menilai implikasi keadaan koheren berpulsa dan atenuasi terhadap batas derau tembak (shot noise) dan laser nyata.</p>
+  <p>Menghitung fraksi pulsa multi-foton ketika laser berpulsa diredam filter neutral density.</p>
   <h4>Poin bahasan</h4>
-  <p>Sorotan Bab 7.D: pengurangan |alpha|^2 oleh filter neutral density disertai uji batas vakum.</p>
+  <p>Hubungan OD filter dengan transmisi 10^(-OD); evaluasi P(n &gt;= 2) = 1 - P(0) - P(1).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kuadratur X_1, X_2 serta varians menyusun keadaan koheren berpulsa dan atenuasi.</p>
+  <p>OD (Optical Density); n_bar keluaran = n_bar awal x 10^(-OD).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Skema Bab 7.D: hitung pengurangan |alpha|^2 oleh filter neutral density kemudian cek skala dB.</p>
+  <p>(1) Konversi nilai dB atau OD atenuasi ke faktor transmisi T; (2) kalikan dengan jumlah foton pulsa awal; (3) hitung peluang multi-foton bersyarat P(n &gt;= 2)/P(n &gt;= 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Laser 10^6 foton/pulsa yang dilewatkan filter ND 60 dB (T = 10^-6) menghasilkan keadaan koheren lemah n_bar = 1,0 dengan peluang multi-foton (n &gt;= 2) sekitar 26,4%. Latihan: Mengapa laser teredam memiliki batas keamanan pada kriptografi kuantum? Jawaban: Karena adanya peluang pulsa berisi &gt;= 2 foton (rentan photon-number splitting).</p>
+  <p>Contoh: Laser 10^6 foton/pulsa melewati OD 6 (T = 10^-6) memberi n_bar = 1,0 dengan P(n &gt;= 2) = 1 - 2e^-1 = 0,264 (26,4%). Latihan: Hitung P(n &gt;= 2) untuk n_bar = 0,20. Jawaban: 0,0175 (1,75%).</p>
   <h4>Batas Cakupan</h4>
-  <p>Efek rugi optik dimodelkan secara linier sederhana pada Bab 7.D.</p>
+  <p>Implikasi terhadap serangan photon-number splitting pada QKD berada di cabang Informasi Kuantum.</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 5 dan Bab 7; Gerry dan Knight (2023), Bab 3 (Bab 7.D, keadaan koheren berpulsa dan atenuasi).</p>
+  <p>Fox (2006), Bab 10.2; Gerry dan Knight (2023), Bab 3.2. Mengantar sifat non-dispersif di Bab 7.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyamakan laser lemah dengan foton tunggal murni pada keadaan koheren berpulsa dan atenuasi.</p>
+  <p>Mengira meredam laser hingga rata-rata 0,1 foton per pulsa sepenuhnya menghilangkan pulsa 2 foton.</p>
   </details>
   <details>
-  <summary><h3>E. Ringkasan Sifat Non-Dispersif dan Aplikasinya</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 7.E: stabilitas |alpha&gt; dalam serat optik ideal.</p>
+  <summary><h3>E. Stabilitas Non-Dispersif Keadaan Koheren</h3></summary>
+  <p><strong>Catatan:</strong> Propagasi bebas dalam ruang hampa</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami ringkasan sifat non-dispersif dan aplikasinya di dalam kajian batas derau tembak (shot noise) dan laser nyata.</p>
+  <p>Memverifikasi terjaganya bentuk paket koheren saat merambat melalui media ideal tanpa dispersi.</p>
   <h4>Poin bahasan</h4>
-  <p>Uraian Bab 7.E memuat stabilitas |alpha&gt; dalam serat optik ideal serta tafsir fisis.</p>
+  <p>Invariansi rasio aspek lingkaran vakum; perbandingan cepat terhadap pelebaran paket Gaussian Schrödinger.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Fungsi korelasi g^(2)(0) dan Q hadir di ringkasan sifat non-dispersif dan aplikasinya.</p>
+  <p>Kecepatan fase c/n; fase akumulasi phi = k z - omega t.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur Bab 7.E: substitusi operator untuk memperoleh stabilitas |alpha&gt; dalam serat optik ideal.</p>
+  <p>(1) Nyatakan evolusi ruang sebagai penggantian t dengan t - z/v; (2) periksa varians kuadratur di setiap posisi z; (3) konfirmasi varians tetap 0,25.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Berbeda dari paket gelombang partikel bebas yang melebar, paket kuadratur cahaya koheren mempertahankan rasio aspek lingkarannya selama merambat. Latihan: Besaran mana yang membuat keadaan koheren tetap memiliki varians konstan? Jawaban: Evolusi rotasi uniter di ruang fase osilator harmonik.</p>
+  <p>Contoh: Pulsa koheren 1064 nm merambat 100 m di udara vakum tetap memiliki varians kuadratur tepat 0,25 tanpa pelebaran kuantum tambahan. Latihan: Berapa fase yang terakumulasi dalam jarak 1,064 um? Jawaban: 2pi radian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku pada pendekatan medan elektromagnetik terkuantisasi di Bab 7.E.</p>
+  <p>Dispersi kromatik serat optik nyata dibahas pada kelompok Fotonika.</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 5 dan Bab 7; Gerry dan Knight (2023), Bab 3 (Bab 7.E, ringkasan sifat non-dispersif dan aplikasinya).</p>
+  <p>Gerry dan Knight (2023), Bab 3.3. Menutup Bab 7 sebelum interaksi koheren Bab 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Sertakan port vakum beam splitter saat menghitung ringkasan sifat non-dispersif dan aplikasinya.</p>
+  <p>Mencampuradukkan pelebaran pulsa waktu akibat dispersi grup klasik dengan ketidakpastian ruang fase kuadratur.</p>
   </details>
 </details>
 
 <details>
 <summary><h2>Bab 8: Model Interaksi Koheren dan Kopling Fase</h2></summary>
-<p><strong>Catatan:</strong> Mengulas singkat pembentukan keadaan koheren oleh sumber arus klasik.</p>
+<p><strong>Catatan:</strong> Mengulas pembentukan keadaan koheren dari arus klasik serta superposisi makroskopis.</p>
   <details>
   <summary><h3>A. Pembangkitan Keadaan Koheren dari Arus Klasik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 8.A: interaksi dipol linier membangkitkan D(alpha)|0&gt;.</p>
+  <p><strong>Catatan:</strong> Interaksi dipol linier</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menilai implikasi pembangkitan keadaan koheren dari arus klasik terhadap model interaksi koheren dan kopling fase.</p>
+  <p>Membuktikan bahwa sumber arus klasik yang berosilasi menghasilkan keadaan koheren murni.</p>
   <h4>Poin bahasan</h4>
-  <p>Sorotan Bab 8.A: interaksi dipol linier membangkitkan D(alpha)|0&gt; disertai uji batas vakum.</p>
+  <p>Hamiltonian interaksi linear H_int = -j(t) . A; solusi operator evolusi berbentuk operator pergeseran D(alpha).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kuadratur X_1, X_2 serta varians menyusun pembangkitan keadaan koheren dari arus klasik.</p>
+  <p>Amplitudo alpha sebanding dengan komponen Fourier arus J(omega) pada frekuensi mode.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Skema Bab 8.A: hitung interaksi dipol linier membangkitkan D(alpha)|0&gt; kemudian cek skala dB.</p>
+  <p>(1) Tulis operator evolusi U = T exp(-i/hbar int H_int dt); (2) gunakan sifat linier terhadap a dan a^dagger; (3) identifikasi U|0&gt; = D(alpha)|0&gt;.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah dipol berosilasi klasik yang dikopel ke mode rongga vakum secara otomatis menghasilkan keadaan koheren dengan amplitudo proporsional terhadap integral arus. Latihan: Apakah sumber arus klasik dapat menghasilkan squeezed state? Jawaban: Tidak, diperlukan interaksi kuadratik (nonlinier).</p>
+  <p>Contoh: Jika arus puncak digandakan 3 kali dalam interaksi linier, |alpha| naik 3 kali sehingga rata-rata jumlah foton &lt;n&gt; naik 9 kali. Latihan: Jika daya sumber klasik dinaikkan 4 kali, berapa rasio kenaikan &lt;n&gt;? Jawaban: 4 kali.</p>
   <h4>Batas Cakupan</h4>
-  <p>Efek rugi optik dimodelkan secara linier sederhana pada Bab 8.A.</p>
+  <p>Pembangkitan squeezed state memerlukan interaksi kuadratik (Bab 10 dan 12).</p>
   <h4>Keterkaitan</h4>
-  <p>Scully dan Zubairy (1997), Bab 2; Gerry dan Knight (2023), Bab 3 (Bab 8.A, pembangkitan keadaan koheren dari arus klasik).</p>
+  <p>Gerry dan Knight (2023), Bab 3.4; Scully dan Zubairy (1997), Bab 2.3. Berlanjut ke fase kecil Bab 8.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Sertakan port vakum beam splitter saat menghitung pembangkitan keadaan koheren dari arus klasik.</p>
+  <p>Mengira proses pemancaran klasik dari antena radio menghasilkan keadaan bilangan Fock.</p>
   </details>
   <details>
   <summary><h3>B. Ketakpastian Fase Optik pada Amplitudo Kecil</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 8.B: perbandingan alpha = 0,5 versus alpha = 50.</p>
+  <p><strong>Catatan:</strong> Perbandingan alpha = 0,5 vs 50</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami ketakpastian fase optik pada amplitudo kecil di dalam kajian model interaksi koheren dan kopling fase.</p>
+  <p>Menganalisis bagaimana ketidakpastian sudut fase membesar saat lingkaran vakum mendekati titik asal.</p>
   <h4>Poin bahasan</h4>
-  <p>Uraian Bab 8.B memuat perbandingan alpha = 0,5 versus alpha = 50 serta tafsir fisis.</p>
+  <p>Konsep operator fase Pegg-Barnett secara ringkas; taksiran geometris sin(Delta phi/2) ~ 1/(2|alpha|).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Fungsi korelasi g^(2)(0) dan Q hadir di ketakpastian fase optik pada amplitudo kecil.</p>
+  <p>Sudut fase phi; estimasi Delta phi pada |alpha| kecil vs besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur Bab 8.B: substitusi operator untuk memperoleh perbandingan alpha = 0,5 versus alpha = 50.</p>
+  <p>(1) Gambar lingkaran jari-jari 1/2 berpusat di |alpha|; (2) tarik dua garis singgung dari titik asal; (3) hitung sudut apit untuk memperkirakan sebaran fase.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Saat |alpha| = 0,5, lingkaran vakum masih menutupi titik asal sehingga sudut fase sangat kabur; saat |alpha| = 50, sudut fase tajam. Latihan: Bagaimana bentuk ketidakpastian fase Delta phi saat |alpha| sangat kecil? Jawaban: Mendekati acak seragam 0 sampai 2pi.</p>
+  <p>Contoh: Untuk |alpha| = 50, sudut apit sekitar 2 x arcsin(0,5/50) = 0,020 rad (1,15 derajat); untuk |alpha| = 0,5, lingkaran tepat menyentuh titik asal sehingga fase tersebar penuh. Latihan: Hitung taksiran sudut apit untuk |alpha| = 10. Jawaban: 0,100 rad (5,73 derajat).</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku pada pendekatan medan elektromagnetik terkuantisasi di Bab 8.B.</p>
+  <p>Tidak menurunkan matriks operator fase Pegg-Barnett berdimensi hingga secara penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Scully dan Zubairy (1997), Bab 2; Gerry dan Knight (2023), Bab 3 (Bab 8.B, ketakpastian fase optik pada amplitudo kecil).</p>
+  <p>Gerry dan Knight (2023), Bab 2.7; Scully dan Zubairy (1997), Bab 2.5. Menuju keadaan kucing Bab 8.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Gunakan 10 log10 untuk rasio varians dalam ketakpastian fase optik pada amplitudo kecil.</p>
+  <p>Menggunakan rumus approksimasi Delta phi = 1/(2|alpha|) pada |alpha| = 0,1 yang memberi hasil &gt; 2pi.</p>
   </details>
   <details>
   <summary><h3>C. Keadaan Kucing Schrödinger Optik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 8.C: interferensi dua komponen koheren |alpha&gt; + |-alpha&gt; di ruang fase.</p>
+  <p><strong>Catatan:</strong> Superposisi |alpha&gt; + |-alpha&gt;</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menguasai formulasi keadaan kucing schrödinger optik pada topik model interaksi koheren dan kopling fase.</p>
+  <p>Menganalisis interferensi kuantum pada superposisi dua keadaan koheren berlawanan fase.</p>
   <h4>Poin bahasan</h4>
-  <p>Materi Bab 8.C membahas interferensi dua komponen koheren |alpha&gt; + |-alpha&gt; di ruang fase dengan verifikasi metrik.</p>
+  <p>Normalisasi keadaan kucing genap dan ganjil; pembatalan suku Fock ganjil atau genap; negativitas fungsi Wigner.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter squeezing r dan efisiensi eta mengatur keadaan kucing schrödinger optik.</p>
+  <p>|cat_+&gt; = N_+ (|alpha&gt; + |-alpha&gt;); faktor normalisasi N_+ = 1/sqrt(2(1 + e^(-2|alpha|^2))).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Metode Bab 8.C: uji prediksi interferensi dua komponen koheren |alpha&gt; + |-alpha&gt; di ruang fase terhadap shot noise.</p>
+  <p>(1) Tulis ekspansi Fock |alpha&gt; dan |-alpha&gt;; (2) jumlahkan untuk menyisakan n genap; (3) hitung nilai harap &lt;n&gt; = |alpha|^2 tanh(|alpha|^2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk |alpha| = 2, superposisi genap |alpha&gt; + |-alpha&gt; hanya mengandung bilangan foton genap sehingga frinji osilasi muncul di fungsi Wigner. Latihan: Apa tanda khas superposisi genap dibanding ganjil pada probabilitas P(n)? Jawaban: P(n) bernilai nol untuk seluruh n ganjil.</p>
+  <p>Contoh: Untuk |alpha| = 2, faktor e^-8 = 3,35e-4 sangat kecil sehingga N_+ ~ 0,7071 dan &lt;n&gt; ~ 4,00 foton dengan P(1) = P(3) = 0. Latihan: Berapa nilai P(2) untuk |cat_+&gt; pada |alpha| = 2? Jawaban: Sekitar 2 x 0,1465 = 0,293.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup teleportasi kuantum penuh pada Bab 8.C.</p>
+  <p>Protokol pemakaian keadaan kucing dalam koreksi galat berada di cabang Informasi Kuantum.</p>
   <h4>Keterkaitan</h4>
-  <p>Scully dan Zubairy (1997), Bab 2; Gerry dan Knight (2023), Bab 3 (Bab 8.C, keadaan kucing schrödinger optik).</p>
+  <p>Gerry dan Knight (2023), Bab 7.7; Fox (2006), Bab 7.5. Menuju dekoherensi di Bab 8.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Perhatikan efek redaman optik eta terhadap keadaan kucing schrödinger optik.</p>
+  <p>Mengira superposisi |alpha&gt; + |-alpha&gt; identik dengan campuran statistik klasik 50:50 keduanya.</p>
   </details>
   <details>
   <summary><h3>D. Kerentanan Dekoherensi Superposisi Koheren</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 8.D: laju peluruhan proporsional dengan |alpha|^2 gamma.</p>
+  <p><strong>Catatan:</strong> Laju peluruhan |alpha|^2 gamma</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menganalisis dasar fisis kerentanan dekoherensi superposisi koheren untuk model interaksi koheren dan kopling fase.</p>
+  <p>Menjelaskan mengapa frinji interferensi keadaan kucing menghilang jauh lebih cepat daripada energi rata-ratanya.</p>
   <h4>Poin bahasan</h4>
-  <p>Fokus Bab 8.D mencakup laju peluruhan proporsional dengan |alpha|^2 gamma dan kendala eksperimen.</p>
+  <p>Aksi operator kehilangan satu foton a|cat_+&gt; -&gt; |cat_-&gt;; skala waktu dekoherensi tau_dec ~ 1/(2 |alpha|^2 gamma).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Energi foton hbar omega membentuk kerentanan dekoherensi superposisi koheren.</p>
+  <p>Laju redaman rongga gamma (s^-1); jumlah foton awal n_bar = |alpha|^2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap Bab 8.D: turunkan laju peluruhan proporsional dengan |alpha|^2 gamma lalu periksa normalisasi.</p>
+  <p>(1) Tentukan laju kehilangan foton tunggal gamma; (2) kalikan dengan 2 |alpha|^2; (3) bandingkan tau_dec dengan umur foton 1/gamma.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kehilangan satu foton saja dapat menukar paritas superposisi genap ke ganjil sehingga dekoherensi berjalan jauh lebih cepat untuk |alpha| besar. Latihan: Apa penyebab utama dekoherensi superposisi optik di serat? Jawaban: Absorpsi dan hamburan foton ke lingkungan.</p>
+  <p>Contoh: Untuk n_bar = 100 foton dan waktu hidup rongga 1/gamma = 1,0 ms, waktu dekoherensi superposisi kucing hanya 1 ms / 200 = 5,0 us. Latihan: Berapa tau_dec jika n_bar = 25 pada rongga yang sama? Jawaban: 20 us.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus Bab 8.D pada rezim optika kuantum mode tunggal/dua mode.</p>
+  <p>Pendekatan persamaan master Lindblad penuh dibahas di mata kuliah fisika kuantum lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Scully dan Zubairy (1997), Bab 2; Gerry dan Knight (2023), Bab 3 (Bab 8.D, kerentanan dekoherensi superposisi koheren).</p>
+  <p>Gerry dan Knight (2023), Bab 8.3; Scully dan Zubairy (1997), Bab 8. Menuju deteksi homodin Bab 8.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari mencampur normalisasi varians vakum 1/4 dan 1/2 di kerentanan dekoherensi superposisi koheren.</p>
+  <p>Mengira keadaan kucing makroskopis sama awetnya dengan laser klasik tunggal terhadap redaman serat.</p>
   </details>
   <details>
   <summary><h3>E. Peran Keadaan Koheren sebagai Acuan Homodin</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 8.E: pemakaian local oscillator kuat untuk membaca kuadratur sinyal.</p>
+  <p><strong>Catatan:</strong> Penguatan sinyal dengan LO kuat</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memverifikasi sifat peran keadaan koheren sebagai acuan homodin sepanjang model interaksi koheren dan kopling fase.</p>
+  <p>Menunjukkan bagaimana local oscillator koheren mengangkat sinyal kuantum lemah ke tingkat arus makroskopis.</p>
   <h4>Poin bahasan</h4>
-  <p>Bahasan Bab 8.E menelaah pemakaian local oscillator kuat untuk membaca kuadratur sinyal secara kuantitatif.</p>
+  <p>Pencampuran sinyal lemah dengan alpha_LO &gt;&gt; 1 di BS 50:50; suku silang 2 |alpha_LO| X_theta.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Operator a, a_dagger, dan n melandasi peran keadaan koheren sebagai acuan homodin.</p>
+  <p>Amplitudo LO |alpha_LO|; sudut fase LO theta; daya optik LO P_LO.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah Bab 8.E: evaluasi pemakaian local oscillator kuat untuk membaca kuadratur sinyal pada kondisi batas.</p>
+  <p>(1) Hitung jumlah foton sinyal dan LO; (2) terapkan transformasi BS 50:50; (3) ambil selisih intensitas kedua port untuk menghapus |alpha_LO|^2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dalam deteksi homodin, sinyal lemah dicampur dengan local oscillator koheren alpha_LO &gt;&gt; 1 sehingga fluktuasi amplitudo diperkuat ke aras arus makroskopis. Latihan: Apa akibat jika local oscillator terlalu lemah? Jawaban: Derau elektronik detektor akan menutupi derau kuantum sinyal.</p>
+  <p>Contoh: Jika P_LO = 5,0 mW dan daya sinyal setara 1 foton (~10^-15 W), penguatan heterodin amplitudo berbanding lurus dengan sqrt(5e-3/1e-15) ~ 2,2e6. Latihan: Jika P_LO dinaikkan 4 kali, berapa kali kenaikan amplitudo sinyal selisih homodin? Jawaban: 2 kali.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya membahas fisika cahaya nonklasik tanpa protokol QKD penuh di Bab 8.E.</p>
+  <p>Rincian elektronik balanced homodyne diuraikan pada Bab 12.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Scully dan Zubairy (1997), Bab 2; Gerry dan Knight (2023), Bab 3 (Bab 8.E, peran keadaan koheren sebagai acuan homodin).</p>
+  <p>Gerry dan Knight (2023), Bab 7.4; Fox (2006), Bab 7.3. Menutup Blok II sebelum masuk ke squeezing Bab 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyamakan laser lemah dengan foton tunggal murni pada peran keadaan koheren sebagai acuan homodin.</p>
+  <p>Menggunakan local oscillator terlalu lemah sehingga derau elektronik penguat menenggelamkan fluktuasi kuantum.</p>
   </details>
 </details>
 
@@ -917,108 +917,108 @@
 <p><strong>Catatan:</strong> Mengapa aplikasi presisi tinggi membutuhkan penekanan derau di bawah batas vakum.</p>
   <details>
   <summary><h3>A. Batas Sensitivitas Interferometer Berbasis Koheren</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 9.A: hukum akar kuadrat jumlah foton pada deteksi pergeseran kecil.</p>
+  <p><strong>Catatan:</strong> Hukum akar kuadrat daya laser</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menganalisis dasar fisis batas sensitivitas interferometer berbasis koheren untuk batas keadaan koheren dan motivasi squeezing.</p>
+  <p>Menghitung trade-off biaya daya laser untuk menaikkan sensitivitas pengukuran fase klasik.</p>
   <h4>Poin bahasan</h4>
-  <p>Fokus Bab 9.A mencakup hukum akar kuadrat jumlah foton pada deteksi pergeseran kecil dan kendala eksperimen.</p>
+  <p>Skala 1/sqrt(P); beban termal cermin optik; batas kerusakan lapisan anti-refleksi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Energi foton hbar omega membentuk batas sensitivitas interferometer berbasis koheren.</p>
+  <p>Daya laser P (W); sensitivitas regangan h atau beda fase Delta phi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap Bab 9.A: turunkan hukum akar kuadrat jumlah foton pada deteksi pergeseran kecil lalu periksa normalisasi.</p>
+  <p>(1) Tetapkan target peningkatan sensitivitas k; (2) kuadratkan k untuk memperoleh kenaikan daya laser k^2; (3) evaluasi kenaikan panas termal pada cermin.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk menaikkan sensitivitas interferometer 10 kali hanya memakai cahaya koheren, daya laser harus dinaikkan 100 kali lipat. Latihan: Mengapa menaikkan daya laser terlalu tinggi bermasalah pada LIGO? Jawaban: Memicu pemanasan termal cermin dan derau tekanan radiasi.</p>
+  <p>Contoh: Menaikkan sensitivitas interferometer 10 kali dari cahaya koheren menuntut daya laser 100 kali lebih besar (misalnya dari 10 W ke 1000 W). Latihan: Berapa faktor kenaikan daya untuk peningkatan sensitivitas 5 kali? Jawaban: 25 kali.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus Bab 9.A pada rezim optika kuantum mode tunggal/dua mode.</p>
+  <p>Metode injeksi squeezing sebagai pengganti daya tinggi dibahas di Bab 9.C dan Bab 12.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 7.1; Fox (2006), Bab 7 (Bab 9.A, batas sensitivitas interferometer berbasis koheren).</p>
+  <p>Gerry dan Knight (2023), Bab 11.2; Fox (2006), Bab 7.5. Berlanjut ke tekanan radiasi di Bab 9.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyamakan laser lemah dengan foton tunggal murni pada batas sensitivitas interferometer berbasis koheren.</p>
+  <p>Mengira menaikkan daya dua kali akan menekan batas shot noise fase sebesar dua kali penuh.</p>
   </details>
   <details>
-  <summary><h3>B. Trade-Off Antara Derau Amplitudo dan Tekanan Radiasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 9.B: kuadratur X_1 terkait daya sementara X_2 terkait fase.</p>
+  <summary><h3>B. Trade-Off Derau Amplitudo dan Tekanan Radiasi</h3></summary>
+  <p><strong>Catatan:</strong> Komplementaritas dua sumber derau kuantum</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memverifikasi sifat trade-off antara derau amplitudo dan tekanan radiasi sepanjang batas keadaan koheren dan motivasi squeezing.</p>
+  <p>Menghitung keseimbangan antara derau tembak fase (turun sebagai 1/sqrt(P)) dan tekanan radiasi (naik sebagai sqrt(P)).</p>
   <h4>Poin bahasan</h4>
-  <p>Bahasan Bab 9.B menelaah kuadratur X_1 terkait daya sementara X_2 terkait fase secara kuantitatif.</p>
+  <p>Pengaruh momentum foton 2 hbar k pada cermin bermassa m; titik minimum SQL.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Operator a, a_dagger, dan n melandasi trade-off antara derau amplitudo dan tekanan radiasi.</p>
+  <p>Massa cermin m (kg); frekuensi getaran Omega (rad/s); daya laser P.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah Bab 9.B: evaluasi kuadratur X_1 terkait daya sementara X_2 terkait fase pada kondisi batas.</p>
+  <p>(1) Tulis varians shot noise S_sn ~ 1/P; (2) tulis varians tekanan radiasi S_rp ~ P/(m^2 Omega^4); (3) cari nilai P optimal saat S_sn = S_rp.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Menaikkan daya menekan derau shot fase namun meningkatkan derau tekanan radiasi kuantum pada cermin tergantung. Latihan: Istilah apa yang menandai titik minimum kedua derau tersebut? Jawaban: Standard Quantum Limit (SQL).</p>
+  <p>Contoh: Jika P = 4 P_opt, maka derau shot turun menjadi 0,50 kali tetapi derau tekanan radiasi naik menjadi 2,00 kali sehingga derau total naik dari sqrt(2) ke sqrt(4,25) = 2,06. Latihan: Pada rasio P/P_opt berapa derau total paling minimum? Jawaban: Tepat 1,0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya membahas fisika cahaya nonklasik tanpa protokol QKD penuh di Bab 9.B.</p>
+  <p>Tidak membahas detail sistem suspensi bandul mekanik LIGO.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 7.1; Fox (2006), Bab 7 (Bab 9.B, trade-off antara derau amplitudo dan tekanan radiasi).</p>
+  <p>Gerry dan Knight (2023), Bab 11.3; Fox (2006), Bab 7.5. Memperkenalkan squeezing di Bab 9.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Sertakan port vakum beam splitter saat menghitung trade-off antara derau amplitudo dan tekanan radiasi.</p>
+  <p>Mengabaikan derau tekanan radiasi ketika daya optik di dalam rongga sudah mencapai ratusan kilowatt.</p>
   </details>
   <details>
   <summary><h3>C. Prinsip Kerja Squeezing Kuadratur</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 9.C: memindahkan ketidakpastian dari kuadratur terukur ke kuadratur ortogonal.</p>
+  <p><strong>Catatan:</strong> Redistribusi varians di bawah vakum</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menilai implikasi prinsip kerja squeezing kuadratur terhadap batas keadaan koheren dan motivasi squeezing.</p>
+  <p>Menunjukkan cara menekan varians pada satu kuadratur sambil memperlebar kuadratur ortogonalnya.</p>
   <h4>Poin bahasan</h4>
-  <p>Sorotan Bab 9.C: memindahkan ketidakpastian dari kuadratur terukur ke kuadratur ortogonal disertai uji batas vakum.</p>
+  <p>Pemenuhan batas minimum Heisenberg; keuntungan setara menaikkan daya efektif tanpa beban panas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kuadratur X_1, X_2 serta varians menyusun prinsip kerja squeezing kuadratur.</p>
+  <p>Faktor squeezing S_dB = -10 log10(V / V_vac) untuk varians V.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Skema Bab 9.C: hitung memindahkan ketidakpastian dari kuadratur terukur ke kuadratur ortogonal kemudian cek skala dB.</p>
+  <p>(1) Tentukan varians kuadratur yang ingin diukur; (2) hitung rasio V / V_vac; (3) konversi ke peningkatan daya ekuivalen P_eff = P_0 (V_vac / V).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dengan menekan varians fase sebesar 6 dB (faktor 4), interferometer mencapai sensitivitas sama dengan menaikkan daya laser 4 kali lipat tanpa panas tambahan. Latihan: Apakah prinsip ketidakpastian Heisenberg dilanggar oleh squeezing? Jawaban: Tidak, hasil kali varians kedua kuadratur tetap memenuhi batas.</p>
+  <p>Contoh: Menekan varians fase sebesar 6,02 dB (V/V_vac = 0,25) setara dengan menaikkan daya laser 4 kali lipat tanpa menambah panas cermin. Latihan: Berapa peningkatan daya ekuivalen untuk squeezing 10 dB? Jawaban: 10 kali.</p>
   <h4>Batas Cakupan</h4>
-  <p>Efek rugi optik dimodelkan secara linier sederhana pada Bab 9.C.</p>
+  <p>Konstruksi operator S(xi) diturunkan lengkap pada Bab 10.A.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 7.1; Fox (2006), Bab 7 (Bab 9.C, prinsip kerja squeezing kuadratur).</p>
+  <p>Gerry dan Knight (2023), Bab 7.1; Fox (2006), Bab 7.2. Berlanjut ke perbandingan amplitudo vs fase Bab 9.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Gunakan 10 log10 untuk rasio varians dalam prinsip kerja squeezing kuadratur.</p>
+  <p>Menyangka squeezing menghilangkan derau di semua fase secara bersamaan.</p>
   </details>
   <details>
-  <summary><h3>D. Perbedaan Amplitude-Squeezed vs Phase-Squeezed Light</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 9.D: orientasi sumbu minor elips terhadap arah vektor alpha.</p>
+  <summary><h3>D. Amplitude-Squeezed vs Phase-Squeezed Light</h3></summary>
+  <p><strong>Catatan:</strong> Orientasi elips terhadap alpha</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami perbedaan amplitude-squeezed vs phase-squeezed light di dalam kajian batas keadaan koheren dan motivasi squeezing.</p>
+  <p>Membedakan sifat statistik foton antara squeezing amplitudo dan squeezing fase.</p>
   <h4>Poin bahasan</h4>
-  <p>Uraian Bab 9.D memuat orientasi sumbu minor elips terhadap arah vektor alpha serta tafsir fisis.</p>
+  <p>Sumbu minor sejajar alpha (sub-Poisson) vs tegak lurus alpha (super-Poisson); pilihan tepat sesuai observabel.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Fungsi korelasi g^(2)(0) dan Q hadir di perbedaan amplitude-squeezed vs phase-squeezed light.</p>
+  <p>Amplitudo alpha riil; sudut squeezing theta = 0 (amplitudo) atau theta = pi (fase).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur Bab 9.D: substitusi operator untuk memperoleh orientasi sumbu minor elips terhadap arah vektor alpha.</p>
+  <p>(1) Gambarkan vektor alpha di sumbu X_1 positif; (2) arahkan sumbu minor sejajar X_1 untuk amplitude squeezing; (3) arahkan sejajar X_2 untuk phase squeezing.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Squeezing amplitudo memiliki varians foton sub-Poisson (F &lt; 1), sedangkan squeezing fase menghasilkan fluktuasi foton lebih besar (super-Poisson). Latihan: Manakah yang paling ideal untuk menekan derau pengukuran beda fase kecil? Jawaban: Phase-squeezed light.</p>
+  <p>Contoh: Dengan alpha = 10 dan r = 0,693 (e^-2r = 0,25), amplitude squeezing memberi varians foton ~ 4 |alpha|^2 (0,25 x 0,25) = 25 (F = 0,25 &lt; 1), sedangkan phase squeezing memberi F = 4,0. Latihan: Keadaan mana yang menghasilkan F &lt; 1? Jawaban: Amplitude-squeezed light.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku pada pendekatan medan elektromagnetik terkuantisasi di Bab 9.D.</p>
+  <p>Tidak membahas squeezing polarisasi dua mode.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 7.1; Fox (2006), Bab 7 (Bab 9.D, perbedaan amplitude-squeezed vs phase-squeezed light).</p>
+  <p>Fox (2006), Bab 7.2; Gerry dan Knight (2023), Bab 7.1. Menutup Bab 9 dengan rugi optik di Bab 9.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Perhatikan efek redaman optik eta terhadap perbedaan amplitude-squeezed vs phase-squeezed light.</p>
+  <p>Menggunakan amplitude-squeezed light ketika ingin memperbaiki pembacaan fase kecil interferometer.</p>
   </details>
   <details>
   <summary><h3>E. Kriteria Desibel Squeezing dalam Eksperimen Nyata</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 9.E: pengaruh efisiensi optik total eta pada dB terukur.</p>
+  <p><strong>Catatan:</strong> Pengaruh efisiensi optik total eta</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menguasai formulasi kriteria desibel squeezing dalam eksperimen nyata pada topik batas keadaan koheren dan motivasi squeezing.</p>
+  <p>Menghitung degradasi derajat squeezing terukur akibat rugi optik, absorpsi, dan ketidakefisienan detektor.</p>
   <h4>Poin bahasan</h4>
-  <p>Materi Bab 9.E membahas pengaruh efisiensi optik total eta pada dB terukur dengan verifikasi metrik.</p>
+  <p>Rumus pencampuran vakum V_out = eta V_in + (1 - eta) V_vac; batas maksimum squeezing pada rugi tertentu.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter squeezing r dan efisiensi eta mengatur kriteria desibel squeezing dalam eksperimen nyata.</p>
+  <p>eta = eta_trans x eta_mode^2 x eta_det; V_vac = 1 (ternormalisasi).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Metode Bab 9.E: uji prediksi pengaruh efisiensi optik total eta pada dB terukur terhadap shot noise.</p>
+  <p>(1) Hitung efisiensi total eta; (2) substitusi V_in = 10^(-S_in/10) ke V_out = eta V_in + (1 - eta); (3) konversi balik ke -10 log10(V_out).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika squeezing murni -10 dB (V = 0,10) melewati rugi optik 20% (eta = 0,80), varians terukur menjadi 0,80(0,10) + 0,20(1) = 0,28 (-5,53 dB). Latihan: Berapa squeezing maksimum terukur jika rugi optik mencapai 50%? Jawaban: Tidak bisa melebihi -3,01 dB.</p>
+  <p>Contoh: Squeezing murni 10 dB (V_in = 0,10) melewati eta = 0,80 memberi V_out = 0,08 + 0,20 = 0,28 (-5,53 dB). Latihan: Berapa batas maksimum squeezing terukur jika rugi optik 50% (eta = 0,50) meski V_in = 0? Jawaban: 3,01 dB.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup teleportasi kuantum penuh pada Bab 9.E.</p>
+  <p>Dampak efisiensi detektor terhadap statistik Fock sebelumnya telah dibahas di Bab 2.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 7.1; Fox (2006), Bab 7 (Bab 9.E, kriteria desibel squeezing dalam eksperimen nyata).</p>
+  <p>Gerry dan Knight (2023), Bab 7.4; Fox (2006), Bab 7.3. Menjadi peringatan praktis di Bab 17.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari mencampur normalisasi varians vakum 1/4 dan 1/2 di kriteria desibel squeezing dalam eksperimen nyata.</p>
+  <p>Menganggap kehilangan 10% daya hanya mengurangi 10% angka dB squeezing.</p>
   </details>
 </details>
 
@@ -1027,108 +1027,108 @@
 <p><strong>Catatan:</strong> Membangun formalisme matematis S(xi) dan parameter squeezing r.</p>
   <details>
   <summary><h3>A. Definisi Operator Squeezing S(xi)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 10.A: S(xi) = exp((1/2)(xi* a^2 - xi (a_dagger)^2)) dengan xi = r e^(i theta).</p>
+  <p><strong>Catatan:</strong> Transformasi Bogoliubov</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami definisi operator squeezing s(xi) di dalam kajian squeezed states dan operator squeezing.</p>
+  <p>Menurunkan aksi uniter operator squeezing pada operator kreasi dan anihilasi.</p>
   <h4>Poin bahasan</h4>
-  <p>Uraian Bab 10.A memuat S(xi) = exp((1/2)(xi* a^2 - xi (a_dagger)^2)) dengan xi = r e^(i theta) serta tafsir fisis.</p>
+  <p>Bentuk S(xi) = exp((xi* a^2 - xi a_dagger^2)/2); parameter xi = r e^(i theta); transformasi Bogoliubov.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Fungsi korelasi g^(2)(0) dan Q hadir di definisi operator squeezing s(xi).</p>
+  <p>r &gt;= 0 (magnitudo squeezing); theta (sudut fase squeezing).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur Bab 10.A: substitusi operator untuk memperoleh S(xi) = exp((1/2)(xi* a^2 - xi (a_dagger)^2)) dengan xi = r e^(i theta).</p>
+  <p>(1) Terapkan identitas BCH pada S^dagger a S; (2) kumpulkan suku cosh(r) dan sinh(r); (3) pastikan [b, b^dagger] = 1 tetap terjaga.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Operator S(xi) mencampurkan a dan a_dagger melalui transformasi Bogoliubov: S^dagger a S = a cosh(r) - a_dagger e^(i theta) sinh(r). Latihan: Mengapa Hamiltonian pembangkit harus kuadratik terhadap a dan a_dagger? Jawaban: Karena menghasilkan dan memusnahkan foton secara berpasangan.</p>
+  <p>Contoh: Untuk r = 0,881 dan theta = 0, cosh(r) = 1,414 dan sinh(r) = 1,000 sehingga b = 1,414 a - 1,000 a_dagger. Latihan: Periksa nilai cosh^2(r) - sinh^2(r). Jawaban: 2,000 - 1,000 = 1,000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku pada pendekatan medan elektromagnetik terkuantisasi di Bab 10.A.</p>
+  <p>Pembuktian lengkap deret operator Lie tidak diturunkan ulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 7.1-7.2; Scully dan Zubairy (1997), Bab 2.7 (Bab 10.A, definisi operator squeezing s(xi)).</p>
+  <p>Gerry dan Knight (2023), Bab 7.1; Scully dan Zubairy (1997), Bab 2.7. Mengantar squeezed vacuum di Bab 10.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari mencampur normalisasi varians vakum 1/4 dan 1/2 di definisi operator squeezing s(xi).</p>
+  <p>Mengira operator squeezing dapat dibentuk dari suku linear terhadap a dan a^dagger.</p>
   </details>
   <details>
   <summary><h3>B. Squeezed Vacuum State |xi&gt; = S(xi)|0&gt;</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 10.B: ekspansi hanya memuat komponen bilangan foton genap.</p>
+  <p><strong>Catatan:</strong> Komponen bilangan foton genap</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menguasai formulasi squeezed vacuum state |xi&gt; = s(xi)|0&gt; pada topik squeezed states dan operator squeezing.</p>
+  <p>Menghitung rata-rata jumlah foton dan probabilitas Fock pada keadaan vakum tertekan.</p>
   <h4>Poin bahasan</h4>
-  <p>Materi Bab 10.B membahas ekspansi hanya memuat komponen bilangan foton genap dengan verifikasi metrik.</p>
+  <p>Nilai harap &lt;E&gt; = 0 namun &lt;n&gt; = sinh^2(r) &gt; 0; pembatalan seluruh P(n) ganjil.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter squeezing r dan efisiensi eta mengatur squeezed vacuum state |xi&gt; = s(xi)|0&gt;.</p>
+  <p>Probabilitas P(2k) = ((2k)! / (2^k k!)^2) tanh^(2k)(r) / cosh(r).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Metode Bab 10.B: uji prediksi ekspansi hanya memuat komponen bilangan foton genap terhadap shot noise.</p>
+  <p>(1) Hitung &lt;n&gt; = &lt;0|S^dagger a^dagger a S|0&gt; = sinh^2(r); (2) hitung P(0) = 1/cosh(r); (3) pastikan P(1) = P(3) = 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rata-rata jumlah foton pada squeezed vacuum adalah &lt;n&gt; = sinh^2(r); untuk r = 0,881 diperoleh &lt;n&gt; = 1,0 foton meski &lt;E&gt; = 0. Latihan: Berapa peluang mendapatkan 1 foton tunggal pada squeezed vacuum murni? Jawaban: Tepat nol.</p>
+  <p>Contoh: Pada r = 0,881, &lt;n&gt; = sinh^2(0,881) = 1,00 foton dan P(0) = 1/1,414 = 0,7071 sementara P(1) = 0. Latihan: Hitung &lt;n&gt; untuk r = 1,15 (10 dB). Jawaban: sinh^2(1,15) = 2,02 foton.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup teleportasi kuantum penuh pada Bab 10.B.</p>
+  <p>Keterbelitan dua mode squeezed vacuum dibahas pada Bab 11.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 7.1-7.2; Scully dan Zubairy (1997), Bab 2.7 (Bab 10.B, squeezed vacuum state |xi&gt; = s(xi)|0&gt;).</p>
+  <p>Gerry dan Knight (2023), Bab 7.2; Fox (2006), Bab 7.2. Berlanjut ke displaced squeezed state Bab 10.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyamakan laser lemah dengan foton tunggal murni pada squeezed vacuum state |xi&gt; = s(xi)|0&gt;.</p>
+  <p>Menyangka keadaan squeezed vacuum benar-benar tidak berisi foton sama sekali.</p>
   </details>
   <details>
   <summary><h3>C. Displaced Squeezed State D(alpha) S(xi)|0&gt;</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 10.C: kombinasi pergeseran amplitudo laser dan penekanan derau.</p>
+  <p><strong>Catatan:</strong> Squeezing dan pergeseran</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menganalisis dasar fisis displaced squeezed state d(alpha) s(xi)|0&gt; untuk squeezed states dan operator squeezing.</p>
+  <p>Menganalisis keadaan umum Gaussian satu mode hasil kombinasi pergeseran dan penekanan.</p>
   <h4>Poin bahasan</h4>
-  <p>Fokus Bab 10.C mencakup kombinasi pergeseran amplitudo laser dan penekanan derau dan kendala eksperimen.</p>
+  <p>Nilai harap &lt;a_out&gt; = alpha; varians tetap dikendalikan r; sifat non-komutatif D dan S.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Energi foton hbar omega membentuk displaced squeezed state d(alpha) s(xi)|0&gt;.</p>
+  <p>Parameter kompleks alpha (posisi pusat) dan xi = r e^(i theta) (bentuk elips).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap Bab 10.C: turunkan kombinasi pergeseran amplitudo laser dan penekanan derau lalu periksa normalisasi.</p>
+  <p>(1) Terapkan S(xi) terlebih dahulu pada vakum; (2) geser pusat elips dengan D(alpha); (3) evaluasi &lt;n&gt; = |alpha|^2 + sinh^2(r).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Keadaan ini memadukan nilai harap medan tak nol sebesar alpha dengan elips ketidakpastian berasio e^-r terhadap e^+r. Latihan: Apakah urutan D(alpha) S(xi) identik dengan S(xi) D(alpha)? Jawaban: Tidak, nilai pergeserannya berubah menurut transformasi Bogoliubov.</p>
+  <p>Contoh: Untuk alpha = 3 dan r = 0,881 (sinh^2 r = 1,0), rata-rata jumlah foton total adalah &lt;n&gt; = 9,0 + 1,0 = 10,0 foton. Latihan: Hitung &lt;n&gt; jika alpha = 5 dan r = 0,881. Jawaban: 26,0 foton.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus Bab 10.C pada rezim optika kuantum mode tunggal/dua mode.</p>
+  <p>Ketidakpastian x-p diuraikan mendalam pada Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 7.1-7.2; Scully dan Zubairy (1997), Bab 2.7 (Bab 10.C, displaced squeezed state d(alpha) s(xi)|0&gt;).</p>
+  <p>Gerry dan Knight (2023), Bab 7.2; Scully dan Zubairy (1997), Bab 2.7. Menuju varians kuadratur di Bab 10.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Sertakan port vakum beam splitter saat menghitung displaced squeezed state d(alpha) s(xi)|0&gt;.</p>
+  <p>Menukar urutan D(alpha) S(xi) menjadi S(xi) D(alpha) tanpa mengubah nilai alpha.</p>
   </details>
   <details>
   <summary><h3>D. Varians Kuadratur terhadap Parameter r</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 10.D: (Delta X_1)^2 = (1/4) e^(-2r) dan (Delta X_2)^2 = (1/4) e^(2r) saat theta = 0.</p>
+  <p><strong>Catatan:</strong> Batas minimum Heisenberg</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memverifikasi sifat varians kuadratur terhadap parameter r sepanjang squeezed states dan operator squeezing.</p>
+  <p>Menghitung varians kedua kuadratur ortogonal sebagai fungsi eksponensial parameter r.</p>
   <h4>Poin bahasan</h4>
-  <p>Bahasan Bab 10.D menelaah (Delta X_1)^2 = (1/4) e^(-2r) dan (Delta X_2)^2 = (1/4) e^(2r) saat theta = 0 secara kuantitatif.</p>
+  <p>Rumus (Delta X_1)^2 = (1/4) e^(-2r) dan (Delta X_2)^2 = (1/4) e^(2r) pada theta = 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Operator a, a_dagger, dan n melandasi varians kuadratur terhadap parameter r.</p>
+  <p>Parameter r &gt;= 0; varians vakum 0,25.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah Bab 10.D: evaluasi (Delta X_1)^2 = (1/4) e^(-2r) dan (Delta X_2)^2 = (1/4) e^(2r) saat theta = 0 pada kondisi batas.</p>
+  <p>(1) Pilih theta = 0; (2) hitung e^(-2r) dan e^(2r); (3) kalikan dengan 0,25 lalu konversi ke dB.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk r = 1,15 (sekitar 10 dB), (Delta X_1)^2 turun menjadi 0,025 sementara (Delta X_2)^2 naik menjadi 2,50. Latihan: Hitung hasil kali (Delta X_1)^2 (Delta X_2)^2. Jawaban: Tetap 1/16 (0,0625), keadaan minimum Heisenberg.</p>
+  <p>Contoh: Untuk r = 1,151 (e^(2r) = 10), (Delta X_1)^2 = 0,025 (-10 dB) dan (Delta X_2)^2 = 2,50 (+10 dB). Latihan: Hitung (Delta X_1)^2 untuk r = 0,347. Jawaban: 0,25 x 0,50 = 0,125 (-3,01 dB).</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya membahas fisika cahaya nonklasik tanpa protokol QKD penuh di Bab 10.D.</p>
+  <p>Kovarians saat theta != 0 dibahas di Bab 11.B.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 7.1-7.2; Scully dan Zubairy (1997), Bab 2.7 (Bab 10.D, varians kuadratur terhadap parameter r).</p>
+  <p>Gerry dan Knight (2023), Bab 7.1; Fox (2006), Bab 7.2. Menuju osilasi foton di Bab 10.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Gunakan 10 log10 untuk rasio varians dalam varians kuadratur terhadap parameter r.</p>
+  <p>Lupa mengalikan faktor 2 di dalam eksponen e^(-2r) sehingga nilai dB menjadi separuh dari nilai sebenarnya.</p>
   </details>
   <details>
   <summary><h3>E. Distribusi Foton Berosilasi pada Squeezed State</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 10.E: pola naik-turun genap-ganjil pada histogram P(n).</p>
+  <p><strong>Catatan:</strong> Pola genap-ganjil P(n)</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menilai implikasi distribusi foton berosilasi pada squeezed state terhadap squeezed states dan operator squeezing.</p>
+  <p>Menjelaskan kemunculan osilasi naik-turun pada histogram jumlah foton akibat interferensi ruang fase.</p>
   <h4>Poin bahasan</h4>
-  <p>Sorotan Bab 10.E: pola naik-turun genap-ganjil pada histogram P(n) disertai uji batas vakum.</p>
+  <p>Tumpang tindih elips terjepit dengan lingkaran Fock |n&gt;; kontribusi fase squeezing.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kuadratur X_1, X_2 serta varians menyusun distribusi foton berosilasi pada squeezed state.</p>
+  <p>Faktor amplitudo alpha riil; magnitudo r.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Skema Bab 10.E: hitung pola naik-turun genap-ganjil pada histogram P(n) kemudian cek skala dB.</p>
+  <p>(1) Evaluasi inner product &lt;n|D(alpha)S(r)|0&gt; memakai polinomial Hermite; (2) kuadratkan modulus; (3) bandingkan P(n) genap dan ganjil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk displaced squeezed state dengan amplitudo sedang, interferensi ruang fase memunculkan osilasi menonjol pada distribusi jumlah foton P(n). Latihan: Apa penyebab fisis osilasi genap-ganjil pada squeezed vacuum? Jawaban: Foton diciptakan berpasangan oleh proses parametrik.</p>
+  <p>Contoh: Pada squeezed vacuum murni r = 1,0, P(0) = 0,648, P(1) = 0, P(2) = 0,188, P(3) = 0, P(4) = 0,082. Latihan: Berapa rasio P(2)/P(0) pada contoh tersebut? Jawaban: 0,290.</p>
   <h4>Batas Cakupan</h4>
-  <p>Efek rugi optik dimodelkan secara linier sederhana pada Bab 10.E.</p>
+  <p>Tidak membahas kalkulasi polinomial Hermite kompleks secara manual.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 7.1-7.2; Scully dan Zubairy (1997), Bab 2.7 (Bab 10.E, distribusi foton berosilasi pada squeezed state).</p>
+  <p>Gerry dan Knight (2023), Bab 7.2; Scully dan Zubairy (1997), Bab 2.7. Menutup Bab 10 menuju ketidakpastian x-p Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Perhatikan efek redaman optik eta terhadap distribusi foton berosilasi pada squeezed state.</p>
+  <p>Mengira osilasi P(n) selalu disebabkan ketidakstabilan alat ukur di laboratorium.</p>
   </details>
 </details>
 
@@ -1137,108 +1137,108 @@
 <p><strong>Catatan:</strong> Menghubungkan kuadratur optik langsung dengan analogi osilator harmonik posisi-momentum.</p>
   <details>
   <summary><h3>A. Pemetaan Kuadratur ke Variabel x dan p Mekanis</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 11.A: x = sqrt(2 hbar/omega) X_1 dan p = sqrt(2 hbar omega) X_2.</p>
+  <p><strong>Catatan:</strong> Analogi osilator harmonik</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memverifikasi sifat pemetaan kuadratur ke variabel x dan p mekanis sepanjang ketidakpastian x-p dan relasi heisenberg pada mode cahaya.</p>
+  <p>Memetakan operator posisi dan momentum mekanis ke dalam kuadratur medan listrik X_1 dan X_2.</p>
   <h4>Poin bahasan</h4>
-  <p>Bahasan Bab 11.A menelaah x = sqrt(2 hbar/omega) X_1 dan p = sqrt(2 hbar omega) X_2 secara kuantitatif.</p>
+  <p>Substitusi x = sqrt(2 hbar/omega) X_1 dan p = sqrt(2 hbar omega) X_2; invariansi relasi komutasi [x, p] = i hbar.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Operator a, a_dagger, dan n melandasi pemetaan kuadratur ke variabel x dan p mekanis.</p>
+  <p>x (posisi kuadratur, kg^(1/2) m); p (momentum kuadratur); konstanta hbar = 1,0546e-34 J s.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah Bab 11.A: evaluasi x = sqrt(2 hbar/omega) X_1 dan p = sqrt(2 hbar omega) X_2 pada kondisi batas.</p>
+  <p>(1) Tulis Hamiltonian mode H = (p^2 + omega^2 x^2)/2; (2) definisikan X_1 dan X_2; (3) periksa Delta x Delta p = 2 hbar Delta X_1 Delta X_2 &gt;= hbar/2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dalam analogi osilator harmonik, amplitudo medan listrik pada dua fase terpisah 90 derajat berperan persis seperti posisi x dan momentum p. Latihan: Apakah hasil kali Delta x Delta p bergantung pada frekuensi mode omega? Jawaban: Tidak, selalu &gt;= hbar/2.</p>
+  <p>Contoh: Jika Delta X_1 = 0,25 dan Delta X_2 = 1,00 (squeezing 6 dB), maka Delta x Delta p = 2 hbar (0,25 x 1,00) = hbar/2. Latihan: Berapa hasil kali Delta X_1 Delta X_2 di batas minimum Heisenberg? Jawaban: 0,25.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya membahas fisika cahaya nonklasik tanpa protokol QKD penuh di Bab 11.A.</p>
+  <p>Tidak membahas transformasi kanonis sistem banyak mode.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 2 dan Bab 7; Fox (2006), Bab 7 (Bab 11.A, pemetaan kuadratur ke variabel x dan p mekanis).</p>
+  <p>Gerry dan Knight (2023), Bab 2.2; Fox (2006), Bab 7.2. Melanjutkan Bab 10.D menuju elips miring Bab 11.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Perhatikan efek redaman optik eta terhadap pemetaan kuadratur ke variabel x dan p mekanis.</p>
+  <p>Mengira besar batas ketidakpastian Delta x Delta p berubah saat frekuensi mode omega digandakan.</p>
   </details>
   <details>
   <summary><h3>B. Ketidakpastian Terkait Robertson-Schrödinger</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 11.B: penambahan suku kovarians simetris untuk elips miring.</p>
+  <p><strong>Catatan:</strong> Kovarians pada elips miring</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menilai implikasi ketidakpastian terkait robertson-schrödinger terhadap ketidakpastian x-p dan relasi heisenberg pada mode cahaya.</p>
+  <p>Menghitung hubungan ketidakpastian umum ketika sumbu elips squeezing berputar terhadap sumbu X_1 dan X_2.</p>
   <h4>Poin bahasan</h4>
-  <p>Sorotan Bab 11.B: penambahan suku kovarians simetris untuk elips miring disertai uji batas vakum.</p>
+  <p>Suku kovarians simetris C_12 = (&lt;Delta X_1 Delta X_2 + Delta X_2 Delta X_1&gt;)/2; sudut rotasi elips theta/2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kuadratur X_1, X_2 serta varians menyusun ketidakpastian terkait robertson-schrödinger.</p>
+  <p>C_12 (tak berdimensi); varians V_1 = (Delta X_1)^2 dan V_2 = (Delta X_2)^2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Skema Bab 11.B: hitung penambahan suku kovarians simetris untuk elips miring kemudian cek skala dB.</p>
+  <p>(1) Hitung V_1, V_2, dan C_12; (2) evaluasi V_1 V_2 - C_12^2; (3) konfirmasi nilai &gt;= 1/16.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Saat sudut squeezing theta != 0 dan theta != pi, kuadratur X_1 dan X_2 saling berkorelasi sehingga elips berputar di bidang x-p. Latihan: Di sudut berapa kovarians &lt;Delta X_1 Delta X_2 + Delta X_2 Delta X_1&gt; nol? Jawaban: Saat sumbu elips sejajar dengan sumbu X_1 dan X_2.</p>
+  <p>Contoh: Untuk r = 0,693 dan sudut theta = pi/2 (miring 45 derajat), V_1 = V_2 = 0,625 dan C_12 = 0,375 sehingga V_1 V_2 - C_12^2 = 0,3906 - 0,1406 = 0,2500/4 = 0,0625. Latihan: Berapa nilai C_12 saat theta = 0? Jawaban: 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Efek rugi optik dimodelkan secara linier sederhana pada Bab 11.B.</p>
+  <p>Formalisme umum untuk keadaan campuran dibahas singkat di Bab 11.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 2 dan Bab 7; Fox (2006), Bab 7 (Bab 11.B, ketidakpastian terkait robertson-schrödinger).</p>
+  <p>Gerry dan Knight (2023), Bab 7.1; Scully dan Zubairy (1997), Bab 2.7. Berlanjut ke rotasi waktu di Bab 11.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari mencampur normalisasi varians vakum 1/4 dan 1/2 di ketidakpastian terkait robertson-schrödinger.</p>
+  <p>Hanya mengecek V_1 V_2 &gt;= 1/16 dan melupakan suku kovarians C_12 saat elips miring.</p>
   </details>
   <details>
   <summary><h3>C. Rotasi Elips Ketidakpastian selama Evolusi Waktu</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 11.C: perubahan derau kuadratur periodik pada frekuensi 2 omega.</p>
+  <p><strong>Catatan:</strong> Osilasi varians pada 2 omega</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami rotasi elips ketidakpastian selama evolusi waktu di dalam kajian ketidakpastian x-p dan relasi heisenberg pada mode cahaya.</p>
+  <p>Menganalisis bagaimana elips squeezing berputar di ruang fase seiring perambatan gelombang.</p>
   <h4>Poin bahasan</h4>
-  <p>Uraian Bab 11.C memuat perubahan derau kuadratur periodik pada frekuensi 2 omega serta tafsir fisis.</p>
+  <p>Varians berosilasi periodik dua kali tiap siklus optik; perbedaan fase terhadap local oscillator.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Fungsi korelasi g^(2)(0) dan Q hadir di rotasi elips ketidakpastian selama evolusi waktu.</p>
+  <p>Frekuensi sudut mode omega (rad/s); sudut fase terakumulasi phi(t) = omega t.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur Bab 11.C: substitusi operator untuk memperoleh perubahan derau kuadratur periodik pada frekuensi 2 omega.</p>
+  <p>(1) Substitusi theta -&gt; theta - 2 omega t; (2) hitung V_1(t) = 0,25(cosh 2r - sinh 2r cos(2 omega t)); (3) baca periode osilasi pi/omega.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Elips ketidakpastian berputar pada frekuensi sudut omega sehingga varians kuadratur tetap berosilasi penuh dua kali tiap periode optik. Latihan: Apakah besar squeezing maksimum berubah saat hanya mengalami rotasi fase? Jawaban: Tidak, hanya arah sumbu tertekannya yang berputar.</p>
+  <p>Contoh: Untuk cahaya 1000 nm (periode T = 3,33 fs), varians X_1 berosilasi antara minimum dan maksimum setiap setengah periode yaitu 1,67 fs. Latihan: Berapa kali varians X_1 mencapai minimum dalam satu periode optik penuh? Jawaban: 2 kali.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku pada pendekatan medan elektromagnetik terkuantisasi di Bab 11.C.</p>
+  <p>Tidak mengulas efek dispersi grup serat optik.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 2 dan Bab 7; Fox (2006), Bab 7 (Bab 11.C, rotasi elips ketidakpastian selama evolusi waktu).</p>
+  <p>Fox (2006), Bab 7.2; Gerry dan Knight (2023), Bab 7.1. Menuju squeezing dua mode di Bab 11.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyamakan laser lemah dengan foton tunggal murni pada rotasi elips ketidakpastian selama evolusi waktu.</p>
+  <p>Menyangka elips berputar pada frekuensi 2 omega alih-alih omega (variansnya yang berosilasi pada 2 omega).</p>
   </details>
   <details>
   <summary><h3>D. Two-Mode Squeezed Vacuum (Keadaan EPR Optik)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 11.D: korelasi posisi x_1 - x_2 dan momentum p_1 + p_2 antar dua berkas.</p>
+  <p><strong>Catatan:</strong> Korelasi antar dua mode</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menguasai formulasi two-mode squeezed vacuum (keadaan epr optik) pada topik ketidakpastian x-p dan relasi heisenberg pada mode cahaya.</p>
+  <p>Menjelaskan korelasi posisi dan momentum antara mode signal dan idler.</p>
   <h4>Poin bahasan</h4>
-  <p>Materi Bab 11.D membahas korelasi posisi x_1 - x_2 dan momentum p_1 + p_2 antar dua berkas dengan verifikasi metrik.</p>
+  <p>Operator S_2(xi) = exp(xi* a b - xi a^dagger b^dagger); penekanan varians (X_1s - X_1i) dan (X_2s + X_2i).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter squeezing r dan efisiensi eta mengatur two-mode squeezed vacuum (keadaan epr optik).</p>
+  <p>Parameter squeezing dua mode r; varians selisih e^(-2r) ternormalisasi vakum.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Metode Bab 11.D: uji prediksi korelasi posisi x_1 - x_2 dan momentum p_1 + p_2 antar dua berkas terhadap shot noise.</p>
+  <p>(1) Definisikan kuadratur gabungan X_- = (X_1s - X_1i)/sqrt(2); (2) hitung variansnya = 0,25 e^(-2r); (3) periksa masing-masing mode tunggal bersifat termal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dua mode berbeda (signal dan idler) dapat memiliki masing-masing varians besar namun selisih kuadratur (X_1s - X_1i) tertekan jauh di bawah vakum. Latihan: Siapa nama fenomena keterkaitan kuadratur dua mode ini? Jawaban: Keterbelitan Einstein-Podolsky-Rosen (EPR) kontinu.</p>
+  <p>Contoh: Pada r = 0,881, varians masing-masing mode tunggal melebar menjadi cosh(2r) = 3,0 kali vakum (termal n_bar = 1,0), namun selisih kuadraturnya menyusut menjadi e^-1,762 = 0,172 (-7,65 dB). Latihan: Berapa rata-rata foton di tiap mode tunggal pada r = 0,881? Jawaban: 1,0 foton.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup teleportasi kuantum penuh pada Bab 11.D.</p>
+  <p>Penerapan EPR pada teleportasi kuantum dibahas di cabang Informasi Kuantum.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 2 dan Bab 7; Fox (2006), Bab 7 (Bab 11.D, two-mode squeezed vacuum (keadaan epr optik)).</p>
+  <p>Gerry dan Knight (2023), Bab 7.6; Scully dan Zubairy (1997), Bab 16. Menutup Bab 11 dengan matriks kovarians Bab 11.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Sertakan port vakum beam splitter saat menghitung two-mode squeezed vacuum (keadaan epr optik).</p>
+  <p>Mengira masing-masing berkas signal dan idler tertekan sendiri-sendiri padahal keduanya secara lokal tampak termal.</p>
   </details>
   <details>
   <summary><h3>E. Kriteria Keadaan Gaussian Minimum</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 11.E: memastikan kemurnian Tr(rho^2) = 1 dari determinan matriks kovarians.</p>
+  <p><strong>Catatan:</strong> Kemurnian dari matriks kovarians</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menganalisis dasar fisis kriteria keadaan gaussian minimum untuk ketidakpastian x-p dan relasi heisenberg pada mode cahaya.</p>
+  <p>Menggunakan determinan matriks kovarians sigma untuk menilai kemurnian keadaan cahaya Gaussian.</p>
   <h4>Poin bahasan</h4>
-  <p>Fokus Bab 11.E mencakup memastikan kemurnian Tr(rho^2) = 1 dari determinan matriks kovarians dan kendala eksperimen.</p>
+  <p>Definisi Tr(rho^2) = 1/(4 sqrt(det sigma)); syarat keadaan murni det(sigma) = 1/16 (untuk normalisasi vakum 1/4).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Energi foton hbar omega membentuk kriteria keadaan gaussian minimum.</p>
+  <p>Matriks kovarians 2x2 sigma = [[V_1, C_12], [C_12, V_2]]; kemurnian mu = Tr(rho^2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap Bab 11.E: turunkan memastikan kemurnian Tr(rho^2) = 1 dari determinan matriks kovarians lalu periksa normalisasi.</p>
+  <p>(1) Susun matriks sigma; (2) hitung determinan det(sigma) = V_1 V_2 - C_12^2; (3) hitung kemurnian 1/(4 sqrt(det sigma)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk keadaan murni, determinan matriks kovarians bernilai minimal; rugi optik memperbesar determinan dan menurunkan kemurnian keadaan. Latihan: Apa akibat jika suhu lingkungan tidak nol (termal)? Jawaban: Determinan meningkat sebanding dengan (2 n_th + 1)^2.</p>
+  <p>Contoh: Keadaan termal n_th = 1 memiliki V_1 = V_2 = 0,75 dan C_12 = 0 sehingga det(sigma) = 0,5625 dan kemurnian 1/(4 x 0,75) = 0,333. Latihan: Berapa kemurnian keadaan jika det(sigma) = 0,0625? Jawaban: 1,0 (keadaan murni).</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus Bab 11.E pada rezim optika kuantum mode tunggal/dua mode.</p>
+  <p>Pendekatan ini khusus untuk keadaan Gaussian; tidak berlaku untuk keadaan Fock |1&gt;.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 2 dan Bab 7; Fox (2006), Bab 7 (Bab 11.E, kriteria keadaan gaussian minimum).</p>
+  <p>Gerry dan Knight (2023), Lampiran A dan Bab 7.4. Mengantar eksperimen pembangkitan Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Gunakan 10 log10 untuk rasio varians dalam kriteria keadaan gaussian minimum.</p>
+  <p>Menghitung kemurnian hanya dari perkalian V_1 V_2 tanpa mengurangi kuadrat kovarians C_12^2.</p>
   </details>
 </details>
 
@@ -1247,108 +1247,108 @@
 <p><strong>Catatan:</strong> Menghubungkan teori squeezing dengan perangkat laboratorium OPO dan deteksi homodin.</p>
   <details>
   <summary><h3>A. Optical Parametric Oscillator di Bawah Ambang</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 12.A: penguatan sensitif fase melalui kristal nonlinier chi^(2).</p>
+  <p><strong>Catatan:</strong> Kristal nonlinier chi^(2)</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menguasai formulasi optical parametric oscillator di bawah ambang pada topik pembangkitan dan deteksi squeezed light.</p>
+  <p>Menjelaskan cara membangkitkan cahaya squeezed vacuum kontinu melalui OPO di bawah ambang osilasi.</p>
   <h4>Poin bahasan</h4>
-  <p>Materi Bab 12.A membahas penguatan sensitif fase melalui kristal nonlinier chi^(2) dengan verifikasi metrik.</p>
+  <p>Proses parametrik terbalik dalam rongga optik; kristal PPKTP/PPLN; kestabilan fase penguncian rongga.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter squeezing r dan efisiensi eta mengatur optical parametric oscillator di bawah ambang.</p>
+  <p>Daya pompa P; ambang osilasi P_th; efisiensi pelolosan rongga eta_esc.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Metode Bab 12.A: uji prediksi penguatan sensitif fase melalui kristal nonlinier chi^(2) terhadap shot noise.</p>
+  <p>(1) Setel panjang gelombang pompa setengah dari target (532 nm -&gt; 1064 nm); (2) atur daya pompa P &lt; P_th; (3) ukur pengurangan varians pada port keluaran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kristal PPKTP dalam rongga optik yang dipompa laser 532 nm membangkitkan cahaya squeezed vacuum pada 1064 nm hingga lebih dari 10 dB. Latihan: Mengapa OPO biasanya dioperasikan sedikit di bawah ambang osilasi? Jawaban: Agar kestabilan fase dan derajat squeezing tetap tinggi.</p>
+  <p>Contoh: Pada OPO dengan eta_esc = 0,92 dan parameter pompa sqrt(P/P_th) = 0,50, varians tertekan mencapai V_out = 1 - 0,92 x (4 x 0,5)/(1 + 0,5)^2 = 1 - 0,818 = 0,182 (-7,4 dB). Latihan: Berapa V_out ideal jika eta_esc = 1,0 dan sqrt(P/P_th) = 0,50? Jawaban: 0,111 (-9,54 dB).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup teleportasi kuantum penuh pada Bab 12.A.</p>
+  <p>Teori optika nonlinier chi^(2) penuh tidak diturunkan ulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 7.3-7.4; Fox (2006), Bab 7 (Bab 12.A, optical parametric oscillator di bawah ambang).</p>
+  <p>Gerry dan Knight (2023), Bab 7.3; Fox (2006), Bab 7.3. Berlanjut ke metode Kerr Bab 12.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Gunakan 10 log10 untuk rasio varians dalam optical parametric oscillator di bawah ambang.</p>
+  <p>Mengoperasikan OPO jauh di atas ambang sambil mengharapkan keluaran squeezed vacuum murni.</p>
   </details>
   <details>
   <summary><h3>B. Efek Kerr Chi^(3) dalam Serat Optik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 12.B: squeezing polarisasi tanpa rongga resonansi rumit.</p>
+  <p><strong>Catatan:</strong> Pergeseran fase bergantung intensitas</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menganalisis dasar fisis efek kerr chi^(3) dalam serat optik untuk pembangkitan dan deteksi squeezed light.</p>
+  <p>Memodelkan pembangkitan squeezing tanpa rongga resonansi melalui modulasi fase mandiri (SPM) serat optik.</p>
   <h4>Poin bahasan</h4>
-  <p>Fokus Bab 12.B mencakup squeezing polarisasi tanpa rongga resonansi rumit dan kendala eksperimen.</p>
+  <p>Indeks bias n = n_0 + n_2 I; penekanan elips pada pulsa femtosecond; gangguan hamburan Brillouin termal (GAWBS).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Energi foton hbar omega membentuk efek kerr chi^(3) dalam serat optik.</p>
+  <p>Koefisien Kerr n_2 (m^2/W); panjang serat L (m); daya puncak P_peak (W).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap Bab 12.B: turunkan squeezing polarisasi tanpa rongga resonansi rumit lalu periksa normalisasi.</p>
+  <p>(1) Hitung pergeseran fase nonlinier phi_NL = gamma P_peak L; (2) evaluasi efek rotasi-regangan pada lingkaran vakum; (3) kurangi derau GAWBS.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pulsa laser femtosecond dalam serat optik mengalami pergeseran fase bergantung intensitas yang merentangkan lingkaran ketidakpastian menjadi elips. Latihan: Kekurangan utama squeezing serat optik dibandingkan OPO? Jawaban: Gangguan hamburan Brillouin termal dari fonon kaca.</p>
+  <p>Contoh: Pulsa laser berdaya puncak 100 W melalui serat gamma = 0,01 W^-1 m^-1 sepanjang 10 m memperoleh phi_NL = 10 rad. Latihan: Berapa panjang serat yang diperlukan agar phi_NL = 2 rad pada daya sama? Jawaban: 2,0 m.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus Bab 12.B pada rezim optika kuantum mode tunggal/dua mode.</p>
+  <p>Dispersi soliton optik lanjutan berada pada rumpun Fotonika.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 7.3-7.4; Fox (2006), Bab 7 (Bab 12.B, efek kerr chi^(3) dalam serat optik).</p>
+  <p>Fox (2006), Bab 7.3; Gerry dan Knight (2023), Bab 7.5. Menuju teknik pembacaan homodin Bab 12.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Perhatikan efek redaman optik eta terhadap efek kerr chi^(3) dalam serat optik.</p>
+  <p>Mengabaikan hamburan Brillouin akustik termal saat menaikkan panjang serat silika.</p>
   </details>
   <details>
   <summary><h3>C. Prinsip Kerja Balanced Homodyne Detection</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 12.C: pencampuran sinyal lemah dan LO kuat pada BS 50:50 lalu pengurangan arus.</p>
+  <p><strong>Catatan:</strong> Pengurangan arus dua fotodioda</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memverifikasi sifat prinsip kerja balanced homodyne detection sepanjang pembangkitan dan deteksi squeezed light.</p>
+  <p>Menurunkan sinyal selisih arus homodin yang proporsional langsung terhadap kuadratur X_theta.</p>
   <h4>Poin bahasan</h4>
-  <p>Bahasan Bab 12.C menelaah pencampuran sinyal lemah dan LO kuat pada BS 50:50 lalu pengurangan arus secara kuantitatif.</p>
+  <p>Pencampuran sinyal lemah dan LO kuat pada BS 50:50; penghapusan derau amplitudo klasik LO; pemindaian fase piezo.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Operator a, a_dagger, dan n melandasi prinsip kerja balanced homodyne detection.</p>
+  <p>Arus selisih i_- = i_1 - i_2; sudut fase relatif theta; efisiensi kuantum fotodioda eta_d.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah Bab 12.C: evaluasi pencampuran sinyal lemah dan LO kuat pada BS 50:50 lalu pengurangan arus pada kondisi batas.</p>
+  <p>(1) Hitung i_1 proporsional |alpha_LO + a_s|^2; (2) hitung i_2 proporsional |alpha_LO - a_s|^2; (3) kurangkan untuk memperoleh i_- proporsional 2 |alpha_LO| X_theta.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Selisih arus dua fotodioda i_1 - i_2 langsung proporsional terhadap kuadratur X_theta sinyal sambil menghapus derau klasik berlebih dari LO. Latihan: Bagaimana cara memindai sumbu minor dan mayor elips di eksperimen? Jawaban: Menggeser fase local oscillator menggunakan cermin piezo.</p>
+  <p>Contoh: Dengan arus tiap fotodioda 2,0 mA dan efisiensi kuantum eta_d = 0,95, total daya derau tembak terukur berpatokan pada I_sum = 4,0 mA. Latihan: Berapa dB penurunan lantai sinyal jika daya LO dimatikan? Jawaban: Turun ke lantai derau elektronik gelap (sering &gt; 15 dB lebih rendah).</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya membahas fisika cahaya nonklasik tanpa protokol QKD penuh di Bab 12.C.</p>
+  <p>Rincian CMRR diperdalam pada Bab 12.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 7.3-7.4; Fox (2006), Bab 7 (Bab 12.C, prinsip kerja balanced homodyne detection).</p>
+  <p>Gerry dan Knight (2023), Bab 7.4; Fox (2006), Bab 7.3. Berlanjut ke keseimbangan CMRR Bab 12.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari mencampur normalisasi varians vakum 1/4 dan 1/2 di prinsip kerja balanced homodyne detection.</p>
+  <p>Lupa menyesuaikan pencocokan mode spasial antara berkas LO dan sinyal sehingga visibilitas turun.</p>
   </details>
   <details>
   <summary><h3>D. Peran Common-Mode Rejection Ratio (CMRR)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 12.D: keseimbangan dua jalur detektor agar derau LO terhapus sempurna.</p>
+  <p><strong>Catatan:</strong> Keseimbangan penguatan detektor</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menilai implikasi peran common-mode rejection ratio (cmrr) terhadap pembangkitan dan deteksi squeezed light.</p>
+  <p>Menghitung seberapa baik rangkaian homodin menolak derau intensitas klasik dari local oscillator.</p>
   <h4>Poin bahasan</h4>
-  <p>Sorotan Bab 12.D: keseimbangan dua jalur detektor agar derau LO terhapus sempurna disertai uji batas vakum.</p>
+  <p>Definisi CMRR = 20 log10(A_diff / A_cm); kalibrasi redaman salah satu lengan BS.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kuadratur X_1, X_2 serta varians menyusun peran common-mode rejection ratio (cmrr).</p>
+  <p>CMRR (dB); selisih amplitudo relatif delta_gain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Skema Bab 12.D: hitung keseimbangan dua jalur detektor agar derau LO terhapus sempurna kemudian cek skala dB.</p>
+  <p>(1) Ukur daya sinyal satu fotodioda pada frekuensi uji; (2) ukur daya selisih kedua fotodioda saat jalur sinyal diblok; (3) hitung selisih dalam dB.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika penguatan dua fotodioda seimbang hingga CMRR 40 dB, derau amplitudo LO tertekan 10.000 kali sebelum masuk ke penganalisis spektrum. Latihan: Mengapa efisiensi kuantum fotodioda sangat krusial pada homodin? Jawaban: Setiap 10% ketidakefisienan bertindak sama seperti rugi optik 10%.</p>
+  <p>Contoh: Jika satu lengan menghasilkan -30 dBm derau klasik dan sinyal selisih turun ke -75 dBm, maka CMRR rangkaian adalah 45 dB (penolakan faktor 31.600 daya). Latihan: Berapa CMRR jika daya selisih turun dari -20 dBm ke -60 dBm? Jawaban: 40 dB.</p>
   <h4>Batas Cakupan</h4>
-  <p>Efek rugi optik dimodelkan secara linier sederhana pada Bab 12.D.</p>
+  <p>Tidak membahas desain papan PCB penguat transimpedansi.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 7.3-7.4; Fox (2006), Bab 7 (Bab 12.D, peran common-mode rejection ratio (cmrr)).</p>
+  <p>Fox (2006), Bab 7.3. Menuju penerapan astronomi LIGO di Bab 12.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyamakan laser lemah dengan foton tunggal murni pada peran common-mode rejection ratio (cmrr).</p>
+  <p>Mengabaikan ketidakseimbangan kapasitansi dioda sehingga CMRR anjlok di frekuensi tinggi.</p>
   </details>
   <details>
   <summary><h3>E. Penerapan Squeezed Light pada Detektor Gelombang Gravitasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 12.E: peningkatan jangkauan deteksi LIGO dan Virgo.</p>
+  <p><strong>Catatan:</strong> Peningkatan jangkauan LIGO</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami penerapan squeezed light pada detektor gelombang gravitasi di dalam kajian pembangkitan dan deteksi squeezed light.</p>
+  <p>Menghitung tambahan jangkauan deteksi interferometer gelombang gravitasi akibat injeksi squeezing.</p>
   <h4>Poin bahasan</h4>
-  <p>Uraian Bab 12.E memuat peningkatan jangkauan deteksi LIGO dan Virgo serta tafsir fisis.</p>
+  <p>Peningkatan rasio sinyal-derau pada port gelap; squeezing bergantung frekuensi untuk meminimalisasi tekanan radiasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Fungsi korelasi g^(2)(0) dan Q hadir di penerapan squeezed light pada detektor gelombang gravitasi.</p>
+  <p>Squeezing terukur S_dB; faktor jangkauan jarak r_eff = r_0 x 10^(S_dB / 20).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur Bab 12.E: substitusi operator untuk memperoleh peningkatan jangkauan deteksi LIGO dan Virgo.</p>
+  <p>(1) Ukur pengurangan derau pada pita sensitivitas (100-1000 Hz); (2) hitung faktor peningkatan jangkauan jarak; (3) pangkatkan tiga untuk estimasi volume ruang teramati.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Suntikan squeezed vacuum ke port gelap interferometer LIGO berhasil meningkatkan laju deteksi merger bintang neutron secara signifikan. Latihan: Mengapa squeezing bergantung frekuensi dibutuhkan pada LIGO? Jawaban: Agar menekan derau shot frekuensi tinggi dan derau radiasi frekuensi rendah sekaligus.</p>
+  <p>Contoh: Penekanan derau sebesar 3,0 dB pada LIGO menaikkan jangkauan jarak sebesar 10^(3/20) = 1,41 kali, sehingga volume alam semesta yang teramati naik 1,41^3 = 2,82 kali. Latihan: Berapa peningkatan volume pengamatan untuk squeezing efektif 6,0 dB? Jawaban: 2^3 = 8,0 kali.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku pada pendekatan medan elektromagnetik terkuantisasi di Bab 12.E.</p>
+  <p>Fisika umum gelombang gravitasi berada di cabang Astrofisika dan Relativitas.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 7.3-7.4; Fox (2006), Bab 7 (Bab 12.E, penerapan squeezed light pada detektor gelombang gravitasi).</p>
+  <p>Gerry dan Knight (2023), Bab 11.3. Menutup Blok III sebelum masuk ke foton tunggal Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Sertakan port vakum beam splitter saat menghitung penerapan squeezed light pada detektor gelombang gravitasi.</p>
+  <p>Mengalikan volume pengamatan dengan faktor jarak saja tanpa memangkatkan tiga.</p>
   </details>
 </details>
 
@@ -1357,108 +1357,108 @@
 <p><strong>Catatan:</strong> Membedakan pemancar titik kuantum, pusat NV, dan sumber terpicu (heralded).</p>
   <details>
   <summary><h3>A. Indikator Kinerja Utama Sumber Foton Tunggal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 13.A: kemurnian g^(2)(0), ketakterbedaan HOM, dan kecerahan (brightness).</p>
+  <p><strong>Catatan:</strong> Kemurnian, HOM, kecerahan</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menilai implikasi indikator kinerja utama sumber foton tunggal terhadap sumber foton tunggal deterministik vs probabilistik.</p>
+  <p>Menilai mutu sumber foton tunggal menggunakan tiga metrik kuantitatif standar.</p>
   <h4>Poin bahasan</h4>
-  <p>Sorotan Bab 13.A: kemurnian g^(2)(0), ketakterbedaan HOM, dan kecerahan (brightness) disertai uji batas vakum.</p>
+  <p>Kemurnian g^(2)(0) &lt; 0,01; ketakterbedaan visibilitas HOM V; efisiensi sumber-ke-serat (brightness).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kuadratur X_1, X_2 serta varians menyusun indikator kinerja utama sumber foton tunggal.</p>
+  <p>g^(2)(0); V_HOM; efisiensi total eta_src (foton/pulsa).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Skema Bab 13.A: hitung kemurnian g^(2)(0), ketakterbedaan HOM, dan kecerahan (brightness) kemudian cek skala dB.</p>
+  <p>(1) Ukur g^(2)(0) via HBT; (2) ukur V_HOM dari dua foton berurutan; (3) hitung laju klik terbagi laju pulsa pompa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sumber titik kuantum ideal menargetkan g^(2)(0) &lt; 0,01, visibilitas HOM &gt; 0,95, serta efisiensi ekstraksi tinggi. Latihan: Mengapa kecerahan penting untuk komputasi optik fotonik? Jawaban: Agar laju deteksi koinsidensi multi-foton tidak turun eksponensial.</p>
+  <p>Contoh: Laser pompa 80 MHz memicu sumber efisiensi eta_src = 0,10 dan detektor efisiensi 0,80 menghasilkan laju deteksi 6,4e6 foton/s. Latihan: Berapa laju koinsidensi dua foton jika keduanya melalui sistem identik (0,10 x 0,80)^2 x 80 MHz? Jawaban: 5,12e5 cps.</p>
   <h4>Batas Cakupan</h4>
-  <p>Efek rugi optik dimodelkan secara linier sederhana pada Bab 13.A.</p>
+  <p>Tidak membahas detail fabrikasi litografi mikrorongga.</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 6 dan Bab 8; Gerry dan Knight (2023), Bab 6 (Bab 13.A, indikator kinerja utama sumber foton tunggal).</p>
+  <p>Fox (2006), Bab 6.2 dan Bab 8.3. Mengantar quantum dot di Bab 13.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Sertakan port vakum beam splitter saat menghitung indikator kinerja utama sumber foton tunggal.</p>
+  <p>Hanya melaporkan g^(2)(0) rendah sambil menyembunyikan kecerahan yang sangat kecil.</p>
   </details>
   <details>
   <summary><h3>B. Quantum Dot Semikonduktor (InAs/GaAs)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 13.B: emisi kaskade eksiton di suhu kriogenik dalam mikrorongga.</p>
+  <p><strong>Catatan:</strong> Emisi kaskade eksiton kriogenik</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami quantum dot semikonduktor (inas/gaas) di dalam kajian sumber foton tunggal deterministik vs probabilistik.</p>
+  <p>Menganalisis sumber foton tunggal deterministik berbasis titik kuantum dalam mikrorongga pilar.</p>
   <h4>Poin bahasan</h4>
-  <p>Uraian Bab 13.B memuat emisi kaskade eksiton di suhu kriogenik dalam mikrorongga serta tafsir fisis.</p>
+  <p>Transisi eksiton-ke-vakum; efek Purcell mempercepat emisi spontan; operasi pada 4 K.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Fungsi korelasi g^(2)(0) dan Q hadir di quantum dot semikonduktor (inas/gaas).</p>
+  <p>Faktor Purcell F_P; waktu hidup radiatif tau_0 ~ 1 ns; panjang gelombang emisi ~925 nm.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur Bab 13.B: substitusi operator untuk memperoleh emisi kaskade eksiton di suhu kriogenik dalam mikrorongga.</p>
+  <p>(1) Tentukan waktu hidup alami tau_0; (2) bagi dengan faktor Purcell F_P untuk memperoleh tau_cav; (3) cek pelebaran garis spektral Delta f = 1/(2pi tau_cav).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Transisi eksiton tunggal bertindak seperti sistem dua tingkat buatan; penyaringan resonansi menekan emisi multi-foton. Latihan: Kelemahan operasional utama sumber titik kuantum InAs? Jawaban: Membutuhkan pendinginan kriogenik sekitar 4 K.</p>
+  <p>Contoh: Titik kuantum tau_0 = 1,0 ns dalam mikropilar faktor Purcell F_P = 5 memiliki waktu hidup memendek menjadi 0,20 ns dengan lebar garis alami 796 MHz. Latihan: Berapa waktu hidup jika F_P = 10? Jawaban: 0,10 ns.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku pada pendekatan medan elektromagnetik terkuantisasi di Bab 13.B.</p>
+  <p>Rincian struktur pita semikonduktor dibahas pada Fisika Zat Padat.</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 6 dan Bab 8; Gerry dan Knight (2023), Bab 6 (Bab 13.B, quantum dot semikonduktor (inas/gaas)).</p>
+  <p>Fox (2006), Bab 6.6; Gerry dan Knight (2023), Bab 10. Berlanjut ke NV center Bab 13.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Gunakan 10 log10 untuk rasio varians dalam quantum dot semikonduktor (inas/gaas).</p>
+  <p>Mengabaikan efek jitter waktu pompa yang merusak ketakterbedaan foton berurutan.</p>
   </details>
   <details>
   <summary><h3>C. Pusat Kekosongan Nitrogen (NV Center) di Berlian</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 13.C: pemancar foton tunggal stabil pada suhu ruang.</p>
+  <p><strong>Catatan:</strong> Pemancar stabil suhu ruang</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menguasai formulasi pusat kekosongan nitrogen (nv center) di berlian pada topik sumber foton tunggal deterministik vs probabilistik.</p>
+  <p>Mengevaluasi sifat spektral dan stabilitas foton tunggal dari cacat NV dalam kisi berlian.</p>
   <h4>Poin bahasan</h4>
-  <p>Materi Bab 13.C membahas pemancar foton tunggal stabil pada suhu ruang dengan verifikasi metrik.</p>
+  <p>Garis nol-fonon (ZPL) 637 nm; pita samping fonon lebar; stabilitas bebas photobleaching.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter squeezing r dan efisiensi eta mengatur pusat kekosongan nitrogen (nv center) di berlian.</p>
+  <p>Faktor Debye-Waller (fraksi ZPL ~ 3-4%); waktu hidup ~12 ns.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Metode Bab 13.C: uji prediksi pemancar foton tunggal stabil pada suhu ruang terhadap shot noise.</p>
+  <p>(1) Ukur spektrum fotoluminesensi; (2) hitung rasio luas puncak 637 nm terhadap luas total spektrum; (3) evaluasi kebutuhan filter spektral.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pusat NV dalam kisi berlian memancarkan foton merah ~637 nm dengan stabilitas tinggi tanpa fotobleaching meski pada suhu kamar. Latihan: Kendala utama NV center untuk interferensi HOM jarak jauh? Jawaban: Pelebaran spektral akibat fonon kisi berlian.</p>
+  <p>Contoh: Dari laju emisi total 1,0e6 foton/s, hanya sekitar 3,5% (3,5e4 foton/s) yang keluar di garis tajam ZPL 637 nm pada suhu ruang. Latihan: Berapa persen emisi yang masuk ke pita samping fonon? Jawaban: 96,5%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup teleportasi kuantum penuh pada Bab 13.C.</p>
+  <p>Aplikasi magnetometri kuantum NV center tidak diulas rinci di buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 6 dan Bab 8; Gerry dan Knight (2023), Bab 6 (Bab 13.C, pusat kekosongan nitrogen (nv center) di berlian).</p>
+  <p>Fox (2006), Bab 6.2. Menuju atom tunggal di Bab 13.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Perhatikan efek redaman optik eta terhadap pusat kekosongan nitrogen (nv center) di berlian.</p>
+  <p>Memakai keseluruhan emisi NV center pada suhu kamar untuk interferensi HOM tanpa menyaring pita fonon.</p>
   </details>
   <details>
   <summary><h3>D. Atom Tunggal dan Ion Terperangkap dalam Rongga</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 13.D: waktu koherensi panjang dan kontrol deterministik.</p>
+  <p><strong>Catatan:</strong> Lebar garis sempit dan koherensi panjang</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menganalisis dasar fisis atom tunggal dan ion terperangkap dalam rongga untuk sumber foton tunggal deterministik vs probabilistik.</p>
+  <p>Membandingkan kelebihan koherensi atom terperangkap terhadap sumber padat.</p>
   <h4>Poin bahasan</h4>
-  <p>Fokus Bab 13.D mencakup waktu koherensi panjang dan kontrol deterministik dan kendala eksperimen.</p>
+  <p>Transisi resonansi terisolasi vakum; kopling rongga QED; laju pengulangan kHz hingga MHz.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Energi foton hbar omega membentuk atom tunggal dan ion terperangkap dalam rongga.</p>
+  <p>Waktu hidup keadaan eksitasi tau; konstanta kopling atom-rongga g.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap Bab 13.D: turunkan waktu koherensi panjang dan kontrol deterministik lalu periksa normalisasi.</p>
+  <p>(1) Hitung lebar garis alami Gamma = 1/tau; (2) periksa kondisi strong coupling g &gt; (kappa, gamma); (3) hitung peluang ekstraksi foton ke mode rongga.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Ion tunggal terperangkap memancarkan foton berlebar garis sangat sempit yang mudah dicocokkan antar stasiun kuantum. Latihan: Apa kelemahan utama sistem ion terperangkap dibandingkan chip fotonik? Jawaban: Laju pengulangan lebih lambat dan perangkat vakum rumit.</p>
+  <p>Contoh: Atom rubidium dengan waktu hidup tau = 26 ns memiliki lebar garis alami Gamma/(2pi) = 6,1 MHz. Latihan: Berapa lebar garis jika tau = 50 ns? Jawaban: 3,18 MHz.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus Bab 13.D pada rezim optika kuantum mode tunggal/dua mode.</p>
+  <p>Detail teknik perangkap Paul dan pendinginan laser berada di cabang Fisika Atom.</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 6 dan Bab 8; Gerry dan Knight (2023), Bab 6 (Bab 13.D, atom tunggal dan ion terperangkap dalam rongga).</p>
+  <p>Gerry dan Knight (2023), Bab 10.1-10.3. Menuju perbandingan sumber heralded Bab 13.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari mencampur normalisasi varians vakum 1/4 dan 1/2 di atom tunggal dan ion terperangkap dalam rongga.</p>
+  <p>Menghilangkan faktor kehilangan saat mengekstrak foton dari rongga ke serat optik luar.</p>
   </details>
   <details>
   <summary><h3>E. Heralded Single-Photon Source vs True On-Demand</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 13.E: pembatasan probabilitas generasi pasangan p &lt;&lt; 1.</p>
+  <p><strong>Catatan:</strong> Trade-off peluang p dan g^(2)(0)</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memverifikasi sifat heralded single-photon source vs true on-demand sepanjang sumber foton tunggal deterministik vs probabilistik.</p>
+  <p>Menghitung hubungan antara probabilitas generasi pasangan p dan kemurnian multi-foton pada sumber heralded.</p>
   <h4>Poin bahasan</h4>
-  <p>Bahasan Bab 13.E menelaah pembatasan probabilitas generasi pasangan p &lt;&lt; 1 secara kuantitatif.</p>
+  <p>Keterbatasan statistik termal SPDC; trade-off brightness vs g^(2)_c(0) ~ 2p; konsep multiplexing.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Operator a, a_dagger, dan n melandasi heralded single-photon source vs true on-demand.</p>
+  <p>Probabilitas per pulsa p &lt;&lt; 1; laju generasi multi-foton orde p^2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah Bab 13.E: evaluasi pembatasan probabilitas generasi pasangan p &lt;&lt; 1 pada kondisi batas.</p>
+  <p>(1) Tetapkan target batas g^(2)_c(0); (2) hitung batas daya pompa maksimum agar p &lt;= g^(2)_c / 2; (3) estimasi laju foton heralded.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada sumber heralded berbasis SPDC, menaikkan daya pompa menaikkan peluang pasangan ganda p^2 yang merusak nilai g^(2)(0). Latihan: Bagaimana cara meningkatkan peluang heralded tanpa menaikkan multi-foton? Jawaban: Menggunakan skema multiplexing ruang atau waktu.</p>
+  <p>Contoh: Agar g^(2)_c(0) &lt;= 0,02, peluang generasi p wajib dibatasi &lt;= 0,01 per pulsa; pada laser pompa 80 MHz laju maksimum teoretis sebelum rugi adalah 8,0e5 cps. Latihan: Jika p dinaikkan ke 0,05, berapa taksiran g^(2)_c(0)? Jawaban: Sekitar 0,10.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya membahas fisika cahaya nonklasik tanpa protokol QKD penuh di Bab 13.E.</p>
+  <p>Proses nonlinier pembangkit pasangan diuraikan lengkap pada Bab 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 6 dan Bab 8; Gerry dan Knight (2023), Bab 6 (Bab 13.E, heralded single-photon source vs true on-demand).</p>
+  <p>Gerry dan Knight (2023), Lampiran D; Fox (2006), Bab 12.1. Mengantar SPDC di Bab 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyamakan laser lemah dengan foton tunggal murni pada heralded single-photon source vs true on-demand.</p>
+  <p>Menaikkan daya pompa terus-menerus untuk memperbanyak klik tanpa menyadari kemurnian g^(2)(0) memburuk drastis.</p>
   </details>
 </details>
 
@@ -1467,108 +1467,108 @@
 <p><strong>Catatan:</strong> Menganalisis proses optika nonlinier orde dua penghasil pasangan foton terbelit.</p>
   <details>
   <summary><h3>A. Kekekalan Energi dan Momentum (Phase Matching)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 14.A: omega_p = omega_s + omega_i dan k_p = k_s + k_i.</p>
+  <p><strong>Catatan:</strong> omega_p = omega_s + omega_i</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menganalisis dasar fisis kekekalan energi dan momentum (phase matching) untuk spontaneous parametric down-conversion (spdc).</p>
+  <p>Menghitung panjang gelombang pasangan signal-idler dan syarat vektor gelombang di kristal nonlinier.</p>
   <h4>Poin bahasan</h4>
-  <p>Fokus Bab 14.A mencakup omega_p = omega_s + omega_i dan k_p = k_s + k_i dan kendala eksperimen.</p>
+  <p>Hukum kekekalan energi dan momentum kristal; indeks bias biasa (o) dan luar biasa (e) pada birefringence.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Energi foton hbar omega membentuk kekekalan energi dan momentum (phase matching).</p>
+  <p>omega (rad/s); lambda_p, lambda_s, lambda_i (nm); ketidaksesuaian fase Delta k = k_p - k_s - k_i.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap Bab 14.A: turunkan omega_p = omega_s + omega_i dan k_p = k_s + k_i lalu periksa normalisasi.</p>
+  <p>(1) Terapkan 1/lambda_p = 1/lambda_s + 1/lambda_i; (2) cocokkan n_p/lambda_p = n_s/lambda_s + n_i/lambda_i; (3) periksa Delta k = 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Foton pompa 405 nm dalam kristal BBO menghasilkan pasangan foton degenerat masing-masing 810 nm dengan vektor gelombang memenuhi kecocokan fase. Latihan: Berapa panjang gelombang idler jika signal berada pada 780 nm dari pompa 405 nm? Jawaban: 1/lambda_i = 1/405 - 1/780 -&gt; lambda_i = 842 nm.</p>
+  <p>Contoh: Pompa 405 nm dengan signal 780 nm menghasilkan idler 1/lambda_i = 1/405 - 1/780 -&gt; lambda_i = 842,4 nm. Latihan: Berapa panjang gelombang pasangan degenerat untuk pompa 532 nm? Jawaban: 1064 nm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus Bab 14.A pada rezim optika kuantum mode tunggal/dua mode.</p>
+  <p>Rincian tensor suseptibilitas chi^(2) penuh di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Lampiran D; Fox (2006), Bab 12 (Bab 14.A, kekekalan energi dan momentum (phase matching)).</p>
+  <p>Gerry dan Knight (2023), Lampiran D; Fox (2006), Bab 12.2. Berlanjut ke tipe SPDC Bab 14.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyamakan laser lemah dengan foton tunggal murni pada kekekalan energi dan momentum (phase matching).</p>
+  <p>Mencari panjang gelombang idler dengan rumus pengurangan linear lambda_p - lambda_s alih-alih kebalikannya.</p>
   </details>
   <details>
   <summary><h3>B. SPDC Tipe-I vs Tipe-II</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 14.B: orientasi polarisasi pasangan signal dan idler.</p>
+  <p><strong>Catatan:</strong> Orientasi polarisasi pasangan</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memverifikasi sifat spdc tipe-i vs tipe-ii sepanjang spontaneous parametric down-conversion (spdc).</p>
+  <p>Membedakan konfigurasi polarisasi sejajar dan tegak lurus pada kristal penghasil pasangan foton.</p>
   <h4>Poin bahasan</h4>
-  <p>Bahasan Bab 14.B menelaah orientasi polarisasi pasangan signal dan idler secara kuantitatif.</p>
+  <p>Tipe-I (o + o atau e + e); Tipe-II (o + e); geometri dua kerucut saling berpotongan untuk keterbelitan polarisasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Operator a, a_dagger, dan n melandasi spdc tipe-i vs tipe-ii.</p>
+  <p>Polarisasi horizontal H dan vertikal V; sudut potong kristal theta_pm.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah Bab 14.B: evaluasi orientasi polarisasi pasangan signal dan idler pada kondisi batas.</p>
+  <p>(1) Periksa sumbu optik kristal BBO; (2) pisahkan pasangan Tipe-I pada satu cincin atau Tipe-II pada irisan dua cincin; (3) susun kompensator waktu walk-off.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Tipe-I, signal dan idler berpolarisasi sejajar (misal H, H); pada Tipe-II, keduanya berpolarisasi saling tegak lurus (H, V). Latihan: Tipe mana yang langsung menghasilkan dua kerucut saling berpotongan untuk keterbelitan polarisasi? Jawaban: SPDC Tipe-II.</p>
+  <p>Contoh: Pada kristal BBO Tipe-II tebal 2,0 mm, selisih kecepatan grup memisahkan tiba foton H dan V sekitar 0,30 ps sehingga perlu kristal kompensator tebal 1,0 mm. Latihan: Tipe SPDC mana yang memiliki polarisasi signal dan idler sejajar? Jawaban: Tipe-I.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya membahas fisika cahaya nonklasik tanpa protokol QKD penuh di Bab 14.B.</p>
+  <p>Analisis lengkap pelanggaran Bell CHSH berada di cabang Informasi Kuantum.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Lampiran D; Fox (2006), Bab 12 (Bab 14.B, spdc tipe-i vs tipe-ii).</p>
+  <p>Fox (2006), Bab 12.2; Gerry dan Knight (2023), Bab 9.1. Menuju teknik heralding Bab 14.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Sertakan port vakum beam splitter saat menghitung spdc tipe-i vs tipe-ii.</p>
+  <p>Lupa memasang kristal kompensator pada Tipe-II sehingga informasi waktu tiba merusak keterbelitan.</p>
   </details>
   <details>
   <summary><h3>C. Heralding: Mendeteksi Satu Foton Penanda Pasangan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 14.C: penurunan fungsi korelasi bersyarat g^(2)_c(0).</p>
+  <p><strong>Catatan:</strong> Korelasi bersyarat g^(2)_c(0)</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menilai implikasi heralding: mendeteksi satu foton penanda pasangan terhadap spontaneous parametric down-conversion (spdc).</p>
+  <p>Menghitung efektivitas heralding (heralding efficiency) dan pengaruh kehilangan di lengan signal.</p>
   <h4>Poin bahasan</h4>
-  <p>Sorotan Bab 14.C: penurunan fungsi korelasi bersyarat g^(2)_c(0) disertai uji batas vakum.</p>
+  <p>Rasio koinsidensi terhadap klik tunggal idler; efek dark counts detektor idler terhadap kemurnian.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kuadratur X_1, X_2 serta varians menyusun heralding: mendeteksi satu foton penanda pasangan.</p>
+  <p>eta_H = R_c / R_i (efisiensi heralding); laju klik idler R_i; laju koinsidensi R_c.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Skema Bab 14.C: hitung penurunan fungsi korelasi bersyarat g^(2)_c(0) kemudian cek skala dB.</p>
+  <p>(1) Catat klik tunggal R_i; (2) catat koinsidensi R_c dalam jendela tau_w; (3) hitung eta_H = R_c / R_i setelah dikurangi dark count.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Saat detektor idler berbunyi, keberadaan foton signal dipastikan dalam jendela waktu koinsidensi beberapa nanodetik. Latihan: Apa penyebab utama kemunculan bunyi palsu heralded pada suhu kamar? Jawaban: Dark counts detektor idler dan rugi optik jalur signal.</p>
+  <p>Contoh: Jika R_i = 5,0e4 cps dan R_c = 1,2e4 cps (dark count diabaikan), efisiensi heralding adalah 24%. Latihan: Berapa klik palsu akibat dark count jika DCR = 500 cps dan jendela koinsidensi 2 ns? Jawaban: Diperhitungkan dari R_acc = DCR x R_s x tau_w.</p>
   <h4>Batas Cakupan</h4>
-  <p>Efek rugi optik dimodelkan secara linier sederhana pada Bab 14.C.</p>
+  <p>Kalibrasi absolut detektor memakai metode ini dibahas di Bab 16.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Lampiran D; Fox (2006), Bab 12 (Bab 14.C, heralding: mendeteksi satu foton penanda pasangan).</p>
+  <p>Gerry dan Knight (2023), Lampiran D; Fox (2006), Bab 12.2. Berlanjut ke QPM Bab 14.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Gunakan 10 log10 untuk rasio varians dalam heralding: mendeteksi satu foton penanda pasangan.</p>
+  <p>Menyamakan efisiensi heralding dengan efisiensi detektor saja padahal termasuk rugi kopling serat.</p>
   </details>
   <details>
   <summary><h3>D. Quasi-Phase Matching pada Kristal Periodically Poled</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 14.D: pembalikan domain periodik Lambda untuk efisiensi tinggi.</p>
+  <p><strong>Catatan:</strong> Periode kisi Lambda</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami quasi-phase matching pada kristal periodically poled di dalam kajian spontaneous parametric down-conversion (spdc).</p>
+  <p>Menghitung periode kisi pembalikan domain feroelektrik pada kristal PPKTP dan PPLN.</p>
   <h4>Poin bahasan</h4>
-  <p>Uraian Bab 14.D memuat pembalikan domain periodik Lambda untuk efisiensi tinggi serta tafsir fisis.</p>
+  <p>Kompensasi selisih momentum Delta k melalui vektor kisi 2pi/Lambda; penyetelan suhu kristal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Fungsi korelasi g^(2)(0) dan Q hadir di quasi-phase matching pada kristal periodically poled.</p>
+  <p>Periode poling Lambda (um); suhu kristal T (C); ketidaksesuaian fase efektif Delta k_QPM = Delta k - 2pi/Lambda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur Bab 14.D: substitusi operator untuk memperoleh pembalikan domain periodik Lambda untuk efisiensi tinggi.</p>
+  <p>(1) Hitung Delta k dari persamaan Sellmeier; (2) tetapkan Lambda = 2pi / Delta k; (3) atur suhu oven kristal untuk menyempurnakan degenerasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dengan memilih periode kisi Lambda yang tepat, energi pompa terus mengalir ke pasangan signal-idler tanpa batas panjang koherensi kristal biasa. Latihan: Bagaimana cara menyetel panjang gelombang output pada PPKTP? Jawaban: Mengubah suhu kristal menggunakan kontroler termoelektrik.</p>
+  <p>Contoh: Jika selisih indeks n_p - n_s = 0,040 pada pompa 405 nm degenerat 810 nm, maka Lambda = 405e-9 / 0,040 = 10,1 um. Latihan: Berapa Lambda jika selisih indeks 0,080 pada pompa yang sama? Jawaban: 5,06 um.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku pada pendekatan medan elektromagnetik terkuantisasi di Bab 14.D.</p>
+  <p>Detail teknis proses poling tegangan tinggi berada di luar lingkup buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Lampiran D; Fox (2006), Bab 12 (Bab 14.D, quasi-phase matching pada kristal periodically poled).</p>
+  <p>Gerry dan Knight (2023), Lampiran D. Menuju kemurnian spektral Bab 14.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Perhatikan efek redaman optik eta terhadap quasi-phase matching pada kristal periodically poled.</p>
+  <p>Menganggap kristal PPKTP dapat dipakai pada suhu sembarang tanpa kendali stabilitas termal.</p>
   </details>
   <details>
   <summary><h3>E. Pita Spektral dan Kemurnian Mode Pair</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 14.E: fungsi joint spectral amplitude (JSA) dan penyaringan filter.</p>
+  <p><strong>Catatan:</strong> Fungsi JSA dan penyaringan</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menguasai formulasi pita spektral dan kemurnian mode pair pada topik spontaneous parametric down-conversion (spdc).</p>
+  <p>Menjelaskan pengaruh lebar spektral pompa dan panjang kristal terhadap kemurnian keadaan heralded.</p>
   <h4>Poin bahasan</h4>
-  <p>Materi Bab 14.E membahas fungsi joint spectral amplitude (JSA) dan penyaringan filter dengan verifikasi metrik.</p>
+  <p>Joint Spectral Amplitude (JSA); dekomposisi Schmidt; korelasi frekuensi yang mengurangi visibilitas HOM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter squeezing r dan efisiensi eta mengatur pita spektral dan kemurnian mode pair.</p>
+  <p>Kemurnian spektral P_spec = Tr(rho_s^2); lebar pita filter bandpass Delta lambda (nm).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Metode Bab 14.E: uji prediksi fungsi joint spectral amplitude (JSA) dan penyaringan filter terhadap shot noise.</p>
+  <p>(1) Kalikan amplop spektral pompa dengan fungsi phase-matching kristal; (2) periksa kebulatan kontur JSA; (3) pasang filter sempit untuk memotong korelasi spektral.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Filter bandpass sempit sering ditempatkan pada jalur signal dan idler agar kedua foton tidak membawa informasi frekuensi yang bisa membedakan asal-usulnya. Latihan: Kerugian praktis pemakaian filter spektral sangat sempit? Jawaban: Menurunkan laju hitung total (brightness) secara drastis.</p>
+  <p>Contoh: Pasangan 810 nm berlebar pita awal 12 nm yang disaring filter bandpass 3 nm memangkas laju foton sekitar 4 kali (idealnya) sambil menaikkan visibilitas HOM dari 78% ke 96%. Latihan: Apa dampak bila lebar filter dibuat terlalu sempit (0,1 nm)? Jawaban: Laju hitung (brightness) turun drastis.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup teleportasi kuantum penuh pada Bab 14.E.</p>
+  <p>Optimasi rekayasa group-velocity matching dibahas di literatur fotonika lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Lampiran D; Fox (2006), Bab 12 (Bab 14.E, pita spektral dan kemurnian mode pair).</p>
+  <p>Gerry dan Knight (2023), Lampiran D; Fox (2006), Bab 12.2. Mengantar detektor foton Bab 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari mencampur normalisasi varians vakum 1/4 dan 1/2 di pita spektral dan kemurnian mode pair.</p>
+  <p>Memilih filter spektral lebar saat menguji interferensi HOM antar dua sumber SPDC terpisah.</p>
   </details>
 </details>
 
@@ -1576,109 +1576,109 @@
 <summary><h2>Bab 15: Deteksi Foton Tunggal dan Pengukuran Koinsidensi</h2></summary>
 <p><strong>Catatan:</strong> Mengulas teknologi detektor sensitivitas tinggi dan metrik kinerjanya.</p>
   <details>
-  <summary><h3>A. Single-Photon Avalanche Diode (SPAD / APD)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 15.A: operasi mode Geiger di atas tegangan tembus.</p>
+  <summary><h3>A. Single-Photon Avalanche Diode (SPAD)</h3></summary>
+  <p><strong>Catatan:</strong> Operasi mode Geiger</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami single-photon avalanche diode (spad / apd) di dalam kajian deteksi foton tunggal dan pengukuran koinsidensi.</p>
+  <p>Menilai kinerja dan mekanisme pemulihan SPAD silikon dalam rentang cahaya tampak dan inframerah dekat.</p>
   <h4>Poin bahasan</h4>
-  <p>Uraian Bab 15.A memuat operasi mode Geiger di atas tegangan tembus serta tafsir fisis.</p>
+  <p>Tegangan bias di atas breakdown V_bd; arus longsoran; rangkaian quenching pasif dan aktif.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Fungsi korelasi g^(2)(0) dan Q hadir di single-photon avalanche diode (spad / apd).</p>
+  <p>Efisiensi kuantum deteksi eta_d; waktu mati tau_dead (ns); dark count rate DCR (cps).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur Bab 15.A: substitusi operator untuk memperoleh operasi mode Geiger di atas tegangan tembus.</p>
+  <p>(1) Bias dioda di atas V_bd; (2) deteksi lonjakan arus saat foton memicu pasangan elektron-lubang; (3) padamkan tegangan dengan sirkuit quenching selama tau_dead.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: SPAD silikon mencapai efisiensi sekitar 60-70% di rentang 650-800 nm dengan waktu mati sekitar 30-50 ns. Latihan: Apa fungsi sirkuit quenching pada SPAD? Jawaban: Memadamkan arus longsoran agar detektor siap menerima foton berikutnya.</p>
+  <p>Contoh: SPAD dengan tau_dead = 40 ns pada laju klik terukur 1,0e6 cps mengalami kehilangan saturasi sekitar 4% (laju sejati ~ R/(1 - R tau_dead) = 1,042e6 cps). Latihan: Berapa laju sejati jika laju terukur 5,0e6 cps dengan tau_dead = 50 ns? Jawaban: 5e6 / 0,75 = 6,67e6 cps.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku pada pendekatan medan elektromagnetik terkuantisasi di Bab 15.A.</p>
+  <p>Tidak membahas fisika sambungan p-n semikonduktor secara rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 6; Gerry dan Knight (2023), Bab 6 (Bab 15.A, single-photon avalanche diode (spad / apd)).</p>
+  <p>Fox (2006), Bab 6.2; Gerry dan Knight (2023), Bab 6.1. Berlanjut ke SNSPD Bab 15.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari mencampur normalisasi varians vakum 1/4 dan 1/2 di single-photon avalanche diode (spad / apd).</p>
+  <p>Mengabaikan koreksi waktu mati saat mengukur sumber berkecepatan jutaan klik per detik.</p>
   </details>
   <details>
   <summary><h3>B. Superconducting Nanowire Single-Photon Detector</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 15.B: efisiensi &gt; 90% di panjang gelombang telekomunikasi 1550 nm.</p>
+  <p><strong>Catatan:</strong> Efisiensi &gt; 90% di 1550 nm</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menguasai formulasi superconducting nanowire single-photon detector pada topik deteksi foton tunggal dan pengukuran koinsidensi.</p>
+  <p>Menganalisis alasan SNSPD unggul dalam efisiensi, dark count, dan jitter di panjang gelombang telekomunikasi.</p>
   <h4>Poin bahasan</h4>
-  <p>Materi Bab 15.B membahas efisiensi &gt; 90% di panjang gelombang telekomunikasi 1550 nm dengan verifikasi metrik.</p>
+  <p>Mekanisme hotspot superkonduktor; operasi kriogenik 2-3 K; perbandingan terhadap SPAD InGaAs.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter squeezing r dan efisiensi eta mengatur superconducting nanowire single-photon detector.</p>
+  <p>Suhu operasi T_op (K); efisiensi deteksi eta_d; jitter waktu FWHM (ps).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Metode Bab 15.B: uji prediksi efisiensi &gt; 90% di panjang gelombang telekomunikasi 1550 nm terhadap shot noise.</p>
+  <p>(1) Dinginkan kawat nano di bawah T_c; (2) alirkan arus bias mendekati arus kritis I_c; (3) baca pulsa tegangan cepat saat foton memutus superkonduktivitas lokal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: SNSPD bekerja pada suhu &lt; 3 K dengan dark count di bawah 10 Hz dan jitter waktu puluhan pikodetik. Latihan: Mengapa SNSPD mendominasi eksperimen jaringan serat telekomunikasi kuantum? Jawaban: Karena efisiensi dan rasio sinyal-derau jauh melampaui SPAD InGaAs.</p>
+  <p>Contoh: Pada panjang gelombang 1550 nm, SNSPD memberi eta_d = 0,92 dengan DCR = 5 Hz, sehingga rasio sinyal terhadap derau pada sinyal 5000 cps mencapai 1000:1. Latihan: Berapa SNR jika memakai SPAD InGaAs eta_d = 0,20 dan DCR = 1000 Hz? Jawaban: 1:1 (1000 cps vs 1000 Hz).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup teleportasi kuantum penuh pada Bab 15.B.</p>
+  <p>Desain kriostat tertutup tidak dibahas secara mekanis.</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 6; Gerry dan Knight (2023), Bab 6 (Bab 15.B, superconducting nanowire single-photon detector).</p>
+  <p>Fox (2006), Bab 6.2. Menuju perbandingan PMT di Bab 15.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyamakan laser lemah dengan foton tunggal murni pada superconducting nanowire single-photon detector.</p>
+  <p>Mengabaikan kebutuhan filter panjang gelombang dingin pada serat optik yang memicu radiasi termal hitam.</p>
   </details>
   <details>
   <summary><h3>C. Photomultiplier Tube (PMT) dan Batas Pengukuran</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 15.C: penggandaan elektron melalui dinoda bertingkat.</p>
+  <p><strong>Catatan:</strong> Penggandaan dinoda bertingkat</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menganalisis dasar fisis photomultiplier tube (pmt) dan batas pengukuran untuk deteksi foton tunggal dan pengukuran koinsidensi.</p>
+  <p>Menjelaskan prinsip kerja dan niche aplikasi PMT dibandingkan detektor semikonduktor.</p>
   <h4>Poin bahasan</h4>
-  <p>Fokus Bab 15.C mencakup penggandaan elektron melalui dinoda bertingkat dan kendala eksperimen.</p>
+  <p>Efek fotolistrik pada katoda; penguatan berantai N dinoda; area aktif lebar.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Energi foton hbar omega membentuk photomultiplier tube (pmt) dan batas pengukuran.</p>
+  <p>Gain penguatan G = delta^N; efisiensi kuantum QE katoda; waktu transit elektron.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap Bab 15.C: turunkan penggandaan elektron melalui dinoda bertingkat lalu periksa normalisasi.</p>
+  <p>(1) Hitung jumlah elektron sekunder per tahap delta; (2) pangkatkan dengan jumlah dinoda N; (3) kalikan muatan e untuk memperoleh arus pulsa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: PMT memiliki area aktif besar dan laju dark count rendah namun efisiensi kuantumnya terbatas di bawah 30-40% untuk merah dekat. Latihan: Kapan PMT tetap dipilih dibandingkan SPAD? Jawaban: Pada eksperimen fluoresensi area lebar dengan cahaya biru-hijau.</p>
+  <p>Contoh: PMT dengan 10 dinoda dan faktor emisi sekunder delta = 4 menghasilkan penguatan G = 4^10 = 1,049e6 elektron per satu fotoelektron. Latihan: Berapa gain jika terdapat 8 dinoda dengan delta = 5? Jawaban: 3,906e5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus Bab 15.C pada rezim optika kuantum mode tunggal/dua mode.</p>
+  <p>Aplikasi fisika partikel berenergi tinggi berada di cabang Nuklir dan Partikel.</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 6; Gerry dan Knight (2023), Bab 6 (Bab 15.C, photomultiplier tube (pmt) dan batas pengukuran).</p>
+  <p>Fox (2006), Bab 5.4. Menuju metrik koinsidensi di Bab 15.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Sertakan port vakum beam splitter saat menghitung photomultiplier tube (pmt) dan batas pengukuran.</p>
+  <p>Memaparkan katoda PMT bertegangan tinggi ke cahaya ruang terang yang dapat merusak tabung.</p>
   </details>
   <details>
   <summary><h3>D. Waktu Jitter, Dead Time, dan Dark Count Rate</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 15.D: tiga parameter pembatas akurasi eksperimen optika kuantum.</p>
+  <p><strong>Catatan:</strong> Koinsidensi kebetulan</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memverifikasi sifat waktu jitter, dead time, dan dark count rate sepanjang deteksi foton tunggal dan pengukuran koinsidensi.</p>
+  <p>Menghitung laju koinsidensi kebetulan (accidental coincidences) dari jendela waktu detektor.</p>
   <h4>Poin bahasan</h4>
-  <p>Bahasan Bab 15.D menelaah tiga parameter pembatas akurasi eksperimen optika kuantum secara kuantitatif.</p>
+  <p>Rumus R_acc = R_1 R_2 tau_w; dampak jitter terhadap lebar minimum jendela waktu tau_w.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Operator a, a_dagger, dan n melandasi waktu jitter, dead time, dan dark count rate.</p>
+  <p>R_1, R_2 (cps); jendela koinsidensi tau_w (s); R_acc (cps).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah Bab 15.D: evaluasi tiga parameter pembatas akurasi eksperimen optika kuantum pada kondisi batas.</p>
+  <p>(1) Ukur laju tunggal kedua kanal; (2) tetapkan tau_w sedikit lebih lebar dari jitter gabungan; (3) hitung R_acc = R_1 R_2 tau_w lalu kurangkan dari koinsidensi total.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk jendela koinsidensi 1 ns dengan laju masing-masing 10^5 cps, koinsidensi kebetulan adalah R_acc = R_1 R_2 tau_w = 10 cps. Latihan: Bagaimana cara menekan jumlah koinsidensi kebetulan? Jawaban: Mempersempit jendela waktu koinsidensi atau menurunkan daya pompa.</p>
+  <p>Contoh: Jika R_1 = R_2 = 1,0e5 cps dan tau_w = 1,0 ns, maka R_acc = (1e10)(1e-9) = 10 cps. Latihan: Berapa R_acc jika tau_w diperlebar menjadi 5,0 ns? Jawaban: 50 cps.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya membahas fisika cahaya nonklasik tanpa protokol QKD penuh di Bab 15.D.</p>
+  <p>Tidak membahas algoritma koreksi elektronik time-to-digital converter (TDC).</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 6; Gerry dan Knight (2023), Bab 6 (Bab 15.D, waktu jitter, dead time, dan dark count rate).</p>
+  <p>Fox (2006), Bab 12.2. Berlanjut ke detektor PNR Bab 15.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Gunakan 10 log10 untuk rasio varians dalam waktu jitter, dead time, dan dark count rate.</p>
+  <p>Menggunakan jendela waktu koinsidensi terlalu sempit sehingga memangkas klik sejati akibat jitter.</p>
   </details>
   <details>
-  <summary><h3>E. Bucket Detector vs Photon-Number-Resolving (PNR)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 15.E: membedakan deteksi klik biner dari resolusi jumlah foton.</p>
+  <summary><h3>E. Bucket Detector vs Photon-Number-Resolving</h3></summary>
+  <p><strong>Catatan:</strong> Resolusi jumlah foton</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menilai implikasi bucket detector vs photon-number-resolving (pnr) terhadap deteksi foton tunggal dan pengukuran koinsidensi.</p>
+  <p>Membedakan deteksi klik biner dari kemampuan menghitung tepat jumlah foton dalam satu pulsa.</p>
   <h4>Poin bahasan</h4>
-  <p>Sorotan Bab 15.E: membedakan deteksi klik biner dari resolusi jumlah foton disertai uji batas vakum.</p>
+  <p>Limitasi bucket detector (0 vs &gt;= 1); prinsip Transition-Edge Sensor (TES); multiplexing temporal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kuadratur X_1, X_2 serta varians menyusun bucket detector vs photon-number-resolving (pnr).</p>
+  <p>Efisiensi kuantum PNR; resolusi energi Delta E; puncak histogram pulsa.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Skema Bab 15.E: hitung membedakan deteksi klik biner dari resolusi jumlah foton kemudian cek skala dB.</p>
+  <p>(1) Ukur tinggi/luas pulsa keluaran detektor; (2) kelompokkan ke bin bilangan foton n = 0, 1, 2, 3; (3) susun langsung distribusi P(n).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: SPAD biasa hanya membedakan 0 foton dari &gt;= 1 foton; transition-edge sensor (TES) mampu menghitung tepat 1, 2, 3, atau lebih foton dalam satu pulsa. Latihan: Mengapa detektor PNR krusial untuk menghitung kemurnian sumber? Jawaban: Langsung mendeteksi komponen multi-foton tanpa pemecah berkas bertingkat.</p>
+  <p>Contoh: Pulsa laser koheren n_bar = 1,5 yang dibaca bucket detector hanya menghasilkan peluang klik 1 - e^-1,5 = 0,777 (tidak membedakan 1 vs 2 foton), sedangkan PNR mencatat P(1) = 0,335 dan P(2) = 0,251. Latihan: Berapa peluang P(&gt;= 3) pada pulsa tersebut? Jawaban: 0,191.</p>
   <h4>Batas Cakupan</h4>
-  <p>Efek rugi optik dimodelkan secara linier sederhana pada Bab 15.E.</p>
+  <p>Tidak membahas protokol Boson sampling berskala besar.</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 6; Gerry dan Knight (2023), Bab 6 (Bab 15.E, bucket detector vs photon-number-resolving (pnr)).</p>
+  <p>Gerry dan Knight (2023), Bab 6.1. Membuka aplikasi metrologi Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Perhatikan efek redaman optik eta terhadap bucket detector vs photon-number-resolving (pnr).</p>
+  <p>Menganggap dua klik terpisah hanya membutuhkan satu detektor bucket biasa untuk memvalidasi n = 2.</p>
   </details>
 </details>
 
@@ -1687,108 +1687,108 @@
 <p><strong>Catatan:</strong> Menunjukkan kegunaan praktis squeezing dan foton tunggal di luar informasi kuantum.</p>
   <details>
   <summary><h3>A. Interferometri Sub-Shot-Noise</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 16.A: peningkatan sensitivitas fase mendekati batas Heisenberg 1/N.</p>
+  <p><strong>Catatan:</strong> Mendekati batas Heisenberg</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memverifikasi sifat interferometri sub-shot-noise sepanjang aplikasi metrologi dan pencitraan kuantum dasar.</p>
+  <p>Menjelaskan keuntungan sensitivitas fase dari cahaya tertekan atau keadaan NOON.</p>
   <h4>Poin bahasan</h4>
-  <p>Bahasan Bab 16.A menelaah peningkatan sensitivitas fase mendekati batas Heisenberg 1/N secara kuantitatif.</p>
+  <p>Perbandingan 1/sqrt(N) vs 1/N; kerentanan ekstrem keadaan NOON terhadap kehilangan satu foton.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Operator a, a_dagger, dan n melandasi interferometri sub-shot-noise.</p>
+  <p>Jumlah foton N; ketidakpastian fase Delta phi_H = 1/N.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah Bab 16.A: evaluasi peningkatan sensitivitas fase mendekati batas Heisenberg 1/N pada kondisi batas.</p>
+  <p>(1) Bandingkan Delta phi_SQL = 1/sqrt(N) terhadap Delta phi_H = 1/N; (2) hitung faktor keunggulan sqrt(N); (3) evaluasi penurunan akibat rugi eta.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Penggunaan keadaan terkuantisasi memungkinkan pengukuran pergeseran cermin nanometer di bawah batas derau tembak laser klasik. Latihan: Apakah sensitivitas interferometer tahan terhadap kerugian foton besar? Jawaban: Rugi foton menurunkan keunggulan kembali menuju SQL.</p>
+  <p>Contoh: Pada N = 16 foton, batas SQL adalah 0,250 rad sedangkan batas Heisenberg ideal 0,0625 rad (4 kali lebih presisi). Latihan: Berapa rasio keunggulan teoretis untuk N = 100? Jawaban: 10 kali.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya membahas fisika cahaya nonklasik tanpa protokol QKD penuh di Bab 16.A.</p>
+  <p>Penerapan astronomi LIGO telah diulas pada Bab 12.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 11; Fox (2006), Bab 12 (Bab 16.A, interferometri sub-shot-noise).</p>
+  <p>Gerry dan Knight (2023), Bab 11.2; Fox (2006), Bab 12.3. Berlanjut ke ghost imaging Bab 16.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Perhatikan efek redaman optik eta terhadap interferometri sub-shot-noise.</p>
+  <p>Menganggap keadaan NOON ber-N besar tetap tahan terhadap rugi serat optik tinggi.</p>
   </details>
   <details>
   <summary><h3>B. Quantum Illumination dan Ghost Imaging Dasar</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 16.B: korelasi pasangan foton SPDC untuk pencitraan cahaya lemah.</p>
+  <p><strong>Catatan:</strong> Pencitraan cahaya redup</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menilai implikasi quantum illumination dan ghost imaging dasar terhadap aplikasi metrologi dan pencitraan kuantum dasar.</p>
+  <p>Memanfaatkan korelasi pasangan foton SPDC untuk merekonstruksi bayangan objek sensitif cahaya.</p>
   <h4>Poin bahasan</h4>
-  <p>Sorotan Bab 16.B: korelasi pasangan foton SPDC untuk pencitraan cahaya lemah disertai uji batas vakum.</p>
+  <p>Foton signal menerangi objek menuju detektor bucket; foton idler dipindai kamera referensi; rasio sinyal-derau.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kuadratur X_1, X_2 serta varians menyusun quantum illumination dan ghost imaging dasar.</p>
+  <p>Laju koinsidensi spasial R_c(x, y); fluks foton per piksel.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Skema Bab 16.B: hitung korelasi pasangan foton SPDC untuk pencitraan cahaya lemah kemudian cek skala dB.</p>
+  <p>(1) Pisahkan berkas SPDC ke jalur objek dan referensi; (2) hubungkan kedua detektor ke rangkaian koinsidensi; (3) petakan klik koinsidensi terhadap koordinat idler (x, y).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada ghost imaging, foton signal menyinari objek menuju bucket detector sementara foton idler tidak menyentuh objek tetapi dipindai kamera untuk membentuk bayangan. Latihan: Kelebihan utama pencitraan cahaya sangat redup? Jawaban: Mengurangi paparan energi foton pada sampel biologis peka cahaya.</p>
+  <p>Contoh: Dengan 100 foton/piksel pada citra 10 x 10 piksel, total paparan energi cahaya 810 nm ke sampel biologis hanya 10^4 x 2,45e-19 = 2,45e-15 J (2,45 fJ). Latihan: Berapa total energi jika ukuran citra diperbesar ke 20 x 20 piksel pada fluks sama? Jawaban: 9,80 fJ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Efek rugi optik dimodelkan secara linier sederhana pada Bab 16.B.</p>
+  <p>Tidak membahas versi klasik pseudo-termal ghost imaging secara rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 11; Fox (2006), Bab 12 (Bab 16.B, quantum illumination dan ghost imaging dasar).</p>
+  <p>Fox (2006), Bab 12.4. Menuju QRNG di Bab 16.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari mencampur normalisasi varians vakum 1/4 dan 1/2 di quantum illumination dan ghost imaging dasar.</p>
+  <p>Mengira citra terbentuk pada kamera referensi tanpa data korelasi waktu dari detektor objek.</p>
   </details>
   <details>
   <summary><h3>C. Pembangkitan Bilangan Acak Kuantum (QRNG)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 16.C: memanfaatkan sifat intrinsik acak foton pada BS 50:50.</p>
+  <p><strong>Catatan:</strong> Keacakan intrinsik beam splitter</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami pembangkitan bilangan acak kuantum (qrng) di dalam kajian aplikasi metrologi dan pencitraan kuantum dasar.</p>
+  <p>Menghitung laju entropi dan bias pada pembangkit angka acak berbasis foton tunggal.</p>
   <h4>Poin bahasan</h4>
-  <p>Uraian Bab 16.C memuat memanfaatkan sifat intrinsik acak foton pada BS 50:50 serta tafsir fisis.</p>
+  <p>Superposisi 50:50 pada BS; konversi klik port 1 -&gt; 0 dan port 2 -&gt; 1; ekstraksi bias Von Neumann.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Fungsi korelasi g^(2)(0) dan Q hadir di pembangkitan bilangan acak kuantum (qrng).</p>
+  <p>Transmitansi T; entropi biner H_2 = -T log2 T - (1-T) log2(1-T) bit per foton.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur Bab 16.C: substitusi operator untuk memperoleh memanfaatkan sifat intrinsik acak foton pada BS 50:50.</p>
+  <p>(1) Ukur frekuensi klik kedua port; (2) hitung rasio T; (3) terapkan ekstraktor hash atau Von Neumann untuk menghapus bias kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Satu foton tunggal atau fluktuasi vakum yang terbagi sama pada beam splitter memberikan aliran bit acak sejati yang tak dapat diprediksi. Latihan: Faktor teknis yang dapat menimbulkan bias pada QRNG? Jawaban: Ketidakseimbangan rasio transmitansi-reflektansi beam splitter.</p>
+  <p>Contoh: Jika BS sedikit miring (T = 0,55, R = 0,45), entropi turun sedikit menjadi 0,9928 bit per foton terdeteksi. Latihan: Berapa entropi jika BS sempurna 50:50? Jawaban: 1,000 bit per foton.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku pada pendekatan medan elektromagnetik terkuantisasi di Bab 16.C.</p>
+  <p>Uji statistik NIST penuh berada di luar lingkup buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 11; Fox (2006), Bab 12 (Bab 16.C, pembangkitan bilangan acak kuantum (qrng)).</p>
+  <p>Fox (2006), Bab 10.1. Berlanjut ke kalibrasi Klyshko Bab 16.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyamakan laser lemah dengan foton tunggal murni pada pembangkitan bilangan acak kuantum (qrng).</p>
+  <p>Memakai laser daya tinggi yang menjenuhkan detektor sehingga menciptakan korelasi bit akibat dead time.</p>
   </details>
   <details>
   <summary><h3>D. Standar Metrologi Fluks Foton Tunggal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 16.D: kalibrasi absolut efisiensi kuantum detektor dengan SPDC.</p>
+  <p><strong>Catatan:</strong> Kalibrasi absolut Klyshko</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menguasai formulasi standar metrologi fluks foton tunggal pada topik aplikasi metrologi dan pencitraan kuantum dasar.</p>
+  <p>Menentukan efisiensi kuantum absolut sebuah detektor tanpa lampu standar referensi.</p>
   <h4>Poin bahasan</h4>
-  <p>Materi Bab 16.D membahas kalibrasi absolut efisiensi kuantum detektor dengan SPDC dengan verifikasi metrik.</p>
+  <p>Korelasi pasangan SPDC memastikan setiap foton idler memiliki pasangan signal; rasio R_c / R_i.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter squeezing r dan efisiensi eta mengatur standar metrologi fluks foton tunggal.</p>
+  <p>eta_s = R_c / R_i (efisiensi saluran signal termasuk optik dan detektor).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Metode Bab 16.D: uji prediksi kalibrasi absolut efisiensi kuantum detektor dengan SPDC terhadap shot noise.</p>
+  <p>(1) Kurangi dark count dari R_i dan koinsidensi kebetulan dari R_c; (2) bagi R_c dengan R_i; (3) koreksi dengan transmitansi optik terukur untuk mendapat efisiensi murni detektor.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dengan membandingkan laju koinsidensi R_c terhadap laju idler R_i, efisiensi detektor signal dihitung langsung sebagai eta_s = R_c / R_i tanpa standar lampu referensi. Latihan: Sebutkan nama metode kalibrasi tersebut. Jawaban: Metode kalibrasi absolut Klyshko.</p>
+  <p>Contoh: Diperoleh R_i bersih = 40.000 cps dan R_c bersih = 24.000 cps dengan transmitansi lensa/serat 0,80; maka efisiensi detektor murni adalah (24000/40000)/0,80 = 0,75 (75%). Latihan: Hitung eta_s jika R_c = 18.000 cps dan R_i = 30.000 cps. Jawaban: 0,60 (60%).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup teleportasi kuantum penuh pada Bab 16.D.</p>
+  <p>Tidak mengulas ketidakpastian metrologi radiometri tingkat laboratorium nasional.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 11; Fox (2006), Bab 12 (Bab 16.D, standar metrologi fluks foton tunggal).</p>
+  <p>Fox (2006), Bab 12.2; Gerry dan Knight (2023), Lampiran D. Menutup Bab 16 dengan batas cakupan Bab 16.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Sertakan port vakum beam splitter saat menghitung standar metrologi fluks foton tunggal.</p>
+  <p>Lupa membagi dengan transmitansi optik jalur signal sehingga menganggap seluruh rugi berasal dari detektor.</p>
   </details>
   <details>
   <summary><h3>E. Batas Cakupan Terhadap Kriptografi &amp; Teleportasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 16.E: demarkasi tegas menuju cabang Fisika Kuantum / Informasi Kuantum.</p>
+  <p><strong>Catatan:</strong> Demarkasi cabang Informasi Kuantum</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menganalisis dasar fisis batas cakupan terhadap kriptografi &amp; teleportasi untuk aplikasi metrologi dan pencitraan kuantum dasar.</p>
+  <p>Menegaskan pemisahan materi antara fisika optika kuantum dan protokol pemrosesan informasi.</p>
   <h4>Poin bahasan</h4>
-  <p>Fokus Bab 16.E mencakup demarkasi tegas menuju cabang Fisika Kuantum / Informasi Kuantum dan kendala eksperimen.</p>
+  <p>Pelimpahan QKD BB84 penuh, teleportasi keadaan qubit, dan koreksi galat kuantum ke cabang Informasi Kuantum.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Energi foton hbar omega membentuk batas cakupan terhadap kriptografi &amp; teleportasi.</p>
+  <p>Efisiensi ekstraksi eta; fidelitas interferensi HOM.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap Bab 16.E: turunkan demarkasi tegas menuju cabang Fisika Kuantum / Informasi Kuantum lalu periksa normalisasi.</p>
+  <p>(1) Identifikasi apakah soal membahas sifat fisik cahaya (Buku 32); (2) alihkan analisis protokol keamanan dan gerbang logika ke cabang Informasi Kuantum.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Buku 32 memfokuskan pada fisika keadaan cahaya dan pembangkitannya; protokol QKD BB84 penuh, teleportasi kuantum, dan komputasi kuantum berada di cabang Informasi Kuantum. Latihan: Konsep Buku 32 mana yang paling sering menjadi blok penyusun gerbang fotonik? Jawaban: Efek Hong-Ou-Mandel dan sumber foton tunggal.</p>
+  <p>Contoh: Menghitung visibilitas HOM V = 94% dari pasangan 810 nm termasuk lingkup Buku 32 (berdasar selisih laju 1000 cps dan 60 cps); membuktikan keamanan terhadap penyadap Eve pada laju kunci 50 kbps adalah lingkup cabang Informasi Kuantum. Latihan: Cabang mana yang mengkaji protokol teleportasi kuantum tiga qubit? Jawaban: Fisika Kuantum / Informasi Kuantum.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus Bab 16.E pada rezim optika kuantum mode tunggal/dua mode.</p>
+  <p>Merujuk langsung ke cabang 04 Fisika Kuantum (Informasi Kuantum dan Komputasi Kuantum).</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 11; Fox (2006), Bab 12 (Bab 16.E, batas cakupan terhadap kriptografi &amp; teleportasi).</p>
+  <p>Gerry dan Knight (2023), Bab 11.4; Fox (2006), Bab 10-12. Mengantar audit kesalahan umum Bab 17.</p>
   <h4>Kesalahan umum</h4>
-  <p>Gunakan 10 log10 untuk rasio varians dalam batas cakupan terhadap kriptografi &amp; teleportasi.</p>
+  <p>Menyusun bab QKD panjang di dalam buku optika kuantum dasar sehingga melanggar batas seri.</p>
   </details>
 </details>
 
@@ -1797,108 +1797,108 @@
 <p><strong>Catatan:</strong> Menghindari miskonsepsi matematis dan interpretatif seputar foton dan squeezing.</p>
   <details>
   <summary><h3>A. Menganggap Foton Seperti Bola Biliar Terlokalisasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 17.A: membedakan mode medan ruang-waktu dari partikel titik klasik.</p>
+  <p><strong>Catatan:</strong> Mode medan vs partikel klasik</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menguasai formulasi menganggap foton seperti bola biliar terlokalisasi pada topik kesalahan umum dalam optika kuantum.</p>
+  <p>Meluruskan gambaran fisik foton sebagai eksitasi terkuantisasi dari mode medan ruang-waktu.</p>
   <h4>Poin bahasan</h4>
-  <p>Materi Bab 17.A membahas membedakan mode medan ruang-waktu dari partikel titik klasik dengan verifikasi metrik.</p>
+  <p>Penjelasan interferensi satu foton pada celah ganda dan interferometer Mach-Zehnder.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter squeezing r dan efisiensi eta mengatur menganggap foton seperti bola biliar terlokalisasi.</p>
+  <p>Probabilitas deteksi P = |psi_1 + psi_2|^2; beda fase phi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Metode Bab 17.A: uji prediksi membedakan mode medan ruang-waktu dari partikel titik klasik terhadap shot noise.</p>
+  <p>(1) Tulis amplitudo probabilitas kedua jalur; (2) jumlahkan secara kompleks sebelum mengkuadratkan; (3) bandingkan terhadap penjumlahan klasik tanpa suku interferensi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Foton mengisi seluruh mode interferometer; interferensi satu foton berasal dari superposisi amplitudo jalur, bukan tumbukan dua partikel. Latihan: Mengapa analogi bola biliar gagal menjelaskan efek Hong-Ou-Mandel? Jawaban: Karena tidak menangkap interferensi destruktif amplitudo probabilitas.</p>
+  <p>Contoh: Dua jalur amplitudo 0,50 masing-masing pada beda fase 180 derajat menghasilkan probabilitas |0,5 - 0,5|^2 = 0, bukan 0,50 klasik. Latihan: Berapa probabilitas jika beda fase 0 derajat? Jawaban: |0,5 + 0,5|^2 = 1,0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup teleportasi kuantum penuh pada Bab 17.A.</p>
+  <p>Tidak membahas debat interpretasi filosofis mekanika kuantum.</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 5-7; Gerry dan Knight (2023), Bab 3-7 (Bab 17.A, menganggap foton seperti bola biliar terlokalisasi).</p>
+  <p>Gerry dan Knight (2023), Bab 6.4; Fox (2006), Bab 6.5. Berlanjut ke laser teredam Bab 17.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Gunakan 10 log10 untuk rasio varians dalam menganggap foton seperti bola biliar terlokalisasi.</p>
+  <p>Menerapkan penjumlahan probabilitas klasik P_1 + P_2 pada interferometri satu foton.</p>
   </details>
   <details>
   <summary><h3>B. Menyamakan Cahaya Koheren Redup dengan Foton Tunggal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 17.B: risiko suku n &gt;= 2 pada distribusi Poisson.</p>
+  <p><strong>Catatan:</strong> Risiko suku n &gt;= 2</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menganalisis dasar fisis menyamakan cahaya koheren redup dengan foton tunggal untuk kesalahan umum dalam optika kuantum.</p>
+  <p>Membuktikan secara numerik bahwa laser sangat redup tetap mengandung fraksi pulsa multi-foton.</p>
   <h4>Poin bahasan</h4>
-  <p>Fokus Bab 17.B mencakup risiko suku n &gt;= 2 pada distribusi Poisson dan kendala eksperimen.</p>
+  <p>Evaluasi probabilitas bersyarat P(n &gt;= 2) / P(n &gt;= 1) pada distribusi Poisson.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Energi foton hbar omega membentuk menyamakan cahaya koheren redup dengan foton tunggal.</p>
+  <p>n_bar = 0,10; P(0) = e^-0,1 = 0,90484; P(1) = 0,09048; P(&gt;=1) = 0,09516.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap Bab 17.B: turunkan risiko suku n &gt;= 2 pada distribusi Poisson lalu periksa normalisasi.</p>
+  <p>(1) Hitung P(&gt;=1) = 1 - e^(-n_bar); (2) hitung P(&gt;=2) = 1 - (1 + n_bar) e^(-n_bar); (3) bagi P(&gt;=2) dengan P(&gt;=1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bahkan pada rata-rata n_bar = 0,1 foton per pulsa, sekitar 4,8% pulsa terdeteksi berisi dua atau lebih foton sehingga bukan foton tunggal murni. Latihan: Berapa nilai g^(2)(0) laser sangat redup tersebut? Jawaban: Tetap 1,0.</p>
+  <p>Contoh: Pada rata-rata n_bar = 0,10 foton/pulsa, P(&gt;=2) = 0,004679 dan P(&gt;=1) = 0,095163 sehingga proporsi pulsa multi-foton terdeteksi mencapai 4,9%. Latihan: Berapa g^(2)(0) laser sangat redup tersebut? Jawaban: Tetap tepat 1,0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus Bab 17.B pada rezim optika kuantum mode tunggal/dua mode.</p>
+  <p>Dampak keamanan QKD dibahas pada cabang Informasi Kuantum.</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 5-7; Gerry dan Knight (2023), Bab 3-7 (Bab 17.B, menyamakan cahaya koheren redup dengan foton tunggal).</p>
+  <p>Fox (2006), Bab 10.2. Menuju kesalahan port vakum Bab 17.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Perhatikan efek redaman optik eta terhadap menyamakan cahaya koheren redup dengan foton tunggal.</p>
+  <p>Mengira meredam daya laser 1000 kali lebih kecil mengubah sifat statistiknya menjadi sub-Poisson.</p>
   </details>
   <details>
   <summary><h3>C. Mengabaikan Port Kosong Beam Splitter</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 17.C: pelanggaran unitaritas dan komutasi operator.</p>
+  <p><strong>Catatan:</strong> Pelanggaran komutator</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memverifikasi sifat mengabaikan port kosong beam splitter sepanjang kesalahan umum dalam optika kuantum.</p>
+  <p>Menunjukkan kesalahan matematis akibat membuang operator vakum pada transformasi beam splitter.</p>
   <h4>Poin bahasan</h4>
-  <p>Bahasan Bab 17.C menelaah pelanggaran unitaritas dan komutasi operator secara kuantitatif.</p>
+  <p>Perhitungan eksplisit [a_out, a_out^dagger] dengan dan tanpa b_in.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Operator a, a_dagger, dan n melandasi mengabaikan port kosong beam splitter.</p>
+  <p>Operator masuk a_in, b_in; konstanta transmisi t dan refleksi r.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah Bab 17.C: evaluasi pelanggaran unitaritas dan komutasi operator pada kondisi batas.</p>
+  <p>(1) Tulis transformasi salah a_out = t a_in; (2) hitung komutator = |t|^2 != 1; (3) tambahkan suku r b_in untuk memulihkan |t|^2 + |r|^2 = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Menulis a_out = (a_in)/sqrt(2) tanpa suku vakum b_in memberi [a_out, a_out^dagger] = 1/2 yang salah secara prinsip. Latihan: Peran fisis port vakum saat membagi berkas laser? Jawaban: Memasukkan fluktuasi vakum yang menjaga batas ketidakpastian.</p>
+  <p>Contoh: Pada BS 50:50 (|t|^2 = 0,5), membuang b_in membuat [a_out, a_out^dagger] = 0,50 yang melanggar hukum dasar kuantum sebesar 50%. Latihan: Berapa nilai komutator benar untuk T = 0,70 dan R = 0,30? Jawaban: 0,70 + 0,30 = 1,00.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya membahas fisika cahaya nonklasik tanpa protokol QKD penuh di Bab 17.C.</p>
+  <p>Model rugi optik linier sejenis telah dirinci pada Bab 4.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 5-7; Gerry dan Knight (2023), Bab 3-7 (Bab 17.C, mengabaikan port kosong beam splitter).</p>
+  <p>Gerry dan Knight (2023), Bab 6.2. Menuju konversi dB squeezing Bab 17.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari mencampur normalisasi varians vakum 1/4 dan 1/2 di mengabaikan port kosong beam splitter.</p>
+  <p>Menghitung derau keluaran interferometer hanya dari intensitas cahaya terang tanpa fluktuasi vakum port gelap.</p>
   </details>
   <details>
   <summary><h3>D. Salah Konversi Skala Linear ke Desibel pada Squeezing</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 17.D: membedakan faktor 10 log10 (varians) dari 20 log10 (amplitudo).</p>
+  <p><strong>Catatan:</strong> 10 log10 vs 20 log10</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menilai implikasi salah konversi skala linear ke desibel pada squeezing terhadap kesalahan umum dalam optika kuantum.</p>
+  <p>Memastikan ketepatan penggunaan rumus desibel untuk varians daya vs simpangan baku amplitudo.</p>
   <h4>Poin bahasan</h4>
-  <p>Sorotan Bab 17.D: membedakan faktor 10 log10 (varians) dari 20 log10 (amplitudo) disertai uji batas vakum.</p>
+  <p>Rasio varians (daya derau) memakai 10 log10; rasio simpangan baku memakai 20 log10.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kuadratur X_1, X_2 serta varians menyusun salah konversi skala linear ke desibel pada squeezing.</p>
+  <p>S_dB = -10 log10(V / V_vac) = -20 log10(Delta X / Delta X_vac).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Skema Bab 17.D: hitung membedakan faktor 10 log10 (varians) dari 20 log10 (amplitudo) kemudian cek skala dB.</p>
+  <p>(1) Identifikasi apakah data berupa varians atau simpangan baku; (2) gunakan faktor 10 untuk varians; (3) gunakan faktor 20 untuk simpangan baku.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Penurunan varians 50% adalah 10 log10(2) = 3,01 dB, bukan 6,02 dB (nilai 6 dB berlaku untuk simpangan baku / amplitudo). Latihan: Jika varians turun faktor 10, berapa dB squeezing? Jawaban: 10,0 dB.</p>
+  <p>Contoh: Penurunan varians sebesar 50% (V/V_vac = 0,50) setara dengan 10 log10(2) = 3,01 dB, bukan 6,02 dB. Latihan: Berapa dB squeezing jika simpangan baku Delta X menyusut menjadi setengahnya? Jawaban: 20 log10(2) = 6,02 dB.</p>
   <h4>Batas Cakupan</h4>
-  <p>Efek rugi optik dimodelkan secara linier sederhana pada Bab 17.D.</p>
+  <p>Diterapkan pada perhitungan rugi optik di Bab 9.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 5-7; Gerry dan Knight (2023), Bab 3-7 (Bab 17.D, salah konversi skala linear ke desibel pada squeezing).</p>
+  <p>Fox (2006), Bab 7.2. Berlanjut ke rugi squeezing Bab 17.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyamakan laser lemah dengan foton tunggal murni pada salah konversi skala linear ke desibel pada squeezing.</p>
+  <p>Memakai rumus 20 log10 pada pembacaan daya varians spektrum sehingga menggandakan nilai dB secara keliru.</p>
   </details>
   <details>
   <summary><h3>E. Mengira Squeezing Selalu Terjaga Melewati Filter/Serat</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 17.E: penurunan eksponensial keunggulan akibat redaman eta.</p>
+  <p><strong>Catatan:</strong> Degradasi akibat redaman</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami mengira squeezing selalu terjaga melewati filter/serat di dalam kajian kesalahan umum dalam optika kuantum.</p>
+  <p>Menjelaskan cepatnya degradasi squeezing saat melintasi komponen optik dengan transmisi tidak sempurna.</p>
   <h4>Poin bahasan</h4>
-  <p>Uraian Bab 17.E memuat penurunan eksponensial keunggulan akibat redaman eta serta tafsir fisis.</p>
+  <p>Hukum pencampuran vakum V_out = eta V_in + (1 - eta); peran lapisan anti-refleksi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Fungsi korelasi g^(2)(0) dan Q hadir di mengira squeezing selalu terjaga melewati filter/serat.</p>
+  <p>Rugi optik L_loss = 1 - eta; squeezing awal S_in (dB).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur Bab 17.E: substitusi operator untuk memperoleh penurunan eksponensial keunggulan akibat redaman eta.</p>
+  <p>(1) Hitung transmisi total eta dari perkalian efisiensi setiap elemen; (2) terapkan V_out = eta V_in + (1 - eta); (3) evaluasi kehilangan dB.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Setiap rugi optik mencampur keadaan vakum murni kembali ke berkas sehingga menekan varians terukur mendekati 0 dB. Latihan: Mengapa komponen anti-refleksi sangat penting pada eksperimen squeezing? Jawaban: Untuk menjaga efisiensi total sedekat mungkin dengan 100%.</p>
+  <p>Contoh: Squeezing awal 12 dB (V_in = 0,0631) yang melewati serat efisiensi 0,70 turun menjadi V_out = 0,0442 + 0,300 = 0,3442 (-4,63 dB). Latihan: Berapa squeezing akhir jika V_in = 0,10 (10 dB) melewati eta = 0,90? Jawaban: V_out = 0,19 (7,21 dB).</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku pada pendekatan medan elektromagnetik terkuantisasi di Bab 17.E.</p>
+  <p>Dampak efisiensi terhadap statistik hitung foton telah dibahas pada Bab 2.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Fox (2006), Bab 5-7; Gerry dan Knight (2023), Bab 3-7 (Bab 17.E, mengira squeezing selalu terjaga melewati filter/serat).</p>
+  <p>Gerry dan Knight (2023), Bab 7.4. Menutup Bab 17 menuju sintesis akhir Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Sertakan port vakum beam splitter saat menghitung mengira squeezing selalu terjaga melewati filter/serat.</p>
+  <p>Menganggap kehilangan daya 30% hanya memangkas 30% dari nilai 12 dB menjadi 8,4 dB.</p>
   </details>
 </details>
 
@@ -1907,107 +1907,107 @@
 <p><strong>Catatan:</strong> Merangkum seluruh hasil keadaan koheren, squeezed, dan SPDC.</p>
   <details>
   <summary><h3>A. Tabel Ringkasan Statistik Keadaan Cahaya Utama</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 18.A: perbandingan koheren, termal, Fock, dan squeezed pada g^(2)(0) &amp; Q.</p>
+  <p><strong>Catatan:</strong> Perbandingan 4 keadaan cahaya</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menilai implikasi tabel ringkasan statistik keadaan cahaya utama terhadap sintesis, peta persamaan, dan transisi ke buku 33.</p>
+  <p>Mengintegrasikan nilai g^(2)(0), faktor Fano, dan Mandel Q untuk empat keadaan cahaya pokok.</p>
   <h4>Poin bahasan</h4>
-  <p>Sorotan Bab 18.A: perbandingan koheren, termal, Fock, dan squeezed pada g^(2)(0) &amp; Q disertai uji batas vakum.</p>
+  <p>Koheren (g2=1, Q=0); Termal (g2=2, Q=n_bar); Fock |n&gt; (g2=1-1/n, Q=-1); Squeezed vacuum (g2 = 3 + 1/sinh^2 r).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kuadratur X_1, X_2 serta varians menyusun tabel ringkasan statistik keadaan cahaya utama.</p>
+  <p>Parameter g^(2)(0), F, Q untuk membandingkan klasifikasi klasik vs nonklasik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Skema Bab 18.A: hitung perbandingan koheren, termal, Fock, dan squeezed pada g^(2)(0) &amp; Q kemudian cek skala dB.</p>
+  <p>(1) Hitung &lt;n&gt; dan (Delta n)^2 tiap keadaan; (2) evaluasi Q dan g^(2)(0); (3) susun tabel perbandingan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Koheren: g^(2)(0)=1, Q=0; Termal: g^(2)(0)=2, Q=n_bar; Fock |1&gt;: g^(2)(0)=0, Q=-1; Squeezed vacuum: g^(2)(0) &gt; 3 untuk r kecil. Latihan: Manakah keadaan cahaya yang selalu memiliki varians foton paling rendah? Jawaban: Keadaan bilangan Fock |n&gt;.</p>
+  <p>Contoh: Pada squeezed vacuum r = 0,5 (sinh^2 r = 0,271), g^(2)(0) = 3 + 1/0,271 = 6,69 (sangat bunched namun tetap nonklasik!). Latihan: Berapa nilai g^(2)(0) keadaan Fock |3&gt;? Jawaban: 1 - 1/3 = 0,667.</p>
   <h4>Batas Cakupan</h4>
-  <p>Efek rugi optik dimodelkan secara linier sederhana pada Bab 18.A.</p>
+  <p>Sintesis khusus untuk mode tunggal tanpa interaksi atom kuat.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 7 dan Bab 11; Fox (2006), Bab 6-7 (Bab 18.A, tabel ringkasan statistik keadaan cahaya utama).</p>
+  <p>Gerry dan Knight (2023), Bab 5 dan Bab 7. Menuju sintesis Bogoliubov di Bab 18.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Sertakan port vakum beam splitter saat menghitung tabel ringkasan statistik keadaan cahaya utama.</p>
+  <p>Mengira semua keadaan cahaya nonklasik harus memiliki g^(2)(0) &lt; 1.</p>
   </details>
   <details>
   <summary><h3>B. Sintesis Hubungan Kuadratur dan Operator Bogoliubov</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 18.B: kesatuan bahasa D(alpha) dan S(xi) untuk keadaan Gaussian.</p>
+  <p><strong>Catatan:</strong> Kesatuan D(alpha) dan S(xi)</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami sintesis hubungan kuadratur dan operator bogoliubov di dalam kajian sintesis, peta persamaan, dan transisi ke buku 33.</p>
+  <p>Merangkum pembangkitan seluruh keadaan Gaussian murni satu mode lewat transformasi uniter.</p>
   <h4>Poin bahasan</h4>
-  <p>Uraian Bab 18.B memuat kesatuan bahasa D(alpha) dan S(xi) untuk keadaan Gaussian serta tafsir fisis.</p>
+  <p>Struktur D(alpha) S(xi)|0&gt;; matriks kovarians; batas positif fungsi Wigner.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Fungsi korelasi g^(2)(0) dan Q hadir di sintesis hubungan kuadratur dan operator bogoliubov.</p>
+  <p>Parameter alpha (kompleks), r &gt;= 0, theta; determinan sigma = 1/16.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur Bab 18.B: substitusi operator untuk memperoleh kesatuan bahasa D(alpha) dan S(xi) untuk keadaan Gaussian.</p>
+  <p>(1) Terapkan S(xi) untuk mengatur rasio sumbu elips; (2) terapkan D(alpha) untuk menggeser titik tengah; (3) periksa det(sigma) = 1/16.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Setiap keadaan Gaussian murni satu mode dapat dibangun dengan mengaplikasikan operator squeezing lalu operator pergeseran pada vakum. Latihan: Mengapa representasi fungsi Wigner Gaussian selalu positif? Jawaban: Sesuai teorema Hudson untuk keadaan murni.</p>
+  <p>Contoh: Keadaan alpha = 4 dan r = 0,693 (theta = 0) menghasilkan pusat di (4, 0), V_1 = 0,0625, V_2 = 1,00, dan det(sigma) = 0,0625. Latihan: Jika alpha diubah ke 10, apakah V_1 dan V_2 ikut berubah? Jawaban: Tidak, tetap 0,0625 dan 1,00.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku pada pendekatan medan elektromagnetik terkuantisasi di Bab 18.B.</p>
+  <p>Tidak mengulas keadaan non-Gaussian seperti keadaan Fock atau kucing.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 7 dan Bab 11; Fox (2006), Bab 6-7 (Bab 18.B, sintesis hubungan kuadratur dan operator bogoliubov).</p>
+  <p>Gerry dan Knight (2023), Bab 7.1-7.2. Menuju evaluasi terpadu SPDC-HOM Bab 18.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Gunakan 10 log10 untuk rasio varians dalam sintesis hubungan kuadratur dan operator bogoliubov.</p>
+  <p>Lupa bahwa pergeseran D(alpha) sama sekali tidak mengubah varians kuadratur.</p>
   </details>
   <details>
   <summary><h3>C. Uji Evaluasi Terpadu: Dari SPDC ke Interferensi HOM</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 18.C: alur lengkap parameter fisis dari kristal ke detektor.</p>
+  <p><strong>Catatan:</strong> Alur parameter kristal ke detektor</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menguasai formulasi uji evaluasi terpadu: dari spdc ke interferensi hom pada topik sintesis, peta persamaan, dan transisi ke buku 33.</p>
+  <p>Menguji keterpaduan perhitungan panjang gelombang, filter, rugi optik, dan visibilitas HOM dalam satu studi kasus.</p>
   <h4>Poin bahasan</h4>
-  <p>Materi Bab 18.C membahas alur lengkap parameter fisis dari kristal ke detektor dengan verifikasi metrik.</p>
+  <p>Pemilihan pompa 405 nm; kristal PPKTP 810 nm; filter 3 nm; BS 50:50; SNSPD 90%.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter squeezing r dan efisiensi eta mengatur uji evaluasi terpadu: dari spdc ke interferensi hom.</p>
+  <p>Laju generasi pasangan R_pair; efisiensi total eta; visibilitas HOM V.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Metode Bab 18.C: uji prediksi alur lengkap parameter fisis dari kristal ke detektor terhadap shot noise.</p>
+  <p>(1) Hitung lambda_s dan lambda_i degenerat; (2) hitung laju koinsidensi setelah rugi eta^2; (3) evaluasi visibilitas HOM dari rasio R_min/R_max.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pompa 405 nm -&gt; PPKTP menghasilkan pasangan 810 nm -&gt; filter 3 nm -&gt; BS 50:50 -&gt; SNSPD efisiensi 90% menghasilkan HOM dip visibilitas 96%. Latihan: Besaran mana yang diukur langsung untuk membuktikan tidak adanya multi-foton? Jawaban: g^(2)_c(0) bersyarat di bawah 0,05.</p>
+  <p>Contoh: R_pair = 1,0e6 pasang/s dengan efisiensi saluran masing-masing 0,25 menghasilkan R_max = 1e6 x 0,25^2 = 62.500 cps; bila R_min = 2.500 cps maka V = (62500 - 2500)/62500 = 0,96 (96%). Latihan: Hitung R_max jika efisiensi tiap saluran naik ke 0,40. Jawaban: 1,6e5 cps.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup teleportasi kuantum penuh pada Bab 18.C.</p>
+  <p>Studi kasus ini tidak membahas korelasi keterbelitan Bell.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 7 dan Bab 11; Fox (2006), Bab 6-7 (Bab 18.C, uji evaluasi terpadu: dari spdc ke interferensi hom).</p>
+  <p>Gerry dan Knight (2023), Lampiran D; Fox (2006), Bab 12.2. Menuju jembatan Buku 33 Bab 18.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Perhatikan efek redaman optik eta terhadap uji evaluasi terpadu: dari spdc ke interferensi hom.</p>
+  <p>Hanya mengalikan laju pasangan dengan eta sekali saja alih-alih eta^2 pada pengukuran koinsidensi dua foton.</p>
   </details>
   <details>
   <summary><h3>D. Perbedaan Optika Kuantum vs Rekayasa Laser Daya</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 18.D: jembatan menuju aplikasi industri dan medis Buku 33.</p>
+  <p><strong>Catatan:</strong> Jembatan menuju Buku 33</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menganalisis dasar fisis perbedaan optika kuantum vs rekayasa laser daya untuk sintesis, peta persamaan, dan transisi ke buku 33.</p>
+  <p>Membandingkan skala daya, panjang gelombang, dan tujuan fisis antara Buku 32 dan Buku 33.</p>
   <h4>Poin bahasan</h4>
-  <p>Fokus Bab 18.D mencakup jembatan menuju aplikasi industri dan medis Buku 33 dan kendala eksperimen.</p>
+  <p>Foton tunggal/miliwatt (Buku 32) vs kilowatt/megawatt pulsa (Buku 33); batas derau kuantum vs ablasi material.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Energi foton hbar omega membentuk perbedaan optika kuantum vs rekayasa laser daya.</p>
+  <p>Energi satu foton hbar omega (J); daya rata-rata P (W); iradians I (W/cm^2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap Bab 18.D: turunkan jembatan menuju aplikasi industri dan medis Buku 33 lalu periksa normalisasi.</p>
+  <p>(1) Hitung energi per foton 1064 nm (1,867e-19 J); (2) bagi daya laser dengan energi foton; (3) bandingkan orde laju foton Buku 32 vs Buku 33.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Buku 32 berfokus pada batas kuantum cahaya lemah dan terkorelasi; Buku 33 beralih ke interaksi foton-materi intensitas tinggi untuk pemotongan, pengelasan, dan bedah laser. Latihan: Besaran laser mana yang jauh lebih dominan pada Buku 33? Jawaban: Kerapatan daya (iradians W/cm^2) dan energi pulsa (fluence J/cm^2).</p>
+  <p>Contoh: Laser pemotong fiber 1000 W (1064 nm) memancarkan 5,36e21 foton/s, sekitar 10^15 kali lebih besar dari sumber foton tunggal 10^6 foton/s. Latihan: Berapa laju foton untuk berkas laser 1 mW pada 1064 nm? Jawaban: 5,36e15 foton/s.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus Bab 18.D pada rezim optika kuantum mode tunggal/dua mode.</p>
+  <p>Detail pemotongan, pengelasan, dan keselamatan laser kelas 1-4 dibahas lengkap di Buku 33.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 7 dan Bab 11; Fox (2006), Bab 6-7 (Bab 18.D, perbedaan optika kuantum vs rekayasa laser daya).</p>
+  <p>Fox (2006), Bab 1; Svelto (2010), Bab 1. Mengantar daftar periksa akhir Bab 18.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari mencampur normalisasi varians vakum 1/4 dan 1/2 di perbedaan optika kuantum vs rekayasa laser daya.</p>
+  <p>Menganggap efek kuantum foton tunggal dapat langsung diukur menggunakan termopil industri daya tinggi.</p>
   </details>
   <details>
   <summary><h3>E. Daftar Periksa Kesiapan Naskah Buku 32</h3></summary>
-  <p><strong>Catatan:</strong> Fokus Bab 18.E: empat pengecekan akhir sebelum produksi konten.</p>
+  <p><strong>Catatan:</strong> Audit akhir 4 poin kendali mutu</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memverifikasi sifat daftar periksa kesiapan naskah buku 32 sepanjang sintesis, peta persamaan, dan transisi ke buku 33.</p>
+  <p>Memverifikasi konsistensi simbol, satuan, angka numerik, dan batas cakupan di seluruh 18 bab.</p>
   <h4>Poin bahasan</h4>
-  <p>Bahasan Bab 18.E menelaah empat pengecekan akhir sebelum produksi konten secara kuantitatif.</p>
+  <p>Konsistensi X_1, X_2 (vakum 0,25); konversi dB (10 log10 varians); verifikasi rujukan primer.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Operator a, a_dagger, dan n melandasi daftar periksa kesiapan naskah buku 32.</p>
+  <p>Total cakupan: 18 bab, 91 subbab; 3 rujukan primer utama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah Bab 18.E: evaluasi empat pengecekan akhir sebelum produksi konten pada kondisi batas.</p>
+  <p>(1) Audit semua definisi varians vakum; (2) cek ulang pembulatan contoh (termasuk Bab 17.B = 4,9%); (3) pastikan batas teleportasi dirujuk keluar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Periksa konsistensi normalisasi X_1, X_2; verifikasi semua dB memakai 10 log10 varians; pastikan batas teleportasi dirujuk ke cabang Informasi Kuantum; cocokkan semua sitasi. Latihan: Apa rujukan primer utama untuk ekspansi bab SPDC? Jawaban: Gerry dan Knight (2023), Lampiran D.</p>
+  <p>Contoh: Seluruh 85 subbab Bab 2-18 kini memiliki contoh numerik terhitung (misalnya 10 log10(0,25/0,0625) = 6,02 dB pada Bab 1.B dan 4,9% pada Bab 17.B). Latihan: Sebutkan rujukan utama untuk materi SPDC di buku ini. Jawaban: Gerry dan Knight (2023), Lampiran D.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya membahas fisika cahaya nonklasik tanpa protokol QKD penuh di Bab 18.E.</p>
+  <p>Bukan dokumen standar operasional laboratorium resmi.</p>
   <h4>Keterkaitan</h4>
-  <p>Gerry dan Knight (2023), Bab 7 dan Bab 11; Fox (2006), Bab 6-7 (Bab 18.E, daftar periksa kesiapan naskah buku 32).</p>
+  <p>Gerry dan Knight (2023); Fox (2006); Scully dan Zubairy (1997). Menutup seluruh rangkaian Buku 32.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyamakan laser lemah dengan foton tunggal murni pada daftar periksa kesiapan naskah buku 32.</p>
+  <p>Melupakan verifikasi konsistensi antara rumus teks dan hasil numerik pada saat penyuntingan akhir.</p>
   </details>
 </details>
