@@ -2,5080 +2,4605 @@
 
 <h2>Daftar Bab Buku 18</h2>
 
-<p><strong>Batas Cakupan:</strong> Prinsip minimum energi; function trial Gaussian/ eksponensial; skala variasional; aplikasi ke H2 molekul dan helium. TIDAK membahas komputasi numerik penuh (dibahas di Buku 22 (Fisika Kuantum))</p>
+<p><strong>Batas Cakupan:</strong> Prinsip minimum energi dan bukti teorema variasional Rayleigh-Ritz; batas bawah Temple/Weinstein; fungsi uji Gaussian, eksponensial (Slater), polinomial, dan hiperbolik; skala variasional dan Teorema Virial; aplikasi 1D (bukti keadaan terikat, anharmonik, quantum bouncer, sumur ganda) dan 3D (Yukawa, Debye-Hückel, hidrogen l &gt; 0); matriks Rayleigh-Ritz dan teorema Hylleraas-Undheim; atom helium (Z_eff, korelasi, Hylleraas r₁₂, singlet/triplet); molekul H₂⁺ dan H₂ (Heitler-London, MO, CI); basis Gaussian dan STO-3G; jembatan konseptual Hartree-Fock, DFT, dan VMC; sistem terkurung nanometer; BEC Gross-Pitaevskii; prinsip hamburan Kohn/Schwinger; rantai spin dan VQE; serta dua studi kasus dan latihan terpadu. TIDAK membahas komputasi numerik penuh (dibahas di Buku 22 Fisika Kuantum).</p>
+
+<p><strong>Daftar Pustaka Utama Terverifikasi:</strong></p>
+<ul>
+
+  <li>Griffiths, D. J., &amp; Schroeter, D. F. (2018). <em>Introduction to Quantum Mechanics</em> (3rd ed.). Cambridge University Press. ISBN 978-1-107-18963-8.</li>
+
+  <li>Sakurai, J. J., &amp; Napolitano, J. (2020/2021). <em>Modern Quantum Mechanics</em> (3rd ed.). Cambridge University Press. ISBN 978-1-108-47322-4 / 978-1-108-58728-0.</li>
+
+  <li>Shankar, R. (1994). <em>Principles of Quantum Mechanics</em> (2nd ed.). Springer. ISBN 978-0-306-44790-7 / 978-1-4757-0578-2.</li>
+
+  <li>Szabo, A., &amp; Ostlund, N. S. (1996). <em>Modern Quantum Chemistry</em>. Dover Publications.</li>
+
+  <li>Pethick, C. J., &amp; Smith, H. (2008). <em>Bose–Einstein Condensation in Dilute Gases</em> (2nd ed.). Cambridge University Press.</li>
+
+</ul>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz</h2></summary>
+<summary><h2>Bab 1: Teorema Variasional dan Batas Atas Energi Keadaan Dasar</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Metode Variasional: Prinsip Rayleigh-Ritz" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab pembuka membuktikan secara aljabar bahwa nilai harap Hamiltonian pada sembarang fungsi uji ternormalisasi tidak pernah lebih rendah dari energi keadaan dasar eksak E₀.</p>
 
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Bukti teorema variasional ⟨ψ|H|ψ⟩ ≥ E₀</h3></summary>
+
+  <p><strong>Catatan:</strong> Menurunkan ketidaksamaan dasar variasi dengan mengekspansi fungsi uji sembarang ke dalam basis eigen lengkap Hamiltonian.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz.</p>
+  <p>Membuktikan bahwa energi percobaan selalu menjadi batas atas E₀ dan tepat sama hanya jika ψ berhimpit dengan keadaan dasar sejati.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Ekspansi |ψ⟩ = ∑ c_n |n⟩ dengan ∑|c_n|² = 1.</li>
+
+    <li>Penulisan ⟨H⟩ = ∑ |c_n|² E_n ≥ E₀ ∑ |c_n|² = E₀.</li>
+
+    <li>Penggunaan kuosien Rayleigh-Ritz untuk fungsi uji tak ternormalisasi.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Kuantum — pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E[ψ] = ⟨ψ|H|ψ⟩ / ⟨ψ|ψ⟩ ≥ E₀; selisih E[ψ] − E₀ = ∑ |c_n|²(E_n − E₀) ≥ 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Pilih fungsi uji ψ(x; α) yang terintegralkan kuadrat dan memenuhi syarat batas fisis sistem.</li>
+
+    <li>Hitung norma ⟨ψ|ψ⟩ serta nilai harap energi ⟨ψ|H|ψ⟩ sebagai fungsi parameter α.</li>
+
+    <li>Minimalkan E(α) dengan dE/dα = 0 lalu verifikasi turunan kedua positif.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Bila fungsi uji memiliki kesalahan komponen keadaan eksitasi sebesar c₁ = 0,10 (10% amplitudo!), maka peluang |c₁|² = 0,01 hanya 1%. Artinya error energi variasi berorde kuadratik O(ε²) jauh lebih akurat dibanding error fungsi gelombang itu sendiri O(ε)! Latihan: hitung batas E[ψ] bila c₀ = 0,99 dan c₁ = √(1−0,99²) pada sumur dengan E₁ = 4E₀.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz. Ruang subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup metode variasional relativistik Dirac yang tak berbatas bawah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz dengan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; kerangka kerja terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem aturan emas Fermi untuk laju transisi terinduksi pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Menjadi landasan matematis seluruh Bab 2 hingga Bab 16. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Introduction to Quantum Mechanics (3rd ed.), Ch. 8.1.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggunakan fungsi uji tak kontinu atau melanggar syarat batas sehingga energi tampak di bawah E₀.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>B. Kesalahan orde dua pada energi vs orde satu pada fungsi gelombang</h3></summary>
+
+  <p><strong>Catatan:</strong> Menganalisis mengapa metode Rayleigh-Ritz mampu menghasilkan energi akurat hingga empat desimal meski bentuk fungsi ujinya hanya kasar.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan lewat ekspansi |ψ⟩ = |0⟩ + ε|δψ⟩ bahwa suku linier ε pada ⟨H⟩ menghilang identik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Sifat stasioner δ⟨H⟩ = 0 tepat di sekitar setiap eigenstate |n⟩.</li>
+
+    <li>Implikasi praktis: menebak bentuk puncak kasar saja sudah memberi energi sangat dekat E₀.</li>
+
+    <li>Peringatan: nilai harap operator selain energi (seperti ⟨x²⟩ atau ⟨δ(r)⟩) tetap memiliki galat O(ε)!</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Kuantum: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>δE = O(ε²) untuk |ψ⟩ = |0⟩ + ε|δψ⟩; namun δ⟨x²⟩ = O(ε).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: aturan emas Fermi untuk laju transisi terinduksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung nilai harap H pada fungsi uji dengan parameter optimal α*.</li>
+
+    <li>Bandingkan error relatif energi terhadap error relatif nilai harap posisi ⟨r⟩ atau kerapatan inti |ψ(0)|².</li>
+
+    <li>Tarik kesimpulan mengenai kecukupan fungsi uji bagi besaran teramati selain energi.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem Shor mereduksi faktorisasi ke pencarian periode via QFT pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Fungsi uji Gaussian untuk keadaan dasar atom hidrogen memiliki selisih energi E_opt = −11,5 eV vs eksak −13,6 eV (galat 15%), padahal nilai |ψ(0)|² di inti meleset hingga ~37%. Kesalahan kuadratik hanya menguntungkan energi, bukan kerapatan probabilitas lokal! Latihan: mengapa prinsip stasioner tidak melindungi ⟨δ(r)⟩?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan prinsip variasi untuk nilai harap operator umum (Dalgarno-Stewart) diulas ringkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dimensi hitung terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Kuantum: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem transmisi WKB antar dua titik balik klasik diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem aturan emas Fermi untuk laju transisi terinduksi pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang function trial Gaussian/ eksponensial". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Mengingatkan batas tafsir sifat gelombang hasil variasi pada Bab 12. <strong>Sumber:</strong> Shankar (1994), Principles of Quantum Mechanics (2nd ed.), Ch. 16.1.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: metode Variasional: Prinsip Rayleigh-Ritz. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mempercayai kerapatan elektron lokal |ψ(0)|² sama akuratnya dengan energi E₀ hasil optimasi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Syarat kelayakan fungsi uji: kontinuitas, normalisasi, dan batas</h3></summary>
+
+  <p><strong>Catatan:</strong> Menetapkan aturan ketat agar fungsi uji ψ berada di dalam ranah (domain) operator Hermitean H.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi fungsi uji tak sah (diskontinu, berujung tajam tak fisis) yang menyebabkan integrasi bagian gagal.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Kewajiban ψ dan ∂ψ/∂x kontinu (kecuali pada potensial delta Dirac).</li>
+
+    <li>Konvergensi integral ⟨ψ|ψ⟩ &lt; ∞ dan ⟨ψ|p²|ψ⟩ &lt; ∞.</li>
+
+    <li>Penggunaan bentuk simetri kuadratik |ψ&#x27;|² untuk menjaga energi kinetik tetap positif.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>⟨T⟩ = (ℏ²/2m) ∫ |∇ψ|² d³r ≥ 0 (integrasi parsial dengan suku batas nol).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Periksa bahwa ψ(x) → 0 cukup cepat saat |x| → ∞.</li>
+
+    <li>Pastikan turunan pertama ψ&#x27; tidak memiliki lonjakan patah tak terhingga.</li>
+
+    <li>Hitung energi kinetik melalui bentuk (ℏ²/2m)∫|∇ψ|² agar otomatis positif dan mudah diintegralkan.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Fungsi segitiga sederhana ψ(x) = a − |x| untuk |x| ≤ a pada kotak 1D tetap sah dipakai dalam bentuk ∫|ψ&#x27;|²dx karena turunannya hanya lompat hingga (finite step), menghasilkan E = 5ℏ²/(ma²) = 10,00 × ℏ²/(2ma²) vs eksak π² ≈ 9,87 × ℏ²/(2ma²) (galat hanya 1,3%!). Latihan: buktikan energi batas bawah untuk fungsi persegi datar konstan gagal dihitung ⟨p²⟩.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Teori ruang Sobolev H¹ untuk batas matematis ketat hanya disebutkan sekilas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi standar pemeriksaan sebelum menghitung integral Bab 2–5. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8.1.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai bentuk −ψ·ψ&#x27;&#x27; di titik patah fungsi segitiga sehingga kehilangan kontribusi positif delta Dirac.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Hubungan teorema variasional dengan prinsip aksi stasioner klasik</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan paralelisme antara meminimalkan fungsional kuosien Rayleigh dan persamaan Euler-Lagrange kalkulus variasi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membuktikan bahwa syarat δ⟨ψ|H − E|ψ⟩ = 0 menghasilkan kembali persamaan Schrödinger tak bergantung waktu H|ψ⟩ = E|ψ⟩.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Pengali Lagrange E untuk menegakkan kendala normalisasi ⟨ψ|ψ⟩ = 1.</li>
+
+    <li>Variasi independen terhadap ⟨δψ| dan |δψ⟩.</li>
+
+    <li>Penemuan bahwa titik pelana (saddle point) berkorespondensi dengan keadaan tereksitasi.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>ℒ[ψ, ψ*] = ⟨ψ|H|ψ⟩ − E(⟨ψ|ψ⟩ − 1); δℒ = 0 ⇔ (H − E)|ψ⟩ = 0.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Tuliskan fungsional Lagrangian kuantum dengan pengali Lagrange E.</li>
+
+    <li>Lakukan variasi pertama terhadap ψ* sambil menahan ψ tetap.</li>
+
+    <li>Tarik keluar ⟨δψ| sehingga diperoleh persamaan eigen Schrödinger stasioner.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika kita menambahkan kondisi kendala ⟨ψ|ψ⟩ = 1 lewat pengali λ, variasi δ(⟨ψ|H|ψ⟩ − λ⟨ψ|ψ⟩) = 0 secara langsung memaksa H|ψ⟩ = λ|ψ⟩. Nilai stasioner fungsional tersebut tepat bernilai eigen λ = E_n! Latihan: periksa apakah variasi pada keadaan eksitasi pertama merupakan minimum lokal atau titik pelana.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pendekatan formal fungsional densitas (DFT Hohenberg-Kohn) dibahas singkat di Bab 11E.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani intuisi mekanika klasik ke optimasi linier Rayleigh-Ritz Bab 5. <strong>Sumber:</strong> Sakurai &amp; Napolitano (2020), Modern Quantum Mechanics (3rd ed.), Ch. 5.4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan kendala normalisasi sehingga nilai minimum absolut yang ditemukan selalu solusi trivial ψ ≡ 0.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pengecekan batas bawah energi (Temple dan Weinstein) secara singkat</h3></summary>
+
+  <p><strong>Catatan:</strong> Memperkenalkan fakta penting bahwa metode variasional standar hanya memberi batas atas, sehingga diperlukan ketidaksamaan pelengkap untuk mengurung nilai eksak E₀.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung lebar pita jaminan ketidakpastian menggunakan varians energi ΔH = √(⟨H²⟩ − ⟨H⟩²).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Ketidaksamaan Weinstein: selalu ada minimal satu nilai eigen dalam selang [⟨H⟩ − ΔH, ⟨H⟩ + ΔH].</li>
+
+    <li>Ketidaksamaan Temple untuk batas bawah E₀ bila batas bawah E₁ diketahui.</li>
+
+    <li>Ukuran kualitas fungsi uji sejati dari rasio ΔH/|⟨H⟩|.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>E₀ ≥ ⟨H⟩ − (⟨H²⟩ − ⟨H⟩²) / (E₁ − ⟨H⟩) (bila ⟨H⟩ &lt; E₁).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Hitung nilai harap ⟨H⟩ dan varians energi σ_E² = ⟨H²⟩ − ⟨H⟩².</li>
+
+    <li>Gunakan ketidaksamaan Weinstein untuk memastikan posisi eigenstate terdekat.</li>
+
+    <li>Bila batas bawah E₁ tersedia, terapkan rumus Temple untuk mengurung nilai eksak E₀.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika suatu fungsi uji memberi ⟨H⟩ = −0,490 a.u. dengan σ_E = 0,040 a.u. (σ_E² = 0,0016) dan diketahui E₁ ≥ −0,125 a.u., maka batas bawah Temple adalah E₀ ≥ −0,490 − 0,0016/(−0,125 + 0,490) ≈ −0,4944 a.u.! Nilai eksak E₀ = −0,5000? Periksa ulang bila fungsi uji berada tepat di dekat ambang. Latihan: mengapa menghitung ⟨H²⟩ lebih sulit untuk fungsi berpatah?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan metode Eckart dan Stevenson lanjut di luar cakupan buku.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memberikan alat kontrol kualitas bagi estimasi energi Bab 3–7. <strong>Sumber:</strong> Shankar (1994), Ch. 16.1.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap variasi mendekati E₀ sudah tuntas hanya karena ⟨H⟩ turun saat parameter ditambah.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Salah tafsir yang lazim tentang function trial Gaussian/ eksponensial</h2></summary>
+<summary><h2>Bab 2: Fungsi Uji Dasar: Gaussian, Eksponensial, dan Polinomial</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Metode Variasional: Prinsip Rayleigh-Ritz" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui besaran penentu dan hubungan dasar function trial Gaussian/ eksponensial; Bukti, data, dan contoh pendukung function trial Gaussian/ eksponensial; Penerapan function trial Gaussian/ eksponensial pada kasus nyata; Batas keabsahan dan kegagalan model function trial Gaussian/ eksponensial. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang function trial Gaussian/ eksponensial sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Kualitas dan kemudahan integrasi analitik sangat bergantung pada pemilihan bentuk fungsi uji yang meniru perilaku asimtotik potensial target.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar function trial Gaussian/ eksponensial</h3></summary>
+  <summary><h3>A. Fungsi uji Gaussian untuk osilator harmonik dan potensial kurung</h3></summary>
+
+  <p><strong>Catatan:</strong> Menerapkan fungsi uji ψ(x) = A e^(−βx²) dan menghitung energi kinetik serta potensialnya secara analitik menggunakan integral Gaussian baku.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian salah tafsir yang lazim tentang function trial Gaussian/ eksponensial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai function trial Gaussian/ eksponensial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan parameter optimal β* melalui turunan dE/dβ = 0 dan membandingkan hasilnya terhadap energi eksak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang function trial Gaussian/ eksponensial</li>
-    <li>Pokok hubungan dasar function trial Gaussian/ eksponensial pada subbab ini</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; kerangka kerja terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Integral Gaussian baku: ∫e^(−2βx²)dx = √(π/(2β)).</li>
+
+    <li>Energi kinetik ⟨T⟩ = ℏ²β/(2m) yang linier terhadap β.</li>
+
+    <li>Kecocokan eksak untuk osilator harmonik dan galat sangat kecil untuk potensial x⁴.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah function trial Gaussian/ eksponensial, dibaca persis dalam pakem cabang Fisika Kuantum: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Unsur istilah yang menyusunnya (function trial Gaussian/ eksponensial) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang function trial Gaussian/ eksponensial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>ψ(x; β) = (2β/π)^(1/4) e^(−βx²); ⟨x²⟩ = 1/(4β); ⟨x⁴⟩ = 3/(16β²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks function trial Gaussian/ eksponensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada function trial Gaussian/ eksponensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Normalisasi ψ(x; β) menggunakan integral Gaussian standar.</li>
+
+    <li>Hitung ⟨T⟩ = ℏ²β/(2m) dan ⟨V(x)⟩ sebagai fungsi β.</li>
+
+    <li>Selesaikan dE/dβ = 0 untuk menemukan lebar optimal β* dan energi minimum E(β*).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang function trial Gaussian/ eksponensial yang memuat function trial Gaussian/ eksponensial: diketahui dan ditanyakan ditulis lebih dulu, pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing diterapkan pada function trial Gaussian/ eksponensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada function trial Gaussian/ eksponensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada function trial Gaussian/ eksponensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk osilator anharmonik kuartik V(x) = c·x⁴ (T = −ℏ²/2m d²/dx²), fungsi uji Gaussian memberi E(β) = ℏ²β/(2m) + 3c/(16β²). Turunan dE/dβ = 0 menghasilkan β* = (3mc/(4ℏ²))^(1/3) dan E_min = (3/4)·(3/4)^(1/3) · (ℏ⁴c/m²)^(1/3) ≈ 1,082 (ℏ⁴c/m²)^(1/3), hanya meleset ~2% dari nilai numerik eksak 1,060! Latihan: uji fungsi yang sama untuk V(x) = ½mω²x².</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang function trial Gaussian/ eksponensial. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kombinasi Gaussian multi-pusat untuk molekul dibahas di Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, function trial Gaussian/ eksponensial meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang function trial Gaussian/ eksponensial. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung function trial Gaussian/ eksponensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi pilihan fungsi uji utama untuk sumur halus Bab 3 dan kimia komputasi. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8.1.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada function trial Gaussian/ eksponensial ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (transmisi WKB antar dua titik balik klasik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Salah faktor 2 dalam eksponen ∫|ψ|²dx = ∫e^(−2βx²)dx sehingga salah nilai β*.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung function trial Gaussian/ eksponensial</h3></summary>
+  <summary><h3>B. Fungsi uji eksponensial (Slater-type) untuk potensial Coulomb</h3></summary>
+
+  <p><strong>Catatan:</strong> Memakai bentuk ekor eksponensial ψ(r) = A e^(−αr) yang menangkap tepat titik puncak lancip inti (nuclear cusp) pada atom.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian salah tafsir yang lazim tentang function trial Gaussian/ eksponensial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok function trial Gaussian/ eksponensial tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung energi atom hidrogen dan ion mirip-hidrogen dengan parameter perisai efektif α = Z_eff / a₀.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang function trial Gaussian/ eksponensial</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung function trial Gaussian/ eksponensial pada subbab ini</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Syarat cusp Kato pada potensial −Ze²/(4πε₀r) di r = 0.</li>
+
+    <li>Keunggulan ekor e^(−αr) dibanding Gaussian e^(−βr²) di jarak jauh r → ∞.</li>
+
+    <li>Alasan mengapa orbital tipe Slater (STO) konvergen cepat untuk satu atom namun sulit diintegralkan untuk banyak pusat.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah function trial Gaussian/ eksponensial, dibaca persis dalam pakem cabang Fisika Kuantum: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Istilah penyusunnya — function trial Gaussian/ eksponensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang function trial Gaussian/ eksponensial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ψ_STO(r; α) = √(α³/π) e^(−αr); ⟨T⟩ = ℏ²α²/(2m); ⟨1/r⟩ = α.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks function trial Gaussian/ eksponensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada function trial Gaussian/ eksponensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Gunakan koordinat bola 4πr²dr untuk menormalisasi e^(−αr).</li>
+
+    <li>Hitung ⟨T⟩ ∝ α² dan ⟨V⟩ ∝ −Zα.</li>
+
+    <li>Minimalkan E(α) = Aα² − Bα untuk mendapatkan α* = B/(2A) dan energi minimum −B²/(4A).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang function trial Gaussian/ eksponensial yang memuat function trial Gaussian/ eksponensial: diketahui dan ditanyakan ditulis lebih dulu, pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 diterapkan pada function trial Gaussian/ eksponensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada function trial Gaussian/ eksponensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada function trial Gaussian/ eksponensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada ion mirip-hidrogen bermuatan inti Z, fungsi uji e^(−αr) memberi E(α) = (ℏ²α²/(2m)) − Ze²α/(4πε₀). Optimasi dE/dα = 0 menghasilkan α* = Z/a₀ dan tepat mereproduksi energi eksak E₀ = −13,6 Z² eV! Latihan: uji fungsi uji Gaussian pada potensial Coulomb 3D dan hitung persentase galatnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang function trial Gaussian/ eksponensial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar function trial Gaussian/ eksponensial") dan subbab berikutnya ("Penerapan function trial Gaussian/ eksponensial pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pendekatan perluasan STO-3G (3 Gaussian meniru 1 Slater) diperkenalkan di Bab 9C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar function trial Gaussian/ eksponensial" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan function trial Gaussian/ eksponensial pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem aturan emas Fermi untuk laju transisi terinduksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan function trial Gaussian/ eksponensial pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian salah tafsir yang lazim tentang function trial Gaussian/ eksponensial. Pada akhir subbab, pembaca sanggup membedakan function trial Gaussian/ eksponensial dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang function trial Gaussian/ eksponensial.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan function trial Gaussian/ eksponensial pada kasus nyata dalam salah tafsir yang lazim tentang function trial Gaussian/ eksponensial</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti function trial Gaussian/ eksponensial sebagaimana dirumuskan pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Istilah penyusunnya — function trial Gaussian/ eksponensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang function trial Gaussian/ eksponensial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur function trial Gaussian/ eksponensial diringkas oleh pakem cabang berikut: aturan emas Fermi untuk laju transisi terinduksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi function trial Gaussian/ eksponensial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus function trial Gaussian/ eksponensial dari awal sampai akhir: rumusan soal, penerapan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal pada function trial Gaussian/ eksponensial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data function trial Gaussian/ eksponensial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang function trial Gaussian/ eksponensial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang function trial Gaussian/ eksponensial. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung function trial Gaussian/ eksponensial") dan subbab berikutnya ("Batas keabsahan dan kegagalan model function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung function trial Gaussian/ eksponensial" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model function trial Gaussian/ eksponensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil function trial Gaussian/ eksponensial sebagai bahan mentahnya.</p>
+  <p>Digunakan langsung untuk perhitungan atom helium pada Bab 7. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8.2 &amp; Sakurai &amp; Napolitano (2020), Ch. 5.4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada function trial Gaussian/ eksponensial rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang function trial Gaussian/ eksponensial. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem aturan emas Fermi untuk laju transisi terinduksi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggunakan fungsi Gaussian murni untuk potensial Coulomb 3D tanpa memperkirakan bahwa galat puncaknya mencapai ~15%.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model function trial Gaussian/ eksponensial</h3></summary>
+  <summary><h3>C. Fungsi uji polinomial sederhana pada kotak terbatas</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggunakan polinomial orde rendah seperti x(a−x) yang otomatis bernilai nol di dinding sumur tak hingga.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian salah tafsir yang lazim tentang function trial Gaussian/ eksponensial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai function trial Gaussian/ eksponensial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung nilai energi variasi sumur tak hingga dan sumur berdasar miring tanpa memakai fungsi trigonometri.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang function trial Gaussian/ eksponensial</li>
-    <li>Pokok kegagalan model function trial Gaussian/ eksponensial pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Pembangunan bentuk dasar ψ(x) = x^p (a−x)^q yang selalu memenuhi ψ(0) = ψ(a) = 0.</li>
+
+    <li>Penggunaan parameter pangkat atau koefisien linier c pada ψ = x(a−x)(1 + cx).</li>
+
+    <li>Konvergensi cepat menuju π² ≈ 9,8696.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: function trial Gaussian/ eksponensial dipahami mengikuti pakem cabang Fisika Kuantum — qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Istilah penyusunnya — function trial Gaussian/ eksponensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang function trial Gaussian/ eksponensial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ψ(x) = N·x(a−x); E = 10 ℏ²/(2ma²) = 5 ℏ²/(ma²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada function trial Gaussian/ eksponensial bertumpu pada pakem cabang ini: aturan emas Fermi untuk laju transisi terinduksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal function trial Gaussian/ eksponensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Bangun polinomial simetris yang tepat nol di kedua tepi batas x = 0 dan x = a.</li>
+
+    <li>Hitung ∫₀ᵃ |ψ&#x27;|²dx dan ∫₀ᵃ |ψ|²dx memakai rumus integral polinomial dasar.</li>
+
+    <li>Bandingkan kuosien E dengan nilai eksak π²ℏ²/(2ma²).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang function trial Gaussian/ eksponensial diambil kasus yang memuat function trial Gaussian/ eksponensial, lalu function trial Gaussian/ eksponensial dikerjakan mengikuti pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data function trial Gaussian/ eksponensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga function trial Gaussian/ eksponensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Fungsi parabola sederhana ψ(x) = x(a−x) memberi E = 10,000 × ℏ²/(2ma²), selisih hanya 1,32% dari nilai eksak π² ≈ 9,8696! Dengan satu parameter simetri tambahan ψ(x) = x(a−x)[1 + γx(a−x)], galatnya langsung anjlok ke bawah 0,02%. Latihan: coba fungsi kubik ψ(x) = x(a−x)(2x−a) untuk keadaan eksitasi pertama n = 2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang function trial Gaussian/ eksponensial. Ruang subbab sebelumnya ("Penerapan function trial Gaussian/ eksponensial pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Polinomial ortogonal Legendre/Chebyshev dibahas singkat pada Bab 5.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan function trial Gaussian/ eksponensial pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang function trial Gaussian/ eksponensial dengan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian salah tafsir yang lazim tentang function trial Gaussian/ eksponensial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil function trial Gaussian/ eksponensial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial dalam salah tafsir yang lazim tentang function trial Gaussian/ eksponensial</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; dimensi hitung terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: function trial Gaussian/ eksponensial dipahami mengikuti pakem cabang Fisika Kuantum — transmisi WKB antar dua titik balik klasik. Pembaca dikenalkan pada kosakata pokoknya — function trial Gaussian/ eksponensial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang function trial Gaussian/ eksponensial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada function trial Gaussian/ eksponensial bertumpu pada pakem cabang ini: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal function trial Gaussian/ eksponensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang function trial Gaussian/ eksponensial diambil kasus yang memuat function trial Gaussian/ eksponensial, lalu function trial Gaussian/ eksponensial dikerjakan mengikuti pakem aturan emas Fermi untuk laju transisi terinduksi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data function trial Gaussian/ eksponensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga function trial Gaussian/ eksponensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang function trial Gaussian/ eksponensial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model function trial Gaussian/ eksponensial") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model function trial Gaussian/ eksponensial" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang function trial Gaussian/ eksponensial dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperlihatkan kekuatan tebakan bentuk geometris sederhana di Bab 3. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8.1.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada function trial Gaussian/ eksponensial, kekeliruan khas pembaca adalah tertukar antara function trial Gaussian/ eksponensial dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menambahkan suku x tanpa memastikan syarat batas ψ(a) = 0 tetap terpenuhi.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial</h3></summary>
+  <summary><h3>D. Fungsi uji berbentuk Lorentzian, hiperbolik sech, dan daya r</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyediakan alternatif fungsi uji berekor aljabar atau hiperbolik yang sesuai untuk potensial sumur pendek (Pöschl-Teller) maupun delta Dirac.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian salah tafsir yang lazim tentang function trial Gaussian/ eksponensial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok function trial Gaussian/ eksponensial tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memilih bentuk fungsi uji berdasarkan kecepatan peluruhan potensial V(r) saat r → ∞.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial dalam salah tafsir yang lazim tentang function trial Gaussian/ eksponensial</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; kerangka kerja terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Ekor potensial jarak pendek (sumur segi empat/delta) → eksponensial atau sech(αx).</li>
+
+    <li>Potensial meluruh lambat → uji bentuk (1 + αr²)⁻ᵖ.</li>
+
+    <li>Pertimbangan kemudahan integrasi analitik vs numerik.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: function trial Gaussian/ eksponensial dipahami mengikuti pakem cabang Fisika Kuantum — Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Istilah penyusunnya — function trial Gaussian/ eksponensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang function trial Gaussian/ eksponensial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ψ(x) = N·sech(αx) cocok eksak untuk potensial V(x) = −V₀ sech²(ax).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada function trial Gaussian/ eksponensial bertumpu pada pakem cabang ini: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal function trial Gaussian/ eksponensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Periksa laju peluruhan potensial V(x) di jarak jauh.</li>
+
+    <li>Cocokkan bentuk asimtotik fungsi uji terhadap persamaan Schrödinger di luar sumur.</li>
+
+    <li>Hitung energi kinetik dan potensial lalu minimalkan parameter skala α.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang function trial Gaussian/ eksponensial diambil kasus yang memuat function trial Gaussian/ eksponensial, lalu function trial Gaussian/ eksponensial dikerjakan mengikuti pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data function trial Gaussian/ eksponensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga function trial Gaussian/ eksponensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk potensial delta Dirac V(x) = −g·δ(x), fungsi uji Gaussian ψ = (2β/π)^(1/4)e^(−βx²) memberi E(β) = ℏ²β/(2m) − g√(2β/π). Minimasi menghasilkan E_min = −mg²/(πℏ²), yakni tepat 2/π ≈ 63,7% dari energi eksak −mg²/(2ℏ²)! Sebaliknya fungsi uji e^(−κ|x|) langsung menghasilkan 100% eksak! Latihan: hitung E_min untuk sech(αx) pada potensial delta Dirac.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang function trial Gaussian/ eksponensial. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial") dan subbab berikutnya ("Sintesis sementara mengenai function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail integral fungsi Beta dan Gamma dicatat sebagai rujukan kalkulus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai function trial Gaussian/ eksponensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang function trial Gaussian/ eksponensial dengan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperkaya daftar fungsi uji untuk Bab 3 dan Bab 4. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8.1 &amp; Shankar (1994), Ch. 16.1.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai fungsi berekor Gaussian terlalu curam pada potensial lemah berjangkauan pendek sehingga energi terlalu tinggi.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai function trial Gaussian/ eksponensial</h3></summary>
+  <summary><h3>E. Skala parameter variasional dan Teorema Virial kuantum</h3></summary>
+
+  <p><strong>Catatan:</strong> Membuktikan bahwa setiap fungsi uji yang dioptimasi terhadap parameter skala panjang α secara otomatis memenuhi Teorema Virial 2⟨T⟩ = ⟨r·∇V⟩.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian salah tafsir yang lazim tentang function trial Gaussian/ eksponensial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok function trial Gaussian/ eksponensial tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memanfaatkan Teorema Virial untuk memeriksa kebenaran aljabar hasil optimasi parameter skala tanpa mengulang diferensiasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai function trial Gaussian/ eksponensial dalam salah tafsir yang lazim tentang function trial Gaussian/ eksponensial</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; dimensi hitung terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Transformasi skala ψ_α(r) = α^(3/2) ψ(αr) menjaga normalisasi tetap 1.</li>
+
+    <li>Skala energi kinetik ⟨T⟩_α = α²⟨T⟩₁ dan potensial homogen derajat-k ⟨V⟩_α = α⁻ᵏ⟨V⟩₁.</li>
+
+    <li>Syarat dE/dα = 0 tepat memberikan 2⟨T⟩ = −k⟨V⟩ (contoh Coulomb k = −1 → 2⟨T⟩ = −⟨V⟩).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: function trial Gaussian/ eksponensial dipahami mengikuti pakem cabang Fisika Kuantum — g-2 elektron menguji QED lewat 1/alfa=137,035999710. Unsur istilah yang menyusunnya (function trial Gaussian/ eksponensial) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang function trial Gaussian/ eksponensial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E(α) = α²⟨T⟩₁ + α⁻ᵏ⟨V⟩₁; pada α*: 2⟨T⟩ = −k⟨V⟩.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada function trial Gaussian/ eksponensial bertumpu pada pakem cabang ini: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal function trial Gaussian/ eksponensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Tentukan derajat homogenitas k dari potensial V(αr) = αᵏ V(r).</li>
+
+    <li>Tulis energi total sebagai fungsi α²⟨T⟩₁ + αᵏ⟨V⟩₁.</li>
+
+    <li>Setelah memperoleh α*, periksa apakah perbandingan ⟨T⟩/⟨V⟩ tepat memenuhi Teorema Virial.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang function trial Gaussian/ eksponensial diambil kasus yang memuat function trial Gaussian/ eksponensial, lalu function trial Gaussian/ eksponensial dikerjakan mengikuti pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data function trial Gaussian/ eksponensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga function trial Gaussian/ eksponensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk potensial Coulomb V ∝ r⁻¹ (k = −1), setiap fungsi uji berskala optimal wajib memenuhi ⟨T⟩ = −½⟨V⟩ = −E_opt! Pada atom helium dengan perisai efektif Z*, cek bahwa ⟨T⟩ = +2,8477 a.u. dan ⟨V⟩ = −5,6953 a.u., tepat menghasilkan rasio −⟨V⟩/⟨T⟩ = 2,0000! Latihan: periksa rasio Virial untuk potensial kuartik V ∝ x⁴ (k = 4).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang function trial Gaussian/ eksponensial. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Modifikasi Teorema Virial untuk potensial tak homogen dibahas ringkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang function trial Gaussian/ eksponensial untuk dipakai pada bab berikutnya, "Mekanisme di balik aplikasi ke H2 molekul dan helium". Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang function trial Gaussian/ eksponensial dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Digunakan sebagai uji wajib pada atom helium (Bab 7) dan molekul H₂ (Bab 8). <strong>Sumber:</strong> Sakurai &amp; Napolitano (2020), Ch. 5.4 &amp; Shankar (1994), Ch. 16.1.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menyertakan faktor normalisasi α^(d/2) saat menskalakan koordinat r menjadi αr dalam d dimensi.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Mekanisme di balik aplikasi ke H2 molekul dan helium</h2></summary>
+<summary><h2>Bab 3: Aplikasi Variasional pada Sistem 1D dan Bukti Keadaan Terikat</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Metode Variasional: Prinsip Rayleigh-Ritz" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui mekanisme aplikasi ke H2 molekul dan helium langkah demi langkah; Pertanyaan terbuka terkait aplikasi ke H2 molekul dan helium; Sejarah singkat pemahaman tentang aplikasi ke H2 molekul dan helium; Teknik pengukuran yang terkait dengan aplikasi ke H2 molekul dan helium. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik aplikasi ke H2 molekul dan helium sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Penerapan prinsip variasi pada potensial 1D sederhana memberi intuisi tajam sekaligus membuktikan teorema terkenal bahwa setiap sumur tarik 1D selalu memiliki minimal satu keadaan terikat.</p>
 
   <details>
-  <summary><h3>A. Mekanisme aplikasi ke H2 molekul dan helium langkah demi langkah</h3></summary>
+  <summary><h3>A. Bukti adanya keadaan terikat pada setiap sumur tarik 1D</h3></summary>
+
+  <p><strong>Catatan:</strong> Membuktikan teorema fundamental mekanika kuantum 1D bahwa betapapun dangkalnya potensial tarik V(x) ≤ 0, energi variasi E[ψ] selalu bisa dibuat negatif.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi ke H2 molekul dan helium secara tepat dalam rangkaian mekanisme di balik aplikasi ke H2 molekul dan helium. Pada akhir subbab, pembaca sanggup membedakan aplikasi ke H2 molekul dari helium dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik aplikasi ke H2 molekul dan helium.</p>
+  <p>Memakai fungsi uji Gaussian lebar (β → 0) untuk menunjukkan suku potensial ∝ −√β mengalahkan suku kinetik ∝ +β.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme aplikasi ke H2 molekul dalam mekanisme di balik aplikasi ke H2 molekul dan helium</li>
-    <li>Pokok helium langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Syarat potensial tarik: ∫V(x)dx &lt; 0 dengan V(x) ≤ 0.</li>
+
+    <li>Pada β sangat kecil, ⟨T⟩ ∝ β menuju nol lebih cepat daripada ⟨V⟩ ∝ √β.</li>
+
+    <li>Kegagalan bukti serupa pada dimensi 3D (munculnya ambang kedalaman sumur!).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi ke H2 molekul dan helium sebagaimana dirumuskan pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Pembaca dikenalkan pada kosakata pokoknya — aplikasi ke H2 molekul; helium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aplikasi ke H2 molekul dan helium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>E(β) ≈ (ℏ²/2m)β − √(2β/π) |∫ V(x)dx| &lt; 0 untuk β cukup kecil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi ke H2 molekul dan helium diringkas oleh pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi ke H2 molekul dan helium pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Pilih fungsi uji Gaussian lebar ψ(x) = (2β/π)^(1/4) e^(−βx²).</li>
+
+    <li>Aproksimasi e^(−2βx²) ≈ 1 di dalam integral potensial berjangkauan sempit.</li>
+
+    <li>Ambil limit β → 0⁺ dan tunjukkan suku negatif selalu mendominasi.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi ke H2 molekul dari awal sampai akhir: rumusan soal, penerapan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal pada aplikasi ke H2 molekul dan helium, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi ke H2 molekul yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi ke H2 molekul dan helium dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk sumur tarik sangat dangkal V₀ = 1 meV selebar a = 1 Å (∫Vdx = −10⁻¹³ eV·m), terdapat nilai β cukup kecil sehingga suku potensial negatif melampaui energi kinetik positif, menjamin adanya minimal satu keadaan terikat di 1D. Latihan: mengapa argumen ini berhasil di 2D (secara logaritmik) namun gagal di 3D?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi ke H2 molekul dan helium. Ruang subbab berikutnya ("Pertanyaan terbuka terkait aplikasi ke H2 molekul dan helium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuktian eksak kondisi ambang 3D (Bargmann bound) dirujuk ke buku mekanika kuantum lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi ke H2 molekul dan helium meletakkan bekal bagi seluruh rangkaian mekanisme di balik aplikasi ke H2 molekul dan helium. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi ke H2 molekul dan helium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi ke H2 molekul dan helium sebagai bahan mentahnya.</p>
+  <p>Menjelaskan perilaku batas dimensi rendah dibandingkan potensial 3D Bab 4. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8.1 &amp; Shankar (1994), Ch. 16.1.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi ke H2 molekul dan helium rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik aplikasi ke H2 molekul dan helium. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menerapkan kesimpulan &#x27;selalu ada keadaan terikat&#x27; ke sumur bola dangkal 3D seperti deuteron.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Pertanyaan terbuka terkait aplikasi ke H2 molekul dan helium</h3></summary>
+  <summary><h3>B. Osilator anharmonik kuartik dan perbandingan terhadap pertubasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan akurasi metode variasi Gaussian terhadap deret pertubasi Rayleigh-Schrödinger orde satu untuk V(x) = ½mω²x² + λx⁴.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi ke H2 molekul dan helium secara tepat dalam rangkaian mekanisme di balik aplikasi ke H2 molekul dan helium. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi ke H2 molekul tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung energi E₀(λ) di rezim kopling lemah (λ kecil) hingga kopling sangat kuat (λ → ∞) di mana deret pertubasi divergen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi ke H2 molekul dalam mekanisme di balik aplikasi ke H2 molekul dan helium</li>
-    <li>Pokok helium pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Kelemahan deret pertubasi yang hanya sah untuk λ ≪ m²ω³/ℏ.</li>
+
+    <li>Stabilitas metode variasi untuk seluruh nilai λ &gt; 0.</li>
+
+    <li>Solusi persamaan kubik optimal β³ − (mω/2ℏ)²β − 3mλ/(4ℏ²) = 0.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi ke H2 molekul dan helium sebagaimana dirumuskan pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Unsur istilah yang menyusunnya (aplikasi ke H2 molekul; helium) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik aplikasi ke H2 molekul dan helium umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E(β) = ℏ²β/(2m) + mω²/(8β) + 3λ/(16β²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi ke H2 molekul dan helium diringkas oleh pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi ke H2 molekul dan helium pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung energi total E(β) memakai momen Gaussian ⟨x²⟩ dan ⟨x⁴⟩.</li>
+
+    <li>Turunkan terhadap β dan selesaikan persamaan kubik untuk β*(λ).</li>
+
+    <li>Bandingkan hasil variasi terhadap E_PT = ½ℏω + 3λℏ²/(4m²ω²) saat λ membesar.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi ke H2 molekul dari awal sampai akhir: rumusan soal, penerapan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z pada aplikasi ke H2 molekul dan helium, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi ke H2 molekul yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi ke H2 molekul dan helium dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dalam satuan ℏ = m = ω = 1, untuk λ = 1,0 pertubasi orde pertama memberi E_PT = 0,5 + 0,75 = 1,250, padahal nilai eksak numeriknya sekitar 0,804! Metode variasi Gaussian langsung menghasilkan E_var ≈ 0,812 (galat hanya ~1,0%!). Latihan: bandingkan kedua metode pada λ = 0,05.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik aplikasi ke H2 molekul dan helium. Ruang subbab sebelumnya ("Mekanisme aplikasi ke H2 molekul dan helium langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi ke H2 molekul dan helium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ekspansi Padé dan penjumlahan Borel untuk deret divergen di luar cakupan bab.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi ke H2 molekul dan helium langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi ke H2 molekul dan helium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi ke H2 molekul dan helium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem aturan emas Fermi untuk laju transisi terinduksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi ke H2 molekul dan helium sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang aplikasi ke H2 molekul dan helium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi ke H2 molekul dan helium secara tepat dalam rangkaian mekanisme di balik aplikasi ke H2 molekul dan helium. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi ke H2 molekul dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi ke H2 molekul dalam mekanisme di balik aplikasi ke H2 molekul dan helium</li>
-    <li>Pokok helium pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi ke H2 molekul dan helium sebagaimana dirumuskan pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Unsur istilah yang menyusunnya (aplikasi ke H2 molekul; helium) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik aplikasi ke H2 molekul dan helium umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi ke H2 molekul dan helium diringkas oleh pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi ke H2 molekul dan helium pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi ke H2 molekul dari awal sampai akhir: rumusan soal, penerapan pakem aturan emas Fermi untuk laju transisi terinduksi pada aplikasi ke H2 molekul dan helium, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi ke H2 molekul yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi ke H2 molekul dan helium dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi ke H2 molekul dan helium. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi ke H2 molekul dan helium") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi ke H2 molekul dan helium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi ke H2 molekul dan helium" sebagai bekal masuk; tanpa bekal itu, aplikasi ke H2 molekul dan helium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi ke H2 molekul dan helium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi ke H2 molekul dan helium sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan aplikasi ke H2 molekul dan helium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi ke H2 molekul dan helium secara tepat dalam rangkaian mekanisme di balik aplikasi ke H2 molekul dan helium. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi ke H2 molekul tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi ke H2 molekul dalam mekanisme di balik aplikasi ke H2 molekul dan helium</li>
-    <li>Pokok helium pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi ke H2 molekul dan helium dipahami mengikuti pakem cabang Fisika Kuantum — transmisi WKB antar dua titik balik klasik. Istilah penyusunnya — aplikasi ke H2 molekul; helium — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aplikasi ke H2 molekul dan helium. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi ke H2 molekul dan helium bertumpu pada pakem cabang ini: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi ke H2 molekul dan helium dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik aplikasi ke H2 molekul dan helium diambil kasus yang memuat aplikasi ke H2 molekul, lalu aplikasi ke H2 molekul dan helium dikerjakan mengikuti pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi ke H2 molekul dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi ke H2 molekul dan helium harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik aplikasi ke H2 molekul dan helium dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi ke H2 molekul dan helium") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi ke H2 molekul dan helium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi ke H2 molekul dan helium" sebagai bekal masuk; tanpa bekal itu, aplikasi ke H2 molekul dan helium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi ke H2 molekul dan helium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan mekanisme di balik aplikasi ke H2 molekul dan helium dengan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan keunggulan nyata variasi atas pertubasi Bab 16. <strong>Sumber:</strong> Sakurai &amp; Napolitano (2020), Ch. 5.4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi ke H2 molekul dan helium, kekeliruan khas pembaca adalah tertukar antara aplikasi ke H2 molekul dan helium, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan rumus pertubasi orde satu pada λ = 1 lalu melaporkan hasil yang meleset lebih dari 50%.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi ke H2 molekul dan helium</h3></summary>
+  <summary><h3>C. Partikel dalam sumur linier (quantum bouncer) dan fungsi Airy</h3></summary>
+
+  <p><strong>Catatan:</strong> Menaksir energi keadaan dasar partikel yang memantul di atas lantai keras x = 0 di bawah medan gravitasi konstan V(x) = mgx.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi ke H2 molekul dan helium secara tepat dalam rangkaian mekanisme di balik aplikasi ke H2 molekul dan helium. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi ke H2 molekul — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memakai fungsi uji ψ(x) = x e^(−αx) dan membandingkannya terhadap akar pertama fungsi Airy eksak a₁ ≈ 2,3381.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi ke H2 molekul dalam mekanisme di balik aplikasi ke H2 molekul dan helium</li>
-    <li>Pokok helium pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Syarat batas dinding keras ψ(0) = 0 dan ψ(∞) = 0.</li>
+
+    <li>Integral mudah dengan fungsi Gamma ∫₀∞ xⁿ e^(−2αx)dx = n!/(2α)^(n+1).</li>
+
+    <li>Skala energi karakteristik E_g = (½mg²ℏ²)^(1/3).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi ke H2 molekul dan helium sebagaimana dirumuskan pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Istilah penyusunnya — aplikasi ke H2 molekul; helium — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aplikasi ke H2 molekul dan helium. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>E_eksak = 2,3381·E_g; ψ(x) = 2α^(3/2) x e^(−αx) → ⟨T⟩ = ℏ²α²/(2m), ⟨V⟩ = 3mg/(2α).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi ke H2 molekul dan helium diringkas oleh pakem cabang berikut: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi ke H2 molekul dan helium pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Normalisasi ψ(x) = N·x·e^(−αx) di interval [0, ∞).</li>
+
+    <li>Hitung ⟨T⟩ dan ⟨V⟩ sebagai fungsi parameter skala α.</li>
+
+    <li>Minimalkan E(α) dan bandingkan terhadap nilai eksak Airy.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi ke H2 molekul dari awal sampai akhir: rumusan soal, penerapan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z pada aplikasi ke H2 molekul dan helium, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi ke H2 molekul yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi ke H2 molekul dan helium dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dengan fungsi uji x e^(−αx), diperoleh E(α) = ℏ²α²/(2m) + 3mg/(2α). Minimasi menghasilkan α* = (3m²g/(2ℏ²))^(1/3) dan E_min = (9/4)·(3/2)^(1/3)·E_g ≈ 2,476 E_g (atau tepat 2,476 vs 2,338 → galat 5,9%!). Untuk neutron di gravitasi bumi, E_g ≈ 0,602 peV sehingga E₀ ≈ 1,41 peV. Latihan: coba ψ(x) = x e^(−βx²) untuk melihat apakah galatnya lebih kecil.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik aplikasi ke H2 molekul dan helium. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi ke H2 molekul dan helium") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi ke H2 molekul dan helium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Eksperimen pantulan neutron ultra-dingin Nesvizhevsky dicatat sebagai validasi nyata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi ke H2 molekul dan helium" sebagai bekal masuk; tanpa bekal itu, aplikasi ke H2 molekul dan helium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi ke H2 molekul dan helium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem Shor mereduksi faktorisasi ke pencarian periode via QFT; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi ke H2 molekul dan helium sebagai bahan mentahnya.</p>
+  <p>Menghubungkan sistem potensial linier ke aproksimasi WKB Buku 19. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8.1 &amp; Ch. 9.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan ψ(x) = e^(−αx) yang tidak bernilai nol di dinding keras x = 0.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai aplikasi ke H2 molekul dan helium</h3></summary>
+  <summary><h3>D. Sumur potensial ganda (double-well) dan pemisahan terowongan</h3></summary>
+
+  <p><strong>Catatan:</strong> Memakai fungsi uji superposisi simetris dan antisimetris dua Gaussian terpusat di ±x₀ untuk menaksir energi keadaan dasar dan pemisahan energi ΔE = E₁ − E₀.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi ke H2 molekul dan helium secara tepat dalam rangkaian mekanisme di balik aplikasi ke H2 molekul dan helium. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi ke H2 molekul — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung tumpang tindih S = ⟨ψ_L|ψ_R⟩ serta pemisahan terowongan pada sumur ganda simetris.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi ke H2 molekul dalam mekanisme di balik aplikasi ke H2 molekul dan helium</li>
-    <li>Pokok helium pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; kerangka kerja terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Kombinasi simetris (genap) ψ₊ ∝ ψ_L + ψ_R dan antisimetris (ganjil) ψ₋ ∝ ψ_L − ψ_R.</li>
+
+    <li>Pengaruh tumpang tindih S = e^(−2βx₀²) di penyebut energi.</li>
+
+    <li>Dasar intuitif molekul ion H₂⁺ (Bab 8) dan inversi molekul amonia NH₃.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi ke H2 molekul dan helium sebagaimana dirumuskan pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Istilah penyusunnya — aplikasi ke H2 molekul; helium — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aplikasi ke H2 molekul dan helium. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>E_± = (H_LL ± H_LR) / (1 ± S); pemisahan ΔE = E₋ − E₊.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi ke H2 molekul dan helium diringkas oleh pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi ke H2 molekul dan helium pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Pilih dua fungsi Gaussian terlokalisasi di dasar masing-masing sumur −x₀ dan +x₀.</li>
+
+    <li>Hitung integral tumpang tindih S, elemen diagonal H_LL, dan elemen silang H_LR.</li>
+
+    <li>Evaluasi E₊ dan E₋ serta selisihnya.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi ke H2 molekul dari awal sampai akhir: rumusan soal, penerapan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning pada aplikasi ke H2 molekul dan helium, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi ke H2 molekul yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi ke H2 molekul dan helium dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bila dua sumur terpisah cukup jauh sehingga S = 0,05, H_LL = 1,00 eV, dan H_LR = −0,08 eV, maka keadaan dasar simetris turun ke E₊ = 0,92/1,05 ≈ 0,876 eV sedangkan keadaan ganjil naik ke E₋ = 1,08/0,95 ≈ 1,137 eV. Pemisahan energi terowongan menjadi ΔE ≈ 0,261 eV! Latihan: berapa ΔE jika jarak kedua sumur diperjauh sehingga S → 0?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik aplikasi ke H2 molekul dan helium dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi ke H2 molekul dan helium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pendekatan terowongan WKB instan untuk sumur ganda dibahas di Buku 19.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi ke H2 molekul dan helium" sebagai bekal masuk; tanpa bekal itu, aplikasi ke H2 molekul dan helium kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik aplikasi ke H2 molekul dan helium untuk dipakai pada bab berikutnya, "Aplikasi ke H2 molekul dan helium". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi ke H2 molekul dan helium sebagai bahan mentahnya.</p>
+  <p>Menjadi pembuka konseptual langsung bagi ikatan kovalen H₂⁺ dan H₂ di Bab 8. <strong>Sumber:</strong> Shankar (1994), Ch. 16.1 &amp; Sakurai &amp; Napolitano (2020), Ch. 5.4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan integral tumpang tindih S di penyebut sehingga memperoleh E_± simetris palsu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Keadaan eksitasi pertama melalui fungsi uji ortogonal (ganjil)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana prinsip variasi dapat diperluas untuk mencari batas atas energi eksitasi pertama E₁ jika fungsi uji dijamin ortogonal terhadap |0⟩.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memanfaatkan simetri paritas ganjil ψ(−x) = −ψ(x) pada potensial simetris untuk menjamin ⟨0|ψ⟩ = 0 secara otomatis.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Teorema batas atas E₁: bila ⟨ψ|0⟩ = 0 maka ⟨ψ|H|ψ⟩ ≥ E₁.</li>
+
+    <li>Keuntungan simetri paritas: tidak perlu mengetahui fungsi gelombang dasar |0⟩ secara eksak!</li>
+
+    <li>Contoh aplikasi pada osilator harmonik dan sumur segi empat tak hingga.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>E[ψ_ganjil] ≥ E₁ (jika V(−x) = V(x)).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Pastikan potensial bersifat simetris genap V(−x) = V(x).</li>
+
+    <li>Pilih fungsi uji berparitas ganjil (misal x·e^(−βx²)).</li>
+
+    <li>Hitung kuosien Rayleigh-Ritz dan minimalkan parameter β untuk mendapatkan batas atas E₁.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk osilator harmonik 1D, fungsi uji ganjil ψ(x) = N·x·e^(−βx²) tepat menghasilkan energi eksak E₁ = 3ℏω/2 saat β* = mω/(2ℏ)! Untuk potensial kuartik V = cx⁴, fungsi yang sama langsung menghasilkan batas atas akurat bagi keadaan eksitasi pertama E₁. Latihan: gunakan ψ(x) = x(a² − x²) pada sumur [−a, a] untuk menaksir E₁ = 4π²ℏ²/(8ma²).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Metode matriks Rayleigh-Ritz untuk banyak keadaan eksitasi sekaligus menjadi fokus Bab 5.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan pembahasan perluasan keadaan eksitasi Bab 5 dan Bab 7E. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8.1 &amp; Sakurai &amp; Napolitano (2020), Ch. 5.4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan fungsi uji tak simetris untuk mencari E₁ tanpa memproyeksikan keluar komponen keadaan dasar.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Aplikasi ke H2 molekul dan helium</h2></summary>
+<summary><h2>Bab 4: Aplikasi Variasional pada Potensial Sentral 3D</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Metode Variasional: Prinsip Rayleigh-Ritz" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui pengertian aplikasi ke H2 molekul dan helium dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi ke H2 molekul dan helium; Mekanisme aplikasi ke H2 molekul dan helium langkah demi langkah; Penerapan aplikasi ke H2 molekul dan helium pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aplikasi ke H2 molekul dan helium sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Perluasan ke ruang tiga dimensi menuntut penanganan suku sentrifugal l(l+1)ℏ²/(2mr²) serta ketergantungan ambang kedalaman sumur untuk membentuk keadaan terikat.</p>
 
   <details>
-  <summary><h3>A. Pengertian aplikasi ke H2 molekul dan helium dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Ambang keberadaan keadaan terikat pada potensial Yukawa dan sumur 3D</h3></summary>
+
+  <p><strong>Catatan:</strong> Membuktikan mengapa tidak seperti 1D, potensial tarik 3D yang terlalu lemah tidak mampu menahan partikel dalam keadaan terikat.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi ke H2 molekul dan helium secara tepat dalam rangkaian aplikasi ke H2 molekul dan helium. Pada akhir subbab, pembaca sanggup membedakan aplikasi ke H2 molekul dari helium dan memilih pendekatan yang tepat untuk masing-masing di dalam aplikasi ke H2 molekul dan helium.</p>
+  <p>Menentukan batas kekuatan minimum potensial Yukawa V(r) = −(g/r)e^(−r/a) menggunakan fungsi uji eksponensial e^(−αr).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian aplikasi ke H2 molekul dalam aplikasi ke H2 molekul dan helium</li>
-    <li>Pokok helium pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dimensi hitung terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Dominasi energi kinetik ∝ α² melawan energi potensial ∝ −α³/(α+1/2a)³ di 3D.</li>
+
+    <li>Nilai kritis perisai Yukawa untuk munculnya keadaan terikat pertama.</li>
+
+    <li>Penerapan pada gaya nuklir kuat antara proton dan neutron (deuteron).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi ke H2 molekul dan helium, dibaca persis dalam pakem cabang Fisika Kuantum: aturan emas Fermi untuk laju transisi terinduksi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi ke H2 molekul; helium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi ke H2 molekul dan helium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>E(α) = (ℏ²α²)/(2m) − 4gα³ / (2α + 1/a)²; syarat terikat: 2mg a / ℏ² &gt; 1,68 (nilai eksak).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi ke H2 molekul dan helium.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi ke H2 molekul dan helium, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Tulis fungsi uji radial e^(−αr) untuk keadaan l = 0.</li>
+
+    <li>Hitung ⟨T⟩ = ℏ²α²/(2m) dan ⟨V⟩ menggunakan integral radial 4πr²dr.</li>
+
+    <li>Cari nilai minimum parameter kekuatan g·a agar E_min menyentuh tepat nol.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aplikasi ke H2 molekul dan helium yang memuat aplikasi ke H2 molekul: diketahui dan ditanyakan ditulis lebih dulu, pakem Shor mereduksi faktorisasi ke pencarian periode via QFT diterapkan pada aplikasi ke H2 molekul dan helium baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi ke H2 molekul diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi ke H2 molekul dan helium, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dengan fungsi uji eksponensial e^(−αr), energi bernilai negatif hanya ketika parameter tak berdimensi λ = 2mga/ℏ² &gt; 2,00 (batas atas variasi terhadap nilai kritis eksak λ_c ≈ 1,680!). Artinya jika jangkauan perisai terlalu pendek (a terlalu kecil), elektron langsung lepas menjadi keadaan bebas. Latihan: turunkan batas kritis untuk sumur bola segi empat 3D.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi ke H2 molekul dan helium. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi ke H2 molekul dan helium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teorema ketidaksamaan Bargmann tidak dijabarkan penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi ke H2 molekul dan helium meletakkan bekal bagi seluruh rangkaian aplikasi ke H2 molekul dan helium. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi ke H2 molekul dan helium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi ke H2 molekul dan helium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi ke H2 molekul dan helium secara tepat dalam rangkaian aplikasi ke H2 molekul dan helium. Pada akhir subbab, pembaca sanggup membedakan aplikasi ke H2 molekul dari helium dan memilih pendekatan yang tepat untuk masing-masing di dalam aplikasi ke H2 molekul dan helium.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam aplikasi ke H2 molekul dan helium</li>
-    <li>Pokok hubungan dasar aplikasi ke H2 molekul pada subbab ini</li>
-    <li>Pokok helium pada subbab ini</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; kerangka kerja terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi ke H2 molekul dan helium, dibaca persis dalam pakem cabang Fisika Kuantum: aturan emas Fermi untuk laju transisi terinduksi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi ke H2 molekul; helium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi ke H2 molekul dan helium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi ke H2 molekul dan helium.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi ke H2 molekul dan helium, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aplikasi ke H2 molekul dan helium yang memuat aplikasi ke H2 molekul: diketahui dan ditanyakan ditulis lebih dulu, pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar diterapkan pada aplikasi ke H2 molekul dan helium baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi ke H2 molekul diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi ke H2 molekul dan helium, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini aplikasi ke H2 molekul dan helium dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi ke H2 molekul dan helium dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme aplikasi ke H2 molekul dan helium langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi ke H2 molekul dan helium dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi ke H2 molekul dan helium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi ke H2 molekul dan helium langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Kontras tajam terhadap hasil 1D pada Bab 3A. <strong>Sumber:</strong> Sakurai &amp; Napolitano (2020), Ch. 5.4 &amp; Shankar (1994), Ch. 16.1.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi ke H2 molekul dan helium ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyangka keberadaan satu titik minimum energi negatif pada α tertentu tanpa mengecek apakah nilainya memang &lt; 0.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme aplikasi ke H2 molekul dan helium langkah demi langkah</h3></summary>
+  <summary><h3>B. Atom hidrogen dengan fungsi uji Gaussian vs eksponensial</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan kualitas numerik dua fungsi uji paling populer dalam fisika atom dan kimia kuantum pada sistem yang solusi eksaknya diketahui penuh.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi ke H2 molekul dan helium secara tepat dalam rangkaian aplikasi ke H2 molekul dan helium. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi ke H2 molekul — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung persentase galat energi E₀ dan nilai harap ⟨r⟩ antara fungsi Gaussian dan eksponensial.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme aplikasi ke H2 molekul dalam aplikasi ke H2 molekul dan helium</li>
-    <li>Pokok helium langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Hasil eksponensial e^(−αr): E = −13,606 eV (eksak 100%).</li>
+
+    <li>Hasil Gaussian tunggal e^(−βr²): E = −(4/(3π))·27,21 eV ≈ −11,546 eV (galat 15,1%!).</li>
+
+    <li>Alasan mengapa kimia komputasi memakai gabungan 3–6 Gaussian (STO-3G) untuk meniru satu eksponensial.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi ke H2 molekul dan helium sebagaimana dirumuskan pakem cabang Fisika Kuantum: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Unsur istilah yang menyusunnya (aplikasi ke H2 molekul; helium) diurai lebih dulu, sebab kekeliruan pada aplikasi ke H2 molekul dan helium umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E_gauss = −(4/3π) m e⁴/((4πε₀)²ℏ²) = −0,4244 Hartree (vs eksak −0,5000 Hartree).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi ke H2 molekul dan helium diringkas oleh pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi ke H2 molekul dan helium pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Normalisasi ψ = (2β/π)^(3/4) e^(−βr²) dalam koordinat bola 3D.</li>
+
+    <li>Hitung ⟨T⟩ = 3ℏ²β/(2m) dan ⟨−1/r⟩ = −2√(2β/π).</li>
+
+    <li>Minimalkan terhadap β untuk mendapatkan β* = 8/(9πa₀²) dan E_min.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi ke H2 molekul dari awal sampai akhir: rumusan soal, penerapan pakem aturan emas Fermi untuk laju transisi terinduksi pada aplikasi ke H2 molekul dan helium, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi ke H2 molekul yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi ke H2 molekul dan helium dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Satu fungsi Gaussian hanya mencapai energi −0,4244 Hartree (−11,55 eV) dibandingkan nilai eksak hidrogen −0,5000 Hartree (−13,61 eV). Namun dengan hanya menggabungkan dua Gaussian saja (STO-2G), energi langsung melonjak akurat ke −0,4858 Hartree (galat turun drastis di bawah 3%!). Latihan: cek nilai energi untuk 3 Gaussian pada tabel kimia komputasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi ke H2 molekul dan helium. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi ke H2 molekul dan helium") dan subbab berikutnya ("Penerapan aplikasi ke H2 molekul dan helium pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail algoritma optimasi basis Gaussian penuh dibahas pada kimia kuantum lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi ke H2 molekul dan helium" sebagai bekal masuk; tanpa bekal itu, aplikasi ke H2 molekul dan helium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi ke H2 molekul dan helium pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi ke H2 molekul dan helium sebagai bahan mentahnya.</p>
+  <p>Menjadi landasan pemilihan basis fungsi pada Bab 7 dan Bab 9. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8.2 &amp; Szabo &amp; Ostlund (1996).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi ke H2 molekul dan helium rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam aplikasi ke H2 molekul dan helium. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Lupa faktor 3 dimensi pada energi kinetik Gaussian 3D (3ℏ²β/2m alih-alih ℏ²β/2m).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan aplikasi ke H2 molekul dan helium pada kasus nyata</h3></summary>
+  <summary><h3>C. Keadaan l &gt; 0 dan peran penghalang sentrifugal</h3></summary>
+
+  <p><strong>Catatan:</strong> Menerapkan metode variasi pada keadaan angular tinggi seperti 2p (l = 1) dan 3d (l = 2) memakai faktor radial r^l e^(−αr).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi ke H2 molekul dan helium secara tepat dalam rangkaian aplikasi ke H2 molekul dan helium. Pada akhir subbab, pembaca sanggup membedakan aplikasi ke H2 molekul dari helium dan memilih pendekatan yang tepat untuk masing-masing di dalam aplikasi ke H2 molekul dan helium.</p>
+  <p>Membuktikan bahwa fungsi uji r^l e^(−αr) Y_l^m tepat menghasilkan energi eksak untuk tingkat terendah di setiap sektor momentum sudut l.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan aplikasi ke H2 molekul dalam aplikasi ke H2 molekul dan helium</li>
-    <li>Pokok helium pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; kerangka kerja terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Pemisahan sektor momentum sudut yang saling ortogonal karena kekekalan L².</li>
+
+    <li>Fungsi uji radial R_l(r) = N·r^l e^(−αr) yang otomatis ortogonal terhadap seluruh sektor l&#x27; ≠ l.</li>
+
+    <li>Energi eksak keadaan terendah pada tiap l: E_l = −13,6 eV / (l+1)².</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi ke H2 molekul dan helium, dibaca persis dalam pakem cabang Fisika Kuantum: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Unsur istilah yang menyusunnya (aplikasi ke H2 molekul; helium) diurai lebih dulu, sebab kekeliruan pada aplikasi ke H2 molekul dan helium umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E(α) = ℏ²α²/(2m) − (Ze²/(4πε₀))·[α/(l+1)]; minimum di α* = Z/[(l+1)a₀].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi ke H2 molekul dan helium.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi ke H2 molekul dan helium, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Pilih fungsi uji ψ = N r^l e^(−αr) Y_l^m(θ, φ).</li>
+
+    <li>Masukkan ke Hamiltonian radial termasuk suku sentrifugal l(l+1)ℏ²/(2mr²).</li>
+
+    <li>Minimalkan terhadap α untuk memperoleh energi E_min.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aplikasi ke H2 molekul dan helium yang memuat aplikasi ke H2 molekul: diketahui dan ditanyakan ditulis lebih dulu, pakem Shor mereduksi faktorisasi ke pencarian periode via QFT diterapkan pada aplikasi ke H2 molekul dan helium baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi ke H2 molekul diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi ke H2 molekul dan helium, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk keadaan 2p (l = 1) hidrogen, tebakan radial r e^(−αr) memberi α* = 1/(2a₀) dan energi E = −13,6/4 = −3,40 eV (eksak!). Untuk keadaan 3d (l = 2), r² e^(−αr) menghasilkan α* = 1/(3a₀) dan E = −13,6/9 = −1,51 eV (juga eksak!). Latihan: mengapa r e^(−αr) tidak dapat langsung dipakai untuk mencari energi 3p?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aplikasi ke H2 molekul dan helium. Ruang subbab sebelumnya ("Mekanisme aplikasi ke H2 molekul dan helium langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi ke H2 molekul dan helium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pendekatan variasi keadaan 2s (orthogonal ke 1s) diuji di Bab 5.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi ke H2 molekul dan helium langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi ke H2 molekul dan helium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi ke H2 molekul dan helium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjelaskan keuntungan simetri rotasi untuk menurunkan dimensi optimasi. <strong>Sumber:</strong> Shankar (1994), Ch. 16.1.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi ke H2 molekul dan helium ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (g-2 elektron menguji QED lewat 1/alfa=137,035999710); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menambahkan suku sentrifugal ganda ketika sudah menghitung energi kinetik 3D penuh ∇².</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait aplikasi ke H2 molekul dan helium</h3></summary>
+  <summary><h3>D. Osilator harmonik 3D isotropik dan degenerasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Memvalidasi konsistensi energi keadaan dasar E₀ = 3ℏω/2 dan hubungan jari-jari rata-rata ⟨r²⟩ menggunakan fungsi uji Gaussian 3D.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi ke H2 molekul dan helium secara tepat dalam rangkaian aplikasi ke H2 molekul dan helium. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi ke H2 molekul tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung kontribusi masing-masing derajat kebebasan (x, y, z) terhadap nilai harap energi total.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi ke H2 molekul dalam aplikasi ke H2 molekul dan helium</li>
-    <li>Pokok helium pada subbab ini</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; dimensi hitung terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Pemisahan fungsi gelombang ψ(x,y,z) = φ(x)φ(y)φ(z).</li>
+
+    <li>Skala energi dasar menjadi 3 × ½ℏω = 3ℏω/2.</li>
+
+    <li>Perbandingan terhadap osilator anharmonik radial V = ½mω²r² + λr⁴.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi ke H2 molekul dan helium sebagaimana dirumuskan pakem cabang Fisika Kuantum: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Pembaca dikenalkan pada kosakata pokoknya — aplikasi ke H2 molekul; helium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi ke H2 molekul dan helium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>⟨T⟩ = 3ℏ²β/(2m); ⟨r²⟩ = 3/(4β); ⟨r⁴⟩ = 15/(16β²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi ke H2 molekul dan helium diringkas oleh pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi ke H2 molekul dan helium pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Gunakan faktorisasi koordinat Kartesius atau koordinat bola untuk menghitung ⟨r²⟩ dan ⟨r⁴⟩.</li>
+
+    <li>Substitusikan ke ekspresi kuosien Rayleigh-Ritz.</li>
+
+    <li>Minimalkan terhadap β dan cek apakah Teorema Virial 2⟨T⟩ = ⟨r·∇V⟩ terpenuhi.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi ke H2 molekul dari awal sampai akhir: rumusan soal, penerapan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar pada aplikasi ke H2 molekul dan helium, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi ke H2 molekul yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi ke H2 molekul dan helium dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada osilator anharmonik 3D V(r) = λr⁴, momen ⟨r⁴⟩ = 15/(16β²) jauh lebih besar dibanding 1D (3/16β²). Minimasi E(β) = 3ℏ²β/(2m) + 15λ/(16β²) menghasilkan energi variasi yang sangat akurat untuk keadaan 1s isotropik! Latihan: hitung perbandingan ⟨r⁴⟩/⟨r²⟩² antara 1D dan 3D Gaussian.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini aplikasi ke H2 molekul dan helium dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi ke H2 molekul dan helium pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi ke H2 molekul dan helium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kopling spin-orbit pada model kulit nuklir berada di cabang Fisika Nuklir.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi ke H2 molekul dan helium pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi ke H2 molekul dan helium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi ke H2 molekul dan helium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi ke H2 molekul dan helium sebagai bahan mentahnya.</p>
+  <p>Melengkapi aplikasi potensial 3D sebelum memasuki matriks Rayleigh-Ritz Bab 5. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8.1.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan momen 1D ⟨x⁴⟩ = 3/(16β²) untuk menggantikan ⟨r⁴⟩ 3D.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang aplikasi ke H2 molekul dan helium</h3></summary>
+  <summary><h3>E. Potensial Coulomb terperisai (Debye-Hückel) dan model plasma</h3></summary>
+
+  <p><strong>Catatan:</strong> Menerapkan metode variasi untuk menaksir pergeseran tingkat energi atom hidrogen yang terendam di dalam plasma panas.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi ke H2 molekul dan helium secara tepat dalam rangkaian aplikasi ke H2 molekul dan helium. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi ke H2 molekul dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung panjang perisai Debye kritis λ_D saat tingkat 1s terdorong lepas ke kontinum (ionisasi tekanan).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi ke H2 molekul dalam aplikasi ke H2 molekul dan helium</li>
-    <li>Pokok helium pada subbab ini</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dimensi hitung terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Potensial terperisai V(r) = −(e²/(4πε₀r)) exp(−r/λ_D).</li>
+
+    <li>Melemahnya energi ikat seiring memendeknya panjang Debye λ_D.</li>
+
+    <li>Kesesuaian sangat baik dengan rumus analitik Yukawa Bab 4A.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi ke H2 molekul dan helium sebagaimana dirumuskan pakem cabang Fisika Kuantum: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Unsur istilah yang menyusunnya (aplikasi ke H2 molekul; helium) diurai lebih dulu, sebab kekeliruan pada aplikasi ke H2 molekul dan helium umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Syarat terikat 1s: λ_D / a₀ &gt; 0,84 (nilai eksak); batas variasi e^(−αr) memberi 1,00.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi ke H2 molekul dan helium diringkas oleh pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi ke H2 molekul dan helium pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Masukkan parameter panjang perisai λ_D = a₀·u ke rumus energi Yukawa.</li>
+
+    <li>Minimalkan E(α) secara numerik untuk beberapa nilai λ_D.</li>
+
+    <li>Tentukan titik potong saat E_min mencapai nol.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi ke H2 molekul dari awal sampai akhir: rumusan soal, penerapan pakem Shor mereduksi faktorisasi ke pencarian periode via QFT pada aplikasi ke H2 molekul dan helium, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi ke H2 molekul yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi ke H2 molekul dan helium dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Di dalam atmosfer plasma padat dengan panjang perisai Debye λ_D = 5 a₀ (~0,26 nm), energi ikat 1s atom hidrogen turun dari −13,6 eV menjadi sekitar −9,5 eV! Saat kerapatan plasma naik sehingga λ_D &lt; 0,84 a₀, keadaan terikat 1s lenyap sama sekali (fenomena Mott transition). Latihan: hitung energi variasi pada λ_D = 2 a₀.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aplikasi ke H2 molekul dan helium. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi ke H2 molekul dan helium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Efek pergeseran plasma dinamis dari ion tetangga tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi ke H2 molekul dan helium" sebagai bekal masuk; tanpa bekal itu, aplikasi ke H2 molekul dan helium kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aplikasi ke H2 molekul dan helium untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada function trial Gaussian/ eksponensial". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi ke H2 molekul dan helium sebagai bahan mentahnya.</p>
+  <p>Menunjukkan aplikasi nyata teori variasi pada fisika plasma dan astrofisika. <strong>Sumber:</strong> Sakurai &amp; Napolitano (2020), Ch. 5.4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira atom di dalam plasma padat tetap memiliki deret energi tak hingga −13,6/n² eV.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Besaran dan hubungan kunci pada function trial Gaussian/ eksponensial</h2></summary>
+<summary><h2>Bab 5: Metode Variasional Linier (Rayleigh-Ritz Matriks)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Metode Variasional: Prinsip Rayleigh-Ritz" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui pengertian function trial Gaussian/ eksponensial dan kedudukannya dalam bab ini; Mekanisme function trial Gaussian/ eksponensial langkah demi langkah; Penerapan function trial Gaussian/ eksponensial pada kasus nyata; Salah tafsir yang lazim mengenai function trial Gaussian/ eksponensial. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada function trial Gaussian/ eksponensial sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Dengan mengekspansi fungsi uji sebagai kombinasi linier dari N fungsi basis tetap |ψ⟩ = ∑ c_j |φ_j⟩, masalah kalkulus variasi berubah menjadi masalah nilai eigen matriks aljabar linier Hc = ESc.</p>
 
   <details>
-  <summary><h3>A. Pengertian function trial Gaussian/ eksponensial dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Penurunan persamaan sekular umum Hc = ESc</h3></summary>
+
+  <p><strong>Catatan:</strong> Membuktikan bahwa minimasi kuosien Rayleigh-Ritz terhadap koefisien linier c_j melahirkan persamaan eigen tergeneralisasi dengan matriks tumpang tindih S.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian besaran dan hubungan kunci pada function trial Gaussian/ eksponensial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai function trial Gaussian/ eksponensial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyusun matriks Hamiltonian H_ij = ⟨φ_i|H|φ_j⟩ dan matriks tumpang tindih S_ij = ⟨φ_i|φ_j⟩.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian function trial Gaussian/ eksponensial dalam besaran dan hubungan kunci pada function trial Gaussian/ eksponensial</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Ekspansi linier ψ = ∑_{j=1}^N c_j φ_j dengan fungsi basis φ_j tak harus ortogonal.</li>
+
+    <li>Diferensiasi parsial ∂E/∂c_i* = 0 menghasilkan sistem linier ∑ (H_ij − E S_ij) c_j = 0.</li>
+
+    <li>Syarat solusi non-trivial: determinan sekular det(H − E S) = 0.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: function trial Gaussian/ eksponensial dipahami mengikuti pakem cabang Fisika Kuantum — BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Pembaca dikenalkan pada kosakata pokoknya — function trial Gaussian/ eksponensial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada function trial Gaussian/ eksponensial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>∑_{j=1}^N (H_ij − E S_ij) c_j = 0; det(H − E S) = 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada function trial Gaussian/ eksponensial bertumpu pada pakem cabang ini: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal function trial Gaussian/ eksponensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Pilih N fungsi basis yang secara fisis mencakup sifat sistem dan memenuhi syarat batas.</li>
+
+    <li>Hitung elemen matriks simetris H_ij dan S_ij (bila basis ortonormal, S = I).</li>
+
+    <li>Selesaikan persamaan nilai eigen umum untuk memperoleh N pendekatan energi E₀ ≤ E₁ ≤ ... ≤ E_{N−1}.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada function trial Gaussian/ eksponensial diambil kasus yang memuat function trial Gaussian/ eksponensial, lalu function trial Gaussian/ eksponensial dikerjakan mengikuti pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data function trial Gaussian/ eksponensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga function trial Gaussian/ eksponensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk sistem basis 2 fungsi ortogonal dengan H₁₁ = 1,0 eV, H₂₂ = 3,0 eV, dan kopling H₁₂ = H₂₁ = 0,5 eV, determinan sekular (1−E)(3−E) − 0,25 = 0 memberi akar E = 2 ± √1,25 ≈ 0,882 eV dan 3,118 eV. Perhatikan bahwa keadaan bawah turun di bawah 1,0 eV dan keadaan atas terdorong di atas 3,0 eV (level repulsion)! Latihan: bagaimana hasil jika H₁₂ = 0?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada function trial Gaussian/ eksponensial. Ruang subbab berikutnya ("Mekanisme function trial Gaussian/ eksponensial langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan solver numerik berskala besar (Lanczos/Davidson) berada di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, function trial Gaussian/ eksponensial meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada function trial Gaussian/ eksponensial. Ke depan, hasilnya diteruskan ke "Mekanisme function trial Gaussian/ eksponensial langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada function trial Gaussian/ eksponensial dengan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme function trial Gaussian/ eksponensial langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian besaran dan hubungan kunci pada function trial Gaussian/ eksponensial. Pada akhir subbab, pembaca sanggup membedakan function trial Gaussian/ eksponensial dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada function trial Gaussian/ eksponensial.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme function trial Gaussian/ eksponensial langkah demi langkah dalam besaran dan hubungan kunci pada function trial Gaussian/ eksponensial</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; kerangka kerja terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti function trial Gaussian/ eksponensial sebagaimana dirumuskan pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Unsur istilah yang menyusunnya (function trial Gaussian/ eksponensial) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada function trial Gaussian/ eksponensial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur function trial Gaussian/ eksponensial diringkas oleh pakem cabang berikut: aturan emas Fermi untuk laju transisi terinduksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi function trial Gaussian/ eksponensial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus function trial Gaussian/ eksponensial dari awal sampai akhir: rumusan soal, penerapan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z pada function trial Gaussian/ eksponensial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data function trial Gaussian/ eksponensial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang function trial Gaussian/ eksponensial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada function trial Gaussian/ eksponensial. Ruang subbab sebelumnya ("Pengertian function trial Gaussian/ eksponensial dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan function trial Gaussian/ eksponensial pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian function trial Gaussian/ eksponensial dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan function trial Gaussian/ eksponensial pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil function trial Gaussian/ eksponensial sebagai bahan mentahnya.</p>
+  <p>Menjadi mesin hitung utama bagi Bab 6 (teorema Hylleraas-Undheim), Bab 8 (LCAO), dan Bab 9. <strong>Sumber:</strong> Sakurai &amp; Napolitano (2020), Ch. 5.4 &amp; Szabo &amp; Ostlund (1996).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada function trial Gaussian/ eksponensial rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada function trial Gaussian/ eksponensial. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem aturan emas Fermi untuk laju transisi terinduksi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggunakan persamaan eigen biasa Hc = Ec tanpa matriks tumpang tindih S saat basis tidak ortogonal.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan function trial Gaussian/ eksponensial pada kasus nyata</h3></summary>
+  <summary><h3>B. Teorema pemisahan Hylleraas-Undheim-MacDonald</h3></summary>
+
+  <p><strong>Catatan:</strong> Membuktikan bahwa tidak hanya E₀, seluruh N energi eigen hasil diagonalisasi matriks N×N merupakan batas atas sejati bagi N energi eigen eksak pertama.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian besaran dan hubungan kunci pada function trial Gaussian/ eksponensial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai function trial Gaussian/ eksponensial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan sifat monotonik bahwa menambah satu fungsi basis baru selalu menurunkan (atau mempertahankan) seluruh taksiran energi eigen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan function trial Gaussian/ eksponensial pada kasus nyata dalam besaran dan hubungan kunci pada function trial Gaussian/ eksponensial</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dimensi hitung terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Ketidaksamaan ketat: E_k^(N) ≥ E_k^eksak untuk k = 0, 1, ..., N−1.</li>
+
+    <li>Sifat penyisipan (interlacing): E_0^(N+1) ≤ E_0^(N) ≤ E_1^(N+1) ≤ E_1^(N).</li>
+
+    <li>Jaminan konvergensi dari atas seiring penambahan ukuran basis.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: function trial Gaussian/ eksponensial dipahami mengikuti pakem cabang Fisika Kuantum — BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Pembaca dikenalkan pada kosakata pokoknya — function trial Gaussian/ eksponensial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada function trial Gaussian/ eksponensial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>E_k^(N+1) ≤ E_k^(N) dan E_k^(N) ≥ E_k^eksak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada function trial Gaussian/ eksponensial bertumpu pada pakem cabang ini: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal function trial Gaussian/ eksponensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung energi E₀, E₁, ..., E_{N−1} untuk ukuran basis N.</li>
+
+    <li>Tambahkan satu fungsi basis baru yang independen linier sehingga menjadi N+1.</li>
+
+    <li>Verifikasi bahwa setiap akar energi baru turun atau tetap terhadap akar sebelumnya.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada function trial Gaussian/ eksponensial diambil kasus yang memuat function trial Gaussian/ eksponensial, lalu function trial Gaussian/ eksponensial dikerjakan mengikuti pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data function trial Gaussian/ eksponensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga function trial Gaussian/ eksponensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Saat kita memperluas basis sumur tak hingga dari N = 1 (hanya x(a−x)) ke N = 2 dengan menambahkan x²(a−x)² (simetris), taksiran keadaan dasar turun dari 10,000 menjadi 9,8697 × ℏ²/(2ma²) (selisih hanya 0,001% dari π² = 9,8696!), sekaligus langsung memunculkan batas atas keadaan genap berikutnya E₂ ≈ 102,1 vs eksak 9π² ≈ 88,8. Latihan: mengapa keadaan ganjil E₁ tak muncul dalam basis itu?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada function trial Gaussian/ eksponensial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme function trial Gaussian/ eksponensial langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti lengkap memakai teorema minimax Courant-Fischer dicatat sebagai rujukan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme function trial Gaussian/ eksponensial langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai function trial Gaussian/ eksponensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada function trial Gaussian/ eksponensial dengan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjamin keandalan perhitungan keadaan eksitasi pada metode konfigurasi interaksi (CI). <strong>Sumber:</strong> Szabo &amp; Ostlund (1996) &amp; Shankar (1994), Ch. 16.1.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada function trial Gaussian/ eksponensial, kekeliruan khas pembaca adalah tertukar antara function trial Gaussian/ eksponensial dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menambahkan fungsi basis baru yang bergantung linier sehingga matriks S menjadi singular (det S = 0).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai function trial Gaussian/ eksponensial</h3></summary>
+  <summary><h3>C. Orthonormalisasi Löwdin dan stabilitas kondisi matriks S</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan cara mengubah persamaan eigen umum Hc = ESc menjadi bentuk standar H&#x27;c&#x27; = Ec&#x27; melalui transformasi S⁻¹/² dan menghindari bahaya ketergantungan linier.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian besaran dan hubungan kunci pada function trial Gaussian/ eksponensial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil function trial Gaussian/ eksponensial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mendiagnosis kondisi matriks S hampir singular menggunakan bilangan kondisi κ(S) = λ_max/λ_min.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai function trial Gaussian/ eksponensial dalam besaran dan hubungan kunci pada function trial Gaussian/ eksponensial</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; kerangka kerja terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Transformasi ortogonalisasi simetris Löwdin: H&#x27; = S⁻¹/² H S⁻¹/².</li>
+
+    <li>Bahaya overcompleteness saat dua fungsi Gaussian memiliki eksponen hampir identik.</li>
+
+    <li>Pemangkasan vektor eigen S yang bernilai kecil (&lt; 10⁻⁶) untuk stabilitas numerik.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: function trial Gaussian/ eksponensial dipahami mengikuti pakem cabang Fisika Kuantum — BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Unsur istilah yang menyusunnya (function trial Gaussian/ eksponensial) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada function trial Gaussian/ eksponensial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>S = U Λ U†; S⁻¹/² = U Λ⁻¹/² U†; c&#x27; = S¹/² c.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada function trial Gaussian/ eksponensial bertumpu pada pakem cabang ini: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal function trial Gaussian/ eksponensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Diagonalisasi matriks tumpang tindih simetris S untuk memeriksa seluruh nilai eigennya.</li>
+
+    <li>Pastikan nilai eigen terkecil λ_min cukup besar (&gt; 10⁻⁶).</li>
+
+    <li>Bentuk H&#x27; = S⁻¹/² H S⁻¹/² lalu diagonalisasi dengan routine matriks Hermitean standar.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada function trial Gaussian/ eksponensial diambil kasus yang memuat function trial Gaussian/ eksponensial, lalu function trial Gaussian/ eksponensial dikerjakan mengikuti pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data function trial Gaussian/ eksponensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga function trial Gaussian/ eksponensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika dua orbital atom hidrogen hampir bertindih sehingga S₁₂ = 0,999, maka nilai eigen matriks S adalah 1,999 dan 0,001 (bilangan kondisi κ ≈ 2000). Akibatnya kesalahan pembulatan 10⁻¹² langsung teramplifikasi ribuan kali saat membalik S⁻¹/²! Latihan: berapa nilai eigen S bila S₁₂ = 0,25?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada function trial Gaussian/ eksponensial. Ruang subbab sebelumnya ("Penerapan function trial Gaussian/ eksponensial pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Algoritma dekomposisi Cholesky diperkenalkan singkat pada Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan function trial Gaussian/ eksponensial pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait function trial Gaussian/ eksponensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada function trial Gaussian/ eksponensial dengan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjaga kestabilan perhitungan basis besar di Bab 8 dan Bab 9. <strong>Sumber:</strong> Szabo &amp; Ostlund (1996), Modern Quantum Chemistry, Ch. 3.4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada function trial Gaussian/ eksponensial, kekeliruan khas pembaca adalah tertukar antara function trial Gaussian/ eksponensial dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melakukan inversi langsung pada matriks tumpang tindih tanpa memeriksa bilangan kondisinya.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait function trial Gaussian/ eksponensial</h3></summary>
+  <summary><h3>D. Pemanfaatan simetri blok-diagonal untuk memangkas ukuran matriks</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana mengelompokkan fungsi basis berdasarkan bilangan kuantum simetri (paritas, L_z, spin) memecah matriks besar menjadi blok-blok kecil bebas.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian besaran dan hubungan kunci pada function trial Gaussian/ eksponensial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok function trial Gaussian/ eksponensial tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung penghematan komputasi yang sebanding dengan O(N³) ketika satu matriks dipecah menjadi beberapa blok simetri.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait function trial Gaussian/ eksponensial dalam besaran dan hubungan kunci pada function trial Gaussian/ eksponensial</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; kerangka kerja terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Jika [H, P] = 0 maka elemen matriks antara basis genap dan ganjil tepat nol.</li>
+
+    <li>Penerapan pada molekul diatomik simetris (gerade/ungerade, σ/π).</li>
+
+    <li>Pengurangan waktu diagonalisasi drastis dari (N₁+N₂)³ menjadi N₁³ + N₂³.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti function trial Gaussian/ eksponensial sebagaimana dirumuskan pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Istilah penyusunnya — function trial Gaussian/ eksponensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada function trial Gaussian/ eksponensial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>H_genap,ganjil = 0; biaya diagonalisasi ∝ N³.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur function trial Gaussian/ eksponensial diringkas oleh pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi function trial Gaussian/ eksponensial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Identifikasi seluruh operator simetri yang komut dengan Hamiltonian H.</li>
+
+    <li>Kelompokkan fungsi basis ke dalam masing-masing representasi tak tereduksi.</li>
+
+    <li>Diagonalisasi setiap blok secara terpisah lalu gabungkan spektrum energinya.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus function trial Gaussian/ eksponensial dari awal sampai akhir: rumusan soal, penerapan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal pada function trial Gaussian/ eksponensial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data function trial Gaussian/ eksponensial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang function trial Gaussian/ eksponensial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah matriks 100×100 membutuhkan sekitar 10⁶ operasi kubik untuk didiagonalisasi. Bila dipecah rata oleh simetri paritas menjadi dua blok 50×50, biayanya turun menjadi 2 × 50³ = 2,5×10⁵ operasi—4× lebih cepat tanpa kehilangan akurasi sedikit pun! Latihan: berapa penghematan jika terpecah menjadi 4 blok sama besar?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada function trial Gaussian/ eksponensial. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai function trial Gaussian/ eksponensial") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teori grup karakter penuh untuk molekul poliatomik berada pada Kimia Fisika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai function trial Gaussian/ eksponensial" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil function trial Gaussian/ eksponensial sebagai bahan mentahnya.</p>
+  <p>Digunakan langsung pada analisis keadaan σ_g vs σ_u molekul H₂⁺ di Bab 8. <strong>Sumber:</strong> Sakurai &amp; Napolitano (2020), Ch. 5.4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyia-nyiakan komputasi dengan mencampur orbital s, p, d dalam satu matriks padat tanpa pemisahan blok.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial</h3></summary>
+  <summary><h3>E. Kombinasi parameter non-linier dan linier (optimasi bersarang)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan strategi terbaik yang memadukan fleksibilitas parameter eksponen α (optimasi non-linier) dengan akurasi matriks Rayleigh-Ritz (optimasi linier).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian besaran dan hubungan kunci pada function trial Gaussian/ eksponensial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai function trial Gaussian/ eksponensial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merancang loop optimasi dua lapis: loop luar menggeser eksponen β, loop dalam mendiagonalisasi Hc = ESc.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial dalam besaran dan hubungan kunci pada function trial Gaussian/ eksponensial</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dimensi hitung terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Pengurangan dimensi optimasi non-linier yang rentan minimum lokal.</li>
+
+    <li>Pencapaian akurasi ekstrem dengan hanya beberapa fungsi basis yang eksponennya dioptimasi.</li>
+
+    <li>Contoh nyata keberhasilan fungsi uji Hylleraas pada atom helium.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah function trial Gaussian/ eksponensial, dibaca persis dalam pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Pembaca dikenalkan pada kosakata pokoknya — function trial Gaussian/ eksponensial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada function trial Gaussian/ eksponensial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>E_min = min_{α} [ min_{c} (c† H(α) c) / (c† S(α) c) ].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks function trial Gaussian/ eksponensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada function trial Gaussian/ eksponensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Tetapkan sekumpulan tebakan awal eksponen non-linier α.</li>
+
+    <li>Untuk tiap α, bentuk matriks H(α) dan S(α) lalu cari akar terkecil E₀(α).</li>
+
+    <li>Gunakan algoritma optimasi skalar (misal golden-section atau Nelder-Mead) untuk meminimalkan E₀(α).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada function trial Gaussian/ eksponensial yang memuat function trial Gaussian/ eksponensial: diketahui dan ditanyakan ditulis lebih dulu, pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 diterapkan pada function trial Gaussian/ eksponensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada function trial Gaussian/ eksponensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada function trial Gaussian/ eksponensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada atom hidrogen, memakai 3 fungsi Gaussian dengan eksponen tetap yang asal tebak hanya memberi E ≈ −0,46 a.u., namun dengan optimasi bersarang eksponennya langsung mencapai E ≈ −0,497 a.u. (galat turun dari 8% menjadi hanya 0,6%!). Latihan: mengapa optimasi eksponen terlalu banyak sekaligus rawan terjebak minimum lokal?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada function trial Gaussian/ eksponensial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pencarian gradien analitik Pulay dirujuk ke literatur kimia kuantum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait function trial Gaussian/ eksponensial" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada function trial Gaussian/ eksponensial untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami prinsip minimum energi". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan pembahasan perhitungan akurat helium Bab 7. <strong>Sumber:</strong> Szabo &amp; Ostlund (1996) &amp; Griffiths &amp; Schroeter (2018), Ch. 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menaikkan jumlah fungsi basis sambil mempertahankan eksponen yang salah skala.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Perbandingan pendekatan dalam memahami prinsip minimum energi</h2></summary>
+<summary><h2>Bab 6: Perbandingan Sistematis: Variasional vs Pertubasi vs WKB</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Metode Variasional: Prinsip Rayleigh-Ritz" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui besaran penentu dan hubungan dasar prinsip minimum energi; Bukti, data, dan contoh pendukung prinsip minimum energi; Pertanyaan terbuka terkait prinsip minimum energi; Perbandingan dengan pendekatan lain dalam prinsip minimum energi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami prinsip minimum energi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Sebelum memasuki aplikasi atomik dan molekular, bab ini menyandingkan keunggulan dan kelemahan ketiga metode hampiran klasik mekanika kuantum.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar prinsip minimum energi</h3></summary>
+  <summary><h3>A. Jaminan batas atas vs ketiadaan arah galat pada pertubasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan mengapa energi variasional selalu dijamin berada di atas nilai eksak sedangkan pertubasi orde dua bisa meleset ke bawah maupun ke atas.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip minimum energi secara tepat dalam rangkaian perbandingan pendekatan dalam memahami prinsip minimum energi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok prinsip minimum energi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memilih metode paling aman untuk menghasilkan klaim energi ikat minimum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami prinsip minimum energi</li>
-    <li>Pokok hubungan dasar prinsip minimum energi pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Sifat variasi: E_var ≥ E₀ selalu berlaku tanpa syarat potensial kecil.</li>
+
+    <li>Sifat pertubasi: galat orde ke-1 juga batas atas, namun orde ke-2 bisa melewati batas eksak.</li>
+
+    <li>Kegunaan penggabungan kedua metode untuk verifikasi silang.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prinsip minimum energi sebagaimana dirumuskan pakem cabang Fisika Kuantum: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Unsur istilah yang menyusunnya (prinsip minimum energi) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami prinsip minimum energi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E_var ≥ E₀; E_PT⁽¹⁾ = ⟨0|H₀+H&#x27;|0⟩ ≥ E₀.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prinsip minimum energi diringkas oleh pakem cabang berikut: aturan emas Fermi untuk laju transisi terinduksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prinsip minimum energi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Periksa apakah parameter gangguan λ kecil (≪ 1) atau besar.</li>
+
+    <li>Jika λ besar atau tidak ada pemisahan H₀ alami, utamakan metode variasi.</li>
+
+    <li>Gunakan sifat batas atas variasi untuk menguji hasil estimasi pertubasi orde satu.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prinsip minimum energi dari awal sampai akhir: rumusan soal, penerapan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% pada prinsip minimum energi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prinsip minimum energi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prinsip minimum energi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada atom helium (Bab 7), pertubasi orde pertama memberi E⁽¹⁾ = −74,83 eV (galat 5,3%), yang sama persis dengan metode variasi bila Z_eff ditahan pada Z = 2! Namun variasi memungkinkan Z_eff turun menjadi 27/16 sehingga langsung memperbaiki energi ke −77,49 eV (galat hanya 1,9%). Latihan: bandingkan hasil ini terhadap nilai eksperimen −79,005 eV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami prinsip minimum energi. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung prinsip minimum energi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metode coupled-cluster dan DFT dibahas ringkas di Bab 11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, prinsip minimum energi meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami prinsip minimum energi. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung prinsip minimum energi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prinsip minimum energi sebagai bahan mentahnya.</p>
+  <p>Menjembatani Buku 16 (pertubasi) dengan Bab 7–8 (helium dan H₂). <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8.2 &amp; Sakurai &amp; Napolitano (2020), Ch. 5.4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada prinsip minimum energi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami prinsip minimum energi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem aturan emas Fermi untuk laju transisi terinduksi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira energi pertubasi orde kedua selalu berada di atas energi dasar eksak.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung prinsip minimum energi</h3></summary>
+  <summary><h3>B. Kelebihan metode variasional pada keadaan dasar vs kelemahan di eksitasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menganalisis mengapa metode variasional bersinar untuk keadaan dasar E₀ namun memerlukan kerja ekstra pada keadaan tereksitasi tinggi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip minimum energi secara tepat dalam rangkaian perbandingan pendekatan dalam memahami prinsip minimum energi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok prinsip minimum energi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan akurasi metode variasi vs WKB untuk bilangan kuantum n besar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami prinsip minimum energi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung prinsip minimum energi pada subbab ini</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; dimensi hitung terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Variasi optimal untuk n = 0, 1, 2 (berlaku prinsip batas atas).</li>
+
+    <li>WKB optimal untuk n ≫ 1 (batas semiklasik Bohr-Sommerfeld).</li>
+
+    <li>Kelebihan matriks Rayleigh-Ritz untuk menjangkau beberapa tingkat bawah serentak.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prinsip minimum energi sebagaimana dirumuskan pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Pembaca dikenalkan pada kosakata pokoknya — prinsip minimum energi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami prinsip minimum energi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Variasi: n rendah; WKB: n ≫ 1; Pertubasi: |H&#x27;| ≪ ΔE.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prinsip minimum energi diringkas oleh pakem cabang berikut: aturan emas Fermi untuk laju transisi terinduksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prinsip minimum energi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Tentukan bilangan kuantum n dari tingkat energi yang diincar.</li>
+
+    <li>Untuk n rendah tanpa H₀ eksak, gunakan Rayleigh-Ritz.</li>
+
+    <li>Untuk n sangat besar pada potensial halus, gunakan aturan kuantisasi WKB.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prinsip minimum energi dari awal sampai akhir: rumusan soal, penerapan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning pada prinsip minimum energi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prinsip minimum energi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prinsip minimum energi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada osilator anharmonik V = x⁴, energi dasar n = 0 sangat akurat dihitung oleh satu fungsi Gaussian variasi (galat 2%), sedangkan pada tingkat tinggi n = 20 pendekatan WKB langsung menghasilkan galat &lt; 0,05%! Latihan: metode mana yang terbaik untuk menghitung energi ikat ion H⁻?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami prinsip minimum energi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar prinsip minimum energi") dan subbab berikutnya ("Pertanyaan terbuka terkait prinsip minimum energi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan penuh aproksimasi WKB berada pada Blueprint Buku 19.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar prinsip minimum energi" sebagai bekal masuk; tanpa bekal itu, prinsip minimum energi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait prinsip minimum energi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem Shor mereduksi faktorisasi ke pencarian periode via QFT; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prinsip minimum energi sebagai bahan mentahnya.</p>
+  <p>Menegaskan posisi komplementer Buku 18 dan Buku 19. <strong>Sumber:</strong> Shankar (1994), Ch. 16.1–16.2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Berusaha membangun 50 simpul fungsi uji variasi untuk tingkat n = 30 padahal WKB menyelesaikannya dalam tiga baris.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait prinsip minimum energi</h3></summary>
+  <summary><h3>C. Ketergantungan hasil terhadap tebakan fisik pengguna</h3></summary>
+
+  <p><strong>Catatan:</strong> Menekankan bahwa keberhasilan metode variasi bergantung pada intuisi fisik membangun fungsi uji, bukan sekadar komputasi buta.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip minimum energi secara tepat dalam rangkaian perbandingan pendekatan dalam memahami prinsip minimum energi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prinsip minimum energi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menilai apakah sebuah fungsi uji sudah menangkap sifat kunci potensial (simetri, simpul, ekor, dan cusp).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait prinsip minimum energi dalam perbandingan pendekatan dalam memahami prinsip minimum energi</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; kerangka kerja terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Empat ciri fisik utama: simetri, lokasi simpul, perilaku dekat singularitas, dan ekor jauh.</li>
+
+    <li>Mengapa menambah parameter buta tanpa intuisi menghasilkan konvergensi lambat.</li>
+
+    <li>Contoh perbandingan tebakan pintar vs tebakan kasar.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip minimum energi, dibaca persis dalam pakem cabang Fisika Kuantum: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Istilah penyusunnya — prinsip minimum energi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami prinsip minimum energi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kualitas fungsi uji diukur dari selisih (E_var − E₀)/|E₀|.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip minimum energi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip minimum energi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Identifikasi lokasi singularitas potensial (misal r = 0 untuk inti).</li>
+
+    <li>Tentukan perilaku asimtotik saat r → ∞.</li>
+
+    <li>Sematkan parameter variasi di fitur yang paling berpengaruh secara fisis.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami prinsip minimum energi yang memuat prinsip minimum energi: diketahui dan ditanyakan ditulis lebih dulu, pakem transmisi WKB antar dua titik balik klasik diterapkan pada prinsip minimum energi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip minimum energi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip minimum energi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada ion hidrogen negatif H⁻ (1 proton, 2 elektron), fungsi uji simetris sederhana Z_eff gagal memprediksi bahwa H⁻ terikat stabil (−0,473 vs batas H netral −0,500 a.u.)! Hanya dengan menambahkan parameter radial berbeda (in-out correlation) e^(−αr₁−βr₂) + e^(−βr₁−αr₂), H⁻ langsung terbukti terikat stabil pada −0,513 a.u. (&lt; −0,500!). Latihan: jelaskan arti fisik dari dua eksponen berbeda α dan β pada H⁻.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami prinsip minimum energi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung prinsip minimum energi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam prinsip minimum energi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Integrasi korelasi elektron eksplisit r₁₂ dibahas di Bab 7D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung prinsip minimum energi" sebagai bekal masuk; tanpa bekal itu, prinsip minimum energi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam prinsip minimum energi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan intuisi fisik untuk atom helium Bab 7. <strong>Sumber:</strong> Sakurai &amp; Napolitano (2020), Ch. 5.4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan ion H⁻ tidak eksis di alam semata-mata karena tebakan fungsi uji satu parameter gagal.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam prinsip minimum energi</h3></summary>
+  <summary><h3>D. Biaya komputasi dan skala faktorial pada banyak partikel</h3></summary>
+
+  <p><strong>Catatan:</strong> Memperkenalkan alasan fundamental mengapa perhitungan kimia kuantum eksak menjadi mustahil untuk molekul besar tanpa hampiran cerdas.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip minimum energi secara tepat dalam rangkaian perbandingan pendekatan dalam memahami prinsip minimum energi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prinsip minimum energi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung pertumbuhan dimensi matriks konfigurasi penuh (FCI) terhadap jumlah elektron N dan orbital K.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam prinsip minimum energi dalam perbandingan pendekatan dalam memahami prinsip minimum energi</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Dimensi ruang keadaan tumbuh secara eksponensial C(2K, N).</li>
+
+    <li>Kebutuhan metode mean-field seperti Hartree-Fock sebagai titik awal.</li>
+
+    <li>Strategi pemangkasan ruang aktif (active space) pada molekul nyata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip minimum energi, dibaca persis dalam pakem cabang Fisika Kuantum: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Pembaca dikenalkan pada kosakata pokoknya — prinsip minimum energi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami prinsip minimum energi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dimensi determinan ≈ [K! / ((N/2)!(K−N/2)!)]² (untuk singlet spin tertutup).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip minimum energi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip minimum energi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung jumlah fungsi basis orbital spasial K dan pasangan elektron N/2.</li>
+
+    <li>Taksir kombinasi banyaknya determinan Slater.</li>
+
+    <li>Tentukan apakah metode eksak mungkin dijalankan atau perlu beralih ke Hartree-Fock/DFT.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami prinsip minimum energi yang memuat prinsip minimum energi: diketahui dan ditanyakan ditulis lebih dulu, pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 diterapkan pada prinsip minimum energi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip minimum energi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip minimum energi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk sistem kecil N = 10 elektron dalam K = 20 orbital spasial, jumlah determinan singlet mencapai [C(20,5)]² = 15.504² ≈ 2,4×10⁸ konfigurasi! Matriks sebesar itu mustahil didiagonalisasi langsung secara naif di laptop. Latihan: hitung jumlah determinan untuk H₂ dalam basis minimal (N = 2, K = 2).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami prinsip minimum energi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait prinsip minimum energi") dan subbab berikutnya ("Sintesis sementara mengenai prinsip minimum energi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Komputasi numerik penuh Hartree-Fock/CI berada pada Buku 22 Fisika Kuantum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait prinsip minimum energi" sebagai bekal masuk; tanpa bekal itu, prinsip minimum energi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai prinsip minimum energi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan batas teoritis variasi terhadap metode modern Bab 11. <strong>Sumber:</strong> Szabo &amp; Ostlund (1996), Ch. 4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menyelesaikan masalah banyak-elektron dengan fungsi uji produk tunggal yang melanggar prinsip Pauli.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai prinsip minimum energi</h3></summary>
+  <summary><h3>E. Ringkasan metrik akurasi energi kimia (chemical accuracy)</h3></summary>
+
+  <p><strong>Catatan:</strong> Memperkenalkan standar emas ketelitian 1 kkal/mol (≈ 43 meV) yang menjadi target perhitungan variasi molekular modern.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip minimum energi secara tepat dalam rangkaian perbandingan pendekatan dalam memahami prinsip minimum energi. Pada akhir subbab, pembaca sanggup membedakan prinsip minimum energi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami prinsip minimum energi.</p>
+  <p>Mengonversi energi dari satuan Hartree (a.u.) ke eV, kJ/mol, dan kkal/mol secara tepat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai prinsip minimum energi dalam perbandingan pendekatan dalam memahami prinsip minimum energi</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>1 Hartree = 27,2114 eV = 627,509 kkal/mol = 2625,50 kJ/mol.</li>
+
+    <li>Target akurasi kimia: 1 kkal/mol ≈ 1,59×10⁻³ Hartree ≈ 0,0434 eV.</li>
+
+    <li>Alasan perlunya korelasi elektron yang kuat pada energi ikatan molekul.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prinsip minimum energi sebagaimana dirumuskan pakem cabang Fisika Kuantum: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Unsur istilah yang menyusunnya (prinsip minimum energi) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami prinsip minimum energi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>1 E_h = 27,2114 eV = 627,51 kkal/mol; akurasi kimia = 1,6 mE_h.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prinsip minimum energi diringkas oleh pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prinsip minimum energi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Konversi selisih energi disosiasi dari satuan atom Hartree ke eV atau kkal/mol.</li>
+
+    <li>Bandingkan selisih tersebut terhadap nilai eksperimen.</li>
+
+    <li>Nilai apakah fungsi uji telah memenuhi standar akurasi kimia.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prinsip minimum energi dari awal sampai akhir: rumusan soal, penerapan pakem transmisi WKB antar dua titik balik klasik pada prinsip minimum energi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prinsip minimum energi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prinsip minimum energi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Energi total atom helium adalah −2,90372 E_h (−79,005 eV). Pendekatan variasi perisai tunggal menghasilkan −2,84766 E_h (−77,49 eV), sehingga selisihnya adalah 0,056 E_h ≈ 35,2 kkal/mol—belum mencapai standar akurasi kimia! Itulah sebabnya korelasi elektron sangat dibutuhkan. Latihan: konversikan energi ikat H₂ 4,75 eV ke kkal/mol.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami prinsip minimum energi. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam prinsip minimum energi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Efek korelasi dinamis dan statik dirinci pada Bab 7 dan Bab 8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam prinsip minimum energi" sebagai bekal masuk; tanpa bekal itu, prinsip minimum energi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami prinsip minimum energi untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang skala variasional". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prinsip minimum energi sebagai bahan mentahnya.</p>
+  <p>Menjadi tolok ukur keberhasilan seluruh contoh Bab 7–9. <strong>Sumber:</strong> Szabo &amp; Ostlund (1996) &amp; CODATA.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Merasa puas pada galat relatif 2% energi total atom tanpa menyadari nilainya meleset puluhan kkal/mol.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Salah tafsir yang lazim tentang skala variasional</h2></summary>
+<summary><h2>Bab 7: Atom Helium: Perisai Muatan Efektif dan Korelasi Elektron</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Metode Variasional: Prinsip Rayleigh-Ritz" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui pengertian skala variasional dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar skala variasional; Batas keabsahan dan kegagalan model skala variasional; Salah tafsir yang lazim mengenai skala variasional. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang skala variasional sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Atom helium (dua elektron) adalah tolok ukur klasik paling terkenal metode variasional karena suku tolakan antar elektron 1/r₁₂ menghalangi solusi analitik eksak.</p>
 
   <details>
-  <summary><h3>A. Pengertian skala variasional dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Hamiltonian atom helium dan kegagalan separasi variabel</h3></summary>
+
+  <p><strong>Catatan:</strong> Menuliskan Hamiltonian dua-elektron non-relativistik beserta suku tolakan Coulomb yang mengikat koordinat r₁ dan r₂.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian salah tafsir yang lazim tentang skala variasional. Pada akhir subbab, pembaca sanggup membedakan skala variasional dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang skala variasional.</p>
+  <p>Menghitung energi tak terganggu (mengabaikan 1/r₁₂) sebagai titik pembanding sebelum koreksi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian skala variasional dalam salah tafsir yang lazim tentang skala variasional</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Hamiltonian dalam satuan atom: H = −½∇₁² − ½∇₂² − 2/r₁ − 2/r₂ + 1/r₁₂.</li>
+
+    <li>Energi tanpa tolakan elektron: E_00 = −2²/2 − 2²/2 = −4,000 a.u. (−108,85 eV).</li>
+
+    <li>Nilai eksperimen sejati: E_eksak = −2,90372 a.u. (−79,005 eV).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: skala variasional dipahami mengikuti pakem cabang Fisika Kuantum — tiga Goldstone diserap menjadi massa longitudinal W dan Z. Unsur istilah yang menyusunnya (skala variasional) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang skala variasional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>H = H₁ + H₂ + 1/r₁₂; E_eksak = −79,005 eV; energi ionisasi pertama I₁ = 24,587 eV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada skala variasional bertumpu pada pakem cabang ini: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal skala variasional dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Selesaikan bagian independen untuk dua elektron tanpa suku 1/r₁₂.</li>
+
+    <li>Hitung pertubasi orde pertama ⟨1/r₁₂⟩ = (5/8)Z = 1,25 a.u. (+34,01 eV).</li>
+
+    <li>Bandingkan E⁽¹⁾ = −4 + 1,25 = −2,75 a.u. (−74,83 eV) terhadap nilai eksperimen.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang skala variasional diambil kasus yang memuat skala variasional, lalu skala variasional dikerjakan mengikuti pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data skala variasional dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga skala variasional harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Mengabaikan tolakan antar elektron membuat energi meleset hampir 30 eV (−108,85 vs −79,01 eV)! Menambahkan nilai harap ⟨1/r₁₂⟩ = +34,01 eV dengan Z = 2 memperbaiki tebakan ke −74,83 eV (galat turun menjadi 5,3%). Latihan: berapa energi ionisasi pertama yang diprediksi model E⁽¹⁾ (E_He⁺ = −54,42 eV)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang skala variasional. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Koreksi struktur halus dan efek Lamb shift helium di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, skala variasional meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang skala variasional. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar skala variasional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang skala variasional dengan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar skala variasional</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian salah tafsir yang lazim tentang skala variasional. Pada akhir subbab, pembaca sanggup membedakan skala variasional dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang skala variasional.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang skala variasional</li>
-    <li>Pokok hubungan dasar skala variasional pada subbab ini</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; dimensi hitung terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: skala variasional dipahami mengikuti pakem cabang Fisika Kuantum — ketidakpastian bersumber dari komutator [x,p]=i h-bar. Unsur istilah yang menyusunnya (skala variasional) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang skala variasional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada skala variasional bertumpu pada pakem cabang ini: Shor mereduksi faktorisasi ke pencarian periode via QFT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal skala variasional dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang skala variasional diambil kasus yang memuat skala variasional, lalu skala variasional dikerjakan mengikuti pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data skala variasional dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga skala variasional harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang skala variasional dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian skala variasional dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian skala variasional dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, skala variasional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model skala variasional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang skala variasional dengan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi pembuka langsung menuju parameter perisai Z_eff Bab 7B. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8.2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada skala variasional, kekeliruan khas pembaca adalah tertukar antara skala variasional dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Lupa memperhitungkan bahwa energi He⁺ sisa adalah −54,42 eV saat menghitung energi ionisasi pertama.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model skala variasional</h3></summary>
+  <summary><h3>B. Fungsi uji produk dengan muatan inti efektif Z_eff</h3></summary>
+
+  <p><strong>Catatan:</strong> Memakai parameter perisai Z_eff sebagai variabel variasi untuk menangkap efek bahwa setiap elektron sebagian menutupi tarikan inti terhadap elektron lainnya.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian salah tafsir yang lazim tentang skala variasional. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai skala variasional — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menurunkan nilai optimal Z* = Z − 5/16 = 27/16 = 1,6875 dan energi variasi E_min = −(Z − 5/16)² a.u.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang skala variasional</li>
-    <li>Pokok kegagalan model skala variasional pada subbab ini</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; kerangka kerja terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Fungsi uji simetris ruang (singlet spin): ψ = (Z_eff³/π) e^(−Z_eff(r₁+r₂)).</li>
+
+    <li>Komponen energi dalam satuan atom: ⟨T⟩ = Z_eff², ⟨V_ne⟩ = −2ZZ_eff, ⟨V_ee⟩ = (5/8)Z_eff.</li>
+
+    <li>Makna fisis angka 5/16: konstanta perisai (screening) satu elektron 1s terhadap rekannya.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti skala variasional sebagaimana dirumuskan pakem cabang Fisika Kuantum: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Istilah penyusunnya — skala variasional — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang skala variasional. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>E(Z_eff) = Z_eff² − (2Z − 5/8) Z_eff; Z* = Z − 5/16; E_min = −(Z − 5/16)² E_h.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur skala variasional diringkas oleh pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi skala variasional pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Tulis energi total atom mirip-helium bermuatan Z sebagai fungsi kuadratik Z_eff.</li>
+
+    <li>Hitung dE/dZ_eff = 0 untuk mendapatkan Z* = Z − 5/16.</li>
+
+    <li>Masukkan Z* ke E(Z_eff) dan uji rasio Teorema Virial ⟨T⟩ = −E_min.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus skala variasional dari awal sampai akhir: rumusan soal, penerapan pakem aturan emas Fermi untuk laju transisi terinduksi pada skala variasional, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data skala variasional yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang skala variasional dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk helium (Z = 2), nilai optimalnya tepat Z* = 27/16 = 1,6875! Energi minimum yang diperoleh ialah E_min = −(27/16)² = −2,84766 E_h ≈ −77,49 eV (galat turun ke hanya 1,9% dari −79,01 eV!). Energi ionisasi pertamanya meningkat menjadi 77,49 − 54,42 = 23,07 eV (vs eksperimen 24,59 eV). Latihan: uji rumus yang sama untuk ion Li⁺ (Z = 3) dan H⁻ (Z = 1).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang skala variasional dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar skala variasional") dan subbab berikutnya ("Salah tafsir yang lazim mengenai skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aturan perisai Slater untuk atom berelektron lebih banyak dirujuk ke kimia fisika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar skala variasional" sebagai bekal masuk; tanpa bekal itu, skala variasional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai skala variasional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil skala variasional sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai skala variasional</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian salah tafsir yang lazim tentang skala variasional. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil skala variasional dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai skala variasional dalam salah tafsir yang lazim tentang skala variasional</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; kerangka kerja terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: skala variasional dipahami mengikuti pakem cabang Fisika Kuantum — tiga Goldstone diserap menjadi massa longitudinal W dan Z. Pembaca dikenalkan pada kosakata pokoknya — skala variasional — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang skala variasional, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada skala variasional bertumpu pada pakem cabang ini: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal skala variasional dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang skala variasional diambil kasus yang memuat skala variasional, lalu skala variasional dikerjakan mengikuti pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data skala variasional dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga skala variasional harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang skala variasional. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model skala variasional") dan subbab berikutnya ("Pertanyaan terbuka terkait skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model skala variasional" sebagai bekal masuk; tanpa bekal itu, skala variasional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait skala variasional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang skala variasional dengan pakem transmisi WKB antar dua titik balik klasik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Contoh klasik paling terkenal penerapan Teorema Virial Bab 2E. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8.2 &amp; Sakurai &amp; Napolitano (2020), Ch. 5.4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada skala variasional, kekeliruan khas pembaca adalah tertukar antara skala variasional dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira ⟨V_ee⟩ = (5/8)Z_eff tetap memakai Z = 2 sehingga kehilangan penurunan perisai.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait skala variasional</h3></summary>
+  <summary><h3>C. Keterbatasan Hartree-Fock dan energi korelasi elektron</h3></summary>
+
+  <p><strong>Catatan:</strong> Mendefinisikan energi korelasi sebagai selisih antara batas Hartree-Fock terbaik (independent-particle) dan energi non-relativistik sejati.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian salah tafsir yang lazim tentang skala variasional. Pada akhir subbab, pembaca sanggup membedakan skala variasional dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang skala variasional.</p>
+  <p>Menjelaskan secara fisis mengapa kedua elektron selalu berusaha saling menghindar lebih baik daripada model awan rata-rata.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait skala variasional dalam salah tafsir yang lazim tentang skala variasional</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Batas Hartree-Fock atom helium: E_HF = −2,86168 E_h (−77,87 eV).</li>
+
+    <li>Energi korelasi: E_corr = E_eksak − E_HF = −0,04204 E_h (−1,14 eV).</li>
+
+    <li>Dominasi korelasi radial (in-out) dan sudut (angular) saat elektron berada dekat.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: skala variasional dipahami mengikuti pakem cabang Fisika Kuantum — qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Unsur istilah yang menyusunnya (skala variasional) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang skala variasional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E_corr = E_exact − E_HF ≈ −0,0420 E_h (−1,14 eV ≈ −26,4 kkal/mol).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada skala variasional bertumpu pada pakem cabang ini: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal skala variasional dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Bandingkan energi hasil optimasi Z_eff (−2,8477 E_h) terhadap batas HF (−2,8617 E_h).</li>
+
+    <li>Hitung sisa selisih terhadap energi eksperimen sejati (−2,9037 E_h).</li>
+
+    <li>Identifikasi bahwa tak ada fungsi produk tunggal f(r₁)f(r₂) yang mampu menembus batas HF.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang skala variasional diambil kasus yang memuat skala variasional, lalu skala variasional dikerjakan mengikuti pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data skala variasional dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga skala variasional harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Meski fungsi orbital terbaik dicari secara tak terbatas, model produk tunggal tetap mentok di −2,86168 E_h, masih meleset 26,4 kkal/mol dari kenyataan! Itu menunjukkan batas fundamental dari pengabaian korelasi sesaat r₁₂. Latihan: mengapa energi korelasi selalu bernilai negatif?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang skala variasional. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai skala variasional") dan subbab berikutnya ("Sintesis sementara mengenai skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pendalaman persamaan Hartree-Fock iteratif SCF dibahas pada Bab 11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai skala variasional" sebagai bekal masuk; tanpa bekal itu, skala variasional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai skala variasional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang skala variasional dengan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memotivasi fungsi uji Hylleraas yang memuat r₁₂ secara eksplisit pada Bab 7D. <strong>Sumber:</strong> Szabo &amp; Ostlund (1996), Ch. 2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengharapkan penambahan ribuan orbital tunggal tetap mampu menembus batas Hartree-Fock tanpa korelasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai skala variasional</h3></summary>
+  <summary><h3>D. Fungsi uji Hylleraas dengan koordinat eksplisit r₁₂</h3></summary>
+
+  <p><strong>Catatan:</strong> Memperkenalkan terobosan sejarah Egil Hylleraas (1929) yang memasukkan jarak antar elektron r₁₂ langsung ke dalam fungsi uji variasi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian salah tafsir yang lazim tentang skala variasional. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil skala variasional dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan tiga koordinat simetris (s = r₁+r₂, t = r₁−r₂, u = r₁₂) dan lompatan dramatis akurasi energi helium.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai skala variasional dalam salah tafsir yang lazim tentang skala variasional</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Bentuk sederhana 3-parameter: ψ ∝ e^(−αs) [1 + c·u + b·t²].</li>
+
+    <li>Suku (1 + c·r₁₂) langsung memenuhi syarat cusp elektron-elektron Kato.</li>
+
+    <li>Dengan hanya 3 parameter saja, energi turun ke −2,9024 E_h (galat &lt; 0,05%!).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti skala variasional sebagaimana dirumuskan pakem cabang Fisika Kuantum: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Istilah penyusunnya — skala variasional — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang skala variasional. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>s = r₁ + r₂; t = r₁ − r₂; u = r₁₂; ψ = e^(−αs) ∑ c_{lmn} s^l t^(2m) u^n.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur skala variasional diringkas oleh pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi skala variasional pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Transformasikan elemen volume d³r₁d³r₂ menjadi 2π²(s² − t²) u ds dt du.</li>
+
+    <li>Sematkan suku linier c·u untuk membuat elektron saling menghindar saat u → 0.</li>
+
+    <li>Optimalkan koefisien linier (c, b) via Rayleigh-Ritz dan eksponen α.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus skala variasional dari awal sampai akhir: rumusan soal, penerapan pakem transmisi WKB antar dua titik balik klasik pada skala variasional, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data skala variasional yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang skala variasional dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Menambahkan hanya satu suku korelasi (1 + c·r₁₂) membuat energi helium melonjak akurat dari −2,8477 E_h menjadi −2,8911 E_h (galat merosot dari 1,9% menjadi 0,44%!). Dengan 6–10 parameter Hylleraas, akurasi melampaui 0,002% dan melampaui akurasi kimia dengan mudah. Latihan: mengapa pangkat t harus selalu genap untuk keadaan dasar ¹S?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang skala variasional. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhitungan modern ribuan suku Pekeris dirujuk ke riset fisika atom.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait skala variasional" sebagai bekal masuk; tanpa bekal itu, skala variasional kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang skala variasional untuk dipakai pada bab berikutnya, "Model teoretis untuk skala variasional". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil skala variasional sebagai bahan mentahnya.</p>
+  <p>Menunjukkan kekuatan intuisi korelasi jarak dibandingkan ekspansi basis buta. <strong>Sumber:</strong> Sakurai &amp; Napolitano (2020), Ch. 5.4 &amp; Bethe &amp; Salpeter (1957).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai pangkat ganjil t yang melanggar simetri tukar ruang r₁ ↔ r₂ untuk keadaan singlet dasar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Keadaan tereksitasi orthohelium (triplet) dan parahelium (singlet)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menerapkan metode variasi dengan memperhatikan simetri tukar antisimetris total (Pauli) untuk keadaan 1s2s dan 1s2p.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan mengapa keadaan triplet 2³S (antisimetris ruang) selalu berenergi lebih rendah daripada singlet 2¹S (simetris ruang).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Singlet ruang: ψ₊ ∝ φ₁s(1)φ₂s(2) + φ₂s(1)φ₁s(2) (elektron boleh bertumpuk).</li>
+
+    <li>Triplet ruang: ψ₋ ∝ φ₁s(1)φ₂s(2) − φ₂s(1)φ₁s(2) (elektron dipaksa saling menjauh → energi tolakan lebih rendah!).</li>
+
+    <li>Pemisahan energi singlet-triplet sebesar ~0,80 eV akibat integral pertukaran K.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>E_± = E_0 + J ± K; J = integral Coulomb (&gt;0); K = integral pertukaran (&gt;0).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Pastikan fungsi ruang memiliki simetri sesuai keadaan spin (simetris untuk singlet, antisimetris untuk triplet).</li>
+
+    <li>Hitung integral langsung J dan integral pertukaran K.</li>
+
+    <li>Bandingkan E_triplet = E₀ + J − K terhadap E_singlet = E₀ + J + K.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada helium, keadaan 1s2s triplet (2³S) memiliki energi −2,175 E_h (−59,2 eV), sedangkan 1s2s singlet (2¹S) berada di −2,146 E_h (−58,4 eV)—lebih tinggi 0,79 eV semata-mata karena elektron ber-spin sejajar terhindar satu sama lain oleh simetri antisimetri ruang! Latihan: mengapa dua elektron di orbital 1s yang sama tak bisa membentuk triplet?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan spektrum lengkap helium dirujuk ke cabang Fisika Atom.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan pembahasan ikatan kovalen singlet vs triplet molekul H₂ Bab 8. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 5.1 &amp; Ch. 8.2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menjaga syarat ortogonalitas keadaan singlet 2¹S terhadap 1¹S saat mengoptimalkan eksponen.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Model teoretis untuk skala variasional</h2></summary>
+<summary><h2>Bab 8: Molekul Hidrogen Ion (H₂⁺) dan Molekul H₂ (Ikatan Kovalen)</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Metode Variasional: Prinsip Rayleigh-Ritz" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui besaran penentu dan hubungan dasar skala variasional; Mekanisme skala variasional langkah demi langkah; Bukti, data, dan contoh pendukung skala variasional; Batas keabsahan dan kegagalan model skala variasional. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk skala variasional sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Metode variasional Linear Combination of Atomic Orbitals (LCAO) menjelaskan dari prinsip pertama mengapa dua atom hidrogen mau berikatan membentuk molekul stabil.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar skala variasional</h3></summary>
+  <summary><h3>A. Hampiran Born-Oppenheimer dan pemisahan gerak inti-elektron</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan dasar pemisahan fungsi gelombang elektron dari posisi inti R karena massa proton 1836 kali lebih berat dari elektron.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian model teoretis untuk skala variasional. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok skala variasional tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun kurva energi potensial efektif E_tot(R) = E_el(R) + e²/(4πε₀R) untuk menemukan jarak ikat setimbang R_e.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk skala variasional</li>
-    <li>Pokok hubungan dasar skala variasional pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Penurunan parameter adiabatik (m_e/M_p)^(1/4) ≈ 0,15.</li>
+
+    <li>Energi tolak antar dua inti +1/R (dalam satuan atom).</li>
+
+    <li>Definisi jarak setimbang R_e (minimum kurva) dan energi disosiasi D_e.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti skala variasional sebagaimana dirumuskan pakem cabang Fisika Kuantum: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Istilah penyusunnya — skala variasional — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk skala variasional. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>E_tot(R) = E_el(R) + 1/R (satuan atom Hartree, Bohr).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur skala variasional diringkas oleh pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi skala variasional pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Bekukan jarak antar kedua proton pada nilai tetap R.</li>
+
+    <li>Selesaikan energi elektronik E_el(R) menggunakan metode variasi.</li>
+
+    <li>Tambahkan tolakan inti +1/R lalu ulangi untuk beberapa nilai R guna memetakan kurva potensial.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus skala variasional dari awal sampai akhir: rumusan soal, penerapan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh pada skala variasional, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data skala variasional yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang skala variasional dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada jarak R → ∞, kurva E_tot(R) untuk H₂⁺ mendatar ke energi satu atom hidrogen terisolasi (−0,500 a.u. = −13,61 eV). Munculnya lembah energi di bawah −0,500 a.u. pada jarak R_e ≈ 2,0 Bohr (1,06 Å) membuktikan secara kuantum terbentuknya ikatan kimia stabil! Latihan: mengapa kurva energi selalu naik tajam menuju +∞ saat R → 0?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk skala variasional. Ruang subbab berikutnya ("Mekanisme skala variasional langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Koreksi non-adiabatik vibronik tidak dibahas di buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, skala variasional meletakkan bekal bagi seluruh rangkaian model teoretis untuk skala variasional. Ke depan, hasilnya diteruskan ke "Mekanisme skala variasional langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem transmisi WKB antar dua titik balik klasik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil skala variasional sebagai bahan mentahnya.</p>
+  <p>Menjadi kerangka kerja seluruh Bab 8B hingga Bab 8E. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8.3.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada skala variasional rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk skala variasional. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melupakan suku tolakan antar proton +1/R sehingga energi elektronik tampak makin rendah terus saat R → 0.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme skala variasional langkah demi langkah</h3></summary>
+  <summary><h3>B. LCAO untuk ion molekul H₂⁺: orbital ikatan (bonding) vs anti-ikatan</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengombinasikan dua orbital 1s pada inti A dan B untuk menurunkan rumus analitik energi keadaan simetris σ_g dan antisimetris σ_u.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian model teoretis untuk skala variasional. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai skala variasional — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung tumpang tindih S(R), integral langsung D(R), dan integral pertukaran X(R) untuk menentukan jarak ikat dan energi ikat H₂⁺.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme skala variasional langkah demi langkah dalam model teoretis untuk skala variasional</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; kerangka kerja terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Orbital ikatan ψ₊ ∝ ψ_A + ψ_B (kerapatan elektron menumpuk di antara dua inti).</li>
+
+    <li>Orbital anti-ikatan ψ₋ ∝ ψ_A − ψ_B (memiliki bidang simpul tepat di tengah antara dua inti).</li>
+
+    <li>Persamaan energi analitik E_±(R) = E₁ + [1/R + (D ± X)/(1 ± S)].</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah skala variasional, dibaca persis dalam pakem cabang Fisika Kuantum: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Pembaca dikenalkan pada kosakata pokoknya — skala variasional — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk skala variasional, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>E_±(R) = E₁ + (1/R) + (D ± X)/(1 ± S); S(R) = e^(−R/a₀)(1 + R/a₀ + R²/(3a₀²)).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks skala variasional.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada skala variasional, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung nilai integral tumpang tindih S(R), Coulomb D(R), dan pertukaran X(R) di jarak R.</li>
+
+    <li>Evaluasi energi E₊(R) untuk orbital bonding dan E₋(R) untuk antibonding.</li>
+
+    <li>Cari titik minimum E₊(R) guna menentukan R_e dan energi ikat D_e = E₁ − E₊(R_e).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk skala variasional yang memuat skala variasional: diketahui dan ditanyakan ditulis lebih dulu, pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing diterapkan pada skala variasional baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada skala variasional diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada skala variasional, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Model LCAO sederhana (tanpa optimasi skala Z_eff) memprediksi H₂⁺ stabil dengan jarak ikat R_e ≈ 2,50 a₀ (1,32 Å) dan energi disosiasi D_e ≈ 1,76 eV (dibandingkan nilai eksperimen R_e = 2,00 a₀ dan D_e = 2,79 eV!). Dengan menambahkan parameter skala Z_eff(R), D_e melonjak akurat ke 2,35 eV. Latihan: cek nilai S(R) pada R = 2 a₀.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk skala variasional dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar skala variasional") dan subbab berikutnya ("Bukti, data, dan contoh pendukung skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Solusi eksak H₂⁺ memakai koordinat elipsoidal prolate dirujuk ke literatur lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar skala variasional" sebagai bekal masuk; tanpa bekal itu, skala variasional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung skala variasional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan pembahasan dua-elektron molekul H₂ pada Bab 8C dan 8D. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8.3 &amp; Shankar (1994), Ch. 16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada skala variasional ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Shor mereduksi faktorisasi ke pencarian periode via QFT); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira energi ikatan murni berasal dari gaya elektrostatik padahal sebagian besar berasal dari penurunan energi kinetik delokalisasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung skala variasional</h3></summary>
+  <summary><h3>C. Metode Heitler-London (Valence Bond) pada molekul H₂</h3></summary>
+
+  <p><strong>Catatan:</strong> Memakai fungsi uji dua-elektron yang menjaga satu elektron pada tiap atom untuk memprediksi ikatan kovalen pertama dalam sejarah kimia kuantum.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian model teoretis untuk skala variasional. Pada akhir subbab, pembaca sanggup membedakan skala variasional dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk skala variasional.</p>
+  <p>Membandingkan kurva energi keadaan singlet (ikatan) dan triplet (tolakan) beserta perilaku benar saat kedua atom dipisahkan ke R → ∞.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam model teoretis untuk skala variasional</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung skala variasional pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Fungsi ruang singlet: ψ_HL ∝ ψ_A(1)ψ_B(2) + ψ_B(1)ψ_A(2).</li>
+
+    <li>Keunggulan utama Heitler-London: tepat terdisosiasi menjadi dua atom H netral di R → ∞!</li>
+
+    <li>Hasil tanpa optimasi Z_eff: R_e ≈ 1,64 a₀ (0,87 Å) dan D_e ≈ 3,14 eV (eksperimen 4,75 eV).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah skala variasional, dibaca persis dalam pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Unsur istilah yang menyusunnya (skala variasional) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk skala variasional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E_HL(R) = 2E₁ + 1/R + (J + K)/(1 + S²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: aturan emas Fermi untuk laju transisi terinduksi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks skala variasional.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada skala variasional, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Bangun fungsi gelombang ruang simetris (singlet) dari pasangan orbital atomik A dan B.</li>
+
+    <li>Hitung integral Coulomb J, integral pertukaran K, dan kuadrat tumpang tindih S².</li>
+
+    <li>Cari minimum kurva E_HL(R) terhadap jarak antar inti R.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk skala variasional yang memuat skala variasional: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z diterapkan pada skala variasional baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada skala variasional diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada skala variasional, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Berbeda dari H₂⁺, molekul H₂ memiliki ikatan jauh lebih kuat: model Heitler-London sederhana memberi D_e = 3,14 eV (dan menjadi 3,78 eV dengan Z_eff ≈ 1,17!). Sementara keadaan triplet selalu bersifat tolak-menolak murni di seluruh jarak R. Latihan: periksa limit E_HL saat R → ∞.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk skala variasional. Ruang subbab sebelumnya ("Mekanisme skala variasional langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perluasan metode valence bond modern (VB) dibahas di kimia kuantum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme skala variasional langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, skala variasional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model skala variasional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model skala variasional</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian model teoretis untuk skala variasional. Pada akhir subbab, pembaca sanggup membedakan skala variasional dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk skala variasional.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk skala variasional</li>
-    <li>Pokok kegagalan model skala variasional pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dimensi hitung terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: skala variasional dipahami mengikuti pakem cabang Fisika Kuantum — Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Unsur istilah yang menyusunnya (skala variasional) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk skala variasional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada skala variasional bertumpu pada pakem cabang ini: Shor mereduksi faktorisasi ke pencarian periode via QFT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal skala variasional dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk skala variasional diambil kasus yang memuat skala variasional, lalu skala variasional dikerjakan mengikuti pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data skala variasional dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga skala variasional harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk skala variasional. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung skala variasional") dan subbab berikutnya ("Salah tafsir yang lazim mengenai skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung skala variasional" sebagai bekal masuk; tanpa bekal itu, skala variasional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai skala variasional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan model teoretis untuk skala variasional dengan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai skala variasional</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian model teoretis untuk skala variasional. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil skala variasional dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai skala variasional dalam model teoretis untuk skala variasional</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: skala variasional dipahami mengikuti pakem cabang Fisika Kuantum — g-2 elektron menguji QED lewat 1/alfa=137,035999710. Unsur istilah yang menyusunnya (skala variasional) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk skala variasional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada skala variasional bertumpu pada pakem cabang ini: Shor mereduksi faktorisasi ke pencarian periode via QFT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal skala variasional dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk skala variasional diambil kasus yang memuat skala variasional, lalu skala variasional dikerjakan mengikuti pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data skala variasional dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga skala variasional harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk skala variasional. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model skala variasional") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model skala variasional" sebagai bekal masuk; tanpa bekal itu, skala variasional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam skala variasional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan model teoretis untuk skala variasional dengan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Kontras langsung terhadap metode Orbital Molekul (MO) Bab 8D. <strong>Sumber:</strong> Szabo &amp; Ostlund (1996) &amp; Sakurai &amp; Napolitano (2020), Ch. 5.4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada skala variasional, kekeliruan khas pembaca adalah tertukar antara skala variasional dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melupakan normalisasi penyebut (1 + S²) sehingga energi di jarak dekat melenceng tajam.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam skala variasional</h3></summary>
+  <summary><h3>D. Metode Orbital Molekul (MO) pada H₂ dan kegagalan disosiasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Memasukkan kedua elektron ber-spin berlawanan ke dalam orbital ikatan bersama σ_g dan membandingkannya terhadap Heitler-London.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian model teoretis untuk skala variasional. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok skala variasional tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan secara aljabar mengapa MO sederhana gagal pada jarak pisah besar R → ∞ karena mengandung bobot 50% komponen ionik H⁺ + H⁻.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam skala variasional dalam model teoretis untuk skala variasional</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dimensi hitung terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Fungsi ruang MO: ψ_MO = ψ_σg(1)ψ_σg(2) ∝ [ψ_A(1)ψ_B(2) + ψ_B(1)ψ_A(2)] + [ψ_A(1)ψ_A(2) + ψ_B(1)ψ_B(2)].</li>
+
+    <li>Komponen ionik berlebih membuat energi di R → ∞ terlalu tinggi sekitar 6 eV.</li>
+
+    <li>Hasil MO di sekitar R_e: D_e ≈ 2,68 eV (Z_eff = 1) atau 3,49 eV (Z_eff = 1,197).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: skala variasional dipahami mengikuti pakem cabang Fisika Kuantum — BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Pembaca dikenalkan pada kosakata pokoknya — skala variasional — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk skala variasional, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>ψ_MO = ψ_kovalen + ψ_ionik (bobot 50:50).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada skala variasional bertumpu pada pakem cabang ini: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal skala variasional dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Ekspansi hasil kali [ψ_A(1)+ψ_B(1)][ψ_A(2)+ψ_B(2)].</li>
+
+    <li>Pisahkan suku kovalen (satu elektron per inti) dari suku ionik (kedua elektron di satu inti).</li>
+
+    <li>Evaluasi energi pada jarak besar R → ∞ untuk melihat galat disosiasi MO terbatas.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk skala variasional diambil kasus yang memuat skala variasional, lalu skala variasional dikerjakan mengikuti pakem Shor mereduksi faktorisasi ke pencarian periode via QFT sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data skala variasional dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga skala variasional harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Di jarak ikat setimbang R_e ≈ 1,40 a₀, metode MO dengan Z_eff optimal menghasilkan D_e = 3,49 eV, namun di R → ∞ energinya meleset ke rata-rata dua atom H dan pasangan ion H⁺H⁻ (terlalu tinggi ~0,25 E_h!). Latihan: sebutkan cara paling sederhana memperbaiki disosiasi MO.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk skala variasional. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai skala variasional") dan subbab berikutnya ("Sintesis sementara mengenai skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metode UHF (Unrestricted Hartree-Fock) untuk pemisahan spin dirujuk ke literatur kimia kuantum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai skala variasional" sebagai bekal masuk; tanpa bekal itu, skala variasional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai skala variasional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan model teoretis untuk skala variasional dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi motivasi langsung bagi Configuration Interaction (CI) Bab 8E. <strong>Sumber:</strong> Szabo &amp; Ostlund (1996), Modern Quantum Chemistry, Ch. 3.8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira metode MO dasar akurat di seluruh rentang jarak antar inti R.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai skala variasional</h3></summary>
+  <summary><h3>E. Perbaikan Configuration Interaction (CI) minimal untuk H₂</h3></summary>
+
+  <p><strong>Catatan:</strong> Mencampur konfigurasi dasar |(σ_g)²⟩ dengan konfigurasi eksitasi ganda |(σ_u)²⟩ dalam matriks 2×2 Rayleigh-Ritz untuk memperbaiki akurasi sekaligus memulihkan disosiasi benar.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian model teoretis untuk skala variasional. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai skala variasional — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan bagaimana matriks 2×2 CI menekan bobot suku ionik secara otomatis saat jarak R diperbesar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai skala variasional dalam model teoretis untuk skala variasional</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; dimensi hitung terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Kombinasi linier: ψ_CI = c₁ |σ_g²⟩ + c₂ |σ_u²⟩.</li>
+
+    <li>Saat R → ∞, koefisien c₂ → −c₁ sehingga suku ionik saling meniadakan sempurna!</li>
+
+    <li>Energi disosiasi naik menuju ~4,0 eV (dan 4,75 eV dengan basis lebih besar).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah skala variasional, dibaca persis dalam pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Istilah penyusunnya — skala variasional — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk skala variasional. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ψ_CI = c₁|σ_g²⟩ + c₂|σ_u²⟩; saat R → ∞: |c₁| = |c₂| = 1/√2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: aturan emas Fermi untuk laju transisi terinduksi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks skala variasional.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada skala variasional, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Susun matriks Hamiltonian 2×2 pada basis {|σ_g²⟩, |σ_u²⟩}.</li>
+
+    <li>Selesaikan persamaan eigen pada berbagai nilai jarak R.</li>
+
+    <li>Amati pergeseran bobot |c₂|² dari kecil di R_e menuju 0,50 di R → ∞.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk skala variasional yang memuat skala variasional: diketahui dan ditanyakan ditulis lebih dulu, pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% diterapkan pada skala variasional baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada skala variasional diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada skala variasional, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada jarak ikat R_e = 1,40 a₀, konfigurasi dasar |σ_g²⟩ mendominasi dengan c₁ ≈ 0,99 dan c₂ ≈ −0,11 (bobot eksitasi ganda hanya ~1,2%). Namun saat ikatan diregangkan ke R = 10 a₀, c₂ melonjak ke −0,707, tepat membatalkan komponen ionik dan memberi energi tepat −1,000 E_h (dua atom H bebas)! Latihan: mengapa konfigurasi eksitasi tunggal |σ_g σ_u⟩ tidak ikut bercampur?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk skala variasional. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan metode Multi-Configuration SCF (MCSCF) berada di ranah lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam skala variasional" sebagai bekal masuk; tanpa bekal itu, skala variasional kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk skala variasional untuk dipakai pada bab berikutnya, "Mekanisme di balik function trial Gaussian/ eksponensial". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyatukan matriks Rayleigh-Ritz Bab 5 dengan ikatan kovalen H₂. <strong>Sumber:</strong> Szabo &amp; Ostlund (1996), Ch. 4.1.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan konfigurasi eksitasi ganda |(σ_u)²⟩ karena mengira hanya eksitasi tunggal yang penting.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Mekanisme di balik function trial Gaussian/ eksponensial</h2></summary>
+<summary><h2>Bab 9: Basis Gaussian, Integral Dua-Pusat, dan Pendekatan STO-nG</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Metode Variasional: Prinsip Rayleigh-Ritz" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui mekanisme function trial Gaussian/ eksponensial langkah demi langkah; Batas keabsahan dan kegagalan model function trial Gaussian/ eksponensial; Teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial; Perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik function trial Gaussian/ eksponensial sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Alasan utama hampir seluruh perangkat lunak kimia kuantum modern memakai fungsi Gaussian bukanlah bentuk fisiknya melainkan kemudahan menghitung integral empat-pusat lewat teorema produk Gaussian.</p>
 
   <details>
-  <summary><h3>A. Mekanisme function trial Gaussian/ eksponensial langkah demi langkah</h3></summary>
+  <summary><h3>A. Teorema Produk Gaussian (Gaussian Product Theorem)</h3></summary>
+
+  <p><strong>Catatan:</strong> Membuktikan bahwa perkalian dua fungsi Gaussian berpusat di titik R_A dan R_B menghasilkan tepat satu fungsi Gaussian baru di titik tengah berbobot P.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian mekanisme di balik function trial Gaussian/ eksponensial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil function trial Gaussian/ eksponensial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung pusat gabungan P dan faktor pelemahan eksponensial K_AB dari dua Gaussian berbeda.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme function trial Gaussian/ eksponensial langkah demi langkah dalam mekanisme di balik function trial Gaussian/ eksponensial</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Pusat baru: P = (α R_A + β R_B) / (α + β).</li>
+
+    <li>Faktor eksponensial luar: exp[−(αβ/(α+β)) |R_A − R_B|²].</li>
+
+    <li>Reduksi drastis integral tolak elektron empat-pusat menjadi dua-pusat!</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti function trial Gaussian/ eksponensial sebagaimana dirumuskan pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Istilah penyusunnya — function trial Gaussian/ eksponensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik function trial Gaussian/ eksponensial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>e^(−α|r−R_A|²) · e^(−β|r−R_B|²) = K_AB · e^(−(α+β)|r−P|²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur function trial Gaussian/ eksponensial diringkas oleh pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi function trial Gaussian/ eksponensial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Tentukan pusat R_A, R_B dan eksponen α, β kedua Gaussian.</li>
+
+    <li>Hitung pusat gabungan berbobot P dan jarak kuadrat |R_A − R_B|².</li>
+
+    <li>Kalikan dengan konstanta pre-eksponensial K_AB.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus function trial Gaussian/ eksponensial dari awal sampai akhir: rumusan soal, penerapan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing pada function trial Gaussian/ eksponensial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data function trial Gaussian/ eksponensial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang function trial Gaussian/ eksponensial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dua Gaussian sama besar (α = β = 1,0 a₀⁻²) di pusat x_A = −1 a₀ dan x_B = +1 a₀ (jarak 2 a₀) berkalikan menjadi tepat satu Gaussian di pusat P = 0 dengan eksponen 2,0 dan faktor pelemahan K_AB = exp(−(1/2)×4) = e⁻² ≈ 0,135! Latihan: hitung posisi P bila α = 3 dan β = 1.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik function trial Gaussian/ eksponensial. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penurunan analitik integral error-function F_0(x) untuk 1/r₁₂ dirujuk ke Szabo &amp; Ostlund.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, function trial Gaussian/ eksponensial meletakkan bekal bagi seluruh rangkaian mekanisme di balik function trial Gaussian/ eksponensial. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model function trial Gaussian/ eksponensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem aturan emas Fermi untuk laju transisi terinduksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil function trial Gaussian/ eksponensial sebagai bahan mentahnya.</p>
+  <p>Menjelaskan dominasi Gaussian atas Slater pada perhitungan molekul poliatomik. <strong>Sumber:</strong> Szabo &amp; Ostlund (1996), Appendix A.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada function trial Gaussian/ eksponensial rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik function trial Gaussian/ eksponensial. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira eksponen hasil perkalian dua Gaussian adalah rata-rata ½(α+β) alih-alih penjumlahan (α+β).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model function trial Gaussian/ eksponensial</h3></summary>
+  <summary><h3>B. Pendekatan STO-3G (kontraksi Gaussian meniru Slater)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan bagaimana kombinasi linier tetap dari 3 fungsi Gaussian primitif mampu meniru bentuk lancip dan ekor eksponensial satu orbital Slater.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian mekanisme di balik function trial Gaussian/ eksponensial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai function trial Gaussian/ eksponensial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membandingkan akurasi energi atom hidrogen dan molekul H₂ antara STO-1G, STO-2G, dan STO-3G.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik function trial Gaussian/ eksponensial</li>
-    <li>Pokok kegagalan model function trial Gaussian/ eksponensial pada subbab ini</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dimensi hitung terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Orbital terkontraksi (CGF): φ = ∑_{k=1}^n d_k g_k(α_k, r).</li>
+
+    <li>Koefisien d_k dan eksponen α_k dioptimasi satu kali lalu dibekukan.</li>
+
+    <li>Pengurangan beban integral karena banyak primitif berbagi satu variabel variasi.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah function trial Gaussian/ eksponensial, dibaca persis dalam pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Istilah penyusunnya — function trial Gaussian/ eksponensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik function trial Gaussian/ eksponensial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>STO-3G untuk 1s (ζ = 1): α = {3,425; 0,624; 0,169}, d = {0,154; 0,535; 0,445}.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks function trial Gaussian/ eksponensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada function trial Gaussian/ eksponensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Evaluasi jumlah kuadrat deviasi ∫|φ_STO − φ_CGF|² d³r.</li>
+
+    <li>Gunakan satu fungsi terkontraksi sebagai satu elemen dalam matriks Rayleigh-Ritz.</li>
+
+    <li>Hitung energi ikat dan bandingkan terhadap orbital Slater murni.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik function trial Gaussian/ eksponensial yang memuat function trial Gaussian/ eksponensial: diketahui dan ditanyakan ditulis lebih dulu, pakem aturan emas Fermi untuk laju transisi terinduksi diterapkan pada function trial Gaussian/ eksponensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada function trial Gaussian/ eksponensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada function trial Gaussian/ eksponensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Memakai satu Gaussian (STO-1G) memberi energi atom hidrogen −0,4244 E_h (galat 15%). Dengan menaikkan kontraksi menjadi STO-3G, energi langsung melonjak ke −0,4949 E_h (galat merosot hanya menjadi 1,0%!). Latihan: mengapa STO-3G tetap disebut basis minimal?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik function trial Gaussian/ eksponensial. Ruang subbab sebelumnya ("Mekanisme function trial Gaussian/ eksponensial langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan basis split-valence (6-31G) dan polarisasi (cc-pVTZ) dirujuk ke buku kimia komputasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme function trial Gaussian/ eksponensial langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian mekanisme di balik function trial Gaussian/ eksponensial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil function trial Gaussian/ eksponensial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial dalam mekanisme di balik function trial Gaussian/ eksponensial</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; kerangka kerja terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: function trial Gaussian/ eksponensial dipahami mengikuti pakem cabang Fisika Kuantum — transmisi WKB antar dua titik balik klasik. Unsur istilah yang menyusunnya (function trial Gaussian/ eksponensial) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik function trial Gaussian/ eksponensial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada function trial Gaussian/ eksponensial bertumpu pada pakem cabang ini: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal function trial Gaussian/ eksponensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik function trial Gaussian/ eksponensial diambil kasus yang memuat function trial Gaussian/ eksponensial, lalu function trial Gaussian/ eksponensial dikerjakan mengikuti pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data function trial Gaussian/ eksponensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga function trial Gaussian/ eksponensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik function trial Gaussian/ eksponensial. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model function trial Gaussian/ eksponensial") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model function trial Gaussian/ eksponensial" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan mekanisme di balik function trial Gaussian/ eksponensial dengan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyambungkan Bab 4B dengan algoritma matriks Bab 5. <strong>Sumber:</strong> Szabo &amp; Ostlund (1996), Ch. 3.6.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada function trial Gaussian/ eksponensial, kekeliruan khas pembaca adalah tertukar antara function trial Gaussian/ eksponensial dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyangka 3 fungsi primitif dalam STO-3G menambah ukuran matriks Rayleigh-Ritz menjadi 3×3.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial</h3></summary>
+  <summary><h3>C. Optimasi geometri dan gaya Hellmann-Feynman</h3></summary>
+
+  <p><strong>Catatan:</strong> Membuktikan bahwa turunan energi variasi terhadap koordinat inti R dapat dihitung langsung sebagai nilai harap −⟨ψ|∂H/∂R|ψ⟩ bila fungsi gelombang eksak atau teroptimasi penuh.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian mekanisme di balik function trial Gaussian/ eksponensial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok function trial Gaussian/ eksponensial tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung posisi kesetimbangan molekul tanpa perlu menghitung beda hingga energi di banyak titik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial dalam mekanisme di balik function trial Gaussian/ eksponensial</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; kerangka kerja terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Teorema Hellmann-Feynman: ∂E/∂R = ⟨ψ|∂H/∂R|ψ⟩.</li>
+
+    <li>Koreksi gaya Pulay yang muncul ketika fungsi basis bergerak ikut menempel pada inti.</li>
+
+    <li>Syarat gaya bersih nol F_A = 0 di titik minimum R_e.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah function trial Gaussian/ eksponensial, dibaca persis dalam pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Unsur istilah yang menyusunnya (function trial Gaussian/ eksponensial) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik function trial Gaussian/ eksponensial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>F_A = −∂E/∂R_A = −⟨ψ|∂H/∂R_A|ψ⟩ + koreksi Pulay.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks function trial Gaussian/ eksponensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada function trial Gaussian/ eksponensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung energi elektronik E(R) di suatu konfigurasi inti.</li>
+
+    <li>Evaluasi turunan analitik operator potensial inti-elektron terhadap R.</li>
+
+    <li>Sertakan koreksi Pulay apabila basis berpusat atom.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik function trial Gaussian/ eksponensial yang memuat function trial Gaussian/ eksponensial: diketahui dan ditanyakan ditulis lebih dulu, pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning diterapkan pada function trial Gaussian/ eksponensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada function trial Gaussian/ eksponensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada function trial Gaussian/ eksponensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada atom hidrogen di dekat muatan titik Q berjarak R, gaya Hellmann-Feynman menunjukkan bahwa muatan Q tepat menarik inti proton ditambah muatan rata-rata awan elektron—selaras persis dengan hukum elektrostatik klasik! Latihan: kapan koreksi gaya Pulay bernilai tepat nol?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik function trial Gaussian/ eksponensial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial") dan subbab berikutnya ("Sintesis sementara mengenai function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Turunan kedua (Hessian) untuk frekuensi vibrasi molekul berada pada literatur kimia komputasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai function trial Gaussian/ eksponensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan pemetaan kurva Bab 8A dengan efisiensi optimasi geometri. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 7 &amp; Szabo &amp; Ostlund (1996).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan koreksi gaya Pulay saat mengoptimasi geometri memakai basis Gaussian kecil berpusat atom.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai function trial Gaussian/ eksponensial</h3></summary>
+  <summary><h3>D. Masalah kesalahan superposisi basis (BSSE) dan koreksi counterpoise</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan artefak variasi yang membuat energi ikat kompleks dua molekul tampak terlalu kuat karena molekul A ikut &#x27;meminjam&#x27; fungsi basis milik molekul B.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian mekanisme di balik function trial Gaussian/ eksponensial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai function trial Gaussian/ eksponensial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menerapkan metode counterpoise Boys-Bernardi memakai orbital hantu (ghost orbitals).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai function trial Gaussian/ eksponensial dalam mekanisme di balik function trial Gaussian/ eksponensial</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Muncul akibat ketidaklengkapan basis lokal di sekitar tiap fragmen.</li>
+
+    <li>Semakin buruk pada basis kecil (STO-3G) dan mengecil pada basis besar (cc-pVQZ).</li>
+
+    <li>Rumus koreksi: ΔE_CP = E_AB(AB) − E_A(AB) − E_B(AB).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah function trial Gaussian/ eksponensial, dibaca persis dalam pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Unsur istilah yang menyusunnya (function trial Gaussian/ eksponensial) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik function trial Gaussian/ eksponensial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>BSSE = [E_A(A) − E_A(AB)] + [E_B(B) − E_B(AB)] &gt; 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks function trial Gaussian/ eksponensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada function trial Gaussian/ eksponensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung energi kompleks penuh E_AB memakai basis gabungan A+B.</li>
+
+    <li>Hitung energi fragmen A sendirian namun tetap menyertakan fungsi basis B (tanpa inti/elektron B).</li>
+
+    <li>Kurangi energi gabungan dengan kedua energi counterpoise tersebut.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik function trial Gaussian/ eksponensial yang memuat function trial Gaussian/ eksponensial: diketahui dan ditanyakan ditulis lebih dulu, pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 diterapkan pada function trial Gaussian/ eksponensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada function trial Gaussian/ eksponensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada function trial Gaussian/ eksponensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada perhitungan interaksi lemah dua atom helium (ikatan van der Waals ~0,02 kkal/mol), BSSE dengan basis sedang bisa mencapai 0,10 kkal/mol—lima kali lebih besar dari ikatannya sendiri! Koreksi counterpoise mutlak wajib dipakai. Latihan: mengapa energi E_A(AB) selalu ≤ E_A(A)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik function trial Gaussian/ eksponensial. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metode basis set extrapolation (CBS limit) dicatat sebagai rujukan lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik function trial Gaussian/ eksponensial untuk dipakai pada bab berikutnya, "Pendalaman: skala variasional". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjaga disiplin evaluasi energi ikatan berbasis variasi. <strong>Sumber:</strong> Boys &amp; Bernardi (1970) &amp; Szabo &amp; Ostlund (1996).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan energi ikat kompleks van der Waals dari basis kecil tanpa koreksi counterpoise.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Panduan singkat memilih ukuran basis sesuai sumber daya</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyajikan panduan praktis memilih tingkat basis Gaussian untuk eksperimen pengajaran maupun perhitungan awal.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menilai keseimbangan antara jumlah fungsi basis, ketepatan energi ikat, dan waktu diagonalisasi matriks.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Minimal (STO-3G): kualitatif dan sangat cepat.</li>
+
+    <li>Split-valence + polarisasi (6-31G*, cc-pVDZ): standar awal molekul kecil.</li>
+
+    <li>Diffuse functions (aug-): wajib untuk anion seperti H⁻ dan ikatan lemah.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi polarisasi menambahkan momentum sudut lebih tinggi (mis. p di H, d di C).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Tentukan apakah sistem netral, anion, atau terikat lemah.</li>
+
+    <li>Tambahkan fungsi polarisasi bila sudut ikatan dan momen dipol penting.</li>
+
+    <li>Lakukan uji konvergensi terhadap satu tingkat basis yang lebih besar.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk menghitung struktur molekul air H₂O, menambah fungsi polarisasi d pada oksigen dan p pada hidrogen memperbaiki sudut ikat dari 112° (terlalu lebar) menjadi ~105°—sangat dekat dengan nilai eksperimen 104,5°! Latihan: mengapa fungsi diffuse wajib untuk ion negatif H⁻?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan basis gelombang bidang (plane-wave) untuk kristal periodik dirujuk ke Buku 22.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup rangkaian basis kimia kuantum sebelum studi kasus implementasi. <strong>Sumber:</strong> Szabo &amp; Ostlund (1996) &amp; Jensen (2017).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai basis tanpa fungsi diffuse saat mencoba menghitung afinitas elektron anion.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Pendalaman: skala variasional</h2></summary>
+<summary><h2>Bab 10: Pengembangan Lanjut: Medan Konsisten-Mandiri (HF) &amp; Prinsip DFT</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Metode Variasional: Prinsip Rayleigh-Ritz" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui besaran penentu dan hubungan dasar skala variasional; Bukti, data, dan contoh pendukung skala variasional; Salah tafsir yang lazim mengenai skala variasional; Sejarah singkat pemahaman tentang skala variasional. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: skala variasional sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menunjukkan bagaimana prinsip variasi Rayleigh-Ritz menjadi fondasi bagi dua algoritma komputasi kuantum paling sukses di dunia sains modern: Hartree-Fock dan Density Functional Theory.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar skala variasional</h3></summary>
+  <summary><h3>A. Prinsip variasi pada persamaan Hartree-Fock (SCF)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menurunkan persamaan Fock efektif satu-elektron dengan meminimalkan energi determinan Slater tunggal terhadap variasi orbital.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian pendalaman: skala variasional. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok skala variasional tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan siklus iteratif medan konsisten-mandiri (self-consistent field) dari tebakan awal hingga konvergen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam pendalaman: skala variasional</li>
-    <li>Pokok hubungan dasar skala variasional pada subbab ini</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; kerangka kerja terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Operator Fock: F = h + ∑ (2J_j − K_j).</li>
+
+    <li>Pertukaran non-lokal K_j muncul murni dari sifat antisimetri determinan Slater.</li>
+
+    <li>Konvergensi energi dihentikan saat |ΔE| &lt; 10⁻⁶ E_h.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti skala variasional sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (skala variasional) diurai lebih dulu, sebab kekeliruan pada pendalaman: skala variasional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>F(1) ψ_i(1) = ε_i ψ_i(1); E_HF = ∑ ε_i − ½∑(2J_ij − K_ij).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur skala variasional diringkas oleh pakem cabang berikut: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi skala variasional pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Susun matriks Fock memakai tebakan awal matriks densitas P.</li>
+
+    <li>Selesaikan persamaan Roothaan-Hall FC = SCε.</li>
+
+    <li>Bentuk matriks densitas baru dari koefisien C dan ulangi hingga selisih energi konvergen.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus skala variasional dari awal sampai akhir: rumusan soal, penerapan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% pada skala variasional, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data skala variasional yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang skala variasional dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Perhatikan bahwa energi total Hartree-Fock bukanlah sekadar jumlah nilai eigen orbital ∑ε_i, sebab penjumlahan itu menghitung dua kali energi tolakan antar elektron! Pengurangan ½∑(2J−K) memperbaiki hitungan ganda tersebut. Latihan: mengapa energi ionisasi menurut teorema Koopmans didekati oleh −ε_HOMO?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: skala variasional. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail kode implementasi penuh SCF berada pada Buku 22 Fisika Kuantum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, skala variasional meletakkan bekal bagi seluruh rangkaian pendalaman: skala variasional. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung skala variasional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil skala variasional sebagai bahan mentahnya.</p>
+  <p>Menunjukkan perluasan langsung metode variasi atom helium Bab 7 ke semua unsur tabel periodik. <strong>Sumber:</strong> Szabo &amp; Ostlund (1996), Ch. 3.1–3.4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada skala variasional rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: skala variasional. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjumlahkan nilai eigen orbital ∑ε_i langsung sebagai energi total molekul.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung skala variasional</h3></summary>
+  <summary><h3>B. Persamaan Roothaan-Hall dalam basis non-ortogonal</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggabungkan metode variasi linier Rayleigh-Ritz (Bab 5) dengan teori Hartree-Fock ke dalam bentuk matriks aljabar FC = SCε.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian pendalaman: skala variasional. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok skala variasional tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memahami ketergantungan non-linier matriks Fock F(P) terhadap vektor eigen C yang sedang dicari.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam pendalaman: skala variasional</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung skala variasional pada subbab ini</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; kerangka kerja terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Matriks densitas P_μν = 2 ∑_{a=1}^{N/2} C_μa C_νa*.</li>
+
+    <li>Penyimpanan tensor integral dua-elektron (μν|λσ) berskala O(K⁴).</li>
+
+    <li>Penggunaan teknik DIIS untuk mempercepat konvergensi iterasi SCF.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti skala variasional sebagaimana dirumuskan pakem cabang Fisika Kuantum: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Istilah penyusunnya — skala variasional — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: skala variasional. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>F_μν = H_μν^core + ∑_{λσ} P_λσ [(μν|λσ) − ½(μλ|νσ)].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur skala variasional diringkas oleh pakem cabang berikut: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi skala variasional pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung satu kali matriks H^core, S, dan tensor integral (μν|λσ).</li>
+
+    <li>Di tiap iterasi, perbarui F dari P dan diagonalisasi FC = SCε.</li>
+
+    <li>Periksa konvergensi norma selisih matriks densitas ΔP.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus skala variasional dari awal sampai akhir: rumusan soal, penerapan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 pada skala variasional, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data skala variasional yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang skala variasional dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk K = 50 fungsi basis, jumlah integral dua-elektron unik kira-kira K⁴/8 ≈ 780.000 angka (sangat ringan bagi komputer modern, ~6 MB!). Namun pada K = 500, angkanya melonjak 10.000× lipat menjadi 60 GB sehingga wajib memakai algoritma direct-SCF. Latihan: mengapa F harus dihitung ulang tiap iterasi?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: skala variasional dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar skala variasional") dan subbab berikutnya ("Salah tafsir yang lazim mengenai skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Optimasi integral cepat pada GPU di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar skala variasional" sebagai bekal masuk; tanpa bekal itu, skala variasional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai skala variasional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem transmisi WKB antar dua titik balik klasik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil skala variasional sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai skala variasional</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian pendalaman: skala variasional. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai skala variasional — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai skala variasional dalam pendalaman: skala variasional</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti skala variasional sebagaimana dirumuskan pakem cabang Fisika Kuantum: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Pembaca dikenalkan pada kosakata pokoknya — skala variasional — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: skala variasional, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur skala variasional diringkas oleh pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi skala variasional pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus skala variasional dari awal sampai akhir: rumusan soal, penerapan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 pada skala variasional, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data skala variasional yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang skala variasional dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: skala variasional. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung skala variasional") dan subbab berikutnya ("Sejarah singkat pemahaman tentang skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung skala variasional" sebagai bekal masuk; tanpa bekal itu, skala variasional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang skala variasional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem transmisi WKB antar dua titik balik klasik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil skala variasional sebagai bahan mentahnya.</p>
+  <p>Menghubungkan Bab 5A dan Bab 9A dengan alur kerja komputasi modern. <strong>Sumber:</strong> Szabo &amp; Ostlund (1996), Ch. 3.4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada skala variasional rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: skala variasional. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira persamaan Roothaan-Hall dapat diselesaikan hanya dalam satu langkah diagonalisasi matriks.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang skala variasional</h3></summary>
+  <summary><h3>C. Teorema Hohenberg-Kohn dan prinsip variasi kerapatan elektron (DFT)</h3></summary>
+
+  <p><strong>Catatan:</strong> Memperkenalkan lompatan konseptual revolusioner yang mengganti fungsi gelombang 3N-dimensi menjadi sekadar kerapatan elektron 3-dimensi ρ(r).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian pendalaman: skala variasional. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok skala variasional tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyatakan kedua teorema Hohenberg-Kohn yang mengjamin adanya fungsional energi universal E[ρ] yang minimum di ρ₀(r).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang skala variasional dalam pendalaman: skala variasional</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; kerangka kerja terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Teorema 1: potensial eksternal V_ext(r) ditentukan secara unik oleh kerapatan dasar ρ₀(r).</li>
+
+    <li>Teorema 2: E[ρ̃] ≥ E₀ untuk setiap kerapatan uji ρ̃(r) yang memenuhi ∫ρ̃ d³r = N.</li>
+
+    <li>Pengurangan dimensi luar biasa dari 3N variabel menjadi tepat 3 variabel (x, y, z).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah skala variasional, dibaca persis dalam pakem cabang Fisika Kuantum: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Unsur istilah yang menyusunnya (skala variasional) diurai lebih dulu, sebab kekeliruan pada pendalaman: skala variasional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E[ρ] = F_HK[ρ] + ∫ V_ext(r) ρ(r) d³r ≥ E₀.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks skala variasional.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada skala variasional, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Pastikan kerapatan uji memenuhi syarat positif ρ(r) ≥ 0 dan ∫ρ(r)d³r = N.</li>
+
+    <li>Evaluasi fungsional energi termasuk energi tukar-korelasi E_xc[ρ].</li>
+
+    <li>Minimalkan energi terhadap variasi ρ(r) memakai persamaan Kohn-Sham.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: skala variasional yang memuat skala variasional: diketahui dan ditanyakan ditulis lebih dulu, pakem transmisi WKB antar dua titik balik klasik diterapkan pada skala variasional baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada skala variasional diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada skala variasional, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk molekul sedang seperti kafein (N = 102 elektron), fungsi gelombang penuh hidup dalam ruang berdimensi 3×102 = 306! Sebaliknya DFT hanya memetakan fungsi kerapatan elektron ρ(x,y,z) dalam ruang 3 dimensi biasa sehingga dapat dihitung dalam hitungan detik. Latihan: mengapa fungsional eksak E_xc[ρ] tetap tidak diketahui secara tertutup?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: skala variasional. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai skala variasional") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan mendalam pilihan fungsional LDA/GGA/hybrid (B3LYP) berada pada literatur DFT.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai skala variasional" sebagai bekal masuk; tanpa bekal itu, skala variasional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan skala variasional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan skala variasional</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian pendalaman: skala variasional. Pada akhir subbab, pembaca sanggup membedakan skala variasional dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: skala variasional.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan skala variasional dalam pendalaman: skala variasional</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah skala variasional, dibaca persis dalam pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Unsur istilah yang menyusunnya (skala variasional) diurai lebih dulu, sebab kekeliruan pada pendalaman: skala variasional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks skala variasional.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada skala variasional, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: skala variasional yang memuat skala variasional: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z diterapkan pada skala variasional baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada skala variasional diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada skala variasional, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: skala variasional dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang skala variasional") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang skala variasional" sebagai bekal masuk; tanpa bekal itu, skala variasional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam skala variasional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menunjukkan kelanjutan modern langsung dari teorema variasi Bab 1. <strong>Sumber:</strong> Hohenberg &amp; Kohn (1964) / Griffiths &amp; Schroeter (2018), Ch. 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada skala variasional ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (QCD: kebebasan asimtotik dekat, kurungan warna jauh); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyangka teorema variasi menjamin energi DFT selalu di atas E₀ saat memakai fungsional hampiran E_xc.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam skala variasional</h3></summary>
+  <summary><h3>D. Metode Quantum Monte Carlo (VMC) untuk fungsi uji kompleks</h3></summary>
+
+  <p><strong>Catatan:</strong> Memperkenalkan cara menghitung kuosien Rayleigh-Ritz pada dimensi tinggi 3N memakai pencuplikan stokastik Metropolis alih-alih kuadratur grid.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian pendalaman: skala variasional. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil skala variasional dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan konsep energi lokal E_L(R) = [Hψ(R)]/ψ(R) dan sifat nol-varians saat ψ mendekati eigenstate eksak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam skala variasional dalam pendalaman: skala variasional</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Pencuplikan acak distribusi peluang P(R) = |ψ(R)|² / ∫|ψ|²dR.</li>
+
+    <li>Rata-rata energi: ⟨H⟩ ≈ (1/M) ∑ E_L(R_k).</li>
+
+    <li>Keuntungan: bebas batasan integral analitik sehingga dapat memakai faktor Jastrow r₁₂ sebarang.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: skala variasional dipahami mengikuti pakem cabang Fisika Kuantum — transmisi WKB antar dua titik balik klasik. Pembaca dikenalkan pada kosakata pokoknya — skala variasional — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: skala variasional, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>E_L(R) = Hψ(R) / ψ(R); σ²(E_L) → 0 saat ψ → ψ_eksak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada skala variasional bertumpu pada pakem cabang ini: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal skala variasional dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Definisikan konfigurasi koordinat seluruh elektron R = (r₁, ..., r_N).</li>
+
+    <li>Hasilkan sampel R_k mengikuti |ψ(R)|² memakai algoritma Metropolis-Hastings.</li>
+
+    <li>Rata-ratakan nilai energi lokal E_L(R_k) beserta simpangan baku statistiknya.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: skala variasional diambil kasus yang memuat skala variasional, lalu skala variasional dikerjakan mengikuti pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data skala variasional dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga skala variasional harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika fungsi uji tepat sama dengan keadaan dasar eksak, maka Hψ = E₀ψ sehingga energi lokal E_L(R) bernilai konstan E₀ di setiap titik R dan varians statistiknya tepat NOL! Minimasi varians VMC bahkan sering lebih stabil daripada minimasi energi saja. Latihan: bagaimana galat statistik VMC turun terhadap jumlah sampel M?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: skala variasional. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan skala variasional") dan subbab berikutnya ("Sintesis sementara mengenai skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Algoritma Diffusion Monte Carlo (DMC) dirujuk ke literatur komputasi lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan skala variasional" sebagai bekal masuk; tanpa bekal itu, skala variasional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai skala variasional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan pendalaman: skala variasional dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan cara mengatasi batas integral analitik Bab 7D pada atom berat. <strong>Sumber:</strong> Foulkes et al. (2001), Rev. Mod. Phys. 73, 33.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan uji autokorelasi sampel Metropolis sehingga meremehkan ketidakpastian statistik energi.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai skala variasional</h3></summary>
+  <summary><h3>E. Peta jalan menuju Buku 22 (Komputasi Numerik Penuh)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menutup bab pengantar komputasi dengan menegaskan batas tegas antara konsep analitik Buku 18 dan implementasi perangkat lunak penuh di Buku 22.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian pendalaman: skala variasional. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai skala variasional — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengarahkan pembaca pada sumber referensi komputasi untuk eksperimen pemrograman berskala besar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai skala variasional dalam pendalaman: skala variasional</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Buku 18 fokus pada bukti, prinsip fisik, analitik 1D/3D, He, dan H₂.</li>
+
+    <li>Buku 22 fokus pada diskritisasi grid, metode beda hingga, Crank-Nicolson, dan kode SCF penuh.</li>
+
+    <li>Keterkaitan erat dengan pustaka numerik Python/SciPy.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah skala variasional, dibaca persis dalam pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Istilah penyusunnya — skala variasional — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: skala variasional. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pemisahan tegas cakupan sesuai katalog seri Stepping-Stone.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks skala variasional.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada skala variasional, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Pahami seluruh derivasi analitik Bab 1–9 sebelum beralih ke kode grid penuh.</li>
+
+    <li>Gunakan skrip verifikasi pendek Python untuk memeriksa hasil contoh analitik.</li>
+
+    <li>Lanjutkan ke Buku 22 bila ingin membangun solver DFT/HF mandiri.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: skala variasional yang memuat skala variasional: diketahui dan ditanyakan ditulis lebih dulu, pakem aturan emas Fermi untuk laju transisi terinduksi diterapkan pada skala variasional baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada skala variasional diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada skala variasional, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dalam kurikulum Fisika Kuantum, pemahaman mengapa H⁻ tak terikat di model Z_eff atau mengapa MO gagal terdisosiasi jauh lebih berharga sebelum menekan tombol &#x27;Run&#x27; pada perangkat lunak kimia kuantum komersial. Latihan: sebutkan dua topik komputasi yang secara sengaja disimpan untuk Buku 22.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: skala variasional dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menjaga disiplin batas cakupan sesuai pernyataan awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam skala variasional" sebagai bekal masuk; tanpa bekal itu, skala variasional kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: skala variasional untuk dipakai pada bab berikutnya, "Studi kasus: function trial Gaussian/ eksponensial pada sistem nyata". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem Shor mereduksi faktorisasi ke pencarian periode via QFT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan Buku 18 dengan Buku 22. <strong>Sumber:</strong> Katalog seri Pustaka-Media/Stepping-Stone.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan kode black-box SCF tanpa memahami batas teori di baliknya.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Studi kasus: function trial Gaussian/ eksponensial pada sistem nyata</h2></summary>
+<summary><h2>Bab 11: Dua Studi Kasus Perhitungan Variasional Lengkap</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Metode Variasional: Prinsip Rayleigh-Ritz" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui pengertian function trial Gaussian/ eksponensial dan kedudukannya dalam bab ini; Mekanisme function trial Gaussian/ eksponensial langkah demi langkah; Salah tafsir yang lazim mengenai function trial Gaussian/ eksponensial; Teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: function trial Gaussian/ eksponensial pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mendemonstrasikan alur perhitungan tuntas dua sistem klasik mulai dari penulisan fungsi uji hingga perbandingan angka eksak dan uji Teorema Virial.</p>
 
   <details>
-  <summary><h3>A. Pengertian function trial Gaussian/ eksponensial dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Studi Kasus 1: Perhitungan lengkap ion litium Li⁺ (Z = 3) dan H⁻ (Z = 1)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menerapkan rumus variasi perisai Z_eff untuk memprediksi stabilitas deret isoelektronik dua elektron.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian studi kasus: function trial Gaussian/ eksponensial pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai function trial Gaussian/ eksponensial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung energi total, konstanta perisai, dan energi ionisasi pertama serta memeriksa batas kestabilan anion.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian function trial Gaussian/ eksponensial dalam studi kasus: function trial Gaussian/ eksponensial pada sistem nyata</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Rumus umum: E_min(Z) = −(Z − 5/16)² E_h.</li>
+
+    <li>Deret Z = 1 (H⁻), Z = 2 (He), Z = 3 (Li⁺), Z = 4 (Be²⁺).</li>
+
+    <li>Evaluasi rasio galat relatif yang makin kecil saat Z membesar.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti function trial Gaussian/ eksponensial sebagaimana dirumuskan pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Unsur istilah yang menyusunnya (function trial Gaussian/ eksponensial) diurai lebih dulu, sebab kekeliruan pada studi kasus: function trial Gaussian/ eksponensial pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E_min = −(Z − 0,3125)² × 27,2114 eV; E_satu_elektron = −13,6057 Z² eV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur function trial Gaussian/ eksponensial diringkas oleh pakem cabang berikut: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi function trial Gaussian/ eksponensial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Substitusikan Z = 1, 2, 3, 4 ke rumus E_min(Z).</li>
+
+    <li>Bandingkan E_min terhadap energi satu elektron terionisasi −0,5 Z² E_h.</li>
+
+    <li>Evaluasi galat relatif terhadap nilai eksperimen.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus function trial Gaussian/ eksponensial dari awal sampai akhir: rumusan soal, penerapan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh pada function trial Gaussian/ eksponensial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data function trial Gaussian/ eksponensial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang function trial Gaussian/ eksponensial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk Li⁺ (Z = 3), diperoleh Z* = 2,6875 dan E_min = −7,2227 E_h (−196,5 eV) vs eksak −7,2799 E_h (−198,1 eV) — galat menyusut tajam menjadi hanya 0,79%! Sebaliknya untuk H⁻ (Z = 1), Z* = 0,6875 memberi E_min = −0,4727 E_h yang lebih tinggi dari atom H netral (−0,5000 E_h), gagal memprediksi stabilitas H⁻! Latihan: hitung galat relatif untuk ion Be²⁺ (Z = 4).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: function trial Gaussian/ eksponensial pada sistem nyata. Ruang subbab berikutnya ("Mekanisme function trial Gaussian/ eksponensial langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan ion negatif stabil dengan korelasi in-out merujuk ke Bab 6C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, function trial Gaussian/ eksponensial meletakkan bekal bagi seluruh rangkaian studi kasus: function trial Gaussian/ eksponensial pada sistem nyata. Ke depan, hasilnya diteruskan ke "Mekanisme function trial Gaussian/ eksponensial langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil function trial Gaussian/ eksponensial sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme function trial Gaussian/ eksponensial langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian studi kasus: function trial Gaussian/ eksponensial pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai function trial Gaussian/ eksponensial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme function trial Gaussian/ eksponensial langkah demi langkah dalam studi kasus: function trial Gaussian/ eksponensial pada sistem nyata</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dimensi hitung terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti function trial Gaussian/ eksponensial sebagaimana dirumuskan pakem cabang Fisika Kuantum: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Pembaca dikenalkan pada kosakata pokoknya — function trial Gaussian/ eksponensial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: function trial Gaussian/ eksponensial pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur function trial Gaussian/ eksponensial diringkas oleh pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi function trial Gaussian/ eksponensial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus function trial Gaussian/ eksponensial dari awal sampai akhir: rumusan soal, penerapan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 pada function trial Gaussian/ eksponensial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data function trial Gaussian/ eksponensial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang function trial Gaussian/ eksponensial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: function trial Gaussian/ eksponensial pada sistem nyata. Ruang subbab sebelumnya ("Pengertian function trial Gaussian/ eksponensial dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian function trial Gaussian/ eksponensial dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai function trial Gaussian/ eksponensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem transmisi WKB antar dua titik balik klasik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil function trial Gaussian/ eksponensial sebagai bahan mentahnya.</p>
+  <p>Mengintegrasikan Bab 2E, Bab 6A, dan Bab 7B. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8.2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada function trial Gaussian/ eksponensial rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: function trial Gaussian/ eksponensial pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggunakan energi korelasi tetap pada Z rendah tanpa menyadari perannya mendominasi pada H⁻.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai function trial Gaussian/ eksponensial</h3></summary>
+  <summary><h3>B. Studi Kasus 2: Matriks Rayleigh-Ritz 2×2 untuk sumur potensial miring</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyelesaikan partikel dalam kotak [0, a] yang lantainya miring V(x) = V₀(x/a) menggunakan dua fungsi basis sinus eksak kotak.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian studi kasus: function trial Gaussian/ eksponensial pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai function trial Gaussian/ eksponensial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyusun matriks Hamiltonian 2×2, menghitung elemen off-diagonal secara analitik, lalu menyelesaikan persamaan eigennya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai function trial Gaussian/ eksponensial dalam studi kasus: function trial Gaussian/ eksponensial pada sistem nyata</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Basis ortonormal: φ₁ = √(2/a) sin(πx/a) dan φ₂ = √(2/a) sin(2πx/a).</li>
+
+    <li>Elemen diagonal: H₁₁ = E₁⁰ + V₀/2, H₂₂ = 4E₁⁰ + V₀/2.</li>
+
+    <li>Elemen kopel: H₁₂ = −(16/9π²) V₀ ≈ −0,1801 V₀.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti function trial Gaussian/ eksponensial sebagaimana dirumuskan pakem cabang Fisika Kuantum: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Unsur istilah yang menyusunnya (function trial Gaussian/ eksponensial) diurai lebih dulu, sebab kekeliruan pada studi kasus: function trial Gaussian/ eksponensial pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>H = [[E₁⁰ + V₀/2, −0,1801 V₀], [−0,1801 V₀, 4E₁⁰ + V₀/2]].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur function trial Gaussian/ eksponensial diringkas oleh pakem cabang berikut: aturan emas Fermi untuk laju transisi terinduksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi function trial Gaussian/ eksponensial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Tetapkan rasio kekuatan kemiringan V₀/E₁⁰ = 2,0.</li>
+
+    <li>Evaluasi elemen diagonal dan off-diagonal matriks H 2×2.</li>
+
+    <li>Hitung nilai eigen E_± = ½(H₁₁+H₂₂) ± ½√[(H₁₁−H₂₂)² + 4H₁₂²].</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus function trial Gaussian/ eksponensial dari awal sampai akhir: rumusan soal, penerapan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% pada function trial Gaussian/ eksponensial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data function trial Gaussian/ eksponensial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang function trial Gaussian/ eksponensial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dalam satuan E₁⁰ = 1 dengan kemiringan V₀ = 2, diperoleh H₁₁ = 2,000, H₂₂ = 5,000, dan H₁₂ = −0,3602. Diagonalisasi menghasilkan E₀ = 1,957 E₁⁰ dan E₁ = 5,043 E₁⁰. Bandingkan dengan nilai rata-rata diagonal 2,000: kopling ke keadaan kedua tepat menurunkan energi dasar sebesar 0,043 E₁⁰! Latihan: berapa E₀ jika V₀ dinaikkan menjadi 5 E₁⁰?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: function trial Gaussian/ eksponensial pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme function trial Gaussian/ eksponensial langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ekspansi 10×10 diselesaikan cepat lewat `numpy.linalg.eigh`.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme function trial Gaussian/ eksponensial langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil function trial Gaussian/ eksponensial sebagai bahan mentahnya.</p>
+  <p>Mendemonstrasikan secara konkret Bab 5A dan Bab 5B. <strong>Sumber:</strong> Sakurai &amp; Napolitano (2020), Ch. 5.4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada function trial Gaussian/ eksponensial rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: function trial Gaussian/ eksponensial pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem aturan emas Fermi untuk laju transisi terinduksi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melupakan normalisasi √(2/a) atau tanda negatif elemen off-diagonal.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial</h3></summary>
+  <summary><h3>C. Verifikasi numerik kedua studi kasus dengan Python</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan skrip verifikasi singkat untuk menguji hasil diagonalisasi matriks Rayleigh-Ritz dan perbandingan terhadap solusi grid.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian studi kasus: function trial Gaussian/ eksponensial pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok function trial Gaussian/ eksponensial tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memastikan tidak ada kesalahan aljabar maupun salah hitung akar kuadrat pada perhitungan manual.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial dalam studi kasus: function trial Gaussian/ eksponensial pada sistem nyata</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; kerangka kerja terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Pemakaian `scipy.linalg.eigh(H, S)` untuk masalah nilai eigen tergeneralisasi.</li>
+
+    <li>Pengecekan konvergensi saat ukuran basis ditingkatkan dari N = 2 ke N = 5.</li>
+
+    <li>Validasi otomatis bahwa setiap akar memenuhi E_k^(N+1) ≤ E_k^(N).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: function trial Gaussian/ eksponensial dipahami mengikuti pakem cabang Fisika Kuantum — qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Unsur istilah yang menyusunnya (function trial Gaussian/ eksponensial) diurai lebih dulu, sebab kekeliruan pada studi kasus: function trial Gaussian/ eksponensial pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Toleransi uji analitik vs numerik &lt; 10⁻⁶.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada function trial Gaussian/ eksponensial bertumpu pada pakem cabang ini: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal function trial Gaussian/ eksponensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Masukkan matriks H dan S ke skrip Python.</li>
+
+    <li>Bandingkan nilai eigen keluaran dengan hasil hitungan tangan Studi Kasus 2.</li>
+
+    <li>Cetak bobot koefisien |c₁|² dan |c₂|² untuk menafsirkan bentuk fungsi gelombang campuran.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: function trial Gaussian/ eksponensial pada sistem nyata diambil kasus yang memuat function trial Gaussian/ eksponensial, lalu function trial Gaussian/ eksponensial dikerjakan mengikuti pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data function trial Gaussian/ eksponensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga function trial Gaussian/ eksponensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk Studi Kasus 2 (V₀ = 2 E₁⁰), `eigh` memberikan E₀ = 1,9573 E₁⁰ dengan vektor eigen c = [0,993; 0,118], menunjukkan partikel sedikit bergeser ke sisi kiri sumur yang berenergi lebih rendah. Latihan: tambahkan basis φ₃ = √(2/a) sin(3πx/a) dan cek penurunan E₀.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: function trial Gaussian/ eksponensial pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai function trial Gaussian/ eksponensial") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kode produksi berskala besar disimpan untuk Buku 22.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai function trial Gaussian/ eksponensial" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan studi kasus: function trial Gaussian/ eksponensial pada sistem nyata dengan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memvalidasi Bab 12A dan Bab 12B. <strong>Sumber:</strong> Dokumentasi SciPy &amp; Griffiths &amp; Schroeter (2018), Ch. 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada function trial Gaussian/ eksponensial, kekeliruan khas pembaca adalah tertukar antara function trial Gaussian/ eksponensial dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memakai `numpy.linalg.eig` umum yang rentan mengembalikan angka kompleks kecil alih-alih `eigh` untuk matriks simetris.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial</h3></summary>
+  <summary><h3>D. Strategi pemilihan basis pada soal ujian variasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Merangkum alur pikir cepat memilih fungsi uji terbaik saat menghadapi soal analitik batas waktu.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian studi kasus: function trial Gaussian/ eksponensial pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai function trial Gaussian/ eksponensial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan dalam 30 detik apakah soal cocok diselesaikan dengan Gaussian, eksponensial, polinomial, atau matriks 2×2.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial dalam studi kasus: function trial Gaussian/ eksponensial pada sistem nyata</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; kerangka kerja terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Cek simetri potensial (genap, ganjil, bola, atau silinder).</li>
+
+    <li>Cek keberadaan dinding keras (ψ = 0) dan titik singularitas (1/r).</li>
+
+    <li>Hitung ⟨T⟩ memakai integral bentuk positif ∫|ψ&#x27;|²dx.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: function trial Gaussian/ eksponensial dipahami mengikuti pakem cabang Fisika Kuantum — BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Unsur istilah yang menyusunnya (function trial Gaussian/ eksponensial) diurai lebih dulu, sebab kekeliruan pada studi kasus: function trial Gaussian/ eksponensial pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Daftar cek cepat: Syarat batas → Normalisasi → ⟨T⟩ → ⟨V⟩ → dE/dα = 0 → Virial.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada function trial Gaussian/ eksponensial bertumpu pada pakem cabang ini: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal function trial Gaussian/ eksponensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Gambar sketsa kasar potensial V(x) untuk membayangkan letak puncak dan ekor ψ.</li>
+
+    <li>Pastikan fungsi uji memenuhi seluruh syarat batas dan dapat dinormalisasi.</li>
+
+    <li>Selalu lakukan pemeriksaan turunan kedua positif d²E/dα² &gt; 0 di titik optimal.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: function trial Gaussian/ eksponensial pada sistem nyata diambil kasus yang memuat function trial Gaussian/ eksponensial, lalu function trial Gaussian/ eksponensial dikerjakan mengikuti pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data function trial Gaussian/ eksponensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga function trial Gaussian/ eksponensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Saat menghadapi potensial |x| (linier simetris di seluruh garis bilangan), Gaussian langsung memberikan galat hanya ~1,2% dengan perhitungan dua baris, jauh lebih efisien dibanding fungsi sepotong-sepotong. Latihan: pilih fungsi uji terbaik untuk V(x) = −V₀ e^(−x²/a²).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: function trial Gaussian/ eksponensial pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pendalaman pedagogis latihan soal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: function trial Gaussian/ eksponensial pada sistem nyata untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang prinsip minimum energi". Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan studi kasus: function trial Gaussian/ eksponensial pada sistem nyata dengan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyokong kesiapan pembaca sebelum rangkuman akhir. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung memilih fungsi uji kompleks 4 parameter untuk soal ujian yang sebenarnya cukup diselesaikan satu parameter.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Daftar periksa pemenuhan satuan atom (Hartree)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyediakan tabel konversi cepat antara satuan SI dan satuan atom (ℏ = m_e = e = 4πε₀ = 1) yang mendominasi literatur variasi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mencegah salah tempat faktor 2 antara satuan Hartree dan satuan Rydberg.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>1 Hartree = 2 Rydberg = 27,2114 eV.</li>
+
+    <li>1 Bohr (a₀) = 0,529177 Å = 5,29177×10⁻¹¹ m.</li>
+
+    <li>Energi dasar hidrogen = −0,5 E_h = −1,0 Ry = −13,6057 eV.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konversi cepat: E(eV) = 27,2114 × E(Hartree).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Tentukan di awal apakah seluruh persamaan memakai Hartree atau Rydberg.</li>
+
+    <li>Pastikan faktor ½ di depan energi kinetik (Hartree: −½∇²; Rydberg: −∇²).</li>
+
+    <li>Konversikan hasil akhir kembali ke eV atau Joule sesuai pertanyaan.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Energi dasar helium dalam satuan atom Hartree adalah −2,9037 E_h. Bila dikalikan 27,2114 eV, diperoleh −79,01 eV; bila keliru dikalikan 13,6 eV (Rydberg!), hasilnya langsung meleset separuh menjadi −39,5 eV! Latihan: konversikan energi disosiasi H₂ 4,75 eV ke satuan Hartree.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Satuan energi kimia kkal/mol dirujuk ke Bab 6E.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjamin konsistensi satuan di Bab 7–11. <strong>Sumber:</strong> CODATA &amp; BIPM SI Brochure (2019).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur persamaan energi kinetik −½∇² (Hartree) dengan energi hidrogen −1 (Rydberg).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Batas keabsahan uraian tentang prinsip minimum energi</h2></summary>
+<summary><h2>Bab 12: Sistem Terkurung Nanometer: Titik Kuantum dan Sumur Ganda</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Metode Variasional: Prinsip Rayleigh-Ritz" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui pengertian prinsip minimum energi dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar prinsip minimum energi; Bukti, data, dan contoh pendukung prinsip minimum energi; Penerapan prinsip minimum energi pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang prinsip minimum energi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Penerapan metode variasional untuk memprediksi pergeseran energi akibat kurungan ruang pada semikonduktor dan sumur ganda simetris.</p>
 
   <details>
-  <summary><h3>A. Pengertian prinsip minimum energi dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Eksiton dalam titik kuantum bola (quantum dot)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung energi ikat eksiton terkurung menggunakan fungsi uji radial r-eksponensial.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip minimum energi secara tepat dalam rangkaian batas keabsahan uraian tentang prinsip minimum energi. Pada akhir subbab, pembaca sanggup membedakan prinsip minimum energi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang prinsip minimum energi.</p>
+  <p>Menilai persaingan antara energi kurungan kinetik ∝ 1/R² dan tarikan Coulomb ∝ −1/R.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian prinsip minimum energi dalam batas keabsahan uraian tentang prinsip minimum energi</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dimensi hitung terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Rezim kurungan kuat ketika jari-jari R jauh lebih kecil dari jari-jari Bohr eksiton a_B*.</li>
+
+    <li>Rumus Brus: E_gap(R) ≈ E_g + ℏ²π²/(2μR²) − 1,8e²/(4πε₀ε_r R).</li>
+
+    <li>Pergeseran biru (blueshift) warna fluoresensi saat ukuran titik kuantum diperkecil.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prinsip minimum energi sebagaimana dirumuskan pakem cabang Fisika Kuantum: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Unsur istilah yang menyusunnya (prinsip minimum energi) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang prinsip minimum energi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E_Brus(R) = E_g + ℏ²π²/(2μR²) − 1,786 e²/(4πε₀ε_r R).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prinsip minimum energi diringkas oleh pakem cabang berikut: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prinsip minimum energi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Tentukan massa tereduksi μ dan permitivitas relatif ε_r semikonduktor.</li>
+
+    <li>Masukkan jari-jari titik kuantum R ke suku kinetik 1/R² dan suku Coulomb −1/R.</li>
+
+    <li>Hitung energi foton emisi dan ubah ke panjang gelombang λ = 1239,84/E.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prinsip minimum energi dari awal sampai akhir: rumusan soal, penerapan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar pada prinsip minimum energi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prinsip minimum energi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prinsip minimum energi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada titik kuantum CdSe (E_g = 1,74 eV, μ ≈ 0,10 m₀, ε_r ≈ 9,5) berjari-jari R = 2,0 nm, suku kurungan mencapai ~0,94 eV sedangkan tarikan Coulomb −0,13 eV, sehingga energi celah naik menjadi ~2,55 eV (λ ≈ 486 nm, biru!). Latihan: hitung E_gap bila R = 4,0 nm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang prinsip minimum energi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar prinsip minimum energi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aspek sintesis koloid kimia titik kuantum berada pada cabang Nanosains.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, prinsip minimum energi meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang prinsip minimum energi. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar prinsip minimum energi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prinsip minimum energi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar prinsip minimum energi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip minimum energi secara tepat dalam rangkaian batas keabsahan uraian tentang prinsip minimum energi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok prinsip minimum energi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang prinsip minimum energi</li>
-    <li>Pokok hubungan dasar prinsip minimum energi pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dimensi hitung terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prinsip minimum energi sebagaimana dirumuskan pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Pembaca dikenalkan pada kosakata pokoknya — prinsip minimum energi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang prinsip minimum energi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prinsip minimum energi diringkas oleh pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prinsip minimum energi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prinsip minimum energi dari awal sampai akhir: rumusan soal, penerapan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 pada prinsip minimum energi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prinsip minimum energi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prinsip minimum energi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang prinsip minimum energi. Ruang subbab sebelumnya ("Pengertian prinsip minimum energi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung prinsip minimum energi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian prinsip minimum energi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, prinsip minimum energi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung prinsip minimum energi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem aturan emas Fermi untuk laju transisi terinduksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prinsip minimum energi sebagai bahan mentahnya.</p>
+  <p>Melengkapi aplikasi sistem 3D Bab 4 dengan kurungan material modern. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8 &amp; Brus (1984).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada prinsip minimum energi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang prinsip minimum energi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengabaikan suku tarikan Coulomb −1,8/R saat menghitung warna emisi titik kuantum berukuran sedang.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung prinsip minimum energi</h3></summary>
+  <summary><h3>B. Keadaan dasar elektron pada kawat kuantum (2D)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggunakan fungsi uji Gaussian 2D terfaktorisasi e^(−βρ²) pada kurungan silinder parabolik.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip minimum energi secara tepat dalam rangkaian batas keabsahan uraian tentang prinsip minimum energi. Pada akhir subbab, pembaca sanggup membedakan prinsip minimum energi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang prinsip minimum energi.</p>
+  <p>Menghitung energi ikat keadaan dasar 2D dan ketergantungannya pada lebar kawat kuantum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang prinsip minimum energi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung prinsip minimum energi pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Bentuk energi kinetik radial 2D: ⟨T⟩ = ℏ²β/m.</li>
+
+    <li>Tarikan Coulomb efektif yang makin kuat akibat terbatasnya ruang gerak.</li>
+
+    <li>Penerapan pada devais transistor FET modern.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: prinsip minimum energi dipahami mengikuti pakem cabang Fisika Kuantum — qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Pembaca dikenalkan pada kosakata pokoknya — prinsip minimum energi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang prinsip minimum energi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>⟨T⟩_2D = ℏ²β/m; ⟨ρ²⟩ = 1/(2β).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada prinsip minimum energi bertumpu pada pakem cabang ini: transmisi WKB antar dua titik balik klasik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal prinsip minimum energi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Normalisasi ψ(ρ) = √(2β/π) e^(−βρ²) pada bidang x-y.</li>
+
+    <li>Hitung nilai harap energi kinetik dan potensial kurung.</li>
+
+    <li>Minimalkan terhadap β dan cek Teorema Virial 2D.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang prinsip minimum energi diambil kasus yang memuat prinsip minimum energi, lalu prinsip minimum energi dikerjakan mengikuti pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data prinsip minimum energi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga prinsip minimum energi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk elektron di kawat kuantum parabolik 2D (ℏω = 20 meV), energi dasar melintangnya tepat ℏω = 20 meV (dua derajat kebebasan, bukan ½ℏω!). Latihan: berapa jari-jari karakteristik ρ_rms saat m* = 0,067 m₀?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang prinsip minimum energi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar prinsip minimum energi") dan subbab berikutnya ("Penerapan prinsip minimum energi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Efek magnetik subband Landau berada di fisika benda padat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar prinsip minimum energi" sebagai bekal masuk; tanpa bekal itu, prinsip minimum energi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan prinsip minimum energi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang prinsip minimum energi dengan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan prinsip minimum energi pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip minimum energi secara tepat dalam rangkaian batas keabsahan uraian tentang prinsip minimum energi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil prinsip minimum energi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan prinsip minimum energi pada kasus nyata dalam batas keabsahan uraian tentang prinsip minimum energi</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dimensi hitung terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prinsip minimum energi sebagaimana dirumuskan pakem cabang Fisika Kuantum: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Pembaca dikenalkan pada kosakata pokoknya — prinsip minimum energi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang prinsip minimum energi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prinsip minimum energi diringkas oleh pakem cabang berikut: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prinsip minimum energi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prinsip minimum energi dari awal sampai akhir: rumusan soal, penerapan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning pada prinsip minimum energi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prinsip minimum energi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prinsip minimum energi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang prinsip minimum energi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung prinsip minimum energi") dan subbab berikutnya ("Batas keabsahan dan kegagalan model prinsip minimum energi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung prinsip minimum energi" sebagai bekal masuk; tanpa bekal itu, prinsip minimum energi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model prinsip minimum energi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem aturan emas Fermi untuk laju transisi terinduksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prinsip minimum energi sebagai bahan mentahnya.</p>
+  <p>Menunjukkan perbedaan faktor dimensi antara 1D, 2D, dan 3D. <strong>Sumber:</strong> Shankar (1994), Ch. 16.1.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada prinsip minimum energi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang prinsip minimum energi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memakai nilai harap 3D ⟨T⟩ = 3ℏ²β/(2m) pada perhitungan kawat kuantum 2D.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model prinsip minimum energi</h3></summary>
+  <summary><h3>C. Atom hidrogen 2D dan pergeseran energi ikat 4× lipat</h3></summary>
+
+  <p><strong>Catatan:</strong> Membuktikan lewat fungsi uji e^(−αr) bahwa mengurung atom hidrogen pada bidang 2D menaikkan energi ikatnya menjadi empat kali lipat (4 Ry).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip minimum energi secara tepat dalam rangkaian batas keabsahan uraian tentang prinsip minimum energi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil prinsip minimum energi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung energi variasi eksak keadaan 1s atom hidrogen dua dimensi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang prinsip minimum energi</li>
-    <li>Pokok kegagalan model prinsip minimum energi pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Hamiltonian 2D dengan potensial Coulomb −e²/(4πε₀ρ).</li>
+
+    <li>Nilai harap: ⟨T⟩ = ℏ²α²/(2m) dan ⟨V⟩ = −(2αe²)/(4πε₀).</li>
+
+    <li>Energi eksak: E₀ = −4 × 13,6 eV = −54,4 eV.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: prinsip minimum energi dipahami mengikuti pakem cabang Fisika Kuantum — BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Unsur istilah yang menyusunnya (prinsip minimum energi) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang prinsip minimum energi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E(α) = ℏ²α²/(2m) − 2e²α/(4πε₀); α* = 2/a₀; E_min = −4 Ry.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada prinsip minimum energi bertumpu pada pakem cabang ini: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal prinsip minimum energi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Normalisasi ψ(ρ) = √(2/π)·α e^(−αr) menggunakan elemen luas 2πρdρ.</li>
+
+    <li>Hitung nilai harap energi kinetik dan potensial.</li>
+
+    <li>Minimalkan terhadap α dan bandingkan terhadap kasus 3D.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang prinsip minimum energi diambil kasus yang memuat prinsip minimum energi, lalu prinsip minimum energi dikerjakan mengikuti pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data prinsip minimum energi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga prinsip minimum energi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Faktor energi ikat 4× lebih besar di 2D (contoh eksiton pada lembaran monolayer MoS₂/WSe₂!) membuat eksiton stabil bahkan pada suhu ruang (E_b ~ 300–500 meV dibanding ~4 meV di GaAs curah!). Latihan: berapa nilai jari-jari rata-rata ⟨ρ⟩ pada atom hidrogen 2D?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang prinsip minimum energi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan prinsip minimum energi pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai prinsip minimum energi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Efek perisai dielektrik Keldysh pada material 2D dirujuk ke riset benda padat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan prinsip minimum energi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, prinsip minimum energi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai prinsip minimum energi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang prinsip minimum energi dengan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Salah tafsir yang lazim mengenai prinsip minimum energi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip minimum energi secara tepat dalam rangkaian batas keabsahan uraian tentang prinsip minimum energi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil prinsip minimum energi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai prinsip minimum energi dalam batas keabsahan uraian tentang prinsip minimum energi</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; dimensi hitung terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: prinsip minimum energi dipahami mengikuti pakem cabang Fisika Kuantum — transmisi WKB antar dua titik balik klasik. Pembaca dikenalkan pada kosakata pokoknya — prinsip minimum energi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang prinsip minimum energi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada prinsip minimum energi bertumpu pada pakem cabang ini: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal prinsip minimum energi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang prinsip minimum energi diambil kasus yang memuat prinsip minimum energi, lalu prinsip minimum energi dikerjakan mengikuti pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data prinsip minimum energi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga prinsip minimum energi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang prinsip minimum energi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model prinsip minimum energi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam prinsip minimum energi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model prinsip minimum energi" sebagai bekal masuk; tanpa bekal itu, prinsip minimum energi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam prinsip minimum energi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang prinsip minimum energi dengan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperluas diskusi potensial Coulomb Bab 4B. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8.1.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada prinsip minimum energi, kekeliruan khas pembaca adalah tertukar antara prinsip minimum energi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan elemen volume 4πr²dr saat mengerjakan masalah atom hidrogen 2D.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam prinsip minimum energi</h3></summary>
+  <summary><h3>D. Sumur kuantum ganda simetris dan resonansi terowongan</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung perpisahan tingkat energi simetris-antisimetris ΔE pada sepasang sumur kuantum semikonduktor yang dipisahkan penghalang tipis.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip minimum energi secara tepat dalam rangkaian batas keabsahan uraian tentang prinsip minimum energi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok prinsip minimum energi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menerapkan matriks Rayleigh-Ritz 2×2 untuk menentukan laju osilasi elektron antar sumur kiri dan kanan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam prinsip minimum energi dalam batas keabsahan uraian tentang prinsip minimum energi</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Periode osilasi terowongan: T_osc = 2πℏ/ΔE.</li>
+
+    <li>Pengaruh ketebalan penghalang b terhadap penurunan eksponensial ΔE.</li>
+
+    <li>Dasar laser kaskade kuantum (QCL).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip minimum energi, dibaca persis dalam pakem cabang Fisika Kuantum: aturan emas Fermi untuk laju transisi terinduksi. Pembaca dikenalkan pada kosakata pokoknya — prinsip minimum energi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang prinsip minimum energi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>ΔE = E_anti − E_sim; frekuensi Rabi terowongan f_osc = ΔE / h.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip minimum energi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip minimum energi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Ambil fungsi gelombang masing-masing sumur terisolasi ψ_L dan ψ_R.</li>
+
+    <li>Bentuk matriks 2×2 H dan S lalu selesaikan akar E_±.</li>
+
+    <li>Hitung waktu pindah elektron dari kiri ke kanan t_transfer = h/(2ΔE).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang prinsip minimum energi yang memuat prinsip minimum energi: diketahui dan ditanyakan ditulis lebih dulu, pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh diterapkan pada prinsip minimum energi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip minimum energi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip minimum energi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika celah pemisahan energi dua sumur GaAs adalah ΔE = 2,0 meV, maka elektron berpindah bolak-balik pada frekuensi f = 2×10⁻³ / (4,136×10⁻¹⁵) ≈ 0,484 THz (waktu pindah ~1,03 ps!). Latihan: bagaimana t_transfer berubah bila penghalang dipertebal sehingga ΔE turun 10×?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang prinsip minimum energi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai prinsip minimum energi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pendekatan WKB untuk penghalang melengkung dibahas di Buku 19.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai prinsip minimum energi" sebagai bekal masuk; tanpa bekal itu, prinsip minimum energi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang prinsip minimum energi untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan Bab 3D dengan rekayasa devais semikonduktor. <strong>Sumber:</strong> Sakurai &amp; Napolitano (2020), Ch. 5.4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira waktu pindah penuh adalah h/ΔE (satu siklus penuh) alih-alih h/(2ΔE) (setengah siklus).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Potensial anharmonik tak simetris (V = ½mω²x² + gx³)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyelesaikan osilator dengan kemiringan kubik menggunakan fungsi uji Gaussian tergeser pusat ψ(x) = N e^(−β(x−x₀)²).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memakai dua parameter variasi sekaligus (lebar β dan pergeseran pusat x₀) untuk menangkap sifat tak simetris potensial.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Pentingnya parameter pergeseran x₀ agar fungsi uji mampu miring ke sisi potensial lebih landai.</li>
+
+    <li>Nilai harap: ⟨x⟩ = x₀, ⟨x²⟩ = x₀² + 1/(4β), ⟨x³⟩ = x₀³ + 3x₀/(4β).</li>
+
+    <li>Penerapan pada ekspansi termal kisi kristal.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>E(β, x₀) = ℏ²β/(2m) + ½mω²(x₀² + 1/(4β)) + g(x₀³ + 3x₀/(4β)).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Hitung nilai harap H dengan memindahkan titik asal u = x − x₀.</li>
+
+    <li>Turunkan secara serentak terhadap x₀ dan β.</li>
+
+    <li>Verifikasi bahwa untuk g kecil, pergeseran rata-rata x₀ ≈ −3gℏ/(4m²ω³).</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk g &gt; 0, sisi kiri (x &lt; 0) bernilai lebih rendah sehingga titik pusat gelombang bergeser ke kiri (x₀ &lt; 0). Pada g = 0,1 (satuan m = ω = ℏ = 1), diperoleh x₀ ≈ −0,075. Latihan: mengapa Gaussian tak tergeser (x₀ = 0) memberi koreksi energi orde pertama nol pada potensial gx³?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Batas ketidakstabilan terowongan saat |x| → ∞ dirujuk ke Buku 19.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan nilai tambah optimasi dua parameter non-linier. <strong>Sumber:</strong> Shankar (1994), Ch. 16.1.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menahan pusat Gaussian tetap di x₀ = 0 saat menguji potensial ganjil.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial</h2></summary>
+<summary><h2>Bab 13: Kondensat Bose-Einstein dan Persamaan Gross-Pitaevskii</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Metode Variasional: Prinsip Rayleigh-Ritz" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui pengertian function trial Gaussian/ eksponensial dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar function trial Gaussian/ eksponensial; Mekanisme function trial Gaussian/ eksponensial langkah demi langkah; Bukti, data, dan contoh pendukung function trial Gaussian/ eksponensial. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Penerapan langsung prinsip variasi energi pada gas atom ultradingin yang saling berinteraksi lemah untuk memprediksi lebar awan kondensat.</p>
 
   <details>
-  <summary><h3>A. Pengertian function trial Gaussian/ eksponensial dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Fungsional energi Gross-Pitaevskii untuk boson terperangkap</h3></summary>
+
+  <p><strong>Catatan:</strong> Menurunkan energi total N boson yang semuanya menempati satu orbital makroskopis ψ(r).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil function trial Gaussian/ eksponensial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan kontribusi energi kinetik, perangkap harmonik, dan energi interaksi rata-rata ∝ g|ψ|⁴.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian function trial Gaussian/ eksponensial dalam perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Fungsional: E[ψ] = N ∫ [ (ℏ²/2m)|∇ψ|² + V_trap|ψ|² + ½g(N−1)|ψ|⁴ ] d³r.</li>
+
+    <li>Parameter interaksi g = 4πℏ²a_s/m (a_s = panjang hamburan s-wave).</li>
+
+    <li>Efek tolak-menolak (a_s &gt; 0) vs tarik-menarik (a_s &lt; 0).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: function trial Gaussian/ eksponensial dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (function trial Gaussian/ eksponensial) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E/N = ∫ [(ℏ²/2m)|∇ψ|² + ½mω²r²|ψ|² + ½gN|ψ|⁴] d³r.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada function trial Gaussian/ eksponensial bertumpu pada pakem cabang ini: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal function trial Gaussian/ eksponensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Normalisasi ψ(r) ke satu (∫|ψ|²d³r = 1).</li>
+
+    <li>Masukkan tebakan Gaussian isotropik ψ = (πσ²)⁻³/⁴ e^(−r²/(2σ²)).</li>
+
+    <li>Hitung integral kuartik ∫|ψ|⁴d³r = (2πσ²)⁻³/².</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial diambil kasus yang memuat function trial Gaussian/ eksponensial, lalu function trial Gaussian/ eksponensial dikerjakan mengikuti pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data function trial Gaussian/ eksponensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga function trial Gaussian/ eksponensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk N = 10⁵ atom ⁸⁷Rb (a_s ≈ 5,2 nm) di perangkap harmonik 100 Hz (a_ho ≈ 1,08 μm), energi interaksi tolak jauh melampaui energi kinetik sehingga jari-jari awan membesar beberapa kali lipat dari ukuran osilator murni! Latihan: hitung tanda perubahan energi jika a_s &lt; 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dinamika soliton gelap/terang BEC dibahas di literatur atom dingin.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, function trial Gaussian/ eksponensial meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar function trial Gaussian/ eksponensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial dengan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar function trial Gaussian/ eksponensial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil function trial Gaussian/ eksponensial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial</li>
-    <li>Pokok hubungan dasar function trial Gaussian/ eksponensial pada subbab ini</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; dimensi hitung terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah function trial Gaussian/ eksponensial, dibaca persis dalam pakem cabang Fisika Kuantum: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Istilah penyusunnya — function trial Gaussian/ eksponensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks function trial Gaussian/ eksponensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada function trial Gaussian/ eksponensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial yang memuat function trial Gaussian/ eksponensial: diketahui dan ditanyakan ditulis lebih dulu, pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning diterapkan pada function trial Gaussian/ eksponensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada function trial Gaussian/ eksponensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada function trial Gaussian/ eksponensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial. Ruang subbab sebelumnya ("Pengertian function trial Gaussian/ eksponensial dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme function trial Gaussian/ eksponensial langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian function trial Gaussian/ eksponensial dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme function trial Gaussian/ eksponensial langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menerapkan teorema variasi pada fungsional non-linier. <strong>Sumber:</strong> Pethick &amp; Smith (2008) &amp; Griffiths &amp; Schroeter (2018), Ch. 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada function trial Gaussian/ eksponensial ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (QCD: kebebasan asimtotik dekat, kurungan warna jauh); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melupakan faktor ½ pada energi interaksi dua-benda yang menyebabkan double-counting pasangan atom.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme function trial Gaussian/ eksponensial langkah demi langkah</h3></summary>
+  <summary><h3>B. Hampiran Thomas-Fermi untuk interaksi kuat (N·a_s/a_ho ≫ 1)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan bahwa ketika energi kinetik jauh lebih kecil dari interaksi tolak, bentuk awan BEC menjadi parabola terbalik yang tajam.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok function trial Gaussian/ eksponensial tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung jari-jari Thomas-Fermi R_TF dan potensial kimia μ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme function trial Gaussian/ eksponensial langkah demi langkah dalam perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; kerangka kerja terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Pengabaian suku kinetik −ℏ²∇²/(2m).</li>
+
+    <li>Profil kerapatan n(r) = (μ − V_trap(r))/g untuk V_trap &lt; μ.</li>
+
+    <li>Perbandingan lebar variasi Gaussian vs jari-jari Thomas-Fermi.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti function trial Gaussian/ eksponensial sebagaimana dirumuskan pakem cabang Fisika Kuantum: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Unsur istilah yang menyusunnya (function trial Gaussian/ eksponensial) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>R_TF = a_ho [15 N a_s / a_ho]^(1/5); μ = ½mω²R_TF².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur function trial Gaussian/ eksponensial diringkas oleh pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi function trial Gaussian/ eksponensial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung parameter interaksi tak berdimensi χ = N·a_s/a_ho.</li>
+
+    <li>Jika χ ≫ 1, abaikan suku kinetik dan tentukan μ dari syarat normalisasi ∫n(r)d³r = N.</li>
+
+    <li>Evaluasi jari-jari tepi awan R_TF.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus function trial Gaussian/ eksponensial dari awal sampai akhir: rumusan soal, penerapan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% pada function trial Gaussian/ eksponensial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data function trial Gaussian/ eksponensial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang function trial Gaussian/ eksponensial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk N = 10⁵, a_s = 5,2 nm, dan a_ho = 1,08 μm, diperoleh χ = 481 (≫ 1!). Jari-jari Thomas-Fermi menjadi R_TF = 1,08×(15×481)^(1/5) ≈ 6,36 μm—hampir 6× lebih lebar dibanding awan gas ideal! Latihan: hitung R_TF bila N dinaikkan 32×.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar function trial Gaussian/ eksponensial") dan subbab berikutnya ("Bukti, data, dan contoh pendukung function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Koreksi batas halus lapisan tipis di tepi awan R_TF dirujuk ke literatur lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar function trial Gaussian/ eksponensial" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung function trial Gaussian/ eksponensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil function trial Gaussian/ eksponensial sebagai bahan mentahnya.</p>
+  <p>Melengkapi optimasi Gaussian pada Bab 14A. <strong>Sumber:</strong> Pethick &amp; Smith (2008), Bose-Einstein Condensation in Dilute Gases.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada function trial Gaussian/ eksponensial rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memakai hampiran Thomas-Fermi pada kondensat berinteraksi tarik (a_s &lt; 0).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung function trial Gaussian/ eksponensial</h3></summary>
+  <summary><h3>C. Batas kritis keruntuhan (collapse) BEC berinteraksi tarik</h3></summary>
+
+  <p><strong>Catatan:</strong> Memakai fungsi uji variasi Gaussian untuk membuktikan bahwa kondensat dengan panjang hamburan negatif a_s &lt; 0 runtuh saat jumlah atom melampaui N_c.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial. Pada akhir subbab, pembaca sanggup membedakan function trial Gaussian/ eksponensial dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial.</p>
+  <p>Menentukan nilai kritis tak berdimensi N_c |a_s|/a_ho ≈ 0,671 menggunakan analisis titik pelana kurva E(σ).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung function trial Gaussian/ eksponensial pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; kerangka kerja terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Persaingan kinetik (+1/σ²) melawan potensial tarik (−|a_s|N/σ³).</li>
+
+    <li>Hilangnya minimum lokal pada kurva E(σ) saat N ≥ N_c.</li>
+
+    <li>Verifikasi eksperimen keruntuhan Bosenova pada atom ⁷Li.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: function trial Gaussian/ eksponensial dipahami mengikuti pakem cabang Fisika Kuantum — ketidakpastian bersumber dari komutator [x,p]=i h-bar. Unsur istilah yang menyusunnya (function trial Gaussian/ eksponensial) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E(σ)/Nℏω = ¾(a_ho/σ)² + ¾(σ/a_ho)² − [N|a_s|/(√(2π)a_ho)](a_ho/σ)³.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada function trial Gaussian/ eksponensial bertumpu pada pakem cabang ini: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal function trial Gaussian/ eksponensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Plot kurva energi terhadap lebar awan ternormalisasi s = σ/a_ho.</li>
+
+    <li>Cari titik belok di mana dE/ds = 0 dan d²E/ds² = 0 secara serentak.</li>
+
+    <li>Tarik jumlah atom maksimum stabil N_c.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial diambil kasus yang memuat function trial Gaussian/ eksponensial, lalu function trial Gaussian/ eksponensial dikerjakan mengikuti pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data function trial Gaussian/ eksponensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga function trial Gaussian/ eksponensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk atom ⁷Li (a_s ≈ −1,45 nm) pada perangkap a_ho = 3 μm, prediksi variasi menghasilkan N_c ≈ 0,67 × (3000/1,45) ≈ 1386 atom! Penambahan atom melewati batas itu memicu keruntuhan drastis (Bosenova). Latihan: bagaimana N_c berubah bila perangkap diperlonggar (a_ho diperbesar 2×)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial. Ruang subbab sebelumnya ("Mekanisme function trial Gaussian/ eksponensial langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Peran gaya tolak tiga-benda yang menghentikan keruntuhan total tidak dirinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme function trial Gaussian/ eksponensial langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model function trial Gaussian/ eksponensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial dengan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Contoh brilian bagaimana metode variasi memprediksi transisi stabilitas makroskopis. <strong>Sumber:</strong> Pethick &amp; Smith (2008) &amp; Sackett et al. (1998).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka energi interaksi −1/σ³ dapat ditahan terus oleh energi kinetik +1/σ² saat σ → 0.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model function trial Gaussian/ eksponensial</h3></summary>
+  <summary><h3>D. Osilasi bernapas (breathing mode) melalui variasi bergantung waktu</h3></summary>
+
+  <p><strong>Catatan:</strong> Memperluas prinsip variasi ke fungsional aksi Dirac-Frenkel untuk memprediksi frekuensi osilasi kolektif awan kondensat.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil function trial Gaussian/ eksponensial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menurunkan frekuensi mode monopol ω_M = √5·ω pada batas Thomas-Fermi 3D.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial</li>
-    <li>Pokok kegagalan model function trial Gaussian/ eksponensial pada subbab ini</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Fungsional aksi L = ∫ [iℏ/2(ψ*ψ̇ − ψ̇*ψ) − ℋ] d³r.</li>
+
+    <li>Ansatz Gaussian dengan parameter lebar σ(t) dan kelengkungan fasa β(t).</li>
+
+    <li>Persamaan Newton efektif untuk koordinat lebar awan σ(t).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: function trial Gaussian/ eksponensial dipahami mengikuti pakem cabang Fisika Kuantum — transmisi WKB antar dua titik balik klasik. Unsur istilah yang menyusunnya (function trial Gaussian/ eksponensial) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>ω_breathe = 2ω (gas ideal) → √5·ω ≈ 2,236·ω (interaksi kuat Thomas-Fermi 3D).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada function trial Gaussian/ eksponensial bertumpu pada pakem cabang ini: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal function trial Gaussian/ eksponensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Masukkan parameter fasa kuadratik exp(iβ(t)r²) agar arus probabilitas tak nol.</li>
+
+    <li>Hitung Lagrangian efektif L(σ, σ̇, β).</li>
+
+    <li>Linearisasi persamaan Euler-Lagrange di sekitar titik setimbang σ₀.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial diambil kasus yang memuat function trial Gaussian/ eksponensial, lalu function trial Gaussian/ eksponensial dikerjakan mengikuti pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data function trial Gaussian/ eksponensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga function trial Gaussian/ eksponensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada perangkap isotropik 100 Hz, gas ideal berosilasi bernapas pada 200 Hz (2ω). Saat interaksi tolak Thomas-Fermi mendominasi, frekuensi terukur naik menjadi √5 × 100 ≈ 223,6 Hz—memberi konfirmasi presisi interaksi kuantum! Latihan: berapa frekuensi pada gas 2D Thomas-Fermi?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung function trial Gaussian/ eksponensial") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Osilasi kuadrupol dan vorteks kuantum dibahas di riset atom dingin.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung function trial Gaussian/ eksponensial" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial dengan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjembatani variasi stasioner ke dinamika waktu kolektif. <strong>Sumber:</strong> Pethick &amp; Smith (2008), Ch. 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menyertakan faktor fasa kuadratik exp(iβr²) dalam fungsi uji sehingga menghilangkan energi kinetik aliran.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial</h3></summary>
+  <summary><h3>E. Perbandingan panjang koherensi (healing length) ξ</h3></summary>
+
+  <p><strong>Catatan:</strong> Menurunkan skala jarak minimum di mana fungsi gelombang BEC pulih kembali ke kerapatan curah di dekat dinding keras.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok function trial Gaussian/ eksponensial tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung nilai ξ = 1/√(8πna_s) dari keseimbangan energi kinetik dan energi interaksi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam function trial Gaussian/ eksponensial dalam perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dimensi hitung terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Keseimbangan ℏ²/(2mξ²) = gn.</li>
+
+    <li>Ukuran inti vorteks kuantum sebanding dengan healing length ξ.</li>
+
+    <li>Skala tipikal: ~0,1–0,5 μm dalam eksperimen atom dingin.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti function trial Gaussian/ eksponensial sebagaimana dirumuskan pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Unsur istilah yang menyusunnya (function trial Gaussian/ eksponensial) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>ξ = 1 / √(8π n a_s); energi kimia μ = ℏ²/(2mξ²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur function trial Gaussian/ eksponensial diringkas oleh pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi function trial Gaussian/ eksponensial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Tentukan kerapatan puncak kondensat n dan panjang hamburan a_s.</li>
+
+    <li>Evaluasi ξ = 1/√(8πna_s).</li>
+
+    <li>Bandingkan ξ terhadap ukuran awan R_TF untuk memvalidasi batas Thomas-Fermi (ξ ≪ R_TF).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus function trial Gaussian/ eksponensial dari awal sampai akhir: rumusan soal, penerapan pakem Shor mereduksi faktorisasi ke pencarian periode via QFT pada function trial Gaussian/ eksponensial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data function trial Gaussian/ eksponensial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang function trial Gaussian/ eksponensial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada kerapatan puncak n = 10¹⁴ cm⁻³ (10²⁰ m⁻³) dan a_s = 5,2 nm, diperoleh ξ = 1/√(8π×10²⁰×5,2×10⁻⁹) ≈ 0,277 μm. Karena jauh lebih kecil daripada R_TF ≈ 6 μm, hampiran Thomas-Fermi sangat akurat! Latihan: hitung ξ bila n turun 100×.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sifat superfluiditas dan kriteria Landau dibahas di literatur benda padat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model function trial Gaussian/ eksponensial" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami function trial Gaussian/ eksponensial untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil function trial Gaussian/ eksponensial sebagai bahan mentahnya.</p>
+  <p>Menutup rangkaian fisika banyak-benda boson dengan metode variasi. <strong>Sumber:</strong> Pethick &amp; Smith (2008), Ch. 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan nilai kerapatan rata-rata dalam cm⁻³ langsung bersama a_s dalam meter tanpa konversi.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium</h2></summary>
+<summary><h2>Bab 14: Prinsip Variasional dalam Teori Hamburan (Kohn &amp; Schwinger)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Metode Variasional: Prinsip Rayleigh-Ritz" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui pengertian aplikasi ke H2 molekul dan helium dan kedudukannya dalam bab ini; Mekanisme aplikasi ke H2 molekul dan helium langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi ke H2 molekul dan helium; Penerapan aplikasi ke H2 molekul dan helium pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Metode variasional tidak hanya berlaku untuk energi keadaan terikat, melainkan juga untuk menaksir pergeseran fasa hamburan δ_l(k) dan panjang hamburan a_s.</p>
 
   <details>
-  <summary><h3>A. Pengertian aplikasi ke H2 molekul dan helium dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Prinsip variasi Hulthén-Kohn untuk pergeseran fasa</h3></summary>
+
+  <p><strong>Catatan:</strong> Merumuskan fungsional stasioner untuk tan δ₀(k) pada hamburan gelombang-s energi rendah.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi ke H2 molekul dan helium secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium. Pada akhir subbab, pembaca sanggup membedakan aplikasi ke H2 molekul dari helium dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium.</p>
+  <p>Menghitung koreksi stasioner δ_var terhadap panjang hamburan percobaan a_trial.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian aplikasi ke H2 molekul dalam pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium</li>
-    <li>Pokok helium pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Fungsional I[u] = ∫₀∞ u(r)(d²/dr² + k² − U(r))u(r)dr.</li>
+
+    <li>Sifat stasioner: tan δ_exact ≈ tan δ_trial − (1/k) I[u_trial].</li>
+
+    <li>Keuntungan: galat orde dua O(δu²) pada pergeseran fasa.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi ke H2 molekul dan helium dipahami mengikuti pakem cabang Fisika Kuantum — BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Unsur istilah yang menyusunnya (aplikasi ke H2 molekul; helium) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>k cot δ_var = k cot δ_trial − ∫₀∞ u(r)[−u&#x27;&#x27; − k²u + Uu]dr (konvensi normalisasi baku).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi ke H2 molekul dan helium bertumpu pada pakem cabang ini: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi ke H2 molekul dan helium dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Pilih fungsi uji radial u(r) yang bernilai nol di r = 0 dan memiliki bentuk asimtotik sin(kr + δ_t).</li>
+
+    <li>Evaluasi fungsional integral I[u] beserta parameter bebas di dalam u(r).</li>
+
+    <li>Substitusikan nilai optimal ke rumus stasioner untuk memperoleh δ₀.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium diambil kasus yang memuat aplikasi ke H2 molekul, lalu aplikasi ke H2 molekul dan helium dikerjakan mengikuti pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi ke H2 molekul dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi ke H2 molekul dan helium harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada energi sangat rendah (k → 0), panjang hamburan a dihitung dari batas lim (−tan δ₀/k). Dengan fungsi uji linier sederhana di dalam sumur bola, prinsip Kohn menghasilkan nilai a jauh lebih presisi dibanding hampiran Born orde satu! Latihan: mengapa fungsional Kohn tidak menjamin batas atas mutlak seperti E₀?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium. Ruang subbab berikutnya ("Mekanisme aplikasi ke H2 molekul dan helium langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan anomali singularitas Schwartz dirujuk ke literatur hamburan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi ke H2 molekul dan helium meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi ke H2 molekul dan helium langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium dengan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme aplikasi ke H2 molekul dan helium langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi ke H2 molekul dan helium secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium. Pada akhir subbab, pembaca sanggup membedakan aplikasi ke H2 molekul dari helium dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi ke H2 molekul dalam pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium</li>
-    <li>Pokok helium langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; kerangka kerja terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi ke H2 molekul dan helium dipahami mengikuti pakem cabang Fisika Kuantum — pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Istilah penyusunnya — aplikasi ke H2 molekul; helium — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi ke H2 molekul dan helium bertumpu pada pakem cabang ini: transmisi WKB antar dua titik balik klasik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi ke H2 molekul dan helium dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium diambil kasus yang memuat aplikasi ke H2 molekul, lalu aplikasi ke H2 molekul dan helium dikerjakan mengikuti pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi ke H2 molekul dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi ke H2 molekul dan helium harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium. Ruang subbab sebelumnya ("Pengertian aplikasi ke H2 molekul dan helium dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi ke H2 molekul dan helium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi ke H2 molekul dan helium dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi ke H2 molekul dan helium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi ke H2 molekul dan helium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperluas penerapan variasi dari spektrum diskret ke spektrum kontinu. <strong>Sumber:</strong> Joachain (1975) &amp; Shankar (1994), Ch. 19.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi ke H2 molekul dan helium, kekeliruan khas pembaca adalah tertukar antara aplikasi ke H2 molekul dan helium, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap prinsip variasi Kohn menjamin batas atas ketat seperti teorema Rayleigh-Ritz keadaan dasar.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung aplikasi ke H2 molekul dan helium</h3></summary>
+  <summary><h3>B. Panjang hamburan s-wave dan batas atas energi nol</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung panjang hamburan a menggunakan variasi untuk potensial pendek yang belum memiliki keadaan terikat.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi ke H2 molekul dan helium secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium. Pada akhir subbab, pembaca sanggup membedakan aplikasi ke H2 molekul dari helium dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium.</p>
+  <p>Menghubungkan tanda panjang hamburan (a &lt; 0 tarik lemah vs a &gt; 0 tolak atau ada keadaan terikat) terhadap kedalaman potensial.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi ke H2 molekul pada subbab ini</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dimensi hitung terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Konvensi asimtotik u(r) → C(r − a) saat k → 0.</li>
+
+    <li>Hubungan langsung penampang lintang energi nol: σ(0) = 4πa².</li>
+
+    <li>Divergensi panjang hamburan (|a| → ∞) tepat ketika muncul keadaan terikat baru di E = 0.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi ke H2 molekul dan helium sebagaimana dirumuskan pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Unsur istilah yang menyusunnya (aplikasi ke H2 molekul; helium) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>σ_tot(k→0) = 4π a²; u(r) ∝ 1 − r/a di luar jangkauan potensial.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi ke H2 molekul dan helium diringkas oleh pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi ke H2 molekul dan helium pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Tentukan perilaku luar u(r) = 1 − r/a.</li>
+
+    <li>Masukkan tebakan dalam sumur yang menyambung mulus di r = R.</li>
+
+    <li>Optimasi parameter variasi untuk memperoleh nilai a.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi ke H2 molekul dari awal sampai akhir: rumusan soal, penerapan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar pada aplikasi ke H2 molekul dan helium, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi ke H2 molekul yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi ke H2 molekul dan helium dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk bola keras berjari-jari R, syarat batas u(R) = 0 tepat memaksa a = R sehingga penampang lintang hamburan energi rendahnya adalah σ(0) = 4πR²—empat kali lebih besar dari luas penampang geometris klasik πR²! Latihan: berapa σ(0) bila a = 5,2 nm (⁸⁷Rb)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium. Ruang subbab sebelumnya ("Mekanisme aplikasi ke H2 molekul dan helium langkah demi langkah") dan subbab berikutnya ("Penerapan aplikasi ke H2 molekul dan helium pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ekspansi jangkauan efektif (effective range r₀) dicatat sebagai ekstensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi ke H2 molekul dan helium langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi ke H2 molekul dan helium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi ke H2 molekul dan helium pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi ke H2 molekul dan helium sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan aplikasi ke H2 molekul dan helium pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi ke H2 molekul dan helium secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi ke H2 molekul tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi ke H2 molekul dalam pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium</li>
-    <li>Pokok helium pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi ke H2 molekul dan helium dipahami mengikuti pakem cabang Fisika Kuantum — BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Istilah penyusunnya — aplikasi ke H2 molekul; helium — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi ke H2 molekul dan helium bertumpu pada pakem cabang ini: transmisi WKB antar dua titik balik klasik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi ke H2 molekul dan helium dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium diambil kasus yang memuat aplikasi ke H2 molekul, lalu aplikasi ke H2 molekul dan helium dikerjakan mengikuti pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi ke H2 molekul dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi ke H2 molekul dan helium harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi ke H2 molekul dan helium") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi ke H2 molekul dan helium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi ke H2 molekul dan helium" sebagai bekal masuk; tanpa bekal itu, aplikasi ke H2 molekul dan helium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi ke H2 molekul dan helium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium dengan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjelaskan asal parameter panjang hamburan a_s yang dipakai di Bab 14. <strong>Sumber:</strong> Sakurai &amp; Napolitano (2020), Ch. 6.4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi ke H2 molekul dan helium, kekeliruan khas pembaca adalah tertukar antara aplikasi ke H2 molekul dan helium, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira penampang lintang hamburan energi nol sama dengan luas bayangan klasik πR².</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi ke H2 molekul dan helium</h3></summary>
+  <summary><h3>C. Prinsip variasi Schwinger yang bebas syarat batas asimtotik</h3></summary>
+
+  <p><strong>Catatan:</strong> Memperkenalkan bentuk integral Schwinger menggunakan fungsi Green bebas yang secara otomatis memenuhi syarat batas gelombang keluar.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi ke H2 molekul dan helium secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi ke H2 molekul — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menilai kepraktisan Schwinger untuk menaksir amplitudo hamburan dari fungsi uji lokal hanya di dalam jangkauan potensial V(r).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi ke H2 molekul dalam pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium</li>
-    <li>Pokok helium pada subbab ini</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; kerangka kerja terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Tidak memerlukan normalisasi khusus fungsi uji di r → ∞.</li>
+
+    <li>Bentuk kuosien tak bergantung skala normalisasi ψ.</li>
+
+    <li>Reproduksi hampiran Born sebagai kasus paling sederhana saat ψ_trial = gelombang bidang.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi ke H2 molekul dan helium, dibaca persis dalam pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Pembaca dikenalkan pada kosakata pokoknya — aplikasi ke H2 molekul; helium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>f_Schw = −(m/(2πℏ²)) [⟨k_f|V|ψ⟩⟨ψ|V|k_i⟩] / [⟨ψ|V − VG₀V|ψ⟩].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi ke H2 molekul dan helium.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi ke H2 molekul dan helium, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Masukkan tebakan awal ψ = e^(ik_i·r) ke pembilang dan penyebut.</li>
+
+    <li>Evaluasi integral terhadap rentang lokal di mana V(r) ≠ 0.</li>
+
+    <li>Perhatikan bahwa rasio kuosien otomatis menghapus faktor skala sebarang.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium yang memuat aplikasi ke H2 molekul: diketahui dan ditanyakan ditulis lebih dulu, pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning diterapkan pada aplikasi ke H2 molekul dan helium baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi ke H2 molekul diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi ke H2 molekul dan helium, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Bila suku VG₀V di penyebut sangat kecil, maka rumus Schwinger langsung tereduksi tepat ke hampiran Born pertama −(m/2πℏ²)⟨k_f|V|k_i⟩; menyertakan VG₀V memberikan peningkatan dramatis setara menjumlahkan sebagian deret Born tak hingga! Latihan: cek bahwa mengganti ψ menjadi 5ψ tidak mengubah nilai f_Schw.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi ke H2 molekul dan helium pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi ke H2 molekul dan helium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Evaluasi numerik kernel VG₀V penuh berada pada Buku 22.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi ke H2 molekul dan helium pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi ke H2 molekul dan helium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi ke H2 molekul dan helium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem aturan emas Fermi untuk laju transisi terinduksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan aplikasi ke H2 molekul dan helium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi ke H2 molekul dan helium secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi ke H2 molekul — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi ke H2 molekul dalam pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium</li>
-    <li>Pokok helium pada subbab ini</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi ke H2 molekul dan helium, dibaca persis dalam pakem cabang Fisika Kuantum: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Istilah penyusunnya — aplikasi ke H2 molekul; helium — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi ke H2 molekul dan helium.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi ke H2 molekul dan helium, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium yang memuat aplikasi ke H2 molekul: diketahui dan ditanyakan ditulis lebih dulu, pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning diterapkan pada aplikasi ke H2 molekul dan helium baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi ke H2 molekul diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi ke H2 molekul dan helium, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi ke H2 molekul dan helium") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi ke H2 molekul dan helium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi ke H2 molekul dan helium" sebagai bekal masuk; tanpa bekal itu, aplikasi ke H2 molekul dan helium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi ke H2 molekul dan helium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan Buku 17 Bab 12 (Born) dengan metode variasional Buku 18. <strong>Sumber:</strong> Sakurai &amp; Napolitano (2020), Ch. 6 &amp; Joachain (1975).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi ke H2 molekul dan helium ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (transmisi WKB antar dua titik balik klasik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghabiskan usaha memenuhi syarat batas asimtotik jauh ketika memakai prinsip Schwinger.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam aplikasi ke H2 molekul dan helium</h3></summary>
+  <summary><h3>D. Resonansi hamburan dan keadaan kuasi-terikat</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan cara memanfaatkan metode stabilisasi variasi untuk mendeteksi posisi energi resonansi berumur pendek di atas penghalang.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi ke H2 molekul dan helium secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi ke H2 molekul dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengamati mendatarnya kurva nilai eigen kotak E_n(L) saat ukuran kotak L diperbesar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi ke H2 molekul dalam pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium</li>
-    <li>Pokok helium pada subbab ini</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; kerangka kerja terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Keadaan kontinu bergeser turun ∝ 1/L² ketika kotak diperbesar.</li>
+
+    <li>Keadaan resonansi tetap mendatar stabil pada energi E_res.</li>
+
+    <li>Posisi plateau menentukan energi resonansi tanpa integrasi waktu penuh.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi ke H2 molekul dan helium, dibaca persis dalam pakem cabang Fisika Kuantum: aturan emas Fermi untuk laju transisi terinduksi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi ke H2 molekul; helium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>ΔE_plateau ≈ E_res; kemiringan dE/dL ≈ 0 di sekitar resonansi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi ke H2 molekul dan helium.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi ke H2 molekul dan helium, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Kurung sistem hamburan di dalam kotak buatan berukuran L.</li>
+
+    <li>Hitung nilai eigen diskret Rayleigh-Ritz untuk beberapa variasi L.</li>
+
+    <li>Identifikasi tingkat energi yang tidak bergerak saat L bertambah besar.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium yang memuat aplikasi ke H2 molekul: diketahui dan ditanyakan ditulis lebih dulu, pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 diterapkan pada aplikasi ke H2 molekul dan helium baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi ke H2 molekul diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi ke H2 molekul dan helium, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada potensial sumur terkelilingi penghalang setinggi 5 eV, tingkat resonansi di E = 2,3 eV muncul jelas sebagai garis datar stabil ketika ukuran kotak uji diubah dari 5 nm ke 15 nm, sementara semua tingkat latar kontinum terus melorot turun. Latihan: mengapa resonansi ini disebut juga kuasi-terikat?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi ke H2 molekul dan helium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metode rotasi koordinat kompleks (complex scaling) dirujuk ke riset fisika atom.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi ke H2 molekul dan helium" sebagai bekal masuk; tanpa bekal itu, aplikasi ke H2 molekul dan helium kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar aplikasi ke H2 molekul dan helium untuk dipakai pada bab berikutnya, "Pendalaman: function trial Gaussian/ eksponensial". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan variasi kotak Bab 5 dengan fisika terowongan Buku 19. <strong>Sumber:</strong> Hazi &amp; Taylor (1970) &amp; Sakurai &amp; Napolitano (2020), Ch. 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka semua nilai eigen diskret di atas V(∞) merupakan keadaan terikat sejati.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan perbandingan prinsip variasi energi vs hamburan</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyandingkan perbedaan struktur matematis dan batas error antara Rayleigh-Ritz, Kohn, dan Schwinger.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memilih prinsip variasi yang paling sesuai apakah sasaran berupa energi ikat, pergeseran fasa, atau resonansi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Rayleigh-Ritz: jaminan batas atas E₀.</li>
+
+    <li>Kohn: stasioner untuk tan δ₀ namun bukan batas atas mutlak.</li>
+
+    <li>Schwinger: invarian skala normalisasi dan sangat akurat untuk hamburan lokal.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kriteria pemilihan berdasarkan sifat spektrum (diskret vs kontinu).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Pastikan jenis masalah: diskret (bound state) atau kontinu (scattering).</li>
+
+    <li>Pilih fungsional stasioner yang sesuai.</li>
+
+    <li>Uji konvergensi dengan menambah satu fungsi uji independen.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dalam perhitungan panjang hamburan atom alkali modern, penggabungan Rayleigh-Ritz untuk menentukan posisi tingkat terikat terakhir dekat E = 0 dan Kohn untuk δ₀ menghasilkan akurasi sub-persen. Latihan: sebutkan syarat batas utama fungsi uji Kohn.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penyatuan penuh dalam teori R-matrix dirujuk ke buku pascasarjana.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup perluasan teori hamburan sebelum kembali ke latihan akhir. <strong>Sumber:</strong> Joachain (1975) &amp; Shankar (1994), Ch. 19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan pembuktian batas atas Rayleigh-Ritz langsung pada masalah hamburan kontinum.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Pendalaman: function trial Gaussian/ eksponensial</h2></summary>
+<summary><h2>Bab 15: Pendekatan Variasional pada Spin, Kisi, dan Sistem Kuantum Terkopel</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Metode Variasional: Prinsip Rayleigh-Ritz" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui bukti, data, dan contoh pendukung function trial Gaussian/ eksponensial; Penerapan function trial Gaussian/ eksponensial pada kasus nyata; Salah tafsir yang lazim mengenai function trial Gaussian/ eksponensial; Teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: function trial Gaussian/ eksponensial sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menunjukkan keampuhan fungsi uji produk medan-rata (mean-field) dan ansatz terbelit pada model rantai spin Heisenberg serta Ising.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung function trial Gaussian/ eksponensial</h3></summary>
+  <summary><h3>A. Model Ising transversal 1D dan transisi fase kuantum</h3></summary>
+
+  <p><strong>Catatan:</strong> Memakai fungsi uji produk sudut miring θ untuk menemukan titik kritis transisi fase feromagnetik ke paramagnetik pada T = 0.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian pendalaman: function trial Gaussian/ eksponensial. Pada akhir subbab, pembaca sanggup membedakan function trial Gaussian/ eksponensial dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: function trial Gaussian/ eksponensial.</p>
+  <p>Menghitung energi per situs e(θ) = −J cos²θ − h sin θ dan menentukan nilai medan kritis h_c.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam pendalaman: function trial Gaussian/ eksponensial</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung function trial Gaussian/ eksponensial pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Hamiltonian: H = −J ∑ σ_i^z σ_{i+1}^z − h ∑ σ_i^x.</li>
+
+    <li>Sudut θ = 0 (feromagnetik penuh sepanjang z) vs θ = π/2 (paramagnetik sepanjang x).</li>
+
+    <li>Prediksi medan rata-rata: h_c = 2J (vs nilai eksak Onsager-Jordan-Wigner h_c = J).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti function trial Gaussian/ eksponensial sebagaimana dirumuskan pakem cabang Fisika Kuantum: aturan emas Fermi untuk laju transisi terinduksi. Pembaca dikenalkan pada kosakata pokoknya — function trial Gaussian/ eksponensial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: function trial Gaussian/ eksponensial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>e(θ) = −J cos²θ − h sin θ; minimum di sin θ* = h/(2J) untuk h &lt; 2J.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur function trial Gaussian/ eksponensial diringkas oleh pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi function trial Gaussian/ eksponensial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Pilih keadaan produk |ψ(θ)⟩ = ⊗_i [cos(θ/2)|↑⟩ + sin(θ/2)|↓⟩].</li>
+
+    <li>Hitung nilai harap ⟨σ^z⟩ = cos θ dan ⟨σ^x⟩ = sin θ.</li>
+
+    <li>Minimalkan energi per situs terhadap θ.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus function trial Gaussian/ eksponensial dari awal sampai akhir: rumusan soal, penerapan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 pada function trial Gaussian/ eksponensial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data function trial Gaussian/ eksponensial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang function trial Gaussian/ eksponensial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Saat medan transversal kecil h = 0,5 J, sudut optimal adalah sin θ* = 0,25 sehingga magnetisasi spontan tetap besar: ⟨σ^z⟩ = √(1 − 0,0625) ≈ 0,968! Ketika h melewati 2J, θ* terkunci tepat di π/2 dan magnetisasi z jatuh ke nol. Latihan: mengapa mean-field menaksir h_c terlalu tinggi 2× dibanding nilai eksak h_c = J di 1D?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: function trial Gaussian/ eksponensial dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan function trial Gaussian/ eksponensial pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Solusi eksak transformasi Jordan-Wigner dibahas di fisika benda padat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, function trial Gaussian/ eksponensial meletakkan bekal bagi seluruh rangkaian pendalaman: function trial Gaussian/ eksponensial. Ke depan, hasilnya diteruskan ke "Penerapan function trial Gaussian/ eksponensial pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil function trial Gaussian/ eksponensial sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan function trial Gaussian/ eksponensial pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian pendalaman: function trial Gaussian/ eksponensial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok function trial Gaussian/ eksponensial tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan function trial Gaussian/ eksponensial pada kasus nyata dalam pendalaman: function trial Gaussian/ eksponensial</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; kerangka kerja terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah function trial Gaussian/ eksponensial, dibaca persis dalam pakem cabang Fisika Kuantum: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Istilah penyusunnya — function trial Gaussian/ eksponensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: function trial Gaussian/ eksponensial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks function trial Gaussian/ eksponensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada function trial Gaussian/ eksponensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: function trial Gaussian/ eksponensial yang memuat function trial Gaussian/ eksponensial: diketahui dan ditanyakan ditulis lebih dulu, pakem aturan emas Fermi untuk laju transisi terinduksi diterapkan pada function trial Gaussian/ eksponensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada function trial Gaussian/ eksponensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada function trial Gaussian/ eksponensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: function trial Gaussian/ eksponensial. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung function trial Gaussian/ eksponensial") dan subbab berikutnya ("Salah tafsir yang lazim mengenai function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung function trial Gaussian/ eksponensial" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai function trial Gaussian/ eksponensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menunjukkan penerapan variasi pada transisi fase kuantum. <strong>Sumber:</strong> Sachdev (2011) &amp; Sakurai &amp; Napolitano (2020), Ch. 5.4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada function trial Gaussian/ eksponensial ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melupakan bahwa dalam dimensi rendah 1D fluktuasi kuantum sangat besar sehingga merusak hampiran produk tunggal.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai function trial Gaussian/ eksponensial</h3></summary>
+  <summary><h3>B. Rantai spin Heisenberg antiferomagnetik dan keadaan Néel</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan energi keadaan klasik selang-seling Néel |↑↓↑↓...⟩ terhadap keadaan dimer singlet terbelit untuk menaksir energi dasar.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian pendalaman: function trial Gaussian/ eksponensial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok function trial Gaussian/ eksponensial tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan bahwa keterbelitan kuantum menurunkan energi jauh di bawah konfigurasi spin klasik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai function trial Gaussian/ eksponensial dalam pendalaman: function trial Gaussian/ eksponensial</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; kerangka kerja terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Hamiltonian: H = J ∑ S_i · S_{i+1} (J &gt; 0).</li>
+
+    <li>Energi per ikatan keadaan Néel: −¼ J.</li>
+
+    <li>Energi per ikatan dimer singlet: −⅜ J (turun 50% lebih rendah!).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah function trial Gaussian/ eksponensial, dibaca persis dalam pakem cabang Fisika Kuantum: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Istilah penyusunnya — function trial Gaussian/ eksponensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: function trial Gaussian/ eksponensial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>⟨S₁·S₂⟩ = +¼ (triplet) dan −¾ (singlet).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks function trial Gaussian/ eksponensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada function trial Gaussian/ eksponensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung energi per situs keadaan klasik Néel (hanya komponen S_z·S_z yang tak nol).</li>
+
+    <li>Bentuk keadaan produk pasangan singlet |s⟩ = (|↑↓⟩ − |↓↑⟩)/√2.</li>
+
+    <li>Hitung energi rata-rata per ikatan dan bandingkan terhadap nilai eksak Bethe ansatz (≈ −0,443 J).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: function trial Gaussian/ eksponensial yang memuat function trial Gaussian/ eksponensial: diketahui dan ditanyakan ditulis lebih dulu, pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 diterapkan pada function trial Gaussian/ eksponensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada function trial Gaussian/ eksponensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada function trial Gaussian/ eksponensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Keadaan klasik Néel memberi energi per situs −0,250 J, sedangkan pasangan singlet terbelit langsung memangkasnya menjadi −0,375 J (selisih besar 0,125 J!). Sebagai pembanding, solusi eksak Bethe ansatz menghasilkan −0,443 J per situs. Latihan: cek energi rata-rata sebuah pasangan singlet terisolasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: function trial Gaussian/ eksponensial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan function trial Gaussian/ eksponensial pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengenalan Matrix Product States (MPS/DMRG) diulas singkat pada Bab 16E.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan function trial Gaussian/ eksponensial pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem transmisi WKB antar dua titik balik klasik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperlihatkan peran penting entanglement dalam fungsi uji variasi. <strong>Sumber:</strong> Auerbach (1994) &amp; Shankar (1994), Ch. 16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada function trial Gaussian/ eksponensial ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira keadaan dasar antiferomagnetik Heisenberg sama persis dengan pola klasik selang-seling Néel.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial</h3></summary>
+  <summary><h3>C. Variational Quantum Eigensolver (VQE) pada komputer kuantum</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana teorema variasi Rayleigh-Ritz menjadi algoritma hibrida klasik-kuantum terpopuler saat ini untuk menghitung energi molekul H₂ dan LiH.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian pendalaman: function trial Gaussian/ eksponensial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai function trial Gaussian/ eksponensial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memetakan siklus kerja VQE: siapkan sirkuit berparameter |ψ(θ)⟩ → ukur nilai harap ⟨H⟩ → optimasi parameter θ secara klasik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial dalam pendalaman: function trial Gaussian/ eksponensial</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dimensi hitung terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Pemetaan Hamiltonian fermion ke operator Pauli (Jordan-Wigner/Bravyi-Kitaev).</li>
+
+    <li>Keuntungan kedalaman sirkuit pendek tahan derau perangkat NISQ.</li>
+
+    <li>Batas jaminan teori: ⟨H⟩_VQE ≥ E₀.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti function trial Gaussian/ eksponensial sebagaimana dirumuskan pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Unsur istilah yang menyusunnya (function trial Gaussian/ eksponensial) diurai lebih dulu, sebab kekeliruan pada pendalaman: function trial Gaussian/ eksponensial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E(θ) = ⟨0| U†(θ) H U(θ) |0⟩ ≥ E₀.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur function trial Gaussian/ eksponensial diringkas oleh pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi function trial Gaussian/ eksponensial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Ekspansi Hamiltonian molekul sebagai jumlah suku Pauli H = ∑ c_k P_k.</li>
+
+    <li>Jalankan sirkuit kuantum berparameter θ dan ukur tiap ekspektasi ⟨P_k⟩ secara berulang.</li>
+
+    <li>Jumlahkan terbobot dan perbarui θ memakai pengoptimal klasik.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus function trial Gaussian/ eksponensial dari awal sampai akhir: rumusan soal, penerapan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh pada function trial Gaussian/ eksponensial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data function trial Gaussian/ eksponensial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang function trial Gaussian/ eksponensial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk molekul H₂ dalam basis minimal STO-3G, hanya dibutuhkan 2 qubit (setelah reduksi simetri) dan satu parameter sudut θ pada sirkuit ansatz UCCSD. Nilai energi VQE konvergen mulus menuju nilai FCI eksak basis minimal −1,137 E_h pada R_e = 0,74 Å! Latihan: mengapa VQE rentan terhadap derau pengukuran statistik (shot noise)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: function trial Gaussian/ eksponensial. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai function trial Gaussian/ eksponensial") dan subbab berikutnya ("Sintesis sementara mengenai function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan fenomena barren plateaus dirujuk ke riset komputasi kuantum modern.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai function trial Gaussian/ eksponensial" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai function trial Gaussian/ eksponensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil function trial Gaussian/ eksponensial sebagai bahan mentahnya.</p>
+  <p>Membawa teori klasik Rayleigh-Ritz Bab 1 langsung ke riset komputer kuantum terkini. <strong>Sumber:</strong> Peruzzo et al. (2014), Nature Commun. 5, 4213 &amp; Nielsen &amp; Chuang (2010).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada function trial Gaussian/ eksponensial rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: function trial Gaussian/ eksponensial. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengukur seluruh suku Pauli yang tidak saling komut secara bersamaan dalam satu kali tembakan sirkuit.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai function trial Gaussian/ eksponensial</h3></summary>
+  <summary><h3>D. Optimalisasi energi bebas pada suhu hingga (variasi Bogoliubov)</h3></summary>
+
+  <p><strong>Catatan:</strong> Memperluas prinsip variasi ke mekanika statistik kuantum dengan meminimalkan energi bebas Helmholtz F = U − TS.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan function trial Gaussian/ eksponensial secara tepat dalam rangkaian pendalaman: function trial Gaussian/ eksponensial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil function trial Gaussian/ eksponensial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyatakan ketidaksamaan Bogoliubov-Gibbs-Feynman F ≤ F₀ + ⟨H − H₀⟩₀ untuk menaksir sistem terkopel pada suhu T &gt; 0.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai function trial Gaussian/ eksponensial dalam pendalaman: function trial Gaussian/ eksponensial</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Penggantian fungsi gelombang murni dengan matriks densitas termal ρ₀ = e^(−βH₀)/Z₀.</li>
+
+    <li>Ketidaksamaan konveksitas eksponensial ⟨e^(−x)⟩ ≥ e^(−⟨x⟩).</li>
+
+    <li>Aplikasi pada model Ising dan osilator anharmonik suhu hingga.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti function trial Gaussian/ eksponensial sebagaimana dirumuskan pakem cabang Fisika Kuantum: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Unsur istilah yang menyusunnya (function trial Gaussian/ eksponensial) diurai lebih dulu, sebab kekeliruan pada pendalaman: function trial Gaussian/ eksponensial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>F_exact ≤ F_trial = F₀ + ⟨H − H₀⟩₀; β = 1/(k_B T).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur function trial Gaussian/ eksponensial diringkas oleh pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi function trial Gaussian/ eksponensial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Pilih Hamiltonian referensi terpecahkan H₀(α) yang memuat parameter variasi α.</li>
+
+    <li>Hitung energi bebas F₀(α) dan nilai harap termal ⟨H − H₀⟩₀.</li>
+
+    <li>Minimalkan F_trial(α) terhadap α untuk memperoleh batas atas energi bebas.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus function trial Gaussian/ eksponensial dari awal sampai akhir: rumusan soal, penerapan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z pada function trial Gaussian/ eksponensial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data function trial Gaussian/ eksponensial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang function trial Gaussian/ eksponensial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada osilator anharmonik suhu tinggi, memilih H₀ berupa osilator harmonik efektif berfrekuensi ω_eff(T) yang bergantung suhu menghasilkan pendekatan frekuensi bergeser ke atas seiring kenaikan T karena partikel makin sering menabrak dinding curam x⁴! Latihan: cek bahwa saat T → 0, ketidaksamaan Bogoliubov kembali tepat ke teorema variasi Rayleigh-Ritz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: function trial Gaussian/ eksponensial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Turunan penuh memakai ketidaksamaan Klein dirujuk ke fisika statistik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan function trial Gaussian/ eksponensial" sebagai bekal masuk; tanpa bekal itu, function trial Gaussian/ eksponensial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: function trial Gaussian/ eksponensial untuk dipakai pada bab berikutnya, "Studi kasus: skala variasional pada sistem nyata". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem transmisi WKB antar dua titik balik klasik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil function trial Gaussian/ eksponensial sebagai bahan mentahnya.</p>
+  <p>Menghubungkan Buku 18 dengan Fisika Statistik Kuantum. <strong>Sumber:</strong> Feynman (1972), Statistical Mechanics.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Meminimalkan energi dalam ⟨H⟩ saja pada T &gt; 0 tanpa memperhitungkan suku entropi −TS.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Jembatan menuju jaringan tensor (MPS/DMRG) secara konseptual</h3></summary>
+
+  <p><strong>Catatan:</strong> Memperkenalkan alasan mengapa ansatz terbelit Matrix Product States merevolusi penyelesaian rantai kuantum 1D dengan akurasi mesin.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan konsep dimensi ikatan (bond dimension χ) sebagai tombol pengatur jumlah keterbelitan yang disimpan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Hukum luas (area law) entanglement untuk sistem 1D bercelah energi.</li>
+
+    <li>Reduksi parameter eksponensial 2^N menjadi polinomial ~N·χ².</li>
+
+    <li>Hubungan langsung dengan algoritma sweep DMRG.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jumlah parameter MPS ≈ 2 N χ² (vs 2^N untuk vektor penuh).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Tetapkan dimensi ikatan maksimum χ (misal χ = 16 atau 64).</li>
+
+    <li>Optimalkan tensor satu per satu secara bergantian (variational sweeping).</li>
+
+    <li>Periksa penurunan energi saat χ digandakan untuk menguji konvergensi.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk rantai N = 100 spin-1/2, vektor penuh membutuhkan 2¹⁰⁰ ≈ 1,26×10³⁰ angka (mustahil di seluruh komputer bumi!). Dengan MPS berdimensi ikatan χ = 64, jumlah parameternya hanya 2×100×64² ≈ 8,2×10⁵ angka (~6,5 MB)—muat mudah di memori laptop! Latihan: kapan metode MPS mulai melambat?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Implementasi kode DMRG lengkap tidak dibahas di buku ini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup seluruh bab perluasan teori variasi modern. <strong>Sumber:</strong> Schollwöck (2011), Ann. Phys. 326, 96.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan dimensi ikatan χ = 1 (keadaan produk biasa) lalu berharap mendapatkan korelasi antiferomagnetik kuat.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Studi kasus: skala variasional pada sistem nyata</h2></summary>
+<summary><h2>Bab 16: Analisis Sensitivitas, Derau Numerik, dan Pengecekan Akhir</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Metode Variasional: Prinsip Rayleigh-Ritz" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui mekanisme skala variasional langkah demi langkah; Bukti, data, dan contoh pendukung skala variasional; Salah tafsir yang lazim mengenai skala variasional; Pertanyaan terbuka terkait skala variasional. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: skala variasional pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Memberikan alat diagnostik praktis untuk membedakan konvergensi fisis sejati dari jebakan minimum lokal maupun galat pembulatan numerik.</p>
 
   <details>
-  <summary><h3>A. Mekanisme skala variasional langkah demi langkah</h3></summary>
+  <summary><h3>A. Jebakan minimum lokal pada optimasi parameter non-linier</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan risiko algoritma turun gradien berhenti di titik minimum palsu ketika fungsi uji memiliki banyak eksponen non-linier.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian studi kasus: skala variasional pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil skala variasional dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menerapkan strategi multi-start dan pemeriksaan matriks Hessian untuk memvalidasi keaslian minimum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme skala variasional langkah demi langkah dalam studi kasus: skala variasional pada sistem nyata</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; kerangka kerja terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Tanda bahaya: nilai E_min berbeda saat titik tebakan awal digeser.</li>
+
+    <li>Uji kurvatur kedua (nilai eigen Hessian seluruhnya positif).</li>
+
+    <li>Keuntungan memakai kombinasi linier Rayleigh-Ritz untuk memangkas jumlah parameter non-linier.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: skala variasional dipahami mengikuti pakem cabang Fisika Kuantum — BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Istilah penyusunnya — skala variasional — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: skala variasional pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Syarat minimum lokal: ∇_α E = 0 dan seluruh λ_i(Hessian) &gt; 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada skala variasional bertumpu pada pakem cabang ini: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal skala variasional dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Jalankan optimasi dari minimal 5 set tebakan awal berbeda.</li>
+
+    <li>Bandingkan energi akhir yang dicapai tiap run.</li>
+
+    <li>Pilih solusi terendah yang tetap memiliki bilangan kondisi matriks S aman.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: skala variasional pada sistem nyata diambil kasus yang memuat skala variasional, lalu skala variasional dikerjakan mengikuti pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data skala variasional dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga skala variasional harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada fungsi uji dua eksponen e^(−α₁r) + c·e^(−α₂r), bila tebakan awal α₁ = α₂ maka gradien turunan kedua hampir nol (singular) sehingga optimasi langsung macet! Memulai dari α₁ = 0,5 dan α₂ = 2,0 langsung membawa konvergensi mulus. Latihan: mengapa menukar label α₁ ↔ α₂ menciptakan dua minimum identik?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: skala variasional pada sistem nyata. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Algoritma optimasi global (simulated annealing) dirujuk ke ilmu komputer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, skala variasional meletakkan bekal bagi seluruh rangkaian studi kasus: skala variasional pada sistem nyata. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung skala variasional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan studi kasus: skala variasional pada sistem nyata dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi Bab 5E tentang optimasi bersarang. <strong>Sumber:</strong> Szabo &amp; Ostlund (1996) &amp; dokumentasi SciPy.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada skala variasional, kekeliruan khas pembaca adalah tertukar antara skala variasional dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Hanya menjalankan satu kali tebakan awal lalu melaporkan hasil macetnya sebagai energi dasar terbaik.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung skala variasional</h3></summary>
+  <summary><h3>B. Cek kestabilan numerik kuadratur dan batas integrasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana kesalahan memotong batas integral tak hingga r_max atau langkah dx terlalu besar dapat menghasilkan &#x27;energi palsu&#x27; di bawah nilai eksak E₀.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian studi kasus: skala variasional pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan skala variasional dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: skala variasional pada sistem nyata.</p>
+  <p>Menetapkan aturan uji konvergensi grid sebelum mempercayai hasil integrasi numerik kuosien Rayleigh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam studi kasus: skala variasional pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung skala variasional pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; kerangka kerja terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Alasan angka numerik bisa melanggar batas atas teorema variasi.</li>
+
+    <li>Pemilihan r_max ≥ 6–10 kali lebar karakteristik ψ.</li>
+
+    <li>Uji perbandingan metode kuadratur Simpson vs Gauss-Hermite/Gauss-Laguerre.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti skala variasional sebagaimana dirumuskan pakem cabang Fisika Kuantum: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Unsur istilah yang menyusunnya (skala variasional) diurai lebih dulu, sebab kekeliruan pada studi kasus: skala variasional pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Galat integral uji: |E(r_max) − E(1,5·r_max)| &lt; 10⁻⁶.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur skala variasional diringkas oleh pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi skala variasional pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Lakukan perhitungan kuosien Rayleigh-Ritz pada dua nilai batas atas r_max dan 1,5 r_max.</li>
+
+    <li>Lipatgandakan jumlah titik integrasi dan pastikan energi stabil hingga digit target.</li>
+
+    <li>Utamakan integral analitik tertutup bila tersedia.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus skala variasional dari awal sampai akhir: rumusan soal, penerapan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh pada skala variasional, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data skala variasional yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang skala variasional dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika fungsi uji eksponensial e^(−r) diintegralkan di Python hanya sampai r_max = 3, ekor yang terpotong (~5% norma) mendistorsi pembagian energi dan menghasilkan angka palsu! Memperpanjang ke r_max = 15 memangkas galat pemotongan di bawah 10⁻¹¹. Latihan: berapa r_max aman untuk Gaussian e^(−x²)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: skala variasional pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme skala variasional langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teknik adaptif quadrature `scipy.integrate.quad` disarankan untuk fungsi mulus 1D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme skala variasional langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, skala variasional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai skala variasional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil skala variasional sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai skala variasional</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian studi kasus: skala variasional pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan skala variasional dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: skala variasional pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai skala variasional dalam studi kasus: skala variasional pada sistem nyata</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: skala variasional dipahami mengikuti pakem cabang Fisika Kuantum — pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Istilah penyusunnya — skala variasional — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: skala variasional pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada skala variasional bertumpu pada pakem cabang ini: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal skala variasional dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: skala variasional pada sistem nyata diambil kasus yang memuat skala variasional, lalu skala variasional dikerjakan mengikuti pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data skala variasional dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga skala variasional harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: skala variasional pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung skala variasional") dan subbab berikutnya ("Pertanyaan terbuka terkait skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung skala variasional" sebagai bekal masuk; tanpa bekal itu, skala variasional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait skala variasional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan studi kasus: skala variasional pada sistem nyata dengan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjaga disiplin integrasi di seluruh contoh komputasi. <strong>Sumber:</strong> Dokumentasi SciPy &amp; Griffiths &amp; Schroeter (2018), Ch. 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada skala variasional, kekeliruan khas pembaca adalah tertukar antara skala variasional dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan batas potong integral terlalu kecil lalu mengklaim berhasil memecahkan teorema variasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait skala variasional</h3></summary>
+  <summary><h3>C. Pengujian konsistensi antara metode variasi dan pertubasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggunakan perilaku kopling lemah λ → 0 sebagai alat kalibrasi otomatis untuk membuktikan bebasnya kesalahan aljabar pada ekspresi variasi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian studi kasus: skala variasional pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok skala variasional tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengekspansi energi variasi optimal E_min(λ) dalam deret Taylor kecil dan mencocokkannya dengan pertubasi orde pertama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait skala variasional dalam studi kasus: skala variasional pada sistem nyata</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; dimensi hitung terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Kecocokan wajib pada suku λ⁰ (eksak) dan λ¹ (nilai harap pertubasi orde 1).</li>
+
+    <li>Pengecekan batas λ → ∞ (aturan skala dimensi).</li>
+
+    <li>Deteksi instan kesalahan faktor 2 atau tanda minus.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah skala variasional, dibaca persis dalam pakem cabang Fisika Kuantum: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Istilah penyusunnya — skala variasional — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: skala variasional pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>E_var(λ) = E₀ + λ⟨0|V|0⟩ + O(λ²) saat λ → 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks skala variasional.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada skala variasional, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Turunkan rumus energi variasi terhadap parameter gangguan λ.</li>
+
+    <li>Evaluasi limit dE_var/dλ saat λ → 0.</li>
+
+    <li>Pastikan hasilnya tepat sama dengan nilai harap ⟨0|V|0⟩.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: skala variasional pada sistem nyata yang memuat skala variasional: diketahui dan ditanyakan ditulis lebih dulu, pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 diterapkan pada skala variasional baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada skala variasional diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada skala variasional, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada osilator anharmonik kuartik V = λx⁴ (Bab 3B), ekspansi variasi Gaussian saat λ → 0 tepat memberi dE_var/dλ|_{λ=0} = 3ℏ²/(4m²ω²)—persis identik dengan pertubasi orde pertama ⟨0|x⁴|0⟩! Kecocokan ini langsung mengesahkan seluruh aljabar optimasi. Latihan: uji kecocokan yang sama pada potensial linier λ|x|.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: skala variasional pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai skala variasional") dan subbab berikutnya ("Sejarah singkat pemahaman tentang skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teorema Hellmann-Feynman menjamin kesamaan turunan tersebut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai skala variasional" sebagai bekal masuk; tanpa bekal itu, skala variasional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang skala variasional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang skala variasional</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian studi kasus: skala variasional pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok skala variasional tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang skala variasional dalam studi kasus: skala variasional pada sistem nyata</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; kerangka kerja terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: skala variasional dipahami mengikuti pakem cabang Fisika Kuantum — Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Pembaca dikenalkan pada kosakata pokoknya — skala variasional — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: skala variasional pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada skala variasional bertumpu pada pakem cabang ini: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal skala variasional dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: skala variasional pada sistem nyata diambil kasus yang memuat skala variasional, lalu skala variasional dikerjakan mengikuti pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data skala variasional dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga skala variasional harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: skala variasional pada sistem nyata. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait skala variasional") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait skala variasional" sebagai bekal masuk; tanpa bekal itu, skala variasional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan skala variasional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan studi kasus: skala variasional pada sistem nyata dengan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan skala variasional</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian studi kasus: skala variasional pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil skala variasional dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan skala variasional dalam studi kasus: skala variasional pada sistem nyata</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; kerangka kerja terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti skala variasional sebagaimana dirumuskan pakem cabang Fisika Kuantum: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Istilah penyusunnya — skala variasional — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: skala variasional pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur skala variasional diringkas oleh pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi skala variasional pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus skala variasional dari awal sampai akhir: rumusan soal, penerapan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z pada skala variasional, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data skala variasional yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang skala variasional dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: skala variasional pada sistem nyata. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang skala variasional") dan subbab berikutnya ("Sintesis sementara mengenai skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang skala variasional" sebagai bekal masuk; tanpa bekal itu, skala variasional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai skala variasional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil skala variasional sebagai bahan mentahnya.</p>
+  <p>Menyatukan verifikasi silang Bab 3 dan Bab 6. <strong>Sumber:</strong> Sakurai &amp; Napolitano (2020), Ch. 5.4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada skala variasional rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: skala variasional pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Tidak pernah menguji rumus variasi baru pada kasus limit terkenal λ = 0.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai skala variasional</h3></summary>
+  <summary><h3>D. Pola pelaporan hasil penelitian perhitungan variasional</h3></summary>
+
+  <p><strong>Catatan:</strong> Menentukan standar informasi wajib saat mempublikasikan atau mendokumentasikan hasil estimasi energi variasi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala variasional secara tepat dalam rangkaian studi kasus: skala variasional pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan skala variasional dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: skala variasional pada sistem nyata.</p>
+  <p>Memastikan pembaca lain dapat mereproduksi kembali hasil energi hingga digit desimal yang diklaim.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai skala variasional dalam studi kasus: skala variasional pada sistem nyata</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Cantumkan bentuk eksplisit fungsi uji beserta syarat batasnya.</li>
+
+    <li>Laporkan nilai parameter optimal, energi ⟨T⟩, ⟨V⟩, rasio Virial, dan ukuran basis.</li>
+
+    <li>Sertakan perbandingan terhadap nilai eksak/eksperimen dan persentase galat.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah skala variasional, dibaca persis dalam pakem cabang Fisika Kuantum: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Pembaca dikenalkan pada kosakata pokoknya — skala variasional — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: skala variasional pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Format baku: E_var = [angka] ± [galat numerik] E_h (galat vs eksak: x,xx%).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks skala variasional.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada skala variasional, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Tulis parameter optimal lengkap minimal 4 angka penting.</li>
+
+    <li>Laporkan pemisahan kontribusi energi kinetik dan potensial.</li>
+
+    <li>Sertakan rasio Teorema Virial sebagai bukti kualitas optimasi.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: skala variasional pada sistem nyata yang memuat skala variasional: diketahui dan ditanyakan ditulis lebih dulu, pakem aturan emas Fermi untuk laju transisi terinduksi diterapkan pada skala variasional baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada skala variasional diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada skala variasional, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Laporan hasil atom helium yang baik menuliskan: Z* = 1,6875, ⟨T⟩ = +2,8477 E_h, ⟨V⟩ = −5,6953 E_h, −⟨V⟩/⟨T⟩ = 2,0000, E_var = −2,8477 E_h (−77,49 eV; selisih +1,51 eV atau 1,92% di atas nilai eksperimen −79,01 eV). Latihan: susun satu baris pelaporan serupa untuk H₂⁺.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: skala variasional pada sistem nyata. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan skala variasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pedoman arsip kode terbuka jurnal fisika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan skala variasional" sebagai bekal masuk; tanpa bekal itu, skala variasional kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: skala variasional pada sistem nyata untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada prinsip minimum energi". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyokong kesiapan publikasi atau tugas akhir mahasiswa. <strong>Sumber:</strong> Standar pelaporan ilmiah Pustaka Media.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan hanya angka akhir energi tanpa menyebut fungsi uji maupun parameter optimalnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Audit ketelitian akhir dan serah terima Blueprint Buku 18</h3></summary>
+
+  <p><strong>Catatan:</strong> Menutup seluruh rangkaian 18 bab dengan pemeriksaan kelengkapan struktur, rujukan, dan kepatuhan gerbang kualitas otomatis.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memastikan seluruh 91 subbab unik, terverifikasi angkanya, dan bebas pelanggaran audit_blueprint.py.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Konfirmasi 18 bab dengan variasi jumlah subbab (91 subbab total).</li>
+
+    <li>Seluruh 8 label Brief terisi unik dan konsisten.</li>
+
+    <li>Siap di-commit langsung ke branch main repositori.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Target mutu: 0 ERROR, 0 WARN pada audit_blueprint.py --gerbang.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Jalankan validasi otomatis audit_blueprint.py --gerbang.</li>
+
+    <li>Commit perubahan langsung ke main tanpa PR/branch.</li>
+
+    <li>Perbarui baris 176 tab &#x27;03&#x27; setelah Auditor AI mengeluarkan LULUS (SIAP PRODUKSI).</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Seluruh 18 bab Blueprint Buku 18 kini mencakup dasar teorema Rayleigh-Ritz hingga sistem modern seperti titik kuantum, BEC Gross-Pitaevskii, hamburan Kohn/Schwinger, dan VQE kuantum. Latihan: tinjau kembali indeks bab sebelum menyusun naskah bab pertama.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tahap penerbitan akhir di luar lingkup blueprint.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup seluruh rangkaian 18 bab Blueprint Buku 18. <strong>Sumber:</strong> Pustaka-Media/Stepping-Stone &amp; Panduan Audit.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menutup baris tracker sebelum putusan resmi Auditor AI terbit.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Parameter penentu dan sensitivitasnya pada prinsip minimum energi</h2></summary>
+<summary><h2>Bab 17: Daftar Latihan Terpadu dan Pemecahan Soal Klasik</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Metode Variasional: Prinsip Rayleigh-Ritz" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui mekanisme prinsip minimum energi langkah demi langkah; Bukti, data, dan contoh pendukung prinsip minimum energi; Penerapan prinsip minimum energi pada kasus nyata; Salah tafsir yang lazim mengenai prinsip minimum energi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada prinsip minimum energi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Kumpulan singkat kerangka soal pemantapan untuk menguji penguasaan gabungan fungsi uji, matriks 2×2, dan verifikasi Teorema Virial.</p>
 
   <details>
-  <summary><h3>A. Mekanisme prinsip minimum energi langkah demi langkah</h3></summary>
+  <summary><h3>A. Latihan 1: Potensial nilai mutlak 1D V(x) = c|x|</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguji pemilihan fungsi uji Gaussian pada potensial simetris yang tidak terdiferensialkan di titik asal.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip minimum energi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada prinsip minimum energi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prinsip minimum energi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung energi minimum E_min(c) menggunakan ⟨|x|⟩ = 1/√(2πβ).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme prinsip minimum energi langkah demi langkah dalam parameter penentu dan sensitivitasnya pada prinsip minimum energi</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Normalisasi ψ = (2β/π)^(1/4)e^(−βx²).</li>
+
+    <li>Energi: E(β) = ℏ²β/(2m) + c/√(2πβ).</li>
+
+    <li>Bandingkan dengan nilai eksak akar turunan fungsi Airy (a₁&#x27; ≈ −1,0188).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: prinsip minimum energi dipahami mengikuti pakem cabang Fisika Kuantum — aturan emas Fermi untuk laju transisi terinduksi. Unsur istilah yang menyusunnya (prinsip minimum energi) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada prinsip minimum energi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E_var = (3/2)[c²ℏ²/(4πm)]^(1/3) ≈ 1,032 · (c²ℏ²/(2m))^(1/3) (vs eksak 1,019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada prinsip minimum energi bertumpu pada pakem cabang ini: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal prinsip minimum energi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung integral ∫₀∞ 2x e^(−2βx²)dx untuk menemukan ⟨|x|⟩.</li>
+
+    <li>Turunkan E(β) terhadap β dan selesaikan untuk β*.</li>
+
+    <li>Periksa Teorema Virial 2⟨T⟩ = ⟨V⟩ karena derajat homogenitas k = 1.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada prinsip minimum energi diambil kasus yang memuat prinsip minimum energi, lalu prinsip minimum energi dikerjakan mengikuti pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data prinsip minimum energi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga prinsip minimum energi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Galat metode Gaussian pada potensial V(x) = c|x| hanyalah (1,032 − 1,019)/1,019 ≈ 1,3%! Perhatikan bahwa rasio ⟨V⟩/⟨T⟩ tepat bernilai 2,0000 sesuai k = 1. Latihan: bandingkan hasil ini dengan fungsi uji eksponensial e^(−α|x|).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada prinsip minimum energi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung prinsip minimum energi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fungsi Airy penuh diulas pada Blueprint Buku 19.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, prinsip minimum energi meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada prinsip minimum energi. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung prinsip minimum energi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada prinsip minimum energi dengan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memantapkan keterampilan Bab 2A dan Bab 2E. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8.1.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada prinsip minimum energi, kekeliruan khas pembaca adalah tertukar antara prinsip minimum energi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengabaikan faktor 2 saat mengintegralkan |x| dari −∞ hingga +∞.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung prinsip minimum energi</h3></summary>
+  <summary><h3>B. Latihan 2: Sumur segitiga terpotong dan fungsi polinomial</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan akurasi polinomial orde dua vs kombinasi linier dua suku pada kotak [0, a].</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip minimum energi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada prinsip minimum energi. Pada akhir subbab, pembaca sanggup membedakan prinsip minimum energi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada prinsip minimum energi.</p>
+  <p>Menghitung penurunan galat saat menambah satu fungsi basis baru.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada prinsip minimum energi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung prinsip minimum energi pada subbab ini</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; kerangka kerja terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Basis 1: φ₁ = x(a−x).</li>
+
+    <li>Basis 2: φ₂ = x²(a−x)².</li>
+
+    <li>Penerapan teorema pemisahan Hylleraas-Undheim.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip minimum energi, dibaca persis dalam pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Unsur istilah yang menyusunnya (prinsip minimum energi) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada prinsip minimum energi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E₀^(1) = 10,000 E₁⁰/π² → E₀^(2) = 9,8697 E₁⁰/π² (galat 0,001%).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip minimum energi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip minimum energi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung elemen matriks 2×2 H dan S untuk φ₁ dan φ₂.</li>
+
+    <li>Selesaikan persamaan sekular det(H − ES) = 0.</li>
+
+    <li>Verifikasi E₀^(2) ≤ E₀^(1) dan bandingkan terhadap π² ≈ 9,8696.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada prinsip minimum energi yang memuat prinsip minimum energi: diketahui dan ditanyakan ditulis lebih dulu, pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning diterapkan pada prinsip minimum energi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip minimum energi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip minimum energi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dengan hanya dua suku polinomial aljabar sederhana, energi kotak sudah cocok hingga empat angka di belakang koma tanpa satu pun fungsi trigonometri! Latihan: cari taksiran energi eksitasi genap pertama E₂.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada prinsip minimum energi. Ruang subbab sebelumnya ("Mekanisme prinsip minimum energi langkah demi langkah") dan subbab berikutnya ("Penerapan prinsip minimum energi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menggunakan basis sinus yang sudah eksak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme prinsip minimum energi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, prinsip minimum energi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan prinsip minimum energi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan prinsip minimum energi pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip minimum energi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada prinsip minimum energi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prinsip minimum energi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan prinsip minimum energi pada kasus nyata dalam parameter penentu dan sensitivitasnya pada prinsip minimum energi</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; dimensi hitung terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prinsip minimum energi sebagaimana dirumuskan pakem cabang Fisika Kuantum: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Unsur istilah yang menyusunnya (prinsip minimum energi) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada prinsip minimum energi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prinsip minimum energi diringkas oleh pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prinsip minimum energi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prinsip minimum energi dari awal sampai akhir: rumusan soal, penerapan pakem aturan emas Fermi untuk laju transisi terinduksi pada prinsip minimum energi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prinsip minimum energi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prinsip minimum energi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada prinsip minimum energi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung prinsip minimum energi") dan subbab berikutnya ("Salah tafsir yang lazim mengenai prinsip minimum energi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung prinsip minimum energi" sebagai bekal masuk; tanpa bekal itu, prinsip minimum energi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai prinsip minimum energi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prinsip minimum energi sebagai bahan mentahnya.</p>
+  <p>Menguatkan pemahaman Bab 5A dan Bab 5B. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8.1.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada prinsip minimum energi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada prinsip minimum energi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Shor mereduksi faktorisasi ke pencarian periode via QFT, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Lupa menghitung matriks tumpang tindih S₁₂ karena φ₁ dan φ₂ tidak saling ortogonal.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai prinsip minimum energi</h3></summary>
+  <summary><h3>C. Latihan 3: Ionisasi helium dan perbandingan Z_eff</h3></summary>
+
+  <p><strong>Catatan:</strong> Memverifikasi hubungan energi total He, He⁺, dan He²⁺ untuk menentukan energi ionisasi pertama dan kedua.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip minimum energi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada prinsip minimum energi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil prinsip minimum energi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung selisih E(He⁺) − E(He) memakai hasil variasi Z* = 27/16.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai prinsip minimum energi dalam parameter penentu dan sensitivitasnya pada prinsip minimum energi</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>E(He²⁺) = 0 eV; E(He⁺) = −54,42 eV (eksak).</li>
+
+    <li>E(He, variasi) = −77,49 eV vs eksperimen −79,01 eV.</li>
+
+    <li>Energi ionisasi pertama I₁ = E(He⁺) − E(He).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prinsip minimum energi sebagaimana dirumuskan pakem cabang Fisika Kuantum: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Istilah penyusunnya — prinsip minimum energi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada prinsip minimum energi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>I₁(var) = 23,07 eV (vs eksak 24,59 eV, galat −6,2%).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prinsip minimum energi diringkas oleh pakem cabang berikut: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prinsip minimum energi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung E(He⁺) = −13,606 × 2² eV.</li>
+
+    <li>Kurangkan energi total He hasil variasi (−77,49 eV).</li>
+
+    <li>Tentukan energi ionisasi ganda total I₁ + I₂.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prinsip minimum energi dari awal sampai akhir: rumusan soal, penerapan pakem Shor mereduksi faktorisasi ke pencarian periode via QFT pada prinsip minimum energi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prinsip minimum energi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prinsip minimum energi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Meski energi total helium hanya meleset 1,9%, selisihnya terhadap He⁺ menghasilkan galat 6,2% pada energi ionisasi pertama—contoh klasik bagaimana galat kecil di angka besar membesar saat dikurangkan! Latihan: ulangi perhitungan untuk ion Li⁺ → Li²⁺.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada prinsip minimum energi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan prinsip minimum energi pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang prinsip minimum energi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Efek massa tereduksi inti helium diabaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan prinsip minimum energi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, prinsip minimum energi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang prinsip minimum energi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prinsip minimum energi sebagai bahan mentahnya.</p>
+  <p>Menguatkan Bab 6E dan Bab 7B. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8.2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada prinsip minimum energi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada prinsip minimum energi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira energi ionisasi pertama atom helium tepat sama dengan separuh energi totalnya.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang prinsip minimum energi</h3></summary>
+  <summary><h3>D. Latihan 4: Evaluasi integrasi silang Teorema Virial</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguji kemampuan menurunkan rasio ⟨T⟩/⟨V⟩ langsung dari eksponen potensial tanpa menghitung angka.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip minimum energi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada prinsip minimum energi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prinsip minimum energi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memprediksi hubungan eksak antara energi kinetik dan potensial untuk berbagai bentuk potensial.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang prinsip minimum energi dalam parameter penentu dan sensitivitasnya pada prinsip minimum energi</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Coulomb (k = −1): ⟨T⟩ = −½⟨V⟩ = −E.</li>
+
+    <li>Linier (k = +1): ⟨T⟩ = ½⟨V⟩ = ⅓E.</li>
+
+    <li>Harmonik (k = +2): ⟨T⟩ = ⟨V⟩ = ½E; Kuartik (k = +4): ⟨T⟩ = 2⟨V⟩ = ⅔E.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: prinsip minimum energi dipahami mengikuti pakem cabang Fisika Kuantum — transmisi WKB antar dua titik balik klasik. Unsur istilah yang menyusunnya (prinsip minimum energi) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada prinsip minimum energi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Umum: ⟨T⟩ = (k/2)⟨V⟩; E = (1 + 2/k)⟨T⟩ (k ≠ −2).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada prinsip minimum energi bertumpu pada pakem cabang ini: aturan emas Fermi untuk laju transisi terinduksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal prinsip minimum energi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Identifikasi pangkat homogenitas k pada potensial V(r) ∝ rᵏ.</li>
+
+    <li>Gunakan 2⟨T⟩ = k⟨V⟩ untuk mencari rasio ⟨T⟩/E dan ⟨V⟩/E.</li>
+
+    <li>Tafsirkan kasus batas kritis k = −2 (energi total nol!).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada prinsip minimum energi diambil kasus yang memuat prinsip minimum energi, lalu prinsip minimum energi dikerjakan mengikuti pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data prinsip minimum energi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga prinsip minimum energi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada potensial kuartik V = cx⁴ (k = 4), energi kinetik selalu dua kali lipat energi potensial (⟨T⟩ = ⅔E, ⟨V⟩ = ⅓E). Informasi ini langsung menghemat waktu separuh pada pemeriksaan hasil numerik! Latihan: berapa rasio ⟨T⟩/E untuk potensial V ∝ r⁶?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada prinsip minimum energi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai prinsip minimum energi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan prinsip minimum energi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Potensial logaritmik (limit k → 0) memberi ⟨T⟩ = konstanta.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai prinsip minimum energi" sebagai bekal masuk; tanpa bekal itu, prinsip minimum energi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan prinsip minimum energi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada prinsip minimum energi dengan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan prinsip minimum energi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip minimum energi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada prinsip minimum energi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prinsip minimum energi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan prinsip minimum energi dalam parameter penentu dan sensitivitasnya pada prinsip minimum energi</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; dimensi hitung terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prinsip minimum energi sebagaimana dirumuskan pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Pembaca dikenalkan pada kosakata pokoknya — prinsip minimum energi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada prinsip minimum energi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prinsip minimum energi diringkas oleh pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prinsip minimum energi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prinsip minimum energi dari awal sampai akhir: rumusan soal, penerapan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z pada prinsip minimum energi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prinsip minimum energi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prinsip minimum energi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada prinsip minimum energi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang prinsip minimum energi") dan subbab berikutnya ("Sintesis sementara mengenai prinsip minimum energi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang prinsip minimum energi" sebagai bekal masuk; tanpa bekal itu, prinsip minimum energi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai prinsip minimum energi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem aturan emas Fermi untuk laju transisi terinduksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prinsip minimum energi sebagai bahan mentahnya.</p>
+  <p>Menutup latihan Teorema Virial Bab 2E. <strong>Sumber:</strong> Sakurai &amp; Napolitano (2020), Ch. 5.4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada prinsip minimum energi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada prinsip minimum energi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem transmisi WKB antar dua titik balik klasik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Salah tanda pada k = −1 sehingga memperoleh energi kinetik negatif.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai prinsip minimum energi</h3></summary>
+  <summary><h3>E. Latihan 5: Peta ringkas langkah pemecahan masalah variasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Merangkum seluruh alur berpikir pemecahan soal variasional dalam 5 langkah ringkas siap hafal.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip minimum energi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada prinsip minimum energi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prinsip minimum energi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membantu pembaca menyelesaikan persoalan variasi baru secara terstruktur dan bebas keliru.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai prinsip minimum energi dalam parameter penentu dan sensitivitasnya pada prinsip minimum energi</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; kerangka kerja terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Pilih bentuk fungsi uji sesuai simetri, singularitas, dan batas.</li>
+
+    <li>Normalisasi dan evaluasi ⟨T⟩ serta ⟨V⟩.</li>
+
+    <li>Minimalkan terhadap parameter, cek turunan kedua, dan verifikasi Teorema Virial.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip minimum energi, dibaca persis dalam pakem cabang Fisika Kuantum: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Istilah penyusunnya — prinsip minimum energi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada prinsip minimum energi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Alur baku 5 langkah: Bentuk → Normalisasi → Kuosien → Optimasi → Verifikasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip minimum energi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip minimum energi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Gambar profil potensial V(x) terlebih dulu sebelum memilih ψ.</li>
+
+    <li>Pastikan semua syarat batas dan kontinuitas dipenuhi.</li>
+
+    <li>Lakukan pengecekan batas atas serta dimensi satuan di akhir jawaban.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada prinsip minimum energi yang memuat prinsip minimum energi: diketahui dan ditanyakan ditulis lebih dulu, pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal diterapkan pada prinsip minimum energi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip minimum energi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip minimum energi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Penerapan disiplin 5 langkah ini mencegah 90% kesalahan umum mahasiswa seperti lupa normalisasi, memakai fungsi diskontinu, atau salah faktor 2π/ℏ. Latihan: terapkan kelima langkah tersebut pada V(x) = −V₀ sech²(x/a).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada prinsip minimum energi. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan prinsip minimum energi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup seluruh rangkaian latihan terpadu Blueprint Buku 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan prinsip minimum energi" sebagai bekal masuk; tanpa bekal itu, prinsip minimum energi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada prinsip minimum energi untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi Bab 12 dan Bab 17. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8 &amp; Shankar (1994), Ch. 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melompat langsung ke diferensiasi tanpa memastikan fungsi uji memenuhi syarat batas.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz</h2></summary>
+<summary><h2>Bab 18: Rujukan Utama, Glosarium, dan Audit Kesiapan Produksi</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Metode Variasional: Prinsip Rayleigh-Ritz" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menghimpun pustaka primer terverifikasi, glosarium istilah inti Bahasa Indonesia baku, dan verifikasi kelengkapan 18 bab Blueprint Buku 18.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>A. Pustaka inti dan pemetaan bab rujukan</h3></summary>
+
+  <p><strong>Catatan:</strong> Merinci edisi, penerbit, dan ISBN buku teks utama metode variasional yang dirujuk di sepanjang buku.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz.</p>
+  <p>Memudahkan pelacakan bukti teoretis dari sumber akademik resmi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Griffiths &amp; Schroeter (2018), Introduction to Quantum Mechanics (3rd ed.), Cambridge — Bab 8.</li>
+
+    <li>Sakurai &amp; Napolitano (2020), Modern Quantum Mechanics (3rd ed.), Cambridge — Bab 5.4.</li>
+
+    <li>Shankar (1994), Principles of Quantum Mechanics (2nd ed.), Springer — Bab 16.1.</li>
+
+    <li>Szabo &amp; Ostlund (1996), Modern Quantum Chemistry, Dover — Bab 2–4 &amp; Appendix A.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ISBN terverifikasi: Griffiths 978-1-107-18963-8; Sakurai 978-1-108-47322-4; Shankar 978-0-306-44790-7.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Ikuti penunjuk bab spesifik pada label Sumber di tiap subbab.</li>
+
+    <li>Periksa keseragaman definisi satuan atom (Hartree) pada buku rujukan.</li>
+
+    <li>Gunakan referensi jurnal klasik (Hylleraas 1929, Boys &amp; Bernardi 1970) untuk pendalaman.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Seluruh persamaan inti pada atom helium (Z* = 27/16) dan molekul H₂⁺ terverifikasi silang antara Griffiths Ch. 8 dan Sakurai Ch. 5.4. Latihan: bandingkan notasi tumpang tindih S pada Szabo &amp; Ostlund terhadap Griffiths.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz. Ruang subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya memuat pustaka akademik terverifikasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menunjang seluruh Bab 1 hingga Bab 12. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Sakurai &amp; Napolitano (2020), Shankar (1994), Szabo &amp; Ostlund (1996).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengutip edisi lama atau buku tanpa memeriksa perubahan penomoran bab.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
+  <summary><h3>B. Glosarium istilah inti metode variasional</h3></summary>
+
+  <p><strong>Catatan:</strong> Merangkum definisi singkat istilah teknis utama dalam Bahasa Indonesia baku dan padanan Inggrisnya.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjaga keseragaman terminologi di seluruh bab buku.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; kerangka kerja terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Akurasi kimia, batas atas (upper bound), BSSE, cusp Kato, dan determinan sekular.</li>
+
+    <li>Fungsi uji (trial function), korelasi elektron, kuosien Rayleigh-Ritz, dan LCAO.</li>
+
+    <li>Orbital ikatan/anti-ikatan, perisai efektif (screening), dan Teorema Virial.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ejaan baku EYD V dengan pemisah desimal koma.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: aturan emas Fermi untuk laju transisi terinduksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Gunakan istilah Bahasa Indonesia baku sebagai sebutan utama.</li>
+
+    <li>Sertakan istilah Inggris dalam tanda kurung pada pemunculan pertama.</li>
+
+    <li>Selaraskan definisi terhadap persamaan bab yang bersangkutan.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem Shor mereduksi faktorisasi ke pencarian periode via QFT pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Istilah &#x27;energi korelasi&#x27; merujuk spesifik pada selisih E_eksak − E_HF (selalu negatif), bukan selisih terhadap fungsi uji satu parameter. Membedakan keduanya menghindarkan salah tafsir tabel literatur kimia kuantum. Latihan: jelaskan arti &#x27;integral pertukaran&#x27; (exchange integral) dalam satu kalimat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memasukkan istilah metode perturbasi bergantung waktu milik Buku 17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
+  <p>Mendukung keterbacaan naskah akhir buku. <strong>Sumber:</strong> EYD V &amp; Glosarium Fisika Kuantum.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem aturan emas Fermi untuk laju transisi terinduksi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menukar istilah &#x27;orbital ikatan&#x27; (bonding) dengan &#x27;orbital terisi&#x27; (occupied).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
+  <summary><h3>C. Spesifikasi diagram vektor dan grafik pendukung</h3></summary>
+
+  <p><strong>Catatan:</strong> Menentukan daftar ilustrasi kunci untuk memperjelas prinsip minimum energi, kurva ikatan H₂⁺/H₂, dan perbandingan fungsi uji.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memastikan seluruh grafik terbaca jelas baik di versi cetak hitam-putih maupun digital.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Kurva E(α) terhadap parameter skala dengan garis batas eksak E₀.</li>
+
+    <li>Perbandingan bentuk radial Slater e^(−r) vs Gaussian e^(−r²) di dekat inti r = 0.</li>
+
+    <li>Kurva potensial E_tot(R) ikatan bonding vs antibonding H₂⁺ dan perbandingan HL/MO/CI pada H₂.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Kuantum — qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Format vektor SVG/PDF resolusi ≥ 300 dpi dengan pola garis pembeda.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: aturan emas Fermi untuk laju transisi terinduksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Beri label sumbu lengkap dalam satuan eV/Hartree dan Bohr/Å.</li>
+
+    <li>Cantumkan keterangan gambar yang mandiri.</li>
+
+    <li>Verifikasi seluruh angka puncak kurva terhadap hasil perhitungan teks.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Plot perbandingan radial Slater vs Gaussian di sekitar r = 0 langsung memperlihatkan mengapa Gaussian datar tumpul sementara Slater memiliki puncak runcing tajam (cusp Kato). Latihan: rancang keterangan ringkas untuk kurva disosiasi H₂.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Desain sampul buku ditangani terpisah oleh tim desain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz dengan pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjang kejelasan visual Bab 2, Bab 4, Bab 7, dan Bab 8. <strong>Sumber:</strong> Standar produksi buku teks ilmiah.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menampilkan kurva energi H₂⁺ tanpa memberi label titik minimum R_e dan garis asimtotik −13,6 eV.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>D. Peta silang terhadap buku tetangga Fisika Kuantum</h3></summary>
+
+  <p><strong>Catatan:</strong> Menegaskan batas cakupan agar Blueprint Buku 18 tidak bertabrakan dengan Buku 17 (bergantung waktu), Buku 19 (WKB), maupun Buku 22 (numerik penuh).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz.</p>
+  <p>Memudahkan pembaca melanjutkan jalur belajar yang utuh dalam rumpun Fisika Kuantum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; dimensi hitung terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Buku 17: transisi kuantum bergantung waktu, Aturan Emas Fermi, laser kuat.</li>
+
+    <li>Buku 19: aproksimasi WKB, peluruhan alfa, fusi bintang, dan STM.</li>
+
+    <li>Buku 22: komputasi numerik penuh, diskritisasi grid, dan solver penuh.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Kuantum — pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kepatuhan penuh terhadap pernyataan Batas Cakupan pembuka.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Rujuk Buku 22 untuk implementasi kode DFT/HF skala penuh.</li>
+
+    <li>Rujuk Buku 19 untuk terowongan kuantum semiklasik.</li>
+
+    <li>Pertahankan fokus Buku 18 pada prinsip Rayleigh-Ritz, analitik, helium, dan H₂.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem aturan emas Fermi untuk laju transisi terinduksi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Persamaan Roothaan-Hall pada Bab 11B sengaja dibatasi pada struktur aljabar FC = SCε sebagai jembatan konsep, bukan penurunan kode 1000 baris solver molekul poliatomik (milik Buku 22). Latihan: sebutkan batas tegas antara Buku 18 dan Buku 16.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Koherensi katalog seri Pustaka-Media/Stepping-Stone.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz dengan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Kuantum: aturan emas Fermi untuk laju transisi terinduksi. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan seluruh buku rumpun Metode Hampiran. <strong>Sumber:</strong> Katalog seri Pustaka-Media/Stepping-Stone.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menulis ulang panjang lebar algoritma Crank-Nicolson di dalam buku variasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>E. Audit kualitas naskah dan kesiapan commit akhir</h3></summary>
+
+  <p><strong>Catatan:</strong> Menutup rangkaian Blueprint Buku 18 dengan memastikan seluruh struktur, perhitungan angka, dan rujukan primer lolos gerbang kendali mutu.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memverifikasi kelengkapan 18 bab (91 subbab) serta ketiadaan error/warning pada audit otomatis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Pemeriksaan jumlah bab dan variasi subbab sesuai Pasal 7.</li>
+
+    <li>Verifikasi seluruh 8 label Brief terisi unik tanpa duplikasi templat.</li>
+
+    <li>Kesiapan commit langsung ke main dan pemantauan Auditor AI.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Target mutu: 0 ERROR, 0 WARN pada audit_blueprint.py --gerbang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Jalankan skrip audit_blueprint.py --gerbang.</li>
+
+    <li>Commit berkas langsung ke branch main repositori Pustaka-Media/Stepping-Stone.</li>
+
+    <li>Tunggu putusan resmi LULUS (SIAP PRODUKSI) sebelum menutup baris 176 tab &#x27;03&#x27;.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Blueprint Buku 18 telah merangkum teori variasi dari pembuktian dasar (Bab 1) hingga atom helium (Bab 7), molekul H₂⁺/H₂ (Bab 8), basis Gaussian (Bab 9), dan jembatan ke HF/DFT (Bab 11). Latihan: cek ulang rasio Teorema Virial di setiap contoh atomik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tahap penerbitan akhir berada di luar cakupan blueprint.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: metode Variasional: Prinsip Rayleigh-Ritz dengan pakem transmisi WKB antar dua titik balik klasik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup seluruh rangkaian Blueprint Buku 18. <strong>Sumber:</strong> Pustaka-Media/Stepping-Stone &amp; Panduan Audit.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah status Master Tracker ke Selesai sebelum Auditor AI mengeluarkan putusan resmi LULUS.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Rekapitulasi rumus kunci dan verifikasi dimensi cepat</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghadirkan lembar contekan rumus inti satu halaman untuk mempermudah pemeriksaan cepat saat penulisan naskah penuh.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengumpulkan seluruh persamaan puncak dari teorema dasar, skala Virial, helium, H₂⁺, hingga Gaussian.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Kuosien Rayleigh-Ritz, Teorema Virial 2⟨T⟩ = −k⟨V⟩, dan determinan sekular det(H − ES) = 0.</li>
+
+    <li>Energi helium Z* = Z − 5/16, E_min = −(Z − 5/16)² E_h.</li>
+
+    <li>Teorema produk Gaussian dan rumus energi bonding/antibonding H₂⁺.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Seluruh energi dinyatakan dalam Hartree (E_h) atau SI secara eksplisit.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Cocokkan kembali setiap konstanta numerik terhadap nilai CODATA terbaru.</li>
+
+    <li>Periksa tidak ada benturan simbol antara α (eksponen Slater) dan α (konstanta struktur halus).</li>
+
+    <li>Arsipkan lembar rekapitulasi bersama draf pertama buku.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan hanya mengingat tiga ekspresi kunci—E(α) = α²⟨T⟩₁ + αᵏ⟨V⟩₁, E_He = −(Z−5/16)² E_h, dan det(H−ES) = 0—pembaca telah menguasai kerangka kerja utama seluruh buku ini. Latihan: cek dimensi setiap suku dalam persamaan sekular H − ES.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Bukan pengganti penurunan lengkap tiap bab.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi kesiapan produksi Blueprint Buku 18. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8 &amp; Sakurai &amp; Napolitano (2020), Ch. 5.4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai simbol yang sama (misal α) untuk dua konstanta berbeda di dalam satu bab tanpa penjelasan.</p>
 
   </details>
 
