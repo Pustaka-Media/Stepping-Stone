@@ -50,7 +50,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu mengonversi Jansky ke W m⁻² Hz⁻¹ dan menghitung daya terima.</p>
   <h4>Poin bahasan</h4><p>1 Jy = 10⁻²⁶ W m⁻² Hz⁻¹; perbandingan sumber terang (ribuan Jy) vs lemah (mJy–µJy).</p>
   <h4>Definisi &amp; notasi</h4><p>P = S · A_eff · B dalam Watt (Condon &amp; Ransom, 2016).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan satuan SI penuh (1 Jy = 10⁻²⁶ W m⁻² Hz⁻¹) (Condon &amp; Ransom, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Konversi kerapatan fluks dari Jy ke SI: S_SI = S_Jy × 10⁻²⁶ W m⁻² Hz⁻¹; 2) Kalikan dengan luas efektif A_eff (m²) untuk memperoleh daya per Hz; 3) Kalikan dengan lebar pita B (Hz) sehingga diperoleh daya terima P dalam Watt (Condon &amp; Ransom, 2016).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sumber 1 Jy pada B = 100 MHz membawa F = 1.0e-18 W/m². Pada A_eff = 200 m², daya masuk hanya 2,0 × 10⁻¹⁶ W. Latihan: Hitung daya dari sumber 5 mJy pada A_eff = 500 m² dan B = 20 MHz.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas fotometri optik skala magnitudo.</p>
   <h4>Keterkaitan</h4><p>Dipakai langsung dalam SNR radiometer Bab 5.</p>
@@ -120,7 +120,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu menghitung A_eff dan gain direktivitas G.</p>
   <h4>Poin bahasan</h4><p>A_g = π(D/2)²; iluminasi, spillover, blokade, akurasi permukaan; η_A ≈ 0,5–0,7.</p>
   <h4>Definisi &amp; notasi</h4><p>A_eff = η_A π(D/2)²; G = 4π A_eff / λ² (Condon &amp; Ransom, 2016; Griffiths, 2024).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan meter untuk D dan λ (Condon &amp; Ransom, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung luas geometris A_g = π(D/2)² dalam m²; 2) Kalikan dengan efisiensi apertur η_A untuk memperoleh A_eff; 3) Substitusikan A_eff dan panjang gelombang λ (m) ke rumus gain direktivitas G = 4π A_eff / λ² (Condon &amp; Ransom, 2016).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: D = 25 m, η_A = 0,60 → A_eff = 294.5 m². Pada λ = 0,214 m, G = 8.07e+04. Latihan: Hitung A_eff untuk D = 100 m, η_A = 0,65.</p>
   <h4>Batas Cakupan</h4><p>Distribusi arus feed horn corrugate dibahas di teknik gelombang mikro.</p>
   <h4>Keterkaitan</h4><p>Parameter utama SEFD Bab 5.</p>
@@ -274,7 +274,7 @@
   <h4>Poin bahasan</h4><p>L = 10^(IL/10) ≥ 1; injeksi derau (L−1) T_0.</p>
   <h4>Definisi &amp; notasi</h4><p>T_total = (L − 1) T_0 + L T_rx (Condon &amp; Ransom, 2016).</p>
   <h4>Rumus &amp; prosedur</h4><p>Letakkan LNA sedekat mungkin dengan feed horn.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Kabel rugi 0,5 dB (L = 1.122) pada 300 K sebelum LNA 20 K menambah 36.6 K → T_total = 59.2 K. Latihan: Hitung T_total jika rugi naik menjadi 2,0 dB.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kabel rugi 0,5 dB (L = 1,122) pada 300 K sebelum LNA 20 K menambah 36,6 K → T_total = 59,0 K. Latihan: Hitung T_total jika rugi naik menjadi 2,0 dB.</p>
   <h4>Batas Cakupan</h4><p>Pandu gelombang superkonduktor tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 3.B.</p>
   <h4>Kesalahan umum</h4><p>Memasang kabel koaksial panjang sebelum LNA.</p>
@@ -286,7 +286,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu konversi bolak-balik NF, F, dan T_e.</p>
   <h4>Poin bahasan</h4><p>T_0 = 290 K; F = 10^(NF/10); T_e = (F − 1)·290 K.</p>
   <h4>Definisi &amp; notasi</h4><p>NF(dB) = 10 log₁₀(1 + T_e / 290) (Condon &amp; Ransom, 2016).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan Kelvin pada penerima kriogenik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Ubah NF (dB) menjadi faktor derau linier F = 10^(NF/10); 2) Hitung suhu derau ekivalen T_e = (F − 1) × 290 K; 3) Gunakan skala Kelvin (T_e) saat membandingkan performa amplifier kriogenik yang ber-NF &lt; 0,5 dB.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: NF = 0,8 dB → F = 1.202, T_e = 58.7 K. Latihan: Hitung NF untuk T_e = 12 K.</p>
   <h4>Batas Cakupan</h4><p>Variasi T_e terhadap impedansi tak optimum tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Jembatan bahasa RF dan astronomi.</p>
@@ -300,7 +300,7 @@
   <h4>Poin bahasan</h4><p>T_CMB (2,73 K), T_gal (~ν⁻²·⁶), T_atm, T_spill, T_loss, T_rx.</p>
   <h4>Definisi &amp; notasi</h4><p>T_sys = T_sky + T_spill + T_loss + T_rx (Condon &amp; Ransom, 2016).</p>
   <h4>Rumus &amp; prosedur</h4><p>Identifikasi komponen dominan sebelum mengoptimalkan alat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: 1,4 GHz langit tinggi: T_CMB 2,7 + T_gal 1,3 + T_atm 2,0 + T_spill 6,0 + T_loss 3,0 + T_rx 15,0 = 30,0 K. Latihan: Mengapa pendinginan LNA pada 50 MHz (T_gal ≈ 5000 K) kurang berdampak?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pita 408 MHz langit sedang: T_CMB 2,7 + T_gal 28,0 + T_atm 1,5 + T_spill 8,0 + T_loss 2,8 + T_rx 22,0 = 65,0 K. Latihan: Mengapa pendinginan LNA pada 50 MHz (T_gal ≈ 5000 K) kurang berdampak?</p>
   <h4>Batas Cakupan</h4><p>Peta Haslam 408 MHz detail dirujuk ke literatur khusus.</p>
   <h4>Keterkaitan</h4><p>Input langsung bagi SEFD Bab 5.B.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan lonjakan T_gal pada frekuensi rendah.</p>
