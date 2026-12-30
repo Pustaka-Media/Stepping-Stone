@@ -120,6 +120,27 @@
   <h4>Kesalahan umum</h4>
   <p>Mencampur pembahasan dekoherensi dengan klaim spekulatif kesadaran manusia.</p>
   </details>
+  <details>
+  <summary><h3>F. Ringkasan Batas Cakupan dan Kaitan ke Buku Tetangga</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan batas yang tajam antara teori dekoherensi konseptual (Buku 04), persamaan master penuh, dan eksperimen landmark (Buku 05).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengelompokkan pertanyaan mana yang dijawab langsung di Buku 04 dan mana yang dirujuk ke buku tetangga [S3].</p>
+  <h4>Poin bahasan</h4>
+  <p>Fokus Buku 04: matriks kerapatan, keterikatan sistem–lingkungan, pointer states, waktu dekoherensi, dan jembatan klasik; di luar cakupan: derivasi lengkap persamaan Lindblad.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rumpun Fondasi dan Interpretasi Kuantum: Buku 04 (dekoherensi) $\to$ Buku 05 (eksperimen) $\to$ Buku 06 (gravitasi kuantum) [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa setiap contoh perhitungan terhadap ambang kompleksitas dimensi $2\times 2$ dan skala orde magnitudo [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: menghitung elemen matriks kerapatan tereduksi qubit termasuk Buku 04, sedangkan menurunkan generator Born–Markov kontinu penuh milik rumpun Metode Hampiran [S3]. Latihan: apakah eksperimen difraksi Davisson–Germer dibahas utama di Buku 04? (jawaban: tidak, dibahas utama di Buku 05).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulang materi eksperimen historis Buku 05 atau kalkulus sistem kuantum terbuka tingkat pascasarjana.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Bab 1.E dan mempertegas peta estafet menuju Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan turunan matematis panjang persamaan master non-Markovian ke dalam buku pengantar fondasi.</p>
+  </details>
 </details>
 
 <details>
