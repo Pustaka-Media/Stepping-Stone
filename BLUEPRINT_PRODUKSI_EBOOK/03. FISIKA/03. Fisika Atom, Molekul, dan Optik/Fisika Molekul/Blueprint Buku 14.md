@@ -208,7 +208,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pada model dua parameter beralternasi, batas celah pita saat N menuju tak hingga bukan nol melainkan ΔE_∞ = 2 |β_1 - β_2|.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: trans-poliasetilena merupakan semikonduktor (celah pita ~1,5–1,8 eV) bukan logam konduktor murni sebelum didoping oksidan/reduktan akibat alternasi ikatan Peierls [S2]. Latihan: hitung ΔE_∞ bila β_1 = -2,8 eV dan β_2 = -2,0 eV (1,6 eV).</p>
+  <p>Contoh: pada poliena berhingga N = 10 (dekapentaena) dengan rasio alternasi β_2/β_1 = 0,8, diagonalisasi HMO beralternasi memberi celah HOMO–LUMO 0.786|β_1| (sekitar 2.20 eV bila β_1 = -2,8 eV), jauh lebih besar dibandingkan model seragam tanpa alternasi; pembahasan pita tak hingga trans-poliasetilena disajikan pada Bab 12.A [S2]. Latihan: bandingkan selisih celah energi N = 6 dan N = 10 saat γ = 0,8 versus γ = 1,0.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas mekanisme konduktivitas soliton/polaron poliasetilena doped secara penuh.</p>
   <h4>Keterkaitan</h4>
@@ -503,7 +503,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Beri tanda * pada himpunan yang lebih banyak. Tetapkan seluruh koefisien atom tak berbintang = 0. Mulai dari satu atom * dengan variabel a, selesaikan persamaan Σ c_j = 0 secara berantai, lalu normalisasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada radikal benzil (C₇H₇, n_* = 4, n = 3), metode cepat memberi koefisien NBMO: a di CH₂, -a di kedua orto, +a di para, dan 0 di kedua meta/ipso; normalisasi (7a² = 1) memberi c_CH2 = 2/√7 (sebenarnya -2a di CH₂: c_meta=0, c_orto=a, c_para=-a, c_CH2=-2a → 4+1+1+1 = 7a² → a = 1/√7!) [S2]. Latihan: cari koefisien NBMO radikal fenalenil (C₁₃H₉).</p>
+  <p>Contoh: pada radikal benzil (C₇H₇, n_* = 4, n = 3), metode cepat memberi koefisien NBMO: c_meta = c_ipso = 0, c_orto = a, c_para = -a, dan c_CH₂ = -2a; normalisasi ((-2a)² + a² + a² + (-a)² = 7a² = 1) memberi a = 1/√7 sehingga |c_CH₂| = 2/√7 [S2]. Latihan: cari koefisien NBMO radikal fenalenil (C₁₃H₉).</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya menghasilkan satu orbital NBMO secara unik bila |n_* - n| = 1.</p>
   <h4>Keterkaitan</h4>
@@ -816,7 +816,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Energi lokalisasi kation Wheland A_r^+ (satuan |β|); energi aktivasi relatif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>A_r^+ = [E_π(sistem N atom, N e⁻) - E_π(sisa N-1 atom terkonjugasi, N-2 e⁻)] - 2α. Semakin kecil nilai A_r^+, semakin stabil kompleks σ dan semakin cepat reaksinya.</p>
+  <p>A_r^+ = [E_π(sistem N atom, N e⁻) - E_π(sisa N-1 atom terkonjugasi, N-2 e⁻)] - α. Semakin kecil nilai A_r^+, semakin stabil kompleks σ dan semakin cepat reaksinya.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: untuk benzena, menghilangkan satu atom C dari sistem π menyisakan kation pentadienil terbuka (E_π = 5α + 5,464β), sehingga A^+ = 8,000 - 5,464 = 2,536|β| [S1]. Latihan: bandingkan A_9^+ antrasena (sisa 2 benzil/fenil = 2×2,000β? Gunakan sistem dua cincin benzena terpisah dengan satu atom ujung!) terhadap benzena.</p>
   <h4>Batas Cakupan</h4>
@@ -1252,13 +1252,13 @@
   <h4>Tujuan</h4>
   <p>Menjelaskan bagaimana foton yang diserap polimer konjugasi dipisahkan menjadi arus listrik melalui perbedaan energi orbital HOMO-LUMO.</p>
   <h4>Poin bahasan</h4>
-  <p>Konstanta dielektrik bahan organik yang rendah (ε_r ≈ 3–4) membuat eksiton terikat kuat (energi ikat 0,3–0,5 eV); pemisahan muatan menuntut antarmuka bulk heterojunction (BHJ) antara donor kaya elektron dan akseptor (fulerena PCBM atau akseptor non-fulerena ITIC/Y6) dengan offset energi ΔLUMO yang cukup [S4] [S5].</p>
+  <p>Konstanta dielektrik bahan organik yang rendah (ε_r ≈ 3–4) membuat eksiton terikat kuat (energi ikat 0,3–0,5 eV); pemisahan muatan menuntut antarmuka bulk heterojunction (BHJ) antara donor kaya elektron dan akseptor (fulerena PCBM atau akseptor non-fulerena ITIC/Y6) dengan offset energi ΔLUMO yang cukup (prinsip dasar donor-akseptor dan celah orbital [S4] [S5]).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Energi ikat eksiton E_b; tegangan rangkaian terbuka V_oc; offset energi ΔLUMO dan celah donor-akseptor.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung batas atas V_oc ≈ (1/e)(|E_HOMO(donor) - E_LUMO(akseptor)| - E_loss), dengan kerugian voltase E_loss khas OPV sekitar 0,5–0,7 eV.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sel surya organik tandem modern berbasis donor polimer dan akseptor non-fulerena (NFA) seri Y6 telah melampaui efisiensi konversi daya (PCE) 19% di laboratorium dengan ketebalan lapisan aktif hanya ~100 nm [S4]. Latihan: jelaskan mengapa morfologi domain nanometrik (~10–20 nm) krusial akibat pendeknya panjang difusi eksiton.</p>
+  <p>Contoh: sel surya organik tandem modern berbasis donor polimer dan akseptor non-fulerena (NFA) seri Y6 telah melampaui efisiensi konversi daya (PCE) 19% di laboratorium dengan ketebalan lapisan aktif hanya ~100 nm (prinsip kuantum eksiton dan pita π merujuk pada [S4]; capaian efisiensi modern merupakan perkembangan riset pasca-2015). Latihan: jelaskan mengapa morfologi domain nanometrik (~10–20 nm) krusial akibat pendeknya panjang difusi eksiton.</p>
   <h4>Batas Cakupan</h4>
   <p>Stabilitas jangka panjang terhadap degradasi fotooksidasi dan pemisahan fasa termal masih menjadi tantangan komersialisasi OPV.</p>
   <h4>Keterkaitan</h4>
@@ -1781,7 +1781,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kode warna fase (+/-); ukuran titik ~ c_i²; diagram energi tingkat HOMO/LUMO.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Plot koordinat planar (x_i, y_i) setiap atom dengan plt.scatter(..., s=abs(C[i,k])*800, c=np.sign(C[i,k])). Hubungkan garis tepi atom tetangga dengan plt.plot untuk memperjelas kerangka karbon.</p>
+  <p>Plot koordinat planar (x_i, y_i) setiap atom dengan plt.scatter(..., s=(C[i,k]**2)*800, c=np.sign(C[i,k])). Hubungkan garis tepi atom tetangga dengan plt.plot untuk memperjelas kerangka karbon.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: visualisasi empat orbital π 1,3-butadiena langsung memperlihatkan pola simpul 0, 1, 2, dan 3 secara jelas dari ψ₁ (tanpa simpul) hingga ψ₄ (seluruh ikatan berubah tanda) [S1]. Latihan: buat plot spektrum energi untuk benzena, naftalena, dan antrasena berdampingan untuk melihat penyempitan celah HOMO-LUMO.</p>
   <h4>Batas Cakupan</h4>
@@ -1828,7 +1828,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Jalankan skrip HMO Bab 17 pada graf azulena; verifikasi cincin 5 mempunyai q_i lebih besar dari 1,0 (tempat serangan elektrofil) dan cincin 7 mempunyai q_i lebih kecil dari 1,0 (tempat serangan nukleofil).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: serangan elektrofilik (nitrasi atau asilasi Friedel-Crafts) pada azulena berlangsung selektif di posisi 1 dan 3 (cincin 5 kaya elektron), sedangkan nukleofil (litium alkil) menyerang posisi 4, 6, dan 8 pada cincin 7 [S2]. Latihan: jelaskan mengapa celah energi S₂–S₁ yang sangat lebar (~1,7 eV) membuat azulena berpendar dari keadaan S₂.</p>
+  <p>Contoh: perhitungan HMO eksak azulena menghasilkan energi delokalisasi DE = 3.364|β| (lebih kecil daripada naftalena 3,683|β|), celah HOMO–LUMO sempit sebesar 0.878|β| (dibandingkan naftalena 1,236|β|), serta ketimpangan muatan π q_1 = q_3 ≈ 1.173 (cincin 5 kaya elektron, sasaran nitrasi/asilasi elektrofilik) versus q_4 = q_8 ≈ 0.855 dan q_6 ≈ 0.870 (cincin 7 miskin elektron, sasaran nukleofil litium alkil) [S2]. Latihan: jelaskan mengapa celah energi S₂–S₁ yang sangat lebar (~1,7 eV) membuat azulena berpendar dari keadaan S₂.</p>
   <h4>Batas Cakupan</h4>
   <p>Fluoresensi S₂ → S₀ melanggar aturan Kasha yang lazim berlaku pada mayoritas hidrokarbon aromatik benzenoid.</p>
   <h4>Keterkaitan</h4>
@@ -1862,13 +1862,13 @@
   <h4>Tujuan</h4>
   <p>Memadukan konsep pita π, heteroatom, celah singlet-triplet, dan perhitungan komputasi dalam memecahkan masalah industri nyata.</p>
   <h4>Poin bahasan</h4>
-  <p>Emitor biru OLED menuntut celah energi HOMO-LUMO lebar (~2,7–2,9 eV) sehingga sangat rentan mengalami degradasi ikatan akibat energi eksiton tinggi; rekayasa mutakhir memakai kerangka multi-resonansi boron-nitrogen (MR-TADF) untuk menjaga spektrum sempit dan efisiensi internal 100% sekaligus [S4] [S5].</p>
+  <p>Emitor biru OLED menuntut celah energi HOMO-LUMO lebar (~2,7–2,9 eV) sehingga sangat rentan mengalami degradasi ikatan akibat energi eksiton tinggi; rekayasa mutakhir memakai kerangka multi-resonansi boron-nitrogen (MR-TADF) untuk menjaga spektrum sempit dan efisiensi internal 100% sekaligus (konsep dasar pemisahan spasial HOMO-LUMO dan energi pertukaran K_HL merujuk pada [S4] [S5]).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Celah pita E_g ≈ 2,8 eV; lebar pita setengah tinggi (FWHM) sempit kurang dari 25 nm; efisiensi MR-TADF.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tempatkan atom donor (N) dan akseptor (B) pada posisi saling orto/para yang tepat di cincin aromatik kaku polisiklik sehingga orbital HOMO dan LUMO terpisah pada atom berbeda tanpa memutus kerangka kaku molekul.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: emitor MR-TADF berbasis kerangka DABNA menghasilkan pancaran biru murni di 460 nm dengan lebar pita sangat sempit (~20 nm) dan efisiensi kuantum eksternal melampaui 30%, menjawab kebutuhan layar TV resolusi tinggi BT.2020 [S5]. Latihan: sebutkan mengapa rangka kaku menekan pelebaran spektrum vibronik dan menaikkan kemurnian warna.</p>
+  <p>Contoh: emitor MR-TADF berbasis kerangka DABNA menghasilkan pancaran biru murni di 460 nm dengan lebar pita sangat sempit (~20 nm) dan efisiensi kuantum eksternal melampaui 30%, menjawab kebutuhan layar TV resolusi tinggi BT.2020 (capaian perangkat MR-TADF mutakhir merupakan literatur riset pasca-2015). Latihan: sebutkan mengapa rangka kaku menekan pelebaran spektrum vibronik dan menaikkan kemurnian warna.</p>
   <h4>Batas Cakupan</h4>
   <p>Penurunan umur pakai (LT₉₅) akibat akumulasi eksiton triplet berenergi tinggi pada kerapatan arus besar tetap menjadi tantangan riset terbuka.</p>
   <h4>Keterkaitan</h4>
@@ -1902,7 +1902,7 @@
   <h4>Tujuan</h4>
   <p>Memetakan batas pengetahuan terkini dalam fisika elektron molekul terkonjugasi menuju teknologi kuantum dan kecerdasan buatan.</p>
   <h4>Poin bahasan</h4>
-  <p>Frontier modern mencakup sintesis nanografena bertopologi terbuka (seperti triangulena ber-spin tinggi untuk komputasi kuantum), aromatisitas dalam keadaan tereksitasi (aturan Baird 4n untuk triplet!), serta model pembelajaran mesin graf (Graph Neural Networks) yang memprediksi energi DFT berkecepatan milidetik [S4] [S5].</p>
+  <p>Frontier modern mencakup sintesis nanografena bertopologi terbuka (seperti triangulena ber-spin tinggi untuk komputasi kuantum), aromatisitas dalam keadaan tereksitasi (aturan Baird 4n untuk triplet!), serta model pembelajaran mesin graf (Graph Neural Networks) yang memprediksi energi DFT berkecepatan milidetik (landasan aromatisitas kuantum dan orbital terbuka merujuk pada [S4] [S5]; aplikasi GNN merupakan perkembangan riset pasca-2015).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Aturan Baird (4n aromatik pada keadaan triplet T₁); triangulena (S = 1, 2); Graph Neural Network (GNN).</p>
   <h4>Rumus &amp; prosedur</h4>
