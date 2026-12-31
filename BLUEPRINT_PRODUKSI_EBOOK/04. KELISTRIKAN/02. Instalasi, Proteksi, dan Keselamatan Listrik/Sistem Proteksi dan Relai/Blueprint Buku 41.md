@@ -239,7 +239,7 @@
   <h4>Poin bahasan</h4><p>Perbedaan sudut lintasan gangguan internal murni (rasio I_op/I_bias = 100%–200% tergantung definisi I_bias) vs gangguan eksternal sehat (0%) vs eksternal dengan saturasi CT [S5].</p>
   <h4>Definisi &amp; notasi</h4><p>R_trip = daerah di atas kurva karakteristik; R_restrain = daerah di bawah kurva; margin keamanan = selisih vertikal antara kurva dan titik ekstrem gangguan eksternal.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada I_bias = 0,5·(|I_1|+|I_2|): gangguan internal satu sisi (I_2=0) selalu berjalan di garis gradien 2,0 (200%); gangguan eksternal sehat berjalan di sumbu horizontal (gradien 0).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: saat gangguan internal dengan rasio kontribusi 4:1 (I_1=4 pu, I_2=−1 pu searah masuk), I_op=5 pu dan I_bias=2,5 pu → gradien = 200% (jauh di atas Slope 1 30%). Latihan: tentukan koordinat (I_bias, I_op) bila I_1=3 pu masuk dan I_2=1 pu keluar saat gangguan eksternal tersaturasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: saat gangguan internal dengan rasio kontribusi 4:1 (I_1=4 pu, I_2=+1 pu searah masuk), I_op=5 pu dan I_bias=2,5 pu → gradien = 200% (jauh di atas Slope 1 30%). Latihan: tentukan koordinat (I_bias, I_op) bila I_1=3 pu masuk dan I_2=1 pu keluar saat gangguan eksternal tersaturasi.</p>
   <h4>Batas Cakupan</h4><p>Model phasor tunak; dinamika transien DC offset dibahas lebih lanjut di Bab 11.</p>
   <h4>Keterkaitan</h4><p>Merangkum keseluruhan Bab 3 dan menjadi panduan evaluasi grafis pada Bab 14, 15, dan 18.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan setting aman hanya dengan menguji satu titik beban nominal tanpa memplot titik gangguan eksternal maksimum.</p>
