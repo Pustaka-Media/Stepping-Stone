@@ -302,7 +302,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan Φ_B satu lilitan terlebih dahulu, lalu kalikan jumlah lilitan N.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kumparan N = 200 lilitan, A = 0,01 m², B = 0,15 T, θ = 0° memiliki fluks tautan Λ = 200 × 0,15 × 0,01 = 0,30 Wb-turn. Latihan: Hitung Λ jika kumparan diputar ke sudut normal θ = 30°.</p>
   <h4>Batas Cakupan</h4><p>Induktansi diri L = Λ / I dibahas di cabang induksi berikutnya.</p>
-  <h4>Keterkaitan</h4><p>Dipakai di torsi galvanometer Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Dipakai di torsi galvanometer Bab 11.D.</p>
   <h4>Kesalahan umum</h4><p>Lupa mengalikan faktor N pada kumparan banyak lilitan.</p>
   </details>
   <details>
@@ -870,8 +870,8 @@
   <p><strong>Catatan:</strong> Memperkenalkan bagaimana dipol teratur setara dengan arus permukaan K_b = M × n̂.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memvisualisasikan magnet silinder seragam sebagai solenoida tipis.</p>
-  <h4>Poin bahasan</h4><p>K_b = M × n̂ (Griffiths, 2024).</p>
-  <h4>Definisi &amp; notasi</h4><p>Konsep ini menjelaskan kesamaan penuh bentuk medan batang magnet dan solenoida.</p>
+  <h4>Poin bahasan</h4><p>Konsep arus permukaan terikat yang menjelaskan kesamaan penuh bentuk medan batang magnet dan solenoida.</p>
+  <h4>Definisi &amp; notasi</h4><p>K_b = M × n̂, dengan M vektor magnetisasi (A/m) dan n̂ vektor normal permukaan (Griffiths, 2024).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan analogi solenoida untuk membaca arah medan di dalam maupun luar magnet permanen.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah magnet silinder bermagnetisasi aksial M seragam memiliki medan yang identik dengan solenoida tipis berarus per panjang K_b = M. Latihan: Mengapa arah B di dalam batang magnet selalu dari S ke U?</p>
   <h4>Batas Cakupan</h4><p>Penurunan penuh J_b = ∇ × M dibahas di rumpun Dielektrik dan Magnetik.</p>
