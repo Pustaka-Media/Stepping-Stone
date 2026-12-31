@@ -40,7 +40,7 @@
   <p>Gambaran interaksi adalah kerangka kerja ideal untuk teori gangguan QFT karena mempertahankan seluruh sifat propagator bebas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>iħ ∂|ψ_I(t)⟩/∂t = H_I(t) |ψ_I(t)⟩. Langkah: tulis medan ψ_I dan A_I dalam bentuk ekspansi mode bebas.</p>
+  <p>i ∂|ψ_I(t)⟩/∂t = H_I(t) |ψ_I(t)⟩ (satuan alami ħ = 1). Langkah: tulis medan ψ_I dan A_I dalam bentuk ekspansi mode bebas.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk QED, H_int = e ∫ d³x ψ̄ γ^μ ψ A_μ. Latihan: Mengapa gambaran interaksi lebih praktis daripada Schrödinger? Kunci: Propagator tetap berupa propagator bebas.</p>
@@ -75,7 +75,7 @@
   <p>U = 1 + (-i)∫ dt_1 H_I(t_1) + ((-i)²/2!) ∫ dt_1 dt_2 T{H_I(t_1) H_I(t_2)} + … Langkah: identifikasi faktor 1/n! di orde n.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada kopling lemah QED (e²/4π ≈ 1/137), setiap dua tambahan simpul (1 orde α) mengecilkan amplitudo sekitar ~100×. Latihan: Apa fungsi simbol T dalam ekspansi Dyson? Kunci: Mengurutkan operator dari waktu terkecil (kanan) ke terbesar (kiri).</p>
+  <p>Contoh: Pada kopling lemah QED (α = e²/4π ≈ 1/137), setiap dua tambahan simpul (1 orde α pada amplitudo) mengecilkan amplitudo sekitar ~1/137. Latihan: Apa fungsi simbol T dalam ekspansi Dyson? Kunci: Mengurutkan operator dari waktu terkecil (kanan) ke terbesar (kiri).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pendekatan gangguan untuk kopling kecil.</p>
@@ -2007,7 +2007,7 @@
   <p>Di atas energi kritis, elektron dan foton memicu hujan partikel berantai (electromagnetic shower) di dalam detektor kalorimeter.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur hitung: E_c(MeV) ≈ 610 / (Z + 1,24) (padatan); Di bawah E_c: elektron rugi lewat ionisasi atom; Di atas E_c: bremsstrahlung dan shower EM mendominasi. Pastikan konsistensi tanda metrik dan satuan alami ħ=c=1.</p>
+  <p>Langkah: (1) kontraksikan indeks kembar μ menggunakan γ^μ b̸ γ_μ = -2 b̸, (2) terapkan identitas trace Tr(a̸ b̸) = 4(a·b), (3) sederhanakan produk skalar Lorentz.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk timbal (Z = 82): E_c ≈ 7,3 MeV. Latihan: Perkiraan E_c untuk aluminium (Z = 13). Kunci: ~43 MeV.</p>
@@ -2412,7 +2412,7 @@
   <p>Langkah: (1) kontraksikan indeks kembar μ terlebih dahulu, (2) terapkan identitas trace, (3) sederhanakan produk skalar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur hitung: γ^μ b̸ γ_μ = -2 b̸; Tr(a̸ b̸) = 4(a·b); Tr(a̸ b̸ c̸ d̸) = 4[(a·b)(c·d)-(a·c)(b·d)+(a·d)(b·c)]. Pastikan konsistensi tanda metrik dan satuan alami ħ=c=1.</p>
+  <p>Langkah: (1) hitung s = 4 E_beam² dalam GeV², (2) evaluasi t = -(s/2)(1 - cos θ) dan u = -(s/2)(1 + cos θ), (3) verifikasi s + t + u = 0 lalu konversikan GeV^-2 ke mb (× 0,3894).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Tr(a̸ γ^μ b̸ γ_μ) = -2 Tr(a̸ b̸) = -8 (a·b). Latihan: Hitung nilai Tr(a̸ b̸ b̸ a̸) bila a² = b² = m². Kunci: 4 m⁴.</p>
@@ -2444,7 +2444,7 @@
   <p>Langkah: (1) hitung s dalam GeV², (2) evaluasi t dan u pada θ diberikan, (3) masukkan ke ⟨|M|²⟩ lalu kalikan 0,3894 mb/GeV^-2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur hitung: s = 4 E_beam² (tumbukan simetris CM); t = -(s/2)(1 - cos θ); u = -(s/2)(1 + cos θ); 1 GeV^-2 = 0,3894 mb. Pastikan konsistensi tanda metrik dan satuan alami ħ=c=1.</p>
+  <p>Langkah: (1) hitung σ(μ⁺μ⁻) = 86,8 nb / s(GeV²), (2) jumlahkan N_c Σ Q_q² dengan N_c = 3 untuk kuark aktif di bawah √s, (3) kalikan R × σ(μ⁺μ⁻) untuk memperoleh σ(hadron).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk E_beam = 5 GeV (s = 100 GeV²) pada θ = 60° (cos θ = 0,5), t = -25 GeV² dan u = -75 GeV². Latihan: Verifikasi s + t + u. Kunci: 100 - 25 - 75 = 0.</p>
@@ -2476,7 +2476,7 @@
   <p>Langkah: hitung σ_μ dalam nb/pb, lalu kalikan faktor R jumlah warna×kuadrat muatan kuark.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur hitung: σ(μ⁺μ⁻) = 86,8 nb / s(GeV²); R = σ(hadrons) / σ(μ⁺μ⁻); R = 3 × [(2/3)² + (-1/3)² + (-1/3)²] = 2 (untuk u,d,s). Pastikan konsistensi tanda metrik dan satuan alami ħ=c=1.</p>
+  <p>Langkah: (1) hitung rasio x = ω / 0,511 MeV, (2) evaluasi ω' = ω / [1 + x(1 - cos θ)], (3) hitung energi kinetik elektron pental T_e = ω - ω'.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada √s = 30 GeV (s = 900 GeV²), σ(μ⁺μ⁻) = 86,8/900 = 0,096 nb (96 pb). Dengan 5 kuark (u,d,s,c,b), R = 11/3 ≈ 3,67 sehingga σ(hadron) ≈ 352 pb. Latihan: Hitung R untuk 4 kuark (u,d,s,c). Kunci: 10/3 ≈ 3,33.</p>
@@ -2508,7 +2508,7 @@
   <p>Langkah: (1) hitung rasio x = ω/0,511, (2) evaluasi faktor (1-cos θ), (3) hitung ω&#x27; lalu kurangkan dari ω untuk T_e.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur hitung: ω&#x27; = ω / [1 + (ω/m_e)(1 - cos θ)]; T_e = ω - ω&#x27;; m_e c² = 0,511 MeV. Pastikan konsistensi tanda metrik dan satuan alami ħ=c=1.</p>
+  <p>Langkah: (1) samakan satuan penampang lintang σ dan kebalikan luminositas terintegrasi ∫L dt (keduanya pb atau fb), (2) kalikan N_event = σ × ∫L dt.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sinar gamma 0,511 MeV (x = 1) terhambur θ = 180° (1-cos θ = 2) menghasilkan ω&#x27; = 0,511 / 3 = 0,170 MeV dan T_e = 0,341 MeV. Latihan: Hitung ω&#x27; pada θ = 90°. Kunci: 0,256 MeV.</p>
@@ -2532,7 +2532,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>N_event = σ × ∫L dt</li>
-    <li>1 fb^-1 = 10^3 fb / b = 10^6 pb^-1</li>
+    <li>1 fb^-1 = 10^3 pb^-1 = 10^6 nb^-1</li>
     <li>Contoh skala LHC/LEP</li>
   </ul>
 
@@ -2540,10 +2540,10 @@
   <p>Langkah: samakan satuan penampang lintang (fb/pb) dengan satuan kebalikan luminositas terintegrasi (fb^-1/pb^-1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur hitung: N_event = σ × ∫L dt; 1 fb^-1 = 10^3 fb / b = 10^6 pb^-1; Contoh skala LHC/LEP. Pastikan konsistensi tanda metrik dan satuan alami ħ=c=1.</p>
+  <p>Prosedur hitung: N_event = σ × ∫L dt; 1 fb^-1 = 10^3 pb^-1 = 10^6 nb^-1; Contoh skala LHC/LEP. Pastikan konsistensi tanda metrik dan satuan alami ħ=c=1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Proses dengan σ = 2,5 pb pada luminositas terintegrasi 10 fb^-1 (= 10.000 pb^-1) menghasilkan N = 2,5 × 10.000 = 25.000 peristiwa. Latihan: Hitung N jika σ = 0,5 nb dan ∫L dt = 2 pb^-1. Kunci: 1.000.000 peristiwa.</p>
+  <p>Contoh: Proses dengan σ = 2,5 pb pada luminositas terintegrasi 10 fb^-1 (= 10^4 pb^-1) menghasilkan N = 2,5 × 10.000 = 25.000 peristiwa. Latihan: Hitung N jika σ = 0,5 nb dan ∫L dt = 2 pb^-1. Kunci: 1.000.000 peristiwa.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Uji penguasaan Bab 9.</p>
