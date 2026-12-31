@@ -4,7 +4,7 @@
 
 <p><strong>Batas Cakupan:</strong> Sigma_x × Sigma_p ≥ ħ/2; generalisasi Robertson–Schrödinger untuk operator non-komutatif; interpretasi fisik: batas pengukuran. TIDAK membahas interpretasi filosofis secara mendalam (di rumpun Fondasi dan Interpretasi Kuantum).</p>
 
-<p><strong>Rujukan Primer Utama:</strong> Griffiths, D. J. &amp; Schroeter, D. F. (2018), <em>Introduction to Quantum Mechanics</em>, 3rd ed., Cambridge University Press (DOI: 10.1017/9781316995433; Bab 1, Bab 2, Bab 3, dan Bab 4); NIST CODATA 2022 (SP 961, Mei 2024), <em>Fundamental Physical Constants</em> (https://physics.nist.gov/cuu/pdf/wall_2022.pdf).</p>
+<p><strong>Rujukan Primer Utama:</strong> Griffiths, D. J. &amp; Schroeter, D. F. (2018), <em>Introduction to Quantum Mechanics</em>, 3rd ed., Cambridge University Press (DOI: 10.1017/9781316995433; Bab 1, Bab 2, Bab 3, Bab 4, dan Bab 5); NIST CODATA 2022 (SP 961, Mei 2024), <em>Fundamental Physical Constants</em> (https://physics.nist.gov/cuu/pdf/wall_2022.pdf).</p>
 
 <details>
 <summary><h2>Bab 1: Kedudukan Prinsip Ketidakpastian: Formalisme dan Batas Pengukuran</h2></summary>
@@ -3197,7 +3197,7 @@
   <p>1. Gunakan λ_th dari Bab 16D untuk menentukan kapan efek tumpang tindih terjadi. 2. Hubungkan sel ruang fase h³ (Bab 16B) ke rapat keadaan g(E). 3. Lanjutkan pembahasan spin, prinsip Pauli, dan distribusi statistik di Buku 31.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 1 (§1.6) &amp; Bab 2 (§2.4)).</p>
+  <p>Contoh: dua elektron tak terbedakan yang berada dalam satu sumur potensial (nλ_th³ lebih dari 1) tidak boleh menempati keadaan kuantum identik (prinsip Pauli); akibatnya mereka wajib mengisi tingkat energi makin tinggi sehingga menciptakan tekanan degenerasi yang dibahas di Bab 16C. Latihan: pada keadaan spin singlet dua elektron dalam keadaan dasar atom helium, apakah keduanya dapat menempati orbital ruang 1s yang sama? (Kunci: ya, karena spinnya antisimetris sehingga totalnya tetap antisimetris). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 5 (§5.1)).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan fungsi distribusi Fermi–Dirac atau Bose–Einstein secara lengkap (inti Buku 31).</p>
