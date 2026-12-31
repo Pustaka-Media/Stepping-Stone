@@ -130,7 +130,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Total 18 bab, 91 subbab (Bab 1: A-F; Bab 2-18: A-E).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pahami skema turunan kedua di Blok I; (2) bangun matriks tridiagonal di Blok II; (3) terapkan pada double-well di Blok III dan visualisasi di Blok IV.</p>
+  <p>(1) Pahami skema turunan kedua dan matriks tridiagonal di Blok I; (2) validasi tolok ukur serta terapkan pada double-well di Blok II; (3) perluas ke visualisasi, evolusi waktu, dan heterostruktur di Blok III; (4) kembangkan ke grid 2D, orde tinggi, dan debugging di Blok IV.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pembaca yang ingin menghitung pemisahan energi tunneling pada molekul amonia dapat langsung merujuk Blok II (Bab 8). Latihan: Di blok mana potensial double-well dikaji? Jawaban: Blok II (Bab 8).</p>
   <h4>Batas Cakupan</h4>
@@ -138,7 +138,7 @@
   <h4>Keterkaitan</h4>
   <p>Griffiths dan Schroeter (2018), Bab 2; Sakurai dan Napolitano (2020), Bab 1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melupakan uji konvergensi spasi grid dx pada Blok I sebelum membandingkan pemisahan tunneling kecil di Blok III.</p>
+  <p>Melupakan uji konvergensi spasi grid dx pada Blok I sebelum membandingkan pemisahan tunneling kecil di Blok II.</p>
   </details>
 </details>
 
