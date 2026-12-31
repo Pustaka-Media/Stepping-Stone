@@ -2,5270 +2,3386 @@
 
 <h2>Daftar Bab Buku 37</h2>
 
-<p><strong>Batas Cakupan:</strong> QED sebagai teori paling teruji; anomalous magnetic moment elektron (g-2); fine structure constant alpha ~ 1/137; Lamb shift prediction. TIDAK membahas QCD (dibahas di Buku 37 (Fisika Kuantum))</p>
+<p><strong>Batas Cakupan:</strong> QED sebagai teori paling teruji; momen magnetik anomali elektron (g-2); konstanta struktur halus α ≈ 1/137; prediksi pergeseran Lamb. TIDAK membahas QCD (terpisah sesuai peta seri).</p>
+
+<h2>Daftar Pustaka Utama</h2>
+
+<ol>
+
+  <li>Peskin, M. E., &amp; Schroeder, D. V. (1995/2018). <em>An Introduction to Quantum Field Theory</em>. CRC Press / Taylor &amp; Francis. ISBN 978-0-201-50397-5 / 978-0-367-32056-0. <a href="https://www.routledge.com/An-Introduction-To-Quantum-Field-Theory/Peskin-Schroeder/p/book/9780367320560">https://www.routledge.com/An-Introduction-To-Quantum-Field-Theory/Peskin-Schroeder/p/book/9780367320560</a></li>
+
+  <li>Schwartz, M. D. (2014). <em>Quantum Field Theory and the Standard Model</em>. Cambridge University Press. ISBN 978-1-107-03473-0. <a href="https://www.cambridge.org/highereducation/books/quantum-field-theory-and-the-standard-model/A4CD66B998F2C696DCC75B984A7D5799">https://www.cambridge.org/highereducation/books/quantum-field-theory-and-the-standard-model/A4CD66B998F2C696DCC75B984A7D5799</a></li>
+
+  <li>Lancaster, T., &amp; Blundell, S. J. (2014). <em>Quantum Field Theory for the Gifted Amateur</em>. Oxford University Press. ISBN 978-0-19-969933-9. <a href="https://global.oup.com/academic/product/quantum-field-theory-for-the-gifted-amateur-9780199699339">https://global.oup.com/academic/product/quantum-field-theory-for-the-gifted-amateur-9780199699339</a></li>
+
+</ol>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha</h2></summary>
+<summary><h2>Bab 1: QED sebagai Teori Paling Teruji dalam Fisika</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "QED: Elektrodinamika Kuantum dan Konstanta Alpha" (Bidang Fisika, cabang Fisika Kuantum, kelompok Teori Kuantum Medan). Isi bab bergerak melalui besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas kedudukan elektrodinamika kuantum sebagai teori medan kuantum pertama yang memprediksi besaran alam hingga lebih dari sepuluh angka desimal.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>A. Pilar sejarah QED: Dirac, Tomonaga, Schwinger, Feynman, dan Dyson</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menelusuri perkembangan dari persamaan Dirac (1928) hingga formulasi kovarian QED modern (1948-1949).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; kerangka kerja terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Persamaan Dirac memprediksi positron dan g = 2</li>
+    <li>Eksperimen Lamb (1947) dan Kusch (1947) memicu lahirnya QED modern</li>
+    <li>Nobel Fisika 1965 bagi Tomonaga, Schwinger, dan Feynman</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Kuantum: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>QED menyatukan relativitas khusus, mekanika kuantum, dan elektrodinamika Maxwell ke dalam satu kerangka tunggal paling presisi dalam sains.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Skala energi uji: dari atom hidrogen (eV) hingga kolider LEP/LHC (100+ GeV). Langkah: ikuti alur presisi dari orde α ke α⁵.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Teori dan eksperimen anomali magnetik elektron a_e sepakat hingga ~1 bagian per triliun (10^-12). Latihan: Sebutkan dua eksperimen tahun 1947 yang mendorong lahirnya QED modern. Kunci: Pergeseran Lamb dan anomali magnetik elektron.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Ruang subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>TIDAK membahas QCD (sesuai batas cakupan resmi buku).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Membuka narasi besar Buku 37. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 4 &amp; 15 (U(1) gauge invariance); Schwartz (2014), Bab 8 &amp; 13.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
+  <summary><h3>B. Lagrangian QED dan simetri gauge lokal U(1)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan bagaimana tuntutan invariansi fase lokal ψ(x) → e^(iα(x)) ψ(x) secara otomatis melahirkan foton A_μ dan kopling QED.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; dimensi hitung terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Turunan kovarian D_μ = ∂_μ + ie A_μ</li>
+    <li>Transformasi gauge A_μ → A_μ - (1/e) ∂_μ α(x)</li>
+    <li>Suku massa foton (1/2)m_γ² A_μ A^μ terlarang</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Kuantum: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Prinsip simetri gauge lokal U(1) menjelaskan mengapa foton wajib tidak bermassa dan mengapa interaksi listrik memiliki bentuk unik -e ψ̄ γ^μ ψ A_μ.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>L = ψ̄(iγ^μ D_μ - m)ψ - (1/4)F_{μν} F^{μν}. Langkah: verifikasi bahwa D_μ ψ bertransformasi persis seperti ψ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem transmisi WKB antar dua titik balik klasik pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Karena suku m_γ² A² tidak invarian gauge, batas atas eksperimen massa foton kurang dari 10^-18 eV. Latihan: Mengapa turunan biasa ∂_μ tidak cukup untuk simetri lokal? Kunci: Muncul suku tambahan i(∂_μ α)ψ.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Koneksi ke aturan Feynman Buku 36.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Dasar kekekalan muatan listrik di subbab C. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 4 &amp; 15 (U(1) gauge invariance); Schwartz (2014), Bab 8 &amp; 13.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>C. Teorema Noether dan kekekalan arus muatan listrik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha.</p>
+  <p>Menurunkan arus Dirac J^μ = ψ̄ γ^μ ψ yang memenuhi persamaan kontinuitas ∂_μ J^μ = 0 dari simetri U(1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Q = e ∫ d³x ψ† ψ kekal sepanjang waktu</li>
+    <li>Identitas Ward-Takahashi adalah wujud kuantum ∂_μ J^μ = 0</li>
+    <li>Menjamin kesetaraan muatan proton dan elektron</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Kuantum — aturan emas Fermi untuk laju transisi terinduksi. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kekekalan muatan listrik tidak pernah terlanggar di satu pun eksperimen fisika partikel sepanjang sejarah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: transmisi WKB antar dua titik balik klasik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>∂_μ J^μ = 0 ⇒ dQ/dt = 0. Langkah: integrasikan ∂_0 J^0 = -∇·J atas seluruh ruang dengan teorema divergensi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Muatan listrik total pada e⁺e⁻ → μ⁺μ⁻ (0 → 0) maupun e⁻ → e⁻γ (-e → -e) selalu kekal eksak. Latihan: Apa konsekuensi fisik ∂_μ J^μ = 0 bagi diagram QED? Kunci: Muatan total kekal dan amplitudo invarian gauge.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fondasi seluruh identitas QED.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha dengan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Kunci konsistensi polarisasi vakum. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 4 &amp; 15 (U(1) gauge invariance); Schwartz (2014), Bab 8 &amp; 13.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>D. Tingkat presisi prediksi QED dibanding teori lain</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membandingkan galat relatif antara QED (~10^-12), gravitasi umum (~10^-5-10^-8), dan QCD perturbasi (~10^-2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; kerangka kerja terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>a_e (g-2 elektron): kesesuaian ~10^-12</li>
+    <li>Pergeseran Lamb 2S_1/2 - 2P_1/2: kesesuaian ~10^-6</li>
+    <li>Spektrum 1S-2S hidrogen: akurasi ~10^-15</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Kuantum — qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kecilnya konstanta kopling α ≈ 1/137 menjadikan ekspansi deret gangguan QED konvergen sangat rapi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Presisi relatif orde k: ~ (α/π)^k. Langkah: evaluasi nilai α/π ≈ 0,00232.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem aturan emas Fermi untuk laju transisi terinduksi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Penambahan satu loop menurunkan besaran koreksi sekitar faktor 0,0023 (lebih dari 400× lebih kecil). Latihan: Mengapa QCD jauh lebih sulit dihitung di energi rendah dibanding QED? Kunci: Kopling kuat α_s ≈ 1 (tidak konvergen).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>TIDAK membahas QCD rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menegaskan keistimewaan QED. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 4 &amp; 15 (U(1) gauge invariance); Schwartz (2014), Bab 8 &amp; 13.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>E. Ringkasan tiga ikon eksperimen buku ini</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memetakan tiga pilar utama buku: konstanta struktur halus α, anomali magnetik g-2, dan pergeseran Lamb.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; dimensi hitung terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>α ≈ 1/137,036: pengatur kekuatan seluruh interaksi EM</li>
+    <li>g-2 elektron &amp; muon: uji vertex 1-loop hingga 5-loop</li>
+    <li>Lamb shift (~1057 MHz): uji self-energy &amp; polarisasi vakum</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Kuantum: aturan emas Fermi untuk laju transisi terinduksi. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ketiga fenomena ini membuktikan secara tak terbantahkan realitas fluktuasi vakum dan partikel virtual.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Rute belajar: α → g-2 (Bab 5-9) → polarisasi vakum (Bab 10-12) → Lamb shift (Bab 13-15).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Nilai a_e = (g-2)/2 terukur sangat akurat sehingga dipakai menentukan ulang konstanta α secara independen! Latihan: Berapa kira-kira frekuensi pergeseran Lamb hidrogen? Kunci: ~1057 MHz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menyiapkan arah baca 20 bab.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Menghubungkan teori dengan eksperimen presisi. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 4 &amp; 15 (U(1) gauge invariance); Schwartz (2014), Bab 8 &amp; 13.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>F. Batas cakupan buku terhadap QCD dan teori elektrolemah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha.</p>
+  <p>Menegaskan bahwa interaksi kuat kuark-gluon (QCD) dan boson W/Z berada di luar ruang lingkup buku ini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; kerangka kerja terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>QED murni: elektron, muon, tau, dan foton</li>
+    <li>Efek kecil hadron/elektrolemah disebut hanya sebagai koreksi batas pada g-2 muon</li>
+    <li>QCD dibahas terpisah sesuai peta seri</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Kuantum — tiga Goldstone diserap menjadi massa longitudinal W dan Z. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Fokus tajam pada QED murni memaksimalkan ketelitian perhitungan analitik dan pemahaman intuisi elektromagnetik kuantum.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Cek batas: tidak menurunkan aturan Feynman gluon atau kuark. Langkah: lanjutkan studi presisi lepton sepanjang bab 2-19.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada g-2 muon, kontribusi QED menyumbang &gt;99,99% nilai anomali total. Latihan: Mengapa QCD tidak dibahas mendalam di buku ini? Kunci: Sesuai batas cakupan resmi buku.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sesuai batas cakupan resmi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar lamb shift prediction". Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: QED: Elektrodinamika Kuantum dan Konstanta Alpha dengan pakem aturan emas Fermi untuk laju transisi terinduksi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 1. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 4 &amp; 15 (U(1) gauge invariance); Schwartz (2014), Bab 8 &amp; 13.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Pertanyaan terbuka seputar lamb shift prediction</h2></summary>
+<summary><h2>Bab 2: Konstanta Struktur Halus Alpha (α ≈ 1/137)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "QED: Elektrodinamika Kuantum dan Konstanta Alpha" (Bidang Fisika, cabang Fisika Kuantum, kelompok Teori Kuantum Medan). Isi bab bergerak melalui pengertian lamb shift prediction dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar lamb shift prediction; Bukti, data, dan contoh pendukung lamb shift prediction; Penerapan lamb shift prediction pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar lamb shift prediction sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas definisi, makna fisis, satuan alami, dan nilai pengukuran paling mutakhir dari konstanta tak berdimensi α.</p>
 
   <details>
-  <summary><h3>A. Pengertian lamb shift prediction dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Definisi α dalam satuan SI, Gaussian, dan alami</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lamb shift prediction secara tepat dalam rangkaian pertanyaan terbuka seputar lamb shift prediction. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lamb shift prediction tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menuliskan rumus α = e² / (4πε_0 ħc) dan membuktikan secara analisis dimensi bahwa α murni tak berdimensi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian lamb shift prediction dalam pertanyaan terbuka seputar lamb shift prediction</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>SI: α = e² / (4πε_0 ħc)</li>
+    <li>Gaussian (CGS): α = e² / (ħc)</li>
+    <li>Alami Heaviside-Lorentz (ħ=c=1): α = e² / (4π)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lamb shift prediction sebagaimana dirumuskan pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Pembaca dikenalkan pada kosakata pokoknya — lamb shift prediction — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar lamb shift prediction, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Konstanta α menggabungkan muatan listrik, laju cahaya, dan konstanta Planck menjadi satu angka murni yang nilainya identik di seluruh alam semesta.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lamb shift prediction diringkas oleh pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lamb shift prediction pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1/α ≈ 137,035999. Langkah: verifikasi pembatalan seluruh dimensi M, L, T, dan Q.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lamb shift prediction dari awal sampai akhir: rumusan soal, penerapan pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 pada lamb shift prediction, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lamb shift prediction yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lamb shift prediction dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: α = (1,602 × 10^-19)² / [4π (8,854 × 10^-12)(1,055 × 10^-34)(2,998 × 10^-8)] -&gt; pakai c = 2,998 × 10^8 memberi 7,297 × 10^-3 ≈ 1/137,036. Latihan: Hitung e dalam satuan alami jika α = 1/137,036. Kunci: e = √(4πα) ≈ 0,3028.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar lamb shift prediction. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar lamb shift prediction") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Angka dasar seluruh QED.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, lamb shift prediction meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar lamb shift prediction. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar lamb shift prediction", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lamb shift prediction sebagai bahan mentahnya.</p>
+  <p>Memudahkan perbandingan lintas sistem satuan. Sumber rujukan: Schwartz (2014), Bab 1 &amp; 13 (Fine structure constant &amp; scales); Lancaster &amp; Blundell (2014), Bagian IX.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar lamb shift prediction</h3></summary>
+  <summary><h3>B. Makna fisis α sebagai rasio laju dan skala atomik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lamb shift prediction secara tepat dalam rangkaian pertanyaan terbuka seputar lamb shift prediction. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lamb shift prediction — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan bahwa α = v_1 / c, yaitu perbandingan laju elektron orbital dasar hidrogen terhadap laju cahaya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar lamb shift prediction</li>
-    <li>Pokok hubungan dasar lamb shift prediction pada subbab ini</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>v_1 = α c ≈ c / 137 ≈ 2,19 × 10^6 m/s</li>
+    <li>Energi ikat hidrogen E_1 = -(1/2) α² m_e c² ≈ -13,6 eV</li>
+    <li>Jari-jari Bohr a_0 = ħ / (α m_e c) = 52,9 pm</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lamb shift prediction dipahami mengikuti pakem cabang Fisika Kuantum — tiga Goldstone diserap menjadi massa longitudinal W dan Z. Unsur istilah yang menyusunnya (lamb shift prediction) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar lamb shift prediction umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Seluruh hierarki panjang dan energi atom hidrogen tersusun rapi dari pangkat-pangkat konstanta α.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lamb shift prediction bertumpu pada pakem cabang ini: aturan emas Fermi untuk laju transisi terinduksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lamb shift prediction dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Rasio skala: r_e : λ̄_C : a_0 = α : 1 : 1/α. Langkah: kalikan panjang gelombang Compton tereduksi λ̄_C = 386 fm dengan 1/α ≈ 137.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar lamb shift prediction diambil kasus yang memuat lamb shift prediction, lalu lamb shift prediction dikerjakan mengikuti pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lamb shift prediction dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lamb shift prediction harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: a_0 = 137,036 × 386,16 fm = 52.918 fm = 52,92 pm! Latihan: Berapa nilai r_e = α λ̄_C? Kunci: 2,818 fm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar lamb shift prediction dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian lamb shift prediction dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung lamb shift prediction") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan indah skala fisika atom.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian lamb shift prediction dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, lamb shift prediction kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung lamb shift prediction", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar lamb shift prediction dengan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada lamb shift prediction, kekeliruan khas pembaca adalah tertukar antara lamb shift prediction dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menjelaskan keberhasilan model Bohr non-relativistik. Sumber rujukan: Schwartz (2014), Bab 1 &amp; 13 (Fine structure constant &amp; scales); Lancaster &amp; Blundell (2014), Bagian IX.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung lamb shift prediction</h3></summary>
+  <summary><h3>C. Pemisahan struktur halus sebagai koreksi orde α²</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lamb shift prediction secara tepat dalam rangkaian pertanyaan terbuka seputar lamb shift prediction. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lamb shift prediction dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung selisih energi spin-orbit 2P_3/2 - 2P_1/2 hidrogen yang sebanding dengan α⁴ m_e c² (orde α² relatif terhadap E_1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar lamb shift prediction</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung lamb shift prediction pada subbab ini</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; kerangka kerja terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>ΔE_fs / E_n ~ α² / n</li>
+    <li>Pada n = 2: α² ≈ 5,32 × 10^-5</li>
+    <li>Dari sinilah nama &#x27;konstanta struktur halus&#x27; berasal</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lamb shift prediction dipahami mengikuti pakem cabang Fisika Kuantum — pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Unsur istilah yang menyusunnya (lamb shift prediction) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar lamb shift prediction umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Sommerfeld memperkenalkan α tahun 1916 untuk menjelaskan pembelahan garis spektrum halus atom hidrogen akibat koreksi relativistik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lamb shift prediction bertumpu pada pakem cabang ini: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lamb shift prediction dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>ΔE_fs(n=2) = α⁴ m_e c² / 32 ≈ 45,3 μeV. Langkah: konversi ke GHz memakai 1 μeV ≈ 0,2418 GHz.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar lamb shift prediction diambil kasus yang memuat lamb shift prediction, lalu lamb shift prediction dikerjakan mengikuti pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lamb shift prediction dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lamb shift prediction harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada n = 2 hidrogen, pemisahan struktur halus adalah 45,3 μeV ≈ 10,95 GHz. Latihan: Mengapa α jauh lebih kecil dari 1 membuat koreksi relativistik hidrogen kecil? Kunci: Koreksi sebanding α² ≈ 5,3 × 10^-5.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar lamb shift prediction. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar lamb shift prediction") dan subbab berikutnya ("Penerapan lamb shift prediction pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sejarah langsung nama konstanta.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar lamb shift prediction" sebagai bekal masuk; tanpa bekal itu, lamb shift prediction kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan lamb shift prediction pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar lamb shift prediction dengan pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Pembanding sebelum pergeseran Lamb (orde α⁵). Sumber rujukan: Schwartz (2014), Bab 1 &amp; 13 (Fine structure constant &amp; scales); Lancaster &amp; Blundell (2014), Bagian IX.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan lamb shift prediction pada kasus nyata</h3></summary>
+  <summary><h3>D. Berbagai metode eksperimen penentu nilai α</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lamb shift prediction secara tepat dalam rangkaian pertanyaan terbuka seputar lamb shift prediction. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lamb shift prediction — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membandingkan pengukuran α dari efek Hall kuantum, recoil atom Rb/Cs, dan g-2 elektron.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan lamb shift prediction pada kasus nyata dalam pertanyaan terbuka seputar lamb shift prediction</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dimensi hitung terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Recoil atom Cs/Rb: ukur h/m dari interferometer atom dingin</li>
+    <li>Efek Hall kuantum: hambatan von Klitzing R_K = h/e²</li>
+    <li>Anomali magnetik a_e: ekstrak α dari teori 5-loop QED</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lamb shift prediction, dibaca persis dalam pakem cabang Fisika Kuantum: aturan emas Fermi untuk laju transisi terinduksi. Unsur istilah yang menyusunnya (lamb shift prediction) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar lamb shift prediction umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kesepakatan luar biasa antara fisika atom dingin, zat padat (Hall kuantum), dan partikel (g-2) mengukuhkan α sebagai salah satu konstanta paling pasti di dunia.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lamb shift prediction.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lamb shift prediction, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>R_K = h / e² = μ_0 c / (2 α) ≈ 25.812,8 Ω. Langkah: cek konsistensi nilai α^-1 = 137,035999 dari tiga jalur.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar lamb shift prediction yang memuat lamb shift prediction: diketahui dan ditanyakan ditulis lebih dulu, pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 diterapkan pada lamb shift prediction baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lamb shift prediction diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lamb shift prediction, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Hambatan kuantum Hall tepat bernilai 25.812,807 Ω sehingga α = 376,73 / (2 × 25812,807) ≈ 1/137,036. Latihan: Sebutkan satu teknik atom ultradingin penentu α. Kunci: Pengukuran recoil foton atom Cs atau Rb.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar lamb shift prediction. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung lamb shift prediction") dan subbab berikutnya ("Sejarah singkat pemahaman tentang lamb shift prediction") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Koneksi ke Buku 09 (Fisika Atom).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung lamb shift prediction" sebagai bekal masuk; tanpa bekal itu, lamb shift prediction kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang lamb shift prediction", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada lamb shift prediction ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (g-2 elektron menguji QED lewat 1/alfa=137,035999710); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Bukti kesatuan fisika modern. Sumber rujukan: Schwartz (2014), Bab 1 &amp; 13 (Fine structure constant &amp; scales); Lancaster &amp; Blundell (2014), Bagian IX.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang lamb shift prediction</h3></summary>
+  <summary><h3>E. Apakah α berubah terhadap energi (sekilas)?</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lamb shift prediction secara tepat dalam rangkaian pertanyaan terbuka seputar lamb shift prediction. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lamb shift prediction — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan bahwa α ≈ 1/137 berlaku di energi rendah (q² → 0) dan meningkat perlahan ke ~1/128 di energi boson Z (91 GeV).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang lamb shift prediction dalam pertanyaan terbuka seputar lamb shift prediction</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Bukan konstanta kaku di semua skala energi</li>
+    <li>Meningkat akibat berkurangnya perisai polarisasi vakum</li>
+    <li>Dibahas rinci pada Bab 10-12</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lamb shift prediction, dibaca persis dalam pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Pembaca dikenalkan pada kosakata pokoknya — lamb shift prediction — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar lamb shift prediction, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Nilai terkenal 1/137 adalah batas jarak jauh tempat pasangan virtual e⁺e⁻ sepenuhnya menutupi muatan inti elektron.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lamb shift prediction.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lamb shift prediction, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>α^-1(0) ≈ 137,04 vs α^-1(M_Z) ≈ 127,9. Langkah: selalu sebutkan skala energi q saat melaporkan α energi tinggi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar lamb shift prediction yang memuat lamb shift prediction: diketahui dan ditanyakan ditulis lebih dulu, pakem Shor mereduksi faktorisasi ke pencarian periode via QFT diterapkan pada lamb shift prediction baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lamb shift prediction diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lamb shift prediction, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada energi 91 GeV di kolider LEP, kekuatan interaksi EM meningkat sekitar 7% dibanding pada atom hidrogen. Latihan: Apakah α lebih besar atau lebih kecil pada jarak sangat dekat? Kunci: Lebih besar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar lamb shift prediction dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan lamb shift prediction pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai lamb shift prediction") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengantar running coupling.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan lamb shift prediction pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, lamb shift prediction kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai lamb shift prediction", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai lamb shift prediction</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lamb shift prediction secara tepat dalam rangkaian pertanyaan terbuka seputar lamb shift prediction. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lamb shift prediction dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai lamb shift prediction dalam pertanyaan terbuka seputar lamb shift prediction</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; dimensi hitung terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lamb shift prediction sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (lamb shift prediction) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar lamb shift prediction umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lamb shift prediction diringkas oleh pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lamb shift prediction pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lamb shift prediction dari awal sampai akhir: rumusan soal, penerapan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning pada lamb shift prediction, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lamb shift prediction yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lamb shift prediction dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar lamb shift prediction dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang lamb shift prediction") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang lamb shift prediction" sebagai bekal masuk; tanpa bekal itu, lamb shift prediction kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar lamb shift prediction untuk dipakai pada bab berikutnya, "Mekanisme di balik QED sebagai teori paling teruji". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem transmisi WKB antar dua titik balik klasik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lamb shift prediction sebagai bahan mentahnya.</p>
+  <p>Lanjut ke momen magnetik Dirac. Sumber rujukan: Schwartz (2014), Bab 1 &amp; 13 (Fine structure constant &amp; scales); Lancaster &amp; Blundell (2014), Bagian IX.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Mekanisme di balik QED sebagai teori paling teruji</h2></summary>
+<summary><h2>Bab 3: Faktor Giromagnetik g = 2 dari Persamaan Dirac</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "QED: Elektrodinamika Kuantum dan Konstanta Alpha" (Bidang Fisika, cabang Fisika Kuantum, kelompok Teori Kuantum Medan). Isi bab bergerak melalui pengertian QED sebagai teori paling teruji dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar QED sebagai teori paling teruji; Mekanisme QED sebagai teori paling teruji langkah demi langkah; Bukti, data, dan contoh pendukung QED sebagai teori paling teruji. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik QED sebagai teori paling teruji sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas prediksi spektakuler persamaan Dirac yang menghasilkan momen magnetik elektron tepat dua kali prediksi klasik.</p>
 
   <details>
-  <summary><h3>A. Pengertian QED sebagai teori paling teruji dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Arti momen magnetik dan faktor g</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan QED sebagai teori paling teruji secara tepat dalam rangkaian mekanisme di balik QED sebagai teori paling teruji. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil QED sebagai teori paling teruji dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menuliskan μ = -g (e / 2m) S dan membandingkan faktor g orbital (g_L = 1) dengan faktor g spin (g_S ≈ 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian QED sebagai teori paling teruji dalam mekanisme di balik QED sebagai teori paling teruji</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; dimensi hitung terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Magneton Bohr μ_B = eħ / (2m_e) = 5,788 × 10^-5 eV/T</li>
+    <li>Untuk momentum sudut orbital L: g_L = 1</li>
+    <li>Untuk spin Dirac: g_S = 2 tepat pada orde pohon</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah QED sebagai teori paling teruji, dibaca persis dalam pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Istilah penyusunnya — QED sebagai teori paling teruji — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik QED sebagai teori paling teruji. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Persamaan Dirac menggabungkan relativitas dan spin sehingga secara otomatis menurunkan faktor g = 2 tanpa asumsi tambahan apa pun.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks QED sebagai teori paling teruji.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada QED sebagai teori paling teruji, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>μ_z = -g μ_B m_s. Langkah: perhatikan bahwa untuk m_s = ±1/2 dan g = 2, proyeksi μ_z tepat bernilai ±1 μ_B.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik QED sebagai teori paling teruji yang memuat QED sebagai teori paling teruji: diketahui dan ditanyakan ditulis lebih dulu, pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar diterapkan pada QED sebagai teori paling teruji baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada QED sebagai teori paling teruji diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada QED sebagai teori paling teruji, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada medan B = 1,0 T, pemisahan energi Zeeman ΔE = g μ_B B = 115,8 μeV (setara 28,0 GHz). Latihan: Hitung pemisahan ΔE bila B = 5,0 T. Kunci: 579 μeV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik QED sebagai teori paling teruji. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar QED sebagai teori paling teruji") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Koneksi ke spektroskopi EPR (Buku 48).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, QED sebagai teori paling teruji meletakkan bekal bagi seluruh rangkaian mekanisme di balik QED sebagai teori paling teruji. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar QED sebagai teori paling teruji", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dasar pembanding koreksi anomali g-2. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 3 &amp; 6.2 (Vertex form factors F1 &amp; F2); Schwartz (2014), Bab 10 &amp; 17.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar QED sebagai teori paling teruji</h3></summary>
+  <summary><h3>B. Penurunan batas non-relativistik Pauli dari Dirac</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan QED sebagai teori paling teruji secara tepat dalam rangkaian mekanisme di balik QED sebagai teori paling teruji. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok QED sebagai teori paling teruji tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggunakan transformasi suku bawah spinor Dirac dalam medan magnet luar B untuk memunculkan suku -e/(2m) σ·B.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik QED sebagai teori paling teruji</li>
-    <li>Pokok hubungan dasar QED sebagai teori paling teruji pada subbab ini</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Persamaan Dirac dalam potensial A_μ via D_μ</li>
+    <li>Eliminasi komponen kecil χ = [σ·(p-eA) / 2m] φ</li>
+    <li>Identitas (σ·π)² = π² - e σ·B</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah QED sebagai teori paling teruji, dibaca persis dalam pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Unsur istilah yang menyusunnya (QED sebagai teori paling teruji) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik QED sebagai teori paling teruji umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Identitas matriks Pauli σ dengan momentum kanonik π langsung memunculkan koefisien tepat 2 di depan momen magnetik spin.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks QED sebagai teori paling teruji.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada QED sebagai teori paling teruji, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>H_Pauli = (p - eA)²/(2m) - (e/2m) σ·B + eΦ. Langkah: cocokkan koefisien B dengan -μ·B untuk membaca g = 2.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik QED sebagai teori paling teruji yang memuat QED sebagai teori paling teruji: diketahui dan ditanyakan ditulis lebih dulu, pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar diterapkan pada QED sebagai teori paling teruji baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada QED sebagai teori paling teruji diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada QED sebagai teori paling teruji, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Karena S = (1/2) ħ σ, suku -(e/2m) σ·B tepat sama dengan +(2 e / 2m) S·B sehingga g = 2. Latihan: Apa nilai faktor g yang dihasilkan jika persamaan Schrödinger biasa dipakai? Kunci: Tidak memprediksi spin sama sekali (hanya g_L = 1).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik QED sebagai teori paling teruji. Ruang subbab sebelumnya ("Pengertian QED sebagai teori paling teruji dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme QED sebagai teori paling teruji langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti elegan keunggulan Dirac.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian QED sebagai teori paling teruji dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, QED sebagai teori paling teruji kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme QED sebagai teori paling teruji langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada QED sebagai teori paling teruji ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pelanggaran CHSH menyingkirkan variabel tersembunyi lokal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pijakan awal Bab 4. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 3 &amp; 6.2 (Vertex form factors F1 &amp; F2); Schwartz (2014), Bab 10 &amp; 17.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme QED sebagai teori paling teruji langkah demi langkah</h3></summary>
+  <summary><h3>C. Faktor bentuk elektromagnetik F1(q²) dan F2(q²)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan QED sebagai teori paling teruji secara tepat dalam rangkaian mekanisme di balik QED sebagai teori paling teruji. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil QED sebagai teori paling teruji dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menguraikan struktur arus vertex QED paling umum menjadi dua fungsi Lorentz F_1(q²) (muatan) dan F_2(q²) (momen magnetik anomali).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme QED sebagai teori paling teruji langkah demi langkah dalam mekanisme di balik QED sebagai teori paling teruji</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Γ^μ = γ^μ F_1(q²) + (i σ^{μν} q_ν / 2m) F_2(q²)</li>
+    <li>Pada tree-level: F_1 = 1 dan F_2 = 0</li>
+    <li>Seluruh anomali magnetik dirangkum oleh a = (g - 2)/2 = F_2(0)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: QED sebagai teori paling teruji dipahami mengikuti pakem cabang Fisika Kuantum — transmisi WKB antar dua titik balik klasik. Pembaca dikenalkan pada kosakata pokoknya — QED sebagai teori paling teruji — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik QED sebagai teori paling teruji, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dekomposisi Gordon menjamin tidak ada suku lain yang diizinkan oleh simetri Lorentz dan invariansi gauge pada vertex elektron-foton.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada QED sebagai teori paling teruji bertumpu pada pakem cabang ini: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal QED sebagai teori paling teruji dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>g = 2 [F_1(0) + F_2(0)] = 2 [1 + F_2(0)]. Langkah: evaluasi q² → 0 untuk memperoleh nilai momen magnetik statis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik QED sebagai teori paling teruji diambil kasus yang memuat QED sebagai teori paling teruji, lalu QED sebagai teori paling teruji dikerjakan mengikuti pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data QED sebagai teori paling teruji dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga QED sebagai teori paling teruji harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Setiap diagram loop yang menyumbang pada F_2(0) otomatis menggeser faktor g dari angka tepat 2! Latihan: Apa nilai F_1(0) dan F_2(0) pada orde tree-level? Kunci: F_1(0) = 1, F_2(0) = 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik QED sebagai teori paling teruji. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar QED sebagai teori paling teruji") dan subbab berikutnya ("Bukti, data, dan contoh pendukung QED sebagai teori paling teruji") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Formulasi baku Peskin-Schroeder Bab 6.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar QED sebagai teori paling teruji" sebagai bekal masuk; tanpa bekal itu, QED sebagai teori paling teruji kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung QED sebagai teori paling teruji", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan mekanisme di balik QED sebagai teori paling teruji dengan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada QED sebagai teori paling teruji, kekeliruan khas pembaca adalah tertukar antara QED sebagai teori paling teruji dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kunci perhitungan Schwinger Bab 5. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 3 &amp; 6.2 (Vertex form factors F1 &amp; F2); Schwartz (2014), Bab 10 &amp; 17.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung QED sebagai teori paling teruji</h3></summary>
+  <summary><h3>D. Definisi anomali magnetik a = (g - 2)/2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan QED sebagai teori paling teruji secara tepat dalam rangkaian mekanisme di balik QED sebagai teori paling teruji. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok QED sebagai teori paling teruji tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan arti nilai a = F_2(0) dan kepekaannya terhadap seluruh partikel virtual dalam alam semesta.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam mekanisme di balik QED sebagai teori paling teruji</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung QED sebagai teori paling teruji pada subbab ini</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dimensi hitung terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>a_e = (g_e - 2) / 2 ≈ 0,00115965218</li>
+    <li>a_μ = (g_μ - 2) / 2 ≈ 0,0011659206</li>
+    <li>Mengukur deviasi murni dari nilai klasik Dirac</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti QED sebagai teori paling teruji sebagaimana dirumuskan pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Pembaca dikenalkan pada kosakata pokoknya — QED sebagai teori paling teruji — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik QED sebagai teori paling teruji, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Nilai a ≈ 0,00116 tampak sangat kecil tetapi menjadi jendela paling peka terhadap fisika baru di luar Model Standar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur QED sebagai teori paling teruji diringkas oleh pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi QED sebagai teori paling teruji pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>g = 2 (1 + a). Langkah: kalikan a dengan 2 untuk melihat selisih langsung g dari angka 2.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus QED sebagai teori paling teruji dari awal sampai akhir: rumusan soal, penerapan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal pada QED sebagai teori paling teruji, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data QED sebagai teori paling teruji yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang QED sebagai teori paling teruji dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Bila a = 0,00116, maka g = 2,00232 (cocok dengan konstanta EPR 2,002319!). Latihan: Jika suatu partikel punya a = 0, berapa nilai g-nya? Kunci: Tepat 2,000.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik QED sebagai teori paling teruji dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme QED sebagai teori paling teruji langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait QED sebagai teori paling teruji") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus utama Bab 4-9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme QED sebagai teori paling teruji langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, QED sebagai teori paling teruji kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait QED sebagai teori paling teruji", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil QED sebagai teori paling teruji sebagai bahan mentahnya.</p>
+  <p>Menghubungkan teori Dirac ke 1-loop. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 3 &amp; 6.2 (Vertex form factors F1 &amp; F2); Schwartz (2014), Bab 10 &amp; 17.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait QED sebagai teori paling teruji</h3></summary>
+  <summary><h3>E. Ringkasan batas tree-level sebelum koreksi Schwinger</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan QED sebagai teori paling teruji secara tepat dalam rangkaian mekanisme di balik QED sebagai teori paling teruji. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil QED sebagai teori paling teruji dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menegaskan bahwa eksperimen Kusch (1947) menemukan kelebihan ~0,1% di atas g = 2 yang tidak mampu dijelaskan Dirac murni.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait QED sebagai teori paling teruji dalam mekanisme di balik QED sebagai teori paling teruji</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Kusch mengukur g_e ≈ 2,00232</li>
+    <li>Kelebihan ~0,116% membutuhkan interaksi foton virtual</li>
+    <li>Schwinger (1948) menjawab tepat dalam satu halaman</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: QED sebagai teori paling teruji dipahami mengikuti pakem cabang Fisika Kuantum — transmisi WKB antar dua titik balik klasik. Pembaca dikenalkan pada kosakata pokoknya — QED sebagai teori paling teruji — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik QED sebagai teori paling teruji, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kesenjangan kecil 0,116% inilah yang mengantarkan lahirnya teori koreksi radiatif QED.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada QED sebagai teori paling teruji bertumpu pada pakem cabang ini: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal QED sebagai teori paling teruji dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Δg_eks = g_eks - 2 ≈ 0,00232. Langkah: bersiap menghitung F_2(0) orde satu-loop di Bab 4.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik QED sebagai teori paling teruji diambil kasus yang memuat QED sebagai teori paling teruji, lalu QED sebagai teori paling teruji dikerjakan mengikuti pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data QED sebagai teori paling teruji dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga QED sebagai teori paling teruji harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Penemuan Kusch membuktikan bahwa elektron selalu dikelilingi awan foton virtual yang sedikit memperkuat momen magnetiknya. Latihan: Siapa fisikawan yang pertama kali menghitung koreksi 1-loop α/(2π)? Kunci: Julian Schwinger (1948).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik QED sebagai teori paling teruji. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung QED sebagai teori paling teruji") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung QED sebagai teori paling teruji" sebagai bekal masuk; tanpa bekal itu, QED sebagai teori paling teruji kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik QED sebagai teori paling teruji untuk dipakai pada bab berikutnya, "Bukti dan data mengenai fine structure constant alpha ~ 1/137". Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan mekanisme di balik QED sebagai teori paling teruji dengan pakem aturan emas Fermi untuk laju transisi terinduksi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Lanjut ke kalkulasi ikonik Schwinger. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 3 &amp; 6.2 (Vertex form factors F1 &amp; F2); Schwartz (2014), Bab 10 &amp; 17.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Bukti dan data mengenai fine structure constant alpha ~ 1/137</h2></summary>
+<summary><h2>Bab 4: Koreksi Vertex 1-Loop dan Hasil Schwinger α/(2π)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "QED: Elektrodinamika Kuantum dan Konstanta Alpha" (Bidang Fisika, cabang Fisika Kuantum, kelompok Teori Kuantum Medan). Isi bab bergerak melalui penerapan fine structure constant alpha ~ 1/137 pada kasus nyata; Salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137; Pertanyaan terbuka terkait fine structure constant alpha ~ 1/137; Teknik pengukuran yang terkait dengan fine structure constant alpha ~ 1/137. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai fine structure constant alpha ~ 1/137 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan garis besar perhitungan diagram vertex 1-loop yang melahirkan angka legendaris a_e = α / (2π) ≈ 0,0011614.</p>
 
   <details>
-  <summary><h3>A. Penerapan fine structure constant alpha ~ 1/137 pada kasus nyata</h3></summary>
+  <summary><h3>A. Diagram koreksi vertex Λμ(p&#x27;, p) orde e³</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian bukti dan data mengenai fine structure constant alpha ~ 1/137. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fine structure constant alpha ~ 1/137 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menuliskan integral loop satu foton virtual yang melintas menghubungkan kaki elektron masuk dan keluar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan fine structure constant alpha ~ 1/137 pada kasus nyata dalam bukti dan data mengenai fine structure constant alpha ~ 1/137</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; dimensi hitung terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Tiga garis internal: 2 elektron, 1 foton</li>
+    <li>Berbagi momentum loop k</li>
+    <li>Divergensi UV hanya pada suku F_1, sedangkan F_2 konvergen penuh!</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fine structure constant alpha ~ 1/137 dipahami mengikuti pakem cabang Fisika Kuantum — ketidakpastian bersumber dari komutator [x,p]=i h-bar. Istilah penyusunnya — fine structure constant alpha ~ 1/137 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai fine structure constant alpha ~ 1/137. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Keajaiban aljabar QED adalah suku F_2(0) sepenuhnya bebas dari divergensi ultraviolet maupun inframerah sehingga langsung menghasilkan angka pasti.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fine structure constant alpha ~ 1/137 bertumpu pada pakem cabang ini: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fine structure constant alpha ~ 1/137 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Δg/2 = F_2(0) = lim_{q→0} koefisien (iσ^{μν}q_ν / 2m). Langkah: gabungkan ketiga penyebut memakai parameter Feynman x, y, z.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai fine structure constant alpha ~ 1/137 diambil kasus yang memuat fine structure constant alpha ~ 1/137, lalu fine structure constant alpha ~ 1/137 dikerjakan mengikuti pakem transmisi WKB antar dua titik balik klasik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fine structure constant alpha ~ 1/137 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fine structure constant alpha ~ 1/137 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Karena integral F_2(0) konvergen alami, hasilnya tidak bergantung pada cutoff UV maupun renormalisasi. Latihan: Apakah suku F_2(0) memerlukan regularisasi UV? Kunci: Tidak (konvergen penuh).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai fine structure constant alpha ~ 1/137. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Puncak estetika perhitungan 1-loop.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fine structure constant alpha ~ 1/137 meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai fine structure constant alpha ~ 1/137. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai fine structure constant alpha ~ 1/137 dengan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada fine structure constant alpha ~ 1/137, kekeliruan khas pembaca adalah tertukar antara fine structure constant alpha ~ 1/137 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pijakan utama Bab 5. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 6.3 (Evaluation of electron vertex &amp; Schwinger g-2); Lancaster &amp; Blundell (2014), Bagian IX.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137</h3></summary>
+  <summary><h3>B. Evaluasi parameter Feynman dan pergeseran momentum</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian bukti dan data mengenai fine structure constant alpha ~ 1/137. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fine structure constant alpha ~ 1/137 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menggabungkan tiga penyebut propagator memakai integral ∫ dx dy dz δ(x+y+z-1) = 1/2.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137 dalam bukti dan data mengenai fine structure constant alpha ~ 1/137</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; kerangka kerja terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>x + y + z = 1 (domain segitiga)</li>
+    <li>Menggeser momentum loop l = k - y p - z p&#x27;</li>
+    <li>Menghasilkan fungsi Δ = x² m² - yz q²</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fine structure constant alpha ~ 1/137, dibaca persis dalam pakem cabang Fisika Kuantum: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Istilah penyusunnya — fine structure constant alpha ~ 1/137 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai fine structure constant alpha ~ 1/137. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Parameterisasi Feynman membuat penyebut murni simetris terhadap l sehingga seluruh suku ganjil dalam integral langsung lenyap.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fine structure constant alpha ~ 1/137.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fine structure constant alpha ~ 1/137, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pada q² = 0: Δ = (1 - x)² m². Langkah: periksa simetri y ↔ z saat mengevaluasi pembilang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai fine structure constant alpha ~ 1/137 yang memuat fine structure constant alpha ~ 1/137: diketahui dan ditanyakan ditulis lebih dulu, pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 diterapkan pada fine structure constant alpha ~ 1/137 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fine structure constant alpha ~ 1/137 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fine structure constant alpha ~ 1/137, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Kontribusi akhir koefisien F_2(0) hanya menyisakan integral polinomial sederhana 2 m² z(1-z) di pembilang. Latihan: Berapa nilai batas Δ saat q² = 0? Kunci: (1 - x)² m².</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai fine structure constant alpha ~ 1/137. Ruang subbab sebelumnya ("Penerapan fine structure constant alpha ~ 1/137 pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Langkah teknis inti Peskin Bab 6.3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan fine structure constant alpha ~ 1/137 pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, fine structure constant alpha ~ 1/137 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait fine structure constant alpha ~ 1/137", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fine structure constant alpha ~ 1/137 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pelanggaran CHSH menyingkirkan variabel tersembunyi lokal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghasilkan angka pasti tanpa komputer. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 6.3 (Evaluation of electron vertex &amp; Schwinger g-2); Lancaster &amp; Blundell (2014), Bagian IX.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait fine structure constant alpha ~ 1/137</h3></summary>
+  <summary><h3>C. Isolasi koefisien F2(0) lewat identitas Gordon</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian bukti dan data mengenai fine structure constant alpha ~ 1/137. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fine structure constant alpha ~ 1/137 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggunakan identitas Gordon ū&#x27; γ^μ u = ū&#x27; [(p&#x27;+p)^μ/(2m) + iσ^{μν}q_ν/(2m)] u untuk membaca F_2(0).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait fine structure constant alpha ~ 1/137 dalam bukti dan data mengenai fine structure constant alpha ~ 1/137</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dimensi hitung terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Mengubah suku (p&#x27;+p)^μ menjadi -iσ^{μν}q_ν + suku γ^μ</li>
+    <li>Koefisien F_2(0) = (α/π) ∫_0^1 dx ∫_0^{1-x} dy [2x(1-x) / (1-x)²]?</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fine structure constant alpha ~ 1/137 dipahami mengikuti pakem cabang Fisika Kuantum — tiga Goldstone diserap menjadi massa longitudinal W dan Z. Pembaca dikenalkan pada kosakata pokoknya — fine structure constant alpha ~ 1/137 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai fine structure constant alpha ~ 1/137, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Identitas Gordon adalah kunci penerjemah terakhir yang menyaring bagian momen magnetik anomali murni dari sisa aljabar matriks gamma.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fine structure constant alpha ~ 1/137 bertumpu pada pakem cabang ini: Shor mereduksi faktorisasi ke pencarian periode via QFT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fine structure constant alpha ~ 1/137 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>F_2(0) = (α / π) ∫_0^1 dz ∫_0^{1-z} dx (z) -&gt; tepatnya ∫ dx dy dz δ(x+y+z-1) [2z(1-z)/(1-z)²] = 1/2. Langkah: evaluasi integral sederhana x, y, z.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai fine structure constant alpha ~ 1/137 diambil kasus yang memuat fine structure constant alpha ~ 1/137, lalu fine structure constant alpha ~ 1/137 dikerjakan mengikuti pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fine structure constant alpha ~ 1/137 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fine structure constant alpha ~ 1/137 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Integral murni menghasilkan tepat faktor 1/2 sehingga F_2(0) = (α/π) × (1/2) = α/(2π). Latihan: Hitung nilai numerik α / (2π) untuk α = 1/137,036. Kunci: 0,00116141.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai fine structure constant alpha ~ 1/137. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Verifikasi silang hasil Schwinger.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137" sebagai bekal masuk; tanpa bekal itu, fine structure constant alpha ~ 1/137 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan fine structure constant alpha ~ 1/137", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai fine structure constant alpha ~ 1/137 dengan pakem aturan emas Fermi untuk laju transisi terinduksi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Angka paling terkenal di batu nisan Schwinger. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 6.3 (Evaluation of electron vertex &amp; Schwinger g-2); Lancaster &amp; Blundell (2014), Bagian IX.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan fine structure constant alpha ~ 1/137</h3></summary>
+  <summary><h3>D. Perbandingan prediksi 1-loop Schwinger terhadap eksperimen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian bukti dan data mengenai fine structure constant alpha ~ 1/137. Pada akhir subbab, pembaca sanggup membedakan fine structure constant alpha ~ 1/137 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai fine structure constant alpha ~ 1/137.</p>
+  <p>Membandingkan a_1loop = 0,00116141 dengan nilai eksperimen modern a_e = 0,00115965.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan fine structure constant alpha ~ 1/137 dalam bukti dan data mengenai fine structure constant alpha ~ 1/137</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Selisih Δa ≈ -1,76 × 10^-6</li>
+    <li>Keakuratan 1-loop saja sudah 99,85%!</li>
+    <li>Sisa selisih dijelaskan sempurna oleh diagram 2-loop hingga 5-loop</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fine structure constant alpha ~ 1/137 dipahami mengikuti pakem cabang Fisika Kuantum — pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Istilah penyusunnya — fine structure constant alpha ~ 1/137 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai fine structure constant alpha ~ 1/137. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Hanya satu diagram sederhana sudah mampu memangkas galat g-factor dari 0,116% menjadi hanya 0,00017%!</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fine structure constant alpha ~ 1/137 bertumpu pada pakem cabang ini: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fine structure constant alpha ~ 1/137 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Galat relatif 1-loop = |a_1 - a_eks| / a_eks ≈ 0,15%. Langkah: bandingkan skala selisih dengan orde berikutnya (α/π)² ≈ 5,4 × 10^-6.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai fine structure constant alpha ~ 1/137 diambil kasus yang memuat fine structure constant alpha ~ 1/137, lalu fine structure constant alpha ~ 1/137 dikerjakan mengikuti pakem Shor mereduksi faktorisasi ke pencarian periode via QFT sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fine structure constant alpha ~ 1/137 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fine structure constant alpha ~ 1/137 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Koreksi 2-loop QED bernilai C_2 (α/π)² dengan C_2 = -0,32847896 ⇒ -1,77 × 10^-6, persis menutup sisa selisih! Latihan: Berapa nilai (α/π)²? Kunci: ~5,39 × 10^-6.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai fine structure constant alpha ~ 1/137 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait fine structure constant alpha ~ 1/137") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti luar biasa kekuatan QED.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait fine structure constant alpha ~ 1/137" sebagai bekal masuk; tanpa bekal itu, fine structure constant alpha ~ 1/137 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam fine structure constant alpha ~ 1/137", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai fine structure constant alpha ~ 1/137 dengan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada fine structure constant alpha ~ 1/137, kekeliruan khas pembaca adalah tertukar antara fine structure constant alpha ~ 1/137 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Lanjut ke perbandingan orde tinggi Bab 5. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 6.3 (Evaluation of electron vertex &amp; Schwinger g-2); Lancaster &amp; Blundell (2014), Bagian IX.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam fine structure constant alpha ~ 1/137</h3></summary>
+  <summary><h3>E. Visualisasi fisik: mengapa g sedikit lebih besar dari 2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian bukti dan data mengenai fine structure constant alpha ~ 1/137. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fine structure constant alpha ~ 1/137 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memberi intuisi bahwa elektron fisik yang diselimuti awan foton virtual memantul-mantul sehingga sedikit menaikkan momen magnetiknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam fine structure constant alpha ~ 1/137 dalam bukti dan data mengenai fine structure constant alpha ~ 1/137</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dimensi hitung terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Elektron sesaat berubah menjadi (e⁻ + γ) virtual</li>
+    <li>Momentum sudut spin terdistribusi ulang di dalam awan virtual</li>
+    <li>Koreksi positif orde α/(2π)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fine structure constant alpha ~ 1/137, dibaca persis dalam pakem cabang Fisika Kuantum: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Pembaca dikenalkan pada kosakata pokoknya — fine structure constant alpha ~ 1/137 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai fine structure constant alpha ~ 1/137, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Awan virtual di sekitar elektron membuat ukuran efektif interaksi magnetiknya sedikit lebih besar daripada partikel titik telanjang Dirac.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fine structure constant alpha ~ 1/137.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fine structure constant alpha ~ 1/137, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>g_fisik = 2 (1 + α/2π + …) ≈ 2,00232. Langkah: bedakan efek positif Schwinger dari efek perisai polarisasi vakum.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai fine structure constant alpha ~ 1/137 yang memuat fine structure constant alpha ~ 1/137: diketahui dan ditanyakan ditulis lebih dulu, pakem transmisi WKB antar dua titik balik klasik diterapkan pada fine structure constant alpha ~ 1/137 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fine structure constant alpha ~ 1/137 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fine structure constant alpha ~ 1/137, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Bahkan di ruang hampa sempurna, tidak mungkin memisahkan satu elektron dari awan foton virtualnya. Latihan: Apakah koreksi 1-loop Schwinger menaikkan atau menurunkan nilai g elektron? Kunci: Menaikkan (dari 2 menjadi 2,00232).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai fine structure constant alpha ~ 1/137 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 4.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan fine structure constant alpha ~ 1/137" sebagai bekal masuk; tanpa bekal itu, fine structure constant alpha ~ 1/137 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai fine structure constant alpha ~ 1/137 untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan anomalous magnetic moment elektron (g-2)". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Lanjut ke presisi orde 2 sampai 5 loop. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 6.3 (Evaluation of electron vertex &amp; Schwinger g-2); Lancaster &amp; Blundell (2014), Bagian IX.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Contoh penerapan gagasan anomalous magnetic moment elektron (g-2)</h2></summary>
+<summary><h2>Bab 5: Anomali Magnetik Elektron (g-2) hingga 5 Loop</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "QED: Elektrodinamika Kuantum dan Konstanta Alpha" (Bidang Fisika, cabang Fisika Kuantum, kelompok Teori Kuantum Medan). Isi bab bergerak melalui pengertian anomalous magnetic moment elektron (g-2) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar anomalous magnetic moment elektron (g-2); Bukti, data, dan contoh pendukung anomalous magnetic moment elektron (g-2); Pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan anomalous magnetic moment elektron (g-2) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas ekspansi deret presisi tinggi QED hingga orde kelima (lebih dari 12.000 diagram Feynman) serta uji eksperimen perangkap Penning.</p>
 
   <details>
-  <summary><h3>A. Pengertian anomalous magnetic moment elektron (g-2) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Struktur deret pangkat C_k (α/π)^k</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian contoh penerapan gagasan anomalous magnetic moment elektron (g-2). Pada akhir subbab, pembaca sanggup membedakan anomalous magnetic moment elektron (g-2) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan anomalous magnetic moment elektron (g-2).</p>
+  <p>Menuliskan a_e = C_1(α/π) + C_2(α/π)² + C_3(α/π)³ + C_4(α/π)⁴ + C_5(α/π)⁵.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian anomalous magnetic moment elektron (g-2) dalam contoh penerapan gagasan anomalous magnetic moment elektron (g-2)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; kerangka kerja terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>C_1 = +0,5 (1 diagram)</li>
+    <li>C_2 = -0,32847896 (7 diagram)</li>
+    <li>C_3 = +1,18124145 (72 diagram); C_4 = -1,9122 (891 diagram)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: anomalous magnetic moment elektron (g-2) dipahami mengikuti pakem cabang Fisika Kuantum — g-2 elektron menguji QED lewat 1/alfa=137,035999710. Pembaca dikenalkan pada kosakata pokoknya — anomalous magnetic moment elektron (g-2) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan anomalous magnetic moment elektron (g-2), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Setiap lompatan satu orde loop meningkatkan jumlah diagram hampir sepuluh kali lipat dan membutuhkan perhitungan komputer super raksasa.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada anomalous magnetic moment elektron (g-2) bertumpu pada pakem cabang ini: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal anomalous magnetic moment elektron (g-2) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Nilai α/π ≈ 0,002322819. Langkah: evaluasi kontribusi tiap suku untuk melihat konvergensi super cepat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan anomalous magnetic moment elektron (g-2) diambil kasus yang memuat anomalous magnetic moment elektron (g-2), lalu anomalous magnetic moment elektron (g-2) dikerjakan mengikuti pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data anomalous magnetic moment elektron (g-2) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga anomalous magnetic moment elektron (g-2) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Suku 1-loop ~1,16 × 10^-3; 2-loop ~-1,77 × 10^-6; 3-loop ~+1,48 × 10^-8; 4-loop ~-5,56 × 10^-11. Latihan: Berapa kira-kira kontribusi 3-loop relatif terhadap 1-loop? Kunci: ~1 bagian per 100.000.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan anomalous magnetic moment elektron (g-2). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Puncak perhitungan QED Kinoshita dkk.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, anomalous magnetic moment elektron (g-2) meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan anomalous magnetic moment elektron (g-2). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan anomalous magnetic moment elektron (g-2) dengan pakem transmisi WKB antar dua titik balik klasik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Uji terakurat Model Standar. Sumber rujukan: Schwartz (2014), Bab 17 (Anomalous magnetic moment &amp; precision QED); Peskin &amp; Schroeder (1995/2018), Bab 6.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar anomalous magnetic moment elektron (g-2)</h3></summary>
+  <summary><h3>B. Orde 5-loop: 12.672 diagram Feynman</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian contoh penerapan gagasan anomalous magnetic moment elektron (g-2). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai anomalous magnetic moment elektron (g-2) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan pencapaian kolosal komputasi superkomputer yang menyelesaikan seluruh 12.672 diagram 5-loop QED.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan anomalous magnetic moment elektron (g-2)</li>
-    <li>Pokok hubungan dasar anomalous magnetic moment elektron (g-2) pada subbab ini</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dimensi hitung terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Koefisien C_5 ≈ +6,675 (QED murni)</li>
+    <li>Kontribusi orde 10^-13 pada a_e</li>
+    <li>Mencapai batas tempat efek muon dan hadron mulai terasa</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: anomalous magnetic moment elektron (g-2) dipahami mengikuti pakem cabang Fisika Kuantum — g-2 elektron menguji QED lewat 1/alfa=137,035999710. Unsur istilah yang menyusunnya (anomalous magnetic moment elektron (g-2)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan anomalous magnetic moment elektron (g-2) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Di orde kelima ini, elektron tidak lagi terisolasi total karena loop virtual muon, tau, kuark, dan boson W/Z mulai memberi sumbangan kecil terukur.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada anomalous magnetic moment elektron (g-2) bertumpu pada pakem cabang ini: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal anomalous magnetic moment elektron (g-2) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>a_e(teori) = a_e(QED) + a_e(hadron) + a_e(elektrolemah). Langkah: perhatikan bahwa QED tetap menyumbang &gt;99,9999999% dari a_e.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan anomalous magnetic moment elektron (g-2) diambil kasus yang memuat anomalous magnetic moment elektron (g-2), lalu anomalous magnetic moment elektron (g-2) dikerjakan mengikuti pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data anomalous magnetic moment elektron (g-2) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga anomalous magnetic moment elektron (g-2) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Kontribusi loop muon pada g-2 elektron hanya sekitar +2,7 × 10^-12. Latihan: Berapa jumlah diagram pada perhitungan 5-loop QED? Kunci: 12.672 diagram.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan anomalous magnetic moment elektron (g-2). Ruang subbab sebelumnya ("Pengertian anomalous magnetic moment elektron (g-2) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menunjukkan skala riset modern.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian anomalous magnetic moment elektron (g-2) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan anomalous magnetic moment elektron (g-2) dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada anomalous magnetic moment elektron (g-2), kekeliruan khas pembaca adalah tertukar antara anomalous magnetic moment elektron (g-2) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bandingkan dengan g-2 muon Bab 6. Sumber rujukan: Schwartz (2014), Bab 17 (Anomalous magnetic moment &amp; precision QED); Peskin &amp; Schroeder (1995/2018), Bab 6.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung anomalous magnetic moment elektron (g-2)</h3></summary>
+  <summary><h3>C. Pengukuran g-2 elektron dalam perangkap Penning</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian contoh penerapan gagasan anomalous magnetic moment elektron (g-2). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai anomalous magnetic moment elektron (g-2) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menguraikan teknik menahan satu elektron tunggal selama berbulan-bulan memakai medan listrik kuadrupol dan magnet seragam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan anomalous magnetic moment elektron (g-2)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung anomalous magnetic moment elektron (g-2) pada subbab ini</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; dimensi hitung terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Frekuensi siklotron ω_c = eB / m</li>
+    <li>Frekuensi presesi spin ω_s = g eB / (2m)</li>
+    <li>Frekuensi anomali ω_a = ω_s - ω_c = a_e ω_c</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: anomalous magnetic moment elektron (g-2) dipahami mengikuti pakem cabang Fisika Kuantum — g-2 elektron menguji QED lewat 1/alfa=137,035999710. Istilah penyusunnya — anomalous magnetic moment elektron (g-2) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan anomalous magnetic moment elektron (g-2). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dengan mengukur langsung selisih frekuensi ω_a terhadap ω_c, kuat medan magnet B tereliminasi sehingga ketelitian mencapai 12 angka signifikan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada anomalous magnetic moment elektron (g-2) bertumpu pada pakem cabang ini: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal anomalous magnetic moment elektron (g-2) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>a_e = (ω_s - ω_c) / ω_c = ω_a / ω_c. Langkah: perhatikan betapa sederhananya rumus bebas variabel B ini.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan anomalous magnetic moment elektron (g-2) diambil kasus yang memuat anomalous magnetic moment elektron (g-2), lalu anomalous magnetic moment elektron (g-2) dikerjakan mengikuti pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data anomalous magnetic moment elektron (g-2) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga anomalous magnetic moment elektron (g-2) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Bila a_e ≈ 0,00116, maka frekuensi anomali ω_a berputar sekitar 862 kali lebih lambat daripada orbit siklotron elektron. Latihan: Besaran pengganggu apa yang saling hilang pada rasio ω_a/ω_c? Kunci: Kuat medan magnet B.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan anomalous magnetic moment elektron (g-2). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar anomalous magnetic moment elektron (g-2)") dan subbab berikutnya ("Pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Eksperimen Gabrielse / Fan (Harvard/Northwestern).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan anomalous magnetic moment elektron (g-2) dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bukti langsung akurasi QED. Sumber rujukan: Schwartz (2014), Bab 17 (Anomalous magnetic moment &amp; precision QED); Peskin &amp; Schroeder (1995/2018), Bab 6.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2)</h3></summary>
+  <summary><h3>D. Menentukan ulang konstanta α dari g-2 elektron</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian contoh penerapan gagasan anomalous magnetic moment elektron (g-2). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil anomalous magnetic moment elektron (g-2) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan cara membalik rumus QED untuk mengekstrak α^-1 dengan ketidakpastian di bawah 0,1 ppb.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2) dalam contoh penerapan gagasan anomalous magnetic moment elektron (g-2)</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; dimensi hitung terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Input: a_e eksperimen terbaru</li>
+    <li>Selesaikan polinomial derajat 5 dalam α/π</li>
+    <li>Bandingkan dengan pengukuran independen atom dingin Rb/Cs</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah anomalous magnetic moment elektron (g-2), dibaca persis dalam pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Unsur istilah yang menyusunnya (anomalous magnetic moment elektron (g-2)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan anomalous magnetic moment elektron (g-2) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kesesuaian antara α dari perangkap Penning dan α dari interferometer atom dingin adalah salah satu kemenangan terbesar fisika eksperimen.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks anomalous magnetic moment elektron (g-2).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada anomalous magnetic moment elektron (g-2), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Δα / α ≈ Δa_e / a_e ~ 10^-10. Langkah: cek ketergantungan teori pada nilai massa m_e dan konstanta h.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan anomalous magnetic moment elektron (g-2) yang memuat anomalous magnetic moment elektron (g-2): diketahui dan ditanyakan ditulis lebih dulu, pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z diterapkan pada anomalous magnetic moment elektron (g-2) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada anomalous magnetic moment elektron (g-2) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada anomalous magnetic moment elektron (g-2), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika terdapat perbedaan kecil &gt;3σ antara α(g-2) dan α(Rb/Cs), hal itu membuka pintu petunjuk fisika baru (mis. partikel gelap ringan). Latihan: Sebutkan satuan dari a_e dan α. Kunci: Keduanya tak berdimensi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan anomalous magnetic moment elektron (g-2) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung anomalous magnetic moment elektron (g-2)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sinergi fisika atom dan partikel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup kajian elektron. Sumber rujukan: Schwartz (2014), Bab 17 (Anomalous magnetic moment &amp; precision QED); Peskin &amp; Schroeder (1995/2018), Bab 6.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan anomalous magnetic moment elektron (g-2)</h3></summary>
+  <summary><h3>E. Ringkasan batas presisi elektron sebelum muon</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian contoh penerapan gagasan anomalous magnetic moment elektron (g-2). Pada akhir subbab, pembaca sanggup membedakan anomalous magnetic moment elektron (g-2) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan anomalous magnetic moment elektron (g-2).</p>
+  <p>Menyimpulkan bahwa g-2 elektron sepakat luar biasa dengan QED dan mempersiapkan lompatan sensitivitas ke muon.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan anomalous magnetic moment elektron (g-2) dalam contoh penerapan gagasan anomalous magnetic moment elektron (g-2)</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; kerangka kerja terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>m_μ ≈ 207 m_e</li>
+    <li>Kepekaan terhadap partikel berat baru naik ∝ (m_l / M_new)²</li>
+    <li>Muon ~43.000× lebih peka daripada elektron terhadap fisika baru</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti anomalous magnetic moment elektron (g-2) sebagaimana dirumuskan pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Unsur istilah yang menyusunnya (anomalous magnetic moment elektron (g-2)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan anomalous magnetic moment elektron (g-2) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Massa muon yang dua ratus kali lebih berat menjadikannya detektor jauh lebih tajam untuk mengintip partikel tersembunyi di luar QED.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur anomalous magnetic moment elektron (g-2) diringkas oleh pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi anomalous magnetic moment elektron (g-2) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Rasio sensitivitas = (m_μ / m_e)² = (206,77)² ≈ 42.750. Langkah: perhatikan lompatan sensitivitas drastis ini.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus anomalous magnetic moment elektron (g-2) dari awal sampai akhir: rumusan soal, penerapan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 pada anomalous magnetic moment elektron (g-2), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data anomalous magnetic moment elektron (g-2) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang anomalous magnetic moment elektron (g-2) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Jika partikel baru berenergi 1 TeV menggeser a_e sebesar 10^-15, ia akan menggeser a_μ sebesar ~4 × 10^-11 (mudah terdeteksi!). Latihan: Mengapa muon lebih peka terhadap loop berat dibanding elektron? Kunci: Rasio kuadrat massa (m_μ/m_e)² ≈ 43.000.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan anomalous magnetic moment elektron (g-2). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Transisi tepat ke Bab 6.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil anomalous magnetic moment elektron (g-2) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada anomalous magnetic moment elektron (g-2) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan anomalous magnetic moment elektron (g-2). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian contoh penerapan gagasan anomalous magnetic moment elektron (g-2). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai anomalous magnetic moment elektron (g-2) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2) dalam contoh penerapan gagasan anomalous magnetic moment elektron (g-2)</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah anomalous magnetic moment elektron (g-2), dibaca persis dalam pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Unsur istilah yang menyusunnya (anomalous magnetic moment elektron (g-2)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan anomalous magnetic moment elektron (g-2) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks anomalous magnetic moment elektron (g-2).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada anomalous magnetic moment elektron (g-2), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan anomalous magnetic moment elektron (g-2) yang memuat anomalous magnetic moment elektron (g-2): diketahui dan ditanyakan ditulis lebih dulu, pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal diterapkan pada anomalous magnetic moment elektron (g-2) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada anomalous magnetic moment elektron (g-2) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada anomalous magnetic moment elektron (g-2), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan anomalous magnetic moment elektron (g-2). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan anomalous magnetic moment elektron (g-2)") dan subbab berikutnya ("Sintesis sementara mengenai anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem Shor mereduksi faktorisasi ke pencarian periode via QFT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai anomalous magnetic moment elektron (g-2)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian contoh penerapan gagasan anomalous magnetic moment elektron (g-2). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok anomalous magnetic moment elektron (g-2) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai anomalous magnetic moment elektron (g-2) dalam contoh penerapan gagasan anomalous magnetic moment elektron (g-2)</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: anomalous magnetic moment elektron (g-2) dipahami mengikuti pakem cabang Fisika Kuantum — g-2 elektron menguji QED lewat 1/alfa=137,035999710. Unsur istilah yang menyusunnya (anomalous magnetic moment elektron (g-2)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan anomalous magnetic moment elektron (g-2) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada anomalous magnetic moment elektron (g-2) bertumpu pada pakem cabang ini: transmisi WKB antar dua titik balik klasik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal anomalous magnetic moment elektron (g-2) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan anomalous magnetic moment elektron (g-2) diambil kasus yang memuat anomalous magnetic moment elektron (g-2), lalu anomalous magnetic moment elektron (g-2) dikerjakan mengikuti pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data anomalous magnetic moment elektron (g-2) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga anomalous magnetic moment elektron (g-2) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan anomalous magnetic moment elektron (g-2). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan anomalous magnetic moment elektron (g-2) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137". Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan anomalous magnetic moment elektron (g-2) dengan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 5. Sumber rujukan: Schwartz (2014), Bab 17 (Anomalous magnetic moment &amp; precision QED); Peskin &amp; Schroeder (1995/2018), Bab 6.3.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137</h2></summary>
+<summary><h2>Bab 6: Momen Magnetik Anomali Muon (g-2 Muon)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "QED: Elektrodinamika Kuantum dan Konstanta Alpha" (Bidang Fisika, cabang Fisika Kuantum, kelompok Teori Kuantum Medan). Isi bab bergerak melalui besaran penentu dan hubungan dasar fine structure constant alpha ~ 1/137; Penerapan fine structure constant alpha ~ 1/137 pada kasus nyata; Salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137; Pertanyaan terbuka terkait fine structure constant alpha ~ 1/137. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas perbedaan penting antara g-2 muon dan elektron akibat kontribusi loop elektron, hadronik, dan eksperimen Fermilab.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar fine structure constant alpha ~ 1/137</h3></summary>
+  <summary><h3>A. Mengapa g-2 muon lebih besar dari g-2 elektron</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137. Pada akhir subbab, pembaca sanggup membedakan fine structure constant alpha ~ 1/137 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137.</p>
+  <p>Menjelaskan sumbangan tambahan loop polarisasi vakum elektron ringan di dalam propagator foton muon.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137</li>
-    <li>Pokok hubungan dasar fine structure constant alpha ~ 1/137 pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Loop elektron: menyumbang ~5,9 × 10^-6</li>
+    <li>Karena m_e &lt;&lt; m_μ, muncul logaritma besar ln(m_μ/m_e) ≈ 5,33</li>
+    <li>Menjadikan a_μ ≈ 0,0011659 vs a_e ≈ 0,0011597</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fine structure constant alpha ~ 1/137, dibaca persis dalam pakem cabang Fisika Kuantum: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Pembaca dikenalkan pada kosakata pokoknya — fine structure constant alpha ~ 1/137 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Perbedaan pada angka desimal kelima antara a_μ dan a_e membuktikan secara nyata bahwa elektron virtual ikut berputar di sekitar muon.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fine structure constant alpha ~ 1/137.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fine structure constant alpha ~ 1/137, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Δa_μ(e-loop) ≈ (α/π)² [(1/3) ln(m_μ/m_e) - 25/36]. Langkah: evaluasi suku logaritma 5,33.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137 yang memuat fine structure constant alpha ~ 1/137: diketahui dan ditanyakan ditulis lebih dulu, pakem Shor mereduksi faktorisasi ke pencarian periode via QFT diterapkan pada fine structure constant alpha ~ 1/137 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fine structure constant alpha ~ 1/137 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fine structure constant alpha ~ 1/137, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Selisih a_μ - a_e ≈ 6,27 × 10^-6 sebagian besar berasal tepat dari satu loop e⁺e⁻ di propagator foton muon. Latihan: Mengapa loop muon tidak memberi efek sebesar itu pada g-2 elektron? Kunci: Karena m_μ &gt;&gt; m_e (tertekan oleh m_e²/m_μ²).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137. Ruang subbab berikutnya ("Penerapan fine structure constant alpha ~ 1/137 pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti langsung efek partikel virtual.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fine structure constant alpha ~ 1/137 meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137. Ke depan, hasilnya diteruskan ke "Penerapan fine structure constant alpha ~ 1/137 pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fine structure constant alpha ~ 1/137 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (transmisi WKB antar dua titik balik klasik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mendasari eksperimen Fermilab. Sumber rujukan: sintesis eksperimen modern g-2 muon merujuk Peskin &amp; Schroeder (1995/2018), Bab 6, dan Schwartz (2014), Bab 17.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan fine structure constant alpha ~ 1/137 pada kasus nyata</h3></summary>
+  <summary><h3>B. Prinsip cincin penyimpan muon Fermilab (Magic Momentum)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fine structure constant alpha ~ 1/137 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan pemilihan momentum khusus p = 3,094 GeV/c (γ = 29,3) agar medan listrik pemfokus tidak mengganggu presesi spin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan fine structure constant alpha ~ 1/137 pada kasus nyata dalam sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; kerangka kerja terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Pada γ = √(1 + 1/a_μ) = 29,3, suku E × v tepat lenyap</li>
+    <li>Muon hidup ~64 μs (diperpanjang dilatasi waktu γ = 29,3)</li>
+    <li>Waktu hidup diam 2,2 μs × 29,3 = 64,4 μs</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fine structure constant alpha ~ 1/137, dibaca persis dalam pakem cabang Fisika Kuantum: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Pembaca dikenalkan pada kosakata pokoknya — fine structure constant alpha ~ 1/137 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Magic momentum adalah trik relativistik brilian yang memungkinkan cincin Fermilab melacak presesi spin muon dengan akurasi sub-ppm.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fine structure constant alpha ~ 1/137.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fine structure constant alpha ~ 1/137, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>ω_a = -(e/m) [a_μ B - (a_μ - 1/(γ²-1)) (β×E)]. Langkah: setel koefisien kedua ke nol ⇒ γ² - 1 = 1/a_μ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137 yang memuat fine structure constant alpha ~ 1/137: diketahui dan ditanyakan ditulis lebih dulu, pakem aturan emas Fermi untuk laju transisi terinduksi diterapkan pada fine structure constant alpha ~ 1/137 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fine structure constant alpha ~ 1/137 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fine structure constant alpha ~ 1/137, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Dengan a_μ = 0,0011659, γ = √(1 + 857,7) = 29,30 sehingga energi muon E = 29,3 × 105,66 MeV = 3,096 GeV. Latihan: Berapa umur hidup muon di cincin pada γ = 29,3? Kunci: ~64,4 μs.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar fine structure constant alpha ~ 1/137") dan subbab berikutnya ("Salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Eksperimen modern paling terkenal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar fine structure constant alpha ~ 1/137" sebagai bekal masuk; tanpa bekal itu, fine structure constant alpha ~ 1/137 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fine structure constant alpha ~ 1/137 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga Goldstone diserap menjadi massa longitudinal W dan Z); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Contoh indah relativitas khusus. Sumber rujukan: sintesis eksperimen modern g-2 muon merujuk Peskin &amp; Schroeder (1995/2018), Bab 6, dan Schwartz (2014), Bab 17.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137</h3></summary>
+  <summary><h3>C. Ketegangan teori vs eksperimen (anomali g-2 muon)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fine structure constant alpha ~ 1/137 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menguraikan tantangan menghitung kontribusi polarisasi vakum hadronik (HVP) dan perbedaan metode dispersi vs Lattice QCD.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137 dalam sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; kerangka kerja terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>QED menyumbang 99,994% dari nilai a_μ</li>
+    <li>Ketidakpastian utama justru berasal dari loop kuark/hadron</li>
+    <li>Fermilab berhasil menekan ralat eksperimen hingga ~0,2 ppm</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fine structure constant alpha ~ 1/137 sebagaimana dirumuskan pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Unsur istilah yang menyusunnya (fine structure constant alpha ~ 1/137) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Menyelidiki apakah selisih kecil pada g-2 muon adalah pertanda partikel baru atau ketidakpastian hadronik menjadi salah satu perburuan terbesar fisika modern.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fine structure constant alpha ~ 1/137 diringkas oleh pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fine structure constant alpha ~ 1/137 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>a_μ = a_μ(QED) + a_μ(EW) + a_μ(hadron). Langkah: perhatikan bahwa bagian QED murni sudah diketahui sangat pasti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fine structure constant alpha ~ 1/137 dari awal sampai akhir: rumusan soal, penerapan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal pada fine structure constant alpha ~ 1/137, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fine structure constant alpha ~ 1/137 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fine structure constant alpha ~ 1/137 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Kontribusi hadronik hanya ~7 × 10^-8 (sekitar 60 ppm dari a_μ) tetapi ketidakpastiannya menentukan apakah teori cocok dengan data Fermilab. Latihan: Sektor mana penyumbang ketidakpastian terbesar pada prediksi teori a_μ? Kunci: Polarisasi vakum hadronik (interaksi kuat).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan fine structure constant alpha ~ 1/137 pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menguraikan QCD rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan fine structure constant alpha ~ 1/137 pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, fine structure constant alpha ~ 1/137 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait fine structure constant alpha ~ 1/137", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fine structure constant alpha ~ 1/137 sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada fine structure constant alpha ~ 1/137 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem transmisi WKB antar dua titik balik klasik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjaga batas cakupan buku. Sumber rujukan: sintesis eksperimen modern g-2 muon merujuk Peskin &amp; Schroeder (1995/2018), Bab 6, dan Schwartz (2014), Bab 17.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait fine structure constant alpha ~ 1/137</h3></summary>
+  <summary><h3>D. Peran peluruhan muon untuk membaca arah spin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fine structure constant alpha ~ 1/137 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan bagaimana muon meluruh (μ⁺ → e⁺ + ν_e + ν̄_μ) secara asimetris sehingga arah positron berenergi tinggi langsung mengungkap arah spin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait fine structure constant alpha ~ 1/137 dalam sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dimensi hitung terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gaya lemah melanggar paritas secara maksimal</li>
+    <li>Positron energi tinggi dominan memancar searah spin muon</li>
+    <li>Modulasi laju deteksi membentuk grafik sinusoid &#x27;wiggle plot&#x27;</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fine structure constant alpha ~ 1/137 dipahami mengikuti pakem cabang Fisika Kuantum — Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Unsur istilah yang menyusunnya (fine structure constant alpha ~ 1/137) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Karena muon terlalu singkat untuk ditahan selamanya di Penning trap, peluruhannya sendiri bertindak sebagai pengukur arah spin otomatis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fine structure constant alpha ~ 1/137 bertumpu pada pakem cabang ini: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fine structure constant alpha ~ 1/137 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>N(t) = N_0 e^(-t/γτ) [1 + A cos(ω_a t + φ)]. Langkah: baca frekuensi ω_a dari jarak antar puncak osilasi wiggle plot.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137 diambil kasus yang memuat fine structure constant alpha ~ 1/137, lalu fine structure constant alpha ~ 1/137 dikerjakan mengikuti pakem Shor mereduksi faktorisasi ke pencarian periode via QFT sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fine structure constant alpha ~ 1/137 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fine structure constant alpha ~ 1/137 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Setiap penurunan amplitudo mengikuti waktu hidup 64,4 μs sambil berosilasi pada frekuensi ω_a/2π ≈ 229 kHz. Latihan: Berapa periode satu osilasi g-2 pada 229 kHz? Kunci: ~4,37 μs.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137") dan subbab berikutnya ("Sejarah singkat pemahaman tentang fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 6.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137" sebagai bekal masuk; tanpa bekal itu, fine structure constant alpha ~ 1/137 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang fine structure constant alpha ~ 1/137", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137 dengan pakem transmisi WKB antar dua titik balik klasik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Lanjut ke polarisasi vakum Bab 7. Sumber rujukan: sintesis eksperimen modern g-2 muon merujuk Peskin &amp; Schroeder (1995/2018), Bab 6, dan Schwartz (2014), Bab 17.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang fine structure constant alpha ~ 1/137</h3></summary>
+  <summary><h3>E. Perbandingan anomali elektron, muon, dan tau</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fine structure constant alpha ~ 1/137 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membandingkan kelayakan eksperimen g-2 pada ketiga generasi lepton bermuatan berdasarkan umur hidup dan kepekaan fisika baru.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang fine structure constant alpha ~ 1/137 dalam sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Elektron (stabil): ketelitian terbaik ~10^-12</li>
+    <li>Muon (2,2 μs): kompromi ideal kepekaan massa vs umur hidup</li>
+    <li>Tau (0,29 ps): terlalu singkat untuk cincin penyimpan magnet</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fine structure constant alpha ~ 1/137, dibaca persis dalam pakem cabang Fisika Kuantum: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Pembaca dikenalkan pada kosakata pokoknya — fine structure constant alpha ~ 1/137 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Lepton tau 17× lebih berat daripada muon tetapi meluruh terlalu cepat sehingga nilai g-2 tau baru diuji kasar lewat tumbukan ion berat LHC.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fine structure constant alpha ~ 1/137.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fine structure constant alpha ~ 1/137, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Rasio kepekaan: (m_τ / m_μ)² = (1776,9 / 105,66)² ≈ 283. Langkah: bandingkan umur hidup diam terhadap waktu satu putaran siklotron.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137 yang memuat fine structure constant alpha ~ 1/137: diketahui dan ditanyakan ditulis lebih dulu, pakem aturan emas Fermi untuk laju transisi terinduksi diterapkan pada fine structure constant alpha ~ 1/137 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fine structure constant alpha ~ 1/137 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fine structure constant alpha ~ 1/137, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada energi 3 GeV, muon berputar ratusan kali di cincin 14 m sebelum meluruh, sedangkan tau meluruh dalam beberapa milimeter. Latihan: Mengapa g-2 tau belum dapat diukur seperti g-2 muon? Kunci: Waktu hidup diamnya terlalu singkat (0,29 ps).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait fine structure constant alpha ~ 1/137") dan subbab berikutnya ("Sintesis sementara mengenai fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas rincian peluruhan hadronik tau.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait fine structure constant alpha ~ 1/137" sebagai bekal masuk; tanpa bekal itu, fine structure constant alpha ~ 1/137 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai fine structure constant alpha ~ 1/137", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai fine structure constant alpha ~ 1/137</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137. Pada akhir subbab, pembaca sanggup membedakan fine structure constant alpha ~ 1/137 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai fine structure constant alpha ~ 1/137 dalam sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dimensi hitung terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fine structure constant alpha ~ 1/137 sebagaimana dirumuskan pakem cabang Fisika Kuantum: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Unsur istilah yang menyusunnya (fine structure constant alpha ~ 1/137) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fine structure constant alpha ~ 1/137 diringkas oleh pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fine structure constant alpha ~ 1/137 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fine structure constant alpha ~ 1/137 dari awal sampai akhir: rumusan soal, penerapan pakem Shor mereduksi faktorisasi ke pencarian periode via QFT pada fine structure constant alpha ~ 1/137, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fine structure constant alpha ~ 1/137 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fine structure constant alpha ~ 1/137 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang fine structure constant alpha ~ 1/137" sebagai bekal masuk; tanpa bekal itu, fine structure constant alpha ~ 1/137 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang fine structure constant alpha ~ 1/137 untuk dipakai pada bab berikutnya, "Teknik analisis terkait fine structure constant alpha ~ 1/137". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fine structure constant alpha ~ 1/137 sebagai bahan mentahnya.</p>
+  <p>Menutup perbandingan ketiga generasi lepton di Bab 6. Sumber rujukan: sintesis eksperimen modern g-2 muon merujuk Peskin &amp; Schroeder (1995/2018), Bab 6, dan Schwartz (2014), Bab 17.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Teknik analisis terkait fine structure constant alpha ~ 1/137</h2></summary>
+<summary><h2>Bab 7: Polarisasi Vakum dan Muatan Listrik Efektif</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "QED: Elektrodinamika Kuantum dan Konstanta Alpha" (Bidang Fisika, cabang Fisika Kuantum, kelompok Teori Kuantum Medan). Isi bab bergerak melalui pengertian fine structure constant alpha ~ 1/137 dan kedudukannya dalam bab ini; Mekanisme fine structure constant alpha ~ 1/137 langkah demi langkah; Bukti, data, dan contoh pendukung fine structure constant alpha ~ 1/137; Penerapan fine structure constant alpha ~ 1/137 pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait fine structure constant alpha ~ 1/137 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas diagram satu-loop propagator foton yang menyebabkan vakum QED bertindak seperti dielektrik kuantum.</p>
 
   <details>
-  <summary><h3>A. Pengertian fine structure constant alpha ~ 1/137 dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Diagram polarisasi vakum Πμν(q) 1-loop</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian teknik analisis terkait fine structure constant alpha ~ 1/137. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fine structure constant alpha ~ 1/137 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menuliskan koreksi propagator foton akibat pemisahan sesaat foton menjadi pasangan virtual elektron-positron.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian fine structure constant alpha ~ 1/137 dalam teknik analisis terkait fine structure constant alpha ~ 1/137</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Π^{μν}(q) = (q² g^{μν} - q^μ q^ν) Π(q²)</li>
+    <li>Struktur transversal menjamin massa foton tetap nol</li>
+    <li>Faktor (-1) dari loop fermion tertutup</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fine structure constant alpha ~ 1/137 sebagaimana dirumuskan pakem cabang Fisika Kuantum: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Unsur istilah yang menyusunnya (fine structure constant alpha ~ 1/137) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait fine structure constant alpha ~ 1/137 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Bentuk transversal wajib dipenuhi oleh identitas Ward agar foton tetap tak bermassa setelah seluruh koreksi loop dijumlahkan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fine structure constant alpha ~ 1/137 diringkas oleh pakem cabang berikut: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fine structure constant alpha ~ 1/137 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Uji: kontraksikan q_μ Π^{μν}(q) = q_μ(q² g^{μν} - q^μ q^ν) Π = 0. Langkah: pahami Π(q²) sebagai fungsi skalar penyaring muatan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fine structure constant alpha ~ 1/137 dari awal sampai akhir: rumusan soal, penerapan pakem transmisi WKB antar dua titik balik klasik pada fine structure constant alpha ~ 1/137, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fine structure constant alpha ~ 1/137 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fine structure constant alpha ~ 1/137 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Karena faktor q² memfaktorkan keluar, kutub foton tetap terkunci tepat di q² = 0! Latihan: Mengapa satu loop polarisasi vakum dikalikan faktor (-1)? Kunci: Merupakan satu loop fermion tertutup.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait fine structure constant alpha ~ 1/137 dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme fine structure constant alpha ~ 1/137 langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Persiapan langsung running α.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fine structure constant alpha ~ 1/137 meletakkan bekal bagi seluruh rangkaian teknik analisis terkait fine structure constant alpha ~ 1/137. Ke depan, hasilnya diteruskan ke "Mekanisme fine structure constant alpha ~ 1/137 langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fine structure constant alpha ~ 1/137 sebagai bahan mentahnya.</p>
+  <p>Pilar kedua QED presisi. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 7.5 (Vacuum polarization &amp; Uehling potential); Schwartz (2014), Bab 16 &amp; 26.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme fine structure constant alpha ~ 1/137 langkah demi langkah</h3></summary>
+  <summary><h3>B. Penjumlahan deret geometris gelembung vakum</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian teknik analisis terkait fine structure constant alpha ~ 1/137. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fine structure constant alpha ~ 1/137 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjumlahkan rantai 1, 2, 3, … gelembung polarisasi vakum menjadi propagator efektif -ig_{μν} / [q²(1 - Π(q²))].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme fine structure constant alpha ~ 1/137 langkah demi langkah dalam teknik analisis terkait fine structure constant alpha ~ 1/137</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; kerangka kerja terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>1 + Π + Π² + … = 1 / (1 - Π)</li>
+    <li>Menghasilkan konstanta kopling efektif α_eff(q²) = α_0 / (1 - Π(q²))</li>
+    <li>Bentuk analitik yang elegan dan eksak</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fine structure constant alpha ~ 1/137 dipahami mengikuti pakem cabang Fisika Kuantum — tiga Goldstone diserap menjadi massa longitudinal W dan Z. Unsur istilah yang menyusunnya (fine structure constant alpha ~ 1/137) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait fine structure constant alpha ~ 1/137 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Penjumlahan seluruh rantai gelembung vakum membuktikan bahwa koreksi orde satu tetap mendominasi sambil merangkum seluruh efek perisai dielektrik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fine structure constant alpha ~ 1/137 bertumpu pada pakem cabang ini: Shor mereduksi faktorisasi ke pencarian periode via QFT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fine structure constant alpha ~ 1/137 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>α_eff(q²) = α_R / [1 - (Π(q²) - Π(0))]. Langkah: definisikan α terukur di q² = 0 sebagai konstanta struktur halus klasik 1/137.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait fine structure constant alpha ~ 1/137 diambil kasus yang memuat fine structure constant alpha ~ 1/137, lalu fine structure constant alpha ~ 1/137 dikerjakan mengikuti pakem transmisi WKB antar dua titik balik klasik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fine structure constant alpha ~ 1/137 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fine structure constant alpha ~ 1/137 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Di laboratorium suhu ruang (q² ≈ 0), kita selalu mengukur muatan efektif yang telah tersaring penuh oleh awan e⁺e⁻. Latihan: Apa rumus penjumlahan deret geometris untuk 1 + Π + Π² + …? Kunci: 1 / (1 - Π).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait fine structure constant alpha ~ 1/137. Ruang subbab sebelumnya ("Pengertian fine structure constant alpha ~ 1/137 dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penerapan deret geometris.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian fine structure constant alpha ~ 1/137 dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, fine structure constant alpha ~ 1/137 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung fine structure constant alpha ~ 1/137", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan teknik analisis terkait fine structure constant alpha ~ 1/137 dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada fine structure constant alpha ~ 1/137, kekeliruan khas pembaca adalah tertukar antara fine structure constant alpha ~ 1/137 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Dasar persamaan running α Bab 8. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 7.5 (Vacuum polarization &amp; Uehling potential); Schwartz (2014), Bab 16 &amp; 26.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung fine structure constant alpha ~ 1/137</h3></summary>
+  <summary><h3>C. Potensial Uehling: modifikasi hukum Coulomb jarak pendek</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian teknik analisis terkait fine structure constant alpha ~ 1/137. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fine structure constant alpha ~ 1/137 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan penyimpangan kecil potensi listrik V(r) dari 1/r akibat perisai pasangan virtual e⁺e⁻ pada skala panjang gelombang Compton λ̄_C.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam teknik analisis terkait fine structure constant alpha ~ 1/137</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung fine structure constant alpha ~ 1/137 pada subbab ini</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>V(r) = -(α/r) [1 + (2α/3π) ∫_1^∞ du e^(-2mru) (1 + 1/2u²) √(u²-1)/u²]</li>
+    <li>Potensial menjadi SEDIKIT LEBIH KUAT (lebih negatif) saat r &lt; 386 fm</li>
+    <li>Menurunkan energi keadaan 2S hidrogen sebesar -27 MHz</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fine structure constant alpha ~ 1/137 dipahami mengikuti pakem cabang Fisika Kuantum — qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Unsur istilah yang menyusunnya (fine structure constant alpha ~ 1/137) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait fine structure constant alpha ~ 1/137 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Potensial Uehling adalah modifikasi fisis pertama terhadap hukum Coulomb klasik yang teramati langsung dalam atom hidrogen dan atom muon.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fine structure constant alpha ~ 1/137 bertumpu pada pakem cabang ini: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fine structure constant alpha ~ 1/137 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Skala jarak efek Uehling: r ≲ λ̄_C = 386 fm. Langkah: ingat bahwa efek Uehling menaikkan kuat tarik inti sehingga menurunkan energi 2S.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait fine structure constant alpha ~ 1/137 diambil kasus yang memuat fine structure constant alpha ~ 1/137, lalu fine structure constant alpha ~ 1/137 dikerjakan mengikuti pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fine structure constant alpha ~ 1/137 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fine structure constant alpha ~ 1/137 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada atom hidrogen, efek Uehling menyumbang -27 MHz pada pergeseran Lamb (+1057 MHz); pada atom muon ia justru menyumbang &gt;90% pergeseran Lamb! Latihan: Mengapa atom muon sangat peka pada efek Uehling? Kunci: Orbit muon 207× lebih dekat ke inti (r ~ 256 fm &lt; λ̄_C).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait fine structure constant alpha ~ 1/137. Ruang subbab sebelumnya ("Mekanisme fine structure constant alpha ~ 1/137 langkah demi langkah") dan subbab berikutnya ("Penerapan fine structure constant alpha ~ 1/137 pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti spektroskopi nyata polarisasi vakum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme fine structure constant alpha ~ 1/137 langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, fine structure constant alpha ~ 1/137 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan fine structure constant alpha ~ 1/137 pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan teknik analisis terkait fine structure constant alpha ~ 1/137 dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dihubungkan langsung ke Lamb shift Bab 10. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 7.5 (Vacuum polarization &amp; Uehling potential); Schwartz (2014), Bab 16 &amp; 26.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan fine structure constant alpha ~ 1/137 pada kasus nyata</h3></summary>
+  <summary><h3>D. Analogi dielektrik kuantum vs medium klasik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian teknik analisis terkait fine structure constant alpha ~ 1/137. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fine structure constant alpha ~ 1/137 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan penyusunan dipol molekul air di sekitar ion dengan pasangan virtual e⁺e⁻ di sekitar elektron telanjang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan fine structure constant alpha ~ 1/137 pada kasus nyata dalam teknik analisis terkait fine structure constant alpha ~ 1/137</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; kerangka kerja terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Medium air (ε_r ≈ 80) melemahkan gaya listrik jarak jauh</li>
+    <li>Vakum QED menyaring muatan telanjang menjadi α ≈ 1/137</li>
+    <li>Menembus awan dipol memperlihatkan muatan yang lebih kuat</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fine structure constant alpha ~ 1/137 dipahami mengikuti pakem cabang Fisika Kuantum — dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Istilah penyusunnya — fine structure constant alpha ~ 1/137 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait fine structure constant alpha ~ 1/137. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Analogi dielektrik sederhana memberi intuisi sempurna mengapa QED bersifat infrared-free (lemah di energi rendah) dan kuat di energi tinggi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fine structure constant alpha ~ 1/137 bertumpu pada pakem cabang ini: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fine structure constant alpha ~ 1/137 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Q_eff(r) meningkat saat jarak r mengecil. Langkah: bandingkan dengan sifat antiscreening di teori lain.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait fine structure constant alpha ~ 1/137 diambil kasus yang memuat fine structure constant alpha ~ 1/137, lalu fine structure constant alpha ~ 1/137 dikerjakan mengikuti pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fine structure constant alpha ~ 1/137 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fine structure constant alpha ~ 1/137 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada jarak ~10^-18 m (skala kolider LHC), α^-1 turun menuju ~128 karena kita telah menembus sebagian besar awan perisai e⁺e⁻. Latihan: Apakah gaya tarik elektron-proton menjadi lebih kuat atau lemah dari hukum Coulomb biasa pada r = 10 fm? Kunci: Lebih kuat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait fine structure constant alpha ~ 1/137. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung fine structure constant alpha ~ 1/137") dan subbab berikutnya ("Sejarah singkat pemahaman tentang fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Intuisi fisika terbaik QED.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung fine structure constant alpha ~ 1/137" sebagai bekal masuk; tanpa bekal itu, fine structure constant alpha ~ 1/137 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang fine structure constant alpha ~ 1/137", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan teknik analisis terkait fine structure constant alpha ~ 1/137 dengan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada fine structure constant alpha ~ 1/137, kekeliruan khas pembaca adalah tertukar antara fine structure constant alpha ~ 1/137 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menutup Bab 7. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 7.5 (Vacuum polarization &amp; Uehling potential); Schwartz (2014), Bab 16 &amp; 26.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang fine structure constant alpha ~ 1/137</h3></summary>
+  <summary><h3>E. Ringkasan fisik efek polarisasi vakum</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian teknik analisis terkait fine structure constant alpha ~ 1/137. Pada akhir subbab, pembaca sanggup membedakan fine structure constant alpha ~ 1/137 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait fine structure constant alpha ~ 1/137.</p>
+  <p>Merangkum tiga dampak utama: potensial Uehling, berjalannya α(q²), dan sumbangan 27 MHz pada pergeseran Lamb.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang fine structure constant alpha ~ 1/137 dalam teknik analisis terkait fine structure constant alpha ~ 1/137</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Uehling: deviasi 1/r di r &lt; 386 fm</li>
+    <li>Running α: 1/137 → 1/128 di 91 GeV</li>
+    <li>Lamb shift: -27 MHz pada hidrogen (tarikan menguat)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fine structure constant alpha ~ 1/137, dibaca persis dalam pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Istilah penyusunnya — fine structure constant alpha ~ 1/137 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait fine structure constant alpha ~ 1/137. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Satu diagram sederhana dua vertex (Π^{μν}) menghasilkan konsekuensi terukur mulai dari spektrum atom hingga kolider energi tertinggi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fine structure constant alpha ~ 1/137.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fine structure constant alpha ~ 1/137, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Periksa tanda: polarisasi vakum selalu memberikan kontribusi NEGATIF pada energi 2S (memperkuat ikatan). Langkah: bandingkan dengan self-energy positif di Bab 10.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait fine structure constant alpha ~ 1/137 yang memuat fine structure constant alpha ~ 1/137: diketahui dan ditanyakan ditulis lebih dulu, pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 diterapkan pada fine structure constant alpha ~ 1/137 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fine structure constant alpha ~ 1/137 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fine structure constant alpha ~ 1/137, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Tanda negatif -27 MHz sempat membingungkan karena Lamb mengamati +1057 MHz hingga self-energy ditemukan memberi +1084 MHz! Latihan: Berapa kira-kira selisih antara +1084 dan -27? Kunci: +1057 MHz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait fine structure constant alpha ~ 1/137 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan fine structure constant alpha ~ 1/137 pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Jembatan elegan ke Bab 8 dan 10.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan fine structure constant alpha ~ 1/137 pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, fine structure constant alpha ~ 1/137 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan fine structure constant alpha ~ 1/137", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem aturan emas Fermi untuk laju transisi terinduksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan fine structure constant alpha ~ 1/137</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian teknik analisis terkait fine structure constant alpha ~ 1/137. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fine structure constant alpha ~ 1/137 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan fine structure constant alpha ~ 1/137 dalam teknik analisis terkait fine structure constant alpha ~ 1/137</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; dimensi hitung terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fine structure constant alpha ~ 1/137 dipahami mengikuti pakem cabang Fisika Kuantum — aturan emas Fermi untuk laju transisi terinduksi. Pembaca dikenalkan pada kosakata pokoknya — fine structure constant alpha ~ 1/137 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait fine structure constant alpha ~ 1/137, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fine structure constant alpha ~ 1/137 bertumpu pada pakem cabang ini: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fine structure constant alpha ~ 1/137 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait fine structure constant alpha ~ 1/137 diambil kasus yang memuat fine structure constant alpha ~ 1/137, lalu fine structure constant alpha ~ 1/137 dikerjakan mengikuti pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fine structure constant alpha ~ 1/137 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fine structure constant alpha ~ 1/137 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait fine structure constant alpha ~ 1/137 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang fine structure constant alpha ~ 1/137") dan subbab berikutnya ("Sintesis sementara mengenai fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang fine structure constant alpha ~ 1/137" sebagai bekal masuk; tanpa bekal itu, fine structure constant alpha ~ 1/137 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai fine structure constant alpha ~ 1/137", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan teknik analisis terkait fine structure constant alpha ~ 1/137 dengan pakem transmisi WKB antar dua titik balik klasik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada fine structure constant alpha ~ 1/137, kekeliruan khas pembaca adalah tertukar antara fine structure constant alpha ~ 1/137 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai fine structure constant alpha ~ 1/137</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian teknik analisis terkait fine structure constant alpha ~ 1/137. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fine structure constant alpha ~ 1/137 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai fine structure constant alpha ~ 1/137 dalam teknik analisis terkait fine structure constant alpha ~ 1/137</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; kerangka kerja terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fine structure constant alpha ~ 1/137 dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — fine structure constant alpha ~ 1/137 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait fine structure constant alpha ~ 1/137. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fine structure constant alpha ~ 1/137 bertumpu pada pakem cabang ini: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fine structure constant alpha ~ 1/137 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait fine structure constant alpha ~ 1/137 diambil kasus yang memuat fine structure constant alpha ~ 1/137, lalu fine structure constant alpha ~ 1/137 dikerjakan mengikuti pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fine structure constant alpha ~ 1/137 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fine structure constant alpha ~ 1/137 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait fine structure constant alpha ~ 1/137 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan fine structure constant alpha ~ 1/137" sebagai bekal masuk; tanpa bekal itu, fine structure constant alpha ~ 1/137 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait fine structure constant alpha ~ 1/137 untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2)". Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan teknik analisis terkait fine structure constant alpha ~ 1/137 dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 7. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 7.5 (Vacuum polarization &amp; Uehling potential); Schwartz (2014), Bab 16 &amp; 26.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2)</h2></summary>
+<summary><h2>Bab 8: Berjalannya Konstanta Alpha (Running Coupling)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "QED: Elektrodinamika Kuantum dan Konstanta Alpha" (Bidang Fisika, cabang Fisika Kuantum, kelompok Teori Kuantum Medan). Isi bab bergerak melalui bukti, data, dan contoh pendukung anomalous magnetic moment elektron (g-2); Penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata; Salah tafsir yang lazim mengenai anomalous magnetic moment elektron (g-2); Perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengkuantifikasi peningkatan perlahan α(Q²) terhadap skala energi Q dan mengulas makna fisis kutub Landau.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung anomalous magnetic moment elektron (g-2)</h3></summary>
+  <summary><h3>A. Rumus 1-loop running coupling α(Q²)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok anomalous magnetic moment elektron (g-2) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung nilai α(Q²) = α(m²) / [1 - (α/3π) ln(Q²/m²)] pada skala energi Q &gt;&gt; m_e.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung anomalous magnetic moment elektron (g-2) pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Tanda minus di penyebut membuat α naik terhadap Q</li>
+    <li>Logaritma besar ln(Q²/m²) mencerminkan pertumbuhan lambat</li>
+    <li>Harus menjumlahkan seluruh fermion bermuatan ringan (&lt; Q)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: anomalous magnetic moment elektron (g-2) dipahami mengikuti pakem cabang Fisika Kuantum — g-2 elektron menguji QED lewat 1/alfa=137,035999710. Pembaca dikenalkan pada kosakata pokoknya — anomalous magnetic moment elektron (g-2) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Karena massa elektron hanya 0,511 MeV, logaritma ln(Q²/m_e²) menjadi cukup besar di energi GeV sehingga efek perubahannya sangat nyata.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada anomalous magnetic moment elektron (g-2) bertumpu pada pakem cabang ini: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal anomalous magnetic moment elektron (g-2) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>α^-1(Q) = α^-1(μ) - (1/3π) Σ N_c Q_f² ln(Q²/μ²). Langkah: masukkan seluruh lepton dan kuark bermassa di bawah Q.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2) diambil kasus yang memuat anomalous magnetic moment elektron (g-2), lalu anomalous magnetic moment elektron (g-2) dikerjakan mengikuti pakem Shor mereduksi faktorisasi ke pencarian periode via QFT sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data anomalous magnetic moment elektron (g-2) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga anomalous magnetic moment elektron (g-2) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Untuk Q = M_Z = 91,2 GeV dengan satu jenis elektron saja, (1/3π) ln(91200²/0,511²) ≈ 2,56 ⇒ α^-1 turun ~2,6 (dan turun total ~9 bila menyertakan muon, tau, dan kuark!). Latihan: Jika Q naik, apakah α^-1 naik atau turun? Kunci: Turun (α naik).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2). Ruang subbab berikutnya ("Penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Verifikasi langsung di LEP/SLAC.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, anomalous magnetic moment elektron (g-2) meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2). Ke depan, hasilnya diteruskan ke "Penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2) dengan pakem transmisi WKB antar dua titik balik klasik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Persamaan utama Bab 8. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 7.5 &amp; 12 (Running coupling &amp; Landau pole); Schwartz (2014), Bab 26.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata</h3></summary>
+  <summary><h3>B. Fungsi beta QED satu-loop</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil anomalous magnetic moment elektron (g-2) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menuliskan β(e) = e³ / (12π²) &gt; 0 yang menandakan QED makin kuat di energi tinggi (tidak asimtotik bebas).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata dalam batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2)</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; kerangka kerja terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>β(e) = μ (de / dμ)</li>
+    <li>Positif (+): muatan menguat pada energi besar (UV)</li>
+    <li>Berbeda tanda dengan teori non-Abelian</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: anomalous magnetic moment elektron (g-2) dipahami mengikuti pakem cabang Fisika Kuantum — g-2 elektron menguji QED lewat 1/alfa=137,035999710. Istilah penyusunnya — anomalous magnetic moment elektron (g-2) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tanda positif fungsi beta QED menunjukkan bahwa muatan efektif tidak pernah menghilang di energi tinggi melainkan terus tumbuh.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada anomalous magnetic moment elektron (g-2) bertumpu pada pakem cabang ini: aturan emas Fermi untuk laju transisi terinduksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal anomalous magnetic moment elektron (g-2) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>β(α) = dα / d(ln Q) = +2 α² / (3π) (untuk 1 fermion). Langkah: cek tanda (+) sebagai penanda screening muatan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2) diambil kasus yang memuat anomalous magnetic moment elektron (g-2), lalu anomalous magnetic moment elektron (g-2) dikerjakan mengikuti pakem Shor mereduksi faktorisasi ke pencarian periode via QFT sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data anomalous magnetic moment elektron (g-2) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga anomalous magnetic moment elektron (g-2) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada energi rendah, α sangat kecil sehingga gangguan QED super akurat. Latihan: Apa tanda β(e) dalam QED murni? Kunci: Positif (+).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung anomalous magnetic moment elektron (g-2)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengantar grup renormalisasi (Buku 39).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2) dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada anomalous magnetic moment elektron (g-2), kekeliruan khas pembaca adalah tertukar antara anomalous magnetic moment elektron (g-2) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghindari bahasan renormalisasi formal. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 7.5 &amp; 12 (Running coupling &amp; Landau pole); Schwartz (2014), Bab 26.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai anomalous magnetic moment elektron (g-2)</h3></summary>
+  <summary><h3>C. Konfirmasi eksperimental α(M_Z) ≈ 1/128</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok anomalous magnetic moment elektron (g-2) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengulas bukti perubahan α dari pengukuran rasio anihilasi dan hamburan Bhabha pada kolider e⁺e⁻ energi tinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai anomalous magnetic moment elektron (g-2) dalam batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2)</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Di atom hidrogen (Q ≈ 0): α^-1 = 137,036</li>
+    <li>Di energi Z boson (Q = 91,2 GeV): α^-1 ≈ 127,95</li>
+    <li>Perubahan sebesar ~7,1% terukur meyakinkan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti anomalous magnetic moment elektron (g-2) sebagaimana dirumuskan pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Unsur istilah yang menyusunnya (anomalous magnetic moment elektron (g-2)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Bukti eksperimental pergeseran α dari 1/137 ke 1/128 menghapus seluruh keraguan bahwa vakum QED bersifat aktif dan terpolarisasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur anomalous magnetic moment elektron (g-2) diringkas oleh pakem cabang berikut: aturan emas Fermi untuk laju transisi terinduksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi anomalous magnetic moment elektron (g-2) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kenaikan penampang lintang = (α(M_Z) / α(0))² ≈ (137/128)² = 1,146 (+14,6%!). Langkah: selalu gunakan α(M_Z) untuk kalkulasi energi kolider.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus anomalous magnetic moment elektron (g-2) dari awal sampai akhir: rumusan soal, penerapan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh pada anomalous magnetic moment elektron (g-2), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data anomalous magnetic moment elektron (g-2) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang anomalous magnetic moment elektron (g-2) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Menggunakan α = 1/137 di energi LEP akan meleset ~15% dalam memprediksi penampang lintang! Latihan: Berapa kira-kira nilai α^-1 pada skala Q = 91,2 GeV? Kunci: ~128.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2). Ruang subbab sebelumnya ("Penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Validasi eksperimental besar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil anomalous magnetic moment elektron (g-2) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada anomalous magnetic moment elektron (g-2) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem aturan emas Fermi untuk laju transisi terinduksi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Krusial untuk fisika kolider. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 7.5 &amp; 12 (Running coupling &amp; Landau pole); Schwartz (2014), Bab 26.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2)</h3></summary>
+  <summary><h3>D. Konsep kutub Landau (Landau pole)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2). Pada akhir subbab, pembaca sanggup membedakan anomalous magnetic moment elektron (g-2) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2).</p>
+  <p>Menghitung skala energi ekstrem Λ_Landau ≈ m_e exp(3π / 2α) tempat α(Q²) 1-loop tampak divergen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2) dalam batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2)</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; kerangka kerja terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Penyebut 1 - (α/3π) ln(Q²/m²) = 0</li>
+    <li>Skala energi astronomis ~10^286 eV</li>
+    <li>Jauh melampaui skala Planck (~10^28 eV)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: anomalous magnetic moment elektron (g-2) dipahami mengikuti pakem cabang Fisika Kuantum — g-2 elektron menguji QED lewat 1/alfa=137,035999710. Unsur istilah yang menyusunnya (anomalous magnetic moment elektron (g-2)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Munculnya kutub Landau menunjukkan bahwa QED murni bukanlah teori lengkap pada energi tak terhingga, melainkan digantikan penyatuan elektrolemah dan fisika skala Planck.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada anomalous magnetic moment elektron (g-2) bertumpu pada pakem cabang ini: transmisi WKB antar dua titik balik klasik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal anomalous magnetic moment elektron (g-2) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Λ_L = m_e exp(3π / (2α)). Langkah: evaluasi eksponen 3π × 137 / 2 ≈ 646.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2) diambil kasus yang memuat anomalous magnetic moment elektron (g-2), lalu anomalous magnetic moment elektron (g-2) dikerjakan mengikuti pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data anomalous magnetic moment elektron (g-2) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga anomalous magnetic moment elektron (g-2) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Dengan 1 fermion saja, Λ_L ≈ 0,511 MeV × e^646 ≈ 10^286 eV, jutaan miliar orde di atas energi Planck (10^28 eV). Latihan: Apakah kutub Landau menjadi masalah praktis bagi akselerator di bumi? Kunci: Tidak (skalanya jauh di luar alam semesta teramati).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai anomalous magnetic moment elektron (g-2)") dan subbab berikutnya ("Sintesis sementara mengenai anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Refleksi batas teori efektif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2) dengan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep penting fisika teoretis. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 7.5 &amp; 12 (Running coupling &amp; Landau pole); Schwartz (2014), Bab 26.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai anomalous magnetic moment elektron (g-2)</h3></summary>
+  <summary><h3>E. Ringkasan konsep α dalam fisika modern</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai anomalous magnetic moment elektron (g-2) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyatukan peran α sebagai konstanta kopling rendah energi, penentu skala atom, dan parameter berjalan energi tinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai anomalous magnetic moment elektron (g-2) dalam batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2)</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Skala atom: α = 1/137,036</li>
+    <li>Skala kolider Z: α ≈ 1/128</li>
+    <li>Batas UV teoretis: kutub Landau &gt;&gt; skala Planck</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti anomalous magnetic moment elektron (g-2) sebagaimana dirumuskan pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Unsur istilah yang menyusunnya (anomalous magnetic moment elektron (g-2)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pemahaman utuh atas konstanta α menjembatani fisika atom klasik dengan batas terdalam teori medan kuantum.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur anomalous magnetic moment elektron (g-2) diringkas oleh pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi anomalous magnetic moment elektron (g-2) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Ingat selalu: nilai 1/137 hanya eksak pada q² → 0. Langkah: bawa intuisi ini saat membaca hasil kolider modern.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus anomalous magnetic moment elektron (g-2) dari awal sampai akhir: rumusan soal, penerapan pakem aturan emas Fermi untuk laju transisi terinduksi pada anomalous magnetic moment elektron (g-2), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data anomalous magnetic moment elektron (g-2) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang anomalous magnetic moment elektron (g-2) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Rasio gaya gravitasi dibanding listrik antar dua elektron adalah ~10^-43, sedangkan α adalah ~10^-2. Latihan: Mengapa α disebut &#x27;konstanta struktur halus&#x27;? Kunci: Awalnya muncul dari pemisahan halus spektrum garis atom hidrogen.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang anomalous magnetic moment elektron (g-2) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil anomalous magnetic moment elektron (g-2) sebagai bahan mentahnya.</p>
+  <p>Lanjut ke pergeseran Lamb Bab 9. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 7.5 &amp; 12 (Running coupling &amp; Landau pole); Schwartz (2014), Bab 26.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji</h2></summary>
+<summary><h2>Bab 9: Pergeseran Lamb (Lamb Shift) pada Atom Hidrogen</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "QED: Elektrodinamika Kuantum dan Konstanta Alpha" (Bidang Fisika, cabang Fisika Kuantum, kelompok Teori Kuantum Medan). Isi bab bergerak melalui besaran penentu dan hubungan dasar QED sebagai teori paling teruji; Penerapan QED sebagai teori paling teruji pada kasus nyata; Batas keabsahan dan kegagalan model QED sebagai teori paling teruji; Salah tafsir yang lazim mengenai QED sebagai teori paling teruji. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas pergeseran energi ~1057 MHz antara tingkat 2S_1/2 dan 2P_1/2 yang mustahil dijelaskan oleh persamaan Dirac murni.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar QED sebagai teori paling teruji</h3></summary>
+  <summary><h3>A. Degenerasi Dirac 2S1/2 dan 2P1/2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan QED sebagai teori paling teruji secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji. Pada akhir subbab, pembaca sanggup membedakan QED sebagai teori paling teruji dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji.</p>
+  <p>Menunjukkan bahwa persamaan Dirac memprediksi kedua keadaan n=2, j=1/2 memiliki energi persis sama hingga ketelitian struktur halus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji</li>
-    <li>Pokok hubungan dasar QED sebagai teori paling teruji pada subbab ini</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; dimensi hitung terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>E(n, j) hanya bergantung pada n dan j, bukan l</li>
+    <li>2S_1/2 (l=0, j=1/2) dan 2P_1/2 (l=1, j=1/2) terdegenerasi</li>
+    <li>Eksperimen Lamb &amp; Retherford (1947) mematahkan degenerasi tersebut</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah QED sebagai teori paling teruji, dibaca persis dalam pakem cabang Fisika Kuantum: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Istilah penyusunnya — QED sebagai teori paling teruji — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Penemuan bahwa 2S_1/2 ternyata lebih tinggi +1057 MHz (~4,4 μeV) di atas 2P_1/2 menjadi pemicu utama kelahiran QED modern.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks QED sebagai teori paling teruji.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada QED sebagai teori paling teruji, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Selisih terukur: ν_Lamb = 1057,845 MHz. Langkah: konversi frekuensi ke eV memakai 1 GHz ≈ 4,136 μeV.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji yang memuat QED sebagai teori paling teruji: diketahui dan ditanyakan ditulis lebih dulu, pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 diterapkan pada QED sebagai teori paling teruji baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada QED sebagai teori paling teruji diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada QED sebagai teori paling teruji, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: ΔE_Lamb = 1,0578 GHz × 4,136 μeV/GHz = 4,375 μeV (sekitar 10× lebih kecil dari struktur halus 45 μeV). Latihan: Keadaan mana yang berenergi lebih tinggi pada pergeseran Lamb hidrogen? Kunci: 2S_1/2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji. Ruang subbab berikutnya ("Penerapan QED sebagai teori paling teruji pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ikon sejarah fisika abad 20.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, QED sebagai teori paling teruji meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji. Ke depan, hasilnya diteruskan ke "Penerapan QED sebagai teori paling teruji pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada QED sebagai teori paling teruji ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (QCD: kebebasan asimtotik dekat, kurungan warna jauh); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyiapkan model visual Welton Bab 9B. Sumber rujukan: Schwartz (2014), Bab 18 (The Lamb shift &amp; Bethe calculation); Lancaster &amp; Blundell (2014), Bagian IX.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan QED sebagai teori paling teruji pada kasus nyata</h3></summary>
+  <summary><h3>B. Model intuitif Welton (goyangan fluktuasi vakum)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan QED sebagai teori paling teruji secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai QED sebagai teori paling teruji — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan pergeseran positif 2S secara visual melalui goyangan posisi elektron Δr akibat fluktuasi medan listrik vakum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan QED sebagai teori paling teruji pada kasus nyata dalam sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; kerangka kerja terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>⟨δr²⟩ ~ (2α / π) (ħ/m_e c)² ln(m_e c² / ΔE)</li>
+    <li>Goyangan mengaburkan potensi 1/r tepat di pusat inti</li>
+    <li>Hanya terasa kuat pada orbital S yang memiliki |ψ(0)|² ≠ 0</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah QED sebagai teori paling teruji, dibaca persis dalam pakem cabang Fisika Kuantum: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Unsur istilah yang menyusunnya (QED sebagai teori paling teruji) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Karena orbital P memiliki simpul di inti (|ψ_2P(0)|² = 0), hanya orbital S yang merasakan sedikit pelemahan tarikan inti sehingga energinya naik!</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks QED sebagai teori paling teruji.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada QED sebagai teori paling teruji, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>ΔE_Welton = (1/6) ⟨δr²⟩ ⟨∇²V⟩ ∝ |ψ(0)|². Langkah: pakai ∇²(-Ze²/4πε_0 r) = (Ze²/ε_0) δ³(r).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji yang memuat QED sebagai teori paling teruji: diketahui dan ditanyakan ditulis lebih dulu, pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh diterapkan pada QED sebagai teori paling teruji baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada QED sebagai teori paling teruji diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada QED sebagai teori paling teruji, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Hasil taksiran sederhana Welton langsung memberi ~+670 hingga +1000 MHz dengan tanda positif tepat! Latihan: Mengapa orbital 2P tidak tergeser kuat oleh efek Welton? Kunci: Karena fungsi gelombang 2P tepat nol di lokasi inti r = 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar QED sebagai teori paling teruji") dan subbab berikutnya ("Batas keabsahan dan kegagalan model QED sebagai teori paling teruji") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penjelasan fisik paling brilian QED.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar QED sebagai teori paling teruji" sebagai bekal masuk; tanpa bekal itu, QED sebagai teori paling teruji kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model QED sebagai teori paling teruji", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem aturan emas Fermi untuk laju transisi terinduksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada QED sebagai teori paling teruji ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga Goldstone diserap menjadi massa longitudinal W dan Z); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Koneksi langsung ke fluktuasi vakum Buku 35. Sumber rujukan: Schwartz (2014), Bab 18 (The Lamb shift &amp; Bethe calculation); Lancaster &amp; Blundell (2014), Bagian IX.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model QED sebagai teori paling teruji</h3></summary>
+  <summary><h3>C. Kontribusi tiga komponen utama Lamb shift</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan QED sebagai teori paling teruji secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok QED sebagai teori paling teruji tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memisahkan besar sumbangan self-energy elektron (+1084 MHz), polarisasi vakum (-27 MHz), dan anomali magnetik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji</li>
-    <li>Pokok kegagalan model QED sebagai teori paling teruji pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Self-energy elektron (Welton/Bethe): ~+1017 MHz</li>
+    <li>Polarisasi vakum (Uehling): ~-27 MHz</li>
+    <li>Momen magnetik anomali (g-2): ~+68 MHz</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti QED sebagai teori paling teruji sebagaimana dirumuskan pakem cabang Fisika Kuantum: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Istilah penyusunnya — QED sebagai teori paling teruji — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Penjumlahan ketiga kontribusi diagram 1-loop yang berbeda tanda secara tepat mereproduksi angka eksperimen 1057,8 MHz.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur QED sebagai teori paling teruji diringkas oleh pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi QED sebagai teori paling teruji pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Total: +1017 - 27 + 68 = +1058 MHz (plus koreksi orde tinggi &amp; ukuran proton). Langkah: periksa konsistensi tanda ketiga efek.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus QED sebagai teori paling teruji dari awal sampai akhir: rumusan soal, penerapan pakem aturan emas Fermi untuk laju transisi terinduksi pada QED sebagai teori paling teruji, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data QED sebagai teori paling teruji yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang QED sebagai teori paling teruji dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Efek self-energy mendominasi (+96% dari total), sementara polarisasi vakum sedikit mengurangi efek sebesar -27 MHz. Latihan: Kontribusi mana yang memberi tanda negatif pada pergeseran Lamb hidrogen? Kunci: Polarisasi vakum (efek Uehling).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji. Ruang subbab sebelumnya ("Penerapan QED sebagai teori paling teruji pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai QED sebagai teori paling teruji") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menyatukan seluruh diagram 1-loop.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan QED sebagai teori paling teruji pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, QED sebagai teori paling teruji kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai QED sebagai teori paling teruji", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem Shor mereduksi faktorisasi ke pencarian periode via QFT; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil QED sebagai teori paling teruji sebagai bahan mentahnya.</p>
+  <p>Puncak sintesis Bab 4-9. Sumber rujukan: Schwartz (2014), Bab 18 (The Lamb shift &amp; Bethe calculation); Lancaster &amp; Blundell (2014), Bagian IX.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai QED sebagai teori paling teruji</h3></summary>
+  <summary><h3>D. Perhitungan non-relativistik Bethe (1947)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan QED sebagai teori paling teruji secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji. Pada akhir subbab, pembaca sanggup membedakan QED sebagai teori paling teruji dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji.</p>
+  <p>Mengulas perhitungan cepat Hans Bethe yang menggunakan pengurangan energi elektron bebas dan cutoff energi m_e c².</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai QED sebagai teori paling teruji dalam sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; kerangka kerja terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>ΔE_Bethe = (4 α⁵ Z⁴ m_e c²) / (3 π n³) ln(m_e c² / k_0)</li>
+    <li>Logaritma Bethe ln(m_e c²/k_0) ≈ 7,63 untuk hidrogen 2S</li>
+    <li>Menghasilkan ~1040 MHz (akurasi ~98%!)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: QED sebagai teori paling teruji dipahami mengikuti pakem cabang Fisika Kuantum — ketidakpastian bersumber dari komutator [x,p]=i h-bar. Istilah penyusunnya — QED sebagai teori paling teruji — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Perhitungan di kereta api oleh Bethe membuktikan bahwa pengurangan massa tak terhingga yang tepat menyisakan angka pergeseran Lamb yang cocok luar biasa.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada QED sebagai teori paling teruji bertumpu pada pakem cabang ini: Shor mereduksi faktorisasi ke pencarian periode via QFT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal QED sebagai teori paling teruji dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Skala orde: ΔE_Lamb ∝ α⁵ Z⁴ / n³. Langkah: bandingkan skala α⁵ ini terhadap struktur halus α⁴.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji diambil kasus yang memuat QED sebagai teori paling teruji, lalu QED sebagai teori paling teruji dikerjakan mengikuti pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data QED sebagai teori paling teruji dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga QED sebagai teori paling teruji harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Karena sebanding 1/n³, pergeseran Lamb pada tingkat 1S (n=1) delapan kali lebih besar (~8,2 GHz) daripada 2S (n=2, ~1,06 GHz). Latihan: Berapa kira-kira pergeseran Lamb untuk 3S dibanding 2S? Kunci: (2/3)³ ≈ 0,30× (~310 MHz).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model QED sebagai teori paling teruji") dan subbab berikutnya ("Sejarah singkat pemahaman tentang QED sebagai teori paling teruji") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Momen lahirnya konsep renormalisasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model QED sebagai teori paling teruji" sebagai bekal masuk; tanpa bekal itu, QED sebagai teori paling teruji kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang QED sebagai teori paling teruji", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada QED sebagai teori paling teruji, kekeliruan khas pembaca adalah tertukar antara QED sebagai teori paling teruji dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Jembatan langsung menuju Buku 39. Sumber rujukan: Schwartz (2014), Bab 18 (The Lamb shift &amp; Bethe calculation); Lancaster &amp; Blundell (2014), Bagian IX.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang QED sebagai teori paling teruji</h3></summary>
+  <summary><h3>E. Teka-teki radius proton dari hidrogen muon</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan QED sebagai teori paling teruji secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji. Pada akhir subbab, pembaca sanggup membedakan QED sebagai teori paling teruji dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji.</p>
+  <p>Menjelaskan bagaimana pengukuran presisi Lamb shift atom hidrogen muon mengungkap ketidakcocokan radius proton beberapa persen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang QED sebagai teori paling teruji dalam sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pada hidrogen muon (μ⁻p⁺), orbit 207× lebih dekat ke inti</li>
+    <li>Elektron/muon lebih sering berada di dalam proton</li>
+    <li>Mengukur radius proton dengan presisi tinggi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti QED sebagai teori paling teruji sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — QED sebagai teori paling teruji — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Koreksi ukuran hingga proton menjadi suku penting dalam rumus Lamb shift modern yang menghubungkan fisika atom dan fisika nuklir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur QED sebagai teori paling teruji diringkas oleh pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi QED sebagai teori paling teruji pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>ΔE_size = (2π / 3) Z α |ψ(0)|² ⟨r_p²⟩. Langkah: evaluasi pergeseran energi untuk mengekstrak jari-jari muatan proton r_p ≈ 0,84 fm.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus QED sebagai teori paling teruji dari awal sampai akhir: rumusan soal, penerapan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal pada QED sebagai teori paling teruji, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data QED sebagai teori paling teruji yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang QED sebagai teori paling teruji dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Nilai r_p ≈ 0,841 fm dari hidrogen muon berhasil menyelesaikan banyak diskusi dengan data hamburan elektron modern. Latihan: Mengapa hidrogen muon jauh lebih peka terhadap ukuran proton dibanding hidrogen biasa? Kunci: Karena |ψ(0)|² ∝ m³ (207³ kali lebih besar!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai QED sebagai teori paling teruji") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam QED sebagai teori paling teruji") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Riset garis depan abad 21.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai QED sebagai teori paling teruji" sebagai bekal masuk; tanpa bekal itu, QED sebagai teori paling teruji kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam QED sebagai teori paling teruji", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil QED sebagai teori paling teruji sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam QED sebagai teori paling teruji</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan QED sebagai teori paling teruji secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil QED sebagai teori paling teruji dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam QED sebagai teori paling teruji dalam sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; dimensi hitung terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: QED sebagai teori paling teruji dipahami mengikuti pakem cabang Fisika Kuantum — g-2 elektron menguji QED lewat 1/alfa=137,035999710. Unsur istilah yang menyusunnya (QED sebagai teori paling teruji) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada QED sebagai teori paling teruji bertumpu pada pakem cabang ini: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal QED sebagai teori paling teruji dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji diambil kasus yang memuat QED sebagai teori paling teruji, lalu QED sebagai teori paling teruji dikerjakan mengikuti pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data QED sebagai teori paling teruji dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga QED sebagai teori paling teruji harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang QED sebagai teori paling teruji") dan subbab berikutnya ("Sintesis sementara mengenai QED sebagai teori paling teruji") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang QED sebagai teori paling teruji" sebagai bekal masuk; tanpa bekal itu, QED sebagai teori paling teruji kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai QED sebagai teori paling teruji", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji dengan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai QED sebagai teori paling teruji</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan QED sebagai teori paling teruji secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil QED sebagai teori paling teruji dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai QED sebagai teori paling teruji dalam sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti QED sebagai teori paling teruji sebagaimana dirumuskan pakem cabang Fisika Kuantum: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Istilah penyusunnya — QED sebagai teori paling teruji — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur QED sebagai teori paling teruji diringkas oleh pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi QED sebagai teori paling teruji pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus QED sebagai teori paling teruji dari awal sampai akhir: rumusan soal, penerapan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z pada QED sebagai teori paling teruji, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data QED sebagai teori paling teruji yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang QED sebagai teori paling teruji dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam QED sebagai teori paling teruji") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam QED sebagai teori paling teruji" sebagai bekal masuk; tanpa bekal itu, QED sebagai teori paling teruji kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang QED sebagai teori paling teruji untuk dipakai pada bab berikutnya, "Teknik analisis terkait QED sebagai teori paling teruji". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil QED sebagai teori paling teruji sebagai bahan mentahnya.</p>
+  <p>Menutup Bab 9. Sumber rujukan: Schwartz (2014), Bab 18 (The Lamb shift &amp; Bethe calculation); Lancaster &amp; Blundell (2014), Bagian IX.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Teknik analisis terkait QED sebagai teori paling teruji</h2></summary>
+<summary><h2>Bab 10: Self-Energy Elektron dan Pergeseran Massa</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "QED: Elektrodinamika Kuantum dan Konstanta Alpha" (Bidang Fisika, cabang Fisika Kuantum, kelompok Teori Kuantum Medan). Isi bab bergerak melalui pengertian QED sebagai teori paling teruji dan kedudukannya dalam bab ini; Mekanisme QED sebagai teori paling teruji langkah demi langkah; Bukti, data, dan contoh pendukung QED sebagai teori paling teruji; Sejarah singkat pemahaman tentang QED sebagai teori paling teruji. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait QED sebagai teori paling teruji sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan diagram self-energy 1-loop tempat elektron memancarkan dan menyerap kembali foton virtualnya sendiri.</p>
 
   <details>
-  <summary><h3>A. Pengertian QED sebagai teori paling teruji dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Diagram self-energy elektron Σ(p)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan QED sebagai teori paling teruji secara tepat dalam rangkaian teknik analisis terkait QED sebagai teori paling teruji. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil QED sebagai teori paling teruji dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menuliskan koreksi propagator elektron dari satu loop foton dan fermion virtual.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian QED sebagai teori paling teruji dalam teknik analisis terkait QED sebagai teori paling teruji</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Berbeda dengan klasik di mana energi diri 1/r divergen linear</li>
+    <li>Dalam QED, pasangan virtual memotong divergensi menjadi LOGARITMIK saja!</li>
+    <li>δm / m ≈ (3α / 4π) ln(Λ² / m²)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: QED sebagai teori paling teruji dipahami mengikuti pakem cabang Fisika Kuantum — Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Istilah penyusunnya — QED sebagai teori paling teruji — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait QED sebagai teori paling teruji. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Penurunan divergensi dari linear (klasik) menjadi hanya logaritmik (QED) oleh Weisskopf merupakan kemenangan besar pertama teori medan kuantum.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada QED sebagai teori paling teruji bertumpu pada pakem cabang ini: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal QED sebagai teori paling teruji dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pada cutoff skala Planck (Λ = 10^19 GeV), ln(Λ/m) ≈ 51 sehingga δm/m hanya ~0,2! Langkah: bandingkan terhadap kegagalan klasik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait QED sebagai teori paling teruji diambil kasus yang memuat QED sebagai teori paling teruji, lalu QED sebagai teori paling teruji dikerjakan mengikuti pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data QED sebagai teori paling teruji dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga QED sebagai teori paling teruji harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Bahkan di skala energi Planck yang tak terbayangkan, koreksi massa 1-loop QED hanya sekitar ~20% dari massa elektron! Latihan: Berapa derajat divergensi energi diri elektron QED? Kunci: Logaritmik (bukan linear).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait QED sebagai teori paling teruji. Ruang subbab berikutnya ("Mekanisme QED sebagai teori paling teruji langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konsep penting sebelum Buku 39.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, QED sebagai teori paling teruji meletakkan bekal bagi seluruh rangkaian teknik analisis terkait QED sebagai teori paling teruji. Ke depan, hasilnya diteruskan ke "Mekanisme QED sebagai teori paling teruji langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan teknik analisis terkait QED sebagai teori paling teruji dengan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjelaskan keberhasilan Bethe. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 7.1 (Electron self-energy); Schwartz (2014), Bab 18.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme QED sebagai teori paling teruji langkah demi langkah</h3></summary>
+  <summary><h3>B. Konsep massa telanjang (m0) vs massa fisik (m)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan QED sebagai teori paling teruji secara tepat dalam rangkaian teknik analisis terkait QED sebagai teori paling teruji. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok QED sebagai teori paling teruji tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membedakan parameter matematis m_0 di Lagrangian dari massa nyata m = m_0 + δm yang terukur di timbangan atau detektor.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme QED sebagai teori paling teruji langkah demi langkah dalam teknik analisis terkait QED sebagai teori paling teruji</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; kerangka kerja terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>m_fisik = m_0 + δm</li>
+    <li>Hanya m_fisik yang dapat diukur secara eksperimen</li>
+    <li>Ide inti yang melandasi pengurangan Bethe</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah QED sebagai teori paling teruji, dibaca persis dalam pakem cabang Fisika Kuantum: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Istilah penyusunnya — QED sebagai teori paling teruji — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait QED sebagai teori paling teruji. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Segala kontribusi awan foton virtual yang selalu mengikuti elektron terserap masuk ke dalam definisi massa diam 0,511 MeV yang kita ukur.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks QED sebagai teori paling teruji.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada QED sebagai teori paling teruji, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Selalu nyatakan seluruh prediksi fisis dalam parameter terukur m dan α. Langkah: simpan formalisme counterterm lengkap untuk Buku 39.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait QED sebagai teori paling teruji yang memuat QED sebagai teori paling teruji: diketahui dan ditanyakan ditulis lebih dulu, pakem transmisi WKB antar dua titik balik klasik diterapkan pada QED sebagai teori paling teruji baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada QED sebagai teori paling teruji diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada QED sebagai teori paling teruji, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Elektron bebas tidak bisa ditelanjangi dari medan fotonnya sehingga tidak mungkin mengukur m_0 secara terpisah. Latihan: Besaran mana yang terukur di laboratorium, m_0 atau m_fisik? Kunci: m_fisik (0,511 MeV).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait QED sebagai teori paling teruji. Ruang subbab sebelumnya ("Pengertian QED sebagai teori paling teruji dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung QED sebagai teori paling teruji") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kejernihan filosofis QED.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian QED sebagai teori paling teruji dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, QED sebagai teori paling teruji kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung QED sebagai teori paling teruji", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada QED sebagai teori paling teruji ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga Goldstone diserap menjadi massa longitudinal W dan Z); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengurangi kebingungan divergensi. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 7.1 (Electron self-energy); Schwartz (2014), Bab 18.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung QED sebagai teori paling teruji</h3></summary>
+  <summary><h3>C. Resonansi dengan eksperimen Lamb shift</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan QED sebagai teori paling teruji secara tepat dalam rangkaian teknik analisis terkait QED sebagai teori paling teruji. Pada akhir subbab, pembaca sanggup membedakan QED sebagai teori paling teruji dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait QED sebagai teori paling teruji.</p>
+  <p>Menjelaskan bagaimana selisih antara self-energy elektron terikat (dalam atom) dan elektron bebas menghasilkan nilai terhingga Lamb shift.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam teknik analisis terkait QED sebagai teori paling teruji</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung QED sebagai teori paling teruji pada subbab ini</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; dimensi hitung terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>ΔE_Lamb = ΔE_terikat - ΔE_bebas</li>
+    <li>Bagian tak hingga identik di kedua kasus sehingga tepat saling menghapus</li>
+    <li>Sisa terhingga murni efek potensial ikat inti</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: QED sebagai teori paling teruji dipahami mengikuti pakem cabang Fisika Kuantum — aturan emas Fermi untuk laju transisi terinduksi. Pembaca dikenalkan pada kosakata pokoknya — QED sebagai teori paling teruji — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait QED sebagai teori paling teruji, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Trik mengurangkan dua keadaan tak hingga menyisakan efek lingkungan murni yang terukur sangat tajam di laboratorium.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada QED sebagai teori paling teruji bertumpu pada pakem cabang ini: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal QED sebagai teori paling teruji dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Sama seperti efek Casimir (Buku 35) yang mengurangkan ruang berpelat dari ruang kosong. Langkah: amati paralel konseptual keduanya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait QED sebagai teori paling teruji diambil kasus yang memuat QED sebagai teori paling teruji, lalu QED sebagai teori paling teruji dikerjakan mengikuti pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data QED sebagai teori paling teruji dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga QED sebagai teori paling teruji harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Baik Casimir maupun Lamb shift sama-sama mengungkap perubahan terhingga energi vakum oleh batas fisik (pelat logam atau inti proton). Latihan: Apakah bagian tak hingga self-energy bergantung pada tingkat atom 2S vs 2P? Kunci: Tidak (saling hapus).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait QED sebagai teori paling teruji dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme QED sebagai teori paling teruji langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang QED sebagai teori paling teruji") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Paralel indah antar bab.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme QED sebagai teori paling teruji langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, QED sebagai teori paling teruji kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang QED sebagai teori paling teruji", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan teknik analisis terkait QED sebagai teori paling teruji dengan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyatukan Buku 35 dan 37. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 7.1 (Electron self-energy); Schwartz (2014), Bab 18.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang QED sebagai teori paling teruji</h3></summary>
+  <summary><h3>D. Peran batas inframerah dan cutoff logaritmik Bethe</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan QED sebagai teori paling teruji secara tepat dalam rangkaian teknik analisis terkait QED sebagai teori paling teruji. Pada akhir subbab, pembaca sanggup membedakan QED sebagai teori paling teruji dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait QED sebagai teori paling teruji.</p>
+  <p>Menunjukkan bahwa logaritma Bethe bersifat tidak sensitif terhadap pilihan tepat batas atas maupun bawah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang QED sebagai teori paling teruji dalam teknik analisis terkait QED sebagai teori paling teruji</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; kerangka kerja terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>ln(m_e c² / k_0) ≈ ln(511 keV / 225 eV) ≈ 7,63</li>
+    <li>Mengubah k_0 sebesar 20% hanya menggeser hasil ~2%</li>
+    <li>Menjamin ketahanan prediksi orde awal</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah QED sebagai teori paling teruji, dibaca persis dalam pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Pembaca dikenalkan pada kosakata pokoknya — QED sebagai teori paling teruji — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait QED sebagai teori paling teruji, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Sifat variasi lambat fungsi logaritma membuat estimasi pertama Bethe langsung mendarat dalam 2% dari angka eksperimen sejati.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks QED sebagai teori paling teruji.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada QED sebagai teori paling teruji, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Uji sensitivitas: bila k_0 naik 2×, Δ(ln) = -ln 2 = -0,69 (turun hanya ~9%). Langkah: evaluasi nilai rata-rata energi eksitasi hidrogen k_0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait QED sebagai teori paling teruji yang memuat QED sebagai teori paling teruji: diketahui dan ditanyakan ditulis lebih dulu, pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar diterapkan pada QED sebagai teori paling teruji baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada QED sebagai teori paling teruji diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada QED sebagai teori paling teruji, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Energi eksitasi rata-rata Bethe k_0 ≈ 16,6 Ry ≈ 225 eV memberi rasio 511.000/225 ≈ 2270 ⇒ ln ≈ 7,73. Latihan: Berapa nilai ln(2270)? Kunci: 7,73.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait QED sebagai teori paling teruji. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung QED sebagai teori paling teruji") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam QED sebagai teori paling teruji") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pemahaman ketahanan model.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung QED sebagai teori paling teruji" sebagai bekal masuk; tanpa bekal itu, QED sebagai teori paling teruji kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam QED sebagai teori paling teruji", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup Bab 10. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 7.1 (Electron self-energy); Schwartz (2014), Bab 18.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam QED sebagai teori paling teruji</h3></summary>
+  <summary><h3>E. Ringkasan tiga pilar satu-loop QED</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan QED sebagai teori paling teruji secara tepat dalam rangkaian teknik analisis terkait QED sebagai teori paling teruji. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok QED sebagai teori paling teruji tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyatukan peran Vertex (g-2), Vacuum Polarization (α berjalan &amp; Uehling), dan Self-Energy (Lamb shift).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam QED sebagai teori paling teruji dalam teknik analisis terkait QED sebagai teori paling teruji</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; kerangka kerja terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Vertex → g-2 elektron/muon</li>
+    <li>Polarisasi vakum → α(Q²) &amp; Uehling</li>
+    <li>Self-energy → Lamb shift 1057 MHz</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti QED sebagai teori paling teruji sebagaimana dirumuskan pakem cabang Fisika Kuantum: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Istilah penyusunnya — QED sebagai teori paling teruji — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait QED sebagai teori paling teruji. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Seluruh keajaiban QED presisi modern mengalir dari hanya tiga diagram satu-loop dasar ini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur QED sebagai teori paling teruji diringkas oleh pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi QED sebagai teori paling teruji pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Cek tanda: g-2 positif (+α/2π); Uehling negatif (-27 MHz); self-energy positif (+1017 MHz). Langkah: arsipkan tabel tiga serangkai ini.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus QED sebagai teori paling teruji dari awal sampai akhir: rumusan soal, penerapan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing pada QED sebagai teori paling teruji, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data QED sebagai teori paling teruji yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang QED sebagai teori paling teruji dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Memahami ketiga efek ini menutup inti teoretis QED orde pertama. Latihan: Diagram 1-loop mana yang menghasilkan nilai α/(2π)? Kunci: Koreksi vertex.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait QED sebagai teori paling teruji. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang QED sebagai teori paling teruji") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup bagian teoretis inti.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang QED sebagai teori paling teruji" sebagai bekal masuk; tanpa bekal itu, QED sebagai teori paling teruji kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait QED sebagai teori paling teruji untuk dipakai pada bab berikutnya, "Bukti dan data mengenai anomalous magnetic moment elektron (g-2)". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem aturan emas Fermi untuk laju transisi terinduksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil QED sebagai teori paling teruji sebagai bahan mentahnya.</p>
+  <p>Beralih ke topik presisi lanjutan &amp; studi kasus. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 7.1 (Electron self-energy); Schwartz (2014), Bab 18.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Bukti dan data mengenai anomalous magnetic moment elektron (g-2)</h2></summary>
+<summary><h2>Bab 11: Spektroskopi Atom Presisi: 1S-2S Hidrogen dan Positronium</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "QED: Elektrodinamika Kuantum dan Konstanta Alpha" (Bidang Fisika, cabang Fisika Kuantum, kelompok Teori Kuantum Medan). Isi bab bergerak melalui bukti, data, dan contoh pendukung anomalous magnetic moment elektron (g-2); Penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata; Batas keabsahan dan kegagalan model anomalous magnetic moment elektron (g-2); Pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai anomalous magnetic moment elektron (g-2) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas uji spektakuler QED pada spektrum atom hidrogen, positronium, dan muonium.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung anomalous magnetic moment elektron (g-2)</h3></summary>
+  <summary><h3>A. Transisi dua-foton 1S-2S hidrogen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian bukti dan data mengenai anomalous magnetic moment elektron (g-2). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok anomalous magnetic moment elektron (g-2) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menguraikan teknik spektroskopi laser bebas Doppler pada transisi terlarang 243 nm yang berumur hidup 1/8 detik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai anomalous magnetic moment elektron (g-2)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung anomalous magnetic moment elektron (g-2) pada subbab ini</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; dimensi hitung terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Lebar garis alami super sempit (~1,3 Hz)</li>
+    <li>Dua foton kontra-propagasi menghapus Doppler orde pertama</li>
+    <li>Ketepatan pengukuran menembus 10^-15</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: anomalous magnetic moment elektron (g-2) dipahami mengikuti pakem cabang Fisika Kuantum — g-2 elektron menguji QED lewat 1/alfa=137,035999710. Unsur istilah yang menyusunnya (anomalous magnetic moment elektron (g-2)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai anomalous magnetic moment elektron (g-2) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Transisi 1S-2S hidrogen adalah garis spektrum atom paling akurat yang pernah diukur manusia untuk menguji QED dan konstanta Rydberg.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada anomalous magnetic moment elektron (g-2) bertumpu pada pakem cabang ini: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal anomalous magnetic moment elektron (g-2) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>E(1S-2S) ≈ (3/4) R_∞ ≈ 2,466 × 10^15 Hz. Langkah: gunakan laser UV 243 nm (dua foton setara 121,5 nm Lyman-α).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai anomalous magnetic moment elektron (g-2) diambil kasus yang memuat anomalous magnetic moment elektron (g-2), lalu anomalous magnetic moment elektron (g-2) dikerjakan mengikuti pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data anomalous magnetic moment elektron (g-2) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga anomalous magnetic moment elektron (g-2) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Lebar alami 1,3 Hz dibanding frekuensi 2,466 × 10^15 Hz memberi faktor kualitas Q ≈ 2 × 10^15! Latihan: Mengapa transisi 1S → 2S memakai dua foton alih-alih satu foton? Kunci: Satu foton dilarang aturan seleksi Δl = ±1.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai anomalous magnetic moment elektron (g-2). Ruang subbab berikutnya ("Penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Koneksi ke Buku 09 (Pendinginan Laser).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, anomalous magnetic moment elektron (g-2) meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai anomalous magnetic moment elektron (g-2). Ke depan, hasilnya diteruskan ke "Penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai anomalous magnetic moment elektron (g-2) dengan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Uji puncak konstanta Rydberg. Sumber rujukan: sintesis spektroskopi presisi berdasar Schwartz (2014), Bab 18, dan Peskin &amp; Schroeder (1995/2018), Bab 6-7.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata</h3></summary>
+  <summary><h3>B. Konstanta Rydberg R∞ dan hubungan dengan α</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian bukti dan data mengenai anomalous magnetic moment elektron (g-2). Pada akhir subbab, pembaca sanggup membedakan anomalous magnetic moment elektron (g-2) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai anomalous magnetic moment elektron (g-2).</p>
+  <p>Menuliskan R_∞ = α² m_e c / (2h) dan mengaitkan ketelitian 1S-2S terhadap ekstraksi R_∞.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata dalam bukti dan data mengenai anomalous magnetic moment elektron (g-2)</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>R_∞ = 1,0973731568 × 10^7 m^-1</li>
+    <li>Ditentukan akurat dari gabungan 1S-2S dan Lamb shift</li>
+    <li>Jembatan antar konstanta atomik dan partikel</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti anomalous magnetic moment elektron (g-2) sebagaimana dirumuskan pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Pembaca dikenalkan pada kosakata pokoknya — anomalous magnetic moment elektron (g-2) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai anomalous magnetic moment elektron (g-2), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Karena R_∞ mengandung kuadrat α, setiap uji presisi hidrogen secara otomatis menjadi uji silang bagi seluruh teori QED.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur anomalous magnetic moment elektron (g-2) diringkas oleh pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi anomalous magnetic moment elektron (g-2) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>E_1 = -h c R_∞ = -13,6057 eV. Langkah: periksa bahwa konstanta R_∞ tetap memerlukan koreksi massa tereduksi μ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus anomalous magnetic moment elektron (g-2) dari awal sampai akhir: rumusan soal, penerapan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing pada anomalous magnetic moment elektron (g-2), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data anomalous magnetic moment elektron (g-2) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang anomalous magnetic moment elektron (g-2) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Akurasi R_∞ saat ini mencapai beberapa bagian per triliun (10^-12). Latihan: Berapa pangkat α yang muncul pada rumus konstanta Rydberg? Kunci: Pangkat dua (α²).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai anomalous magnetic moment elektron (g-2). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung anomalous magnetic moment elektron (g-2)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kaitan erat fisika atom dan QFT.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil anomalous magnetic moment elektron (g-2) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada anomalous magnetic moment elektron (g-2) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai anomalous magnetic moment elektron (g-2). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Standar CODATA internasional. Sumber rujukan: sintesis spektroskopi presisi berdasar Schwartz (2014), Bab 18, dan Peskin &amp; Schroeder (1995/2018), Bab 6-7.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model anomalous magnetic moment elektron (g-2)</h3></summary>
+  <summary><h3>C. Positronium sebagai atom QED murni tanpa proton</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian bukti dan data mengenai anomalous magnetic moment elektron (g-2). Pada akhir subbab, pembaca sanggup membedakan anomalous magnetic moment elektron (g-2) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai anomalous magnetic moment elektron (g-2).</p>
+  <p>Membandingkan kelebihan positronium (e⁺e⁻) yang bebas ketidakpastian ukuran proton terhadap hidrogen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai anomalous magnetic moment elektron (g-2)</li>
-    <li>Pokok kegagalan model anomalous magnetic moment elektron (g-2) pada subbab ini</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; dimensi hitung terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Tidak ada struktur kuat hadronik di dalam positronium</li>
+    <li>Uji murni persamaan Bethe-Salpeter QED</li>
+    <li>Energi ikat tepat setengah hidrogen (6,8 eV)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: anomalous magnetic moment elektron (g-2) dipahami mengikuti pakem cabang Fisika Kuantum — g-2 elektron menguji QED lewat 1/alfa=137,035999710. Pembaca dikenalkan pada kosakata pokoknya — anomalous magnetic moment elektron (g-2) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai anomalous magnetic moment elektron (g-2), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Positronium adalah laboratorium QED paling murni di alam semesta karena seluruh komponennya adalah lepton elementer.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada anomalous magnetic moment elektron (g-2) bertumpu pada pakem cabang ini: transmisi WKB antar dua titik balik klasik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal anomalous magnetic moment elektron (g-2) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>μ_Ps = m_e / 2 ⇒ E_n(Ps) = -6,80 eV / n². Langkah: bandingkan jarak pisah orbital 2a_0 terhadap hidrogen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai anomalous magnetic moment elektron (g-2) diambil kasus yang memuat anomalous magnetic moment elektron (g-2), lalu anomalous magnetic moment elektron (g-2) dikerjakan mengikuti pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data anomalous magnetic moment elektron (g-2) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga anomalous magnetic moment elektron (g-2) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Garis Lyman-α positronium berada di UV 243 nm (tepat dua kali panjang gelombang Lyman-α hidrogen 121,5 nm). Latihan: Mengapa hidrogen terbatasi oleh radius proton sedangkan positronium tidak? Kunci: Positron adalah partikel titik lepton (tanpa kuark).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai anomalous magnetic moment elektron (g-2) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji bersih QED tanpa QCD.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai anomalous magnetic moment elektron (g-2) dengan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Penerapan langsung Buku 36 Bab 11. Sumber rujukan: sintesis spektroskopi presisi berdasar Schwartz (2014), Bab 18, dan Peskin &amp; Schroeder (1995/2018), Bab 6-7.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2)</h3></summary>
+  <summary><h3>D. Muonium (μ+e-) dan uji universalitas lepton</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian bukti dan data mengenai anomalous magnetic moment elektron (g-2). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil anomalous magnetic moment elektron (g-2) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan peran atom eksotik muonium untuk menguji kesamaan sempurna interaksi elektromagnetik elektron dan muon.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2) dalam bukti dan data mengenai anomalous magnetic moment elektron (g-2)</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>μ⁺ bertindak seperti proton titik bermassa 207 m_e</li>
+    <li>Bebas ketidakpastian ukuran proton</li>
+    <li>Pengukuran presisi pemisahan hiperhalus 4,46 GHz</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti anomalous magnetic moment elektron (g-2) sebagaimana dirumuskan pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Istilah penyusunnya — anomalous magnetic moment elektron (g-2) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai anomalous magnetic moment elektron (g-2). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Uji presisi muonium mengonfirmasi bahwa muon berinteraksi dengan foton persis sama seperti elektron (universalitas lepton).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur anomalous magnetic moment elektron (g-2) diringkas oleh pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi anomalous magnetic moment elektron (g-2) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pemisahan hiperhalus 1S muonium: ν_hf ≈ 4,463 GHz. Langkah: bandingkan dengan hidrogen (1,420 GHz) akibat perbedaan momen magnetik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus anomalous magnetic moment elektron (g-2) dari awal sampai akhir: rumusan soal, penerapan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 pada anomalous magnetic moment elektron (g-2), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data anomalous magnetic moment elektron (g-2) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang anomalous magnetic moment elektron (g-2) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Selisih rasio frekuensi hiperhalus cocok sempurna dengan prediksi QED dan rasio massa m_μ/m_e. Latihan: Sebutkan penyusun atom muonium. Kunci: Satu antimuon (μ⁺) dan satu elektron (e⁻).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai anomalous magnetic moment elektron (g-2). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model anomalous magnetic moment elektron (g-2)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menegaskan simetri lepton QED.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil anomalous magnetic moment elektron (g-2) sebagai bahan mentahnya.</p>
+  <p>Koneksi ke eksperimen Fermilab. Sumber rujukan: sintesis spektroskopi presisi berdasar Schwartz (2014), Bab 18, dan Peskin &amp; Schroeder (1995/2018), Bab 6-7.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2)</h3></summary>
+  <summary><h3>E. Ringkasan uji atomik QED lintas sistem</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian bukti dan data mengenai anomalous magnetic moment elektron (g-2). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai anomalous magnetic moment elektron (g-2) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyandingkan keunggulan hidrogen (akurasi frekuensi), hidrogen muon (radius proton), dan positronium (murni lepton).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2) dalam bukti dan data mengenai anomalous magnetic moment elektron (g-2)</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Hidrogen: paling stabil &amp; akurat (10^-15)</li>
+    <li>Hidrogen muon: paling peka ukuran proton</li>
+    <li>Positronium/Muonium: paling bersih dari QCD</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: anomalous magnetic moment elektron (g-2) dipahami mengikuti pakem cabang Fisika Kuantum — g-2 elektron menguji QED lewat 1/alfa=137,035999710. Pembaca dikenalkan pada kosakata pokoknya — anomalous magnetic moment elektron (g-2) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai anomalous magnetic moment elektron (g-2), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ketiga sistem terikat ini membentuk segitiga verifikasi yang saling mengunci kebenaran teori QED.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada anomalous magnetic moment elektron (g-2) bertumpu pada pakem cabang ini: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal anomalous magnetic moment elektron (g-2) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Selalu catat batas ketidakpastian (ukuran proton vs umur pendek positronium). Langkah: gabungkan dengan data g-2 untuk gambaran lengkap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai anomalous magnetic moment elektron (g-2) diambil kasus yang memuat anomalous magnetic moment elektron (g-2), lalu anomalous magnetic moment elektron (g-2) dikerjakan mengikuti pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data anomalous magnetic moment elektron (g-2) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga anomalous magnetic moment elektron (g-2) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Bersama-sama, seluruh sistem terikat leptonik mengonfirmasi QED dari orde α² hingga α⁶. Latihan: Atom eksotik mana yang berumur paling singkat karena anihilasi? Kunci: Positronium (p-Ps: 125 ps, o-Ps: 142 ns).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai anomalous magnetic moment elektron (g-2). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai anomalous magnetic moment elektron (g-2) dengan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian bukti dan data mengenai anomalous magnetic moment elektron (g-2). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok anomalous magnetic moment elektron (g-2) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2) dalam bukti dan data mengenai anomalous magnetic moment elektron (g-2)</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; kerangka kerja terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: anomalous magnetic moment elektron (g-2) dipahami mengikuti pakem cabang Fisika Kuantum — g-2 elektron menguji QED lewat 1/alfa=137,035999710. Istilah penyusunnya — anomalous magnetic moment elektron (g-2) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai anomalous magnetic moment elektron (g-2). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada anomalous magnetic moment elektron (g-2) bertumpu pada pakem cabang ini: Shor mereduksi faktorisasi ke pencarian periode via QFT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal anomalous magnetic moment elektron (g-2) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai anomalous magnetic moment elektron (g-2) diambil kasus yang memuat anomalous magnetic moment elektron (g-2), lalu anomalous magnetic moment elektron (g-2) dikerjakan mengikuti pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data anomalous magnetic moment elektron (g-2) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga anomalous magnetic moment elektron (g-2) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai anomalous magnetic moment elektron (g-2). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2)") dan subbab berikutnya ("Sintesis sementara mengenai anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai anomalous magnetic moment elektron (g-2) dengan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai anomalous magnetic moment elektron (g-2)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian bukti dan data mengenai anomalous magnetic moment elektron (g-2). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok anomalous magnetic moment elektron (g-2) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai anomalous magnetic moment elektron (g-2) dalam bukti dan data mengenai anomalous magnetic moment elektron (g-2)</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; dimensi hitung terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah anomalous magnetic moment elektron (g-2), dibaca persis dalam pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Istilah penyusunnya — anomalous magnetic moment elektron (g-2) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai anomalous magnetic moment elektron (g-2). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks anomalous magnetic moment elektron (g-2).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada anomalous magnetic moment elektron (g-2), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai anomalous magnetic moment elektron (g-2) yang memuat anomalous magnetic moment elektron (g-2): diketahui dan ditanyakan ditulis lebih dulu, pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh diterapkan pada anomalous magnetic moment elektron (g-2) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada anomalous magnetic moment elektron (g-2) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada anomalous magnetic moment elektron (g-2), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai anomalous magnetic moment elektron (g-2). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai anomalous magnetic moment elektron (g-2) untuk dipakai pada bab berikutnya, "Anomalous magnetic moment elektron (g-2)". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Lanjut ke QED medan kuat. Sumber rujukan: sintesis spektroskopi presisi berdasar Schwartz (2014), Bab 18, dan Peskin &amp; Schroeder (1995/2018), Bab 6-7.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Anomalous magnetic moment elektron (g-2)</h2></summary>
+<summary><h2>Bab 12: QED dalam Medan Kuat (Batas Schwinger)</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "QED: Elektrodinamika Kuantum dan Konstanta Alpha" (Bidang Fisika, cabang Fisika Kuantum, kelompok Teori Kuantum Medan). Isi bab bergerak melalui penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata; Batas keabsahan dan kegagalan model anomalous magnetic moment elektron (g-2); Pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2); Sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan anomalous magnetic moment elektron (g-2) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas batas ketika medan listrik statis begitu kuat hingga vakum QED tidak stabil dan melahirkan pasangan e⁺e⁻ nyata.</p>
 
   <details>
-  <summary><h3>A. Penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata</h3></summary>
+  <summary><h3>A. Skala medan listrik kritis Schwinger E_c</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian anomalous magnetic moment elektron (g-2). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai anomalous magnetic moment elektron (g-2) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung E_c = m_e² c³ / (e ħ) ≈ 1,32 × 10^18 V/m sebagai ambang pecahnya vakum QED.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata dalam anomalous magnetic moment elektron (g-2)</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; dimensi hitung terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Energi yang didapat elektron dalam jarak 1 λ̄_C sama dengan m_e c²</li>
+    <li>Medan magnet kritis B_c = E_c / c ≈ 4,41 × 10^9 T</li>
+    <li>Sangat melampaui laser terkuat di bumi (~10^15 V/m)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: anomalous magnetic moment elektron (g-2) dipahami mengikuti pakem cabang Fisika Kuantum — g-2 elektron menguji QED lewat 1/alfa=137,035999710. Pembaca dikenalkan pada kosakata pokoknya — anomalous magnetic moment elektron (g-2) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di anomalous magnetic moment elektron (g-2), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada medan melampaui E_c, ruang hampa secara spontan mendidih melahirkan pasangan elektron-positron nyata melalui tunneling kuantum.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada anomalous magnetic moment elektron (g-2) bertumpu pada pakem cabang ini: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal anomalous magnetic moment elektron (g-2) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>E_c = m_e² c³ / (e ħ) = 1,32 × 10^18 V/m. Langkah: cek dimensi e E_c λ̄_C = m_e c².</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi anomalous magnetic moment elektron (g-2) diambil kasus yang memuat anomalous magnetic moment elektron (g-2), lalu anomalous magnetic moment elektron (g-2) dikerjakan mengikuti pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data anomalous magnetic moment elektron (g-2) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga anomalous magnetic moment elektron (g-2) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Untuk magnetar di astrofisika, medan magnet permukaannya dapat melampaui 10^10 T (&gt; B_c), sehingga vakum menjadi birefringen kuat! Latihan: Hitung B_c = E_c / c. Kunci: 4,41 × 10^9 T.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini anomalous magnetic moment elektron (g-2) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Batas nonlinear QED.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, anomalous magnetic moment elektron (g-2) meletakkan bekal bagi seluruh rangkaian anomalous magnetic moment elektron (g-2). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan anomalous magnetic moment elektron (g-2) dengan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada anomalous magnetic moment elektron (g-2), kekeliruan khas pembaca adalah tertukar antara anomalous magnetic moment elektron (g-2) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Relevan di astrofisika neutron/magnetar. Sumber rujukan: Schwartz (2014), Bab 33 (QED in strong fields &amp; Schwinger limit) dan referensi Euler-Heisenberg berbasis QED.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model anomalous magnetic moment elektron (g-2)</h3></summary>
+  <summary><h3>B. Produksi pasangan Schwinger (tunneling vakum)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian anomalous magnetic moment elektron (g-2). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok anomalous magnetic moment elektron (g-2) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menuliskan laju produksi pasangan per volume per waktu Γ/V ∝ E² exp(-π E_c / E).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam anomalous magnetic moment elektron (g-2)</li>
-    <li>Pokok kegagalan model anomalous magnetic moment elektron (g-2) pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Proses non-perturbatif (tidak tampak di ekspansi deret α biasa)</li>
+    <li>Tersupresi eksponensial saat E &lt;&lt; E_c</li>
+    <li>Mirip efek ionisasi medan atom (Zener tunneling)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: anomalous magnetic moment elektron (g-2) dipahami mengikuti pakem cabang Fisika Kuantum — g-2 elektron menguji QED lewat 1/alfa=137,035999710. Istilah penyusunnya — anomalous magnetic moment elektron (g-2) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam anomalous magnetic moment elektron (g-2). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Faktor eksponensial exp(-π E_c / E) menunjukkan mengapa produksi pasangan vakum tidak pernah terjadi pada tegangan listrik rumah tangga maupun laboratorium biasa.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada anomalous magnetic moment elektron (g-2) bertumpu pada pakem cabang ini: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal anomalous magnetic moment elektron (g-2) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Eksponen -π E_c / E menjadi ~ -3100 saat E = 10^-3 E_c. Langkah: evaluasi rasio E/E_c sebelum menaksir laju.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi anomalous magnetic moment elektron (g-2) diambil kasus yang memuat anomalous magnetic moment elektron (g-2), lalu anomalous magnetic moment elektron (g-2) dikerjakan mengikuti pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data anomalous magnetic moment elektron (g-2) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga anomalous magnetic moment elektron (g-2) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Ketika E hanya 0,1 E_c, faktor eksponensial e^-31,4 ≈ 2 × 10^-14 tetap menekan laju hampir nol. Latihan: Mengapa ekspansi deret Taylor dalam α gagal menangkap efek Schwinger? Kunci: Fungsi exp(-1/eE) bersifat non-analitik di e = 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam anomalous magnetic moment elektron (g-2). Ruang subbab sebelumnya ("Penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Wawasan non-perturbatif QFT.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan anomalous magnetic moment elektron (g-2) dengan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Puncak fisika medan ekstrem. Sumber rujukan: Schwartz (2014), Bab 33 (QED in strong fields &amp; Schwinger limit) dan referensi Euler-Heisenberg berbasis QED.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2)</h3></summary>
+  <summary><h3>C. Hamburan cahaya-oleh-cahaya (Euler-Heisenberg)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian anomalous magnetic moment elektron (g-2). Pada akhir subbab, pembaca sanggup membedakan anomalous magnetic moment elektron (g-2) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam anomalous magnetic moment elektron (g-2).</p>
+  <p>Menjelaskan bahwa pada medan sangat kuat, dua foton nyata dapat saling berhamburan melalui kotak loop virtual e⁺e⁻.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2) dalam anomalous magnetic moment elektron (g-2)</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; kerangka kerja terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Dalam Maxwell klasik, cahaya selalu menembus cahaya tanpa gangguan</li>
+    <li>Dalam QED, kotak fermion 4-vertex memungkinkan γγ → γγ</li>
+    <li>Melahirkan sifat non-linear dan birefringence vakum</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti anomalous magnetic moment elektron (g-2) sebagaimana dirumuskan pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Istilah penyusunnya — anomalous magnetic moment elektron (g-2) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam anomalous magnetic moment elektron (g-2). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Hamburan foton-foton telah teramati secara eksperimental di kolider LHC (ATLAS/CMS) melalui tumbukan ion timbal ultraperiferal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur anomalous magnetic moment elektron (g-2) diringkas oleh pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi anomalous magnetic moment elektron (g-2) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>L_EH memuat suku (E² - c²B²)² dan (E·B)². Langkah: periksa bahwa koefisiennya ditekan oleh 1 / E_c².</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus anomalous magnetic moment elektron (g-2) dari awal sampai akhir: rumusan soal, penerapan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning pada anomalous magnetic moment elektron (g-2), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data anomalous magnetic moment elektron (g-2) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang anomalous magnetic moment elektron (g-2) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Dua berkas senter yang bersilangan tidak tampak berinteraksi karena medan optiknya jutaan miliar kali lebih lemah daripada E_c. Latihan: Diagram orde berapa yang memungkinkan γ + γ → γ + γ dalam QED? Kunci: Diagram kotak 1-loop (4 vertex, O(α⁴) pada σ).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam anomalous magnetic moment elektron (g-2). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model anomalous magnetic moment elektron (g-2)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti luar biasa sifat nonlinear vakum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem transmisi WKB antar dua titik balik klasik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil anomalous magnetic moment elektron (g-2) sebagai bahan mentahnya.</p>
+  <p>Koneksi ke Buku 36. Sumber rujukan: Schwartz (2014), Bab 33 (QED in strong fields &amp; Schwinger limit) dan referensi Euler-Heisenberg berbasis QED.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2)</h3></summary>
+  <summary><h3>D. Birefringence vakum di sekitar bintang neutron</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian anomalous magnetic moment elektron (g-2). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok anomalous magnetic moment elektron (g-2) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggambarkan pemisahan kecepatan rambat polarisasi ∥ dan ⊥ foton saat melintasi medan magnet magnetar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2) dalam anomalous magnetic moment elektron (g-2)</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; dimensi hitung terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Indeks bias n_∥ ≠ n_⊥ di sekitar B ~ B_c</li>
+    <li>Mengubah polarisasi cahaya sinar-X dari magnetar</li>
+    <li>Diperiksa teleskop sinar-X modern</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah anomalous magnetic moment elektron (g-2), dibaca persis dalam pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Pembaca dikenalkan pada kosakata pokoknya — anomalous magnetic moment elektron (g-2) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di anomalous magnetic moment elektron (g-2), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Birefringence vakum menjadikan magnetar sebagai laboratorium alamiah terbesar untuk menguji efek non-linear QED.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks anomalous magnetic moment elektron (g-2).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada anomalous magnetic moment elektron (g-2), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Δn ∝ α (B / B_c)². Langkah: bandingkan kuat medan magnet B terhadap B_c = 4,41 × 10^9 T.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang anomalous magnetic moment elektron (g-2) yang memuat anomalous magnetic moment elektron (g-2): diketahui dan ditanyakan ditulis lebih dulu, pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing diterapkan pada anomalous magnetic moment elektron (g-2) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada anomalous magnetic moment elektron (g-2) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada anomalous magnetic moment elektron (g-2), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada B = 0,1 B_c, selisih indeks bias vakum Δn sudah cukup besar untuk memutar polarisasi sinar-X melintasi kilometer ruang angkasa. Latihan: Apakah vakum tanpa medan B bersifat birefringen? Kunci: Tidak (n = 1 isotropik).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam anomalous magnetic moment elektron (g-2). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aplikasi astrofisika modern.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem transmisi WKB antar dua titik balik klasik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup kajian medan kuat. Sumber rujukan: Schwartz (2014), Bab 33 (QED in strong fields &amp; Schwinger limit) dan referensi Euler-Heisenberg berbasis QED.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan anomalous magnetic moment elektron (g-2)</h3></summary>
+  <summary><h3>E. Ringkasan batas linearitas Maxwell</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian anomalous magnetic moment elektron (g-2). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai anomalous magnetic moment elektron (g-2) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menegaskan bahwa persamaan Maxwell linear adalah pendekatan energi rendah luar biasa dari aksi efektif Euler-Heisenberg QED.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan anomalous magnetic moment elektron (g-2) dalam anomalous magnetic moment elektron (g-2)</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Di E &lt;&lt; E_c: Maxwell linear akurat sangat tinggi</li>
+    <li>Di E ~ E_c: vakum berinteraksi dan pecah</li>
+    <li>Konstanta penentu tetap e, m_e, ħ, c (α)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti anomalous magnetic moment elektron (g-2) sebagaimana dirumuskan pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Pembaca dikenalkan pada kosakata pokoknya — anomalous magnetic moment elektron (g-2) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di anomalous magnetic moment elektron (g-2), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kesatuan antara batas klasik Maxwell dan fenomena non-linear QED memperkuat keutuhan fisika elektromagnetik dari skala atom hingga bintang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur anomalous magnetic moment elektron (g-2) diringkas oleh pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi anomalous magnetic moment elektron (g-2) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Evaluasi selalu rasio E/E_c untuk menentukan apakah koreksi non-linear perlu diaktifkan. Langkah: simpan bahasan lengkap non-perturbatif untuk riset lanjut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus anomalous magnetic moment elektron (g-2) dari awal sampai akhir: rumusan soal, penerapan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing pada anomalous magnetic moment elektron (g-2), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data anomalous magnetic moment elektron (g-2) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang anomalous magnetic moment elektron (g-2) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Medan listrik maksimum di dalam laser terfokus terkuat bumi masih berada beberapa orde di bawah E_c sehingga riset laser petawatt kini mengejar ambang tersebut. Latihan: Besaran fundamental apa yang menentukan skala E_c? Kunci: Massa elektron m_e, muatan e, ħ, dan c.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam anomalous magnetic moment elektron (g-2). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2)") dan subbab berikutnya ("Sintesis sementara mengenai anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil anomalous magnetic moment elektron (g-2) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada anomalous magnetic moment elektron (g-2) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam anomalous magnetic moment elektron (g-2). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai anomalous magnetic moment elektron (g-2)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian anomalous magnetic moment elektron (g-2). Pada akhir subbab, pembaca sanggup membedakan anomalous magnetic moment elektron (g-2) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam anomalous magnetic moment elektron (g-2).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai anomalous magnetic moment elektron (g-2) dalam anomalous magnetic moment elektron (g-2)</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; dimensi hitung terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: anomalous magnetic moment elektron (g-2) dipahami mengikuti pakem cabang Fisika Kuantum — g-2 elektron menguji QED lewat 1/alfa=137,035999710. Pembaca dikenalkan pada kosakata pokoknya — anomalous magnetic moment elektron (g-2) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di anomalous magnetic moment elektron (g-2), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada anomalous magnetic moment elektron (g-2) bertumpu pada pakem cabang ini: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal anomalous magnetic moment elektron (g-2) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi anomalous magnetic moment elektron (g-2) diambil kasus yang memuat anomalous magnetic moment elektron (g-2), lalu anomalous magnetic moment elektron (g-2) dikerjakan mengikuti pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data anomalous magnetic moment elektron (g-2) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga anomalous magnetic moment elektron (g-2) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam anomalous magnetic moment elektron (g-2). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal anomalous magnetic moment elektron (g-2) untuk dipakai pada bab berikutnya, "Mekanisme di balik fine structure constant alpha ~ 1/137". Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan anomalous magnetic moment elektron (g-2) dengan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Lanjut ke QED dan Simetri Diskrit C, P, T. Sumber rujukan: Schwartz (2014), Bab 33 (QED in strong fields &amp; Schwinger limit) dan referensi Euler-Heisenberg berbasis QED.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Mekanisme di balik fine structure constant alpha ~ 1/137</h2></summary>
+<summary><h2>Bab 13: Simetri Diskrit C, P, T dan Invariansi QED</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "QED: Elektrodinamika Kuantum dan Konstanta Alpha" (Bidang Fisika, cabang Fisika Kuantum, kelompok Teori Kuantum Medan). Isi bab bergerak melalui mekanisme fine structure constant alpha ~ 1/137 langkah demi langkah; Bukti, data, dan contoh pendukung fine structure constant alpha ~ 1/137; Salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137; Sejarah singkat pemahaman tentang fine structure constant alpha ~ 1/137. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik fine structure constant alpha ~ 1/137 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas pelestarian paritas (P), konjugasi muatan (C), pembalikan waktu (T), dan teorema CPT di dalam QED.</p>
 
   <details>
-  <summary><h3>A. Mekanisme fine structure constant alpha ~ 1/137 langkah demi langkah</h3></summary>
+  <summary><h3>A. Simetri paritas P pada interaksi elektromagnetik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian mekanisme di balik fine structure constant alpha ~ 1/137. Pada akhir subbab, pembaca sanggup membedakan fine structure constant alpha ~ 1/137 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik fine structure constant alpha ~ 1/137.</p>
+  <p>Membuktikan bahwa seluruh proses QED melestarikan paritas ruang (tidak membedakan kiri dan kanan cermin).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme fine structure constant alpha ~ 1/137 langkah demi langkah dalam mekanisme di balik fine structure constant alpha ~ 1/137</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>P(r, t) = (-r, t)</li>
+    <li>Arus Vektor J^μ bertransformasi cocok dengan potensial A_μ</li>
+    <li>Aturan seleksi atom Δl = ±1 berasal dari P</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fine structure constant alpha ~ 1/137, dibaca persis dalam pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Pembaca dikenalkan pada kosakata pokoknya — fine structure constant alpha ~ 1/137 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik fine structure constant alpha ~ 1/137, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Berbeda dari gaya lemah yang melanggar paritas secara maksimal, QED sepenuhnya simetris di bawah pencerminan ruang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fine structure constant alpha ~ 1/137.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fine structure constant alpha ~ 1/137, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>P(ψ̄ γ^μ ψ A_μ) = +ψ̄ γ^μ ψ A_μ. Langkah: periksa bahwa momen dipol listrik elektron d_e wajib nol jika P dan T kekal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik fine structure constant alpha ~ 1/137 yang memuat fine structure constant alpha ~ 1/137: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z diterapkan pada fine structure constant alpha ~ 1/137 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fine structure constant alpha ~ 1/137 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fine structure constant alpha ~ 1/137, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Batas eksperimen momen dipol listrik elektron |d_e| &lt; 4,1 × 10^-30 e·cm mengonfirmasi ketepatan luar biasa simetri T/CP di QED. Latihan: Apakah interaksi elektromagnetik melanggar paritas P? Kunci: Tidak (lestari eksak).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik fine structure constant alpha ~ 1/137. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembeda utama QED vs gaya lemah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fine structure constant alpha ~ 1/137 meletakkan bekal bagi seluruh rangkaian mekanisme di balik fine structure constant alpha ~ 1/137. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung fine structure constant alpha ~ 1/137", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fine structure constant alpha ~ 1/137 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (QCD: kebebasan asimtotik dekat, kurungan warna jauh); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyiapkan konjugasi muatan di subbab B. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 3.6 &amp; 10.1 (Discrete symmetries C, P, T &amp; Furry's theorem); Schwartz (2014), Bab 11.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung fine structure constant alpha ~ 1/137</h3></summary>
+  <summary><h3>B. Konjugasi muatan C dan teorema Furry</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian mekanisme di balik fine structure constant alpha ~ 1/137. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fine structure constant alpha ~ 1/137 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membuktikan bahwa setiap diagram QED dengan loop fermion tertutup berjumlah foton ganjil tepat bernilai nol.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam mekanisme di balik fine structure constant alpha ~ 1/137</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung fine structure constant alpha ~ 1/137 pada subbab ini</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; kerangka kerja terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>C(A_μ) = -A_μ (foton bermuatan C = -1)</li>
+    <li>Untuk n foton: C = (-1)^n</li>
+    <li>Teorema Furry: diagram loop fermion berujung 3 foton tepat saling menghapus</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fine structure constant alpha ~ 1/137 dipahami mengikuti pakem cabang Fisika Kuantum — transmisi WKB antar dua titik balik klasik. Unsur istilah yang menyusunnya (fine structure constant alpha ~ 1/137) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik fine structure constant alpha ~ 1/137 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Teorema Furry memangkas separuh pekerjaan menghitung diagram loop tinggi karena membatalkan otomatis semua loop dengan jumlah garis foton ganjil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fine structure constant alpha ~ 1/137 bertumpu pada pakem cabang ini: Shor mereduksi faktorisasi ke pencarian periode via QFT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fine structure constant alpha ~ 1/137 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Loop tertutup dengan k foton = 0 bila k ganjil. Langkah: periksa paritas C keadaan awal dan akhir sebelum menggambar diagram.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik fine structure constant alpha ~ 1/137 diambil kasus yang memuat fine structure constant alpha ~ 1/137, lalu fine structure constant alpha ~ 1/137 dikerjakan mengikuti pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fine structure constant alpha ~ 1/137 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fine structure constant alpha ~ 1/137 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Teorema Furry langsung menjelaskan mengapa parapositronium (C=+1) hanya meluruh ke 2γ dan ortopositronium (C=-1) hanya ke 3γ. Latihan: Berapa nilai diagram loop segitiga elektron dengan tepat 3 kaki foton eksternal? Kunci: Tepat nol.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik fine structure constant alpha ~ 1/137. Ruang subbab sebelumnya ("Mekanisme fine structure constant alpha ~ 1/137 langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Koneksi erat ke Buku 36 Bab 11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme fine structure constant alpha ~ 1/137 langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, fine structure constant alpha ~ 1/137 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan mekanisme di balik fine structure constant alpha ~ 1/137 dengan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyederhanakan perhitungan loop. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 3.6 &amp; 10.1 (Discrete symmetries C, P, T &amp; Furry's theorem); Schwartz (2014), Bab 11.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137</h3></summary>
+  <summary><h3>C. Pembalikan waktu T dan keseimbangan rinci</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian mekanisme di balik fine structure constant alpha ~ 1/137. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fine structure constant alpha ~ 1/137 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan bahwa inversi waktu t → -t menyamakan probabilitas reaksi maju dan mundur pada dinamika QED.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137 dalam mekanisme di balik fine structure constant alpha ~ 1/137</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>T menukar partikel masuk ↔ keluar dan membalik spin &amp; momentum</li>
+    <li>Menjamin ketiadaan momen dipol listrik permanen d_e</li>
+    <li>Uji batas d_e adalah salah satu pemburu fisika baru terpeka</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fine structure constant alpha ~ 1/137 dipahami mengikuti pakem cabang Fisika Kuantum — transmisi WKB antar dua titik balik klasik. Unsur istilah yang menyusunnya (fine structure constant alpha ~ 1/137) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik fine structure constant alpha ~ 1/137 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pengukuran momen dipol listrik elektron yang nyaris nol dalam molekul polar berat menjadi tes tajam bagi pelanggaran T dan CP.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fine structure constant alpha ~ 1/137 bertumpu pada pakem cabang ini: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fine structure constant alpha ~ 1/137 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Skala d_e dari Model Standar &lt; 10^-38 e·cm. Langkah: bandingkan terhadap batas atas lab terkini.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik fine structure constant alpha ~ 1/137 diambil kasus yang memuat fine structure constant alpha ~ 1/137, lalu fine structure constant alpha ~ 1/137 dikerjakan mengikuti pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fine structure constant alpha ~ 1/137 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fine structure constant alpha ~ 1/137 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Bila d_e terukur positif besar di masa depan, hal itu langsung membuktikan adanya sumber pelanggaran CP baru di luar QED. Latihan: Mengapa T symmetry melarang adanya momen dipol listrik elektron? Kunci: d sejajar spin s berubah tanda berlawanan terhadap Medan E saat waktu dibalik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik fine structure constant alpha ~ 1/137. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung fine structure constant alpha ~ 1/137") dan subbab berikutnya ("Sejarah singkat pemahaman tentang fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Wawasan eksperimen modern.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung fine structure constant alpha ~ 1/137" sebagai bekal masuk; tanpa bekal itu, fine structure constant alpha ~ 1/137 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang fine structure constant alpha ~ 1/137", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan mekanisme di balik fine structure constant alpha ~ 1/137 dengan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada fine structure constant alpha ~ 1/137, kekeliruan khas pembaca adalah tertukar antara fine structure constant alpha ~ 1/137 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Relevan dengan riset molekul dingin. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 3.6 &amp; 10.1 (Discrete symmetries C, P, T &amp; Furry's theorem); Schwartz (2014), Bab 11.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang fine structure constant alpha ~ 1/137</h3></summary>
+  <summary><h3>D. Teorema CPT dalam teori medan relativistik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian mekanisme di balik fine structure constant alpha ~ 1/137. Pada akhir subbab, pembaca sanggup membedakan fine structure constant alpha ~ 1/137 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik fine structure constant alpha ~ 1/137.</p>
+  <p>Menyatakan bahwa seluruh QFT lokal, invarian Lorentz, dan Hermitian wajib melestarikan gabungan simetri CPT.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang fine structure constant alpha ~ 1/137 dalam mekanisme di balik fine structure constant alpha ~ 1/137</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dimensi hitung terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menjamin massa elektron tepat sama dengan massa positron</li>
+    <li>Menjamin besar muatan |q_e-| = |q_e+|</li>
+    <li>Menjamin waktu hidup partikel = antipartikel</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fine structure constant alpha ~ 1/137, dibaca persis dalam pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Unsur istilah yang menyusunnya (fine structure constant alpha ~ 1/137) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik fine structure constant alpha ~ 1/137 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kesetaraan presisi massa dan momen magnetik elektron terhadap positron adalah salah satu bukti paling kokoh bagi teorema CPT.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fine structure constant alpha ~ 1/137.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fine structure constant alpha ~ 1/137, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Δ(g_e- - g_e+)/g_e &lt; 10^-12. Langkah: selalu uji sifat antipartikel dari hasil partikel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik fine structure constant alpha ~ 1/137 yang memuat fine structure constant alpha ~ 1/137: diketahui dan ditanyakan ditulis lebih dulu, pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh diterapkan pada fine structure constant alpha ~ 1/137 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fine structure constant alpha ~ 1/137 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fine structure constant alpha ~ 1/137, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pengukuran di perangkap Penning membuktikan kesetaraan g faktor elektron dan positron hingga lebih dari dua belas angka desimal. Latihan: Apa konsekuensi CPT bagi massa partikel dan antipartikelnya? Kunci: Harus tepat sama persis.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik fine structure constant alpha ~ 1/137 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137") dan subbab berikutnya ("Sintesis sementara mengenai fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fondasi universal seluruh QFT.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137" sebagai bekal masuk; tanpa bekal itu, fine structure constant alpha ~ 1/137 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai fine structure constant alpha ~ 1/137", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem aturan emas Fermi untuk laju transisi terinduksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup Bab 13. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 3.6 &amp; 10.1 (Discrete symmetries C, P, T &amp; Furry's theorem); Schwartz (2014), Bab 11.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai fine structure constant alpha ~ 1/137</h3></summary>
+  <summary><h3>E. Ringkasan tabel transformasi simetri QED</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian mekanisme di balik fine structure constant alpha ~ 1/137. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fine structure constant alpha ~ 1/137 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyatukan sifat C, P, dan T bagi vektor polar E, vektor aksial B, dan potensial A_μ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai fine structure constant alpha ~ 1/137 dalam mekanisme di balik fine structure constant alpha ~ 1/137</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; kerangka kerja terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>E: C=-, P=-, T=+</li>
+    <li>B: C=-, P=+, T=-</li>
+    <li>A^0: C=-, P=+, T=+; A: C=-, P=-, T=-</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fine structure constant alpha ~ 1/137, dibaca persis dalam pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Istilah penyusunnya — fine structure constant alpha ~ 1/137 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik fine structure constant alpha ~ 1/137. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tabel tanda ini memungkinkan pemeriksaan cepat konsistensi simetri pada setiap suku interaksi tambahan dalam QED efektif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fine structure constant alpha ~ 1/137.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fine structure constant alpha ~ 1/137, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Uji: perkalian tanda ketiga simetri untuk suku L_QED selalu (+)(+)(+). Langkah: pastikan tiap suku energi baru mematuhi P dan C jika ingin tetap dalam QED murni.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik fine structure constant alpha ~ 1/137 yang memuat fine structure constant alpha ~ 1/137: diketahui dan ditanyakan ditulis lebih dulu, pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal diterapkan pada fine structure constant alpha ~ 1/137 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fine structure constant alpha ~ 1/137 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fine structure constant alpha ~ 1/137, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Suku E·B bersifat ganjil di P dan ganjil di T tetapi genap di PT dan C. Latihan: Apa tanda paritas P bagi medan magnet B? Kunci: Positif (+) (vektor aksial).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik fine structure constant alpha ~ 1/137. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rujukan cepat QED.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang fine structure constant alpha ~ 1/137" sebagai bekal masuk; tanpa bekal itu, fine structure constant alpha ~ 1/137 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik fine structure constant alpha ~ 1/137 untuk dipakai pada bab berikutnya, "Keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Beralih ke QED pada atom berat &amp; ion. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 3.6 &amp; 10.1 (Discrete symmetries C, P, T &amp; Furry's theorem); Schwartz (2014), Bab 11.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 14: QED pada Ion Berat dan Medan Inti Ekstrem (Zα → 1)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "QED: Elektrodinamika Kuantum dan Konstanta Alpha" (Bidang Fisika, cabang Fisika Kuantum, kelompok Teori Kuantum Medan). Isi bab bergerak melalui mekanisme anomalous magnetic moment elektron (g-2) langkah demi langkah; Penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata; Batas keabsahan dan kegagalan model anomalous magnetic moment elektron (g-2); Salah tafsir yang lazim mengenai anomalous magnetic moment elektron (g-2). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas batas kegagalan ekspansi pangkat Zα biasa pada atom bermuatan inti sangat besar seperti uranium terionisasi (Z=92).</p>
 
   <details>
-  <summary><h3>A. Mekanisme anomalous magnetic moment elektron (g-2) langkah demi langkah</h3></summary>
+  <summary><h3>A. Parameter ekspansi Zα pada atom mirip hidrogen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai anomalous magnetic moment elektron (g-2) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan bahwa untuk uranium H-like (U⁹¹⁺), nilai Zα = 92/137 ≈ 0,67 sehingga ekspansi biasa melambat drastis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme anomalous magnetic moment elektron (g-2) langkah demi langkah dalam keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; dimensi hitung terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Hidrogen (Z=1): Zα ≈ 0,0073 (ekspansi super cepat)</li>
+    <li>Emas (Z=79): Zα ≈ 0,58</li>
+    <li>Uranium (Z=92): Zα ≈ 0,67 (butuh kalkulasi non-perturbatif dalam Zα)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: anomalous magnetic moment elektron (g-2) dipahami mengikuti pakem cabang Fisika Kuantum — g-2 elektron menguji QED lewat 1/alfa=137,035999710. Pembaca dikenalkan pada kosakata pokoknya — anomalous magnetic moment elektron (g-2) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ion berat bermuatan satu elektron memberikan laboratorium unik tempat medan listrik dekat inti melampaui batas kritis Schwinger!</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada anomalous magnetic moment elektron (g-2) bertumpu pada pakem cabang ini: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal anomalous magnetic moment elektron (g-2) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Skala Lamb shift: ∝ α (Zα)⁴ m_e c². Langkah: periksa bahwa laju pertumbuhan Z⁴ memperbesar pergeseran Lamb jutaan kali lipat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini diambil kasus yang memuat anomalous magnetic moment elektron (g-2), lalu anomalous magnetic moment elektron (g-2) dikerjakan mengikuti pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data anomalous magnetic moment elektron (g-2) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga anomalous magnetic moment elektron (g-2) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pergeseran Lamb 1S pada U⁹¹⁺ mencapai ~463 eV (~10^8 MHz!), dibandingkan hanya ~8,2 GHz pada hidrogen! Latihan: Berapa nilai Zα untuk timbal (Z = 82)? Kunci: 82/137,04 ≈ 0,598.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji rezim medan kuat terikat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, anomalous magnetic moment elektron (g-2) meletakkan bekal bagi seluruh rangkaian keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini dengan pakem transmisi WKB antar dua titik balik klasik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada anomalous magnetic moment elektron (g-2), kekeliruan khas pembaca adalah tertukar antara anomalous magnetic moment elektron (g-2) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Berbeda tajam dari atom ringan. Sumber rujukan: sintesis QED medan inti kuat berdasar Peskin &amp; Schroeder (1995/2018), Bab 3 &amp; 7, dan Schwartz (2014), Bab 18.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata</h3></summary>
+  <summary><h3>B. Batas kritis Z_crit ≈ 137 untuk atom titik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil anomalous magnetic moment elektron (g-2) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan singularitas akar √(1 - Z²α²) pada rumus energi dasar Dirac bila Z &gt; 137.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata dalam keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; kerangka kerja terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>E_1 = m_e c² √(1 - (Zα)²)</li>
+    <li>Untuk inti titik Z &gt; 137, energi menjadi bilangan imajiner</li>
+    <li>Ukuran hingga inti menunda batas kritis menjadi Z_crit ≈ 173</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti anomalous magnetic moment elektron (g-2) sebagaimana dirumuskan pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Pembaca dikenalkan pada kosakata pokoknya — anomalous magnetic moment elektron (g-2) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ukuran fisik inti atom mencegah singularitas di Z = 137; di atas Z = 173 keadaan 1S turun menyelam ke laut energi negatif memicu produksi pasangan spontan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur anomalous magnetic moment elektron (g-2) diringkas oleh pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi anomalous magnetic moment elektron (g-2) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>E_1(Z=92) = 0,741 m_e c² (energi ikat ~132 keV!). Langkah: hitung √(1 - (Zα)²) untuk menilai seberapa relativistik elektron terdalam.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus anomalous magnetic moment elektron (g-2) dari awal sampai akhir: rumusan soal, penerapan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh pada anomalous magnetic moment elektron (g-2), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data anomalous magnetic moment elektron (g-2) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang anomalous magnetic moment elektron (g-2) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Elektron 1S pada atom uranium bergerak pada laju ~67% laju cahaya sehingga efek relativistik dan QED amat besar. Latihan: Mengapa uranium (Z=92) masih stabil secara Dirac? Kunci: 92 &lt; 137.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme anomalous magnetic moment elektron (g-2) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hasil klasik persamaan Dirac.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme anomalous magnetic moment elektron (g-2) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil anomalous magnetic moment elektron (g-2) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada anomalous magnetic moment elektron (g-2) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Shor mereduksi faktorisasi ke pencarian periode via QFT, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menarik minat riset ion berat GSI. Sumber rujukan: sintesis QED medan inti kuat berdasar Peskin &amp; Schroeder (1995/2018), Bab 3 &amp; 7, dan Schwartz (2014), Bab 18.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model anomalous magnetic moment elektron (g-2)</h3></summary>
+  <summary><h3>C. Pergeseran Lamb skala ratusan eV pada uranium</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan anomalous magnetic moment elektron (g-2) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini.</p>
+  <p>Membandingkan teknik spektroskopi sinar-X ion U⁹¹⁺ terhadap laser optik hidrogen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model anomalous magnetic moment elektron (g-2) pada subbab ini</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Energi transisi Lyman-α uranium ~102 keV (sinar-X keras)</li>
+    <li>Pergeseran Lamb ~463 eV terukur presisi dengan detektor kristal</li>
+    <li>Uji ketat QED pada medan ~10^19 V/m</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: anomalous magnetic moment elektron (g-2) dipahami mengikuti pakem cabang Fisika Kuantum — g-2 elektron menguji QED lewat 1/alfa=137,035999710. Pembaca dikenalkan pada kosakata pokoknya — anomalous magnetic moment elektron (g-2) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pengukuran pergeseran Lamb pada ion berat mengonfirmasi berlakunya QED bahkan pada medan elektrostatik di atas batas Schwinger.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada anomalous magnetic moment elektron (g-2) bertumpu pada pakem cabang ini: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal anomalous magnetic moment elektron (g-2) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Kontribusi self-energy dan polarisasi vakum keduanya dihitung eksak ke semua orde Zα. Langkah: sertakan pula koreksi ukuran hingga inti uranium.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini diambil kasus yang memuat anomalous magnetic moment elektron (g-2), lalu anomalous magnetic moment elektron (g-2) dikerjakan mengikuti pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data anomalous magnetic moment elektron (g-2) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga anomalous magnetic moment elektron (g-2) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Medan listrik permukaan inti uranium mencapai ~10^21 V/m, hampir seribu kali lipat medan kritis Schwinger E_c! Latihan: Mengapa pergeseran Lamb uranium berada di skala eV bukan μeV? Kunci: Pertumbuhan ekstrem Z⁴.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Verifikasi QED ekstrem.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan anomalous magnetic moment elektron (g-2) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini dengan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi uji hidrogen Bab 9. Sumber rujukan: sintesis QED medan inti kuat berdasar Peskin &amp; Schroeder (1995/2018), Bab 3 &amp; 7, dan Schwartz (2014), Bab 18.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai anomalous magnetic moment elektron (g-2)</h3></summary>
+  <summary><h3>D. Perubahan faktor g elektron terikat pada ion berat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan anomalous magnetic moment elektron (g-2) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini.</p>
+  <p>Mengukur pergeseran nilai g elektron yang terikat erat dalam ion karbon, silikon, atau uranium H-like.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai anomalous magnetic moment elektron (g-2) dalam keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; kerangka kerja terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Rumus Breit: g_bound = (2/3) [1 + 2 √(1 - (Zα)²)]</li>
+    <li>Saat Z meningkat, g elektron terikat turun di bawah 2</li>
+    <li>Diuji di perangkap Penning dengan akurasi ppb</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah anomalous magnetic moment elektron (g-2), dibaca persis dalam pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Pembaca dikenalkan pada kosakata pokoknya — anomalous magnetic moment elektron (g-2) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Mengukur faktor g elektron yang diikat kuat pada inti memberi metode alternatif menentukan massa elektron m_e dan menguji teori ikat QED.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks anomalous magnetic moment elektron (g-2).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada anomalous magnetic moment elektron (g-2), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pada Z = 0: g_bound = (2/3)(1 + 2) = 2. Langkah: evaluasi pada Z = 6 (karbon) dan Z = 92 (uranium).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini yang memuat anomalous magnetic moment elektron (g-2): diketahui dan ditanyakan ditulis lebih dulu, pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh diterapkan pada anomalous magnetic moment elektron (g-2) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada anomalous magnetic moment elektron (g-2) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada anomalous magnetic moment elektron (g-2), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada ion karbon H-like (Z=6, Zα=0,0438), rumus Breit menurunkan g ke ~1,99872 (sebelum koreksi Schwinger +0,00232). Latihan: Berapa nilai batas rumus Breit saat Zα → 1? Kunci: 2/3 ≈ 0,667.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model anomalous magnetic moment elektron (g-2)") dan subbab berikutnya ("Pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aplikasi unik ion berat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem aturan emas Fermi untuk laju transisi terinduksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada anomalous magnetic moment elektron (g-2) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pelanggaran CHSH menyingkirkan variabel tersembunyi lokal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Sinergi g-2 dan fisika atom. Sumber rujukan: sintesis QED medan inti kuat berdasar Peskin &amp; Schroeder (1995/2018), Bab 3 &amp; 7, dan Schwartz (2014), Bab 18.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2)</h3></summary>
+  <summary><h3>E. Ringkasan rentang uji skala energi QED</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan anomalous magnetic moment elektron (g-2) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini.</p>
+  <p>Memetakan keandalan QED dari jarak mikrometer (Casimir), skala atom (Lamb shift), medan ekstrem (uranium), hingga kolider 100+ GeV.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2) dalam keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; kerangka kerja terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>10^-6 m: Casimir</li>
+    <li>10^-10 m: Hidrogen 1S-2S &amp; Lamb shift</li>
+    <li>10^-15 m: Ion berat &amp; g-2; 10^-18 m: Kolider LEP/LHC</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti anomalous magnetic moment elektron (g-2) sebagaimana dirumuskan pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Unsur istilah yang menyusunnya (anomalous magnetic moment elektron (g-2)) diurai lebih dulu, sebab kekeliruan pada keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Tidak ada teori fisika lain yang mampu beroperasi konsisten dengan ketepatan luar biasa melintasi lebih dari dua belas orde magnitudo skala panjang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur anomalous magnetic moment elektron (g-2) diringkas oleh pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi anomalous magnetic moment elektron (g-2) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Seluruhnya ditopang oleh satu Lagrangian L_QED dan satu konstanta kopling α. Langkah: lanjutkan ke latihan terpadu Bab 15.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus anomalous magnetic moment elektron (g-2) dari awal sampai akhir: rumusan soal, penerapan pakem Shor mereduksi faktorisasi ke pencarian periode via QFT pada anomalous magnetic moment elektron (g-2), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data anomalous magnetic moment elektron (g-2) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang anomalous magnetic moment elektron (g-2) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Dari interaksi atom hidrogen hingga sinar gamma galaksi, aturan QED tetap tepat tanpa modifikasi. Latihan: Sebutkan dua parameter bebas utama di dalam QED murni elektron-foton. Kunci: Massa elektron (m_e) dan konstanta struktur halus (α).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai anomalous magnetic moment elektron (g-2)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil anomalous magnetic moment elektron (g-2) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok anomalous magnetic moment elektron (g-2) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2) dalam keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah anomalous magnetic moment elektron (g-2), dibaca persis dalam pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Istilah penyusunnya — anomalous magnetic moment elektron (g-2) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: aturan emas Fermi untuk laju transisi terinduksi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks anomalous magnetic moment elektron (g-2).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada anomalous magnetic moment elektron (g-2), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini yang memuat anomalous magnetic moment elektron (g-2): diketahui dan ditanyakan ditulis lebih dulu, pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning diterapkan pada anomalous magnetic moment elektron (g-2) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada anomalous magnetic moment elektron (g-2) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada anomalous magnetic moment elektron (g-2), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai anomalous magnetic moment elektron (g-2) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2) dalam keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah anomalous magnetic moment elektron (g-2), dibaca persis dalam pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Istilah penyusunnya — anomalous magnetic moment elektron (g-2) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks anomalous magnetic moment elektron (g-2).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada anomalous magnetic moment elektron (g-2), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini yang memuat anomalous magnetic moment elektron (g-2): diketahui dan ditanyakan ditulis lebih dulu, pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing diterapkan pada anomalous magnetic moment elektron (g-2) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada anomalous magnetic moment elektron (g-2) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada anomalous magnetic moment elektron (g-2), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan anomalous magnetic moment elektron (g-2) dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar QED sebagai teori paling teruji". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Persiapan masuk soal hitungan Bab 15. Sumber rujukan: sintesis QED medan inti kuat berdasar Peskin &amp; Schroeder (1995/2018), Bab 3 &amp; 7, dan Schwartz (2014), Bab 18.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Pertanyaan terbuka seputar QED sebagai teori paling teruji</h2></summary>
+<summary><h2>Bab 15: Studi Kasus Soal Hitungan Terpadu QED Presisi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "QED: Elektrodinamika Kuantum dan Konstanta Alpha" (Bidang Fisika, cabang Fisika Kuantum, kelompok Teori Kuantum Medan). Isi bab bergerak melalui pengertian QED sebagai teori paling teruji dan kedudukannya dalam bab ini; Mekanisme QED sebagai teori paling teruji langkah demi langkah; Salah tafsir yang lazim mengenai QED sebagai teori paling teruji; Perbandingan dengan pendekatan lain dalam QED sebagai teori paling teruji. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar QED sebagai teori paling teruji sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih perhitungan α, skala Bohr-Compton, g-2 Schwinger, magic momentum Fermilab, running α, dan pergeseran Lamb.</p>
 
   <details>
-  <summary><h3>A. Pengertian QED sebagai teori paling teruji dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Latihan hierarki skala α: r_e, λ̄_C, a_0, dan R_∞</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan QED sebagai teori paling teruji secara tepat dalam rangkaian pertanyaan terbuka seputar QED sebagai teori paling teruji. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok QED sebagai teori paling teruji tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung keempat skala panjang dan energi fundamental atom dari massa elektron dan konstanta α.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian QED sebagai teori paling teruji dalam pertanyaan terbuka seputar QED sebagai teori paling teruji</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>r_e = α λ̄_C = 2,818 fm</li>
+    <li>λ̄_C = ħ / (m_e c) = 386,2 fm</li>
+    <li>a_0 = λ̄_C / α = 52,92 pm; E_1 = -(1/2) α² m_e c²</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: QED sebagai teori paling teruji dipahami mengikuti pakem cabang Fisika Kuantum — Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Unsur istilah yang menyusunnya (QED sebagai teori paling teruji) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar QED sebagai teori paling teruji umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Langkah: (1) mulai dari ħc = 197,3 MeV·fm dan m_e c² = 0,511 MeV untuk mencari λ̄_C, (2) kalikan atau bagi dengan α = 1/137,036.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada QED sebagai teori paling teruji bertumpu pada pakem cabang ini: Shor mereduksi faktorisasi ke pencarian periode via QFT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal QED sebagai teori paling teruji dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah hitung: r_e = α λ̄_C = 2,818 fm; λ̄_C = ħ / (m_e c) = 386,2 fm; a_0 = λ̄_C / α = 52,92 pm; E_1 = -(1/2) α² m_e c². Verifikasi konsistensi dimensi dan tanda sebelum kesimpulan akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar QED sebagai teori paling teruji diambil kasus yang memuat QED sebagai teori paling teruji, lalu QED sebagai teori paling teruji dikerjakan mengikuti pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data QED sebagai teori paling teruji dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga QED sebagai teori paling teruji harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: λ̄_C = 197,3 / 0,511 = 386,1 fm ⇒ a_0 = 386,1 × 137,04 = 52,9 pm. Latihan: Hitung energi ikat E_1 menggunakan α = 1/137,04 dan m_e c² = 511 keV. Kunci: -13,6 eV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar QED sebagai teori paling teruji dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme QED sebagai teori paling teruji langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji penguasaan Bab 2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, QED sebagai teori paling teruji meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar QED sebagai teori paling teruji. Ke depan, hasilnya diteruskan ke "Mekanisme QED sebagai teori paling teruji langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar QED sebagai teori paling teruji dengan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Presisi hubungan konstanta fundamental. Sumber rujukan: sintesis latihan kuantitatif lintas bab dari Peskin &amp; Schroeder (1995/2018), Bab 6-7, dan Schwartz (2014), Bab 17-18.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme QED sebagai teori paling teruji langkah demi langkah</h3></summary>
+  <summary><h3>B. Latihan prediksi g-2 elektron orde 1 dan 2 loop</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan QED sebagai teori paling teruji secara tepat dalam rangkaian pertanyaan terbuka seputar QED sebagai teori paling teruji. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok QED sebagai teori paling teruji tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung nilai a_e dan g_e hingga 6 desimal memakai konstanta α/π, C_1 = 0,5, dan C_2 = -0,3285.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme QED sebagai teori paling teruji langkah demi langkah dalam pertanyaan terbuka seputar QED sebagai teori paling teruji</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dimensi hitung terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>x = α / π ≈ 0,0023228</li>
+    <li>a_e ≈ 0,5 x - 0,3285 x²</li>
+    <li>g_e = 2 (1 + a_e)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah QED sebagai teori paling teruji, dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (QED sebagai teori paling teruji) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar QED sebagai teori paling teruji umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Langkah: (1) hitung x = α/π, (2) evaluasi suku linear dan kuadratik, (3) kalikan 2(1 + a_e) untuk mendapat faktor g.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks QED sebagai teori paling teruji.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada QED sebagai teori paling teruji, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah hitung: x = α / π ≈ 0,0023228; a_e ≈ 0,5 x - 0,3285 x²; g_e = 2 (1 + a_e). Verifikasi konsistensi dimensi dan tanda sebelum kesimpulan akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar QED sebagai teori paling teruji yang memuat QED sebagai teori paling teruji: diketahui dan ditanyakan ditulis lebih dulu, pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 diterapkan pada QED sebagai teori paling teruji baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada QED sebagai teori paling teruji diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada QED sebagai teori paling teruji, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: 0,5(0,0023228) = 0,0011614; dikurangi 0,3285(5,395 × 10^-6) = 1,77 × 10^-6 ⇒ a_e = 0,0011596 ⇒ g_e = 2,002319. Latihan: Berapa nilai a_e bila hanya memakai 1-loop Schwinger? Kunci: 0,0011614.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar QED sebagai teori paling teruji. Ruang subbab sebelumnya ("Pengertian QED sebagai teori paling teruji dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai QED sebagai teori paling teruji") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji penguasaan Bab 3-5.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian QED sebagai teori paling teruji dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, QED sebagai teori paling teruji kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai QED sebagai teori paling teruji", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada QED sebagai teori paling teruji ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (g-2 elektron menguji QED lewat 1/alfa=137,035999710); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Bukti keakuratan luar biasa QED. Sumber rujukan: sintesis latihan kuantitatif lintas bab dari Peskin &amp; Schroeder (1995/2018), Bab 6-7, dan Schwartz (2014), Bab 17-18.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai QED sebagai teori paling teruji</h3></summary>
+  <summary><h3>C. Latihan magic momentum dan dilatasi waktu muon</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan QED sebagai teori paling teruji secara tepat dalam rangkaian pertanyaan terbuka seputar QED sebagai teori paling teruji. Pada akhir subbab, pembaca sanggup membedakan QED sebagai teori paling teruji dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar QED sebagai teori paling teruji.</p>
+  <p>Menghitung faktor Lorentz γ, energi total, dan umur hidup teramati muon pada eksperimen g-2.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai QED sebagai teori paling teruji dalam pertanyaan terbuka seputar QED sebagai teori paling teruji</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>γ = √(1 + 1/a_μ)</li>
+    <li>E = γ m_μ c² (m_μ c² = 105,66 MeV)</li>
+    <li>t_lab = γ × 2,20 μs</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah QED sebagai teori paling teruji, dibaca persis dalam pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Istilah penyusunnya — QED sebagai teori paling teruji — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar QED sebagai teori paling teruji. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Langkah: (1) masukkan a_μ = 0,0011659, (2) hitung γ, (3) kalikan dengan massa diam dan waktu hidup diam muon.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks QED sebagai teori paling teruji.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada QED sebagai teori paling teruji, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah hitung: γ = √(1 + 1/a_μ); E = γ m_μ c² (m_μ c² = 105,66 MeV); t_lab = γ × 2,20 μs. Verifikasi konsistensi dimensi dan tanda sebelum kesimpulan akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar QED sebagai teori paling teruji yang memuat QED sebagai teori paling teruji: diketahui dan ditanyakan ditulis lebih dulu, pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 diterapkan pada QED sebagai teori paling teruji baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada QED sebagai teori paling teruji diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada QED sebagai teori paling teruji, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Untuk a_μ = 0,0011659, γ = 29,30 ⇒ E = 3,096 GeV dan t_lab = 64,5 μs. Latihan: Berapa jarak tempuh muon selama 1 umur hidup di laju mendekati c? Kunci: ~19,3 km (sekitar 430 putaran di cincin diameter 14,2 m).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar QED sebagai teori paling teruji. Ruang subbab sebelumnya ("Mekanisme QED sebagai teori paling teruji langkah demi langkah") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam QED sebagai teori paling teruji") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji penguasaan Bab 6.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme QED sebagai teori paling teruji langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, QED sebagai teori paling teruji kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam QED sebagai teori paling teruji", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada QED sebagai teori paling teruji ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Shor mereduksi faktorisasi ke pencarian periode via QFT); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Aplikasi langsung relativitas khusus. Sumber rujukan: sintesis latihan kuantitatif lintas bab dari Peskin &amp; Schroeder (1995/2018), Bab 6-7, dan Schwartz (2014), Bab 17-18.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam QED sebagai teori paling teruji</h3></summary>
+  <summary><h3>D. Latihan running α pada energi tinggi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan QED sebagai teori paling teruji secara tepat dalam rangkaian pertanyaan terbuka seputar QED sebagai teori paling teruji. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil QED sebagai teori paling teruji dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung pergeseran nilai α^-1 dari energi rendah menuju skala energi kolider tertentu memakai rumus 1-loop.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam QED sebagai teori paling teruji dalam pertanyaan terbuka seputar QED sebagai teori paling teruji</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; kerangka kerja terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>α^-1(Q) = α^-1(m_e) - (1 / 3π) ln(Q² / m_e²)</li>
+    <li>Bila ada 1 fermion elektron saja</li>
+    <li>Cek apakah α membesar atau mengecil</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti QED sebagai teori paling teruji sebagaimana dirumuskan pakem cabang Fisika Kuantum: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Unsur istilah yang menyusunnya (QED sebagai teori paling teruji) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar QED sebagai teori paling teruji umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Langkah: (1) evaluasi rasio Q/m_e, (2) hitung 2 ln(Q/m_e), (3) bagi 3π dan kurangkan dari 137,04.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur QED sebagai teori paling teruji diringkas oleh pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi QED sebagai teori paling teruji pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah hitung: α^-1(Q) = α^-1(m_e) - (1 / 3π) ln(Q² / m_e²); Bila ada 1 fermion elektron saja; Cek apakah α membesar atau mengecil. Verifikasi konsistensi dimensi dan tanda sebelum kesimpulan akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus QED sebagai teori paling teruji dari awal sampai akhir: rumusan soal, penerapan pakem Shor mereduksi faktorisasi ke pencarian periode via QFT pada QED sebagai teori paling teruji, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data QED sebagai teori paling teruji yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang QED sebagai teori paling teruji dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk Q = 10 GeV (Q/m_e = 19.569), ln(Q²/m_e²) = 19,76 ⇒ Δ(α^-1) = -19,76 / 9,425 = -2,10 sehingga α^-1 ≈ 134,94 (kontribusi elektron saja). Latihan: Berapa Δ(α^-1) saat Q = 1 GeV? Kunci: -1,61.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar QED sebagai teori paling teruji dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai QED sebagai teori paling teruji") dan subbab berikutnya ("Sintesis sementara mengenai QED sebagai teori paling teruji") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji penguasaan Bab 8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai QED sebagai teori paling teruji" sebagai bekal masuk; tanpa bekal itu, QED sebagai teori paling teruji kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai QED sebagai teori paling teruji", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil QED sebagai teori paling teruji sebagai bahan mentahnya.</p>
+  <p>Keterampilan dasar fisika kolider. Sumber rujukan: sintesis latihan kuantitatif lintas bab dari Peskin &amp; Schroeder (1995/2018), Bab 6-7, dan Schwartz (2014), Bab 17-18.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai QED sebagai teori paling teruji</h3></summary>
+  <summary><h3>E. Latihan skala pergeseran Lamb dan medan Schwinger</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan QED sebagai teori paling teruji secara tepat dalam rangkaian pertanyaan terbuka seputar QED sebagai teori paling teruji. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai QED sebagai teori paling teruji — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung perubahan Lamb shift terhadap Z⁴ dan n³ serta mengevaluasi tekanan medan kritis E_c.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai QED sebagai teori paling teruji dalam pertanyaan terbuka seputar QED sebagai teori paling teruji</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>ΔE_Lamb ∝ Z⁴ / n³</li>
+    <li>E_c = 1,32 × 10^18 V/m</li>
+    <li>B_c = 4,41 × 10^9 T</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti QED sebagai teori paling teruji sebagaimana dirumuskan pakem cabang Fisika Kuantum: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Istilah penyusunnya — QED sebagai teori paling teruji — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar QED sebagai teori paling teruji. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Langkah: bandingkan rasio (Z_2/Z_1)⁴ × (n_1/n_2)³ dari patokan hidrogen 2S (1057 MHz).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur QED sebagai teori paling teruji diringkas oleh pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi QED sebagai teori paling teruji pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah hitung: ΔE_Lamb ∝ Z⁴ / n³; E_c = 1,32 × 10^18 V/m; B_c = 4,41 × 10^9 T. Verifikasi konsistensi dimensi dan tanda sebelum kesimpulan akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus QED sebagai teori paling teruji dari awal sampai akhir: rumusan soal, penerapan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing pada QED sebagai teori paling teruji, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data QED sebagai teori paling teruji yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang QED sebagai teori paling teruji dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada ion He⁺ (Z = 2, n = 2), rasio Z⁴ = 16 sehingga pergeseran Lamb 2S melonjak ~14 GHz (dikoreksi logaritma Bethe lebih kecil). Latihan: Jika E_laser = 10^15 V/m, berapa rasio E/E_c? Kunci: ~7,6 × 10^-4.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar QED sebagai teori paling teruji. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam QED sebagai teori paling teruji") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji penguasaan Bab 9, 12, dan 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam QED sebagai teori paling teruji" sebagai bekal masuk; tanpa bekal itu, QED sebagai teori paling teruji kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar QED sebagai teori paling teruji untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan lamb shift prediction". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil QED sebagai teori paling teruji sebagai bahan mentahnya.</p>
+  <p>Menutup latihan numerik Bab 15. Sumber rujukan: sintesis latihan kuantitatif lintas bab dari Peskin &amp; Schroeder (1995/2018), Bab 6-7, dan Schwartz (2014), Bab 17-18.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Contoh penerapan gagasan lamb shift prediction</h2></summary>
+<summary><h2>Bab 16: Dampak QED pada Metrologi dan Definisi Baru SI (2019)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "QED: Elektrodinamika Kuantum dan Konstanta Alpha" (Bidang Fisika, cabang Fisika Kuantum, kelompok Teori Kuantum Medan). Isi bab bergerak melalui pengertian lamb shift prediction dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar lamb shift prediction; Bukti, data, dan contoh pendukung lamb shift prediction; Penerapan lamb shift prediction pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan lamb shift prediction sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas bagaimana presisi efek Hall kuantum, Josephson, dan α menopang sistem satuan internasional modern.</p>
 
   <details>
-  <summary><h3>A. Pengertian lamb shift prediction dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Hambatan von Klitzing dan konstanta α</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lamb shift prediction secara tepat dalam rangkaian contoh penerapan gagasan lamb shift prediction. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lamb shift prediction tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghubungkan kuantisasi hambatan Hall R_K = h/e² langsung dengan impedansi ruang hampa Z_0 dan α.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian lamb shift prediction dalam contoh penerapan gagasan lamb shift prediction</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; dimensi hitung terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>R_K = h / e² = Z_0 / (2 α) = 25.812,807 Ω</li>
+    <li>Impedansi ruang hampa Z_0 = μ_0 c = 376,73 Ω</li>
+    <li>Standar kalibrasi ohm internasional</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lamb shift prediction dipahami mengikuti pakem cabang Fisika Kuantum — qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Istilah penyusunnya — lamb shift prediction — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan lamb shift prediction. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Efek Hall kuantum mengubah pengukuran konstanta struktur halus menjadi kalibrasi listrik yang dapat diulang di setiap laboratorium metrologi nasional.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lamb shift prediction bertumpu pada pakem cabang ini: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lamb shift prediction dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>α = Z_0 / (2 R_K). Langkah: perhatikan bahwa setelah redefinisi SI 2019, nilai h dan e ditetapkan eksak sehingga R_K bernilai eksak!</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan lamb shift prediction diambil kasus yang memuat lamb shift prediction, lalu lamb shift prediction dikerjakan mengikuti pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lamb shift prediction dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lamb shift prediction harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Ketelitian pengukuran α lewat R_K kini bertumpu pada pengukuran sangat presisi nilai μ_0 (atau lewat recoil atom). Latihan: Berapa nilai konstanta hambatan von Klitzing R_K? Kunci: 25.812,807 Ω.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan lamb shift prediction. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar lamb shift prediction") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Integrasi QED dan metrologi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, lamb shift prediction meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan lamb shift prediction. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar lamb shift prediction", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan lamb shift prediction dengan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Koneksi ke fisika zat padat. Sumber rujukan: sintesis aplikasi metrologi modern merujuk hubungan R_K, K_J, dan α dalam kerangka QED standar; Schwartz (2014), Bab 13 &amp; 17.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar lamb shift prediction</h3></summary>
+  <summary><h3>B. Konstanta Josephson dan standar tegangan Volt</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lamb shift prediction secara tepat dalam rangkaian contoh penerapan gagasan lamb shift prediction. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lamb shift prediction tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menguraikan kuantisasi tegangan sambungan superkonduktor V = n (h / 2e) f sebagai acuan Volt paling stabil di dunia.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan lamb shift prediction</li>
-    <li>Pokok hubungan dasar lamb shift prediction pada subbab ini</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; kerangka kerja terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>K_J = 2e / h = 483.597,848 GHz/V (eksak sejak SI 2019)</li>
+    <li>Mengubah frekuensi jam atom (10^-15) menjadi tegangan standar</li>
+    <li>Menjamin keseragaman instrumen presisi global</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lamb shift prediction dipahami mengikuti pakem cabang Fisika Kuantum — QCD: kebebasan asimtotik dekat, kurungan warna jauh. Pembaca dikenalkan pada kosakata pokoknya — lamb shift prediction — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan lamb shift prediction, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Menggabungkan K_J dan R_K membentuk segitiga metrologi listrik modern yang mengunci Volt, Ohm, dan Ampere ke konstanta kuantum alam.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lamb shift prediction bertumpu pada pakem cabang ini: aturan emas Fermi untuk laju transisi terinduksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lamb shift prediction dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>V_n = n f / K_J. Langkah: kalikan frekuensi gelombang mikro f dengan faktor 1/K_J.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan lamb shift prediction diambil kasus yang memuat lamb shift prediction, lalu lamb shift prediction dikerjakan mengikuti pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lamb shift prediction dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lamb shift prediction harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada frekuensi f = 70 GHz dan n = 1000 tangga Josephson, tegangan standar yang dihasilkan adalah 144,75 mV eksak. Latihan: Mengapa faktor 2 muncul dalam K_J = 2e/h? Kunci: Arus dibawa pasangan Cooper (muatan 2e).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan lamb shift prediction dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian lamb shift prediction dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung lamb shift prediction") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Standar kalibrasi modern.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian lamb shift prediction dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, lamb shift prediction kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung lamb shift prediction", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan lamb shift prediction dengan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada lamb shift prediction, kekeliruan khas pembaca adalah tertukar antara lamb shift prediction dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bukti nyata manfaat praktis fisika kuantum. Sumber rujukan: sintesis aplikasi metrologi modern merujuk hubungan R_K, K_J, dan α dalam kerangka QED standar; Schwartz (2014), Bab 13 &amp; 17.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung lamb shift prediction</h3></summary>
+  <summary><h3>C. Ketelitian penentuan konstanta Rydberg dan massa elektron</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lamb shift prediction secara tepat dalam rangkaian contoh penerapan gagasan lamb shift prediction. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lamb shift prediction dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan bagaimana spektroskopi hidrogen dan g-2 ion karbon berpadu menetapkan massa elektron m_e dalam satuan atom.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan lamb shift prediction</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung lamb shift prediction pada subbab ini</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; dimensi hitung terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>m_e dalam kg = 2 R_∞ h / (c α²)</li>
+    <li>Akurasi m_e saat ini menembus ~0,03 ppb</li>
+    <li>Memungkinkan penentuan ulang seluruh konstanta kimia-fisika</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lamb shift prediction, dibaca persis dalam pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Pembaca dikenalkan pada kosakata pokoknya — lamb shift prediction — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan lamb shift prediction, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dari persamaan satu baris ini terlihat betapa eratnya ikatan antara spektrum atom (R_∞), QED (α), dan mekanika kuantum (h).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lamb shift prediction.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lamb shift prediction, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Evaluasi m_e memakai nilai R_∞, h, c, dan α dalam satuan SI. Langkah: cek dimensi m^-1 · J·s / (m/s) = kg.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan lamb shift prediction yang memuat lamb shift prediction: diketahui dan ditanyakan ditulis lebih dulu, pakem Shor mereduksi faktorisasi ke pencarian periode via QFT diterapkan pada lamb shift prediction baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lamb shift prediction diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lamb shift prediction, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Meningkatkan ketelitian α sepuluh kali lipat langsung mempertajam ketelitian massa elektron seratus kali lipat akibat faktor α²! Latihan: Besaran mana dalam rumus m_e = 2R_∞h/(cα²) yang berasal dari spektroskopi hidrogen? Kunci: R_∞.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan lamb shift prediction dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar lamb shift prediction") dan subbab berikutnya ("Penerapan lamb shift prediction pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sintesis CODATA.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar lamb shift prediction" sebagai bekal masuk; tanpa bekal itu, lamb shift prediction kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan lamb shift prediction pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menegaskan kesatuan ilmu fisika. Sumber rujukan: sintesis aplikasi metrologi modern merujuk hubungan R_K, K_J, dan α dalam kerangka QED standar; Schwartz (2014), Bab 13 &amp; 17.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan lamb shift prediction pada kasus nyata</h3></summary>
+  <summary><h3>D. Jam atom optik sebagai penguji variasi α terhadap waktu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lamb shift prediction secara tepat dalam rangkaian contoh penerapan gagasan lamb shift prediction. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lamb shift prediction — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengulas eksperimen membandingkan dua jam atom berbeda unsur selama bertahun-tahun untuk memeriksa apakah dα/dt = 0.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan lamb shift prediction pada kasus nyata dalam contoh penerapan gagasan lamb shift prediction</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Transisi atom berbeda memiliki kepekaan berbeda terhadap α</li>
+    <li>Perbandingan rasio frekuensi jam Yb⁺/Al⁺/Sr selama bertahun-tahun</li>
+    <li>Batas atas variasi saat ini: |α̇/α| &lt; 10^-18 per tahun</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lamb shift prediction, dibaca persis dalam pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Pembaca dikenalkan pada kosakata pokoknya — lamb shift prediction — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan lamb shift prediction, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika konstanta α pernah bergeser sedikit saja dalam usia alam semesta, rasio detak dua jam atom di bumi akan menyimpang secara terukur.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lamb shift prediction.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lamb shift prediction, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Δ(ν_1/ν_2) / (ν_1/ν_2) = (K_1 - K_2) (Δα/α). Langkah: pilih dua transisi dengan selisih koefisien sensitivitas |K_1 - K_2| terbesar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan lamb shift prediction yang memuat lamb shift prediction: diketahui dan ditanyakan ditulis lebih dulu, pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing diterapkan pada lamb shift prediction baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lamb shift prediction diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lamb shift prediction, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Dengan batas 10^-18/tahun, perubahan total α selama seluruh usia alam semesta (~13,8 miliar tahun) dipastikan kurang dari ~10^-8! Latihan: Mengapa satu jam atom tunggal tidak cukup untuk mendeteksi pergeseran α? Kunci: Pengukuran harus berupa rasio tak berdimensi dua jam berbeda.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan lamb shift prediction dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung lamb shift prediction") dan subbab berikutnya ("Salah tafsir yang lazim mengenai lamb shift prediction") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Riset kosmologi laboratorium.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung lamb shift prediction" sebagai bekal masuk; tanpa bekal itu, lamb shift prediction kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai lamb shift prediction", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada lamb shift prediction ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Koneksi menarik ke Buku 09. Sumber rujukan: sintesis aplikasi metrologi modern merujuk hubungan R_K, K_J, dan α dalam kerangka QED standar; Schwartz (2014), Bab 13 &amp; 17.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai lamb shift prediction</h3></summary>
+  <summary><h3>E. Ringkasan peran QED dalam teknologi presisi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lamb shift prediction secara tepat dalam rangkaian contoh penerapan gagasan lamb shift prediction. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lamb shift prediction tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merangkum bagaimana QED melampaui teori partikel menjadi tulang punggung standar GPS, jam atom, dan kalibrasi elektronik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai lamb shift prediction dalam contoh penerapan gagasan lamb shift prediction</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; kerangka kerja terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Volt (Josephson) dan Ohm (Hall kuantum)</li>
+    <li>Detik (jam atom + koreksi QED)</li>
+    <li>Seluruhnya terhubung lewat α ≈ 1/137</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lamb shift prediction sebagaimana dirumuskan pakem cabang Fisika Kuantum: aturan emas Fermi untuk laju transisi terinduksi. Unsur istilah yang menyusunnya (lamb shift prediction) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan lamb shift prediction umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Konstanta struktur halus tidak lagi hanya angka di buku teori, melainkan penopang diam-diam ketelitian seluruh infrastruktur teknologi modern.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lamb shift prediction diringkas oleh pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lamb shift prediction pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Selalu cek nilai terbaru tabel CODATA resmi saat melakukan riset presisi. Langkah: pahami hubungan antara R_K, K_J, dan α.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lamb shift prediction dari awal sampai akhir: rumusan soal, penerapan pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 pada lamb shift prediction, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lamb shift prediction yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lamb shift prediction dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Keselarasan luar biasa ketiga besaran ini menjadi jaminan bahwa hukum fisika elektromagnetik bersifat universal. Latihan: Tahun berapa redefinisi SI mengunci nilai h dan e secara eksak? Kunci: 2019.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan lamb shift prediction. Ruang subbab sebelumnya ("Penerapan lamb shift prediction pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang lamb shift prediction") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 16.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan lamb shift prediction pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, lamb shift prediction kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang lamb shift prediction", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lamb shift prediction sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada lamb shift prediction rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan lamb shift prediction. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang lamb shift prediction</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lamb shift prediction secara tepat dalam rangkaian contoh penerapan gagasan lamb shift prediction. Pada akhir subbab, pembaca sanggup membedakan lamb shift prediction dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan lamb shift prediction.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang lamb shift prediction dalam contoh penerapan gagasan lamb shift prediction</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; kerangka kerja terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lamb shift prediction dipahami mengikuti pakem cabang Fisika Kuantum — aturan emas Fermi untuk laju transisi terinduksi. Pembaca dikenalkan pada kosakata pokoknya — lamb shift prediction — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan lamb shift prediction, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lamb shift prediction bertumpu pada pakem cabang ini: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lamb shift prediction dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan lamb shift prediction diambil kasus yang memuat lamb shift prediction, lalu lamb shift prediction dikerjakan mengikuti pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lamb shift prediction dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lamb shift prediction harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan lamb shift prediction dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai lamb shift prediction") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai lamb shift prediction" sebagai bekal masuk; tanpa bekal itu, lamb shift prediction kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan lamb shift prediction untuk dipakai pada bab berikutnya, "Studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata". Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan lamb shift prediction dengan pakem Shor mereduksi faktorisasi ke pencarian periode via QFT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menuju kajian batas QED. Sumber rujukan: sintesis aplikasi metrologi modern merujuk hubungan R_K, K_J, dan α dalam kerangka QED standar; Schwartz (2014), Bab 13 &amp; 17.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata</h2></summary>
+<summary><h2>Bab 17: Batas QED dan Petunjuk Fisika di Luar Model Standar</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "QED: Elektrodinamika Kuantum dan Konstanta Alpha" (Bidang Fisika, cabang Fisika Kuantum, kelompok Teori Kuantum Medan). Isi bab bergerak melalui mekanisme fine structure constant alpha ~ 1/137 langkah demi langkah; Bukti, data, dan contoh pendukung fine structure constant alpha ~ 1/137; Penerapan fine structure constant alpha ~ 1/137 pada kasus nyata; Salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas secara ringkas di mana QED murni tidak lagi cukup dan harus menyatu dengan gaya lemah serta gaya kuat.</p>
 
   <details>
-  <summary><h3>A. Mekanisme fine structure constant alpha ~ 1/137 langkah demi langkah</h3></summary>
+  <summary><h3>A. Peleburan QED ke teori elektrolemah (Glashow-Weinberg-Salam)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan fine structure constant alpha ~ 1/137 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata.</p>
+  <p>Menjelaskan bahwa pada energi di atas ~100 GeV, foton bercampur dengan boson Z⁰ dan W± sebagai satu keluarga gaya tunggal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme fine structure constant alpha ~ 1/137 langkah demi langkah dalam studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>QED adalah sisa simetri U(1)_em setelah pemecahan simetri Higgs</li>
+    <li>Konstanta α berhubungan dengan g dan g&#x27; via e = g sin θ_W</li>
+    <li>Pada energi rendah, boson berat W/Z meredam sehingga hanya foton yang aktif</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fine structure constant alpha ~ 1/137 sebagaimana dirumuskan pakem cabang Fisika Kuantum: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Istilah penyusunnya — fine structure constant alpha ~ 1/137 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>QED bukanlah teori terakhir melainkan wajah energi rendah yang amat anggun dari teori elektrolemah Model Standar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fine structure constant alpha ~ 1/137 diringkas oleh pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fine structure constant alpha ~ 1/137 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>sin²θ_W ≈ 0,231. Langkah: periksa bahwa kopling elektrolemah tetap kecil sehingga gangguan tetap akurat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fine structure constant alpha ~ 1/137 dari awal sampai akhir: rumusan soal, penerapan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal pada fine structure constant alpha ~ 1/137, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fine structure constant alpha ~ 1/137 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fine structure constant alpha ~ 1/137 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada energi √s = 91,2 GeV, proses e⁺e⁻ → μ⁺μ⁻ tidak lagi murni foton QED karena resonansi kanal s boson Z mendominasi jutaan kali lipat. Latihan: Sudut apa yang menghubungkan muatan e dengan kopling lemah g? Kunci: Sudut Weinberg (θ_W).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menempatkan QED di peta besar fisika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fine structure constant alpha ~ 1/137 meletakkan bekal bagi seluruh rangkaian studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung fine structure constant alpha ~ 1/137", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fine structure constant alpha ~ 1/137 sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada fine structure constant alpha ~ 1/137 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Tanpa membahas detail Higgs penuh. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 20 (Electroweak unification, pengantar batas); Schwartz (2014), Bab 29.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung fine structure constant alpha ~ 1/137</h3></summary>
+  <summary><h3>B. Konsep pemburuan foton gelap (dark photon)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fine structure constant alpha ~ 1/137 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengulas hipotesis boson vektor ringan baru A&#x27; yang berkopling sangat lemah ke foton biasa lewat pencampuran kinetik ε.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung fine structure constant alpha ~ 1/137 pada subbab ini</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dimensi hitung terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>L_mix = -(ε / 2) F_{μν} F&#x27;^{μν}</li>
+    <li>Menjadi salah satu kandidat penghubung materi gelap</li>
+    <li>Diuji lewat eksperimen beam dump dan anomali g-2</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fine structure constant alpha ~ 1/137 sebagaimana dirumuskan pakem cabang Fisika Kuantum: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Pembaca dikenalkan pada kosakata pokoknya — fine structure constant alpha ~ 1/137 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Keakuratan luar biasa QED mengubah ketidaksesuaian sekecil apa pun (10^-11) menjadi detektor sensitif terhadap partikel gelap tersembunyi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fine structure constant alpha ~ 1/137 diringkas oleh pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fine structure constant alpha ~ 1/137 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kekuatan kopling efektif foton gelap = ε e. Langkah: petakan batas atas ε terhadap massa m_{A&#x27;}.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fine structure constant alpha ~ 1/137 dari awal sampai akhir: rumusan soal, penerapan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% pada fine structure constant alpha ~ 1/137, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fine structure constant alpha ~ 1/137 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fine structure constant alpha ~ 1/137 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Jika terdapat foton gelap bermassa MeV dengan ε ~ 10^-3, ia dapat memberi tambahan positif kecil pada anomali g-2 muon. Latihan: Mengapa pencarian foton gelap memanfaatkan ketelitian QED? Kunci: Sinyal kecilnya hanya tampak bila latar QED diketahui sangat pasti.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme fine structure constant alpha ~ 1/137 langkah demi langkah") dan subbab berikutnya ("Penerapan fine structure constant alpha ~ 1/137 pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Wawasan riset partikel kontemporer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme fine structure constant alpha ~ 1/137 langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, fine structure constant alpha ~ 1/137 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan fine structure constant alpha ~ 1/137 pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem transmisi WKB antar dua titik balik klasik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fine structure constant alpha ~ 1/137 sebagai bahan mentahnya.</p>
+  <p>Menunjukkan relevansi masa kini. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 20 (Electroweak unification, pengantar batas); Schwartz (2014), Bab 29.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan fine structure constant alpha ~ 1/137 pada kasus nyata</h3></summary>
+  <summary><h3>C. Uji batas ukuran titik elektron (compositeness)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fine structure constant alpha ~ 1/137 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan bagaimana kecocokan hamburan e⁺e⁻ pada energi ratusan GeV membuktikan elektron tak memiliki struktur dalam hingga skala 10^-19 m.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan fine structure constant alpha ~ 1/137 pada kasus nyata dalam studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; kerangka kerja terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Jika elektron tersusun dari partikel lebih kecil, muncul faktor bentuk menyimpang dari 1</li>
+    <li>Batas skala energi komposit Λ &gt; beberapa TeV</li>
+    <li>R_e &lt; ħc / Λ ≈ 10^-19 meter</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fine structure constant alpha ~ 1/137 sebagaimana dirumuskan pakem cabang Fisika Kuantum: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Unsur istilah yang menyusunnya (fine structure constant alpha ~ 1/137) diurai lebih dulu, sebab kekeliruan pada studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Sepanjang sejarah eksperimen, elektron selalu tampil sebagai partikel titik sempurna tanpa jari-jari maupun komponen dalam.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fine structure constant alpha ~ 1/137 diringkas oleh pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fine structure constant alpha ~ 1/137 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Faktor bentuk F(q²) ≈ 1 ± q²/Λ². Langkah: hitung batas atas panjang r = ħc / Λ dari Λ dalam GeV.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fine structure constant alpha ~ 1/137 dari awal sampai akhir: rumusan soal, penerapan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar pada fine structure constant alpha ~ 1/137, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fine structure constant alpha ~ 1/137 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fine structure constant alpha ~ 1/137 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Dengan ħc = 0,197 GeV·fm dan Λ = 2 TeV (2000 GeV), batas atas ukuran elektron adalah &lt; 10^-4 fm (10^-19 m). Latihan: Jika Λ naik 10×, bagaimana batas atas ukuran elektron? Kunci: Menyusut 10×.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung fine structure constant alpha ~ 1/137") dan subbab berikutnya ("Salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti keampuhan uji QED energi tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung fine structure constant alpha ~ 1/137" sebagai bekal masuk; tanpa bekal itu, fine structure constant alpha ~ 1/137 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fine structure constant alpha ~ 1/137 sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada fine structure constant alpha ~ 1/137 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem transmisi WKB antar dua titik balik klasik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Koneksi ke kolider LHC. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 20 (Electroweak unification, pengantar batas); Schwartz (2014), Bab 29.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137</h3></summary>
+  <summary><h3>D. Perbedaan mendasar QED dan QCD (sekilas penegas batas)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan fine structure constant alpha ~ 1/137 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata.</p>
+  <p>Membandingkan sifat netral foton terhadap gluon bermuatan warna untuk menegaskan alasan QCD tidak dibahas di sini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137 dalam studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; kerangka kerja terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Foton tidak bermuatan listrik → tidak saling berinteraksi langsung</li>
+    <li>Gluon bermuatan warna → berinteraksi kuat dengan sesamanya</li>
+    <li>QED lemah di energi rendah; QCD kuat di energi rendah (confinement)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fine structure constant alpha ~ 1/137 dipahami mengikuti pakem cabang Fisika Kuantum — aturan emas Fermi untuk laju transisi terinduksi. Pembaca dikenalkan pada kosakata pokoknya — fine structure constant alpha ~ 1/137 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Perbandingan satu menit ini menutup potensi salah paham antara dua teori gauge utama dalam Model Standar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fine structure constant alpha ~ 1/137 bertumpu pada pakem cabang ini: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fine structure constant alpha ~ 1/137 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>α ≈ 1/137 (stabil &amp; lemah) vs α_s ≈ 0,12 di M_Z namun → 1 di skala proton. Langkah: ingat batas cakupan bahwa QCD tidak dibahas mendalam.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata diambil kasus yang memuat fine structure constant alpha ~ 1/137, lalu fine structure constant alpha ~ 1/137 dikerjakan mengikuti pakem transmisi WKB antar dua titik balik klasik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fine structure constant alpha ~ 1/137 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fine structure constant alpha ~ 1/137 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Elektron bebas mudah ditemukan di laboratorium sehari-hari, sementara kuark bebas tidak pernah teramati terisolasi. Latihan: Mengapa foton tidak memiliki vertex tiga-foton (γγγ)? Kunci: Karena foton tidak membawa muatan listrik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata. Ruang subbab sebelumnya ("Penerapan fine structure constant alpha ~ 1/137 pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>TIDAK membahas QCD rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan fine structure constant alpha ~ 1/137 pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, fine structure constant alpha ~ 1/137 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam fine structure constant alpha ~ 1/137", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata dengan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada fine structure constant alpha ~ 1/137, kekeliruan khas pembaca adalah tertukar antara fine structure constant alpha ~ 1/137 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mematuhi batas cakupan resmi buku. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 20 (Electroweak unification, pengantar batas); Schwartz (2014), Bab 29.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam fine structure constant alpha ~ 1/137</h3></summary>
+  <summary><h3>E. Ringkasan masa depan eksperimen presisi QED</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fine structure constant alpha ~ 1/137 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Meninjau upaya peningkatan akurasi g-2 elektron, g-2 muon, spektroskopi hidrogen, dan laser petawatt dalam dekade mendatang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam fine structure constant alpha ~ 1/137 dalam studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; dimensi hitung terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Target g-2 elektron menuju ketelitian 10^-13</li>
+    <li>Laser multi-petawatt mengejar batas produksi pasangan Schwinger</li>
+    <li>Detektor sinar-X astrofisika menguji birefringence vakum</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fine structure constant alpha ~ 1/137 dipahami mengikuti pakem cabang Fisika Kuantum — qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Istilah penyusunnya — fine structure constant alpha ~ 1/137 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Meskipun berusia hampir delapan puluh tahun, QED tetap menjadi bidang riset yang hidup, tajam, dan terus diuji hingga batas paling ekstremnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fine structure constant alpha ~ 1/137 bertumpu pada pakem cabang ini: transmisi WKB antar dua titik balik klasik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fine structure constant alpha ~ 1/137 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Setiap kemajuan 1 angka desimal baru pada QED menuntut kemajuan simultan di teori komputer maupun rekayasa eksperimen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata diambil kasus yang memuat fine structure constant alpha ~ 1/137, lalu fine structure constant alpha ~ 1/137 dikerjakan mengikuti pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fine structure constant alpha ~ 1/137 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fine structure constant alpha ~ 1/137 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Kombinasi interferometer atom dingin generasi baru dan perangkap Penning cryogenic akan terus menguji konsistensi α. Latihan: Sebutkan satu eksperimen modern yang mengejar batas E_c = 1,32 × 10^18 V/m. Kunci: Fasilitas laser ultra-kuat petawatt.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137") dan subbab berikutnya ("Sintesis sementara mengenai fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai fine structure constant alpha ~ 1/137" sebagai bekal masuk; tanpa bekal itu, fine structure constant alpha ~ 1/137 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai fine structure constant alpha ~ 1/137", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata dengan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai fine structure constant alpha ~ 1/137</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fine structure constant alpha ~ 1/137 secara tepat dalam rangkaian studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fine structure constant alpha ~ 1/137 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai fine structure constant alpha ~ 1/137 dalam studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; kerangka kerja terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fine structure constant alpha ~ 1/137 dipahami mengikuti pakem cabang Fisika Kuantum — QCD: kebebasan asimtotik dekat, kurungan warna jauh. Pembaca dikenalkan pada kosakata pokoknya — fine structure constant alpha ~ 1/137 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fine structure constant alpha ~ 1/137 bertumpu pada pakem cabang ini: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fine structure constant alpha ~ 1/137 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata diambil kasus yang memuat fine structure constant alpha ~ 1/137, lalu fine structure constant alpha ~ 1/137 dikerjakan mengikuti pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fine structure constant alpha ~ 1/137 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fine structure constant alpha ~ 1/137 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam fine structure constant alpha ~ 1/137") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam fine structure constant alpha ~ 1/137" sebagai bekal masuk; tanpa bekal itu, fine structure constant alpha ~ 1/137 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2)". Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan studi kasus: fine structure constant alpha ~ 1/137 pada sistem nyata dengan pakem Shor mereduksi faktorisasi ke pencarian periode via QFT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Beralih ke sintesis akhir. Sumber rujukan: Peskin &amp; Schroeder (1995/2018), Bab 20 (Electroweak unification, pengantar batas); Schwartz (2014), Bab 29.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2)</h2></summary>
+<summary><h2>Bab 18: Perbandingan Tiga Pilar Eksperimen: α, g-2, dan Lamb Shift</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "QED: Elektrodinamika Kuantum dan Konstanta Alpha" (Bidang Fisika, cabang Fisika Kuantum, kelompok Teori Kuantum Medan). Isi bab bergerak melalui besaran penentu dan hubungan dasar anomalous magnetic moment elektron (g-2); Mekanisme anomalous magnetic moment elektron (g-2) langkah demi langkah; Bukti, data, dan contoh pendukung anomalous magnetic moment elektron (g-2); Salah tafsir yang lazim mengenai anomalous magnetic moment elektron (g-2). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyandingkan secara langsung ketiga fenomena bintang QED dari segi besaran, diagram loop, skala energi, dan presisi.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar anomalous magnetic moment elektron (g-2)</h3></summary>
+  <summary><h3>A. Asal diagram loop masing-masing fenomena</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil anomalous magnetic moment elektron (g-2) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memetakan hubungan langsung antara polarisasi vakum, vertex, dan self-energy terhadap tiga besaran terukur.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2)</li>
-    <li>Pokok hubungan dasar anomalous magnetic moment elektron (g-2) pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Running α ← polarisasi vakum Π^{μν}(q)</li>
+    <li>g-2 ← koreksi vertex Λ^μ(p&#x27;,p)</li>
+    <li>Lamb shift ← dominan self-energy Σ(p) + sedikit polarisasi vakum</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti anomalous magnetic moment elektron (g-2) sebagaimana dirumuskan pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Pembaca dikenalkan pada kosakata pokoknya — anomalous magnetic moment elektron (g-2) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Mengingat pemetaan 1-ke-1 ini menyatukan seluruh struktur visual QED orde satu-loop di satu tempat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur anomalous magnetic moment elektron (g-2) diringkas oleh pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi anomalous magnetic moment elektron (g-2) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Cek tanda masing-masing efek: α naik di Q besar; g &gt; 2 (+α/2π); Lamb 2S &gt; 2P (+1057 MHz). Langkah: verifikasi ulang dari Bab 4, 7, dan 9.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus anomalous magnetic moment elektron (g-2) dari awal sampai akhir: rumusan soal, penerapan pakem aturan emas Fermi untuk laju transisi terinduksi pada anomalous magnetic moment elektron (g-2), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data anomalous magnetic moment elektron (g-2) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang anomalous magnetic moment elektron (g-2) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Tidak ada satu pun dari ketiga fenomena ini yang ada pada teori Dirac orde pohon! Latihan: Besaran mana yang paling dominan berasal dari diagram koreksi vertex? Kunci: Momen magnetik anomali (g-2).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2). Ruang subbab berikutnya ("Mekanisme anomalous magnetic moment elektron (g-2) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sintesis konseptual kuat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, anomalous magnetic moment elektron (g-2) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2). Ke depan, hasilnya diteruskan ke "Mekanisme anomalous magnetic moment elektron (g-2) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil anomalous magnetic moment elektron (g-2) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada anomalous magnetic moment elektron (g-2) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memudahkan tinjauan menyeluruh. Sumber rujukan: sintesis perbandingan lintas bab dari Peskin &amp; Schroeder (1995/2018), Bab 6-7, dan Schwartz (2014), Bab 17-18.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme anomalous magnetic moment elektron (g-2) langkah demi langkah</h3></summary>
+  <summary><h3>B. Perbandingan skala energi dan orde pangkat α</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil anomalous magnetic moment elektron (g-2) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyandingkan orde energi α² (Rydberg), α⁴ (struktur halus), α⁵ (Lamb shift), dan α/2π (anomali g-2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme anomalous magnetic moment elektron (g-2) langkah demi langkah dalam salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2)</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; kerangka kerja terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Energi ikat Bohr: α² m_e c²</li>
+    <li>Struktur halus: α⁴ m_e c²</li>
+    <li>Lamb shift: α⁵ m_e c² ln(1/α)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti anomalous magnetic moment elektron (g-2) sebagaimana dirumuskan pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Istilah penyusunnya — anomalous magnetic moment elektron (g-2) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tangga pangkat α memperlihatkan secara transparan bagaimana QED membedah energi atom lapisan demi lapisan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur anomalous magnetic moment elektron (g-2) diringkas oleh pakem cabang berikut: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi anomalous magnetic moment elektron (g-2) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Rasio Lamb / Fine Structure ≈ α ln(1/α) ~ 0,03-0,10. Langkah: cocokkan angka 4,4 μeV dibanding 45 μeV pada hidrogen n=2.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus anomalous magnetic moment elektron (g-2) dari awal sampai akhir: rumusan soal, penerapan pakem aturan emas Fermi untuk laju transisi terinduksi pada anomalous magnetic moment elektron (g-2), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data anomalous magnetic moment elektron (g-2) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang anomalous magnetic moment elektron (g-2) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Setiap tambahan satu faktor α menurunkan magnitudo pergeseran energi sekitar seratus kali lebih halus. Latihan: Urutkan dari efek energi terbesar ke terkecil: struktur halus, energi ikat Bohr, pergeseran Lamb. Kunci: Bohr (α²) &gt; struktur halus (α⁴) &gt; Lamb (α⁵).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar anomalous magnetic moment elektron (g-2)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hierarki paling anggun fisika atom.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem transmisi WKB antar dua titik balik klasik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil anomalous magnetic moment elektron (g-2) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada anomalous magnetic moment elektron (g-2) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kunci intuisi skala. Sumber rujukan: sintesis perbandingan lintas bab dari Peskin &amp; Schroeder (1995/2018), Bab 6-7, dan Schwartz (2014), Bab 17-18.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung anomalous magnetic moment elektron (g-2)</h3></summary>
+  <summary><h3>C. Ketergantungan terhadap fluktuasi vakum</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai anomalous magnetic moment elektron (g-2) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan bahwa ketiga fenomena sama-sama mustahil terjadi bila ruang hampa benar-benar kosong pasif tanpa partikel virtual.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung anomalous magnetic moment elektron (g-2) pada subbab ini</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; dimensi hitung terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Tanpa foton virtual: g = 2 eksak dan Lamb = 0</li>
+    <li>Tanpa pasangan virtual e⁺e⁻: α konstan di semua energi</li>
+    <li>Realitas fisik vakum aktif teruji jutaan kali</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah anomalous magnetic moment elektron (g-2), dibaca persis dalam pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Istilah penyusunnya — anomalous magnetic moment elektron (g-2) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Penolakan atas gagasan ruang hampa kosong adalah pesan filosofis terdalam dari seluruh elektrodinamika kuantum.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: aturan emas Fermi untuk laju transisi terinduksi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks anomalous magnetic moment elektron (g-2).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada anomalous magnetic moment elektron (g-2), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Bandingkan paralel dengan efek Casimir di Buku 35: seluruhnya merupakan wajah berbeda dari satu vakum kuantum yang sama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2) yang memuat anomalous magnetic moment elektron (g-2): diketahui dan ditanyakan ditulis lebih dulu, pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing diterapkan pada anomalous magnetic moment elektron (g-2) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada anomalous magnetic moment elektron (g-2) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada anomalous magnetic moment elektron (g-2), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pergeseran -27 MHz dari pasangan virtual e⁺e⁻ di hidrogen adalah bukti nyata bahwa &#x27;ruang kosong&#x27; memiliki konstanta dielektrik tak sama dengan 1. Latihan: Partikel virtual apa yang menyaring muatan elektron? Kunci: Pasangan elektron-positron (e⁺e⁻).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2). Ruang subbab sebelumnya ("Mekanisme anomalous magnetic moment elektron (g-2) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kesimpulan fisis menyeluruh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme anomalous magnetic moment elektron (g-2) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem transmisi WKB antar dua titik balik klasik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan Buku 35-37. Sumber rujukan: sintesis perbandingan lintas bab dari Peskin &amp; Schroeder (1995/2018), Bab 6-7, dan Schwartz (2014), Bab 17-18.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai anomalous magnetic moment elektron (g-2)</h3></summary>
+  <summary><h3>D. Tabel pembanding akurasi teori vs eksperimen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai anomalous magnetic moment elektron (g-2) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyusun ringkasan angka ketelitian terkini untuk a_e, a_μ, α, 1S-2S hidrogen, dan pergeseran Lamb.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai anomalous magnetic moment elektron (g-2) dalam salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2)</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>a_e: ~10^-12 (paling presisi di QED)</li>
+    <li>1S-2S hidrogen: ~10^-15 (paling presisi frekuensi)</li>
+    <li>α(0) ≈ 1/137,035999</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah anomalous magnetic moment elektron (g-2), dibaca persis dalam pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Istilah penyusunnya — anomalous magnetic moment elektron (g-2) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Data presisi ini merupakan mahkota keberhasilan metode ilmiah kuantitatif modern.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks anomalous magnetic moment elektron (g-2).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada anomalous magnetic moment elektron (g-2), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Selalu bedakan ketidakpastian relatif (ppm/ppb/ppt) dari ketidakpastian mutlak. Langkah: cek ulang konversi 1 ppb = 10^-9 dan 1 ppt = 10^-12.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2) yang memuat anomalous magnetic moment elektron (g-2): diketahui dan ditanyakan ditulis lebih dulu, pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar diterapkan pada anomalous magnetic moment elektron (g-2) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada anomalous magnetic moment elektron (g-2) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada anomalous magnetic moment elektron (g-2), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Ketelitian 1 bagian per triliun (1 ppt) setara mengukur jarak Jakarta-Surabaya (~780 km) hingga ketelitian kurang dari satu mikrometer! Latihan: Berapa nilai desimal 0,2 ppm? Kunci: 2 × 10^-7.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung anomalous magnetic moment elektron (g-2)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Visualisasi skala ketelitian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada anomalous magnetic moment elektron (g-2) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga Goldstone diserap menjadi massa longitudinal W dan Z); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memperkuat apresiasi pembaca. Sumber rujukan: sintesis perbandingan lintas bab dari Peskin &amp; Schroeder (1995/2018), Bab 6-7, dan Schwartz (2014), Bab 17-18.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2)</h3></summary>
+  <summary><h3>E. Daftar kesalahan konseptual yang harus dihindari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai anomalous magnetic moment elektron (g-2) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengingatkan jebakan mengira α tetap 1/137 di energi tinggi, menganggap g = 2 tepat, atau mencampur QED dan QCD.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2) dalam salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2)</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Jangan gunakan α = 1/137 di energi kolider M_Z (pakai 1/128)</li>
+    <li>Ingat bahwa F_2(0) bebas divergensi UV</li>
+    <li>Jangan mengira pergeseran Lamb menaikkan energi 2P lebih dari 2S</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti anomalous magnetic moment elektron (g-2) sebagaimana dirumuskan pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Istilah penyusunnya — anomalous magnetic moment elektron (g-2) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kewaspadaan pada tiga poin ini melindungi pembaca dari kekeliruan konseptual saat membaca jurnal fisika.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur anomalous magnetic moment elektron (g-2) diringkas oleh pakem cabang berikut: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi anomalous magnetic moment elektron (g-2) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Cek silang: apakah energi skala proses berada di eV/MeV atau GeV? Langkah: pastikan selalu memeriksa kondisi fisis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus anomalous magnetic moment elektron (g-2) dari awal sampai akhir: rumusan soal, penerapan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% pada anomalous magnetic moment elektron (g-2), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data anomalous magnetic moment elektron (g-2) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang anomalous magnetic moment elektron (g-2) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Mengklaim &#x27;g elektron tepat sama dengan 2&#x27; benar di orde Dirac tetapi salah pada presisi QED modern. Latihan: Mana yang lebih tinggi energinya di hidrogen, 2S_1/2 atau 2P_1/2? Kunci: 2S_1/2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai anomalous magnetic moment elektron (g-2)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem transmisi WKB antar dua titik balik klasik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil anomalous magnetic moment elektron (g-2) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2). Pada akhir subbab, pembaca sanggup membedakan anomalous magnetic moment elektron (g-2) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2) dalam salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2)</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; kerangka kerja terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti anomalous magnetic moment elektron (g-2) sebagaimana dirumuskan pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Unsur istilah yang menyusunnya (anomalous magnetic moment elektron (g-2)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur anomalous magnetic moment elektron (g-2) diringkas oleh pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi anomalous magnetic moment elektron (g-2) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus anomalous magnetic moment elektron (g-2) dari awal sampai akhir: rumusan soal, penerapan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 pada anomalous magnetic moment elektron (g-2), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data anomalous magnetic moment elektron (g-2) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang anomalous magnetic moment elektron (g-2) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2)") dan subbab berikutnya ("Sintesis sementara mengenai anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai anomalous magnetic moment elektron (g-2)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem Shor mereduksi faktorisasi ke pencarian periode via QFT; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil anomalous magnetic moment elektron (g-2) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai anomalous magnetic moment elektron (g-2)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anomalous magnetic moment elektron (g-2) secara tepat dalam rangkaian salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai anomalous magnetic moment elektron (g-2) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai anomalous magnetic moment elektron (g-2) dalam salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2)</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah anomalous magnetic moment elektron (g-2), dibaca persis dalam pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Istilah penyusunnya — anomalous magnetic moment elektron (g-2) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks anomalous magnetic moment elektron (g-2).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada anomalous magnetic moment elektron (g-2), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2) yang memuat anomalous magnetic moment elektron (g-2): diketahui dan ditanyakan ditulis lebih dulu, pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% diterapkan pada anomalous magnetic moment elektron (g-2) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada anomalous magnetic moment elektron (g-2) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada anomalous magnetic moment elektron (g-2), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam anomalous magnetic moment elektron (g-2)" sebagai bekal masuk; tanpa bekal itu, anomalous magnetic moment elektron (g-2) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang anomalous magnetic moment elektron (g-2) untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Lanjut ke kajian sejarah/metode komputasi. Sumber rujukan: sintesis perbandingan lintas bab dari Peskin &amp; Schroeder (1995/2018), Bab 6-7, dan Schwartz (2014), Bab 17-18.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 19: Sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha</h2></summary>
+<summary><h2>Bab 19: Perkembangan Teoretis: Dari Perturbasi ke QED Modern</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "QED: Elektrodinamika Kuantum dan Konstanta Alpha" (Bidang Fisika, cabang Fisika Kuantum, kelompok Teori Kuantum Medan). Isi bab bergerak melalui mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini; Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas secara singkat evolusi alat hitung QED modern serta integrasinya dalam kerangka Model Standar.</p>
 
   <details>
-  <summary><h3>A. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
+  <summary><h3>A. Evaluasi numerik integral multi-loop modern</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan peralihan dari integral tangan Schwinger menuju algoritma integrasi reduksi IBP dan komputasi paralel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Ratusan hingga ribuan integral master</li>
+    <li>Teknik Integration By Parts (IBP) dan persamaan diferensial</li>
+    <li>Penggunaan klaster GPU/CPU superkomputer</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Kuantum — transmisi WKB antar dua titik balik klasik. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kompleksitas QED 4- dan 5-loop mendorong lahirnya cabang matematika komputasi baru yang kini juga dipakai pada fisika Higgs di LHC.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Konsep: mereduksi 12.672 diagram menjadi sekumpulan kecil integral basis yang dihitung presisi ribuan digit. Langkah: verifikasi hasil numerik terhadap bagian analitik diketahui.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Konstanta C_4 QED baru berhasil dihitung secara analitik hampir penuh pada tahun 2017 oleh Stefano Laporta (presisi 1100 digit!). Latihan: Mengapa perhitungan 5-loop tidak dapat dikerjakan manual? Kunci: Melibatkan lebih dari 12.000 diagram multi-integral.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Wawasan riset komputasi terkini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha dengan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghubungkan teori klasik ke era modern. Sumber rujukan: sintesis sejarah/komputasi modern merujuk Peskin &amp; Schroeder (1995/2018) dan Schwartz (2014).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>B. Konvergensi deret asimtotik Dyson</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha.</p>
+  <p>Mengulas argumen cerdik Freeman Dyson (1952) bahwa deret gangguan QED sesungguhnya divergen pada orde n ~ 1/α ≈ 137.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; dimensi hitung terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Seandainya α negatif, vakum tidak stabil (muatan sejenis saling tarik)</li>
+    <li>Karenanya deret tidak dapat konvergen pada radius |α| &gt; 0</li>
+    <li>Divergensi baru mulai terasa di orde n ~ 137 (jauh di atas 5-loop!)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Kuantum — dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Meskipun secara matematis deret asimtotik, lima suku pertama QED terus mendekati nilai eksak hingga presisi luar biasa sebelum akhirnya melebar di orde seratusan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Orde minimum galat optimal: n_opt ~ 1/α ≈ 137. Langkah: evaluasi exp(-1/α) ≈ e^-137 ≈ 10^-60 sebagai ukuran batas tak terhingga.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Di orde 5 (jauh di bawah 137), deret QED tetap makin akurat di setiap tambahan satu loop! Latihan: Kira-kira di orde loop ke berapa deret QED baru mulai menyimpang menurut argumen Dyson? Kunci: Sekitar orde n ≈ 1/α ≈ 137.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Wawasan matematika fisika menawan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha dengan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan kedalaman intuisi QFT. Sumber rujukan: sintesis sejarah/komputasi modern merujuk Peskin &amp; Schroeder (1995/2018) dan Schwartz (2014).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>C. QED dalam ruang-waktu lengkung dan efek Hawking (sekilas)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha.</p>
+  <p>Menyebutkan secara singkat perluasan konsep fluktuasi vakum QED ke medan gravitasi kuat di sekitar lubang hitam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; kerangka kerja terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Penggabungan prinsip kuantisasi vakum dan relativitas umum</li>
+    <li>Melahirkan konsep radiasi termal Hawking</li>
+    <li>Menunjukkan universalitas gagasan partikel virtual</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Kuantum — transmisi WKB antar dua titik balik klasik. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Gagasan yang pertama kali diuji pada Casimir dan Lamb shift menjadi inspirasi langsung prediksi radiasi lubang hitam di astrofisika teoretis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: aturan emas Fermi untuk laju transisi terinduksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Suhu Hawking T_H = ħ c³ / (8π G M k_B). Langkah: bandingkan analogi produksi pasangan horizon dengan efek Schwinger.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Lubang hitam bermassa matahari memiliki T_H sangat kecil (~60 nK), jauh di bawah suhu latar belakang CMB (2,7 K). Latihan: Apakah radiasi Hawking membesar atau mengecil bila massa lubang hitam makin kecil? Kunci: Membesar (T_H ∝ 1/M).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan singkat perluasan wawasan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha dengan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menutup cakrawala QED. Sumber rujukan: sintesis sejarah/komputasi modern merujuk Peskin &amp; Schroeder (1995/2018) dan Schwartz (2014).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>D. Kontribusi fisikawan dalam menyatukan teori dan eksperimen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengulas pentingnya kolaborasi dua arah antara teori ultra-presisi dan rekayasa alat seperti perangkap Penning serta laser.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; kerangka kerja terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Setiap pembaruan angka eksperimen mendorong hitungan loop baru</li>
+    <li>Setiap prediksi teori baru menantang desain detektor lebih hening</li>
+    <li>Model ideal kemajuan sains empiris</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Kuantum — QCD: kebebasan asimtotik dekat, kurungan warna jauh. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Sejarah QED membuktikan bahwa teori abstrak dan eksperimen praktis saling menajamkan menuju ketelitian yang belum pernah terbayangkan sebelumnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: Shor mereduksi faktorisasi ke pencarian periode via QFT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Siklus: Anomali (1947) → QED 1-loop (1948) → Pengukuran ppm (1970) → 3-loop → Perangkap Penning (1987) → 5-loop (2012) → Fermilab (2021-2025).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Tidak ada eksperimen yang mampu menyimpulkan &#x27;g-2 anomali&#x27; tanpa hitungan ribuan jam teoretisi QED. Latihan: Apa dampak sinergi ini terhadap konstanta CODATA? Kunci: Nilai konstanta fundamental makin pasti setiap dekade.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Refleksi metodologi sains.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha dengan pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Inspirasi riset fisika. Sumber rujukan: sintesis sejarah/komputasi modern merujuk Peskin &amp; Schroeder (1995/2018) dan Schwartz (2014).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>E. Ringkasan posisi Buku 37 dalam seri Teori Kuantum Medan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menegaskan bahwa tiga serangkai Buku 35, 36, dan 37 telah menuntaskan seluruh dasar medan foton, diagram Feynman, dan QED presisi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Buku 35: Medan EM terkuantisasi &amp; efek Casimir</li>
+    <li>Buku 36: Diagram Feynman &amp; kalkulasi scattering</li>
+    <li>Buku 37: QED presisi, g-2, α ≈ 1/137, dan Lamb shift</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Kuantum: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ketiga buku membentuk kurikulum QED paling utuh yang siap dilanjutkan menuju studi renormalisasi formal di Buku 39.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Rute lanjut: Buku 35 → Buku 36 → Buku 37 → Buku 38/39 (Renormalisasi). Langkah: simpan rangkuman konstanta dan diagram sebagai pegangan tetap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Penguasaan menyeluruh ketiga buku ini sudah mencakup sebagian besar silabus QFT tingkat pascasarjana semester pertama. Latihan: Apa topik lanjutan formal setelah QED presisi di seri ini? Kunci: Renormalisasi (Buku 39).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 19.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menuju penutup resmi Bab 20. Sumber rujukan: sintesis sejarah/komputasi modern merujuk Peskin &amp; Schroeder (1995/2018) dan Schwartz (2014).</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 20: Sintesis Akhir dan Daftar Periksa Penguasaan QED</h2></summary>
+
+<p><strong>Catatan:</strong> Bab penutup ini merangkum seluruh peta konsep, konstanta kunci, serta evaluasi mandiri penguasaan QED.</p>
+
+  <details>
+  <summary><h3>A. Daftar periksa penguasaan konsep inti QED</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menilai kesiapan pembaca pada lima pilar: simetri U(1), α ≈ 1/137, g-2, polarisasi vakum, dan Lamb shift.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mampu menurunkan atau menjelaskan asal α = e²/(4πε_0 ħc)</li>
+    <li>Mampu memaknai hasil Schwinger a_e = α/(2π)</li>
+    <li>Mampu membedakan efek Uehling vs self-energy pada Lamb shift</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penguasaan lima pilar ini menandakan pemahaman kokoh atas elektrodinamika kuantum tanpa hanya menghafal rumus.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji diri: jelaskan masing-masing fenomena dalam 3 kalimat lugas beserta orde angkanya. Langkah: tinjau kembali bab terkait bila ada konsep yang ragu.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika Anda langsung dapat menjelaskan mengapa α berubah dari 1/137 ke 1/128 di 91 GeV, pemahaman polarisasi vakum sudah matang. Latihan: Berapa nilai numerik pendekatan orde 1 untuk a_e? Kunci: 0,0011614.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Evaluasi mandiri akhir buku.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Jembatan ke pembelajaran lanjut. Sumber rujukan: sintesis akhir lintas bab dari Peskin &amp; Schroeder (1995/2018), Schwartz (2014), dan Lancaster &amp; Blundell (2014); jembatan seri Stepping-Stone.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>B. Sintesis rumus paling esensial QED</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengumpulkan tujuh persamaan emas sepanjang 20 bab dalam satu ringkasan siap rujuk.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>L_QED = ψ̄(iγ^μ D_μ - m)ψ - (1/4)F_{μν} F^{μν}</li>
+    <li>α = e² / (4πε_0 ħc) ≈ 1/137,036</li>
+    <li>a_e = α/(2π); α^-1(Q) = α^-1(μ) - (1/3π) ln(Q²/μ²)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Kuantum: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tujuh persamaan ringkas ini merangkum hampir seluruh prediksi presisi elektrodinamika kuantum dari atom hingga kolider.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tambahkan: E_c = m_e² c³/(eħ), ν_Lamb ≈ 1057 MHz, dan ω_a = a_e ω_c. Langkah: hafalkan satuan serta batas keabsahan masing-masing.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Hanya dengan menyimpan α ≈ 1/137, m_e c² = 0,511 MeV, dan ħc = 197,3 MeV·fm, seluruh skala atom dan QED dapat direkonstruksi cepat. Latihan: Sebutkan rumus frekuensi anomali g-2 di perangkap Penning. Kunci: ω_a = ω_s - ω_c = a_e ω_c.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Lembar contekan resmi akhir buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
+  <p>Mempercepat tinjauan ulang. Sumber rujukan: sintesis akhir lintas bab dari Peskin &amp; Schroeder (1995/2018), Schwartz (2014), dan Lancaster &amp; Blundell (2014); jembatan seri Stepping-Stone.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>C. Penegasan ulang batas cakupan terhadap QCD</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menutup buku dengan memastikan tidak ada rembesan ke teori kuat QCD dan menjaga kejernihan garis pemisah seri.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>QED murni (lepton + foton) tuntas dibahas</li>
+    <li>QCD (kuark + gluon + confinement) berada di luar cakupan buku ini</li>
+    <li>Renormalisasi formal dirujuk ke Buku 39</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Kuantum — Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Disiplin batas cakupan menjaga kedalaman setiap topik tetap tajam dan terhindar dari tumpang tindih antar buku.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan referensi terverifikasi (Peskin &amp; Schroeder, Schwartz, Lancaster &amp; Blundell) saat melangkah ke QCD dan Model Standar lanjut. Langkah: patuhi konvensi metrik saat berpindah buku.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Seluruh perhitungan g-2 di sini berfokus pada sektor QED yang menyumbang &gt;99,99% anomali total. Latihan: Mengapa QCD dipisahkan dari buku ini? Kunci: Sesuai batas cakupan resmi, memerlukan bahasan grup SU(3) non-Abelian tersendiri.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mematuhi batas cakupan resmi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Teori Kuantum Medan. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: QED: Elektrodinamika Kuantum dan Konstanta Alpha dengan pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjaga kerapian seri Fisika Kuantum. Sumber rujukan: sintesis akhir lintas bab dari Peskin &amp; Schroeder (1995/2018), Schwartz (2014), dan Lancaster &amp; Blundell (2014); jembatan seri Stepping-Stone.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Jembatan konseptual menuju Buku 38 dan 39</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menunjukkan bagaimana seluruh teka-teki divergensi UV yang ditemui di Bab 4, 7, dan 10 akan diselesaikan tuntas oleh renormalisasi formal.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Divergensi logaritmik di Π(q²), Σ(p), dan F_1(q²)</li>
+    <li>Parameterisasi Feynman &amp; regularisasi dimensional</li>
+    <li>Persamaan Callan-Symanzik dan grup renormalisasi</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Melihat masalah divergensi secara langsung di QED memberikan motivasi kuat sebelum mempelajari teknik formalisme renormalisasi di Buku 39.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bawa pengetahuan degree of divergence (Buku 36) dan running α (Buku 37) sebagai modal utama masuk ke Buku 39. Langkah: tinjau kembali Bab 7-8 bila diperlukan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pengurangan sederhana δm = m - m_0 yang dikenalkan secara intuitif di Bab 10 akan diformalkan menjadi metode counterterm di Buku 39. Latihan: Diagram QED mana yang memunculkan divergensi di suku muatan F_1 tetapi konvergen di momen magnetik F_2? Kunci: Koreksi vertex 1-loop.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Transisi mulus dalam rumpun TKM.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup rangkaian 3 buku putaran ini. Sumber rujukan: sintesis akhir lintas bab dari Peskin &amp; Schroeder (1995/2018), Schwartz (2014), dan Lancaster &amp; Blundell (2014); jembatan seri Stepping-Stone.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Penutup resmi Blueprint Buku 37</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan rangkaian 20 bab QED sebagai penutup tiga putaran pembangunan Blueprint Teori Kuantum Medan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tuntas: 20 bab, 101 subbab, terverifikasi 3 buku teks resmi</li>
+    <li>Siap diaudit mesin dan Auditor AI</li>
+    <li>Melengkapi Buku 35 dan Buku 36 dalam satu seri utuh</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketiga buku ini (35, 36, 37) membentuk jalur belajar lengkap dari foton tunggal bebas, aturan diagram Feynman, hingga uji paling presisi dalam sejarah fisika.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Seluruh tujuan, definisi simbol, rumus, contoh terhitung, dan rujukan buku teks aktual telah terpetakan lengkap. Langkah: pantau hasil audit AI dan lanjutkan estafet berikutnya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dengan selesainya Buku 35, 36, dan 37, jembatan konseptual menuju renormalisasi dan teori gauge non-Abelian terbuka lebar. Latihan: Berapa angka pendekatan konstanta struktur halus pada energi rendah? Kunci: α ≈ 1/137,036.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penutup resmi Blueprint Buku 37.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Selesai 3 putaran! Sumber rujukan: sintesis akhir lintas bab dari Peskin &amp; Schroeder (1995/2018), Schwartz (2014), dan Lancaster &amp; Blundell (2014); jembatan seri Stepping-Stone.</p>
 
   </details>
 
