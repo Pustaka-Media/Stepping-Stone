@@ -1,5 +1,5 @@
 <h1>Spektroskopi IR dan Raman: Vibrasi dan Sidik Jari Molekul</h1>
-<p><em>Cetak biru struktur buku (21 bab, 106 subbab) — 03. FISIKA / Fisika Atom, Molekul, dan Optik / Spektroskopi</em></p>
+<p><em>Cetak biru struktur buku (20 bab, 101 subbab) — 03. FISIKA / Fisika Atom, Molekul, dan Optik / Spektroskopi</em></p>
 <p>Blueprint ini memetakan panduan lengkap spektroskopi vibrasi inframerah (IR/FTIR/ATR/NIR) dan hamburan Raman (dispersif, FT-Raman, resonansi, SERS, TERS, SORS), mencakup mode normal, simetri grup titik, interpretasi gugus fungsi dan daerah sidik jari, analisis kuantitatif, aplikasi polimer/mikroplastik, farmasi, grafena/nanomaterial, biologi, seni, forensik, pemecahan masalah, hingga tabel rujukan cepat dan daftar periksa mutu.</p>
 
 <h2>Daftar Bab Buku 44</h2>
@@ -48,8 +48,8 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membedakan cakupan Buku 44 dari dua buku pendahulunya.</p>
   <h4>Poin bahasan</h4><p>Buku 44 mendalami mode normal, grup titik simetri, FTIR/ATR, instrumen Raman/SERS, interpretasi gugus fungsi dan daerah sidik jari, polimer, farmasi, hingga karakterisasi karbon/nanomaterial (Skoog dkk., 2018, Bab 16–18; Banwell &amp; McCash, 1994, Bab 3–4). Teori Einstein/Beer tetap di Buku 42; transisi elektronik di Buku 43.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pembagian rumpun: Dasar (42), UV-Vis (43), IR &amp; Raman (44).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Arahkan topik transisi π→π* ke Buku 43 dan fokuskan Buku 44 pada dμ/dQ serta dα/dQ (Hollas, 2004, Bab 6).</p>
+  <h4>Definisi &amp; notasi</h4><p>Peta cakupan tiga buku rumpun Spektroskopi: Buku 42 (teori dasar dan transisi), Buku 43 (transisi elektronik UV-Vis), dan Buku 44 (vibrasi dμ/dQ untuk IR serta dα/dQ untuk Raman).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pisahkan pertanyaan riset yang melibatkan transisi elektronik (arahkan ke Buku 43). 2. Periksa syarat aktivitas vibrasi IR (dμ/dQ ≠ 0) dan Raman (dα/dQ ≠ 0) untuk mode normal target. 3. Pilih buku dan bab acuan yang sesuai (Hollas, 2004, Bab 6).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Perbandingan pita D dan G grafena di Raman termasuk Buku 44; aturan Woodward–Fieser diena termasuk Buku 43. Latihan: Tentukan buku mana yang membahas plot Tauc semikonduktor.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulang penurunan penuh distribusi Boltzmann.</p>
   <h4>Keterkaitan</h4><p>Menjaga kerapian struktur seri Spektroskopi.</p>
@@ -74,11 +74,11 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menimbang faktor sampel, air, fluoresensi, dan biaya.</p>
   <h4>Poin bahasan</h4><p>IR/FTIR unggul dalam kecepatan, pustaka spektra luas, dan kebal fluoresensi; Raman unggul untuk sampel berair, tanpa preparasi (lewat kaca/plastik), dan pita kisi rendah (&lt;400 cm⁻¹) (Skoog dkk., 2018, Bab 16–18).</p>
-  <h4>Definisi &amp; notasi</h4><p>Sensitivitas; gangguan air vs gangguan fluoresensi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sensitivitas batas deteksi, selektivitas gugus fungsi, interferensi pita serapan O–H air pada IR, serta latar belakang fluoresensi elektronik pada Raman.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi fase sampel, keberadaan air, dan risiko fluoresensi sebelum memilih IR atau Raman (Skoog dkk., 2018, Bab 18).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sampel obat berfluoresensi kuat pada 532 nm sebaiknya diukur dengan laser Raman 785/1064 nm atau dialihkan ke ATR-FTIR. Latihan: Kapan ATR-FTIR lebih unggul daripada Raman?</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan uji destruksi unsur ICP/AAS.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar pohon keputusan pemilihan metode di Bab 19.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar pohon keputusan pemilihan metode di Bab 16D.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan potensi pembakaran sampel gelap oleh fokus laser Raman berdaya tinggi.</p>
   </details>
   <details>
@@ -99,13 +99,13 @@
   <p><strong>Catatan:</strong> Enam langkah sistematis membaca spektrum senyawa tak dikenal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengikuti alur pembacaan dari daerah gugus fungsi ke sidik jari.</p>
-  <h4>Poin bahasan</h4><p>Tahapan: (1) cek kualitas baseline &amp; kontaminan air/CO_2, (2) periksa daerah &gt;1500 cm⁻¹ (regangan X–H, rangkap tiga, rangkap dua), (3) periksa daerah sidik jari 1500–400 cm⁻¹, (4) cocokkan IR dengan Raman bila tersedia, (5) bandingkan basis data NIST, (6) verifikasi dengan data lain (MS/NMR/UV) (Skoog dkk., 2018, Bab 16).</p>
+  <h4>Poin bahasan</h4><p>Tahapan: (1) cek kualitas baseline &amp; kontaminan air/CO<sub>2</sub>, (2) periksa daerah &gt;1500 cm⁻¹ (regangan X–H, rangkap tiga, rangkap dua), (3) periksa daerah sidik jari 1500–400 cm⁻¹, (4) cocokkan IR dengan Raman bila tersedia, (5) bandingkan basis data NIST, (6) verifikasi dengan data lain (MS/NMR/UV) (Skoog dkk., 2018, Bab 16).</p>
   <h4>Definisi &amp; notasi</h4><p>Daerah gugus fungsi vs daerah sidik jari.</p>
   <h4>Rumus &amp; prosedur</h4><p>Terapkan urutan ini secara disiplin tanpa langsung menebak satu puncak tunggal di bawah 1000 cm⁻¹ (Skoog dkk., 2018, Bab 16).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Puncak tajam kuat di 1715 cm⁻¹ tanpa pita lebar 2500–3300 cm⁻¹ mengarah pada keton/aldehida/ester bukan asam karboksilat. Latihan: Apa langkah pertama sebelum menginterpretasi pita 2349 cm⁻¹? (cek kontaminasi CO_2 udara).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Puncak tajam kuat di 1715 cm⁻¹ tanpa pita lebar 2500–3300 cm⁻¹ mengarah pada keton/aldehida/ester bukan asam karboksilat. Latihan: Apa langkah pertama sebelum menginterpretasi pita 2349 cm⁻¹? (cek kontaminasi CO<sub>2</sub> udara).</p>
   <h4>Batas Cakupan</h4><p>Pendekatan manual harus dikonfirmasi dengan pustaka spektra standar.</p>
-  <h4>Keterkaitan</h4><p>Menjadi kerangka kerja praktis bagi Bab 12–16.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan pita pengganggu uap air (3500–3900 dan 1300–1900 cm⁻¹) dan CO_2 (2349 dan 667 cm⁻¹).</p>
+  <h4>Keterkaitan</h4><p>Menjadi kerangka kerja praktis bagi Bab 7–14.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pita pengganggu uap air (3500–3900 dan 1300–1900 cm⁻¹) dan CO<sub>2</sub> (2349 dan 667 cm⁻¹).</p>
   </details>
 </details>
 
@@ -120,7 +120,7 @@
   <h4>Poin bahasan</h4><p>ν̃ = (1/2πc)√(k/μ); makin kaku ikatan (rangkap 3 &gt; 2 &gt; 1) dan makin kecil massa tereduksi μ, makin tinggi ν̃ (Banwell &amp; McCash, 1994, Bab 3).</p>
   <h4>Definisi &amp; notasi</h4><p>k (N/m); μ = m_1 m_2 / (m_1 + m_2) (kg).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan posisi C≡C (~2150 cm⁻¹), C=C (~1650 cm⁻¹), dan C–C (~1100 cm⁻¹) untuk memverifikasi peran k (Banwell &amp; McCash, 1994, Bab 3).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pergantian H (1 sma) ke D (2 sma) pada ikatan O–H menggandakan μ sehingga ν̃ turun dengan faktor ~1/√2 (3600 → ~2600 cm⁻¹). Latihan: Bandingkan ν̃ regangan C–H vs C–F.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pergantian H (1 sma) ke D (2 sma) pada ikatan O–H menaikkan massa tereduksi dari μ<sub>OH</sub> = 16/17 ≈ 0,941 sma menjadi μ<sub>OD</sub> = 32/18 ≈ 1,778 sma (faktor 1,89×), sehingga frekuensi turun dengan rasio √(0,941/1,778) ≈ 0,728 (3600 → ~2620 cm⁻¹). Latihan: Bandingkan ν̃ regangan C–H vs C–F.</p>
   <h4>Batas Cakupan</h4><p>Pendekatan osilator dua-atom terisolasi mengabaikan kopling mekanis antar-ikatan.</p>
   <h4>Keterkaitan</h4><p>Memperdalam konsep vibrasi dasar Buku 42.</p>
   <h4>Kesalahan umum</h4><p>Mengira perubahan atom berat seperti Cl→Br menurunkan frekuensi sekuat perubahan orde ikatan.</p>
@@ -135,18 +135,18 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan urutan energi umum: ν_as &gt; ν_s &gt; δ &gt; ω/τ/ρ pada gugus metilen –CH_2– (Skoog dkk., 2018, Bab 16).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Gugus –CH_2– menunjukkan regangan asimetris (~2925 cm⁻¹), regangan simetris (~2855 cm⁻¹), dan tekukan gunting (~1465 cm⁻¹). Latihan: Mengapa energi tekukan lebih rendah dari regangan?</p>
   <h4>Batas Cakupan</h4><p>Pada cincin kaku, istilah mode ring breathing sering digunakan.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan analisis gugus hidrokarbon di Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan analisis gugus hidrokarbon di Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Mencampur notasi ν (bilangan gelombang) dengan simbol mode regangan.</p>
   </details>
   <details>
   <summary><h3>C. Efek Resonansi Fermi dan Kopling Vibrasi</h3></summary>
   <p><strong>Catatan:</strong> Munculnya dua puncak kuat tak terduga akibat resonansi kebetulan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengenali pasangan puncak Fermi seperti pada CO_2 dan aldehida.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali pasangan puncak Fermi seperti pada CO<sub>2</sub> dan aldehida.</p>
   <h4>Poin bahasan</h4><p>Resonansi Fermi terjadi bila suatu pita fundamental memiliki energi dan simetri sama dengan overtone atau kombinasi lain; kedua tingkat saling menolak energi dan berbagi intensitas (Banwell &amp; McCash, 1994, Bab 3).</p>
   <h4>Definisi &amp; notasi</h4><p>Pasangan Fermi doublet.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa apakah frekuensi overtone/kombinasi ≈ 2 × mode rendah dekat dengan satu pita fundamental bersimetri sama (Banwell &amp; McCash, 1994, Bab 3).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada Raman CO_2, regangan simetris (~1330 cm⁻¹) beresonansi dengan 2× tekukan (2×667 = 1334 cm⁻¹) menghasilkan doublet 1285 dan 1388 cm⁻¹; pada aldehida C–H menghasilkan doublet 2720/2820 cm⁻¹ (NIST, 2025). Latihan: Mengapa doublet aldehida penting membedakannya dari keton?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada Raman CO<sub>2</sub>, regangan simetris (~1330 cm⁻¹) beresonansi dengan 2× tekukan (2×667 = 1334 cm⁻¹) menghasilkan doublet 1285 dan 1388 cm⁻¹; pada aldehida C–H menghasilkan doublet 2720/2820 cm⁻¹ (NIST, 2025). Latihan: Mengapa doublet aldehida penting membedakannya dari keton?</p>
   <h4>Batas Cakupan</h4><p>Tidak berlaku jika kedua tingkat memiliki simetri berbeda.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan anomali puncak ganda yang kerap membingungkan pemula.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan doublet Fermi aldehida berasal dari dua gugus fungsi berbeda.</p>
@@ -187,10 +187,10 @@
   <p><strong>Catatan:</strong> Identitas E, sumbu rotasi C_n, bidang cermin σ, inversi i, dan rotasi tak wajar S_n.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menentukan seluruh elemen simetri molekul kecil.</p>
-  <h4>Poin bahasan</h4><p>Klasifikasi geometri molekul ditentukan oleh himpunan operasi simetri yang membentuk grup titik (seperti C_2v, C_3v, D_2h, D_∞h, T_d) (Banwell &amp; McCash, 1994, Bab 4).</p>
+  <h4>Poin bahasan</h4><p>Klasifikasi geometri molekul ditentukan oleh himpunan operasi simetri yang membentuk grup titik (seperti C<sub>2v</sub>, C_3v, D_2h, D_∞h, T_d) (Banwell &amp; McCash, 1994, Bab 4).</p>
   <h4>Definisi &amp; notasi</h4><p>Sumbu utama C_n (n terbesar); σ_v, σ_h, σ_d; pusat inversi i.</p>
   <h4>Rumus &amp; prosedur</h4><p>Identifikasi sumbu utama terlebih dahulu, lalu periksa keberadaan σ_h, C_2 tegak lurus, dan i (Banwell &amp; McCash, 1994, Bab 4).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: H_2O memiliki E, C_2, σ_v, σ_v' (grup C_2v); NH_3 adalah C_3v; CO_2 adalah D_∞h; CH_4 adalah T_d. Latihan: Tentukan grup titik molekul BF_3 dan SO_2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: H<sub>2</sub>O memiliki E, C_2, σ_v, σ_v' (grup C<sub>2v</sub>); NH_3 adalah C_3v; CO<sub>2</sub> adalah D_∞h; CH_4 adalah T_d. Latihan: Tentukan grup titik molekul BF_3 dan SO_2.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulas penurunan matematis teorema ortogonalitas besar.</p>
   <h4>Keterkaitan</h4><p>Prasyarat langsung penggunaan tabel karakter di subbab berikut.</p>
   <h4>Kesalahan umum</h4><p>Melewatkan operasi inversi i saat mengklasifikasikan molekul planar seperti benzena atau etena.</p>
@@ -203,20 +203,20 @@
   <h4>Poin bahasan</h4><p>Suatu mode vibrasi aktif IR jika transformasi simetrinya sama dengan x, y, atau z; aktif Raman jika sama dengan fungsi kuadratik (x², y², z², xy, xz, yz) (Banwell &amp; McCash, 1994, Bab 4).</p>
   <h4>Definisi &amp; notasi</h4><p>Representasi tereduksi Γ_3N; representasi tak tereduksi (irrep).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung karakter Γ_3N, reduksi menjadi irrep, kurangkan Γ_trans (x,y,z) dan Γ_rot (R_x,R_y,R_z) untuk mendapatkan Γ_vib (Banwell &amp; McCash, 1994, Bab 4).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk H_2O (C_2v), Γ_vib = 2A_1 + B_2; ketiganya aktif di IR dan Raman sekaligus. Latihan: Uji keaktifan IR dan Raman untuk mode A_1g, A_1u, dan E_u pada grup D_2h.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk H<sub>2</sub>O (C<sub>2v</sub>), Γ_vib = 2A_1 + B_2; ketiganya aktif di IR dan Raman sekaligus. Latihan: Uji keaktifan IR dan Raman untuk mode A_1g, A_1u, dan E_u pada grup D_2h.</p>
   <h4>Batas Cakupan</h4><p>Hanya menyajikan alur kerja operasional pada molekul kecil.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan secara rigor aturan kasar Buku 42.</p>
   <h4>Kesalahan umum</h4><p>Lupa mengurangkan 3 mode translasi dan 3 mode rotasi dari Γ_3N.</p>
   </details>
   <details>
-  <summary><h3>C. Prediksi Jumlah Pita Aktif pada Molekul D_∞h vs C_2v</h3></summary>
-  <p><strong>Catatan:</strong> Studi banding CO_2, H_2O, dan CCl_4.</p>
+  <summary><h3>C. Prediksi Jumlah Pita Aktif pada Molekul D_∞h vs C<sub>2v</sub></h3></summary>
+  <p><strong>Catatan:</strong> Studi banding CO<sub>2</sub>, H<sub>2</sub>O, dan CCl_4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mencocokkan prediksi simetri terhadap spektrum eksperimen.</p>
-  <h4>Poin bahasan</h4><p>Pada CO_2 (D_∞h), dari 4 mode normal, 2 aktif IR (ν_as, tekukan degenerat) dan hanya 1 aktif Raman (ν_s); pada H_2O (C_2v), ketiga mode aktif di kedua teknik (Banwell &amp; McCash, 1994, Bab 4).</p>
+  <h4>Poin bahasan</h4><p>Pada CO<sub>2</sub> (D_∞h), dari 4 mode normal, 2 aktif IR (ν_as, tekukan degenerat) dan hanya 1 aktif Raman (ν_s); pada H<sub>2</sub>O (C<sub>2v</sub>), ketiga mode aktif di kedua teknik (Banwell &amp; McCash, 1994, Bab 4).</p>
   <h4>Definisi &amp; notasi</h4><p>Degenerasi ganda E (2 mode pada satu frekuensi).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan jumlah puncak eksperimen terhadap prediksi irrep untuk memverifikasi geometri molekul (misal linear vs bengkok) (Hollas, 2004, Bab 6).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Molekul AB_2 yang menunjukkan 3 pita berimpit di IR dan Raman pasti berbentuk bengkok (C_2v), bukan linear. Latihan: Berapa mode fundamental CCl_4 (T_d) yang aktif IR vs Raman?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Molekul AB_2 yang menunjukkan 3 pita berimpit di IR dan Raman pasti berbentuk bengkok (C<sub>2v</sub>), bukan linear. Latihan: Berapa mode fundamental CCl_4 (T_d) yang aktif IR vs Raman?</p>
   <h4>Batas Cakupan</h4><p>Pita kombinasi atau resonansi Fermi dapat menambah jumlah puncak teramati di luar prediksi dasar.</p>
   <h4>Keterkaitan</h4><p>Menunjukkan kekuatan diagnostik vibrasi dalam kimia struktural.</p>
   <h4>Kesalahan umum</h4><p>Mengira satu mode terdegenerasi ganda menghasilkan dua puncak terpisah pada molekul simetris.</p>
@@ -226,8 +226,8 @@
   <p><strong>Catatan:</strong> Penerapan praktis membedakan isomer geometri alkena dan kompleks logam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membedakan isomer cis (tanpa i) dan trans (memiliki i).</p>
-  <h4>Poin bahasan</h4><p>Pada 1,2-dikloroetena, isomer trans (C_2h) memiliki pusat inversi sehingga puncak IR dan Raman terpisah; isomer cis (C_2v) tidak memiliki i sehingga puncak banyak yang berimpit (Banwell &amp; McCash, 1994, Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4><p>Pusat inversi i; simetri C_2h vs C_2v.</p>
+  <h4>Poin bahasan</h4><p>Pada 1,2-dikloroetena, isomer trans (C_2h) memiliki pusat inversi sehingga puncak IR dan Raman terpisah; isomer cis (C<sub>2v</sub>) tidak memiliki i sehingga puncak banyak yang berimpit (Banwell &amp; McCash, 1994, Bab 4).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pusat inversi i; simetri C_2h vs C<sub>2v</sub>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan posisi regangan C=C (~1600–1650 cm⁻¹): kuat di Raman dan hampir hilang di IR untuk trans-disubstitusi simetris (Banwell &amp; McCash, 1994, Bab 4).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada kompleks cis-[PtCl_2(NH_3)_2] (cisplatin), tampak 2 pita regangan Pt–Cl di IR, sedangkan trans-[PtCl_2(NH_3)_2] hanya menunjukkan 1 pita IR. Latihan: Mana yang memiliki lebih banyak puncak IR: cis- atau trans-2-butena?</p>
   <h4>Batas Cakupan</h4><p>Membutuhkan sampel isomer cukup murni untuk hasil konklusif.</p>
@@ -244,7 +244,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan spektrum fase gas/larutan encer terhadap fase padat untuk memisahkan efek kisi dari struktur molekul intrinsik (Hollas, 2004, Bab 6).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Ion NO_3⁻ atau CO_3²⁻ yang simetris planar (D_3h) dapat membelah pita degeneratnya di dalam kristal karbonat. Latihan: Di wilayah bilangan gelombang mana mode vibrasi kisi kristal (fonon) muncul?</p>
   <h4>Batas Cakupan</h4><p>Analisis faktor grup penuh berada di cabang fisika zat padat.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan analisis polimorfisme farmasi di Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan analisis polimorfisme farmasi di Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan pemecahan pita kristal dengan keberadaan dua isomer molekul berbeda.</p>
   </details>
 </details>
@@ -295,27 +295,27 @@
   <summary><h3>D. Attenuated Total Reflectance (ATR-FTIR)</h3></summary>
   <p><strong>Catatan:</strong> Teknik sampling tercepat tanpa preparasi pelet.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung kedalaman penetrasi gelombang evanescent d_p.</p>
-  <h4>Poin bahasan</h4><p>Saat berkas IR memantul total di dalam kristal berindeks bias tinggi (berlian n=2,4; Ge n=4,0; ZnSe n=2,4), gelombang evanescent menembus sampel sebesar d_p = λ / (2π n_1 √(sin²θ − (n_2/n_1)²)) (Skoog dkk., 2018, Bab 17).</p>
-  <h4>Definisi &amp; notasi</h4><p>d_p (~0,5–2 μm); sudut kritis θ_c; kristal berlian (tahan korosi &amp; tekanan).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan koreksi ATR perangkat lunak karena d_p ∝ λ menyebabkan puncak di bilangan gelombang rendah tampak jauh lebih kuat dibanding mode transmisi (Skoog dkk., 2018, Bab 17).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk kristal berlian (n_1=2,4, θ=45°), d_p pada 1000 cm⁻¹ dua kali lebih dalam dibandingkan pada 2000 cm⁻¹. Latihan: Mengapa sampel keras harus ditekan rapat menggunakan anvil pada kristal ATR?</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung kedalaman penetrasi gelombang evanescent d<sub>p</sub>.</p>
+  <h4>Poin bahasan</h4><p>Saat berkas IR memantul total di dalam kristal berindeks bias tinggi (berlian n=2,4; Ge n=4,0; ZnSe n=2,4), gelombang evanescent menembus sampel sebesar d<sub>p</sub> = λ / (2π n<sub>1</sub> √(sin²θ − (n<sub>2</sub>/n<sub>1</sub>)²)) (Skoog dkk., 2018, Bab 17).</p>
+  <h4>Definisi &amp; notasi</h4><p>d<sub>p</sub> (~0,5–2 μm); sudut kritis θ_c; kristal berlian (tahan korosi &amp; tekanan).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan koreksi ATR perangkat lunak karena d<sub>p</sub> ∝ λ menyebabkan puncak di bilangan gelombang rendah tampak jauh lebih kuat dibanding mode transmisi (Skoog dkk., 2018, Bab 17).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk kristal berlian (n<sub>1</sub> = 2,4), sampel organik (n<sub>2</sub> = 1,5), dan sudut datang θ = 45°, kedalaman penetrasi pada 1000 cm⁻¹ (λ = 10 μm) adalah d<sub>p</sub> ≈ 2,0 μm, sedangkan pada 2000 cm⁻¹ (λ = 5 μm) adalah d<sub>p</sub> ≈ 1,0 μm. Latihan: Mengapa sampel keras harus ditekan rapat menggunakan anvil pada kristal ATR?</p>
   <h4>Batas Cakupan</h4><p>Tidak ideal untuk sampel amat encer (&lt;0,1%) tanpa pemekatan.</p>
-  <h4>Keterkaitan</h4><p>Menjadi metode pilihan utama industri modern (Bab 14–15).</p>
+  <h4>Keterkaitan</h4><p>Menjadi metode pilihan utama industri modern (Bab 11–12).</p>
   <h4>Kesalahan umum</h4><p>Membandingkan rasio intensitas puncak spektrum ATR mentah langsung terhadap pustaka transmisi KBr.</p>
   </details>
   <details>
   <summary><h3>E. Kalibrasi FTIR dengan Polistirena dan Kontrol Udara</h3></summary>
-  <p><strong>Catatan:</strong> Verifikasi resolusi, skala ν̃, dan penghilangan pita H_2O/CO_2.</p>
+  <p><strong>Catatan:</strong> Verifikasi resolusi, skala ν̃, dan penghilangan pita H<sub>2</sub>O/CO<sub>2</sub>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menguji performa FTIR menggunakan film polistirena standar.</p>
-  <h4>Poin bahasan</h4><p>Film tipis polistirena (0,05 mm) menampilkan puncak terkalibrasi tajam: 3027,1; 2850,7; 1601,4; 1492,9; 1028,0; dan 698,9 cm⁻¹ (NIST, 2025).</p>
+  <h4>Poin bahasan</h4><p>Verifikasi sumbu bilangan gelombang FTIR memakai film tipis polistirena (0,05 mm) dengan pita acuan tajam seperti 1601,4 dan 1028,0 cm⁻¹; daftar lengkap puncak kalibrasi dirangkum pada Bab 18E (NIST, 2025).</p>
   <h4>Definisi &amp; notasi</h4><p>Background scan (pemindaian latar udara) setiap 15–30 menit.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tutup ruang sampel dan lakukan purge N_2/udara kering bila pita uap air atau CO_2 muncul kuat di sekitar 2349 cm⁻¹ (Skoog dkk., 2018, Bab 17).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Puncak tajam ke atas atau ke bawah di 2349 cm⁻¹ menandakan kadar CO_2 udara berubah di antara pemindaian background dan sampel. Latihan: Apa tanda visual resolusi alat diatur terlalu kasar (misal 16 cm⁻¹)?</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tutup ruang sampel dan lakukan purge N_2/udara kering bila pita uap air atau CO<sub>2</sub> muncul kuat di sekitar 2349 cm⁻¹ (Skoog dkk., 2018, Bab 17).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Puncak tajam ke atas atau ke bawah di 2349 cm⁻¹ menandakan kadar CO<sub>2</sub> udara berubah di antara pemindaian background dan sampel. Latihan: Apa tanda visual resolusi alat diatur terlalu kasar (misal 16 cm⁻¹)?</p>
   <h4>Batas Cakupan</h4><p>Penggunaan sel sampel bertekanan tinggi membutuhkan SOP khusus.</p>
   <h4>Keterkaitan</h4><p>Menjamin integritas seluruh spektrum analisis.</p>
-  <h4>Kesalahan umum</h4><p>Mengira pita ganda terbalik CO_2 di 2349 cm⁻¹ berasal dari gugus nitril atau alkuna sampel.</p>
+  <h4>Kesalahan umum</h4><p>Mengira pita ganda terbalik CO<sub>2</sub> di 2349 cm⁻¹ berasal dari gugus nitril atau alkuna sampel.</p>
   </details>
 </details>
 
@@ -342,10 +342,10 @@
   <h4>Tujuan</h4><p>Pembaca mampu memilih laser optimal berdasarkan sifat sampel.</p>
   <h4>Poin bahasan</h4><p>Intensitas Raman ∝ λ⁻⁴ sehingga 532 nm jauh lebih kuat daripada 785 nm (ratio ~4,7×); namun laser merah/NIR (785/1064 nm) menghindari eksitasi fluoresensi elektronik molekul organik/biologis (Skoog dkk., 2018, Bab 18).</p>
   <h4>Definisi &amp; notasi</h4><p>FT-Raman (Nd:YAG 1064 nm + interferometer + detektor InGaAs/Ge).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan 532 nm untuk sampel anorganik/karbon (grafena, TiO_2) dan beralih ke 785 nm atau 1064 nm untuk polimer berwarna, obat, atau jaringan biologis (Skoog dkk., 2018, Bab 18).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan 532 nm untuk sampel anorganik/karbon (grafena, TiO<sub>2</sub>) dan beralih ke 785 nm atau 1064 nm untuk polimer berwarna, obat, atau jaringan biologis (Skoog dkk., 2018, Bab 18).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sampel kurkumin atau sampel daun hijau menghasilkan latar fluoresensi raksasa di 532 nm yang menenggelamkan puncak Raman; di 785/1064 nm puncak kembali tajam. Latihan: Hitung rasio efisiensi hamburan 532 nm dibanding 1064 nm.</p>
   <h4>Batas Cakupan</h4><p>Detektor CCD silikon kehilangan efisiensi di atas 1050 nm sehingga 1064 nm biasanya memakai FT-Raman.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan strategi pemecahan masalah utama Raman di Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan strategi pemecahan masalah utama Raman di Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Menaikkan daya laser 532 nm saat fluoresensi menutupi spektrum (justru memperparah latar/membakar sampel).</p>
   </details>
   <details>
@@ -353,7 +353,7 @@
   <p><strong>Catatan:</strong> Verifikasi pergeseran Raman Δν̃ menggunakan standar puncak tajam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu melakukan kalibrasi cepat harian pada Raman.</p>
-  <h4>Poin bahasan</h4><p>Wafer silikon kristal memiliki satu puncak sangat tajam di 520,7 cm⁻¹; belerang menampilkan puncak di 153,8; 219,1; dan 473,2 cm⁻¹; sikloheksana cair menampilkan 801,3 cm⁻¹ (NIST, 2025).</p>
+  <h4>Poin bahasan</h4><p>Kalibrasi sumbu pergeseran Raman lazim memakai puncak kristal silikon (520,7 cm⁻¹) dan pita acuan belerang atau sikloheksana; tabel lengkap puncak kalibrasi disajikan pada Bab 18E (NIST, 2025).</p>
   <h4>Definisi &amp; notasi</h4><p>Toleransi puncak silikon: 520,7 ± 0,5 cm⁻¹.</p>
   <h4>Rumus &amp; prosedur</h4><p>Rekam spektrum wafer silikon setiap awal sesi dan lakukan penyesuaian offset kisi bila bergeser &gt;1 cm⁻¹ (Skoog dkk., 2018, Bab 18).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Mengukur silikon di 523 cm⁻¹ menandakan pergeseran +2,3 cm⁻¹ yang wajib dikoreksi sebelum menganalisis puncak G grafena. Latihan: Mengapa belerang baik untuk menguji wilayah frekuensi rendah?</p>
@@ -371,7 +371,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan objektif 50× atau 100× NA tinggi untuk pemetaan film berlapis, namun turunkan daya laser karena kerapatan daya meningkat drastis (∝ 1/d²) (Skoog dkk., 2018, Bab 18).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Laser 10 mW terfokus pada titik 1 μm menghasilkan kerapatan daya &gt;1 MW/cm² yang sanggup menghanguskan sampel organik! Latihan: Mengapa resolusi konfokal penting saat mengukur lapisan tipis di atas substrat kaca?</p>
   <h4>Batas Cakupan</h4><p>Peta 3D terbatas pada kedalaman tembus optik sampel transparan/semi-transparan.</p>
-  <h4>Keterkaitan</h4><p>Dipakai luas pada karakterisasi grafena dan tablet farmasi (Bab 15–16).</p>
+  <h4>Keterkaitan</h4><p>Dipakai luas pada karakterisasi grafena dan tablet farmasi (Bab 12–13).</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan perhitungan kerapatan daya (W/cm²) saat berpindah dari objektif 10× ke 100×.</p>
   </details>
   <details>
@@ -381,7 +381,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu menerapkan 4 taktik menekan latar belakang fluoresensi.</p>
   <h4>Poin bahasan</h4><p>Taktik utama: (1) pindah ke laser λ lebih panjang (785/1064 nm), (2) pre-iradiasi (photobleaching) pengotor fluoresen, (3) koreksi baseline polinomial hati-hati, (4) pemurnian sampel atau SERS (Skoog dkk., 2018, Bab 18).</p>
   <h4>Definisi &amp; notasi</h4><p>Sinyal Raman (pita tajam) vs fluoresensi (pita amat lebar).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Lakukan uji cepat perbandingan 2 panjang gelombang laser sebelum melakukan pemrosesan baseline berat (Skoog dkk., 2018, Bab 18).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Akuisisi spektrum Raman pada eksitasi awal (misal 532 nm) untuk menilai intensitas latar fluoresensi. 2. Ulangi pada panjang gelombang lebih merah (785 atau 1064 nm) bila SNR turun akibat fluoresensi. 3. Bandingkan puncak sejati yang tetap pada Δν̃ yang sama sebelum koreksi baseline (Skoog dkk., 2018, Bab 18).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pengotor organik jejak pada sampel anorganik sering hilang fluoresensinya setelah disinari selama 30–60 detik (photobleaching). Latihan: Risiko apa yang timbul jika photobleaching diterapkan pada sampel biologis hidup?</p>
   <h4>Batas Cakupan</h4><p>Pengurangan baseline polinomial tidak meningkatkan shot noise dari latar fluoresensi tinggi.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan pembahasan SERS pada Bab 6.</p>
@@ -425,7 +425,7 @@
   <h4>Tujuan</h4><p>Pembaca memahami prinsip pemetaan kimia berskala nanometer.</p>
   <h4>Poin bahasan</h4><p>Ujung jarum logam tajam AFM/STM berperan sebagai satu antena plasmonik tunggal untuk menguatkan sinyal tepat di bawah titik ujung (&lt;20 nm) (Skoog dkk., 2018, Bab 18).</p>
   <h4>Definisi &amp; notasi</h4><p>Resolusi lateral &lt; 20 nm (melampaui batas difraksi optik).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan keterbatasan difraksi mikroskop Raman (~500 nm) terhadap kemampuan TERS pada cacat karbon nanotube (Skoog dkk., 2018, Bab 18).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Hitung batas difraksi lateral mikroskop Raman konvensional (≈ 0,61 λ/NA, sekitar 500 nm). 2. Posisikan ujung logam plasmonik TERS pada daerah cacat berskala nanometer untuk penguatan medan dekat. 3. Evaluasi rasio intensitas sinyal ujung-dekat dibanding ujung-jauh untuk memisahkan artefak termal (Skoog dkk., 2018, Bab 18).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pencitraan kimia cacat tepi pada lembar grafena atau susunan molekul tunggal di permukaan emas. Latihan: Mengapa biaya dan kompleksitas TERS jauh lebih tinggi daripada Raman konfokal?</p>
   <h4>Batas Cakupan</h4><p>Pengantar konseptual tanpa detail mekanika kontrol umpan balik AFM.</p>
   <h4>Keterkaitan</h4><p>Menunjukkan ujung depan teknologi nanospektroskopi.</p>
@@ -591,10 +591,10 @@
   <h4>Tujuan</h4><p>Pembaca mampu menjelaskan pita Amida I dan Amida II.</p>
   <h4>Poin bahasan</h4><p>Amida I (~1650 cm⁻¹, dominan regangan C=O) dan Amida II (~1550 cm⁻¹, tekukan N–H + regangan C–N) menjadi sidik jari struktur sekunder protein (Skoog dkk., 2018, Bab 16).</p>
   <h4>Definisi &amp; notasi</h4><p>Amida I (~1655 α-heliks vs ~1630–1635 β-sheet); Amida III (1230–1300 cm⁻¹ aktif Raman).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan Raman untuk protein dalam air karena pita Amida I tidak tertutupi pita tekukan H_2O di 1640 cm⁻¹ (Banwell &amp; McCash, 1994, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan Raman untuk protein dalam air karena pita Amida I tidak tertutupi pita tekukan H<sub>2</sub>O di 1640 cm⁻¹ (Banwell &amp; McCash, 1994, Bab 4).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pemantauan agregasi amiloid ditandai pergeseran pita Amida I dari ~1655 cm⁻¹ menuju ~1625 cm⁻¹ (pembentukan β-sheet). Latihan: Mengapa IR sulit mengukur Amida I langsung di larutan air biasa tanpa D_2O?</p>
   <h4>Batas Cakupan</h4><p>Dekonvolusi struktur sekunder kuantitatif memerlukan koreksi baseline teliti.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan aplikasi biologis Bab 15–16.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan aplikasi biologis Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Mengukur protein dalam air menggunakan IR transmisi biasa tanpa mengurangi spektrum air.</p>
   </details>
 </details>
@@ -680,7 +680,7 @@
   <h4>Poin bahasan</h4><p>Gunakan tinggi puncak bila bentuk garis stabil dan konstan; gunakan luas terintegrasi (area) bila lebar puncak sedikit berubah antar-sampel; selalu gunakan skala absorbansi A (Skoog dkk., 2018, Bab 17).</p>
   <h4>Definisi &amp; notasi</h4><p>Baseline correction lokal (dua titik jangkar di kiri-kanan pita).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hindari pita yang mengalami saturasi (A &gt; 1,5) atau terpengaruh uap air atmosfer (Skoog dkk., 2018, Bab 17).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Kuantifikasi biodiesel (FAME) dalam solar memakai luas pita ester C=O di ~1745 cm⁻¹ yang bebas dari pita hidrokarbon solar. Latihan: Kapan luas puncak lebih akurat daripada tinggi puncak?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kuantifikasi biodiesel (FAME) dalam solar memakai luas pita ester C=O di ~1745 cm⁻¹ dengan kurva kalibrasi Luas = 4,20×(%FAME) + 0,15; sampel dengan Luas = 21,15 menghasilkan kadar FAME = (21,15 − 0,15)/4,20 = 5,0%. Latihan: Kapan luas puncak lebih akurat daripada tinggi puncak?</p>
   <h4>Batas Cakupan</h4><p>Pita tumpang tindih parah memerlukan dekonvolusi PLS/CLS.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan aturan kuantitatif Buku 42–43 ke domain vibrasi.</p>
   <h4>Kesalahan umum</h4><p>Memakai tinggi %T alih-alih absorbansi A dalam kurva kalibrasi FTIR.</p>
@@ -693,7 +693,7 @@
   <h4>Poin bahasan</h4><p>Karena intensitas absolut Raman peka terhadap posisi fokus z, daya laser, dan optik, selalu normalisasi terhadap puncak standar internal atau puncak konstan matriks (Skoog dkk., 2018, Bab 18).</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio intensitas R = I_a / I_IS.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih pita standar internal yang tidak tumpang tindih dan berada cukup dekat secara spektral agar efisiensi detektor sama (Skoog dkk., 2018, Bab 18).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Penentuan kadar etanol dalam minuman memakai rasio puncak etanol 883 cm⁻¹ terhadap pita konstan air atau standar asetonitril. Latihan: Mengapa daya laser yang berfluktuasi 5% terhapus oleh rasio puncak?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Standar etanol 5%, 10%, dan 20% menghasilkan rasio intensitas I<sub>883</sub>/I<sub>IS</sub> sebesar 0,40; 0,82; dan 1,60 (regresi linear y = 0,0794x + 0,0114); sampel tak dikenal dengan rasio 1,21 memiliki kadar etanol ≈ 15,1%. Latihan: Mengapa daya laser yang berfluktuasi 5% terhapus oleh rasio puncak?</p>
   <h4>Batas Cakupan</h4><p>Tidak berlaku jika standar internal bereaksi atau memicu fluoresensi.</p>
   <h4>Keterkaitan</h4><p>Standar kerja wajib Raman kuantitatif.</p>
   <h4>Kesalahan umum</h4><p>Membandingkan cacah foton (counts) absolut dari dua hari berbeda tanpa normalisasi.</p>
@@ -732,7 +732,7 @@
   <h4>Poin bahasan</h4><p>Seperti UV-Vis, metode kuantitatif IR/Raman wajib dievaluasi linearitas/residu, presisi (%RSD), akurasi (%recovery), serta LOD/LOQ sesuai tujuan penggunaan (Skoog dkk., 2018, Bab 1).</p>
   <h4>Definisi &amp; notasi</h4><p>RMSEC (kalibrasi) vs RMSEP (prediksi independen).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan himpunan uji independen (external test set) yang tidak ikut melatih model untuk mengukur RMSEP jujur (Skoog dkk., 2018, Bab 1).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Model yang menampilkan RMSEC 0,1% tetapi RMSEP 1,5% jelas mengalami overfitting. Latihan: Mengapa LOD FTIR rutin umumnya jauh lebih tinggi dibanding fluoresensi atau HPLC?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk 6 sampel uji independen dengan selisih prediksi (y_pred − y_ref) sebesar +0,2; −0,2; +0,3; −0,3; +0,2; dan −0,1%, diperoleh RMSEP = √(0,31/6) ≈ 0,23%; model dengan RMSEC 0,1% tetapi RMSEP 1,5% jelas mengalami overfitting. Latihan: Mengapa LOD FTIR rutin umumnya jauh lebih tinggi dibanding fluoresensi atau HPLC?</p>
   <h4>Batas Cakupan</h4><p>Standar regulasi spesifik mengikuti sektor (USP/ASTM/ISO).</p>
   <h4>Keterkaitan</h4><p>Menutup blok kuantifikasi sebelum masuk ke aplikasi sektoral (Bab 11–16).</p>
   <h4>Kesalahan umum</h4><p>Melaporkan hanya nilai kalibrasi internal (RMSEC) sebagai jaminan akurasi prediksi nyata.</p>
@@ -751,7 +751,7 @@
   <h4>Definisi &amp; notasi</h4><p>Kode resin 1 (PET), 2/4 (PE), 3 (PVC), 5 (PP), 6 (PS).</p>
   <h4>Rumus &amp; prosedur</h4><p>Susun pohon keputusan: Cek C=O ~1715 (PET) → Cek aromatik 755/698 (PS) → Cek CH_3 1376 (PP) → Cek C–Cl 615 (PVC) → Cek pola ganda 720 (PE) (Skoog dkk., 2018, Bab 16).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Botol air mineral transparan dengan puncak kuat 1715 cm⁻¹ adalah PET, sedangkan tutup botolnya tanpa C=O namun ber-puncak 1376 cm⁻¹ adalah PP. Latihan: Bagaimana membedakan HDPE dari LDPE menggunakan intensitas puncak cabang metil 1378 cm⁻¹?</p>
-  <h4>Batas Cakupan</h4><p>Aditif pewarna, plasticizer, dan filler (CaCO_3) menambah pita tambahan.</p>
+  <h4>Batas Cakupan</h4><p>Aditif pewarna, plasticizer, dan filler (CaCO<sub>3</sub>) menambah pita tambahan.</p>
   <h4>Keterkaitan</h4><p>Menjadi studi kasus industri nyata daerah sidik jari.</p>
   <h4>Kesalahan umum</h4><p>Menentukan PVC hanya dari pita C–H karena lupa memeriksa daerah bawah 700 cm⁻¹.</p>
   </details>
@@ -761,7 +761,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menimbang batas ukuran partikel kedua teknik.</p>
   <h4>Poin bahasan</h4><p>μ-FTIR efektif untuk partikel &gt;10–20 μm (dibatasi difraksi IR); μ-Raman mampu mengidentifikasi partikel sekecil 1 μm (dibatasi difraksi tampak) (Skoog dkk., 2018, Bab 18).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penghilangan biofilm organik (H_2O_2/enzim); indeks karbonil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penghilangan biofilm organik (H<sub>2</sub>O_2/enzim); indeks karbonil.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bersihkan sampel lingkungan dari biofilm terlebih dahulu agar pita protein/selulosa tidak menutupi sinyal plastik (Skoog dkk., 2018, Bab 16).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Serat mikroplastik nilon (poliamida) di air laut dikenali lewat pita Amida I (~1635) dan II (~1540) + N–H (~3300 cm⁻¹). Latihan: Mengapa plastik hitam berkarbon menyerap kuat laser Raman dan mudah terbakar?</p>
   <h4>Batas Cakupan</h4><p>Sampel pelapukan UV mengalami pergeseran spektrum dibanding plastik murni.</p>
@@ -776,7 +776,7 @@
   <h4>Poin bahasan</h4><p>CI = Luas(1650–1850 cm⁻¹) / Luas(pita referensi tetap, misal 1420–1500 cm⁻¹ pada PE) melacak pembentukan gugus karbonil akibat paparan UV/oksigen (Skoog dkk., 2018, Bab 16).</p>
   <h4>Definisi &amp; notasi</h4><p>Carbonyl Index (CI).</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu normalisasi luas karbonil terhadap pita CH_2/CH_3 acuan untuk menghilangkan variasi ketebalan atau kontak ATR (Skoog dkk., 2018, Bab 16).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: PE segar memiliki CI ≈ 0, namun setelah ratusan jam penyinaran UV luar ruang CI meningkat tajam seiring sifat rapuh. Latihan: Mengapa pita karbonil tidak selalu tepat di 1715 cm⁻¹ tunggal pada plastik teroksidasi?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada film polietilena teroksidasi dengan Luas(1650–1850 cm⁻¹) = 12,4 dan Luas(1420–1500 cm⁻¹) = 8,0, Indeks Karbonil bernilai CI = 12,4/8,0 = 1,55 (dibanding PE segar CI ≈ 0). Latihan: Mengapa pita karbonil tidak selalu tepat di 1715 cm⁻¹ tunggal pada plastik teroksidasi?</p>
   <h4>Batas Cakupan</h4><p>Tergantung definisi rentang integrasi yang dipilih (harus dilaporkan konsisten).</p>
   <h4>Keterkaitan</h4><p>Menerapkan metode rasio puncak Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan penormalan terhadap pita referensi sehingga CI melenceng akibat variasi tekanan kristal ATR.</p>
@@ -796,16 +796,16 @@
   </details>
   <details>
   <summary><h3>E. Deteksi Aditif, Plasticizer, dan Pengisi Anorganik</h3></summary>
-  <p><strong>Catatan:</strong> Mengenali CaCO_3, TiO_2, dan ftalat dalam produk plastik.</p>
+  <p><strong>Catatan:</strong> Mengenali CaCO<sub>3</sub>, TiO<sub>2</sub>, dan ftalat dalam produk plastik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memisahkan sinyal matriks polimer dari bahan pengisi.</p>
-  <h4>Poin bahasan</h4><p>CaCO_3 menampilkan pita karbonat kuat di ~1420 dan ~875 cm⁻¹ di IR; TiO_2 anatase memiliki pita Raman amat kuat di ~144, 399, 516, 639 cm⁻¹ (Skoog dkk., 2018, Bab 18).</p>
+  <h4>Poin bahasan</h4><p>CaCO<sub>3</sub> menampilkan pita karbonat kuat di ~1420 dan ~875 cm⁻¹ di IR; TiO<sub>2</sub> anatase memiliki pita Raman amat kuat di ~144, 399, 516, 639 cm⁻¹ (Skoog dkk., 2018, Bab 18).</p>
   <h4>Definisi &amp; notasi</h4><p>Pita filler anorganik.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan pengurangan spektrum polimer murni untuk menyingkap aditif minor atau konfirmasi dengan Raman untuk TiO_2 (Skoog dkk., 2018, Bab 18).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Kemasan putih PVC sering memperlihatkan puncak TiO_2 tajam di 144 cm⁻¹ pada Raman meski tidak tampak di mid-IR standar. Latihan: Mengapa CaCO_3 sangat mudah terdeteksi di ATR-FTIR?</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pengurangan spektrum polimer murni untuk menyingkap aditif minor atau konfirmasi dengan Raman untuk TiO<sub>2</sub> (Skoog dkk., 2018, Bab 18).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kemasan putih PVC sering memperlihatkan puncak TiO<sub>2</sub> tajam di 144 cm⁻¹ pada Raman meski tidak tampak di mid-IR standar. Latihan: Mengapa CaCO<sub>3</sub> sangat mudah terdeteksi di ATR-FTIR?</p>
   <h4>Batas Cakupan</h4><p>Aditif konsentrasi &lt;1% umumnya di bawah batas deteksi ATR rutin.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan pemecahan masalah industri dengan kekuatan komplementer IR/Raman.</p>
-  <h4>Kesalahan umum</h4><p>Gagal mengenali puncak 1420/875 cm⁻¹ sebagai kapur (CaCO_3) dan mengiranya gugus organik.</p>
+  <h4>Kesalahan umum</h4><p>Gagal mengenali puncak 1420/875 cm⁻¹ sebagai kapur (CaCO<sub>3</sub>) dan mengiranya gugus organik.</p>
   </details>
 </details>
 
@@ -888,12 +888,12 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi jumlah lapisan dan tingkat cacat grafena.</p>
   <h4>Poin bahasan</h4><p>Karbon sp² menampilkan pita G (~1580 cm⁻¹, vibrasi E_2g), pita D (~1350 cm⁻¹, aktif akibat cacat kristal), dan pita 2D/G' (~2700 cm⁻¹) (Skoog dkk., 2018, Bab 18).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rasio I_D/I_G (kepadatan cacat); rasio I_2D/I_G dan bentuk 2D (jumlah lapisan).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio I<sub>D</sub>/I<sub>G</sub> (kepadatan cacat); rasio I_2D/I_G dan bentuk 2D (jumlah lapisan).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan laser 532 nm terkalibrasi silikon (520,7 cm⁻¹); grafena monolayer sempurna memiliki I_2D/I_G &gt; 2,0 dan pita 2D Lorentzian tunggal simetris (~30 cm⁻¹ FWHM) (Skoog dkk., 2018, Bab 18).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Grafit ruah memiliki pita 2D asimetris berganda dan I_2D/I_G &lt; 0,5; grafena oksida (GO) memiliki pita D kuat dengan I_D/I_G ~0,9–1,1. Latihan: Apa arti penurunan I_D/I_G setelah GO direduksi atau dipanaskan pada suhu tinggi?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Grafit ruah memiliki pita 2D asimetris berganda dan I_2D/I_G &lt; 0,5; grafena oksida (GO) memiliki pita D kuat dengan I<sub>D</sub>/I<sub>G</sub> ~0,9–1,1. Latihan: Apa arti penurunan I<sub>D</sub>/I<sub>G</sub> setelah GO direduksi atau dipanaskan pada suhu tinggi?</p>
   <h4>Batas Cakupan</h4><p>Posisi pita D bersifat dispersif (bergeser terhadap panjang gelombang laser eksitasi).</p>
   <h4>Keterkaitan</h4><p>Menjadi aplikasi utama Raman 532 nm di fisika material.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan nilai I_D/I_G lintas dua panjang gelombang laser berbeda tanpa koreksi.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan nilai I<sub>D</sub>/I<sub>G</sub> lintas dua panjang gelombang laser berbeda tanpa koreksi.</p>
   </details>
   <details>
   <summary><h3>B. Karakterisasi Carbon Nanotubes (SWCNT/MWCNT)</h3></summary>
@@ -909,16 +909,16 @@
   <h4>Kesalahan umum</h4><p>Mengabaikan kondisi daya laser rendah agar tabung karbon tidak teroksidasi menjadi abu.</p>
   </details>
   <details>
-  <summary><h3>C. Identifikasi Fasa Kristal Oksida: TiO_2 Anatase vs Rutil</h3></summary>
+  <summary><h3>C. Identifikasi Fasa Kristal Oksida: TiO<sub>2</sub> Anatase vs Rutil</h3></summary>
   <p><strong>Catatan:</strong> Pembedaan polimorf oksida anorganik dalam hitungan detik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan TiO_2 anatase dan rutil dari spektrum Raman.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan TiO<sub>2</sub> anatase dan rutil dari spektrum Raman.</p>
   <h4>Poin bahasan</h4><p>Anatase menampilkan puncak amat tajam di 144 (E_g), 197, 399 (B_1g), 516 (A_1g+B_1g), dan 639 cm⁻¹ (E_g); rutil menampilkan 143, 447 (E_g), dan 612 cm⁻¹ (A_1g) (Skoog dkk., 2018, Bab 18).</p>
   <h4>Definisi &amp; notasi</h4><p>Fasa kristalin oksida logam.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan rasio puncak 144/399/639 vs 447/612 cm⁻¹ untuk menentukan transformasi fasa anatase→rutil akibat kalsinasi &gt;600 °C (Skoog dkk., 2018, Bab 18).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sampel TiO_2 P25 memperlihatkan campuran jelas pita anatase (399, 639) dan rutil (447, 612). Latihan: Mengapa puncak 144 cm⁻¹ anatase sulit teramati oleh filter edge cut-off 200 cm⁻¹?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sampel TiO<sub>2</sub> P25 memperlihatkan campuran jelas pita anatase (399, 639) dan rutil (447, 612). Latihan: Mengapa puncak 144 cm⁻¹ anatase sulit teramati oleh filter edge cut-off 200 cm⁻¹?</p>
   <h4>Batas Cakupan</h4><p>Ukuran nanokristal amat kecil (&lt;10 nm) melebarkan dan menggeser pita E_g (efek kurungan fonon).</p>
-  <h4>Keterkaitan</h4><p>Melengkapi karakterisasi celah pita TiO_2 di Buku 43.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi karakterisasi celah pita TiO<sub>2</sub> di Buku 43.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan kemurnian fasa hanya dari puncak 144 cm⁻¹ yang sama-sama muncul pada anatase dan rutil.</p>
   </details>
   <details>
@@ -926,7 +926,7 @@
   <p><strong>Catatan:</strong> Karakterisasi hematit, magnetit, kuarsa, dan kalsit.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengenali transformasi magnetit–hematit akibat pemanasan laser.</p>
-  <h4>Poin bahasan</h4><p>Kuarsa (α-SiO_2) memiliki puncak Raman kuat di 464 cm⁻¹; kalsit (CaCO_3) di 1085 cm⁻¹; magnetit (Fe_3O_4) di ~668 cm⁻¹ mudah teroksidasi laser menjadi hematit (α-Fe_2O_3: 225, 293, 412, 1320 cm⁻¹) (Skoog dkk., 2018, Bab 18).</p>
+  <h4>Poin bahasan</h4><p>Kuarsa (α-SiO_2) memiliki puncak Raman kuat di 464 cm⁻¹; kalsit (CaCO<sub>3</sub>) di 1085 cm⁻¹; magnetit (Fe_3O_4) di ~668 cm⁻¹ mudah teroksidasi laser menjadi hematit (α-Fe_2O_3: 225, 293, 412, 1320 cm⁻¹) (Skoog dkk., 2018, Bab 18).</p>
   <h4>Definisi &amp; notasi</h4><p>Oksidasi termal terinduksi laser.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan daya laser sangat rendah (&lt;1 mW) pada mineral besi dan oksida gelap serta cek pengulangan spektrum (Skoog dkk., 2018, Bab 18).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Mengukur batu magnetit dengan laser 532 nm 10 mW mengubah titik fokus menjadi hematit merah. Latihan: Apa langkah verifikasi cepat untuk memastikan laser tidak mengubah fasa sampel?</p>
@@ -936,7 +936,7 @@
   </details>
   <details>
   <summary><h3>E. FTIR Gugus Permukaan pada Nanopartikel Fungsionalisasi</h3></summary>
-  <p><strong>Catatan:</strong> Memverifikasi ikatan kovalen ligan pada SiO_2, TiO_2, atau Au-NP.</p>
+  <p><strong>Catatan:</strong> Memverifikasi ikatan kovalen ligan pada SiO_2, TiO<sub>2</sub>, atau Au-NP.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengonfirmasi keberhasilan silanisasi atau pelapisan polimer.</p>
   <h4>Poin bahasan</h4><p>Pita regangan Si–O–Si muncul kuat di ~1050–1100 cm⁻¹; keberhasilan pencangkokan gugus amina atau karboksil dikonfirmasi lewat munculnya N–H, C–H (2850–2950), atau C=O baru setelah pencucian bersih (Skoog dkk., 2018, Bab 16).</p>
@@ -986,7 +986,7 @@
   <h4>Poin bahasan</h4><p>Pigmen anorganik kuno (vermilion HgS: 253/343 cm⁻¹; ultramarine lapis lazuli: 548 cm⁻¹; orpiment As_2S_3: 310/355 cm⁻¹; timbal putih: 1050 cm⁻¹) memiliki pita Raman tajam di bawah 1100 cm⁻¹ (Skoog dkk., 2018, Bab 18).</p>
   <h4>Definisi &amp; notasi</h4><p>Analisis in situ non-kontak; daya laser mikro (&lt;1 mW).</p>
   <h4>Rumus &amp; prosedur</h4><p>Terapkan daya laser minimal agar pigmen berharga tidak berubah warna atau gosong akibat pemanasan lokal (Skoog dkk., 2018, Bab 18).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Menemukan pigmen titanium putih modern (TiO_2 anatase 144 cm⁻¹) pada lukisan yang diklaim berasal dari abad ke-18 membongkar pemalsuan. Latihan: Mengapa Raman non-kontak lebih disukai kurator dibanding ATR-FTIR yang menekan permukaan?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Menemukan pigmen titanium putih modern (TiO<sub>2</sub> anatase 144 cm⁻¹) pada lukisan yang diklaim berasal dari abad ke-18 membongkar pemalsuan. Latihan: Mengapa Raman non-kontak lebih disukai kurator dibanding ATR-FTIR yang menekan permukaan?</p>
   <h4>Batas Cakupan</h4><p>Lapisan pernis tua dapat menghasilkan fluoresensi tinggi.</p>
   <h4>Keterkaitan</h4><p>Menyatukan pengetahuan oksida mineral Bab 13 dengan konservasi budaya.</p>
   <h4>Kesalahan umum</h4><p>Menyentuh langsung cat rapuh dengan tekanan anvil ATR.</p>
@@ -1027,13 +1027,13 @@
   <p><strong>Catatan:</strong> Mengenali pola gerigi 3500–3900/1300–1900 dan doublet 2349 cm⁻¹.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menghilangkan puncak negatif/positif gas atmosfer.</p>
-  <h4>Poin bahasan</h4><p>Perbedaan kadar CO_2 atau uap air antara background scan dan sample scan menimbulkan pita tajam 2349 cm⁻¹ (CO_2) serta deretan garis tajam seperti sisir di 3600–3900 dan 1350–1850 cm⁻¹ (H_2O) (Skoog dkk., 2018, Bab 17).</p>
-  <h4>Definisi &amp; notasi</h4><p>Purging N_2 atau udara kering bebas CO_2.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan kadar CO<sub>2</sub> atau uap air antara background scan dan sample scan menimbulkan pita tajam 2349 cm⁻¹ (CO<sub>2</sub>) serta deretan garis tajam seperti sisir di 3600–3900 dan 1350–1850 cm⁻¹ (H<sub>2</sub>O) (Skoog dkk., 2018, Bab 17).</p>
+  <h4>Definisi &amp; notasi</h4><p>Purging N_2 atau udara kering bebas CO<sub>2</sub>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Perbarui background scan setiap 15–30 menit dan hindari bernapas langsung ke dalam kompartemen sampel terbuka (Skoog dkk., 2018, Bab 17).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Puncak ganda terbalik (ke atas pada %T) di 2349 cm⁻¹ terjadi karena napas analis meningkatkan CO_2 saat background lalu menurun saat sampel. Latihan: Bagaimana membedakan garis uap air dari derau elektronik acak?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Puncak ganda terbalik (ke atas pada %T) di 2349 cm⁻¹ terjadi karena napas analis meningkatkan CO<sub>2</sub> saat background lalu menurun saat sampel. Latihan: Bagaimana membedakan garis uap air dari derau elektronik acak?</p>
   <h4>Batas Cakupan</h4><p>Kompensasi perangkat lunak hanya membantu sedikit bila kadar uap air berubah drastis.</p>
   <h4>Keterkaitan</h4><p>Menyempurnakan Bab 4E.</p>
-  <h4>Kesalahan umum</h4><p>Salah mengidentifikasi puncak 2349 cm⁻¹ CO_2 sebagai gugus isosianat atau nitril.</p>
+  <h4>Kesalahan umum</h4><p>Salah mengidentifikasi puncak 2349 cm⁻¹ CO<sub>2</sub> sebagai gugus isosianat atau nitril.</p>
   </details>
   <details>
   <summary><h3>B. Artefak Pelet KBr dan Kontak ATR Buruk</h3></summary>
@@ -1099,8 +1099,8 @@
   <h4>Tujuan</h4><p>Pembaca mampu memilih dan memadukan ketiganya.</p>
   <h4>Poin bahasan</h4><p>XRD mendeteksi susunan atom periodik jarak jauh (fasa kristalin); IR dan Raman mendeteksi vibrasi ikatan lokal bahkan pada material amorf, cairan, atau gel (Hollas, 2004, Bab 6).</p>
   <h4>Definisi &amp; notasi</h4><p>Jarak pendek (IR/Raman) vs jarak jauh (XRD).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan IR/Raman untuk sampel amorf atau gugus fungsi permukaan dan XRD untuk konfirmasi fasa kristal ruah (Hollas, 2004, Bab 6).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Oksida TiO_2 amorf tidak memberi puncak XRD namun tetap menunjukkan pita vibrasi lebar di Raman. Latihan: Mengapa polimorf obat sebaiknya dikonfirmasi oleh XRD dan Raman sekaligus?</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Ukur spektrum IR/Raman untuk memetakan gugus fungsi permukaan dan fasa amorf. 2. Lakukan difraksi sinar-X (XRD) guna memverifikasi struktur kristal ruah dan konstanta kisi. 3. Rekonsiliasi keduanya untuk membedakan pengotor permukaan dari perubahan polimorf ruah (Hollas, 2004, Bab 6).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Oksida TiO<sub>2</sub> amorf tidak memberi puncak XRD namun tetap menunjukkan pita vibrasi lebar di Raman. Latihan: Mengapa polimorf obat sebaiknya dikonfirmasi oleh XRD dan Raman sekaligus?</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulas analisis Rietveld XRD.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 12B dan 13C.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan tidak ada material terbentuk hanya karena difraktogram XRD datar (mungkin fasa amorf).</p>
@@ -1112,7 +1112,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu menjelaskan peran unik masing-masing teknik.</p>
   <h4>Poin bahasan</h4><p>MS memberi massa molekul dan rumus kimia; IR/Raman memberi gugus fungsi dan simetri; NMR memberi konektivitas karbon-hidrogen atom demi atom (Skoog dkk., 2018, Bab 16).</p>
   <h4>Definisi &amp; notasi</h4><p>Elusidasi struktur lengkap.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan IR/Raman lebih dahulu sebagai skrining cepat murah untuk mengidentifikasi C=O, O–H, N–H, dan ketidakjenuhan sebelum NMR/MS (Skoog dkk., 2018, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Lakukan skrining IR/Raman guna memastikan hadirnya gugus C=O, O–H, N–H, atau ikatan rangkap. 2. Ajukan sampel yang lolos skrining ke NMR/MS untuk penentuan konektivitas atom dan massa molekul eksak. 3. Cocokkan prediksi mode vibrasi terhadap struktur final hasil NMR/MS (Skoog dkk., 2018, Bab 16).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Keton dan aldehida bermassa identik di MS langsung terbedakan lewat doublet Fermi 2720/2820 cm⁻¹ di IR. Latihan: Informasi apakah yang hanya diberikan MS namun tidak diberikan IR?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas interpretasi spektrum ¹H/¹³C NMR.</p>
   <h4>Keterkaitan</h4><p>Menempatkan Buku 44 dalam lanskap kimia analitik utuh.</p>
@@ -1125,8 +1125,8 @@
   <h4>Tujuan</h4><p>Pembaca mampu merancang protokol uji terpadu dua tahap.</p>
   <h4>Poin bahasan</h4><p>Gunakan IR/Raman untuk memetakan identitas ikatan/gugus fungsi dan polimorf, lalu pakai UV-Vis untuk memantau konsentrasi encer, kinetika, dan celah pita (Hollas, 2004, Bab 6–7).</p>
   <h4>Definisi &amp; notasi</h4><p>Sinergi seri Buku 42–44.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Padukan kedua data saat menguji produk reaksi atau material fotokatalis (Hollas, 2004, Bab 6).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sintesis nanopartikel TiO_2 terdoping: Raman mengonfirmasi fasa anatase, FTIR memverifikasi gugus permukaan, dan UV-Vis DRS menentukan pergeseran celah pita. Latihan: Rancang karakterisasi terpadu untuk ekstrak antioksidan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pantau pita serapan elektronik material fotokatalis memakai UV-Vis (Buku 43). 2. Identifikasi perubahan gugus fungsi intermediat permukaan memakai FTIR/Raman secara in-situ. 3. Integrasikan kinetika kedua spektrum untuk menyusun mekanisme reaksi (Hollas, 2004, Bab 6).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sintesis nanopartikel TiO<sub>2</sub> terdoping: Raman mengonfirmasi fasa anatase, FTIR memverifikasi gugus permukaan, dan UV-Vis DRS menentukan pergeseran celah pita. Latihan: Rancang karakterisasi terpadu untuk ekstrak antioksidan.</p>
   <h4>Batas Cakupan</h4><p>Pastikan sampel homogen saat dibagi ke kedua instrumen.</p>
   <h4>Keterkaitan</h4><p>Mengikat seluruh rumpun Spektroskopi.</p>
   <h4>Kesalahan umum</h4><p>Mengulang uji identitas lambat ketika uji kuantitatif sederhana sudah mencukupi.</p>
@@ -1177,23 +1177,23 @@
   </details>
   <details>
   <summary><h3>B. Studi Kasus 2: Evaluasi Kualitas Grafena Oksida Tereduksi (rGO)</h3></summary>
-  <p><strong>Catatan:</strong> Integrasi Raman (I_D/I_G) dan FTIR (hilangnya gugus oksigen).</p>
+  <p><strong>Catatan:</strong> Integrasi Raman (I<sub>D</sub>/I<sub>G</sub>) dan FTIR (hilangnya gugus oksigen).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membuktikan keberhasilan reduksi GO menjadi rGO.</p>
-  <h4>Poin bahasan</h4><p>Pada FTIR, pita O–H (~3400), C=O (~1730), dan C–O–C (~1050 cm⁻¹) melemah drastis setelah reduksi; pada Raman 532 nm, perubahan rasio I_D/I_G dan pergeseran pita G mengindikasikan pemulihan domain sp² (Skoog dkk., 2018, Bab 18).</p>
+  <h4>Poin bahasan</h4><p>Pada FTIR, pita O–H (~3400), C=O (~1730), dan C–O–C (~1050 cm⁻¹) melemah drastis setelah reduksi; pada Raman 532 nm, perubahan rasio I<sub>D</sub>/I<sub>G</sub> dan pergeseran pita G mengindikasikan pemulihan domain sp² (Skoog dkk., 2018, Bab 18).</p>
   <h4>Definisi &amp; notasi</h4><p>FTIR (gugus oksigen) + Raman (kualitas kisi sp²).</p>
   <h4>Rumus &amp; prosedur</h4><p>Kalibrasi Raman dengan silikon (520,7 cm⁻¹) dan pastikan daya laser rendah agar GO tidak tereduksi fototermal selama pengukuran (Skoog dkk., 2018, Bab 18).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pita C=O pada 1730 cm⁻¹ lenyap hampir seluruhnya pasca-reduksi termal 800 °C. Latihan: Mengapa I_D/I_G terkadang justru naik sedikit pada tahap awal reduksi kimia? (pembentukan banyak domain sp² baru berukuran kecil).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pita C=O pada 1730 cm⁻¹ lenyap hampir seluruhnya pasca-reduksi termal 800 °C. Latihan: Mengapa I<sub>D</sub>/I<sub>G</sub> terkadang justru naik sedikit pada tahap awal reduksi kimia? (pembentukan banyak domain sp² baru berukuran kecil).</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan pengukuran konduktivitas listrik 4-probe atau XPS rasio C/O.</p>
   <h4>Keterkaitan</h4><p>Menyatukan Bab 13A dengan FTIR.</p>
-  <h4>Kesalahan umum</h4><p>Menilai kualitas rGO hanya dari satu rasio I_D/I_G tanpa memeriksa perubahan gugus fungsi FTIR.</p>
+  <h4>Kesalahan umum</h4><p>Menilai kualitas rGO hanya dari satu rasio I<sub>D</sub>/I<sub>G</sub> tanpa memeriksa perubahan gugus fungsi FTIR.</p>
   </details>
   <details>
   <summary><h3>C. Studi Kasus 3: Pemilahan Sampel Polimer dan Deteksi Aditif</h3></summary>
-  <p><strong>Catatan:</strong> Mengidentifikasi botol multilayer dan kandungan CaCO_3.</p>
+  <p><strong>Catatan:</strong> Mengidentifikasi botol multilayer dan kandungan CaCO<sub>3</sub>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mendokumentasikan analisis campuran polimer nyata.</p>
-  <h4>Poin bahasan</h4><p>ATR-FTIR memindai sisi dalam dan sisi luar lapisan film secara terpisah (mengingat d_p ~1–2 μm); adanya pita 1420/875 cm⁻¹ di luar pita polimer menandakan pengisi CaCO_3 (Skoog dkk., 2018, Bab 17).</p>
+  <h4>Poin bahasan</h4><p>ATR-FTIR memindai sisi dalam dan sisi luar lapisan film secara terpisah (mengingat d<sub>p</sub> ~1–2 μm); adanya pita 1420/875 cm⁻¹ di luar pita polimer menandakan pengisi CaCO<sub>3</sub> (Skoog dkk., 2018, Bab 17).</p>
   <h4>Definisi &amp; notasi</h4><p>Pemindaian kedua sisi kemasan; pencocokan pustaka + residual.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan pengurangan spektrum polimer referensi untuk mengisolasi pita aditif (Skoog dkk., 2018, Bab 17).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Lapisan luar film menunjukkan PET (1715 cm⁻¹) sedangkan lapisan dalam penyegel panas menunjukkan PE (2915/2848/1470/720 cm⁻¹). Latihan: Mengapa satu kali pengukuran ATR tidak cukup untuk kemasan laminasi berlapis?</p>
@@ -1220,11 +1220,11 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca memiliki daftar periksa lengkap untuk laporan/jurnal.</p>
   <h4>Poin bahasan</h4><p>Cantumkan: mode (transmisi/ATR/Raman), kristal ATR/laser λ &amp; daya, pembesaran objektif/NA, resolusi (cm⁻¹), jumlah pindaian/waktu integrasi, jenis detektor, suhu, kalibrasi standar (polistirena/Si), koreksi baseline/ATR, dan sumber pustaka (Skoog dkk., 2018, Bab 16–18).</p>
-  <h4>Definisi &amp; notasi</h4><p>10+ butir metadata standar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Metadata minimum akuisisi: resolusi spektral (Δν̃, cm⁻¹), jumlah pemindaian (N<sub>scan</sub>), jenis kristal/laser (λ<sub>0</sub>, nm), daya laser (P, mW), suhu (T, K), dan jenis koreksi baseline.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa kelengkapan metadata sebelum menyusun grafik publikasi (Skoog dkk., 2018, Bab 17).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Menyebut 'diukur pada Raman' tanpa menyebut λ laser (532 vs 785 nm) dan daya laser membuat data pita D grafena tak dapat dibandingkan. Latihan: Periksa satu paper nanomaterial untuk mengecek apakah daya laser dilaporkan.</p>
   <h4>Batas Cakupan</h4><p>Dapat disederhanakan pada laporan praktikum pengantar sesuai instruksi.</p>
-  <h4>Keterkaitan</h4><p>Menuju lampiran rujukan cepat Bab 18–21.</p>
+  <h4>Keterkaitan</h4><p>Menuju lampiran rujukan cepat Bab 18–20.</p>
   <h4>Kesalahan umum</h4><p>Mengirim grafik Raman tanpa sumbu pergeseran cm⁻¹ dan tanpa menyatakan panjang gelombang laser.</p>
   </details>
 </details>
@@ -1247,16 +1247,16 @@
   </details>
   <details>
   <summary><h3>B. Tabel Pita Ikatan Rangkap Tiga dan Kumulena (1900–2400 cm⁻¹)</h3></summary>
-  <p><strong>Catatan:</strong> C≡C, C≡N, isosianat, dan gangguan CO_2.</p>
+  <p><strong>Catatan:</strong> C≡C, C≡N, isosianat, dan gangguan CO<sub>2</sub>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengenali daerah sepi spektrum 1900–2400 cm⁻¹.</p>
-  <h4>Poin bahasan</h4><p>C≡N nitril 2210–2260 (tajam, sedang); C≡C alkuna 2100–2260 (lemah IR, kuat Raman); Si–H 2100–2250; CO_2 atmosfer 2349 cm⁻¹ (gangguan!) (Skoog dkk., 2018, Bab 16; NIST, 2025).</p>
+  <h4>Poin bahasan</h4><p>C≡N nitril 2210–2260 (tajam, sedang); C≡C alkuna 2100–2260 (lemah IR, kuat Raman); Si–H 2100–2250; CO<sub>2</sub> atmosfer 2349 cm⁻¹ (gangguan!) (Skoog dkk., 2018, Bab 16; NIST, 2025).</p>
   <h4>Definisi &amp; notasi</h4><p>Wilayah jendela sepi diagnostik.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Verifikasi dahulu background CO_2 sebelum mengidentifikasi puncak di 2340–2360 cm⁻¹ (Skoog dkk., 2018, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi dahulu background CO<sub>2</sub> sebelum mengidentifikasi puncak di 2340–2360 cm⁻¹ (Skoog dkk., 2018, Bab 16).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Asetonitril menampilkan puncak C≡N tajam di ~2253 cm⁻¹. Latihan: Mengapa Raman jauh lebih sensitif untuk alkuna internal dibandingkan IR?</p>
   <h4>Batas Cakupan</h4><p>Kadar rendah alkuna simetris bisa tak muncul sama sekali di IR.</p>
   <h4>Keterkaitan</h4><p>Menunjang pemilahan pita cepat.</p>
-  <h4>Kesalahan umum</h4><p>Mengira artefak CO_2 sebagai gugus nitril.</p>
+  <h4>Kesalahan umum</h4><p>Mengira artefak CO<sub>2</sub> sebagai gugus nitril.</p>
   </details>
   <details>
   <summary><h3>C. Tabel Pita Ikatan Rangkap Dua dan Karbonil (1500–1850 cm⁻¹)</h3></summary>
@@ -1273,10 +1273,10 @@
   </details>
   <details>
   <summary><h3>D. Tabel Pita Utama Sidik Jari dan Anorganik (&lt;1500 cm⁻¹)</h3></summary>
-  <p><strong>Catatan:</strong> C–O, C–N, C–Halogen, CaCO_3, TiO_2, Si, dan grafena.</p>
+  <p><strong>Catatan:</strong> C–O, C–N, C–Halogen, CaCO<sub>3</sub>, TiO<sub>2</sub>, Si, dan grafena.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca memiliki acuan ringkas pita diagnostik rendah.</p>
-  <h4>Poin bahasan</h4><p>CH_2/CH_3 bend 1450–1470 / 1375; NO_2 sim ~1340–1370; C–O 1050–1300; CaCO_3 IR 1420/875 (Raman 1085); Si–O 1050–1100; aromatik oop 670–900; C–Cl 600–800; Si Raman 520,7; TiO_2 anatase Raman 144/399/516/639 cm⁻¹ (Skoog dkk., 2018, Bab 16–18; NIST, 2025).</p>
+  <h4>Poin bahasan</h4><p>CH_2/CH_3 bend 1450–1470 / 1375; NO_2 sim ~1340–1370; C–O 1050–1300; CaCO<sub>3</sub> IR 1420/875 (Raman 1085); Si–O 1050–1100; aromatik oop 670–900; C–Cl 600–800; Si Raman 520,7; TiO<sub>2</sub> anatase Raman 144/399/516/639 cm⁻¹ (Skoog dkk., 2018, Bab 16–18; NIST, 2025).</p>
   <h4>Definisi &amp; notasi</h4><p>Daerah sidik jari + mode kisi Raman.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan Raman untuk pita &lt;500 cm⁻¹ dan padatan anorganik (Skoog dkk., 2018, Bab 18).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Wafer silikon kristal menjadi kalibrator tajam di 520,7 cm⁻¹. Latihan: Pasangkan tiap pita berikut dengan zatnya: 144, 520,7, dan 1085 cm⁻¹.</p>
@@ -1312,7 +1312,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Terapkan urutan ini sebelum setiap rangkaian sampel baru (Skoog dkk., 2018, Bab 17).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Mengganti sampel dari air ke polimer menuntut kristal ATR benar-benar kering sebelum background baru. Latihan: Mengapa gas membutuhkan resolusi lebih tinggi daripada cairan?</p>
   <h4>Batas Cakupan</h4><p>Jangan menggores kristal lunak ZnSe/KRS-5 dengan spatula logam.</p>
-  <h4>Keterkaitan</h4><p>Mencegah kesalahan Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Mencegah kesalahan Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Memakai background scan kemarin untuk pengukuran hari ini.</p>
   </details>
   <details>
@@ -1333,8 +1333,8 @@
   <p><strong>Catatan:</strong> Pemeriksaan kualitas kurva dalam 15 detik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menyaring spektrum rusak sebelum menganalisis.</p>
-  <h4>Poin bahasan</h4><p>Periksa: (1) SNR memadai (&gt;10:1), (2) tidak ada saturasi puncak (A &lt; 1,5), (3) tidak ada gerigi H_2O/CO_2 kuat, (4) tidak ada cosmic ray spike, (5) baseline wajar tanpa offset negatif aneh, (6) kondisi sampel tak gosong pasca-uji (Skoog dkk., 2018, Bab 16–18).</p>
-  <h4>Definisi &amp; notasi</h4><p>Enam syarat kualitas minimum.</p>
+  <h4>Poin bahasan</h4><p>Periksa: (1) SNR memadai (&gt;10:1), (2) tidak ada saturasi puncak (A &lt; 1,5), (3) tidak ada gerigi H<sub>2</sub>O/CO<sub>2</sub> kuat, (4) tidak ada cosmic ray spike, (5) baseline wajar tanpa offset negatif aneh, (6) kondisi sampel tak gosong pasca-uji (Skoog dkk., 2018, Bab 16–18).</p>
+  <h4>Definisi &amp; notasi</h4><p>Enam kriteria mutu spektrum: rasio sinyal-derau (SNR), akurasi posisi puncak (Δν̃<sub>kal</sub>), keutuhan baseline, ketiadaan saturasi detektor, kejelasan resolusi, dan dokumentasi blanko.</p>
   <h4>Rumus &amp; prosedur</h4><p>Ulangi pengukuran seketika jika satu dari enam syarat gagal (Skoog dkk., 2018, Bab 16).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Puncak C=O rata/terpotong di 1715 cm⁻¹ akibat sampel terlalu pekat harus diencerkan atau ditekan lebih tipis. Latihan: Apa dampak menginterpretasi spektrum dengan SNR = 2?</p>
   <h4>Batas Cakupan</h4><p>Untuk sinyal ultrajejak penelitian, evaluasi dengan replikat dan kontrol blanko.</p>
@@ -1347,9 +1347,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca memastikan validitas angka konsentrasi dari IR/Raman.</p>
   <h4>Poin bahasan</h4><p>Gunakan skala absorbansi A (IR) atau rasio standar internal (Raman) → cek plot residu → hitung RMSEP pada external test set → laporkan LOD/LOQ, %RSD, dan %recovery → dokumentasikan parameter pra-perlakuan (SNV/derivatif) (Skoog dkk., 2018, Bab 1 &amp; 17–18).</p>
-  <h4>Definisi &amp; notasi</h4><p>Validasi eksternal wajib.</p>
+  <h4>Definisi &amp; notasi</h4><p>Koefisien determinasi (R²), batas deteksi (LOD = 3,3σ/S), akar kuadrat rata-rata galat prediksi (RMSEP), dan simpangan baku relatif (%RSD).</p>
   <h4>Rumus &amp; prosedur</h4><p>Simpan data mentah tanpa koreksi baseline berdampingan dengan model kalibrasi (Skoog dkk., 2018, Bab 1).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Model NIR tanpa uji external test set tidak sah untuk produksi rutin. Latihan: Mengapa penormalan standar internal penting untuk Raman kuantitatif?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Validasi model NIR/FTIR dengan R² = 0,998, simpangan baku blanko σ = 0,04, kemiringan S = 4,20 menghasilkan LOD = 3,3×0,04/4,20 ≈ 0,031%, serta tiga ulangan [5,02; 4,98; 5,05]% menghasilkan %RSD ≈ 0,70%; model tanpa uji external test set tidak sah untuk produksi rutin. Latihan: Mengapa penormalan standar internal penting untuk Raman kuantitatif?</p>
   <h4>Batas Cakupan</h4><p>Batas penerimaan mengikuti standar regulasi terkait.</p>
   <h4>Keterkaitan</h4><p>Ringkasan Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan uji residu saat melaporkan R² tinggi.</p>
@@ -1379,7 +1379,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu melihat progres belajar utuh dari teori foton hingga karakterisasi material nyata.</p>
   <h4>Poin bahasan</h4><p>Buku 42 membangun teori interaksi cahaya-materi, aturan seleksi, Beer, dan pelebaran garis; Buku 43 menguasai transisi elektronik &amp; kuantifikasi UV-Vis; Buku 44 menguasai vibrasi, simetri, FTIR/Raman, dan sidik jari molekul (Hollas, 2004; Banwell &amp; McCash, 1994; Skoog dkk., 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Tiga pilar terpadu: Teori Dasar → Elektronik → Vibrasi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan peta tiga buku ini untuk menentukan modul rujukan tepat saat menghadapi masalah riset baru (Hollas, 2004, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Klasifikasikan domain energi masalah riset (rotasi/dasar, elektronik, atau vibrasi). 2. Cocokkan dengan batas cakupan Buku 42, 43, atau 44. 3. Rujuk tabel silang prasyarat sebelum menyusun protokol pengukuran (Hollas, 2004, Bab 1).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Mengidentifikasi sekaligus mengukur konsentrasi obat cair berwarna melibatkan ketiganya secara saling melengkapi. Latihan: Petakan satu eksperimen laboratorium Anda ke kontribusi masing-masing buku.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup spektroskopi NMR, EPR, atau MS.</p>
   <h4>Keterkaitan</h4><p>Menjadi titik kulminasi sub-rumpun Spektroskopi.</p>
@@ -1390,7 +1390,7 @@
   <p><strong>Catatan:</strong> Menguji kemampuan memilih dan memadukan UV-Vis, IR, dan Raman.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu merancang alur karakterisasi mandiri.</p>
-  <h4>Poin bahasan</h4><p>Skenario A: identifikasi plastik terapung di laut; Skenario B: uji kemurnian &amp; kadar parasetamol; Skenario C: karakterisasi fasa &amp; celah pita TiO_2 terdoping (Skoog dkk., 2018, Bab 14–18).</p>
+  <h4>Poin bahasan</h4><p>Skenario A: identifikasi plastik terapung di laut; Skenario B: uji kemurnian &amp; kadar parasetamol; Skenario C: karakterisasi fasa &amp; celah pita TiO<sub>2</sub> terdoping (Skoog dkk., 2018, Bab 14–18).</p>
   <h4>Definisi &amp; notasi</h4><p>Rancangan eksperimen, kontrol blanko, dan kriteria lulus.</p>
   <h4>Rumus &amp; prosedur</h4><p>Susun jawaban 1 halaman per skenario memuat pilihan alat, persiapan sampel, puncak target, potensi artefak, dan strategi validasi (Skoog dkk., 2018, Bab 16–18).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Skenario C memakai Raman 532 nm (anatase 144/399/639), FTIR (gugus –OH/dopant), dan UV-Vis DRS (plot Tauc E_g). Latihan: Kerjakan Skenario A dan B secara tertulis.</p>
@@ -1404,8 +1404,8 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mengetahui referensi otoritatif untuk pendalaman spesifik.</p>
   <h4>Poin bahasan</h4><p>Buku utama: Banwell &amp; McCash (1994) untuk pengantar intuitif vibrasi/rotasi; Hollas (2004) untuk fisika spektroskopi modern dan laser; Skoog, Holler, &amp; Crouch (2018) untuk instrumentasi dan validasi analitik; NIST Chemistry WebBook (2025) untuk data terkurasi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Buku akademik dan basis data pemerintah primer.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prioritaskan sumber edisi akademik dan basis data pemerintah saat mengutip angka puncak atau konstanta molekul (NIST, 2025).</p>
+  <h4>Definisi &amp; notasi</h4><p>Sumber primer otoritatif (buku teks edisi akademik dan basis data NIST SRD 69) dengan identitas pengarang, tahun, ISBN atau DOI, serta versi yang dapat ditelusuri.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Periksa setiap bilangan gelombang dan konstanta acuan terhadap NIST SRD 69 atau buku teks edisi akademik. 2. Catat kondisi fasa, suhu, dan resolusi pengukuran sumber. 3. Tandai ketidakpastian atau perbedaan antar-edisi bila ada (NIST, 2025).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Gunakan NIST SRD 69 untuk mengecek bilangan gelombang CO, HCl, atau etil asetat fase gas. Latihan: Cari satu jurnal telaah sejawat terbaru tentang TERS atau SERS kuantitatif.</p>
   <h4>Batas Cakupan</h4><p>Hindari mengutip situs ringkasan tanpa referensi asli.</p>
   <h4>Keterkaitan</h4><p>Menjaga mutu akademik berkelanjutan.</p>
@@ -1429,9 +1429,9 @@
   <p><strong>Catatan:</strong> Verifikasi akhir keutuhan struktur, sitasi, dan kesiapan produksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dan editor memiliki kriteria final sebelum penulisan naskah penuh.</p>
-  <h4>Poin bahasan</h4><p>Pastikan seluruh 21 bab bebas tumpang tindih dengan Buku 42–43, setiap konstanta dan bilangan gelombang merujuk sumber terverifikasi, semua sumbu cm⁻¹ konsisten, serta keselamatan laser dinyatakan jelas (Skoog dkk., 2018, Bab 16–18).</p>
-  <h4>Definisi &amp; notasi</h4><p>Kesiapan produksi naskah Buku 44.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Lakukan peninjauan akhir bab demi bab terhadap checklist mutu ini sebelum memulai penulisan isi buku (Hollas, 2004, Bab 1).</p>
+  <h4>Poin bahasan</h4><p>Pastikan seluruh 20 bab bebas tumpang tindih dengan Buku 42–43, setiap konstanta dan bilangan gelombang merujuk sumber terverifikasi, semua sumbu cm⁻¹ konsisten, serta keselamatan laser dinyatakan jelas (Skoog dkk., 2018, Bab 16–18).</p>
+  <h4>Definisi &amp; notasi</h4><p>Checklist pra-produksi naskah: keseragaman satuan cm⁻¹, verifikasi rujukan silang antar-bab, keterlacakan angka konstanta, dan pemenuhan standar keselamatan laser.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Verifikasi konsistensi jumlah bab/subbab dan rujukan silang internal. 2. Jalankan audit otomatis mesin untuk memastikan 0 ERROR dan 0 WARN. 3. Tinjau kebenaran seluruh angka contoh terhitung dan sitasi sumber sebelum produksi naskah (Hollas, 2004, Bab 1).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pastikan tiap gambar spektrum yang akan dibuat nanti mencantumkan sumber (misal diadaptasi dari data NIST) dan satuan tepat. Latihan: Tinjau ulang Bab 18 untuk menyiapkan lampiran gambar referensi.</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan proses penyuntingan bahasa akhir penerbit.</p>
   <h4>Keterkaitan</h4><p>Penutup resmi Blueprint Buku 44.</p>
