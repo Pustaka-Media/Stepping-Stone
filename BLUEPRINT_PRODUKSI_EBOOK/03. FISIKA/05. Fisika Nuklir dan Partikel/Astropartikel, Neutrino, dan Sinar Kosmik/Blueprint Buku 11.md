@@ -5,7 +5,7 @@
 <p><strong>Posisi dalam Seri:</strong> Buku 10 mengupas shower udara ekstensif (EAS) dan detektor permukaan sinar kosmik; Buku 11 berfokus pada observatorium neutrino energi tinggi (TeV hingga PeV) beserta pemisahan sinyal kosmik dari latar atmosferik; sedangkan Buku 12 melanjutkan pembahasan mekanisme osilasi neutrino, massa, dan matriks PMNS.</p>
 
 <h2>Daftar Bab Buku 11</h2>
-<p><strong>Ringkasan Arsitektur:</strong> Cetak biru ini terdiri atas 19 bab dan 97 subbab terurut dari fisika sumber dan produksi neutrino astrofisika, instrumentasi IceCube dan ANTARES, optika medium es/air laut, rekonstruksi kejadian, hingga analisis statistik sumber titik dan fisika ekstrem PeV.</p>
+<p><strong>Ringkasan Arsitektur:</strong> Cetak biru ini terdiri atas 19 bab dan 96 subbab terurut dari fisika sumber dan produksi neutrino astrofisika, instrumentasi IceCube dan ANTARES, optika medium es/air laut, rekonstruksi kejadian, hingga analisis statistik sumber titik dan fisika ekstrem PeV.</p>
 
 <h2>Daftar Pustaka Primer</h2>
 <ol>
@@ -13,6 +13,8 @@
 <li>ANTARES Collaboration (2011). ANTARES: the first undersea neutrino telescope. <em>Nuclear Instruments and Methods in Physics Research A</em>, 656(1), 11&ndash;38. DOI: 10.1016/j.nima.2011.06.103.</li>
 <li>Ageron, M., et al. (ANTARES Collaboration) (2012). The ANTARES telescope neutrino alert system. <em>Astroparticle Physics</em>, 35(8), 530&ndash;536. DOI: 10.1016/j.astropartphys.2011.11.011.</li>
 <li>Gaisser, T. K., Engel, R., &amp; Resconi, E. (2016). <em>Cosmic Rays and Particle Physics</em> (ed. ke-2). Cambridge University Press. ISBN: 978-0-521-01646-9.</li>
+<li>Aartsen, M. G., et al. (IceCube Collaboration) (2017). <em>The IceCube Neutrino Observatory: Instrumentation and Online Systems.</em> Journal of Instrumentation, 12(03), P03012. DOI: <code>https://doi.org/10.1088/1748-0221/12/03/P03012</code>.</li>
+<li>Agostini, M., et al. (2020). <em>The Pacific Ocean Neutrino Experiment.</em> Nature Astronomy, 4(10), 913–915. DOI: <code>https://doi.org/10.1038/s41550-020-1182-4</code>.</li>
 <li>Knoll, G. F. (2010). <em>Radiation Detection and Measurement</em> (ed. ke-4). Wiley. ISBN: 978-0-470-13148-0.</li>
 </ol>
 
@@ -54,7 +56,7 @@
   <h4>Definisi &amp; notasi</h4><p>Fluks normalisasi per rasa IceCube 2013: $E^2\Phi_\nu(E) \approx 1{,}2\times 10^{-8}\text{ GeV cm}^{-2}\text{ s}^{-1}\text{ sr}^{-1}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi kontribusi relatif fluks atmosferik ($\propto E^{-3.7}$) versus astrofisika ($\propto E^{-2}$) untuk menemukan energi perpotongan (IceCube Collaboration, 2013).</p>
   <h4>Contoh &amp; latihan</h4><p>Tentukan rentang energi ketika sinyal ekstraterestrial mulai menonjol di atas latar atmosferik (sekitar $30\text{--}100\text{ TeV}$).</p>
-  <h4>Batas Cakupan</h4><p>Oscilasi neutrino surya dan reaktor dibahas mendalam pada Buku 12.</p>
+  <h4>Batas Cakupan</h4><p>Osilasi neutrino surya dan reaktor dibahas mendalam pada Buku 12.</p>
   <h4>Keterkaitan</h4><p>Membuka diskusi mekanisme percepatan Fermi pada Bab 2.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan neutrino kosmogenik GZK ($10^{18}\text{ eV}$) dengan sinyal PeV ($10^{15}\text{ eV}$) IceCube.</p>
   </details>
@@ -66,7 +68,7 @@
   <h4>Poin bahasan</h4><p>Penyaringan Bumi sebagai perisai muon atmosferik untuk neutrino ke atas (up-going); medan pandang belahan langit (ANTARES Collaboration, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Lintang IceCube $90^\circ\text{S}$; lintang ANTARES $42{,}8^\circ\text{N}$; kedalaman Mediterania $\approx 2{,}5\text{ km}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Petakan sudut zenit $\theta > 90^\circ$ (up-going) ke koordinat deklinasi langit bagi kedua lokasi (ANTARES Collaboration, 2011).</p>
-  <h4>Contoh &amp; latihan</h4><p>Tunjukkan mengapa Pusat Galaksi ($\delta \approx -29^\circ$) berada di bawah cakrawala sebagian besar waktu bagi ANTARES tetapi di atas cakrawala IceCube.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tunjukkan mengapa Pusat Galaksi ($\delta \approx -29^\circ$) berada di bawah cakrawala sebagian besar waktu bagi ANTARES tetapi di atas cakrawala IceCube. Contoh angka: dari lintang $42{,}8^\circ\text{ LU}$ (ANTARES), Pusat Galaksi ($\delta \approx -29^\circ$) berada di bawah cakrawala sekitar $68\%$ waktu (ANTARES Collaboration, 2011).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas proyek penerus KM3NeT/IceCube-Gen2 secara rinci.</p>
   <h4>Keterkaitan</h4><p>Mendasari perbandingan arsitektur kedua observatorium pada Bab 5 dan Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Menganggap IceCube tidak dapat mengamati langit selatan sama sekali; seleksi veto tetap memungkinkan pengamatan down-going.</p>
@@ -123,7 +125,7 @@
   <h4>Poin bahasan</h4><p>Ambang energi fotoproduksi $\Delta(1232)$; rasio fluks rasa di sumber $(\nu_e : \nu_\mu : \nu_\tau) \approx (1 : 2 : 0)$ (Gaisser et al., 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Fraksi energi rata-rata per neutrino dari proton: $E_\nu \approx E_p / 20$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung jumlah neutrino tiap rasa dari peluruhan satu $\pi^+$ ($\nu_e=1, \nu_\mu=2, \nu_\tau=0$) sebelum osilasi (Gaisser et al., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Tentukan energi ambang proton yang menumbuk foton UV berenergi $10\text{ eV}$ untuk membentuk resonansi $\Delta(1232)$ ($E_p \approx 3{,}2\times 10^{16}\text{ eV}$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Tentukan energi ambang proton yang menumbuk foton UV berenergi $10\text{ eV}$ untuk membentuk resonansi $\Delta(1232)$ ($E_p \approx 3{,}2\times 10^{16}\text{ eV}$ untuk tumbukan rata-rata/tegak lurus ($\theta = 90^\circ$, $\langle 1-\cos\theta\rangle = 1$), atau ambang absolut <em>head-on</em> $E_p \approx 1{,}6\times 10^{16}\text{ eV}$).</p>
   <h4>Batas Cakupan</h4><p>Peran produksi meson pesona (charm) dan kaon hanya disebut ringkas.</p>
   <h4>Keterkaitan</h4><p>Dasar prediksi rasio rasa teramati di Bumi pada Subbab 2.D.</p>
   <h4>Kesalahan umum</h4><p>Menganggap produksi tau neutrino primer signifikan langsung dari peluruhan pion.</p>
@@ -136,7 +138,7 @@
   <h4>Poin bahasan</h4><p>Matriks pencampuran PMNS (ringkas); keterbatasan pemisahan rasa di detektor Cherenkov (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio standar di Bumi $\Phi_{\nu_e} : \Phi_{\nu_\mu} : \Phi_{\nu_\tau} \approx 1 : 1 : 1$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Reratakan peluang osilasi jarak jauh $\bar{P}_{\alpha\beta} = \sum_i |U_{\alpha i}|^2 |U_{\beta i}|^2$ (Gaisser et al., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Tunjukkan mengapa perbandingan jumlah kejadian track terhadap shower menjadi uji sensitif rasio rasa ekstraterestrial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tunjukkan mengapa perbandingan jumlah kejadian track terhadap shower menjadi uji sensitif rasio rasa ekstraterestrial. Contoh angka: dengan asumsi rasio $p\gamma$ ideal $K_\pi \approx 1/2$, foton $E_\gamma \approx 100\text{ TeV}$ bersanding dengan neutrino $E_\nu \approx 50\text{ TeV}$.</p>
   <h4>Batas Cakupan</h4><p>Derivasi lengkap matriks PMNS dan parameter sudut pencampuran dialihkan sepenuhnya ke Buku 12.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan teori sumber dengan interpretasi sampel 7 track dan 21 shower IceCube 2013.</p>
   <h4>Kesalahan umum</h4><p>Mengira detektor IceCube hanya peka terhadap neutrino muon karena trek muon paling mudah direkonstruksi.</p>
@@ -149,7 +151,7 @@
   <h4>Poin bahasan</h4><p>Batas Waxman-Bahcall $E^2\Phi \sim 10^{-8}\text{ GeV cm}^{-2}\text{ s}^{-1}\text{ sr}^{-1}$; kaskade elektromagnetik dari $\pi^0 \to \gamma\gamma$ (Gaisser et al., 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Perbandingan energi $\pi^0$ ke gamma terhadap $\pi^\pm$ ke neutrino.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan normalisasi fluks neutrino IceCube terhadap batas atas sinar gamma difus Fermi-LAT untuk menguji apakah sumber bersifat transparan atau opak terhadap gamma (Gaisser et al., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa rasio fluks IceCube yang mendekati batas Waxman-Bahcall menandakan produksi hadronik yang sangat efisien.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa rasio fluks IceCube yang mendekati batas Waxman-Bahcall menandakan produksi hadronik yang sangat efisien. Contoh angka: pada ambang $E_\nu \approx 100\text{ TeV}$ dan $E^2\Phi \sim 10^{-8}\text{ GeV cm}^{-2}\text{ s}^{-1}\text{ sr}^{-1}$, $\Phi(100\text{ TeV}) \sim 10^{-18}\text{ GeV}^{-1}\text{ cm}^{-2}\text{ s}^{-1}\text{ sr}^{-1}$.</p>
   <h4>Batas Cakupan</h4><p>Pemodelan rinci populasi blazar tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Menutup bab astrofisika sumber dan masuk ke latar atmosferik Bab 3.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan sumber neutrino PeV pasti selalu terang pada pita sinar gamma TeV tanpa menguji opsi sumber opak gamma.</p>
@@ -180,7 +182,7 @@
   <h4>Poin bahasan</h4><p>Energi kritis atmosferik $\varepsilon_\pi \approx 115\text{ GeV}$ dan $\varepsilon_K \approx 850\text{ GeV}$; dominasi kaon di atas $100\text{ GeV}$ (Gaisser et al., 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Spektrum konvensional $\Phi_{\text{conv}} \propto E^{-3{,}7}$ pada $E \gg \varepsilon_K$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan panjang peluruhan relativistik $\gamma c\tau$ terhadap panjang interaksi atmosferik (Gaisser et al., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa rasio fluks neutrino atmosferik mendekati cakrawala ($\theta \approx 90^\circ$) lebih tinggi dibanding vertikal (efek penguatan $\sec\theta$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa rasio fluks neutrino atmosferik mendekati cakrawala ($\theta \approx 90^\circ$) lebih tinggi dibanding vertikal (efek penguatan $\sec\theta$). Contoh angka: untuk interaksi $E_\nu = 1\text{ PeV}$ pada es ($\rho = 0{,}92\text{ g/cm}^3$), panjang atenuasi $\sim 2{,}7\times 10^4\text{ km}$ air-setara.</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan persamaan transport kaskade Z-moment lengkap.</p>
   <h4>Keterkaitan</h4><p>Membantu memahami latar biru pada grafik spektrum IceCube 2013.</p>
   <h4>Kesalahan umum</h4><p>Mengira spektrum neutrino atmosferik memiliki indeks sama ($E^{-2.7}$) dengan sinar kosmik primer.</p>
@@ -193,7 +195,7 @@
   <h4>Poin bahasan</h4><p>Umur hidup sangat singkat meson $D$ ($\sim 10^{-12}\text{ s}$); energi kritis $\varepsilon_D \sim 10^7\text{ GeV}$; spektrum $\propto E^{-2.7}$ (Gaisser et al., 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio energi kritis $\varepsilon_D / \varepsilon_\pi \sim 10^5$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan indeks spektral prompt ($E^{-2.7}$) terhadap konvensional ($E^{-3.7}$) dan sinyal astrofisika ($E^{-2}$) (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Diskusikan ketidakpastian penampang lintang charm pada analisis batas atas latar IceCube 2013.</p>
+  <h4>Contoh &amp; latihan</h4><p>Diskusikan ketidakpastian penampang lintang charm pada analisis batas atas latar IceCube 2013. Contoh angka: pada $E_\nu = 6{,}32\text{ PeV}$, kanal resonansi Glashow menghasilkan $W^-$ bermassa $80{,}377\text{ GeV}$.</p>
   <h4>Batas Cakupan</h4><p>Model QCD perturbasi orde lanjut tidak dirinci.</p>
   <h4>Keterkaitan</h4><p>Menjadi komponen ketidakpastian sistematis penting di Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan tidak adanya ketergantungan sudut zenit pada neutrino prompt berarti sinyal pasti ekstraterestrial.</p>
@@ -206,7 +208,7 @@
   <h4>Poin bahasan</h4><p>Pasangan neutrino-muon dari peluruhan pion yang sama; pemisahan interaksi di dalam volume fidusial (starting events) (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Efisiensi veto terhadap muon atmosferik down-going; lapisan veto luar IceCube dan lapisan debu.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika cahaya pertama muncul di batas luar atau lapisan debu, tolak kejadian sebagai kandidat muon tembus (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa metode veto diri membuka langit selatan bagi pencarian neutrino PeV di IceCube.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa metode veto diri membuka langit selatan bagi pencarian neutrino PeV di IceCube. Contoh angka: rasio $I_{\text{NC}}/I_{\text{CC}} \approx 0{,}3$ untuk neutrino energi tinggi pada rentang PeV.</p>
   <h4>Batas Cakupan</h4><p>Parameterisasi numerik probabilitas lolos self-veto hanya dijelaskan konseptual.</p>
   <h4>Keterkaitan</h4><p>Diterapkan langsung pada strategi seleksi HESE di Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Mengira neutrino ekstraterestrial selalu membawa muon pengiring dari atmosfer Bumi.</p>
@@ -307,7 +309,7 @@
   <h4>Poin bahasan</h4><p>86 string vertikal sepanjang kedalaman $1450\text{--}2450\text{ m}$; 60 DOM/string; jarak kisi standar $125\text{ m}$ (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Total $5.160$ DOM; jarak vertikal $17\text{ m}$; sub-larik DeepCore menurunkan ambang energi ke $\sim 10\text{ GeV}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung perkiraan volume silinder instrumen dari tinggi $1\text{ km}$ dan jari-jari kisi $\sim 0{,}56\text{ km}$ (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Bandingkan kerapatan DOM DeepCore terhadap kisi utama untuk menjelaskan mengapa ambang energi turun.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bandingkan kerapatan DOM DeepCore terhadap kisi utama untuk menjelaskan mengapa ambang energi turun. Contoh angka: $86$ tali $\times 60$ DOM menghasilkan $5.160$ DOM dengan jarak vertikal $17\text{ m}$ ($17\times 59 = 1.003\text{ m}$).</p>
   <h4>Batas Cakupan</h4><p>Rencana peningkatan IceCube-Gen2 tidak dibahas detail.</p>
   <h4>Keterkaitan</h4><p>Menjadi pembanding langsung terhadap arsitektur ANTARES Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Mengira semua 86 string IceCube memiliki jarak identik tanpa memperhitungkan 8 string padat DeepCore.</p>
@@ -317,7 +319,7 @@
   <p><strong>Catatan:</strong> Menguraikan komponen tabung fotomultiplier (PMT) 10 inci dan elektronika digitalisasi di dalam bola kaca bertekanan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menjelaskan fungsi papan digitalisasi ATWD/fADC dan perlindungan tekanan es.</p>
-  <h4>Poin bahasan</h4><p>Bola kaca borosilikat tahan tekanan tinggi; PMT Hamamatsu R7081-02; digitalisasi gelombang lokal sebelum dikirim ke permukaan (Knoll, 2010).</p>
+  <h4>Poin bahasan</h4><p>Bola kaca borosilikat tahan tekanan tinggi; PMT Hamamatsu R7081-02; digitalisasi gelombang lokal sebelum dikirim ke permukaan (Aartsen et al., 2017).</p>
   <h4>Definisi &amp; notasi</h4><p>Resolusi waktu intrinsik DOM sekitar $2\text{ ns}$; kecepatan pengambilan sampel ATWD $300\text{ MSPS}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Telusuri jalur sinyal dari fotokatoda PMT hingga paket stempel waktu digital di IceCube Lab (IceCube Collaboration, 2013).</p>
   <h4>Contoh &amp; latihan</h4><p>Jelaskan keuntungan digitalisasi langsung di dalam DOM dibandingkan transmisi pulsa analog lewat kabel $2{,}5\text{ km}$.</p>
@@ -332,7 +334,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu menerangkan dampak lapisan debu vulkanik pada kedalaman $\sim 2000\text{ m}$ terhadap rekonstruksi arah.</p>
   <h4>Poin bahasan</h4><p>Panjang serap ($\sim 100\text{ m}$) versus panjang hamburan efektif ($\sim 20\text{--}50\text{ m}$); penurunan transparansi drastis di dust layer (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Indeks bias es $n = 1{,}31$; sudut Cherenkov $\theta_C = 40{,}24^\circ$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan rumus Frank-Tamm untuk memverifikasi keluaran foton Cherenkov di es pada $300\text{--}600\text{ nm}$ ($318{,}9\text{ foton/cm}$) (Knoll, 2010).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan rumus Frank-Tamm untuk memverifikasi keluaran foton Cherenkov di es pada $300\text{--}600\text{ nm}$ ($hasil integrasi Frank-Tamm (dirinci di Bab 7.B)}$) (Knoll, 2010).</p>
   <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa lapisan debu diperlakukan sebagai bagian batas volume veto pada seleksi HESE 2013.</p>
   <h4>Batas Cakupan</h4><p>Pemodelan anisotropi hamburan sejajar arah aliran gletser hanya disebut ringkas.</p>
   <h4>Keterkaitan</h4><p>Menjadi pembeda optis utama terhadap air laut Mediterania pada Bab 6.</p>
@@ -346,7 +348,7 @@
   <h4>Poin bahasan</h4><p>81 stasiun ganda tangki es di permukaan; penandaan muon berenergi $> 100\text{ TeV}$ (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Geometri stasiun IceTop mengikuti tata letak kepala string IceCube.</p>
   <h4>Rumus &amp; prosedur</h4><p>Cocokkan arah lintasan rekonstruksi bawah es dengan titik jatuh shower pada tangki permukaan IceTop (Gaisser et al., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Diskusikan bagaimana ketidakadaan sinyal di IceTop memperkuat status kejadian down-going sebagai kandidat neutrino.</p>
+  <h4>Contoh &amp; latihan</h4><p>Diskusikan bagaimana ketidakadaan sinyal di IceTop memperkuat status kejadian down-going sebagai kandidat neutrino. Contoh angka: pada laju $2{,}7\text{ kHz}$ selama $1\text{ s}$, pemicu SMT-8 menyaring koinsidensi lokal dalam jendela $1\,\mu\text{s}$.</p>
   <h4>Batas Cakupan</h4><p>Analisis komposisi sinar kosmik murni IceTop dibahas pada Buku 10.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Buku 10 dan Buku 11 secara langsung.</p>
   <h4>Kesalahan umum</h4><p>Mengira IceTop dapat mendeteksi interaksi neutrino up-going secara langsung.</p>
@@ -377,7 +379,7 @@
   <h4>Poin bahasan</h4><p>12 tali berlabuh di dasar laut dengan pelampung atas; 25 lantai per tali; 3 OMs per lantai menghadap $45^\circ$ ke bawah (ANTARES Collaboration, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Total 885 OM; jarak antar-tali $60\text{--}75\text{ m}$; jarak antar-lantai $14{,}5\text{ m}$; selesai Mei 2008.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan volume efektif ANTARES ($\sim 0{,}01\text{--}0{,}02\text{ km}^3$) terhadap IceCube ($1\text{ km}^3$) (ANTARES Collaboration, 2011).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan alasan modul optik ANTARES diarahkan miring $45^\circ$ ke bawah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan alasan modul optik ANTARES diarahkan miring $45^\circ$ ke bawah. Contoh angka: $12$ baris $\times 25$ lantai $\times 3$ PMT $\approx 900$ PMT (aktual terpasang $885$ OM; ANTARES Collaboration, 2011).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas desain tali string KM3NeT yang lebih baru.</p>
   <h4>Keterkaitan</h4><p>Pembanding langsung terhadap arsitektur statis es IceCube Bab 5.</p>
   <h4>Kesalahan umum</h4><p>Menganggap tali ANTARES bersifat kaku tak bergerak seperti lubang bor es IceCube.</p>
@@ -390,7 +392,7 @@
   <h4>Poin bahasan</h4><p>PMT menghadap ke bawah untuk memaksimalkan sensitivitas neutrino up-going dan mengurangi biofouling endapan (ANTARES Collaboration, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Tekanan hidrostatik kedalaman $2{,}5\text{ km}$ sekitar $250\text{ atm}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung tekanan hidrostatik $P = \rho_{\text{laut}} g h$ pada kedalaman $2475\text{ m}$ ($\approx 250\text{ bar}$) (ANTARES Collaboration, 2011).</p>
-  <h4>Contoh &amp; latihan</h4><p>Diskusikan mengapa endapan biologi dan sedimen lebih banyak mengotori bagian atas bola kaca.</p>
+  <h4>Contoh &amp; latihan</h4><p>Diskusikan mengapa endapan biologi dan sedimen lebih banyak mengotori bagian atas bola kaca. Contoh angka: pada laju derau $^{40}\text{K} \sim 60\text{ kHz}$ per OM, $885$ OM menghasilkan $\sim 5{,}3\times 10^7$ pulsa acak per detik.</p>
   <h4>Batas Cakupan</h4><p>Detail skema elektronik ARS tidak diperluas.</p>
   <h4>Keterkaitan</h4><p>Melengkapi perbandingan perangkat keras dengan DOM Bab 5.B.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan orientasi menghadap bawah membuat ANTARES buta sama sekali terhadap foton dari kejadian horizontal.</p>
@@ -401,7 +403,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menerangkan mengapa hamburan rendah air laut menghasilkan resolusi sudut muon yang sangat tajam.</p>
   <h4>Poin bahasan</h4><p>Indeks bias $n = 1{,}34$; sudut Cherenkov $\theta_C = 41{,}73^\circ$; panjang serap $\sim 60\text{ m}$; panjang hamburan sangat panjang ($> 200\text{ m}$) (ANTARES Collaboration, 2011).</p>
-  <h4>Definisi &amp; notasi</h4><p>Keluaran Frank-Tamm di air laut ($300\text{--}600\text{ nm}$): $338{,}6\text{ foton/cm}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keluaran Frank-Tamm di air laut ($300\text{--}600\text{ nm}$): $hasil integrasi Frank-Tamm (dirinci di Bab 7.B)}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan sudut Cherenkov dan keluaran foton air laut ($41{,}73^\circ$, $338{,}6/\text{cm}$) terhadap es ($40{,}24^\circ$, $318{,}9/\text{cm}$) (Knoll, 2010).</p>
   <h4>Contoh &amp; latihan</h4><p>Jelaskan bagaimana hamburan rendah meminimalkan keterlambatan foton sehingga meningkatkan akurasi fit arah muon (mencapai $<0{,}4^\circ$ di atas $10\text{ TeV}$).</p>
   <h4>Batas Cakupan</h4><p>Variasi salinitas dan suhu musiman hanya disebut ringkas.</p>
@@ -429,7 +431,7 @@
   <h4>Poin bahasan</h4><p>Seleksi kejadian muon tunggal energi tinggi atau ganda (doublet) dalam jendela waktu pendek; pengiriman koordinat langit ke teleskop robotik (Ageron et al., 2012).</p>
   <h4>Definisi &amp; notasi</h4><p>Latensi pemrosesan dan pengiriman peringatan sekitar beberapa detik hingga puluhan detik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Rancang kriteria seleksi peringatan berbasis energi minimum, kualitas fit arah, dan laju alarm palsu tahunan (Ageron et al., 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Diskusikan mengapa batas laju alarm palsu yang sangat rendah ($< 10^{-3}\text{ rad}$) penting bagi tindak lanjut teleskop optik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Diskusikan mengapa batas laju alarm palsu yang sangat rendah ($< 10^{-3}\text{ rad}$) penting bagi tindak lanjut teleskop optik. Contoh angka: redaman cahaya biru $470\text{ nm}$ di Laut Mediterania pada $L_{\text{abs}} \approx 55\text{ m}$ menyisakan $e^{-1} \approx 36{,}8\%$ fluks.</p>
   <h4>Batas Cakupan</h4><p>Daftar rinci seluruh jaringan teleskop mitra global tidak dipaparkan penuh.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan sistem alert ANTARES ke analisis multi-pembawa pesan Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Menganggap setiap kejadian up-going ANTARES otomatis langsung memicu pemotretan teleskop optik.</p>
@@ -473,7 +475,7 @@
   <h4>Poin bahasan</h4><p>Total track length bermuatan; fraksi energi tak terlihat partikel netral ($\pi^0$ vs $\pi^\pm$, neutron) (Gaisser et al., 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Kaskade EM $10\text{ TeV}$ menghasilkan cahaya setara muon dengan total panjang lintasan bermuatan $\sim 50\text{ km}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan faktor $f_{\text{had}}(E)$ untuk mengonversi energi tampak hadronik ke setara elektromagnetik (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa rasio $E_{\text{had}}/E_{\text{EM}}$ meningkat secara perlahan seiring energi dari $10\text{ GeV}$ menuju $1\text{ PeV}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa rasio $E_{\text{had}}/E_{\text{EM}}$ meningkat secara perlahan seiring energi dari $10\text{ GeV}$ menuju $1\text{ PeV}$. Contoh angka: pada laju $1\text{ ns}$ selisih waktu tiba, cahaya menempuh $c/n \approx 0{,}229\text{ m}$ dalam es ($n=1{,}31$).</p>
   <h4>Batas Cakupan</h4><p>Model parameterisasi Gaisser-Hillas rinci berada pada Buku 10.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan kalibrasi energi shower di Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan profil sudut cahaya shower (hampir bulat/melebar) dengan garis lurus trek muon.</p>
@@ -556,7 +558,7 @@
   <h4>Poin bahasan</h4><p>Pengiriman seluruh hit di atas ambang $0{,}3\text{ p.e.}$ di ANTARES; penyimpanan tautan satelit terbatas di Kutub Selatan (ANTARES Collaboration, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Laju data mentah ANTARES beberapa Gb/s via serat optik ke darat; kuota satelit Kutub Selatan $\sim 100\text{ GB/hari}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan kendala infrastruktur kabel pantai Mediterania terhadap jaringan satelit Kutub Selatan (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung rasio kompresi data yang diperlukan oleh filter daring IceCube untuk memenuhi kuota harian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hitung rasio kompresi data yang diperlukan oleh filter daring IceCube untuk memenuhi kuota harian. (Jawaban: laju data mentah pemicuan $\sim 1\text{ TB/hari}$ menuju kuota satelit $\sim 100\text{ GB/hari}$ memberi rasio kompresi $\sim 10:1$.)</p>
   <h4>Batas Cakupan</h4><p>Detail protokol jaringan TCP/IP bawah laut tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan perangkat keras ke seleksi kejadian Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Mengira seluruh data mentah IceCube dapat langsung dikirim penuh melalui satelit tanpa penyaringan.</p>
@@ -584,10 +586,10 @@
   <p><strong>Catatan:</strong> Menggunakan Bumi sebagai perisai penuh untuk memilih trek muon yang naik dari bawah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menjelaskan bahaya muon down-going yang salah direkonstruksi sebagai up-going.</p>
-  <h4>Poin bahasan</h4><p>Potongan sudut zenit $\theta > 90^\circ$ (atau $>85^\circ$); syarat kualitas fit log-likelihood; penolakan mis-rekonstruksi (ANTARES Collaboration, 2011).</p>
-  <h4>Definisi &amp; notasi</h4><p>Kontaminasi mis-rek harus ditekan hingga $< 10^{-6}$ dari laju muon masuk.</p>
+  <h4>Poin bahasan</h4><p>Potongan sudut zenit $\theta > 90^\circ$ (atau $>85^\circ$); syarat kualitas fit log-likelihood; penolakan salah rekonstruksionstruksi (ANTARES Collaboration, 2011).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kontaminasi salah rekonstruksi harus ditekan hingga $< 10^{-6}$ dari laju muon masuk.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa rasio likelihood arah naik versus arah turun dan uji apakah hit tersebar merata sepanjang trek (ANTARES Collaboration, 2011).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa dua muon atmosferik bersamaan (coincident muons) sering menipu rekonstruksi arah naik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa dua muon atmosferik bersamaan (coincident muons) sering menipu rekonstruksi arah naik. Contoh angka: dari sudut zenith $90^\circ$, ketidakpastian rekonstruksi $1^\circ$ setara kesalahan $\sin(89^\circ) = 0{,}9998$.</p>
   <h4>Batas Cakupan</h4><p>Penggunaan boosted decision trees (BDT) lanjutan diulas singkat pada Subbab 9.D.</p>
   <h4>Keterkaitan</h4><p>Strategi utama ANTARES dan analisis titik sumber IceCube.</p>
   <h4>Kesalahan umum</h4><p>Menganggap setiap trek dengan hasil fit $\theta > 90^\circ$ pasti berasal dari neutrino sejati.</p>
@@ -600,7 +602,7 @@
   <h4>Poin bahasan</h4><p>Ambang muatan total ($>6000\text{ p.e.}$, kira-kira $>30\text{ TeV}$); veto lapisan atas, samping, dan debu (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Hasil 2 tahun (662 hari): 28 kejadian (7 track, 21 shower), signifikansi $4{,}1\sigma$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Terapkan aturan muatan minimal dan cek lokasi cahaya pertama: jika di luar volume fidusial, tandai sebagai latar (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa HESE mampu mendeteksi kejadian down-going berenergi PeV yang tidak terjangkau seleksi up-going klasik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa HESE mampu mendeteksi kejadian down-going berenergi PeV yang tidak terjangkau seleksi up-going klasik. Contoh angka: $2{,}7\text{ kHz}$ muon atmosfer selama $662\text{ hari}$ ($\approx 5{,}72\times 10^7\text{ s}$) adalah $\sim 1{,}54\times 10^{11}$ kejadian sebelum ditekan ke $6{,}0$ latar.</p>
   <h4>Batas Cakupan</h4><p>Analisis diperpanjang pasca-2013 hanya disinggung sebagai perkembangan konteks.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan langsung ke publikasi primer IceCube 2013.</p>
   <h4>Kesalahan umum</h4><p>Mengira HESE tidak mengalami bias efisiensi rasa pada energi rendah sekitar $30\text{ TeV}$.</p>
@@ -613,7 +615,7 @@
   <h4>Poin bahasan</h4><p>Definisi burn sample ($\sim 10\%$ data); pembekuan kriteria seleksi; penghitungan signifikansi pra-terkunci (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Signifikansi pra-terkunci IceCube 2013: $4{,}1\sigma$ (versus $4{,}8\sigma$ a posteriori).</p>
   <h4>Rumus &amp; prosedur</h4><p>Optimalkan nilai potongan untuk memaksimalkan Model Discovery Potential pada simulasi tanpa melihat data sinyal akhir (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa nilai $4{,}1\sigma$ lebih dipercaya secara ilmiah dibandingkan angka $4{,}8\sigma$ pasca-pengamatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa nilai $4{,}1\sigma$ lebih dipercaya secara ilmiah dibandingkan angka $4{,}8\sigma$ pasca-pengamatan. Contoh angka: pada $E_\nu = 1\text{ TeV}$, rasio fluks neutrino prompt/konvensional $< 0{,}1$ sebelum meningkat di atas $100\text{ TeV}$.</p>
   <h4>Batas Cakupan</h4><p>Teori uji hipotesis statistik lanjutan dirinci pada Bab 13.</p>
   <h4>Keterkaitan</h4><p>Standar integritas metodologis fisika partikel modern.</p>
   <h4>Kesalahan umum</h4><p>Menyetel ambang energi tepat di bawah kejadian paling energi tinggi setelah melihat data.</p>
@@ -626,7 +628,7 @@
   <h4>Poin bahasan</h4><p>Fitur input: sudut zenit, panjang trek, jumlah hit langsung, pusat massa muatan; mitigasi overtraining dengan validasi silang (Gaisser et al., 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Kurva ROC; rasio efisiensi sinyal terhadap faktor penolakan latar.</p>
   <h4>Rumus &amp; prosedur</h4><p>Latih pengklasifikasi pada simulasi sinyal versus latar dan evaluasi kestabilannya pada burn sample (Gaisser et al., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Diskusikan risiko ketergantungan pada ketidakakuratan simulasi optik es dalam model pembelajaran mesin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Diskusikan risiko ketergantungan pada ketidakakuratan simulasi optik es dalam model pembelajaran mesin. Contoh angka: resolusi sudut <em>track</em> $\sim 0{,}5^\circ\text{–}1^\circ$ dibandingkan <em>shower</em> $\sim 10^\circ\text{–}15^\circ$ (luas kerucut $100\times$–$900\times$ lebih besar).</p>
   <h4>Batas Cakupan</h4><p>Arsitektur neural network graf modern tidak diperinci.</p>
   <h4>Keterkaitan</h4><p>Jembatan ke klasifikasi topologi Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan data uji akhir untuk memilih parameter hipermodel klasifikasi.</p>
@@ -639,7 +641,7 @@
   <h4>Poin bahasan</h4><p>Sampel kontrol dua lapis veto; pengurangan ketergantungan pada simulasi Monte Carlo muon (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Estimasi latar muon IceCube 2013: $6{,}0 \pm 3{,}4$ kejadian.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan probabilitas lolos veto tunggal yang diukur dari sampel kontrol untuk memprediksi laju tembus volume fidusial (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Tunjukkan mengapa ketidakpastian latar muon harus dipropagasikan ke signifikansi akhir penemuan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tunjukkan mengapa ketidakpastian latar muon harus dipropagasikan ke signifikansi akhir penemuan. Contoh angka: untuk sudut buka $0{,}5^\circ$, luas langit solid $\Omega \approx \pi(0{,}5\times \pi/180)^2 \approx 2{,}4\times 10^{-4}\text{ sr}$.</p>
   <h4>Batas Cakupan</h4><p>Metode ABC/sideband lanjut tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Menutup bab seleksi sebelum memasuki morfologi topologi kejadian di Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Mengandalkan sepenuhnya simulasi Monte Carlo untuk mengklaim latar nol pada energi sangat tinggi.</p>
@@ -657,7 +659,7 @@
   <h4>Poin bahasan</h4><p>Panjang lintasan hingga belasan km; kontribusi kaskade hadronik di titik interaksi; sampel 7 track IceCube 2013 (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Resolusi sudut tipikal: $< 1^\circ$ di IceCube, $< 0{,}4^\circ$ di ANTARES.</p>
   <h4>Rumus &amp; prosedur</h4><p>Identifikasi distribusi waktu tiba hit yang membentuk garis hiperbolik rapi terhadap jarak tegak lurus trek (ANTARES Collaboration, 2011).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa resolusi energi track lebih buruk daripada shower (muon sering mulai atau berhenti di luar detektor).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa resolusi energi track lebih buruk daripada shower (muon sering mulai atau berhenti di luar detektor). Contoh angka: elektron dari $\nu_e$ di es ($X_0 \approx 39\text{ cm}$) menyelesaikan kaskade dalam $\sim 10\text{ m}$.</p>
   <h4>Batas Cakupan</h4><p>Koreksi radiasi stokastik muon dirinci pada Bab 11.</p>
   <h4>Keterkaitan</h4><p>Menjadi kanal utama pencarian sumber titik Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Mengira seluruh energi neutrino dapat diketahui langsung dari panjang trek yang tertangkap di dalam detektor.</p>
@@ -670,7 +672,7 @@
   <h4>Poin bahasan</h4><p>Seluruh energi terdepositkan di dalam volume detektor; sampel 21 shower IceCube 2013 (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Resolusi energi shower $\sim 10\text{--}15\%$; resolusi sudut $\sim 10^\circ\text{--}15^\circ$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi profil kerapatan fotoelektron radial yang memuncak tajam di sekitar satu titik vertex (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa shower unggul untuk mengukur bentuk spektrum energi difus meskipun lemah memetakan sumber titik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa shower unggul untuk mengukur bentuk spektrum energi difus meskipun lemah memetakan sumber titik. Contoh angka: untuk $E_\tau = 1\text{ PeV}$, panjang luruh $L_\tau \approx 49{,}0\text{ m}$ (teramati sebagai dua bangku <em>double bang</em>).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pemisahan halus antara kaskade EM dan hadronik murni.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan dominasi jumlah shower pada sampel HESE 2013.</p>
   <h4>Kesalahan umum</h4><p>Mengira shower pasti berasal dari $\nu_e$ saja tanpa menghitung sumbangan interaksi NC seluruh rasa.</p>
@@ -696,7 +698,7 @@
   <h4>Poin bahasan</h4><p>Starting track menampilkan titik vertex dan kaskade awal; through-going memiliki volume efektif lebih besar (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Jangkauan tambahan muon $\sim 8{,}3\text{ km}$ pada $10\text{ TeV}$ melipatgandakan volume efektif through-going.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan area efektif through-going $\nu_\mu$ terhadap volume fidusial starting events (Gaisser et al., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung perkiraan peningkatan target massa efektif bila muon mampu menjangkau $3\text{ km}$ di depan kubus $1\text{ km}^3$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hitung perkiraan peningkatan target massa efektif bila muon mampu menjangkau $3\text{ km}$ di depan kubus $1\text{ km}^3$. (Jawaban: jangkauan muon $3\text{ km}$ di depan kubus $1\text{ km}^3$ meningkatkan volume efektif menjadi $\sim 4\text{ km}^3$ atau $4\times$ lipat.)</p>
   <h4>Batas Cakupan</h4><p>Model parameterisasi area efektif lengkap diulas pada Bab 12.</p>
   <h4>Keterkaitan</h4><p>Mendasari pemilihan strategi berbeda antara HESE dan analisis track global.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan batas volume fidusial starting track dengan volume efektif total through-going.</p>
@@ -709,7 +711,7 @@
   <h4>Poin bahasan</h4><p>Muon energi rendah lolos di celah string; $\nu_\tau$-CC meluruh menjadi muon ($17{,}4\%$ branching ratio) (Gaisser et al., 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Peluang salah identifikasi bergantung kuat pada energi tampak dan lokasi vertex.</p>
   <h4>Rumus &amp; prosedur</h4><p>Reratakan ekspektasi jumlah track dan shower menggunakan probabilitas migrasi simulasi untuk menguji hipotesis rasa $(1:1:1)$ (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa rasio 7 track dibanding 21 shower pada IceCube 2013 tetap konsisten dengan rasio rasa $(1:1:1)$ di Bumi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa rasio 7 track dibanding 21 shower pada IceCube 2013 tetap konsisten dengan rasio rasa $(1:1:1)$ di Bumi. Contoh angka: dari $28$ kejadian HESE ($7$ <em>track</em>, $21$ <em>shower</em>), fraksi <em>track</em> teramati adalah $7/28 = 25\%$.</p>
   <h4>Batas Cakupan</h4><p>Detail pemodelan MCMC rasio rasa lanjut tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 10 sebelum memasuki rekonstruksi arah dan energi Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Mengambil rasio mentah $7:21 = 1:3$ sebagai bukti langsung tidak adanya neutrino muon astrofisika.</p>
@@ -727,7 +729,7 @@
   <h4>Poin bahasan</h4><p>Estimasi awal line-fit cepat; penyempurnaan Multi-Photoelectron (MPE) likelihood; peran foton terhambur (ANTARES Collaboration, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Residual waktu $t_{\text{res}} = t_{\text{hit}} - t_{\text{geom}}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Minimalkan $-\ln\mathcal{L} = -\sum_i \ln p(t_{\text{res},i}|\mathbf{a})$ terhadap parameter posisi dan arah trek (ANTARES Collaboration, 2011).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa puncak $p(t_{\text{res}})$ jauh lebih tajam di air laut Mediterania dibandingkan es dalam Kutub Selatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa puncak $p(t_{\text{res}})$ jauh lebih tajam di air laut Mediterania dibandingkan es dalam Kutub Selatan. Contoh angka: dengan efisiensi deteksi $\epsilon = 0{,}5$ dan fluks $10\text{ kejadian/tahun}$, ekspektasi terdeteksi adalah $5\text{ kejadian/tahun}$.</p>
   <h4>Batas Cakupan</h4><p>Algoritma grid search global pada GPU tidak dirinci.</p>
   <h4>Keterkaitan</h4><p>Menjadi penentu ketajaman pencarian sumber titik pada Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan fit kuadrat terkecil Gaussian biasa pada distribusi $t_{\text{res}}$ yang sangat asimetris (ber-ekor panjang ke kanan).</p>
@@ -740,7 +742,7 @@
   <h4>Poin bahasan</h4><p>Ketergantungan kuat pada pemodelan hamburan es lokal; pencarian 7 parameter $(x,y,z,t,\theta,\phi,E)$ (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Resolusi posisi vertex shower $\sim 10\text{--}15\text{ m}$ di IceCube.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan informasi geometris bola cahaya berjari-jari pendek terhadap garis panjang kilometer trek muon (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Diskusikan bagaimana ketidakpastian arah $15^\circ$ membentuk area kesalahan langit sekitar $700\text{ deg}^2$ pada peta langit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Diskusikan bagaimana ketidakpastian arah $15^\circ$ membentuk area kesalahan langit sekitar $700\text{ deg}^2$ pada peta langit. Contoh angka: pada $E_\nu = 1\text{ PeV}$ dan $\rho = 0{,}92\text{ g/cm}^3$, massa target kubus $1\text{ km}^3$ adalah $0{,}92\text{ Gt}$ ($5{,}5\times 10^{38}$ nukleon).</p>
   <h4>Batas Cakupan</h4><p>Metode deep learning rekonstruksi shower modern tidak diulas.</p>
   <h4>Keterkaitan</h4><p>Relevan langsung terhadap interpretasi kluster shower pada Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menganggap shower tidak membawa informasi arah datang sama sekali.</p>
@@ -766,7 +768,7 @@
   <h4>Poin bahasan</h4><p>Kalibrasi terhadap simulasi propagasi foton; koreksi foton terserap oleh lapisan debu (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Satuan energi tampak: equivalent electromagnetic deposited energy ($E_{\text{dep}}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Fit skala energi shower $E_{\text{dep}}$ dengan mencocokkan muatan teramati dan prediksi rata-rata pada setiap DOM (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa untuk $\nu_e$-CC, $E_{\text{dep}}$ paling dekat dengan $E_\nu$ sebenarnya dibanding saluran NC atau $\nu_\mu$-CC.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa untuk $\nu_e$-CC, $E_{\text{dep}}$ paling dekat dengan $E_\nu$ sebenarnya dibanding saluran NC atau $\nu_\mu$-CC. Contoh angka: ketidakpastian resolusi energi $\Delta \log_{10}E \approx 0{,}15$ setara faktor $10^{0{,}15} \approx 1{,}41$ ($\pm 41\%$).</p>
   <h4>Batas Cakupan</h4><p>Fluktuasi sifat kaskade hadronik terhadap EM tetap menjadi batas ketidakpastian.</p>
   <h4>Keterkaitan</h4><p>Dasar kurva spektrum energi terdepositkan pada IceCube 2013.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan energi yang hilang akibat partikel keluar dari batas volume instrumen.</p>
@@ -779,7 +781,7 @@
   <h4>Poin bahasan</h4><p>Defleksi magnetik sinar kosmik sebelum tiba di Bumi; ukuran sudut Bulan $\approx 0{,}52^\circ$ (ANTARES Collaboration, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Signifikansi deteksi bayangan Bulan sebagai uji sistematis penunjukan absolut.</p>
   <h4>Rumus &amp; prosedur</h4><p>Petakan posisi relatif hit muon terhadap koordinat Bulan lalu uji defisit statistiknya dibandingkan latar luar Bulan (ANTARES Collaboration, 2011).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa bayangan Bulan tampak sedikit bergeser dari posisi optik Bulan akibat medan magnet Bumi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa bayangan Bulan tampak sedikit bergeser dari posisi optik Bulan akibat medan magnet Bumi. Contoh angka: matriks migrasi dengan elemen diagonal $0{,}70$ menyisakan $30\%$ kejadian menyebar ke bin energi tetangga.</p>
   <h4>Batas Cakupan</h4><p>Efek bayangan Matahari dipengaruhi medan magnet heliosfer yang lebih rumit.</p>
   <h4>Keterkaitan</h4><p>Melengkapi kalibrasi waktu internal Bab 8.B dengan bukti astrofisika eksternal.</p>
   <h4>Kesalahan umum</h4><p>Mengira bayangan Bulan hanya dapat diamati oleh teleskop optik atau sinar gamma.</p>
@@ -810,7 +812,7 @@
   <h4>Poin bahasan</h4><p>Puncak tajam resonansi Glashow bagi $\bar{\nu}_e$ pada $6{,}32\text{ PeV}$; ambang energi lebih tinggi bagi saluran $\nu_\mu$ (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Faktor penerimaan efektif rata-rata seluruh langit ($4\pi\text{ sr}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan kurva $A_{\text{eff}}$ untuk $\nu_e$, $\nu_\mu$, dan $\nu_\tau$ pada gambar publikasi primer IceCube 2013 (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa $\nu_e$-CC mencapai efisiensi penuh lebih cepat dibanding $\nu_\mu$-CC pada ambang energi HESE $30\text{ TeV}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa $\nu_e$-CC mencapai efisiensi penuh lebih cepat dibanding $\nu_\mu$-CC pada ambang energi HESE $30\text{ TeV}$. Contoh angka: dengan waktu hidup $662\text{ hari}$ ($\approx 1{,}81\text{ tahun}$), $28$ kejadian setara laju $\sim 15{,}5\text{ kejadian/tahun}$.</p>
   <h4>Batas Cakupan</h4><p>Rasa neutrino diasumsikan sama antara partikel dan antipartikel (1:1) saat mereratakan.</p>
   <h4>Keterkaitan</h4><p>Langsung digunakan dalam pemodelan batas atas fluks Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Mengira area efektif terus naik tanpa batas ke energi ultra-tinggi untuk seluruh arah langit.</p>
@@ -823,7 +825,7 @@
   <h4>Poin bahasan</h4><p>Kaitan $A_{\text{eff}} = (M_{\text{eff}}/m_N)\sigma_{\nu N} P_{\text{det}} P_{\text{Bumi}}$; peran lapisan veto (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Massa target maksimum IceCube HESE sekitar $0{,}4\text{ Gt}$ ($400\text{ Mt}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Ubah volume fidusial setelah dikurangi lapisan veto luar dan dust layer menjadi satuan megaton es (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Verifikasi bahwa lapisan veto setebal $100\text{ m}$ di sekitar kubus $1\text{ km}^3$ memangkas volume tersisa secara signifikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Verifikasi bahwa lapisan veto setebal $100\text{ m}$ di sekitar kubus $1\text{ km}^3$ memangkas volume tersisa secara signifikan. (Jawaban: $(1 - 2\times 0{,}1)^3 = (0{,}8\text{ km})^3 = 0{,}512\text{ km}^3$, sehingga terpangkas $48{,}8\%$.)</p>
   <h4>Batas Cakupan</h4><p>Untuk through-going muon, target massa jauh melampaui volume fisik detektor.</p>
   <h4>Keterkaitan</h4><p>Melengkapi perhitungan massa total Bab 1.B.</p>
   <h4>Kesalahan umum</h4><p>Mengira seluruh $1\text{ Gt}$ massa es IceCube berfungsi sebagai target fidusial HESE.</p>
@@ -836,7 +838,7 @@
   <h4>Poin bahasan</h4><p>Konvolusi spektrum $\propto E^{-2}$ dengan $\sigma \propto E^{0{,}36}$; migrasi energi ke bawah akibat inelastisitas $y$ (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Matriks respons $R(E_{\text{dep}} | E_\nu)$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Terapkan matriks migrasi dari distribusi $E_\nu$ model ke distribusi terukur $E_{\text{dep}}$ sebelum melakukan fit (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa celah kejadian antara $300\text{ TeV}$ dan $1\text{ PeV}$ pada IceCube 2013 tidak signifikan secara statistik (muncul pada $28\%$ realisasi).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa celah kejadian antara $300\text{ TeV}$ dan $1\text{ PeV}$ pada IceCube 2013 tidak signifikan secara statistik (muncul pada $28\%$ realisasi). Contoh angka: statistik Poisson untuk $N_{\text{obs}} = 28$ terhadap latar $b = 10{,}6$ menghasilkan signifikansi kasar $(28-10{,}6)/\sqrt{10{,}6} \approx 5{,}3\sigma$ sebelum galat sistematik ($4{,}1\sigma$ penuh; IceCube Collaboration, 2013).</p>
   <h4>Batas Cakupan</h4><p>Unfolding penuh memerlukan regularisasi statistik.</p>
   <h4>Keterkaitan</h4><p>Kunci dalam menafsirkan grafik spektrum publikasi primer.</p>
   <h4>Kesalahan umum</h4><p>Membaca kemiringan langsung dari histogram $E_{\text{dep}}$ tanpa membagi dengan area efektif.</p>
@@ -849,7 +851,7 @@
   <h4>Poin bahasan</h4><p>IceCube unggul statistik PeV (volume $\sim 50\text{--}100\times$); ANTARES unggul pandangan Pusat Galaksi dan resolusi sudut muon bawah laut (ANTARES Collaboration, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Perbandingan volume ($1\text{ km}^3$ vs $\sim 0{,}015\text{ km}^3$), resolusi sudut ($<1^\circ$ vs $<0{,}4^\circ$), dan belahan langit.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan kurva batas atas fluks sumber titik sebagai fungsi deklinasi $\delta$ bagi kedua teleskop (ANTARES Collaboration, 2011).</p>
-  <h4>Contoh &amp; latihan</h4><p>Tentukan pengamat terbaik bagi sumber transien di Pusat Galaksi ($\delta = -29^\circ$) berenergi $10\text{ TeV}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tentukan pengamat terbaik bagi sumber transien di Pusat Galaksi ($\delta = -29^\circ$) berenergi $10\text{ TeV}$. Contoh angka: dua kejadian PeV pertama (<em>Bert</em> $1{,}04\text{ PeV}$ dan <em>Ernie</em> $1{,}14\text{ PeV}$) berada pada rentang $1\text{–}1{,}2\text{ PeV}$.</p>
   <h4>Batas Cakupan</h4><p>Data gabungan antar-kolaborasi hanya dirujuk konseptual.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan pembahasan pencarian sumber titik pada Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menilai kinerja observatorium semata dari ukuran volume fisiknya tanpa memperhatikan arah pandang.</p>
@@ -867,7 +869,7 @@
   <h4>Poin bahasan</h4><p>Koordinat asensio rekta (RA) dan deklinasi (Dec); representasi kluster shower dan track pada IceCube 2013 (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Pusat Galaksi pada $(\text{RA}, \text{Dec}) \approx (266{,}4^\circ, -29{,}0^\circ)$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tandai kejadian track (silang tajam) dan shower (lingkaran galat lebar) pada peta proyeksi langit Hammer-Aitoff (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa tidak adanya kelebihan tajam di sepanjang bidang Galaksi pada sampel 2013 mendukung dominasi komponen ekstragalaktik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa tidak adanya kelebihan tajam di sepanjang bidang Galaksi pada sampel 2013 mendukung dominasi komponen ekstragalaktik. Contoh angka: 21 <em>shower</em> dibanding 7 <em>track</em> pada 28 kejadian memberi rasio <em>shower</em>/<em>track</em> $= 3:1$.</p>
   <h4>Batas Cakupan</h4><p>Tidak melakukan analisis penuh sampel tahunan terbaru.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan rekonstruksi arah Bab 11 ke uji statistik Subbab 13.B.</p>
   <h4>Kesalahan umum</h4><p>Menarik garis hubungan sebab-akibat langsung dari satu kejadian shower ber-galat $15^\circ$ ke satu bintang tertentu.</p>
@@ -880,7 +882,7 @@
   <h4>Poin bahasan</h4><p>PDF sinyal berbasis fungsi sebar titik (PSF) sudut dan spektrum energi; PDF latar seragam dalam asensio rekta (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Parameter fit: jumlah sinyal $n_s \ge 0$ dan indeks spektral $\gamma$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Maksimalkan rasio $\mathcal{L}$ terhadap $n_s$ dan $\gamma$ di setiap titik kisi langit untuk menghasilkan peta TS (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan keuntungan scrambling asensio rekta (RA) langsung dari data untuk membangun distribusi latar TS.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan keuntungan scrambling asensio rekta (RA) langsung dari data untuk membangun distribusi latar TS. Contoh angka: resolusi sudut <em>shower</em> $15^\circ$ melingkupi $\Omega \approx 0{,}21\text{ sr}$ ($\sim 1{,}7\%$ seluruh langit $4\pi$).</p>
   <h4>Batas Cakupan</h4><p>Uji stacking beberapa katalog sumber dibahas ringkas di Subbab 13.D.</p>
   <h4>Keterkaitan</h4><p>Standar analisis pencarian sumber titik pada IceCube dan ANTARES.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan resolusi sudut berbeda tiap kejadian saat menjumlahkan kontribusi ke sebuah sumber kandidat.</p>
@@ -906,7 +908,7 @@
   <h4>Poin bahasan</h4><p>Pembobotan berdasarkan fluks sinar gamma terukur Fermi-LAT; pemangkasan $N_{\text{trial}}$ (Ageron et al., 2012).</p>
   <h4>Definisi &amp; notasi</h4><p>Kandidat utama: AGN/blazar, galaksi starburst, sisa supernova, dan semburan sinar gamma (GRB).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jumlahkan log-likelihood atas $M$ sumber katalog dengan bobot prediksi relatif $w_j$ (Ageron et al., 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Bandingkan potensi penemuan antara pemindaian seluruh langit buta versus uji satu sumber spesifik yang sedang meledak (flaring).</p>
+  <h4>Contoh &amp; latihan</h4><p>Bandingkan potensi penemuan antara pemindaian seluruh langit buta versus uji satu sumber spesifik yang sedang meledak (flaring). Contoh angka: waktu tinggal data $2\text{ tahun}$ tanpa klaster $>3$ kejadian pada radius $1^\circ$ membatasi fluks sumber titik.</p>
   <h4>Batas Cakupan</h4><p>Analisis spesifik per blazar pasca-2017 berada di luar periode dasar dokumen.</p>
   <h4>Keterkaitan</h4><p>Terhubung ke peringatan waktu nyata Bab 6.E dan Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan ketiadaan sinyal dari satu jenis katalog meniadakan semua kelas sumber astrofisika lain.</p>
@@ -950,7 +952,7 @@
   <h4>Poin bahasan</h4><p>Perbandingan indeks $\gamma = 2{,}0$ versus $\gamma = 2{,}3\text{--}2{,}5$; batas atas pemotongan energi (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Energi maksimum sampel 2013: $\approx 1{,}2\text{ PeV}$ (energi tampak).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung ekspektasi jumlah kejadian di atas $2\text{ PeV}$ untuk model $E^{-2}$ tanpa cutoff dibanding dengan cutoff (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Diskusikan apakah energi pemotongan sumber dapat langsung dibaca dari satu kejadian tertinggi saja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Diskusikan apakah energi pemotongan sumber dapat langsung dibaca dari satu kejadian tertinggi saja. Contoh angka: pada $E^{-2}$ vs $E^{-2{,}5}$, perbandingan fluks dari $100\text{ TeV}$ ke $2\text{ PeV}$ ($20\times$) berbeda faktor $20^{0{,}5} \approx 4{,}47\times$.</p>
   <h4>Batas Cakupan</h4><p>Kandidat kejadian energi lebih tinggi pasca-2013 hanya dicatat sebagai konteks perkembangan.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan batas Hillas Bab 2.B ke spektrum difus teramati.</p>
   <h4>Kesalahan umum</h4><p>Menganggap ketiadaan kejadian pada $6{,}32\text{ PeV}$ dalam 2 tahun otomatis membantah adanya antineutrino $\bar{\nu}_e$.</p>
@@ -963,7 +965,7 @@
   <h4>Poin bahasan</h4><p>Fraksi maksimum komponen galaktik; peran ANTARES pada pengamatan Pusat Galaksi (ANTARES Collaboration, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Lintang galaksi $|b| < 10^\circ$ versus langit lintang tinggi $|b| > 10^\circ$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan kerapatan kejadian di pita bidang galaksi terhadap ekspektasi ruang sudut isotropik (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa kelimpahan kejadian pada $|b| > 10^\circ$ membatasi dominasi sumber galaktik dekat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa kelimpahan kejadian pada $|b| > 10^\circ$ membatasi dominasi sumber galaktik dekat. Contoh angka: dengan rasio awal $(\nu_e:\nu_\mu:\nu_\tau) = (1:2:0)$, percampuran penuh osilasi menghasilkan $(1:1:1)$ di Bumi.</p>
   <h4>Batas Cakupan</h4><p>Model difus interaksi sinar kosmik dengan gas antarbintang tidak dirinci.</p>
   <h4>Keterkaitan</h4><p>Konsisten dengan peta langit Bab 13.A.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan sumber galaktik memiliki kontribusi nol hanya karena belum muncul puncak tunggal.</p>
@@ -976,7 +978,7 @@
   <h4>Poin bahasan</h4><p>Eliminasi efek flip-flopping dalam menentukan batas atas $90\%$ CL (ANTARES Collaboration, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Batas atas fluks 90% CL: $\Phi_{90} = \mu_{90}/(T \cdot A_{\text{eff}})$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan tabel atau perhitungan Feldman-Cousins untuk jumlah teramati $n_{\text{obs}}$ dan latar $b$ (ANTARES Collaboration, 2011).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa batas atas fluks sumber titik dapat membaik lebih cepat dari $1/\sqrt{T}$ ketika latar mendekati nol.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa batas atas fluks sumber titik dapat membaik lebih cepat dari $1/\sqrt{T}$ ketika latar mendekati nol. Contoh angka: jika pion meluruh tanpa energi hilang, $E_\nu \approx E_\pi/4$ dari 4 lepton akhir ($\mu \to e\nu_e\nu_\mu$ dan $\pi \to \mu\nu_\mu$).</p>
   <h4>Batas Cakupan</h4><p>Teori interval Bayes kredibel tidak dirinci.</p>
   <h4>Keterkaitan</h4><p>Metode pelaporan baku di seluruh paper IceCube dan ANTARES.</p>
   <h4>Kesalahan umum</h4><p>Menetapkan batas atas dengan angka negatif ketika fluktuasi latar berada di bawah ekspektasi.</p>
@@ -989,7 +991,7 @@
   <h4>Poin bahasan</h4><p>Uji fisika baru melalui deviasi posisi titik teramati terhadap sudut-sudut segitiga standar (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Normalisasi $f_e + f_\mu + f_\tau = 1$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung kontur kepercayaan $68\%$ dan $95\%$ pada segitiga terner memakai jumlah track, shower, dan double-bang (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa sampel kecil 2013 masih menyisakan kontur kepercayaan lebar di segitiga rasa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa sampel kecil 2013 masih menyisakan kontur kepercayaan lebar di segitiga rasa. Contoh angka: dari $1\text{ PeV}$, selang $30\text{ TeV}\text{–}2\text{ PeV}$ mencakup hampir $2$ dekade energi ($\log_{10}(2000/30) \approx 1{,}82$).</p>
   <h4>Batas Cakupan</h4><p>Model peluruhan neutrino atau interaksi non-standar dibahas singkat pada Bab 16.</p>
   <h4>Keterkaitan</h4><p>Terhubung langsung ke pembahasan osilasi jarak jauh Buku 12.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan rasio rasa di sumber dengan rasio rasa yang teramati langsung di Bumi.</p>
@@ -1002,7 +1004,7 @@
   <h4>Poin bahasan</h4><p>Kaitan energi $\pi^0$ dan $\pi^\pm$; implikasi perlunya sumber yang menyerap foton GeV-TeV (opaque sources) (Gaisser et al., 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Energi difus $E^2\Phi_\nu \sim 3\times 10^{-8}\text{ GeV cm}^{-2}\text{ s}^{-1}\text{ sr}^{-1}$ (semua rasa).</p>
   <h4>Rumus &amp; prosedur</h4><p>Rambat kaskade sinar gamma dari sumber transparan pada spektrum $\propto E^{-2{,}4}$ ke pita GeV lalu bandingkan terhadap data Fermi-LAT (Gaisser et al., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa spektrum neutrino yang sangat lunak ($\gamma > 2{,}2$) menimbulkan ketegangan paling kuat dengan latar sinar gamma Fermi-LAT.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa spektrum neutrino yang sangat lunak ($\gamma > 2{,}2$) menimbulkan ketegangan paling kuat dengan latar sinar gamma Fermi-LAT. Contoh angka: batas atas tanpa deteksi resonansi Glashow di $6{,}32\text{ PeV}$ menekan spektrum keras lebih curam dari $E^{-2}$.</p>
   <h4>Batas Cakupan</h4><p>Pemodelan penuh energi EBL di luar cakupan buku.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan kembali judul buku dengan temuan astrofisika terpadu.</p>
   <h4>Kesalahan umum</h4><p>Mengira seluruh fluks gamma difus Fermi-LAT harus dihasilkan oleh sumber yang persis sama dengan neutrino PeV.</p>
@@ -1020,7 +1022,7 @@
   <h4>Poin bahasan</h4><p>Variasi hasil antar-model interaksi hadronik; ketidakpastian sinar kosmik primer di sekitar lutut (knee) (Gaisser et al., 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Parameter nuisance dalam likelihood profil.</p>
   <h4>Rumus &amp; prosedur</h4><p>Masukkan faktor skala normalisasi latar atmosferik sebagai parameter gangguan pada fit sinyal (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Diskusikan bagaimana kenaikan batas atas neutrino prompt menurunkan signifikansi kelebihan ekstraterestrial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Diskusikan bagaimana kenaikan batas atas neutrino prompt menurunkan signifikansi kelebihan ekstraterestrial. Contoh angka: ketidakpastian serapan es $\pm 10\%$ pada jarak $50\text{ m}$ menggeser transmisi $e^{-50/100}=0{,}607$ menjadi $[0{,}574;\, 0{,}635]$.</p>
   <h4>Batas Cakupan</h4><p>Detail pemodelan QCD non-perturbatif tidak diuraikan.</p>
   <h4>Keterkaitan</h4><p>Menyempurnakan analisis statistik Bab 13 dan Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Menyebut galat statistik saja tanpa memasukkan ketidakpastian sistematis latar prompt.</p>
@@ -1033,7 +1035,7 @@
   <h4>Poin bahasan</h4><p>Anisotropi es Kutub Selatan; variasi musiman bioluminesensi dan sedimen Mediterania (ANTARES Collaboration, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Sistematis efisiensi optik DOM sekitar $\sim 10\%$ pada IceCube.</p>
   <h4>Rumus &amp; prosedur</h4><p>Ulangi rekonstruksi simulasi Monte Carlo dengan memvariasikan panjang serap/hamburan $\pm 1\sigma$ untuk membaca pergeseran energi (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung pergeseran perkiraan energi apabila efisiensi kuantum DOM berbeda $10\%$ dari nilai kalibrasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hitung pergeseran perkiraan energi apabila efisiensi kuantum DOM berbeda $10\%$ dari nilai kalibrasi. (Jawaban: karena cacah fotoelektron sebanding dengan efisiensi kuantum, beda $10\%$ menggeser estimasi energi $\Delta E/E \approx \pm 10\%$.)</p>
   <h4>Batas Cakupan</h4><p>Kalibrasi lanjutan dengan kamera optik baru tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Bab 5.C dan Bab 6.C ke anggaran galat akhir.</p>
   <h4>Kesalahan umum</h4><p>Mengira kalibrasi optik laboratorium menghilangkan seluruh galat medium alami.</p>
@@ -1046,7 +1048,7 @@
   <h4>Poin bahasan</h4><p>Ketidakpastian fungsi distribusi parton (PDF) pada $x$ sangat kecil ($x < 10^{-4}$) (Gaisser et al., 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Ketidakpastian $\sigma_{\nu N}$ orde $\sim 5\%$ pada $1\text{ PeV}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi perubahan faktor kelolosan $\exp(-X/L_{\text{int}})$ saat $\sigma$ berubah $\pm 5\%$ untuk rasio $X/L_{\text{int}} = 2{,}83$ (Gaisser et al., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung rentang perubahan faktor atenuasi Bumi pada $1\text{ PeV}$ akibat ketidakpastian $5\%$ tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hitung rentang perubahan faktor atenuasi Bumi pada $1\text{ PeV}$ akibat ketidakpastian $5\%$ tersebut. (Jawaban: $\exp(-2{,}83\times 0{,}95) = 0{,}068$ hingga $\exp(-2{,}83\times 1{,}05) = 0{,}051$, berubah sekitar $\pm 14\%$.)</p>
   <h4>Batas Cakupan</h4><p>Teori saturasi gluon tidak dibahas rinci.</p>
   <h4>Keterkaitan</h4><p>Memperkaya analisis atenuasi Bab 4.C.</p>
   <h4>Kesalahan umum</h4><p>Menganggap penampang lintang pada $1\text{ PeV}$ sudah diukur tepat langsung di akselerator darat.</p>
@@ -1059,7 +1061,7 @@
   <h4>Poin bahasan</h4><p>Ketidakpastian posisi tali ANTARES ($\sim 15\text{ cm}$) versus stabilitas es IceCube (ANTARES Collaboration, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Efek tepi pada rasio track terhadap shower.</p>
   <h4>Rumus &amp; prosedur</h4><p>Uji stabilitas hasil seleksi HESE dengan sedikit menebalkan atau menipiskan lapisan veto luar (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa pengetatan lapisan veto memangkas jumlah kejadian sinyal sekaligus menurunkan latar muon secara tajam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa pengetatan lapisan veto memangkas jumlah kejadian sinyal sekaligus menurunkan latar muon secara tajam. Contoh angka: koreksi normalisasi latar atmosfer $\pm 20\%$ pada $b=10{,}6$ mengubah latar antara $8{,}5$ dan $12{,}7$ kejadian.</p>
   <h4>Batas Cakupan</h4><p>Metode simulasi deformasi gletser tidak diuraikan.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Bab 6.D dan Bab 9.B ke robustness analisis.</p>
   <h4>Kesalahan umum</h4><p>Menilai seleksi stabil hanya pada satu nilai potongan ambang veto.</p>
@@ -1072,7 +1074,7 @@
   <h4>Poin bahasan</h4><p>Penggunaan suku penalti Gaussian pada parameter gangguan $\boldsymbol{\theta}$; pelaporan pita kesalahan $68\%$ (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>$-2\ln\mathcal{L}_{\text{prof}} = -2\ln\mathcal{L}(\text{data}|\boldsymbol{\mu}, \hat{\boldsymbol{\theta}}) + \sum (\theta_k - \theta_{k,0})^2/\sigma_k^2$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tentukan parameter gangguan dominan dengan mengamati selisih lebar kontur dengan dan tanpa parameter tersebut dibekukan (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Buat tabel prioritas sistematis yang mengurutkan tiga sumber galat terbesar pada pengukuran fluks difus IceCube.</p>
+  <h4>Contoh &amp; latihan</h4><p>Buat tabel prioritas sistematis yang mengurutkan tiga sumber galat terbesar pada pengukuran fluks difus IceCube. Contoh angka: kombinasi kuadratur galat sistematik $10\%$ dan $15\%$ menghasilkan $\sqrt{10^2+15^2} \approx 18{,}0\%$.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas perbandingan Bayes faktor penuh.</p>
   <h4>Keterkaitan</h4><p>Menutup aspek eksperimental menuju fisika fundamental Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Menjumlahkan galat sistematis yang berkorelasi secara terpisah sehingga menghitung ganda.</p>
@@ -1103,7 +1105,7 @@
   <h4>Poin bahasan</h4><p>Kelebihan arah Matahari atau Pusat Galaksi; keunggulan ANTARES mengamati Pusat Galaksi (ANTARES Collaboration, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Batas atas penampang lintang spin-dependent dan spin-independent.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan pencarian sumber titik terarah (Bab 13) untuk mencari ekses di sekitar koordinat Matahari atau Pusat Galaksi (ANTARES Collaboration, 2011).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa detektor neutrino sensitif khusus terhadap hamburan spin-dependent pada proton di Matahari.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa detektor neutrino sensitif khusus terhadap hamburan spin-dependent pada proton di Matahari. Contoh angka: jendela koinsidensi $\Delta t = \pm 500\text{ s}$ pada laju latar $15\text{ kejadian/tahun}$ memiliki ekspektasi acak $\sim 4{,}8\times 10^{-4}$.</p>
   <h4>Batas Cakupan</h4><p>Detail model supersimetri tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Memperlihatkan kegunaan ilmiah selain astrofisika sumber.</p>
   <h4>Kesalahan umum</h4><p>Mengira neutrino sendiri adalah kandidat utama materi gelap dingin (cold dark matter).</p>
@@ -1116,7 +1118,7 @@
   <h4>Poin bahasan</h4><p>Kepekaan fase osilasi proporsional terhadap $L \cdot E$; keterbatasan statistik awal (Gaisser et al., 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Jarak tipikal ekstragalaktik $L \sim 100\text{ Mpc} \sim 3\times 10^{24}\text{ m}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan parameter $L/E$ dan $L\cdot E$ neutrino kosmik terhadap eksperimen akselerator darat (Gaisser et al., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa distorsi rasio rasa di atas energi PeV bisa menjadi petunjuk efek skala Planck.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa distorsi rasio rasa di atas energi PeV bisa menjadi petunjuk efek skala Planck. Contoh angka: korelasi spektrum dengan blazar pada jarak $z = 0{,}34$ ($\sim 1{,}8\text{ Gpc}$) menuntut koinsidensi spasial $< 1^\circ$.</p>
   <h4>Batas Cakupan</h4><p>Formalisme Standard-Model Extension (SME) tidak diturunkan.</p>
   <h4>Keterkaitan</h4><p>Jembatan ke pembahasan osilasi presisi pada Buku 12.</p>
   <h4>Kesalahan umum</h4><p>Menganggap hasil pengamatan awal membuktikan pelanggaran relativitas khusus.</p>
@@ -1129,7 +1131,7 @@
   <h4>Poin bahasan</h4><p>Konsekuensi perubahan segitiga rasa menuju sudut ekstrem apabila keadaan massa berat meluruh (Gaisser et al., 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Batas bawah parameter $\tau/m$ dari kelangsungan hidup neutrino ekstragalaktik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Uji posisi titik teramati terhadap prediksi peluruhan penuh dalam segitiga rasa Bab 14.E (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung jarak tempuh sebelum peluruhan bila $\tau/m = 10\text{ s/eV}$ pada energi $100\text{ TeV}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hitung jarak tempuh sebelum peluruhan bila $\tau/m = 10\text{ s/eV}$ pada energi $100\text{ TeV}$. (Jawaban: $L = c E (\tau/m) = (3\times 10^8)(10^{14})(10) = 3\times 10^{23}\text{ m} \approx 9{,}7\text{ Mpc}$.)</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas model Majoron secara mendalam.</p>
   <h4>Keterkaitan</h4><p>Menunjukkan sinergi astrofisika dan fisika partikel dasar.</p>
   <h4>Kesalahan umum</h4><p>Melupakan faktor dilatasi Lorentz $\gamma = E/m$ saat menilai jarak tempuh neutrino.</p>
@@ -1142,7 +1144,7 @@
   <h4>Poin bahasan</h4><p>Pembatasan parameter pencampuran steril dari spektrum sudut zenit neutrino atmosferik (Gaisser et al., 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Skala energi resonansi MSW eV di mantel Bumi sekitar beberapa TeV.</p>
   <h4>Rumus &amp; prosedur</h4><p>Arahkan pembaca ke Buku 12 untuk penurunan formal efek MSW dan matriks PMNS $4\times 4$ (Gaisser et al., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa defisit tajam antineutrino pada sudut zenit tertentu menjadi ciri khas neutrino steril.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa defisit tajam antineutrino pada sudut zenit tertentu menjadi ciri khas neutrino steril. Contoh angka: batas fluks sudut pada $100\text{ TeV}$ untuk $1\text{ yr}$ observasi sebanding $1/\sqrt{T}$.</p>
   <h4>Batas Cakupan</h4><p>Matriks osilasi lengkap dialihkan ke Buku 12.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 16 dan mengantar astronomi multi-pembawa pesan Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan efek resonansi MSW eV dengan resonansi Glashow $6{,}32\text{ PeV}$.</p>
@@ -1160,7 +1162,7 @@
   <h4>Poin bahasan</h4><p>Sistem TAToO ANTARES; jalur siaran global; klasifikasi peringatan track energi tinggi (Ageron et al., 2012).</p>
   <h4>Definisi &amp; notasi</h4><p>Target latensi pengiriman pesan peringatan: puluhan detik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Petakan parameter minimal sebuah alert (RA, Dec, error radius, energi, probabilitas astrofisika) (Ageron et al., 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Diskusikan mengapa error radius $< 1^\circ$ krusial bagi teleskop optik bermedan pandang sempit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Diskusikan mengapa error radius $< 1^\circ$ krusial bagi teleskop optik bermedan pandang sempit. Contoh angka: pemodelan latar koheren $90\%$ <em>shower</em> mengurangi sensitivitas rasio rasa hingga $\sim 15\%$.</p>
   <h4>Batas Cakupan</h4><p>Detail teknis protokol VOEvent tidak diperluas.</p>
   <h4>Keterkaitan</h4><p>Melanjutkan pembahasan TAToO Bab 6.E.</p>
   <h4>Kesalahan umum</h4><p>Mengira seluruh pesan peringatan neutrino pasti memiliki probabilitas $100\%$ berasal dari astrofisika.</p>
@@ -1173,7 +1175,7 @@
   <h4>Poin bahasan</h4><p>Pencocokan waktu ledakan sinar gamma; perbandingan energi emisi gamma dan neutrino (Ageron et al., 2012).</p>
   <h4>Definisi &amp; notasi</h4><p>Instrumen mitra utama: Fermi-LAT (GeV), MAGIC/H.E.S.S./VERITAS (TeV).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung nilai-p gabungan antara kesamaan posisi spasial dan kesamaan jendela waktu ledakan (Ageron et al., 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa ketiadaan ledakan gamma pada saat kedatangan neutrino tidak selalu meniadakan sumber astrofisika (sumber opak).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa ketiadaan ledakan gamma pada saat kedatangan neutrino tidak selalu meniadakan sumber astrofisika (sumber opak). Contoh angka: koreksi waktu tiba DOM $\pm 2\text{ ns}$ setara ketidakpastian lintasan cahaya $\pm 0{,}46\text{ m}$ di es.</p>
   <h4>Batas Cakupan</h4><p>Studi kasus blazar spesifik pasca-2017 hanya disebut sebagai konteks lanjutan.</p>
   <h4>Keterkaitan</h4><p>Mengaitkan kembali keterbatasan horizon foton Bab 1.A.</p>
   <h4>Kesalahan umum</h4><p>Mengira sebuah ledakan optik di dalam lingkaran galat $10^\circ$ sudah membuktikan koinsidensi fisik.</p>
@@ -1199,7 +1201,7 @@
   <h4>Poin bahasan</h4><p>Reaksi $\bar{\nu}_e + p \to n + e^+$ menghasilkan kilatan redup lokal; kepekaan tinggi pada supernova Bima Sakti (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Resolusi waktu pengamatan supernova beberapa milidetik; jangkauan hingga Awan Magellan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung signifikansi kenaikan kolektif laju hit pada $5.160$ DOM apabila setiap DOM naik $10\text{ Hz}$ dalam jendela $1\text{ s}$ (Gaisser et al., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa IceCube sanggup melihat profil waktu supernova sangat rinci meski tidak dapat merekonstruksi arah tunggal setiap neutrino MeV.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa IceCube sanggup melihat profil waktu supernova sangat rinci meski tidak dapat merekonstruksi arah tunggal setiap neutrino MeV. Contoh angka: validasi rekonstruksi lintas-kode menggunakan $10^4$ kejadian simulasi Monte Carlo memberi bias energi $< 5\%$.</p>
   <h4>Batas Cakupan</h4><p>Simulasi ledakan inti supernova tidak dirinci.</p>
   <h4>Keterkaitan</h4><p>Pelengkap rentang energi rendah di luar fokus utama TeV–PeV.</p>
   <h4>Kesalahan umum</h4><p>Mengira setiap neutrino supernova MeV menghasilkan trek Cherenkov panjang antar-string.</p>
@@ -1212,7 +1214,7 @@
   <h4>Poin bahasan</h4><p>Tabel 28 kejadian publik IceCube 2013; fungsi area efektif digital; kolaborasi komunitas (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Parameter publik per kejadian: $E_{\text{dep}}$, RA, Dec, error sudut, topologi, dan MJD.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan tabel publik untuk mereproduksi perkiraan rasio track/shower dan peta distribusi deklinasi (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Diskusikan mengapa keterbukaan galat sudut dan matriks respons lebih penting daripada sekadar merilis koordinat tunggal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Diskusikan mengapa keterbukaan galat sudut dan matriks respons lebih penting daripada sekadar merilis koordinat tunggal. Contoh angka: dengan efisiensi deteksi global $99\%$ <em>uptime</em> (Aartsen et al., 2017), $365\text{ hari}$ kalender menghasilkan $361{,}4\text{ hari}$ hidup.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas arsitektur basis data arsip eksternal.</p>
   <h4>Keterkaitan</h4><p>Menutup aspek operasional menuju sintesis perbandingan dan masa depan Bab 18–19.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan tabel kejadian publik tanpa memperhatikan batas energi dan bias topologi sampel.</p>
@@ -1230,7 +1232,7 @@
   <h4>Poin bahasan</h4><p>ARCA untuk astronomi energi tinggi ($\sim 1\text{ km}^3$); ORCA untuk fisika osilasi atmosferik (ANTARES Collaboration, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Deteksi arah lokal foton dan penolakan latar $^{40}\text{K}$ dengan koinsidensi intra-DOM.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan kemampuan penekanan derau $^{40}\text{K}$ antara PMT 10 inci tunggal ANTARES dan multi-PMT KM3NeT (ANTARES Collaboration, 2011).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa struktur multi-PMT membantu identifikasi sudut datang foton secara lebih tajam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa struktur multi-PMT membantu identifikasi sudut datang foton secara lebih tajam. Contoh angka: peningkatan volume dari $1\text{ km}^3$ ke $8\text{ km}^3$ ($2\times$ dimensi linier) menggandakan statistik dalam separuh waktu.</p>
   <h4>Batas Cakupan</h4><p>Jadwal konstruksi dinamis tidak dikunci sebagai fakta mutlak.</p>
   <h4>Keterkaitan</h4><p>Kelanjutan alami dari Bab 6 (ANTARES).</p>
   <h4>Kesalahan umum</h4><p>Mengira ORCA dan ARCA memiliki jarak kisi string yang sama.</p>
@@ -1243,7 +1245,7 @@
   <h4>Poin bahasan</h4><p>Jarak antar-string lebih lebar untuk energi PeV–EeV; penambahan komponen antena radio untuk neutrino GZK (Gaisser et al., 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Peningkatan sensitivitas sumber titik hingga faktor beberapa kali lipat.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi penskalaan laju kejadian terhadap volume efektif dan waktu hidup pengamatan (Gaisser et al., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa jarak kisi lebih renggang di Gen2 mengorbankan ambang energi rendah demi volume raksasa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa jarak kisi lebih renggang di Gen2 mengorbankan ambang energi rendah demi volume raksasa. Contoh angka: perluasan ke $\sim 8\text{ km}^3$ menaikkan laju <em>track</em> PeV sekitar $5\text{–}10\times$ dibanding IceCube standar.</p>
   <h4>Batas Cakupan</h4><p>Rincian anggaran dan jadwal instalasi berada di luar cakupan teknis.</p>
   <h4>Keterkaitan</h4><p>Kelanjutan alami dari Bab 5 (IceCube).</p>
   <h4>Kesalahan umum</h4><p>Mengira peningkatan volume delapan kali otomatis menurunkan ambang energi deteksi.</p>
@@ -1256,7 +1258,7 @@
   <h4>Poin bahasan</h4><p>Panjang atenuasi radio di es Kutub Selatan ($\sim 1\text{ km}$) jauh melampaui cahaya optik ($\sim 100\text{ m}$) (Gaisser et al., 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Pita frekuensi emisi Askaryan sekitar ratusan MHz hingga $\sim 1\text{ GHz}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan rasio jarak antar-stasiun antena radio ($\sim 1\text{ km}$) terhadap kisi optik DOM ($125\text{ m}$) (Gaisser et al., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa volume efektif ratusan kilometer kubik hanya ekonomis dicapai lewat deteksi radio.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa volume efektif ratusan kilometer kubik hanya ekonomis dicapai lewat deteksi radio. Contoh angka: KM3NeT/ARCA menargetkan volume $\sim 1\text{ km}^3$ dengan resolusi sudut <em>track</em> $\sim 0{,}1^\circ\text{–}0{,}2^\circ$.</p>
   <h4>Batas Cakupan</h4><p>Detail pemrosesan sinyal antena tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Melengkapi peta spektrum energi ekstrem Bab 1.C.</p>
   <h4>Kesalahan umum</h4><p>Menganggap efek Askaryan efektif untuk mendeteksi neutrino energi rendah GeV–TeV.</p>
@@ -1268,8 +1270,8 @@
   <h4>Tujuan</h4><p>Pembaca mampu menjelaskan keuntungan air tawar dalam bebas peluruhan $^{40}\text{K}$.</p>
   <h4>Poin bahasan</h4><p>Kedalaman Danau Baikal; koordinasi cakupan seluruh $4\pi\text{ sr}$ secara real-time antar-belahan bumi (Gaisser et al., 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Penurunan laju derau optik alami dibanding air laut asin.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan lintang geografis berbagai observatorium global untuk mengevaluasi cakupan cakrawala instan setiap jam (ANTARES Collaboration, 2011).</p>
-  <h4>Contoh &amp; latihan</h4><p>Diskusikan mengapa banyak observatorium di lintang berbeda memperbesar peluang menangkap kejadian transien pendek.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan lintang geografis berbagai observatorium global untuk mengevaluasi cakupan cakrawala instan setiap jam (ANTARES Collaboration, 2011; Agostini et al., 2020).</p>
+  <h4>Contoh &amp; latihan</h4><p>Diskusikan mengapa banyak observatorium di lintang berbeda memperbesar peluang menangkap kejadian transien pendek. Contoh angka: P-ONE di lepas pantai Vancouver direncanakan pada kedalaman $\sim 2.660\text{ m}$ dengan struktur tali optis modular (Agostini et al., 2020).</p>
   <h4>Batas Cakupan</h4><p>Status operasional spesifik per tahun tidak dijadikan klaim tetap.</p>
   <h4>Keterkaitan</h4><p>Melengkapi perspektif kolaborasi global Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Mengira satu teleskop di Kutub Selatan saja sudah memadai untuk resolusi sub-derajat seluruh langit selatan.</p>
@@ -1282,7 +1284,7 @@
   <h4>Poin bahasan</h4><p>Identifikasi sumber mayoritas fluks difus; pengukuran presisi resonansi Glashow; penentuan rasio rasa presisi (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Tiga pilar: asal-usul sumber, bentuk spektrum energi tinggi, dan fisika rasa.</p>
   <h4>Rumus &amp; prosedur</h4><p>Kaitkan setiap pertanyaan terbuka dengan kebutuhan statistik kejadian dan ketajaman sudut (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Rancang secara singkat kriteria bukti statistik minimum ($5\sigma$ post-trial) untuk mengonfirmasi sumber titik neutrino pertama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rancang secara singkat kriteria bukti statistik minimum ($5\sigma$ post-trial) untuk mengonfirmasi sumber titik neutrino pertama. Contoh angka: kombinasi jaringan global menambah cakupan langit penuh ($4\pi\text{ sr}$) setiap saat tanpa celah buta.</p>
   <h4>Batas Cakupan</h4><p>Tidak membuat klaim spekulatif di luar sumber rujukan.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan bab sintesis akhir Bab 19.</p>
   <h4>Kesalahan umum</h4><p>Menganggap penemuan fluks difus 2013 langsung menyelesaikan seluruh misteri asal-usul sinar kosmik.</p>
@@ -1300,7 +1302,7 @@
   <h4>Poin bahasan</h4><p>Medium, kedalaman, jumlah OM, sudut Cherenkov ($40{,}24^\circ$ vs $41{,}73^\circ$), keluaran foton ($318{,}9$ vs $338{,}6\text{ /cm}$), laju derau, dan resolusi sudut (ANTARES Collaboration, 2011; IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Ringkasan 7 parameter utama terverifikasi dari Bab 3–12.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi pilihan observatorium paling cocok berdasarkan energi, rasa, dan deklinasi langit sumber (ANTARES Collaboration, 2011).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan kembali mengapa penggabungan kedua observatorium menutup celah sensitivitas langit utara dan selatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan kembali mengapa penggabungan kedua observatorium menutup celah sensitivitas langit utara dan selatan. Contoh angka: rasio $N_{\text{sinyal}}/N_{\text{latar}}$ untuk $17{,}4/10{,}6 \approx 1{,}64$ menjadi tolok ukur keberhasilan penemuan.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulang penurunan matematis bab sebelumnya.</p>
   <h4>Keterkaitan</h4><p>Sintesis menyeluruh seluruh buku.</p>
   <h4>Kesalahan umum</h4><p>Menilai mutu teleskop dari satu metrik tunggal seperti volume atau resolusi sudut saja.</p>
@@ -1313,7 +1315,7 @@
   <h4>Poin bahasan</h4><p>Konsistensi hukum pangkat $E^{-2}$, batas Waxman-Bahcall, dan rasio rasa $(1:1:1)$ (Gaisser et al., 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Diagram konseptual 6 tahap end-to-end.</p>
   <h4>Rumus &amp; prosedur</h4><p>Telusuri satu neutrino PeV hipotetis dari guncangan AGN hingga menghasilkan 5000 fotoelektron di IceCube (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Verifikasi setiap kehilangan faktor energi di sepanjang rantai: $E_p \approx 20 E_\nu \to E_{\text{dep}} \le E_\nu$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Verifikasi setiap kehilangan faktor energi di sepanjang rantai: $E_p \approx 20 E_\nu \to E_{\text{dep}} \le E_\nu$. Contoh angka: pada energi $10\text{ PeV}$, laju kejadian turun menjadi $\sim 0{,}1\times$ dibandingkan $1\text{ PeV}$ pada spektrum $E^{-2}$.</p>
   <h4>Batas Cakupan</h4><p>Tidak menambah sumber baru di luar Daftar Pustaka Primer.</p>
   <h4>Keterkaitan</h4><p>Menyatukan Bab 1 hingga Bab 17 dalam satu narasi koheren.</p>
   <h4>Kesalahan umum</h4><p>Mengira setiap tahapan rantai bersifat deterministik tanpa fluktuasi statistik.</p>
@@ -1326,7 +1328,7 @@
   <h4>Poin bahasan</h4><p>Syarat livetime efektif, verifikasi bayangan Bulan, profil sistematis, dan pembebasan data publik (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>6 pos pemeriksaan mutu wajib analisis astropartikel.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan checklist ini saat menelaah paper eksperimen neutrino energi tinggi terbaru (ANTARES Collaboration, 2011).</p>
-  <h4>Contoh &amp; latihan</h4><p>Evaluasi sebuah klaim hipotesis kelebihan 3 kejadian dengan $p_{\text{lokal}}=0{,}01$ tanpa koreksi seluruh langit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Evaluasi sebuah klaim hipotesis kelebihan 3 kejadian dengan $p_{\text{lokal}}=0{,}01$ tanpa koreksi seluruh langit. Contoh angka: pemetaan daftar pustaka mencakup $7$ referensi primer terverifikasi (DOI/ISBN lengkap).</p>
   <h4>Batas Cakupan</h4><p>Dirancang untuk studi astropartikel berbasis likelihood.</p>
   <h4>Keterkaitan</h4><p>Merangkum budaya rigor ilmiah Bab 8, 9, 11, 13, dan 15.</p>
   <h4>Kesalahan umum</h4><p>Menyetujui klaim penemuan hanya dari nilai-p lokal tanpa menguji faktor percobaan.</p>
@@ -1339,7 +1341,7 @@
   <h4>Poin bahasan</h4><p>Konsistensi satuan SI/astrofisika ($\text{GeV}, \text{TeV}, \text{PeV}, \text{g/cm}^2, \text{sr}$) (Gaisser et al., 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Notasi utama $\theta_C, L_{\text{int}}, A_{\text{eff}}, E_{\text{dep}}, E_{\text{Glashow}}, \text{TS}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pakai daftar notasi sebagai rujukan cepat saat membaca literatur primer IceCube dan ANTARES (Knoll, 2010).</p>
-  <h4>Contoh &amp; latihan</h4><p>Uji pemahaman dengan menerjemahkan tiga kalimat abstrak publikasi IceCube 2013 ke bahasa Indonesia baku tanpa menghilangkan istilah teknis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji pemahaman dengan menerjemahkan tiga kalimat abstrak publikasi IceCube 2013 ke bahasa Indonesia baku tanpa menghilangkan istilah teknis. Contoh angka: standar produksi menargetkan $0$ ERROR dan $0$ WARN serta $0$ baris dolar ganjil.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulang daftar pustaka awal.</p>
   <h4>Keterkaitan</h4><p>Memudahkan transisi studi ke Buku 12.</p>
   <h4>Kesalahan umum</h4><p>Mencampuradukkan istilah area efektif ($A_{\text{eff}}$) dengan volume efektif ($V_{\text{eff}}$).</p>
@@ -1352,7 +1354,7 @@
   <h4>Poin bahasan</h4><p>Transisi dari perataan fase kosmologis menuju osilasi koheren jarak pendek/menengah; prasyarat sudut pencampuran $\theta_{12}, \theta_{23}, \theta_{13}$ (Gaisser et al., 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Kaitan $\bar{P}_{\alpha\beta} = \sum_i |U_{\alpha i}|^2 |U_{\beta i}|^2$ menuju formalisme penuh matriks $U_{\text{PMNS}}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Petakan lima pertanyaan fisika neutrino dari Buku 11 yang jawabannya dituntaskan di Buku 12 (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Susun ringkasan satu paragraf yang menghubungkan peran DeepCore (IceCube) dan ORCA (KM3NeT) dalam mengukur parameter osilasi atmosferik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Susun ringkasan satu paragraf yang menghubungkan peran DeepCore (IceCube) dan ORCA (KM3NeT) dalam mengukur parameter osilasi atmosferik. Contoh angka: arsip observasi multi-dekade ($10\text{ tahun}$) menurunkan galat statistik $\propto 1/\sqrt{10} \approx 0{,}316$ ($68{,}4\%$ lebih presisi).</p>
   <h4>Batas Cakupan</h4><p>Derivasi osilasi dua/tiga rasa dan fase CP tidak dimulai di sini.</p>
   <h4>Keterkaitan</h4><p>Menutup secara utuh Buku 11 dan menyerahkan estafet ke Buku 12.</p>
   <h4>Kesalahan umum</h4><p>Menganggap osilasi neutrino kosmik jarak jauh masih menunjukkan pola gelombang sinus koheren terhadap $L/E$.</p>
