@@ -195,8 +195,8 @@
   <h4>Poin bahasan</h4><p>Kaustik sinar sferis; lokasi 3/4 LSA dari fokus paraksial menuju fokus marginal; reduksi diameter blur sebesar faktor 1/4 dibandingkan fokus paraksial [S-4].</p>
   <h4>Definisi &amp; notasi</h4><p>Jarak defokus Λ = z/LSA (ternormalisasi), diameter blur d_min (m).</p>
   <h4>Rumus &amp; prosedur</h4><p>Lokasi minimum geometris terjadi pada $z_{\min} = \frac{3}{4}\text{LSA}$ ($\Lambda = 1,5$), dengan $d_{\min} = \frac{1}{4} d_{\text{paraksial}} = \frac{1}{2}|\text{TSA}|$ [S-4].</p>
-  <h4>Contoh &amp; latihan</h4><p>Melanjutkan contoh 3A (LSA = -1,6 mm, d_paraksial = 0,40 mm), lingkaran kebingungan terkecil terletak 1,2 mm di depan fokus paraksial dengan diameter 0,10 mm [S-4]. Latihan: hitung lokasi fokus RMS minimum (Λ = 4/3).</p>
-  <h4>Batas Cakupan</h4><p>Fokus terbaik berbasis ketajaman RMS muka gelombang (Λ = 1,0 atau 4/3) berbeda sedikit dari fokus blur geometris minimum (Λ = 1,5).</p>
+  <h4>Contoh &amp; latihan</h4><p>Melanjutkan contoh 3A (LSA = -1,6 mm, d_paraksial = 0,40 mm), lingkaran kebingungan terkecil terletak 1,2 mm di depan fokus paraksial dengan diameter 0,10 mm [S-4]. Latihan: hitung lokasi fokus RMS minimum (Λ = 1,0).</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbaik berbasis ketajaman RMS muka gelombang (Λ = 1,0) berbeda sedikit dari fokus blur geometris minimum (Λ = 1,5).</p>
   <h4>Keterkaitan</h4><p>Melengkapi analisis defokus W_020 dari Bab 2E dan dibandingkan dengan Strehl ratio pada Bab 18.</p>
   </details>
   <details>
@@ -260,7 +260,7 @@
   <h4>Poin bahasan</h4><p>Turunan parsial ∂C_s/∂q = 0; nilai q_opt = +0,71 untuk n = 1,5 dan objek di tak hingga; transisi ke bentuk meniskus pada n > 1,686 [S-6].</p>
   <h4>Definisi &amp; notasi</h4><p>Bentuk optimum q_opt, indeks bias n, faktor posisi p.</p>
   <h4>Rumus &amp; prosedur</h4><p>$q_{\text{opt}} = -\frac{2(n^2 - 1)}{n + 2}\,p$ [S-2], [S-6].</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk kaca N-BK7 (n_d = 1,51680) [S-5] dan objek jauh (p = -1): q_opt = +2(2,30068 - 1)/3,51680 = +0,7397. Untuk f = 100 mm, ini menghasilkan R_1 = +59,4 mm dan R_2 = -395,2 mm. Latihan: hitung q_opt untuk kaca n = 1,75 dan p = -1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk kaca N-BK7 (n_d = 1,51680) [S-5] dan objek jauh (p = -1): q_opt = +2(2,30068 - 1)/3,51680 = +0,7397. Untuk f = 100 mm, ini menghasilkan R_1 = +59,4 mm dan R_2 = -397,1 mm. Latihan: hitung q_opt untuk kaca n = 1,75 dan p = -1.</p>
   <h4>Batas Cakupan</h4><p>Hanya meminimalkan aberasi sferis; tidak menjamin koma maupun astigmatisme sama dengan nol.</p>
   <h4>Keterkaitan</h4><p>Menunjukkan mengapa lensa plano-konveks (q = +1) sering dipakai sebagai alternatif praktis dari q_opt = 0,74.</p>
   </details>
@@ -557,7 +557,7 @@
   <h4>Poin bahasan</h4><p>Penempatan dekat citra (y_marginal kecil sehingga tidak merusak S_I dan akromasi); penerapan pada astrofotografi dan sensor datar [S-7].</p>
   <h4>Definisi &amp; notasi</h4><p>Jarak fokus flattener f_ff (m), jari-jari Petzval sistem awal R_P (m).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih $f_{ff} \approx -\frac{R_P}{n_{ff}}$ untuk menetralkan jumlah Petzval sistem utama [S-7].</p>
-  <h4>Contoh &amp; latihan</h4><p>Teleskop dengan R_P = 500 mm membutuhkan field flattener kaca N-BK7 (n ≈ 1,52) dengan daya sekitar -1/(0,50 × 1,52) ≈ -1,32 dioptri (f_ff ≈ -760 mm) dekat bidang fokus. Latihan: jelaskan mengapa elemen ini hampir tidak mengubah panjang fokus efektif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Teleskop dengan R_P = 500 mm membutuhkan field flattener kaca N-BK7 (n ≈ 1,52) dengan daya sekitar -1,52 / 0,50 = -3,04 dioptri (f_ff ≈ -328,9 mm) dekat bidang fokus. Latihan: jelaskan mengapa elemen ini hampir tidak mengubah panjang fokus efektif.</p>
   <h4>Batas Cakupan</h4><p>Pemasangan elemen sangat dekat sensor dapat menonjolkan debu pada permukaan kaca.</p>
   <h4>Keterkaitan</h4><p>Berhubungan dengan pembahasan instrumen teleskop pada Buku 39.</p>
   </details>
@@ -971,7 +971,7 @@
   <h4>Tujuan</h4><p>Menghitung panjang fokus minimum dublet akromatik untuk bukaan D tertentu agar memenuhi kriteria toleransi [S-4].</p>
   <h4>Poin bahasan</h4><p>Kriteria Conrady/Sidgwick klasik untuk refraktor akromatik (rasio f/D ≥ 0,12 × D_mm); perbandingan fokus λ/4 untuk warna ekstrem [S-4].</p>
   <h4>Definisi &amp; notasi</h4><p>Diameter bukaan D (mm), rasio fokus N = f/D, kedalaman fokus difraksi ±2λN^2.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Agar Δf_sec ≤ 2λN^2 pada λ = 550 nm: $\frac{f}{1800} \le 2\lambda N^2 \implies N \ge \sqrt{\frac{D_{\text{mm}}}{2\cdot 1800\cdot 5,5\times 10^{-4}}} \approx 0,71\sqrt{D_{\text{mm}}}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Agar Δf_sec ≤ 2λN^2 pada λ = 550 nm: $\frac{f}{1800} \le 2\lambda N^2 \implies N \ge \frac{D_{\text{mm}}}{3600\cdot 5,5\times 10^{-4}} = \frac{D_{\text{mm}}}{1,98} \approx 0,505\,D_{\text{mm}}$.</p>
   <h4>Contoh &amp; latihan</h4><p>Objektif D = 100 mm dengan rasio f/5 (f = 500 mm) memiliki spektrum sekunder ≈ 0,28 mm, sepuluh kali lipat lebih besar daripada toleransi kedalaman fokus difraksi ±0,028 mm (550 nm). Latihan: hitung N minimum untuk D = 50 mm.</p>
   <h4>Batas Cakupan</h4><p>Ambang ketajaman visual juga dipengaruhi oleh sensitivitas mata terhadap garis g (435,8 nm) yang rendah.</p>
   <h4>Keterkaitan</h4><p>Terhubung langsung ke kriteria Rayleigh pada Bab 18.</p>
