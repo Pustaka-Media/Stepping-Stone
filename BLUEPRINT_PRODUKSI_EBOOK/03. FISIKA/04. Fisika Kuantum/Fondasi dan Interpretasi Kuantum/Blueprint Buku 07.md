@@ -1758,7 +1758,7 @@
   <ul><li>Cakupan inti dan motivasi fisis topik <em>Pelanggaran kuantum optimal pada sudut CHSH ($S = 2\sqrt{2}$)</em>.</li><li>Pendalaman materi mengenai subbab ini menghitung kasus singlet murni ideal.</li><li>Kewaspadaan konseptual untuk mencegah kekeliruan berupa menyimpulkan bahwa pelanggaran CHSH melebihi batas $2$ membutuhkan keadaan campuran, padahal ia maksimal pada keadaan murni.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada keadaan singlet $|\Psi^-\rangle$, ekspektasi korelasi spin adalah $E(a,b) = -\cos(\theta_{ab})$; pilihan sudut $0^\circ, 45^\circ, 22{,}5^\circ, 67{,}5^\circ$ menghasilkan $|S| = 2\sqrt{2} \approx 2{,}828 > 2$.</p>
+  <p>Pada keadaan singlet $|\Psi^-\rangle$, ekspektasi korelasi spin adalah $E(a,b) = -\cos(\theta_{ab})$; pilihan sudut $0^\circ, 90^\circ, 45^\circ, 135^\circ$ menghasilkan $|S| = 2\sqrt{2} \approx 2{,}828 > 2$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung selisih sudut tiap pasangan $(a,b), (a,b'), (a',b), (a',b')$; 2. Evaluasi $-\cos(\theta)$; 3. Jumlahkan keempat ekspektasi sesuai tanda CHSH.</p>
@@ -2040,7 +2040,7 @@
   <p>Subbab ini membahas skala entropi lubang hitam Schwarzschild tanpa masuk ke solusi Kerr berputar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Bertolak dari <em>Ringkasan hubungan non-lokalitas, keterbelitan, dan kontekstualitas</em>, uraian ini membuka jalan menuju <em>Radiasi Hawking dan munculnya paradoks informasi</em>. <em>Sumber:</em> Sakurai, J. J., &amp; Napolitano, J. (2020), <em>Modern Quantum Mechanics</em>, ed. 3, Cambridge University Press, <a href="https://www.cambridge.org/highereducation/books/modern-quantum-mechanics/DF43277E8AEDF83CC12EA62887C277DC">tautan penerbit</a>, Bab 3</p>
+  <p>Bertolak dari <em>Ringkasan hubungan non-lokalitas, keterbelitan, dan kontekstualitas</em>, uraian ini membuka jalan menuju <em>Radiasi Hawking dan munculnya paradoks informasi</em>. <em>Sumber:</em> Bekenstein, J. D. (1973), <em>Black Holes and Entropy</em>, Phys. Rev. D 7, 2333, <a href="https://journals.aps.org/prd/abstract/10.1103/PhysRevD.7.2333">tautan APS</a>; dan Hawking, S. W. (1975), <em>Particle Creation by Black Holes</em>, Commun. Math. Phys. 43, 199.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira entropi lubang hitam berbanding lurus dengan volumenya ($\propto M^3$) alih-alih luasnya ($\propto M^2$).</p>
@@ -2072,7 +2072,7 @@
   <p>Subbab ini merumuskan paradoks informasi tanpa menurunkan transformasi Bogoliubov medan melengkung.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Konsep pada bagian ini menjembatani hasil <em>Entropi Bekenstein-Hawking yang sebanding dengan luas permukaan</em> dengan penerapan di <em>Kurva Page dan waktu paruh pelepasan informasi</em>. <em>Sumber:</em> Sakurai, J. J., &amp; Napolitano, J. (2020), <em>Modern Quantum Mechanics</em>, ed. 3, Cambridge University Press, <a href="https://www.cambridge.org/highereducation/books/modern-quantum-mechanics/DF43277E8AEDF83CC12EA62887C277DC">tautan penerbit</a>, Bab 3</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Entropi Bekenstein-Hawking yang sebanding dengan luas permukaan</em> dengan penerapan di <em>Kurva Page dan waktu paruh pelepasan informasi</em>. <em>Sumber:</em> Hawking, S. W. (1975), <em>Particle Creation by Black Holes</em>, Commun. Math. Phys. 43, 199, <a href="https://link.springer.com/article/10.1007/BF02345020">tautan Springer</a>; dan Wald, R. M. (1994), <em>Quantum Field Theory in Curved Spacetime and Black Hole Thermodynamics</em>, University of Chicago Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyangka informasi hanya hilang karena terjatuh di balik horizon, padahal paradoksnya baru muncul saat horizon lenyap total.</p>
@@ -2104,7 +2104,7 @@
   <p>Subbab ini membahas model mainan kurva Page tanpa menurunkan rumus halaman Page untuk ruang dimensi besar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Pembahasan ini memperluas cakupan <em>Radiasi Hawking dan munculnya paradoks informasi</em> agar siap dipakai pada analisis <em>Prinsip holografik dan batas entropi Bekenstein</em>. <em>Sumber:</em> Wilde, M. M. (2017), <em>Quantum Information Theory</em>, ed. 2, Cambridge University Press, <a href="https://www.cambridge.org/core/books/quantum-information-theory/247A740E156416531AA8CB97DFDAE438">tautan penerbit</a>, Bab 11 &amp; Bab 13</p>
+  <p>Pembahasan ini memperluas cakupan <em>Radiasi Hawking dan munculnya paradoks informasi</em> agar siap dipakai pada analisis <em>Prinsip holografik dan batas entropi Bekenstein</em>. <em>Sumber:</em> Page, D. N. (1993), <em>Information in Black Hole Radiation</em>, Phys. Rev. Lett. 71, 3743, <a href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.71.3743">tautan APS</a>.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira entropi radiasi selalu wajib nol sepanjang waktu penguapan dalam evolusi uniter.</p>
@@ -2136,7 +2136,7 @@
   <p>Subbab ini menguraikan batas informasi holografik tanpa menurunkan dualitas AdS/CFT Maldacena.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Agar alur perancangan dari <em>Kurva Page dan waktu paruh pelepasan informasi</em> utuh, parameter di sini diteruskan ke <em>Kode koreksi galat kuantum sebagai analogi munculnya ruang-waktu</em>. <em>Sumber:</em> Sakurai, J. J., &amp; Napolitano, J. (2020), <em>Modern Quantum Mechanics</em>, ed. 3, Cambridge University Press, <a href="https://www.cambridge.org/highereducation/books/modern-quantum-mechanics/DF43277E8AEDF83CC12EA62887C277DC">tautan penerbit</a>, Bab 3</p>
+  <p>Agar alur perancangan dari <em>Kurva Page dan waktu paruh pelepasan informasi</em> utuh, parameter di sini diteruskan ke <em>Kode koreksi galat kuantum sebagai analogi munculnya ruang-waktu</em>. <em>Sumber:</em> Bousso, R. (2002), <em>The Holographic Principle</em>, Rev. Mod. Phys. 74, 825, <a href="https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.74.825">tautan APS</a>.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menafsirkan prinsip holografik secara harfiah sebagai layar piksel 2D datar yang bisa dilihat dengan mikroskop biasa.</p>
@@ -2168,7 +2168,7 @@
   <p>Subbab ini memperkenalkan analogi mutakhir secara berimbang sebagai topik riset terbuka.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Analisis teknis di subbab ini melengkapi <em>Prinsip holografik dan batas entropi Bekenstein</em> dan mendasari keputusan pada <em>Hukum Margolus-Levitin dan batas laju komputasi kuantum</em>. <em>Sumber:</em> Wilde, M. M. (2017), <em>Quantum Information Theory</em>, ed. 2, Cambridge University Press, <a href="https://www.cambridge.org/core/books/quantum-information-theory/247A740E156416531AA8CB97DFDAE438">tautan penerbit</a>, Bab 11 &amp; Bab 13</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Prinsip holografik dan batas entropi Bekenstein</em> dan mendasari keputusan pada <em>Hukum Margolus-Levitin dan batas laju komputasi kuantum</em>. <em>Sumber:</em> Almheiri, A., Dong, X., &amp; Harlow, D. (2015), <em>Bulk Locality and Quantum Error Correction in AdS/CFT</em>, JHEP 04, 163, <a href="https://link.springer.com/article/10.1007/JHEP04(2015)163">tautan Springer</a>.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyajikan dugaan analogi ruang-waktu dan koreksi galat sebagai hukum final yang sudah teruji secara eksperimental.</p>
@@ -2201,7 +2201,7 @@
   <p>1. Tentukan energi rata-rata $E$ dalam joule; 2. Hitung $\tau_{min} = \pi\hbar/(2E)$; 3. Hitung laju operasi maksimum $f_{max} = 1/\tau_{min}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Suatu sistem kuantum memiliki energi eksitasi rata-rata $E = 1{,}0\text{ J}$. Dengan $\hbar = 1{,}055\times 10^{-34}\text{ J}\cdot\text{s}$, hitung laju operasi ortogonal maksimum $f_{max} = 2E/(\pi\hbar)$. <em>Kunci singkat:</em> $f_{max} \approx 6{,}05 \times 10^{33}$ operasi per detik. <em>Latihan:</em> Hitung batas waktu transisi minimum $\tau_{min}$ bila energi hanya $E = 1\text{ eV}$ ($1{,}6\times 10^{-19}\text{ J}$).</p>
+  <p>Suatu sistem kuantum memiliki energi eksitasi rata-rata $E = 1{,}0\text{ J}$. Dengan $\hbar = 1{,}055\times 10^{-34}\text{ J}\cdot\text{s}$, hitung laju operasi ortogonal maksimum $f_{max} = 2E/(\pi\hbar)$. <em>Kunci singkat:</em> $f_{max} \approx 6{,}03 \times 10^{33}$ operasi per detik. <em>Latihan:</em> Hitung batas waktu transisi minimum $\tau_{min}$ bila energi hanya $E = 1\text{ eV}$ ($1{,}6\times 10^{-19}\text{ J}$).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menghitung batas teoretis Margolus-Levitin tanpa memperhitungkan batasan disipasi termal nyata.</p>
@@ -2502,7 +2502,7 @@
   <p>Subbab ini menjelaskan prinsip uji eksperimental tanpa membahas detail optik sumber foton SPDC.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Analisis teknis di subbab ini melengkapi <em>Cara interpretasi informasional menanggapi teorema PBR</em> dan mendasari keputusan pada <em>Protokol extended Wigner's friend (Brukner & Frauchiger-Renner)</em>. <em>Sumber:</em> Sakurai, J. J., &amp; Napolitano, J. (2020), <em>Modern Quantum Mechanics</em>, ed. 3, Cambridge University Press, <a href="https://www.cambridge.org/highereducation/books/modern-quantum-mechanics/DF43277E8AEDF83CC12EA62887C277DC">tautan penerbit</a>, Bab 3</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Cara interpretasi informasional menanggapi teorema PBR</em> dan mendasari keputusan pada <em>Protokol extended Wigner's friend (Brukner & Frauchiger-Renner)</em>. <em>Sumber:</em> Ringbauer, M. et al. (2015), <em>Measurements on the reality of the wavefunction</em>, Nature Physics 11, 249–254, <a href="https://www.nature.com/articles/nphys3233">tautan Nature</a>.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira keterbatasan detektor dapat menghasilkan nilai tumpang tindih lebih kecil daripada batas sejati.</p>
@@ -2772,7 +2772,7 @@
   <p>Subbab ini menjelaskan pembedaan interpretasi murni vs modifikasi fisis tanpa menghitung batas eksperimen GRW penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Pembahasan ini memperluas cakupan <em>Apakah interpretasi informasional bersifat instrumen atau realis?</em> agar siap dipakai pada analisis <em>Peran bahasa dan kehati-hatian terminologi di literatur populer</em>. <em>Sumber:</em> Sakurai, J. J., &amp; Napolitano, J. (2020), <em>Modern Quantum Mechanics</em>, ed. 3, Cambridge University Press, <a href="https://www.cambridge.org/highereducation/books/modern-quantum-mechanics/DF43277E8AEDF83CC12EA62887C277DC">tautan penerbit</a>, Bab 3</p>
+  <p>Pembahasan ini memperluas cakupan <em>Apakah interpretasi informasional bersifat instrumen atau realis?</em> agar siap dipakai pada analisis <em>Peran bahasa dan kehati-hatian terminologi di literatur populer</em>. <em>Sumber:</em> Stanford Encyclopedia of Philosophy, <em>Collapse Theories</em> (GRW), <a href="https://plato.stanford.edu/entries/qm-collapse/">tautan SEP</a>; dan Bassi, A. et al. (2013), <em>Models of wave-function collapse</em>, Rev. Mod. Phys. 85, 471.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyamakan model keruntuhan spontan GRW (yang mengubah persamaan evolusi) dengan interpretasi informasional murni.</p>
