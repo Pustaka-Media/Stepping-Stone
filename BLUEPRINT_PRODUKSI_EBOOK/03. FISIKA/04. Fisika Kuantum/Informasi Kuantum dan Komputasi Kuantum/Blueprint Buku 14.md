@@ -95,7 +95,7 @@
   <p><strong>Catatan:</strong> Subbab ini menetapkan relasi konstitutif junction Josephson ideal antara arus super, beda fase, dan tegangan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menghitung arus junction dari fase serta tegangan dari laju perubahan fase dengan satuan SI yang benar.</p>
-  <h4>Poin bahasan</h4><p>Arus Josephson DC memenuhi I=I_c sin φ, dengan I_c arus kritis dan φ beda fase tak berdimensi. Relasi Josephson AC adalah V=(ℏ/2e)dφ/dt, sehingga tegangan konstan menghasilkan perubahan fase linear terhadap waktu (Griffiths &amp; Schroeter, 2018, Ch. 2).</p>
+  <h4>Poin bahasan</h4><p>Arus Josephson DC memenuhi I=I_c sin φ, dengan I_c arus kritis dan φ beda fase tak berdimensi. Relasi Josephson AC adalah V=(ℏ/2e)dφ/dt, sehingga tegangan konstan menghasilkan perubahan fase linear terhadap waktu (Krantz et al., 2019, Ch. 2).</p>
   <h4>Definisi &amp; notasi</h4><p>I adalah arus dalam ampere (A), I_c arus kritis dalam A, V tegangan dalam volt (V), φ beda fase dalam radian, t waktu dalam sekon (s), e muatan elementer dalam coulomb (C), dan ℏ konstanta Planck tereduksi dalam joule-sekon (J·s).</p>
   <h4>Rumus &amp; prosedur</h4><p>I=I_c sin φ; V=(ℏ/2e)dφ/dt. Langkah 1: substitusikan φ ke persamaan arus. Langkah 2: untuk tegangan konstan, hitung dφ/dt=2eV/ℏ.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk I_c=100 μA dan φ=π/6, I=100 μA×sin(π/6)=50 μA; untuk V=1 μV, dφ/dt=2eV/ℏ≈3,0385×10⁹ rad/s. Latihan: tentukan I saat φ=π/2 untuk I_c=80 μA (Jawaban: 80 μA).</p>
@@ -108,7 +108,7 @@
   <p><strong>Catatan:</strong> Subbab ini menurunkan induktansi diferensial junction dari kurva arus-fase dan menghubungkannya dengan skala energi Josephson.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menghitung L_J pada fase tertentu dan E_J dari arus kritis serta mengenali ketergantungan L_J pada fase.</p>
-  <h4>Poin bahasan</h4><p>Induktansi diferensial junction ideal adalah L_J=(ℏ/2e)/(I_c cos φ), yang bergantung pada titik kerja fase dan meningkat saat |cos φ| mengecil. Energi Josephson adalah E_J=ℏI_c/(2e), dan potensial fasenya U(φ)=−E_J cos φ (Griffiths &amp; Schroeter, 2018, Ch. 2).</p>
+  <h4>Poin bahasan</h4><p>Induktansi diferensial junction ideal adalah L_J=(ℏ/2e)/(I_c cos φ), yang bergantung pada titik kerja fase dan meningkat saat |cos φ| mengecil. Energi Josephson adalah E_J=ℏI_c/(2e), dan potensial fasenya U(φ)=−E_J cos φ (Krantz et al., 2019, Ch. 2).</p>
   <h4>Definisi &amp; notasi</h4><p>L_J adalah induktansi diferensial dalam henry (H), E_J energi Josephson dalam joule (J), I_c arus kritis dalam A, φ fase dalam radian, dan Φ₀=h/(2e) kuantum fluks dalam weber (Wb).</p>
   <h4>Rumus &amp; prosedur</h4><p>L_J=Φ₀/(2πI_c cos φ); E_J=ℏI_c/(2e). Langkah 1: tentukan cos φ dan hitung L_J pada fase kerja. Langkah 2: masukkan I_c ke rumus E_J dan ubah joule ke frekuensi dengan membagi h bila diperlukan.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk I_c=100 nA dan φ=0, Φ₀≈2,067833848×10⁻¹⁵ Wb memberi L_J≈3,291×10⁻⁹ H=3,291 nH, sedangkan E_J≈3,291×10⁻²³ J. Latihan: tentukan L_J pada arus kritis sama dan φ=π/3 (Jawaban: ≈6,582 nH).</p>
@@ -121,33 +121,33 @@
   <p><strong>Catatan:</strong> Subbab ini membandingkan energi kapasitor dan junction dengan spektrum osilator LC harmonik sebagai acuan sebelum membahas anharmonisasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menghitung E_C dari kapasitansi dan membedakan jarak tingkat energi osilator LC linear dari rangkaian Josephson.</p>
-  <h4>Poin bahasan</h4><p>Energi pengisian satu pasangan Cooper pada kapasitor adalah E_C=e²/(2C), sedangkan Hamiltonian osilator LC linear adalah H=Q²/(2C)+Φ²/(2L). Spektrum LC ideal berjarak sama, E_n=ℏω(n+1/2), dengan ω=1/√(LC), berbeda dari spektrum rangkaian Josephson non-linear (Griffiths &amp; Schroeter, 2018, Ch. 2).</p>
+  <h4>Poin bahasan</h4><p>Energi pengisian satu pasangan Cooper pada kapasitor adalah E_C=e²/(2C), sedangkan Hamiltonian osilator LC linear adalah H=Q²/(2C)+Φ²/(2L). Spektrum LC ideal berjarak sama, E_n=ℏω(n+1/2), dengan ω=1/√(LC), berbeda dari spektrum rangkaian Josephson non-linear (Krantz et al., 2019, Ch. 2).</p>
   <h4>Definisi &amp; notasi</h4><p>E_C adalah energi pengisian dalam J, C kapasitansi dalam farad (F), Q muatan dalam C, Φ fluks rangkaian dalam Wb, L induktansi dalam H, ω frekuensi sudut dalam rad/s, dan n bilangan kuantum tak berdimensi.</p>
   <h4>Rumus &amp; prosedur</h4><p>E_C=e²/(2C); ω=1/√(LC); E_n=ℏω(n+1/2). Langkah 1: hitung E_C dari e dan C. Langkah 2: hitung ω dari L dan C, lalu gunakan E_n untuk memperoleh tingkat energi LC.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk C=100 fF, E_C=(1,602176634×10⁻¹⁹ C)²/(2×10⁻¹³ F)≈1,2835×10⁻²⁵ J, atau E_C/h≈194,6 MHz. Latihan: hitung E_C/h untuk C=200 fF (Jawaban: ≈97,3 MHz).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk C=100 fF, E_C=(1,602176634×10⁻¹⁹ C)²/(2×10⁻¹³ F)≈1,2835×10⁻²⁵ J, atau E_C/h≈193,7 MHz. Latihan: hitung E_C/h untuk C=200 fF (Jawaban: ≈96,85 MHz).</p>
   <h4>Batas Cakupan</h4><p>Subbab ini membahas kapasitor dan osilator LC ideal sebagai pembanding, bukan rancangan rangkaian lengkap, implementasi kode koreksi kesalahan Buku 11, atau kanal noise rinci Buku 15.</p>
   <h4>Keterkaitan</h4><p>Subbab 2C menggunakan E_J dari 2B dan menyediakan pembanding linear untuk anharmonisasi pada 2D.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan E_C=e²/(2C) dengan energi elektrostatik Q²/(2C) untuk muatan sembarang mengabaikan bahwa E_C merujuk pada pengisian satu pasangan Cooper.</p>
   </details>
   <details>
-  <summary><h3>D. Anharmonisasitas tingkat energi |0 di atas , |1 di atas , |2 di atas </h3></summary>
+  <summary><h3>D. Anharmonisasitas tingkat energi |0⟩ , |1⟩ , |2⟩ </h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menguraikan pergeseran tingkat energi terendah akibat potensial kosinus junction dan dampaknya pada pemisahan transisi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat memperkirakan frekuensi transisi 0→1 dan anharmonisasitas transmon dari E_J dan E_C.</p>
-  <h4>Poin bahasan</h4><p>Untuk transmon pada batas E_J/E_C besar, frekuensi transisi terendah mendekati (√(8E_JE_C)−E_C)/ℏ, sedangkan anharmonisasitas frekuensi α mendekati −E_C/ℏ. Karena itu transisi |1 di atas →|2 di atas  memiliki frekuensi lebih rendah daripada |0 di atas →|1 di atas , sehingga osilator tidak lagi memiliki jarak tingkat seragam (Griffiths &amp; Schroeter, 2018, Ch. 2).</p>
-  <h4>Definisi &amp; notasi</h4><p>|0 di atas , |1 di atas , dan |2 di atas  adalah keadaan energi terendah; E_J dan E_C adalah energi dalam J; f₀₁=(E₁−E₀)/h dan f₁₂=(E₂−E₁)/h adalah frekuensi dalam Hz; α=f₁₂−f₀₁ adalah anharmonisasitas dalam Hz.</p>
+  <h4>Poin bahasan</h4><p>Untuk transmon pada batas E_J/E_C besar, frekuensi transisi terendah mendekati (√(8E_JE_C)−E_C)/ℏ, sedangkan anharmonisasitas frekuensi α mendekati −E_C/ℏ. Karena itu transisi |1⟩ →|2⟩ memiliki frekuensi lebih rendah daripada |0⟩ →|1⟩ , sehingga osilator tidak lagi memiliki jarak tingkat seragam (Krantz et al., 2019, Ch. 2).</p>
+  <h4>Definisi &amp; notasi</h4><p>|0⟩ , |1⟩ , dan |2⟩ adalah keadaan energi terendah; E_J dan E_C adalah energi dalam J; f₀₁=(E₁−E₀)/h dan f₁₂=(E₂−E₁)/h adalah frekuensi dalam Hz; α=f₁₂−f₀₁ adalah anharmonisasitas dalam Hz.</p>
   <h4>Rumus &amp; prosedur</h4><p>f₀₁≈(√(8E_JE_C)−E_C)/h; α≈−E_C/h; f₁₂≈f₀₁+α. Langkah 1: gunakan E_J/h dan E_C/h dalam Hz pada bentuk frekuensi. Langkah 2: hitung f₀₁, lalu tambahkan α untuk memperoleh f₁₂.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk E_J/h=20 GHz dan E_C/h=0,25 GHz, f₀₁≈√(8×20×0,25)−0,25=√40−0,25≈6,0749 GHz dan α≈−0,2500 GHz, sehingga f₁₂≈5,8249 GHz. Latihan: untuk E_C/h=0,30 GHz, tentukan α (Jawaban: ≈−0,30 GHz).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk E_J/h=20 GHz dan E_C/h=0,25 GHz, f₀₁≈√(8×20×0,25)−0,25=√40−0,25≈6,0746 GHz dan α≈−0,2500 GHz, sehingga f₁₂≈5,8246 GHz. Latihan: untuk E_C/h=0,30 GHz, tentukan α (Jawaban: ≈−0,30 GHz).</p>
   <h4>Batas Cakupan</h4><p>Subbab ini membatasi pendekatan pada spektrum transmon dengan E_J/E_C besar dan tiga tingkat terendah, bukan kendali pulsa, implementasi kode koreksi kesalahan Buku 11, atau kanal noise rinci Buku 15.</p>
   <h4>Keterkaitan</h4><p>Subbab 2D memakai E_J dari 2B dan E_C dari 2C, lalu mengantar kuantisasi rangkaian pada 2E.</p>
-  <h4>Kesalahan umum</h4><p>Mengambil α=+E_C/h membalik tanda anharmonisasitas transmon dan keliru memprediksi tingkat |1 di atas →|2 di atas  lebih tinggi daripada |0 di atas →|1 di atas .</p>
+  <h4>Kesalahan umum</h4><p>Mengambil α=+E_C/h membalik tanda anharmonisasitas transmon dan keliru memprediksi tingkat |1⟩ →|2⟩ lebih tinggi daripada |0⟩ →|1⟩ .</p>
   </details>
   <details>
   <summary><h3>E. Kuantisasi fluks dan muatan pada rangkaian superkonduktor</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menjelaskan pasangan variabel kanonik fase dan jumlah pasangan Cooper serta kuantisasi fluks pada loop superkonduktor ideal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menuliskan Hamiltonian rangkaian satu junction dalam variabel fase dan muatan serta menghitung fluks untuk bilangan kuantum yang diberikan.</p>
-  <h4>Poin bahasan</h4><p>Fase φ dan jumlah pasangan Cooper n merupakan variabel kanonik dengan [φ,n]=i, dan Hamiltonian satu junction berkapasitansi C adalah H=4E_C(n−n_g)²−E_J cos φ. Pada loop superkonduktor ideal tanpa fluks terperangkap selain yang dinyatakan, kuantisasi fluks memberi Φ=mΦ₀ dengan bilangan bulat m dan Φ₀=h/(2e) (Griffiths &amp; Schroeter, 2018, Ch. 2).</p>
+  <h4>Poin bahasan</h4><p>Fase φ dan jumlah pasangan Cooper n merupakan variabel kanonik dengan [φ,n]=i, dan Hamiltonian satu junction berkapasitansi C adalah H=4E_C(n−n_g)²−E_J cos φ. Pada loop superkonduktor ideal tanpa fluks terperangkap selain yang dinyatakan, kuantisasi fluks memberi Φ=mΦ₀ dengan bilangan bulat m dan Φ₀=h/(2e) (Krantz et al., 2019, Ch. 2).</p>
   <h4>Definisi &amp; notasi</h4><p>φ adalah fase tak berdimensi, n jumlah pasangan Cooper dalam satuan pasangan, n_g muatan offset dalam satuan muatan pasangan, [φ,n] komutator, H energi dalam J, m bilangan bulat, dan Φ₀ kuantum fluks dalam Wb.</p>
   <h4>Rumus &amp; prosedur</h4><p>[φ,n]=i; H=4E_C(n−n_g)²−E_J cos φ; Φ=mΦ₀. Langkah 1: tetapkan n, n_g, φ, E_C, dan E_J untuk mengevaluasi H. Langkah 2: kalikan bilangan bulat m dengan Φ₀ untuk memperoleh fluks loop.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk m=3, Φ=3×2,067833848×10⁻¹⁵ Wb=6,203501544×10⁻¹⁵ Wb. Latihan: hitung fluks untuk m=2 (Jawaban: 4,135667696×10⁻¹⁵ Wb).</p>
@@ -165,7 +165,7 @@
   <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana rasio energi Josephson terhadap energi pengisian yang besar mengurangi kepekaan frekuensi transmon terhadap offset muatan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menghitung rasio E_J/E_C dan menjelaskan kaitannya dengan berkurangnya dispersi muatan, sekaligus mengenali biaya berupa penurunan anharmonisitas.</p>
-  <h4>Poin bahasan</h4><p>Hamiltonian transmon memuat energi pengisian dan energi Josephson, sedangkan rezim transmon dicirikan oleh E_J/E_C jauh lebih besar dari satu sehingga energi tingkatnya kurang peka terhadap muatan offset. Peningkatan rasio ini tidak menghapus derau muatan dan membuat tingkat transmon lebih mendekati osilator harmonik, sehingga anharmonisitasnya mengecil (Nielsen &amp; Chuang, 2010, Ch. 2).</p>
+  <h4>Poin bahasan</h4><p>Hamiltonian transmon memuat energi pengisian dan energi Josephson, sedangkan rezim transmon dicirikan oleh E_J/E_C jauh lebih besar dari satu sehingga energi tingkatnya kurang peka terhadap muatan offset. Peningkatan rasio ini tidak menghapus derau muatan dan membuat tingkat transmon lebih mendekati osilator harmonik, sehingga anharmonisitasnya mengecil (Koch et al., 2007; Krantz et al., 2019, Ch. 2).</p>
   <h4>Definisi &amp; notasi</h4><p>E_J adalah energi Josephson dalam joule, E_C=e²/(2CΣ) adalah energi pengisian dalam joule, e=1,602176634×10⁻¹⁹ C, dan CΣ adalah kapasitansi total dalam farad; rasio E_J/E_C tidak berdimensi.</p>
   <h4>Rumus &amp; prosedur</h4><p>H=4E_C(n−n_g)²−E_J cos φ dan r=E_J/E_C. Langkah 1: ubah E_J dan E_C ke satuan yang sama. Langkah 2: hitung r dengan membagi E_J oleh E_C.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika E_J/h=16 GHz dan E_C/h=0,2 GHz, maka r=16/0,2=80. Jawaban: rasio 80 menempatkan perangkat pada rezim transmon; latihan: jika E_J/h=12 GHz dan E_C/h=0,2 GHz, tentukan r (Jawaban: 60).</p>
@@ -178,7 +178,7 @@
   <p><strong>Catatan:</strong> Subbab ini membahas pendekatan frekuensi transisi dasar transmon dan rentang operasi beberapa gigahertz yang umum dijumpai.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menghitung frekuensi transisi pendekatan dari E_J/h dan E_C/h serta menyatakan keterbatasan pendekatan tersebut.</p>
-  <h4>Poin bahasan</h4><p>Dalam pendekatan transmon dengan E_J/E_C besar, frekuensi transisi 0 ke 1 diperkirakan dari jarak energi osilator plasma setelah dikurangi koreksi anharmonisitas. Nilai perangkat nyata bergantung pada parameter desain dan penyetelan, sehingga 4-6 GHz merupakan rentang khas, bukan batas universal (Nielsen &amp; Chuang, 2010, Ch. 2).</p>
+  <h4>Poin bahasan</h4><p>Dalam pendekatan transmon dengan E_J/E_C besar, frekuensi transisi 0 ke 1 diperkirakan dari jarak energi osilator plasma setelah dikurangi koreksi anharmonisitas. Nilai perangkat nyata bergantung pada parameter desain dan penyetelan, sehingga 4-6 GHz merupakan rentang khas, bukan batas universal (Koch et al., 2007; Krantz et al., 2019, Ch. 2).</p>
   <h4>Definisi &amp; notasi</h4><p>f₀₁ adalah frekuensi transisi dari keadaan dasar ke keadaan tereksitasi pertama dalam hertz; E_J/h dan E_C/h dapat dinyatakan dalam gigahertz; h=6,62607015×10⁻³⁴ J s.</p>
   <h4>Rumus &amp; prosedur</h4><p>f₀₁≈(√(8E_JE_C)−E_C)/h. Langkah 1: nyatakan E_J/h dan E_C/h dalam satuan GHz, lalu hitung √[8(E_J/h)(E_C/h)]. Langkah 2: kurangi hasilnya dengan E_C/h untuk memperoleh f₀₁ dalam GHz.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk E_J/h=16 GHz dan E_C/h=0,2 GHz, f₀₁≈√(8×16×0,2)−0,2=√25,6−0,2=4,8596442568 GHz. Jawaban: sekitar 4,860 GHz; latihan: hitung pendekatan f₀₁ untuk E_J/h=12 GHz dan E_C/h=0,2 GHz (Jawaban: √19,2−0,2≈4,182576 GHz).</p>
@@ -191,7 +191,7 @@
   <p><strong>Catatan:</strong> Subbab ini menerangkan bahwa kapasitor kopling menghubungkan mode transmon dengan transmon lain atau dengan resonator untuk pertukaran eksitasi dan pembacaan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menggunakan pendekatan dispersif dua tingkat untuk menghitung skala pergeseran frekuensi akibat kopling, serta memeriksa syarat detuningnya.</p>
-  <h4>Poin bahasan</h4><p>Kopling kapasitif menghasilkan interaksi antara mode rangkaian, dengan kekuatan yang ditentukan oleh geometri kapasitansi dan parameter mode. Dalam batas dispersif dua tingkat, ketika |Δ| jauh lebih besar daripada g, pergeseran skala frekuensi dapat diperkirakan dengan g²/Δ (Nielsen &amp; Chuang, 2010, Ch. 2).</p>
+  <h4>Poin bahasan</h4><p>Kopling kapasitif menghasilkan interaksi antara mode rangkaian, dengan kekuatan yang ditentukan oleh geometri kapasitansi dan parameter mode. Dalam batas dispersif dua tingkat, ketika |Δ| jauh lebih besar daripada g, pergeseran skala frekuensi dapat diperkirakan dengan g²/Δ (Koch et al., 2007; Krantz et al., 2019, Ch. 2).</p>
   <h4>Definisi &amp; notasi</h4><p>g adalah laju kopling sudut dalam rad s⁻¹, Δ=ω_q−ω_r adalah detuning sudut dalam rad s⁻¹, dan χ adalah pergeseran frekuensi sudut; rasio g/2π, Δ/2π, dan χ/2π lazim dilaporkan dalam hertz.</p>
   <h4>Rumus &amp; prosedur</h4><p>χ≈g²/Δ. Langkah 1: hitung Δ dari frekuensi transmon dan resonator dengan satuan yang sama. Langkah 2: hitung g²/Δ dan, bila memakai frekuensi biasa, gunakan χ/2π≈(g/2π)²/(Δ/2π).</p>
   <h4>Contoh &amp; latihan</h4><p>Jika g/2π=100 MHz dan Δ/2π=1.000 MHz, maka χ/2π≈(100 MHz)²/(1.000 MHz)=10 MHz; syarat dispersif terpenuhi secara perkiraan karena |Δ|/g=10. Jawaban: pergeseran skala sekitar 10 MHz; latihan: untuk g/2π=80 MHz dan Δ/2π=800 MHz, hitung χ/2π (Jawaban: 8 MHz).</p>
@@ -204,7 +204,7 @@
   <p><strong>Catatan:</strong> Subbab ini membandingkan frekuensi tetap dengan frekuensi transmon yang dapat diubah menggunakan fluks magnetik pada sambungan Josephson berbentuk SQUID.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat membedakan manfaat dan kompromi kedua rancangan serta menghitung perubahan E_J efektif SQUID simetris pada fluks tertentu.</p>
-  <h4>Poin bahasan</h4><p>Transmon frekuensi tetap memakai parameter sambungan yang dirancang untuk menghasilkan frekuensi tertentu, sedangkan transmon tunable memakai SQUID agar E_J efektif berubah terhadap fluks magnetik. Penalaan memberi fleksibilitas frekuensi, tetapi dapat menambah kerentanan terhadap fluktuasi fluks ketika perangkat beroperasi di titik yang peka terhadap fluks (Nielsen &amp; Chuang, 2010, Ch. 2).</p>
+  <h4>Poin bahasan</h4><p>Transmon frekuensi tetap memakai parameter sambungan yang dirancang untuk menghasilkan frekuensi tertentu, sedangkan transmon tunable memakai SQUID agar E_J efektif berubah terhadap fluks magnetik. Penalaan memberi fleksibilitas frekuensi, tetapi dapat menambah kerentanan terhadap fluktuasi fluks ketika perangkat beroperasi di titik yang peka terhadap fluks (Koch et al., 2007; Krantz et al., 2019, Ch. 2).</p>
   <h4>Definisi &amp; notasi</h4><p>Φ adalah fluks magnetik dalam weber, Φ₀=h/(2e) adalah kuantum fluks dalam weber, dan E_J,max adalah energi Josephson maksimum SQUID simetris dalam joule.</p>
   <h4>Rumus &amp; prosedur</h4><p>E_J(Φ)=E_J,max|cos(πΦ/Φ₀)| untuk SQUID simetris dengan induktansi diri yang diabaikan. Langkah 1: bagi Φ dengan Φ₀. Langkah 2: hitung nilai mutlak kosinus π kali rasio itu dan kalikan dengan E_J,max.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada Φ=Φ₀/3, E_J(Φ)/E_J,max=|cos(π/3)|=0,5. Jawaban: energi Josephson efektif setengah nilai maksimumnya; latihan: tentukan rasio pada Φ=Φ₀/4 (Jawaban: |cos(π/4)|=√2/2≈0,7071).</p>
@@ -217,7 +217,7 @@
   <p><strong>Catatan:</strong> Subbab ini meninjau tonggak skala perangkat planar berbasis transmon dan membedakan jumlah qubit terpasang dari kinerja perangkat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat mengurutkan contoh perangkat Google dan IBM berdasarkan jumlah qubit serta menjelaskan mengapa jumlah qubit saja tidak cukup untuk menilai mutu sistem.</p>
-  <h4>Poin bahasan</h4><p>Arsitektur planar menempatkan transmon, resonator, dan jalur kopling pada chip, sehingga memungkinkan integrasi puluhan hingga ratusan qubit. Contoh tonggak yang dilaporkan adalah Google Sycamore dengan 53 qubit pada 2019 dan IBM Eagle dengan 127 qubit pada 2021; jumlah qubit tidak dengan sendirinya menyatakan fidelitas atau kegunaan komputasi (Nielsen &amp; Chuang, 2010, Ch. 2).</p>
+  <h4>Poin bahasan</h4><p>Arsitektur planar menempatkan transmon, resonator, dan jalur kopling pada chip, sehingga memungkinkan integrasi puluhan hingga ratusan qubit. Contoh tonggak yang dilaporkan adalah Google Sycamore dengan 53 qubit pada 2019 dan IBM Eagle dengan 127 qubit pada 2021; jumlah qubit tidak dengan sendirinya menyatakan fidelitas atau kegunaan komputasi (Koch et al., 2007; Krantz et al., 2019, Ch. 2).</p>
   <h4>Definisi &amp; notasi</h4><p>N adalah jumlah qubit fisik pada perangkat, berupa bilangan cacah tanpa satuan; skala puluhan berarti N berorde 10¹ dan skala ratusan berarti N berorde 10².</p>
   <h4>Rumus &amp; prosedur</h4><p>ΔN=N₂−N₁ dan faktor skala=N₂/N₁. Langkah 1: kurangi jumlah qubit perangkat awal dari perangkat berikutnya. Langkah 2: bagi jumlah perangkat berikutnya dengan jumlah perangkat awal untuk memperoleh faktor skala.</p>
   <h4>Contoh &amp; latihan</h4><p>Dari Sycamore 53 qubit ke Eagle 127 qubit, ΔN=127−53=74 dan faktor skala=127/53≈2,396226. Jawaban: pertambahan 74 qubit atau sekitar 2,396 kali; latihan: hitung selisih terhadap perangkat 100 qubit (Jawaban: 27 qubit).</p>
@@ -235,7 +235,7 @@
   <p><strong>Catatan:</strong> Fokus pada hubungan amplitudo dan durasi penggerak resonan dengan sudut rotasi Bloch di sekitar sumbu x atau y.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menghitung durasi pulsa untuk rotasi π/2 dan π dari frekuensi Rabi yang diberikan.</p>
-  <h4>Poin bahasan</h4><p>Penggerak resonan dengan fase yang sesuai menghasilkan rotasi Rx atau Ry, sedangkan luas pulsa menentukan sudut rotasinya. Untuk penggerak konstan, sudut rotasi adalah Ωt, dengan Ω frekuensi sudut Rabi dalam rad/s dan t waktu dalam s. (Nielsen &amp; Chuang, 2010, Ch. 4)</p>
+  <h4>Poin bahasan</h4><p>Penggerak resonan dengan fase yang sesuai menghasilkan rotasi Rx atau Ry, sedangkan luas pulsa menentukan sudut rotasinya. Untuk penggerak konstan, sudut rotasi adalah Ωt, dengan Ω frekuensi sudut Rabi dalam rad/s dan t waktu dalam s. (Krantz et al., 2019, Ch. 4)</p>
   <h4>Definisi &amp; notasi</h4><p>Ω adalah frekuensi sudut Rabi dalam rad/s, fR = Ω/(2π) adalah frekuensi Rabi dalam Hz, t adalah durasi pulsa dalam s, dan θ adalah sudut rotasi dalam rad; Rx(θ) dan Ry(θ) adalah rotasi terhadap sumbu x dan y pada bola Bloch.</p>
   <h4>Rumus &amp; prosedur</h4><p>θ = Ωt = 2πfR t. Langkah 1: tentukan θ dan fR, lalu ubah fR ke Hz. Langkah 2: hitung t = θ/(2πfR), dengan θ dalam rad dan hasil t dalam s.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk fR = 20 MHz dan rotasi π/2, t = (π/2)/(2π × 20 × 10^6 Hz) = 12,5 ns. Jawaban: durasi pulsa π/2 adalah 12,5 ns. Latihan: berapa durasi pulsa π pada fR = 20 MHz? (Jawaban: 25 ns.)</p>
@@ -244,11 +244,11 @@
   <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum adalah memasukkan fR dalam Hz ke rumus θ = Ωt tanpa mengalikan frekuensi tersebut dengan 2π.</p>
   </details>
   <details>
-  <summary><h3>B. Bentuk pulsa DRAG untuk menekan kebocoran ke tingkat |2 di atas </h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada komponen kuadratur turunan yang mengompensasi eksitasi tak diinginkan dari tingkat komputasi ke tingkat |2 di atas  pada qubit transmon.</p>
+  <summary><h3>B. Bentuk pulsa DRAG untuk menekan kebocoran ke tingkat |2⟩ </h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada komponen kuadratur turunan yang mengompensasi eksitasi tak diinginkan dari tingkat komputasi ke tingkat |2⟩ pada qubit transmon.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menentukan skala koefisien DRAG dan tanda komponen kuadratur untuk konvensi pulsa yang dinyatakan.</p>
-  <h4>Poin bahasan</h4><p>Qubit transmon bersifat anharmonik secara terbatas, sehingga pulsa resonan yang terlalu lebar spektrumnya dapat mengeksitasi tingkat |2 di atas . Dalam satu konvensi tanda, komponen kuadratur DRAG sebanding dengan turunan waktu amplop utama dan koefisiennya memiliki dimensi waktu. (Nielsen &amp; Chuang, 2010, Ch. 4)</p>
+  <h4>Poin bahasan</h4><p>Qubit transmon bersifat anharmonik secara terbatas, sehingga pulsa resonan yang terlalu lebar spektrumnya dapat mengeksitasi tingkat |2⟩ . Dalam satu konvensi tanda, komponen kuadratur DRAG sebanding dengan turunan waktu amplop utama dan koefisiennya memiliki dimensi waktu. (Krantz et al., 2019, Ch. 4)</p>
   <h4>Definisi &amp; notasi</h4><p>I(t) adalah amplop pulsa utama dalam satuan amplitudo penggerak, Q(t) adalah komponen kuadratur dalam satuan yang sama, β adalah koefisien DRAG dalam s, dan Δ = ω12 − ω01 adalah anharmonisasi sudut dalam rad/s; tanda β bergantung pada konvensi fase penggerak.</p>
   <h4>Rumus &amp; prosedur</h4><p>Q(t) = −β dI(t)/dt, dengan skala β ≈ 1/|Δ| untuk konvensi kompensasi sederhana. Langkah 1: hitung Δ dalam rad/s dari frekuensi transisi. Langkah 2: tetapkan skala β dan hitung Q(t) dari turunan amplop I(t), dengan tanda disesuaikan terhadap konvensi fase.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika |Δ|/(2π) = 200 MHz, maka |Δ| = 2π × 200 × 10^6 rad/s dan skala |β| ≈ 1/|Δ| = 0,795774715 ns, atau 0,796 ns pada tiga angka penting. Untuk I(t) = A exp(−t²/(2σ²)), pada t = σ berlaku dI/dt = −I(σ)/σ, sehingga Q(σ) = βI(σ)/σ untuk β positif dalam konvensi rumus. Latihan: berapa skala |β| jika |Δ|/(2π) = 100 MHz? (Jawaban: 1,591549431 ns, atau 1,59 ns pada tiga angka penting.)</p>
@@ -261,7 +261,7 @@
   <p><strong>Catatan:</strong> Fokus pada akumulasi fase bersyarat saat frekuensi transmon yang dapat diatur fluks didekatkan ke kondisi interaksi untuk merealisasikan CZ.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menentukan apakah interaksi bersyarat selama suatu durasi menghasilkan fase CZ sebesar π.</p>
-  <h4>Poin bahasan</h4><p>Pengaturan fluks mengubah frekuensi transmon dan dapat membawa sistem ke kondisi interaksi yang menghasilkan fase bersyarat antara keadaan dua qubit. Gerbang CZ setara dengan operasi diagonal yang memberi fase −1 pada |11⟩ relatif terhadap tiga keadaan komputasi lainnya. (Nielsen &amp; Chuang, 2010, Ch. 4)</p>
+  <h4>Poin bahasan</h4><p>Pengaturan fluks mengubah frekuensi transmon dan dapat membawa sistem ke kondisi interaksi yang menghasilkan fase bersyarat antara keadaan dua qubit. Gerbang CZ setara dengan operasi diagonal yang memberi fase −1 pada |11⟩ relatif terhadap tiga keadaan komputasi lainnya. (Krantz et al., 2019, Ch. 4)</p>
   <h4>Definisi &amp; notasi</h4><p>Φ adalah fase bersyarat dalam rad, t adalah durasi interaksi dalam s, Δfcond adalah frekuensi bersyarat dalam Hz, dan CZ = diag(1, 1, 1, −1) pada basis komputasi {|00⟩, |01⟩, |10⟩, |11⟩}.</p>
   <h4>Rumus &amp; prosedur</h4><p>Φ = 2π ∫₀ᵗ Δfcond(τ)dτ; CZ ideal tercapai ketika Φ = π modulo 2π. Langkah 1: tentukan Δfcond selama lintasan fluks. Langkah 2: integralkan frekuensi bersyarat terhadap waktu dan periksa apakah hasil fasenya sama dengan π modulo 2π.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk Δfcond konstan 25 MHz selama 20 ns, Φ = 2π × 25 × 10^6 Hz × 20 × 10^−9 s = 2π × 0,5 = π rad. Jawaban: interaksi ideal itu menghasilkan fase bersyarat CZ sebesar π. Latihan: berapa durasi untuk memperoleh Φ = π pada Δfcond = 10 MHz? (Jawaban: 50 ns.)</p>
@@ -274,7 +274,7 @@
   <p><strong>Catatan:</strong> Fokus pada penggerak satu transmon pada frekuensi transmon tetangganya untuk menghasilkan interaksi bersyarat yang menjadi dasar CNOT.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menghitung durasi interaksi CR ideal yang menghasilkan rotasi bersyarat π dari frekuensi efektif ZX.</p>
-  <h4>Poin bahasan</h4><p>Pada CR, penggerak yang diterapkan pada qubit kontrol bekerja mendekati frekuensi qubit target dan menghasilkan interaksi efektif yang memuat komponen ZX. Rotasi bersyarat tersebut dapat dipadukan dengan rotasi lokal untuk membentuk CNOT. (Nielsen &amp; Chuang, 2010, Ch. 4)</p>
+  <h4>Poin bahasan</h4><p>Pada CR, penggerak yang diterapkan pada qubit kontrol bekerja mendekati frekuensi qubit target dan menghasilkan interaksi efektif yang memuat komponen ZX. Rotasi bersyarat tersebut dapat dipadukan dengan rotasi lokal untuk membentuk CNOT. (Krantz et al., 2019, Ch. 4)</p>
   <h4>Definisi &amp; notasi</h4><p>ZX berarti operator Pauli Z pada qubit kontrol dan X pada qubit target; fZX adalah frekuensi efektif rotasi bersyarat dalam Hz, ΩZX = 2πfZX dalam rad/s, dan t adalah durasi pulsa dalam s.</p>
   <h4>Rumus &amp; prosedur</h4><p>H_eff = ℏΩZX(Z⊗X)/2 dan θZX = ΩZX t; rotasi bersyarat π memerlukan t = π/ΩZX = 1/(2fZX). Langkah 1: tentukan fZX efektif dalam Hz. Langkah 2: hitung t = 1/(2fZX), lalu tambahkan rotasi lokal jika yang diminta adalah urutan gerbang CNOT lengkap.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk fZX = 5 MHz, durasi rotasi bersyarat π adalah t = 1/(2 × 5 × 10^6 Hz) = 100 ns. Jawaban: interaksi ideal memerlukan 100 ns, belum termasuk pulsa rotasi lokal. Latihan: berapa durasinya pada fZX = 2,5 MHz? (Jawaban: 200 ns.)</p>
@@ -287,7 +287,7 @@
   <p><strong>Catatan:</strong> Fokus pada kisaran durasi representatif dan perhitungan waktu urutan gerbang tanpa menyamakan kisaran tersebut dengan spesifikasi universal setiap perangkat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat mengestimasi total durasi urutan gerbang dari jumlah gerbang satu dan dua qubit serta kisaran durasi yang diberikan.</p>
-  <h4>Poin bahasan</h4><p>Durasi gerbang bergantung pada perangkat dan kalibrasi, tetapi pulsa satu qubit umumnya berada pada skala puluhan nanosekon dan gerbang dua qubit pada skala puluhan hingga ratusan nanosekon. Perbandingan waktu harus menyebutkan jenis gerbang dan asumsi durasi yang digunakan. (Nielsen &amp; Chuang, 2010, Ch. 4)</p>
+  <h4>Poin bahasan</h4><p>Durasi gerbang bergantung pada perangkat dan kalibrasi, tetapi pulsa satu qubit umumnya berada pada skala puluhan nanosekon dan gerbang dua qubit pada skala puluhan hingga ratusan nanosekon. Perbandingan waktu harus menyebutkan jenis gerbang dan asumsi durasi yang digunakan. (Krantz et al., 2019, Ch. 4)</p>
   <h4>Definisi &amp; notasi</h4><p>t1 adalah durasi satu gerbang satu qubit dalam ns, t2 adalah durasi satu gerbang dua qubit dalam ns, n1 dan n2 adalah jumlah gerbang masing-masing, dan T adalah total durasi serial dalam ns.</p>
   <h4>Rumus &amp; prosedur</h4><p>T = n1t1 + n2t2 untuk gerbang serial tanpa tumpang tindih. Langkah 1: hitung jumlah setiap jenis gerbang dan tetapkan durasi representatifnya. Langkah 2: kalikan jumlah dengan durasi masing-masing, lalu jumlahkan hasilnya dalam ns.</p>
   <h4>Contoh &amp; latihan</h4><p>Gunakan asumsi representatif t1 = 30 ns dan t2 = 200 ns, dalam kisaran ilustratif satu qubit 20-50 ns dan dua qubit 100-300 ns. Untuk 4 gerbang satu qubit dan 2 gerbang dua qubit secara serial, T = 4 × 30 ns + 2 × 200 ns = 520 ns. Jawaban: estimasi durasi total adalah 520 ns. Latihan: berapa T untuk 3 gerbang satu qubit dan 1 gerbang dua qubit dengan durasi yang sama? (Jawaban: 290 ns.)</p>
@@ -310,11 +310,11 @@
   <h4>Rumus &amp; prosedur</h4><p>χ = g²/Δ. Langkah 1: samakan satuan g dan Δ, misalnya keduanya dinyatakan sebagai frekuensi biasa setelah dibagi 2π. Langkah 2: hitung χ = g²/Δ dan pertahankan tanda Δ.</p>
   <h4>Contoh &amp; latihan</h4><p>Ambil g/2π = 100 MHz dan Δ/2π = 1.000 MHz, sehingga χ/2π = (100 MHz)²/(1.000 MHz) = 10 MHz. Latihan: jika g/2π = 80 MHz dan Δ/2π = 800 MHz, tentukan χ/2π (Jawaban: 8 MHz).</p>
   <h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada model Jaynes-Cummings dan pendekatan dispersif, tidak membahas implementasi kode koreksi kesalahan Buku 11 maupun kanal noise rinci Buku 15.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menjadi dasar bagi pergeseran resonator yang dibahas pada 1B dan penguatan sinyal yang dibahas pada 1C.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini menjadi dasar bagi pergeseran resonator yang dibahas pada 5B dan penguatan sinyal yang dibahas pada 5C.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan rumus χ = g²/Δ ketika |Δ| tidak jauh lebih besar daripada g mengabaikan kegagalan pendekatan dispersif.</p>
   </details>
   <details>
-  <summary><h3>B. Pergeseran frekuensi resonator chi sebagai penanda |0 di atas  atau |1 di atas </h3></summary>
+  <summary><h3>B. Pergeseran frekuensi resonator chi sebagai penanda |0⟩ atau |1⟩ </h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menghubungkan keadaan qubit dengan dua frekuensi resonator bersyarat yang menjadi dasar klasifikasi hasil readout dispersif.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menentukan selisih frekuensi resonator antara keadaan |0⟩ dan |1⟩ dari nilai χ serta menjelaskan peran pengukuran frekuensi dalam membedakan kedua keadaan.</p>
@@ -323,7 +323,7 @@
   <h4>Rumus &amp; prosedur</h4><p>ωr,± = ωr ± χ dan |ωr,+ − ωr,−| = 2|χ|. Langkah 1: masukkan χ dengan satuan yang sama dengan ωr. Langkah 2: hitung kedua frekuensi bersyarat lalu ambil nilai mutlak selisihnya.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk χ/2π = 2 MHz dan ωr/2π = 6.000 MHz, frekuensi bersyarat adalah 6.002 MHz dan 5.998 MHz, dengan jarak 4 MHz. Latihan: jika χ/2π = 1,5 MHz, tentukan jarak kedua frekuensi (Jawaban: 3 MHz).</p>
   <h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada hubungan keadaan qubit dan frekuensi resonator, tidak membahas implementasi kode koreksi kesalahan Buku 11 maupun kanal noise rinci Buku 15.</p>
-  <h4>Keterkaitan</h4><p>Subbab 1A menyediakan nilai χ untuk subbab ini, sedangkan 1C membahas penguatan sinyal yang membawa informasi pergeseran tersebut.</p>
+  <h4>Keterkaitan</h4><p>Subbab 5A menyediakan nilai χ untuk subbab ini, sedangkan 5C membahas penguatan sinyal yang membawa informasi pergeseran tersebut.</p>
   <h4>Kesalahan umum</h4><p>Menyebut jarak kedua frekuensi bersyarat sebesar χ, padahal dalam konvensi ωr ± χ jaraknya adalah 2|χ|.</p>
   </details>
   <details>
@@ -336,7 +336,7 @@
   <h4>Rumus &amp; prosedur</h4><p>GdB = 10 log₁₀(G) dan G = Pkeluar/Pin. Langkah 1: hitung G = 10^(GdB/10). Langkah 2: untuk impedansi sama, hitung rasio amplitudo tegangan sebagai √G.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk penguatan 20 dB, G = 10^(20/10) = 100 kali daya dan rasio amplitudo tegangan = √100 = 10 kali, dengan asumsi impedansi sama. Latihan: berapa faktor daya untuk penguatan 10 dB (Jawaban: 10 kali).</p>
   <h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada fungsi dan konversi penguatan JPA/TWPA, tidak membahas implementasi kode koreksi kesalahan Buku 11 maupun kanal noise rinci Buku 15.</p>
-  <h4>Keterkaitan</h4><p>Subbab 1B menjelaskan informasi frekuensi yang dibawa sinyal, dan subbab 1D menjelaskan lingkungan kriogenik tempat rantai pengukuran beroperasi.</p>
+  <h4>Keterkaitan</h4><p>Subbab 5B menjelaskan informasi frekuensi yang dibawa sinyal, dan subbab 5D menjelaskan lingkungan kriogenik tempat rantai pengukuran beroperasi.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan 20 log₁₀ untuk mengubah rasio daya menjadi desibel, padahal definisi penguatan daya memakai 10 log₁₀.</p>
   </details>
   <details>
@@ -344,12 +344,12 @@
   <p><strong>Catatan:</strong> Subbab ini menjelaskan fungsi refrigerator pengenceran bertingkat dalam menyediakan lingkungan sangat dingin bagi chip dan komponen readout.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menghitung rasio suhu dua tahap yang diberikan dan mengidentifikasi bahwa suhu chip 10-20 mK berada pada kisaran milikelvin.</p>
-  <h4>Poin bahasan</h4><p>Dilution refrigerator memakai tahapan pendinginan untuk membawa perangkat dari suhu ruang menuju tahap dasar yang lazimnya berada pada kisaran 10-20 mK. Penempatan chip pada tahap dasar membantu menekan eksitasi termal, tetapi suhu aktual chip perlu dibedakan dari suhu yang ditunjukkan sensor pada tahap lain. (Griffiths &amp; Schroeter, 2018, Ch. 4)</p>
+  <h4>Poin bahasan</h4><p>Dilution refrigerator memakai tahapan pendinginan untuk membawa perangkat dari suhu ruang menuju tahap dasar yang lazimnya berada pada kisaran 10-20 mK. Penempatan chip pada tahap dasar membantu menekan eksitasi termal, tetapi suhu aktual chip perlu dibedakan dari suhu yang ditunjukkan sensor pada tahap lain. (Krantz et al., 2019, Ch. 4)</p>
   <h4>Definisi &amp; notasi</h4><p>T adalah suhu termodinamik dalam kelvin (K), mK adalah milikelvin dengan 1 mK = 10⁻³ K, dan rasio suhu dua tahap adalah hasil bagi suhu yang lebih tinggi dengan suhu yang lebih rendah.</p>
   <h4>Rumus &amp; prosedur</h4><p>R = Th/Tl. Langkah 1: ubah kedua suhu ke satuan K. Langkah 2: bagi suhu tahap lebih tinggi Th dengan suhu tahap lebih rendah Tl.</p>
-  <h4>Contoh &amp; latihan</h4><p></p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung: pendinginan dari tahap still 4 K menuju pelat mixing chamber 20 mK (0,020 K) memberikan rasio suhu R = 4 / 0,020 = 200 kali lipat. Latihan: hitung rasio suhu jika suhu dasar ditingkatkan ke 25 mK (Jawaban: 160 kali lipat).</p>
   <h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada tahapan suhu dan rasio suhu, tidak membahas implementasi kode koreksi kesalahan Buku 11 maupun kanal noise rinci Buku 15.</p>
-  <h4>Keterkaitan</h4><p>Subbab 1C membahas penguat pada rantai readout, sedangkan 1E mengaitkan suhu tahap dasar dengan energi foton microwave.</p>
+  <h4>Keterkaitan</h4><p>Subbab 5C membahas penguat pada rantai readout, sedangkan 5E mengaitkan suhu tahap dasar dengan energi foton microwave.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan suhu sensor pada tahap antara dengan suhu chip tanpa memastikan tahap pemasangan dan kondisi termalnya.</p>
   </details>
   <details>
@@ -357,12 +357,12 @@
   <p><strong>Catatan:</strong> Subbab ini menggunakan perbandingan energi termal dan energi foton untuk menilai skala populasi termal pada frekuensi readout tertentu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menghitung hν/(kBT) dan okupansi Bose-Einstein rata-rata untuk frekuensi serta suhu yang diberikan.</p>
-  <h4>Poin bahasan</h4><p>Energi satu foton pada frekuensi ν adalah hν, sedangkan skala energi termal adalah kBT, sehingga rasio tak berdimensi x = hν/(kBT) menunjukkan perbandingan kedua skala energi. Untuk mode bosonik dalam kesetimbangan termal, okupansi rata-rata adalah n̄ = 1/[exp(x) − 1], sehingga x besar menghasilkan okupansi termal kecil. (Griffiths &amp; Schroeter, 2018, Ch. 4)</p>
+  <h4>Poin bahasan</h4><p>Energi satu foton pada frekuensi ν adalah hν, sedangkan skala energi termal adalah kBT, sehingga rasio tak berdimensi x = hν/(kBT) menunjukkan perbandingan kedua skala energi. Untuk mode bosonik dalam kesetimbangan termal, okupansi rata-rata adalah n̄ = 1/[exp(x) − 1], sehingga x besar menghasilkan okupansi termal kecil. (Krantz et al., 2019, Ch. 4)</p>
   <h4>Definisi &amp; notasi</h4><p>h adalah konstanta Planck, 6,62607015 × 10⁻³⁴ J s; kB adalah konstanta Boltzmann, 1,380649 × 10⁻²³ J K⁻¹; ν adalah frekuensi dalam Hz; T adalah suhu dalam K; dan n̄ adalah jumlah foton rata-rata tanpa satuan.</p>
   <h4>Rumus &amp; prosedur</h4><p>x = hν/(kBT) dan n̄ = 1/[exp(x) − 1]. Langkah 1: hitung x dengan ν dalam Hz dan T dalam K. Langkah 2: masukkan x ke persamaan n̄.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk ν = 5,00 GHz dan T = 15,0 mK, x = (6,62607015 × 10⁻³⁴ × 5,00 × 10⁹)/(1,380649 × 10⁻²³ × 0,0150) = 16,0000 dan n̄ = 1/[exp(16) − 1] ≈ 1,125 × 10⁻⁷. Latihan: hitung x pada 5,00 GHz dan 20,0 mK (Jawaban: 12,0000).</p>
   <h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada perbandingan energi dan okupansi termal ideal, tidak membahas implementasi kode koreksi kesalahan Buku 11 maupun kanal noise rinci Buku 15.</p>
-  <h4>Keterkaitan</h4><p>Subbab 1D memberikan suhu tahap dasar yang digunakan dalam perhitungan rasio energi pada subbab ini.</p>
+  <h4>Keterkaitan</h4><p>Subbab 5D memberikan suhu tahap dasar yang digunakan dalam perhitungan rasio energi pada subbab ini.</p>
   <h4>Kesalahan umum</h4><p>Menghitung rasio hν/(kBT) dengan frekuensi dalam GHz tanpa mengubahnya ke Hz menyebabkan hasil meleset dengan faktor 10⁹.</p>
   </details>
 </details>
@@ -375,7 +375,7 @@
   <p><strong>Catatan:</strong> Fokus pada larangan pengurungan stabil muatan bebas oleh medan elektrostatik statis di ruang tanpa muatan dan pada cara perangkap dinamis atau medan magnet mengatasi batas tersebut.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menjelaskan dengan teorema Earnshaw mengapa titik setimbang elektrostatik tidak dapat menjadi minimum stabil dalam tiga dimensi dan menyebut satu prinsip pengurungan alternatif.</p>
-  <h4>Poin bahasan</h4><p>Di daerah tanpa muatan, potensial elektrostatik memenuhi persamaan Laplace, sehingga tidak memiliki maksimum atau minimum lokal ketat di bagian dalam daerah tersebut. Perangkap Paul memakai medan listrik berubah terhadap waktu, sedangkan perangkap Penning memadukan potensial elektrostatik dengan medan magnet statis untuk pengurungan radial; keduanya berada di luar asumsi pengurungan elektrostatik statis saja (Griffiths &amp; Schroeter, 2018, Ch. 3).</p>
+  <h4>Poin bahasan</h4><p>Di daerah tanpa muatan, potensial elektrostatik memenuhi persamaan Laplace, sehingga tidak memiliki maksimum atau minimum lokal ketat di bagian dalam daerah tersebut. Perangkap Paul memakai medan listrik berubah terhadap waktu, sedangkan perangkap Penning memadukan potensial elektrostatik dengan medan magnet statis untuk pengurungan radial; keduanya berada di luar asumsi pengurungan elektrostatik statis saja (Bruzewicz et al., 2019, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>V adalah potensial listrik dalam volt (V), E adalah medan listrik dalam volt per meter (V/m), rho adalah rapat muatan dalam coulomb per meter kubik (C/m^3), dan epsilon_0 adalah permitivitas vakum dalam farad per meter (F/m).</p>
   <h4>Rumus &amp; prosedur</h4><p>Persamaan Poisson ialah ∇²V = -rho/epsilon_0; di daerah bebas muatan, ∇²V = 0. Langkah 1: tetapkan rho = 0 di wilayah pengurungan. Langkah 2: gunakan ketiadaan minimum lokal ketat V untuk menyimpulkan bahwa medan elektrostatik statis saja tidak memberi pengurungan stabil tiga dimensi.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk potensial kuadrupol V(x,y,z) = alpha(x²+y²-2z²), dengan alpha = 1,00 × 10^6 V/m², turunan keduanya adalah V_xx = 2,00 × 10^6 V/m², V_yy = 2,00 × 10^6 V/m², dan V_zz = -4,00 × 10^6 V/m²; jumlahnya nol, sesuai persamaan Laplace, tetapi kelengkungan positif pada x dan y disertai kelengkungan negatif pada z sehingga titik asal bukan minimum stabil. Latihan: jika alpha digandakan, apakah tanda kelengkungan berubah? (Jawaban: Tidak, tanda tetap positif pada x dan y serta negatif pada z.)</p>
@@ -388,7 +388,7 @@
   <p><strong>Catatan:</strong> Fokus pada potensial kuadrupol gabungan RF dan DC serta parameter Mathieu yang menentukan kestabilan gerak ion dalam perangkap Paul ideal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menghitung parameter Mathieu q dari muatan ion, tegangan RF, frekuensi penggerak, massa ion, dan skala geometri perangkap.</p>
-  <h4>Poin bahasan</h4><p>Dalam model kuadrupol ideal, tegangan RF menghasilkan potensial periodik yang dapat memberi pengurungan efektif meskipun medan sesaat berubah terhadap waktu. Tegangan DC mengubah parameter kestabilan, dan pendekatan gerak sekuler berlaku hanya pada wilayah parameter Mathieu yang stabil serta ketika pendekatan adiabatiknya sesuai (Griffiths &amp; Schroeter, 2018, Ch. 3).</p>
+  <h4>Poin bahasan</h4><p>Dalam model kuadrupol ideal, tegangan RF menghasilkan potensial periodik yang dapat memberi pengurungan efektif meskipun medan sesaat berubah terhadap waktu. Tegangan DC mengubah parameter kestabilan, dan pendekatan gerak sekuler berlaku hanya pada wilayah parameter Mathieu yang stabil serta ketika pendekatan adiabatiknya sesuai (Bruzewicz et al., 2019, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>Q adalah muatan ion dalam coulomb (C), m adalah massa ion dalam kilogram (kg), V_RF adalah amplitudo tegangan RF dalam volt (V), U adalah tegangan DC dalam volt (V), r_0 adalah skala jarak elektroda dalam meter (m), dan Ω adalah frekuensi sudut penggerak dalam radian per detik (rad/s).</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk model kuadrupol ideal, q = 2 Q V_RF/(m r_0² Ω²) dan a = 4 Q U/(m r_0² Ω²). Langkah 1: ubah frekuensi penggerak f menjadi Ω = 2πf dan masukkan semua besaran dalam SI. Langkah 2: hitung q dan a, lalu bandingkan pasangan parameter itu dengan wilayah kestabilan Mathieu untuk geometri yang digunakan.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk 40Ca+ dengan m = 39,9625909 u = 6,636 × 10^-26 kg, Q = e = 1,602176634 × 10^-19 C, V_RF = 100 V, f = 20,0 MHz, r_0 = 0,500 mm, dan U = 0 V, diperoleh Ω = 1,25663706 × 10^8 rad/s dan q = 0,122; a = 0. Latihan: jika V_RF menjadi 200 V sementara besaran lain tetap, berapa q? (Jawaban: q = 0,244.)</p>
@@ -401,7 +401,7 @@
   <p><strong>Catatan:</strong> Fokus pada hubungan antara pseudopotensial RF, kelengkungan potensial DC, dan frekuensi osilasi sekuler ion pada arah aksial serta radial.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menghitung frekuensi sekuler dari koefisien potensial harmonik efektif dan membedakan frekuensi sudut dari frekuensi dalam hertz.</p>
-  <h4>Poin bahasan</h4><p>Dalam pendekatan q kecil, medan RF dapat dirata-ratakan menjadi pseudopotensial yang menimbulkan gerak sekuler lambat, disertai gerak mikroskopik pada frekuensi RF. Frekuensi sekuler ditentukan oleh kelengkungan total potensial efektif di sekitar titik setimbang dan dapat berbeda antara arah aksial dan radial (Griffiths &amp; Schroeter, 2018, Ch. 3).</p>
+  <h4>Poin bahasan</h4><p>Dalam pendekatan q kecil, medan RF dapat dirata-ratakan menjadi pseudopotensial yang menimbulkan gerak sekuler lambat, disertai gerak mikroskopik pada frekuensi RF. Frekuensi sekuler ditentukan oleh kelengkungan total potensial efektif di sekitar titik setimbang dan dapat berbeda antara arah aksial dan radial (Bruzewicz et al., 2019, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>U_eff adalah energi potensial efektif dalam joule (J), m adalah massa ion dalam kilogram (kg), ω_s adalah frekuensi sudut sekuler dalam radian per detik (rad/s), dan f_s = ω_s/(2π) adalah frekuensi sekuler dalam hertz (Hz).</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk U_eff(x) = (1/2)mω_s²x², berlaku ω_s = sqrt[(1/m)(d²U_eff/dx²)] dan f_s = ω_s/(2π). Langkah 1: tentukan turunan kedua U_eff terhadap koordinat aksial atau radial pada titik setimbang. Langkah 2: bagi kelengkungan tersebut dengan m, ambil akar kuadrat untuk memperoleh ω_s, lalu bagi dengan 2π untuk memperoleh f_s.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk 40Ca+ bermassa 6,636 × 10^-26 kg dan kelengkungan potensial aksial d²U_eff/dz² = 2,618 × 10^-12 J/m², diperoleh ω_z = sqrt[(2,618 × 10^-12)/(6,636 × 10^-26)] = 6,283 × 10^6 rad/s dan f_z = 1,000 × 10^6 Hz. Latihan: jika kelengkungan menjadi empat kali lebih besar, berapa frekuensi aksialnya? (Jawaban: 2,000 MHz.)</p>
@@ -430,7 +430,7 @@
   <h4>Poin bahasan</h4><p>Transisi hyperfine 171Yb+ pada sekitar 12,642821 GHz menghubungkan dua keadaan spin inti dan elektronik di tingkat dasar, sedangkan transisi optik 40Ca+ pada sekitar 729 nm menghubungkan tingkat dasar dengan tingkat metastabil D5/2. Untuk tingkat eksitasi dengan waktu hidup lebih panjang, laju peluruhan dan lebar garis alami lebih kecil, tetapi hal itu tidak dengan sendirinya menghilangkan seluruh sumber dekoherensi (Nielsen &amp; Chuang, 2010, Ch. 2).</p>
   <h4>Definisi &amp; notasi</h4><p>h adalah konstanta Planck, 6,62607015 × 10^-34 J s; c adalah laju cahaya vakum, 299792458 m/s; f adalah frekuensi dalam hertz (Hz), λ adalah panjang gelombang dalam meter (m), τ adalah waktu hidup dalam sekon (s), dan Δf adalah lebar garis alami dalam hertz (Hz).</p>
   <h4>Rumus &amp; prosedur</h4><p>Energi foton ialah E = hf = hc/λ; untuk pelebaran alami Lorentzian, Δf = 1/(2πτ). Langkah 1: gunakan E = hf untuk transisi yang frekuensinya diketahui atau E = hc/λ untuk transisi yang panjang gelombangnya diketahui. Langkah 2: masukkan τ dalam sekon ke persamaan lebar garis untuk memperoleh Δf dalam hertz.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk transisi hyperfine 171Yb+ dengan f = 12,642821 × 10^9 Hz, energi fotonnya E = hf = 8,379 × 10^-24 J setelah pembulatan tiga angka penting. Latihan: untuk tingkat dengan τ = 1,17 s, hitung lebar garis alami Δf = 1/(2πτ). (Jawaban: Δf ≈ 0,136 Hz.)</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk transisi hyperfine 171Yb+ dengan f = 12,642821 × 10^9 Hz, energi fotonnya E = hf = 8,377 × 10^-24 J setelah pembulatan tiga angka penting. Latihan: untuk tingkat dengan τ = 1,17 s, hitung lebar garis alami Δf = 1/(2πτ). (Jawaban: Δf ≈ 0,136 Hz.)</p>
   <h4>Batas Cakupan</h4><p>Subbab ini membandingkan sifat dasar transisi dan waktu hidup, bukan membahas implementasi kode koreksi kesalahan Buku 11 maupun kanal noise rinci Buku 15.</p>
   <h4>Keterkaitan</h4><p>Subbab E menutup Bab 6 dengan menghubungkan spesies ion pada subbab D dengan pilihan transisi qubit.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan waktu hidup panjang dengan koherensi sempurna, padahal derau medan, laser, dan proses lain tetap dapat membatasi koherensi.</p>
@@ -445,12 +445,12 @@
   <p><strong>Catatan:</strong> Fokus pada batas suhu Doppler untuk ion dua tingkat dan pengaruh lebar garis transisi terhadap batas tersebut.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menghitung batas Doppler ion Ca⁺ dari laju peluruhan transisi dan membulatkan hasilnya dengan benar ke milikelvin.</p>
-  <h4>Poin bahasan</h4><p>Pada model dua tingkat dengan hamburan foton mendekati batas Doppler, suhu batas ditentukan oleh lebar garis transisi dalam satuan sudut per detik. Untuk transisi Ca⁺ dengan Γ = 2π × 20,7 MHz, batas ini sekitar 0,497 mK, bukan suhu keadaan dasar gerak. (Sakurai &amp; Napolitano, 2020, Ch. 3)</p>
+  <h4>Poin bahasan</h4><p>Pada model dua tingkat dengan hamburan foton mendekati batas Doppler, suhu batas ditentukan oleh lebar garis transisi dalam satuan sudut per detik. Untuk transisi Ca⁺ dengan Γ = 2π × 20,7 MHz, batas ini sekitar 0,497 mK, bukan suhu keadaan dasar gerak. (Bruzewicz et al., 2019, Ch. 3)</p>
   <h4>Definisi &amp; notasi</h4><p>T_D adalah suhu Doppler dalam kelvin (K), ħ = 1,054571817 × 10⁻³⁴ J·s adalah konstanta Planck tereduksi, Γ adalah lebar garis dalam rad·s⁻¹, dan k_B = 1,380649 × 10⁻²³ J·K⁻¹ adalah konstanta Boltzmann.</p>
   <h4>Rumus &amp; prosedur</h4><p>T_D = ħΓ/(2k_B). Langkah 1: ubah Γ = 2π × 20,7 × 10⁶ s⁻¹. Langkah 2: substitusikan nilai tersebut sehingga T_D = 4,967 × 10⁻⁴ K = 0,497 mK.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk Γ = 2π × 20,7 MHz, T_D = ħΓ/(2k_B) = 4,967 × 10⁻⁴ K = 0,497 mK. Jawaban: batas Doppler sekitar 0,497 mK. Latihan: jika Γ = 2π × 10,0 MHz, berapakah T_D? (Jawaban: 2,400 × 10⁻⁴ K = 0,240 mK.)</p>
   <h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada batas Doppler ideal dan tidak membahas pendinginan di bawah batas tersebut, implementasi kode koreksi kesalahan Buku 11, maupun kanal noise rinci Buku 15.</p>
-  <h4>Keterkaitan</h4><p>Subbab 1A menjadi dasar termal bagi 1B, yang membahas pendinginan sideband lebih lanjut menuju keadaan dasar vibrasi.</p>
+  <h4>Keterkaitan</h4><p>Subbab 7A menjadi dasar termal bagi 7B, yang membahas pendinginan sideband lebih lanjut menuju keadaan dasar vibrasi.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum adalah memasukkan lebar garis Γ dalam Hz langsung ke rumus yang mensyaratkan Γ dalam rad·s⁻¹.</p>
   </details>
   <details>
@@ -463,20 +463,20 @@
   <h4>Rumus &amp; prosedur</h4><p>R = n̄/(n̄ + 1), sehingga n̄ = R/(1 − R), dan untuk distribusi termal P(n = 0) = 1/(1 + n̄). Langkah 1: hitung R dari laju sideband merah dan biru. Langkah 2: substitusikan R untuk memperoleh n̄, lalu hitung P(n = 0).</p>
   <h4>Contoh &amp; latihan</h4><p>Jika Γ_red = 10 s⁻¹ dan Γ_blue = 1.000 s⁻¹, maka R = 0,0100, n̄ = 0,0100/0,9900 = 0,010101..., dan P(n = 0) = 1/(1 + n̄) = 0,9900. Jawaban: okupansi rata-rata sekitar 0,0101 dan peluang n = 0 sebesar 99,00%. Latihan: jika R = 0,0200, tentukan n̄. (Jawaban: 0,020408...).</p>
   <h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada interpretasi rasio sideband dalam model osilator harmonik dan tidak membahas implementasi kode koreksi kesalahan Buku 11 maupun kanal noise rinci Buku 15.</p>
-  <h4>Keterkaitan</h4><p>Subbab 1B berangkat dari pendinginan Doppler pada 1A dan menyiapkan konteks bagi inisialisasi internal melalui pemompaan optik pada 1C.</p>
+  <h4>Keterkaitan</h4><p>Subbab 7B berangkat dari pendinginan Doppler pada 7A dan menyiapkan konteks bagi inisialisasi internal melalui pemompaan optik pada 7C.</p>
   <h4>Kesalahan umum</h4><p>Menganggap n̄ = 0,0101 berarti peluang n = 0 tepat 99,99% keliru karena peluang termal yang sesuai adalah 1/(1 + n̄), yaitu sekitar 99,00%.</p>
   </details>
   <details>
-  <summary><h3>C. Pemompaan optik (optical pumping) untuk reset ke |0 di atas </h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada reset keadaan internal ke |0 di atas  melalui siklus eksitasi dan peluruhan yang memindahkan populasi dari keadaan lain.</p>
+  <summary><h3>C. Pemompaan optik (optical pumping) untuk reset ke |0⟩ </h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada reset keadaan internal ke |0⟩ melalui siklus eksitasi dan peluruhan yang memindahkan populasi dari keadaan lain.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung peluang sisa berada di luar |0 di atas  setelah sejumlah siklus pemompaan dengan peluang transfer per siklus yang diketahui.</p>
-  <h4>Poin bahasan</h4><p>Pemompaan optik mengarahkan populasi ke keadaan gelap yang ditetapkan sebagai |0 di atas , dengan seleksi transisi dan polarisasi cahaya yang sesuai. Jika setiap siklus independen memindahkan peluang tetap dari keadaan yang belum ter-reset, peluang sisa mengikuti peluruhan geometrik. (Sakurai &amp; Napolitano, 2020, Ch. 3)</p>
-  <h4>Definisi &amp; notasi</h4><p>|0 di atas  adalah keadaan internal target tanpa satuan; p adalah peluang transfer ke |0 di atas  per siklus tanpa satuan; N adalah jumlah siklus tanpa satuan; P_sisa adalah peluang belum berada di |0 di atas  tanpa satuan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>P_sisa = (1 − p)^N dan P_reset = 1 − P_sisa. Langkah 1: hitung peluang tetap di luar |0 di atas  per siklus, yaitu 1 − p. Langkah 2: pangkatkan hasil itu dengan N untuk memperoleh P_sisa, lalu ambil komplemennya untuk P_reset.</p>
+  <h4>Tujuan</h4><p>Pembaca dapat menghitung peluang sisa berada di luar |0⟩ setelah sejumlah siklus pemompaan dengan peluang transfer per siklus yang diketahui.</p>
+  <h4>Poin bahasan</h4><p>Pemompaan optik mengarahkan populasi ke keadaan gelap yang ditetapkan sebagai |0⟩ , dengan seleksi transisi dan polarisasi cahaya yang sesuai. Jika setiap siklus independen memindahkan peluang tetap dari keadaan yang belum ter-reset, peluang sisa mengikuti peluruhan geometrik. (Bruzewicz et al., 2019, Ch. 3)</p>
+  <h4>Definisi &amp; notasi</h4><p>|0⟩ adalah keadaan internal target tanpa satuan; p adalah peluang transfer ke |0⟩ per siklus tanpa satuan; N adalah jumlah siklus tanpa satuan; P_sisa adalah peluang belum berada di |0⟩ tanpa satuan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>P_sisa = (1 − p)^N dan P_reset = 1 − P_sisa. Langkah 1: hitung peluang tetap di luar |0⟩ per siklus, yaitu 1 − p. Langkah 2: pangkatkan hasil itu dengan N untuk memperoleh P_sisa, lalu ambil komplemennya untuk P_reset.</p>
   <h4>Contoh &amp; latihan</h4><p>Dengan p = 0,99 dan N = 5, P_sisa = (0,01)⁵ = 1 × 10⁻¹⁰ dan P_reset = 1 − 10⁻¹⁰ = 0,9999999999. Jawaban: peluang reset adalah 99,99999999% menurut model siklus independen. Latihan: untuk p = 0,90 dan N = 3, berapa P_reset? (Jawaban: 0,999 atau 99,9%.)</p>
   <h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada model probabilitas reset internal dan tidak membahas implementasi kode koreksi kesalahan Buku 11 maupun kanal noise rinci Buku 15.</p>
-  <h4>Keterkaitan</h4><p>Subbab 1C menggunakan kesiapan gerak yang dibahas pada 1B dan menyediakan keadaan awal untuk pembacaan fluoresensi pada 1D.</p>
+  <h4>Keterkaitan</h4><p>Subbab 7C menggunakan kesiapan gerak yang dibahas pada 7B dan menyediakan keadaan awal untuk pembacaan fluoresensi pada 7D.</p>
   <h4>Kesalahan umum</h4><p>Menganggap lima siklus dengan p = 0,99 menghasilkan peluang sisa 0,01 adalah keliru karena peluang sisa harus dipangkatkan menjadi (0,01)⁵.</p>
   </details>
   <details>
@@ -489,7 +489,7 @@
   <h4>Rumus &amp; prosedur</h4><p>r = N_γ/t. Langkah 1: catat jumlah foton N_γ selama jendela deteksi t. Langkah 2: bagi N_γ dengan t untuk memperoleh laju hitungan yang dapat dibandingkan dengan nilai ambang kalibrasi.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika 120 foton terdeteksi selama 1,00 ms = 1,00 × 10⁻³ s, maka r = 120/(1,00 × 10⁻³) = 1,20 × 10⁵ s⁻¹. Jawaban: laju hitungan sampel adalah 120.000 s⁻¹. Latihan: 45 foton terdeteksi dalam 0,50 ms; berapa lajunya? (Jawaban: 9,00 × 10⁴ s⁻¹.)</p>
   <h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada prinsip klasifikasi fluoresensi dan laju hitungan sampel, bukan model statistik lengkap atau kanal noise rinci Buku 15, serta tidak membahas implementasi kode koreksi kesalahan Buku 11.</p>
-  <h4>Keterkaitan</h4><p>Subbab 1D menerapkan keadaan yang disiapkan pada 1C dan menyediakan ukuran hitungan untuk evaluasi fidelitas pada 1E.</p>
+  <h4>Keterkaitan</h4><p>Subbab 7D menerapkan keadaan yang disiapkan pada 7C dan menyediakan ukuran hitungan untuk evaluasi fidelitas pada 7E.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan laju hitungan rata-rata satu sampel dengan ambang optimal adalah keliru karena ambang bergantung pada distribusi hitungan kedua keadaan.</p>
   </details>
   <details>
@@ -502,7 +502,7 @@
   <h4>Rumus &amp; prosedur</h4><p>F = N_benar/N_total × 100%. Langkah 1: bagi jumlah hasil klasifikasi benar dengan jumlah seluruh percobaan. Langkah 2: kalikan hasilnya dengan 100% dan bandingkan dengan 99,9%.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika 9.999 dari 10.000 percobaan diklasifikasikan benar, F = (9.999/10.000) × 100% = 99,99%, yang lebih besar daripada 99,9%. Jawaban: fidelitas empiris adalah 99,99%. Latihan: berapa fidelitas jika 9.990 dari 10.000 hasil benar? (Jawaban: 99,90%, tepat sama dengan 99,9%, bukan lebih besar.)</p>
   <h4>Batas Cakupan</h4><p>Subbab ini membatasi klaim pada fidelitas empiris sampel dan tidak membahas implementasi kode koreksi kesalahan Buku 11 maupun kanal noise rinci Buku 15.</p>
-  <h4>Keterkaitan</h4><p>Subbab 1E menutup rangkaian dengan mengevaluasi hasil deteksi 1D setelah persiapan keadaan internal pada 1C.</p>
+  <h4>Keterkaitan</h4><p>Subbab 7E menutup rangkaian dengan mengevaluasi hasil deteksi 7D setelah persiapan keadaan internal pada 7C.</p>
   <h4>Kesalahan umum</h4><p>Menyatakan 9.990 hasil benar dari 10.000 percobaan melampaui 99,9% adalah keliru karena nilainya tepat 99,90%.</p>
   </details>
 </details>
@@ -515,7 +515,7 @@
   <p><strong>Catatan:</strong> Subbab ini membatasi pembahasan pada dua mode aksial ion identik dalam perangkap harmonik, yaitu mode center-of-mass dan stretch untuk dua ion.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menghitung frekuensi kedua mode dari frekuensi aksial satu ion serta membedakan gerak sefase dari gerak berlawanan fase.</p>
-  <h4>Poin bahasan</h4><p>Untuk dua ion bermassa sama dengan frekuensi aksial satu ion ω_z, mode center-of-mass memiliki frekuensi ω_COM = ω_z dan kedua ion bergerak sefase. Mode stretch memiliki frekuensi ω_st = √3 ω_z dan kedua ion bergerak berlawanan fase; ini berlaku dalam pendekatan perangkap harmonik ideal (Nielsen &amp; Chuang, 2010, Ch. 7).</p>
+  <h4>Poin bahasan</h4><p>Untuk dua ion bermassa sama dengan frekuensi aksial satu ion ω_z, mode center-of-mass memiliki frekuensi ω_COM = ω_z dan kedua ion bergerak sefase. Mode stretch memiliki frekuensi ω_st = √3 ω_z dan kedua ion bergerak berlawanan fase; ini berlaku dalam pendekatan perangkap harmonik ideal (Bruzewicz et al., 2019, Ch. 7).</p>
   <h4>Definisi &amp; notasi</h4><p>ω_z, ω_COM, dan ω_st adalah frekuensi sudut dalam rad s⁻¹; f = ω/(2π) adalah frekuensi dalam hertz; mode center-of-mass berarti perpindahan ion sefase, sedangkan mode stretch berarti perpindahan berlawanan fase.</p>
   <h4>Rumus &amp; prosedur</h4><p>ω_COM = ω_z; ω_st = √3ω_z. Langkah 1: masukkan frekuensi aksial satu ion ke ω_z. Langkah 2: kalikan ω_z dengan 1 untuk memperoleh ω_COM dan dengan √3 untuk memperoleh ω_st.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika f_z = 1,000 MHz, maka f_COM = 1,000 MHz dan f_st = √3 × 1,000 MHz = 1,73205 MHz. Latihan: tentukan f_st bila f_z = 2,000 MHz (Jawaban: 3,46410 MHz).</p>
@@ -528,7 +528,7 @@
   <p><strong>Catatan:</strong> Subbab ini menjelaskan skema gerbang Cirac-Zoller dua ion yang memakai eksitasi sideband dan satu kuanta gerak bersama sebagai perantara.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menghitung peluang osilator termal berada pada keadaan dasar dan menjelaskan mengapa okupansi termal menghambat skema Cirac-Zoller klasik.</p>
-  <h4>Poin bahasan</h4><p>Skema Cirac-Zoller klasik memetakan informasi kuantum antara ion dan mode gerak melalui pulsa sideband, sehingga protokol ideal mensyaratkan mode bus disiapkan mendekati keadaan Fock n = 0. Untuk distribusi termal osilator dengan okupansi rata-rata n̄, peluang keadaan dasar adalah P₀ = 1/(1+n̄), sehingga kenaikan n̄ mengurangi peluang mode berada pada keadaan yang dibutuhkan (Nielsen &amp; Chuang, 2010, Ch. 7).</p>
+  <h4>Poin bahasan</h4><p>Skema Cirac-Zoller klasik memetakan informasi kuantum antara ion dan mode gerak melalui pulsa sideband, sehingga protokol ideal mensyaratkan mode bus disiapkan mendekati keadaan Fock n = 0. Untuk distribusi termal osilator dengan okupansi rata-rata n̄, peluang keadaan dasar adalah P₀ = 1/(1+n̄), sehingga kenaikan n̄ mengurangi peluang mode berada pada keadaan yang dibutuhkan (Bruzewicz et al., 2019, Ch. 7).</p>
   <h4>Definisi &amp; notasi</h4><p>n adalah bilangan okupansi vibrasi tanpa satuan; n̄ adalah okupansi rata-rata termal tanpa satuan; P₀ adalah peluang keadaan dasar tanpa satuan; sideband adalah transisi ion yang mengubah keadaan internal sekaligus bilangan okupansi mode gerak.</p>
   <h4>Rumus &amp; prosedur</h4><p>P₀ = 1/(1+n̄). Langkah 1: masukkan nilai n̄ terukur ke penyebut 1+n̄. Langkah 2: ambil kebalikan penyebut untuk memperoleh peluang keadaan dasar.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk n̄ = 0,10, P₀ = 1/1,10 = 10/11 = 0,90909, atau 90,909%. Latihan: hitung P₀ untuk n̄ = 0,25 (Jawaban: 0,80 atau 80%).</p>
@@ -541,7 +541,7 @@
   <p><strong>Catatan:</strong> Subbab ini membahas gerbang MS sebagai interaksi efektif antarku-bit yang diperoleh dengan menggerakkan mode bersama secara bersyarat dan menutup lintasan ruang fasenya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menghubungkan sudut fase gerbang MS dengan operator XX untuk dua ion dan menjelaskan syarat ideal yang membuat operasi tidak bergantung pada okupansi vibrasi awal.</p>
-  <h4>Poin bahasan</h4><p>Dalam konvensi Sₓ = (X₁+X₂)/2, evolusi MS ideal U = exp(−iχSₓ²) menghasilkan interaksi XX selain fase global, karena Sₓ² = (I+X₁X₂)/2. Jika lintasan ruang fase mode tertutup pada akhir pulsa, gerbang ideal bergantung pada fase geometris dan bukan pada keadaan gerak awal, sehingga lebih toleran terhadap okupansi termal daripada skema yang memerlukan n = 0 (Nielsen &amp; Chuang, 2010, Ch. 7).</p>
+  <h4>Poin bahasan</h4><p>Dalam konvensi Sₓ = (X₁+X₂)/2, evolusi MS ideal U = exp(−iχSₓ²) menghasilkan interaksi XX selain fase global, karena Sₓ² = (I+X₁X₂)/2. Jika lintasan ruang fase mode tertutup pada akhir pulsa, gerbang ideal bergantung pada fase geometris dan bukan pada keadaan gerak awal, sehingga lebih toleran terhadap okupansi termal daripada skema yang memerlukan n = 0 (Bruzewicz et al., 2019, Ch. 7).</p>
   <h4>Definisi &amp; notasi</h4><p>X₁ dan X₂ adalah operator Pauli-X tanpa satuan pada ion pertama dan kedua; Sₓ adalah spin kolektif tak berdimensi; χ adalah sudut fase gerbang dalam radian; I adalah operator identitas; lintasan ruang fase tertutup berarti simpangan gerak bersyarat kembali ke nilai awal pada akhir pulsa.</p>
   <h4>Rumus &amp; prosedur</h4><p>U = exp(−iχSₓ²) = exp(−iχ/2)exp(−iχX₁X₂/2). Langkah 1: substitusikan Sₓ = (X₁+X₂)/2 dan gunakan X₁² = X₂² = I. Langkah 2: untuk χ = π/2, bagian interaksi menjadi exp(−iπX₁X₂/4), dengan faktor exp(−iπ/4) sebagai fase global.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk χ = π/2, sudut koefisien interaksi XX adalah χ/2 = π/4 = 0,785398 rad, sehingga U = exp(−iπ/4)exp(−iπX₁X₂/4); faktor pertama adalah fase global. Latihan: berapa χ yang menghasilkan koefisien interaksi π/8? (Jawaban: χ = π/4 = 0,785398 rad).</p>
@@ -554,7 +554,7 @@
   <p><strong>Catatan:</strong> Subbab ini membahas akses gerbang dua-ku-bit antara pasangan ion mana pun dalam satu rantai sebagai keunggulan konektivitas, sekaligus batas idealisasi tersebut.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menghitung jumlah operasi SWAP tambahan pada pembanding rantai nearest-neighbor untuk menghubungkan pasangan ion yang berjauhan.</p>
-  <h4>Poin bahasan</h4><p>Dalam model ideal satu rantai ion, mode gerak bersama dapat memediasi gerbang dua-ku-bit antara pasangan ion yang tidak bertetangga, sehingga konektivitas logisnya all-to-all. Sebagai pembanding, arsitektur nearest-neighbor linear memerlukan pemindahan keadaan melalui SWAP untuk menjangkau pasangan yang terpisah, walaupun konektivitas ion nyata tetap dibatasi oleh kontrol mode dan pulsa (Nielsen &amp; Chuang, 2010, Ch. 7).</p>
+  <h4>Poin bahasan</h4><p>Dalam model ideal satu rantai ion, mode gerak bersama dapat memediasi gerbang dua-ku-bit antara pasangan ion yang tidak bertetangga, sehingga konektivitas logisnya all-to-all. Sebagai pembanding, arsitektur nearest-neighbor linear memerlukan pemindahan keadaan melalui SWAP untuk menjangkau pasangan yang terpisah, walaupun konektivitas ion nyata tetap dibatasi oleh kontrol mode dan pulsa (Bruzewicz et al., 2019, Ch. 7).</p>
   <h4>Definisi &amp; notasi</h4><p>All-to-all berarti setiap pasangan dari N ku-bit dapat menjadi pasangan gerbang tanpa SWAP perutean dalam model konektivitas; nearest-neighbor berarti gerbang langsung hanya pada pasangan bertetangga; SWAP menukar keadaan dua ku-bit dan hitungan operasi adalah bilangan bulat.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk pasangan yang berjarak d sisi pada rantai nearest-neighbor, jumlah SWAP untuk membawa keadaan berdekatan lalu mengembalikannya adalah N_SWAP = 2(d−1). Langkah 1: hitung d sebagai selisih indeks posisi pasangan. Langkah 2: kurangi satu lalu kalikan dua untuk pertukaran pergi dan kembali.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk ion pada posisi 1 dan 10, d = 9, sehingga N_SWAP = 2(9−1) = 16 SWAP pada skema perutean pergi-kembali tersebut; konektivitas all-to-all ideal tidak memerlukan SWAP perutean itu. Latihan: hitung jumlah SWAP untuk posisi 3 dan 7 (Jawaban: 6 SWAP).</p>
@@ -567,10 +567,10 @@
   <p><strong>Catatan:</strong> Subbab ini menjelaskan pemindahan ion antarzona perangkap dalam QCCD sebagai cara mengatur interaksi dan memperluas sistem melampaui satu rantai yang seragam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menghitung waktu tempuh ideal pemindahan ion dari jarak dan kecepatan rata-rata serta menyebutkan fungsi pemindahan antarzona.</p>
-  <h4>Poin bahasan</h4><p>QCCD membagi perangkat menjadi zona penyimpanan, gerbang, dan pengukuran, lalu memindahkan ion di antara zona tersebut dengan mengubah potensial elektroda perangkap. Strategi ini memungkinkan operasi lokal dan pengelompokan ion tanpa mensyaratkan seluruh ion selalu berada dalam satu rantai panjang, tetapi waktu pemindahan sendiri menjadi bagian dari jadwal operasi (Nielsen &amp; Chuang, 2010, Ch. 7).</p>
+  <h4>Poin bahasan</h4><p>QCCD membagi perangkat menjadi zona penyimpanan, gerbang, dan pengukuran, lalu memindahkan ion di antara zona tersebut dengan mengubah potensial elektroda perangkap. Strategi ini memungkinkan operasi lokal dan pengelompokan ion tanpa mensyaratkan seluruh ion selalu berada dalam satu rantai panjang, tetapi waktu pemindahan sendiri menjadi bagian dari jadwal operasi (Bruzewicz et al., 2019, Ch. 7).</p>
   <h4>Definisi &amp; notasi</h4><p>QCCD adalah Quantum Charge-Coupled Device, arsitektur ion terjebak dengan zona-zona fungsional; L adalah jarak tempuh dalam meter; v adalah kecepatan rata-rata dalam m s⁻¹; t adalah waktu tempuh dalam sekon.</p>
   <h4>Rumus &amp; prosedur</h4><p>t = L/v. Langkah 1: nyatakan L dalam meter dan v dalam m s⁻¹. Langkah 2: bagi L dengan v untuk memperoleh t dalam sekon.</p>
-  <h4>Contoh &amp; latihan</h4><p></p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung: ion dipindahkan sejauh L = 100 mikrometer (10^-4 m) dengan kecepatan rata-rata v = 10 m/s sehingga waktu tempuh t = L / v = 10 mikrodetik. Latihan: hitung waktu tempuh bila jarak perpindahan L = 250 mikrometer pada kecepatan 10 m/s (Jawaban: 25 mikrodetik).</p>
   <h4>Batas Cakupan</h4><p>Subbab ini membahas prinsip pemindahan dan hitungan waktu kinematik sederhana, bukan desain elektroda atau implementasi kode koreksi kesalahan Buku 11 dan kanal noise rinci Buku 15.</p>
   <h4>Keterkaitan</h4><p>Subbab 8D membahas konektivitas dalam satu rantai, sedangkan subbab ini menjelaskan pemindahan antarzona sebagai strategi penskalaan QCCD.</p>
   <h4>Kesalahan umum</h4><p>Menganggap waktu pemindahan L/v sebagai waktu operasi QCCD lengkap adalah keliru karena rumus itu hanya menghitung perjalanan pada kecepatan rata-rata dan tidak memasukkan akselerasi maupun waktu kontrol.</p>
@@ -660,7 +660,7 @@
   <h4>Rumus &amp; prosedur</h4><p>E[n]=Np. Langkah 1: tentukan p dan N dalam satuan yang konsisten; langkah 2: kalikan N dengan p untuk memperoleh jumlah pasangan harapan.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk p=0,01 dan N=100.000 pulsa, E[n]=100.000×0,01=1.000 pasangan. Latihan: jika p=0,02 dan N=5.000, berapa pasangan yang diharapkan? (Jawaban: 100 pasangan.)</p>
   <h4>Batas Cakupan</h4><p>Pembahasan dibatasi pada prinsip sumber dan statistik dasar emisi, bukan rancangan rinci rongga optik atau integrasi fabrikasi sumber.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini mendahului 1B, yang menggunakan foton sebagai sumber daya dalam skema KLM.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini mendahului 10B, yang menggunakan foton sebagai sumber daya dalam skema KLM.</p>
   <h4>Kesalahan umum</h4><p>Menganggap setiap pulsa SPDC menghasilkan tepat satu pasangan mengabaikan sifat probabilistik proses dan kemungkinan kejadian multipasangan.</p>
   </details>
   <details>
@@ -673,7 +673,7 @@
   <h4>Rumus &amp; prosedur</h4><p>N_s=N_trial P_s, dengan P_s=1/4 untuk operasi nonlinear-sign kanonik. Langkah 1: identifikasi N_trial dan P_s; langkah 2: kalikan keduanya untuk memperoleh N_s.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk 1.000 percobaan independen dengan P_s=1/4, N_s=1.000×1/4=250 keberhasilan yang diharapkan. Latihan: berapa keberhasilan harapan dari 80 percobaan? (Jawaban: 20.)</p>
   <h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada prinsip KLM dan feed-forward, bukan optimasi rangkaian atau kode koreksi kesalahan Buku 11 maupun kanal noise rinci Buku 15.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini melanjutkan 1A dan mendahului 1C, yang menggunakan pengukuran sebagai dasar komputasi pada cluster state.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini melanjutkan 10A dan mendahului 10C, yang menggunakan pengukuran sebagai dasar komputasi pada cluster state.</p>
   <h4>Kesalahan umum</h4><p>Menyebut KLM sepenuhnya deterministik mengabaikan bahwa operasi nonlinear-sign kanonik hanya berhasil pada sebagian hasil pengukuran.</p>
   </details>
   <details>
@@ -686,7 +686,7 @@
   <h4>Rumus &amp; prosedur</h4><p>K_i=X_i∏_{j∈N(i)}Z_j. Langkah 1: catat semua tetangga i pada graf; langkah 2: tulis X pada i dan Z pada setiap tetangganya, lalu kalikan operator tersebut.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika simpul 2 bertetangga hanya dengan simpul 1 dan 3, maka K_2=X_2Z_1Z_3. Latihan: jika simpul 4 bertetangga hanya dengan simpul 3, tuliskan K_4. (Jawaban: K_4=X_4Z_3.)</p>
   <h4>Batas Cakupan</h4><p>Subbab ini berfokus pada struktur cluster dan prinsip pengukuran MBQC, bukan sintesis cluster besar atau implementasi kode koreksi kesalahan Buku 11 maupun kanal noise rinci Buku 15.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini melanjutkan 1B dan mendahului 1D, yang membahas deteksi foton untuk pembacaan hasil eksperimen.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini melanjutkan 10B dan mendahului 10D, yang membahas deteksi foton untuk pembacaan hasil eksperimen.</p>
   <h4>Kesalahan umum</h4><p>Menghilangkan faktor Z pada tetangga simpul dari K_i menghasilkan operator stabilizer yang tidak sesuai dengan graf cluster.</p>
   </details>
   <details>
@@ -699,7 +699,7 @@
   <h4>Rumus &amp; prosedur</h4><p>N_det=ηN_in. Langkah 1: ubah efisiensi persen menjadi pecahan desimal; langkah 2: kalikan pecahan itu dengan N_in untuk memperoleh cacah deteksi harapan.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika η=0,80 dan 500 foton datang, N_det=0,80×500=400 deteksi harapan. Latihan: berapa deteksi harapan untuk 250 foton dan η=0,60? (Jawaban: 150 deteksi.)</p>
   <h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada prinsip kerja dan metrik dasar SNSPD, bukan desain fabrikasi nanokawat atau kanal noise rinci Buku 15.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini melanjutkan 1C dan mendahului 1E, yang membahas akibat rugi foton pada keseluruhan rangkaian optik.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini melanjutkan 10C dan mendahului 10E, yang membahas akibat rugi foton pada keseluruhan rangkaian optik.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan efisiensi deteksi dengan probabilitas klik per pulsa tanpa memperhitungkan jumlah foton yang datang dapat menghasilkan estimasi cacah yang keliru.</p>
   </details>
   <details>
@@ -712,7 +712,7 @@
   <h4>Rumus &amp; prosedur</h4><p>p_det=p_0η10^{-L/10}. Langkah 1: hitung T=10^{-L/10}; langkah 2: kalikan p_0, η, dan T untuk memperoleh p_det.</p>
   <h4>Contoh &amp; latihan</h4><p>Dengan p_0=0,90, η=0,80, dan L=3 dB, T=10^{-0,3}=0,5011872336 dan p_det=0,90×0,80×0,5011872336=0,3608548082, atau sekitar 36,09%. Latihan: untuk p_0=1, η=0,50, dan L=10 dB, berapa p_det? (Jawaban: 0,05 atau 5%.)</p>
   <h4>Batas Cakupan</h4><p>Subbab ini membatasi penanganan rugi pada transmisi dan peluang deteksi, bukan implementasi kode koreksi kesalahan Buku 11 atau kanal noise rinci Buku 15.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini melanjutkan 1D dengan menggabungkan efisiensi detektor dan rugi sepanjang lintasan optik.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini melanjutkan 10D dengan menggabungkan efisiensi detektor dan rugi sepanjang lintasan optik.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan 10^{-L/20} untuk rugi daya atau intensitas, alih-alih 10^{-L/10}, menghasilkan transmisi yang salah.</p>
   </details>
 </details>
@@ -734,12 +734,12 @@
   <h4>Kesalahan umum</h4><p>Energi pengisian E_C bukan otomatis sama dengan energi orbital, sehingga keduanya tidak boleh dipertukarkan saat menafsirkan spektrum dot.</p>
   </details>
   <details>
-  <summary><h3>B. Pemisahan Zeeman tingkat spin |up di atas  dan |down di atas  dalam medan B</h3></summary>
+  <summary><h3>B. Pemisahan Zeeman tingkat spin |up⟩ dan |down⟩ dalam medan B</h3></summary>
   <p><strong>Catatan:</strong> Fokus pada pemisahan energi dua orientasi spin elektron akibat medan magnet eksternal pada quantum dot silikon.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menghitung pemisahan Zeeman dalam elektronvolt dan mengidentifikasi parameter yang menentukan besar pemisahannya.</p>
   <h4>Poin bahasan</h4><p>Untuk spin elektron dengan faktor-g efektif g, medan magnet B menghasilkan pemisahan energi Zeeman sebesar |g|μ_BB. Nilai faktor-g efektif silikon dapat bergantung pada orientasi medan dan lingkungan perangkat, sehingga perhitungan harus menyatakan nilai g yang diasumsikan (Sakurai &amp; Napolitano, 2020, Ch. 3).</p>
-  <h4>Definisi &amp; notasi</h4><p>|up di atas  dan |down di atas  menyatakan dua proyeksi spin pada sumbu kuantisasi; B adalah besar medan magnet dalam tesla (T); g adalah faktor-g tak berdimensi; μ_B = 9,2740100783 × 10⁻²⁴ J/T = 5,7883818060 × 10⁻⁵ eV/T adalah magneton Bohr; ΔE_Z adalah pemisahan Zeeman dalam joule atau elektronvolt.</p>
+  <h4>Definisi &amp; notasi</h4><p>|up⟩ dan |down⟩ menyatakan dua proyeksi spin pada sumbu kuantisasi; B adalah besar medan magnet dalam tesla (T); g adalah faktor-g tak berdimensi; μ_B = 9,2740100783 × 10⁻²⁴ J/T = 5,7883818060 × 10⁻⁵ eV/T adalah magneton Bohr; ΔE_Z adalah pemisahan Zeeman dalam joule atau elektronvolt.</p>
   <h4>Rumus &amp; prosedur</h4><p>ΔE_Z = |g|μ_BB. Langkah 1: kalikan |g|, μ_B dalam J/T, dan B dalam T untuk memperoleh joule. Langkah 2: bagi hasilnya dengan 1,602176634 × 10⁻¹⁹ J/eV untuk mengubahnya menjadi elektronvolt.</p>
   <h4>Contoh &amp; latihan</h4><p>Dengan |g| = 2,00 dan B = 0,500 T, ΔE_Z = 2,00 × 5,7883818060 × 10⁻⁵ eV/T × 0,500 T = 5,7883818060 × 10⁻⁵ eV = 57,8838 μeV. Latihan: untuk nilai g dan B yang sama, berapa ΔE_Z jika B = 1,00 T? (Jawaban: 115,768 μeV).</p>
   <h4>Batas Cakupan</h4><p>Subbab ini membahas pemisahan energi Zeeman saja, bukan dinamika kontrol pulsa, waktu relaksasi spin, implementasi kode koreksi kesalahan Buku 11, maupun kanal noise rinci Buku 15.</p>
@@ -752,7 +752,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat membedakan keadaan singlet dan triplet serta menentukan konfigurasi yang terhalang oleh aturan seleksi Pauli dalam skenario pengukuran dasar.</p>
   <h4>Poin bahasan</h4><p>Keadaan singlet dua spin adalah kombinasi antisimetri, sedangkan keadaan triplet memiliki simetri spin yang berbeda dan dapat menghambat transisi ke konfigurasi dua elektron pada dot yang sama. Pauli spin blockade memanfaatkan perbedaan laju transisi tersebut untuk mengubah informasi spin menjadi sinyal transport listrik, dengan hasil yang bergantung pada diagram energi dan kondisi detuning perangkat (Nielsen &amp; Chuang, 2010, Ch. 2).</p>
-  <h4>Definisi &amp; notasi</h4><p>Keadaan singlet S = (|up down di atas  − |down up di atas )/√2 memiliki spin total S = 0; keadaan triplet mencakup T₀ = (|up down di atas  + |down up di atas )/√2 dan T± = |up up di atas , |down down di atas  dengan S = 1; detuning ε adalah perbedaan energi konfigurasi dalam joule atau elektronvolt; Pauli spin blockade adalah penekanan transisi transport akibat aturan seleksi spin dan prinsip eksklusi Pauli.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keadaan singlet S = (|up down⟩ − |down up⟩ )/√2 memiliki spin total S = 0; keadaan triplet mencakup T₀ = (|up down⟩ + |down up⟩ )/√2 dan T± = |up up di atas , |down down di atas  dengan S = 1; detuning ε adalah perbedaan energi konfigurasi dalam joule atau elektronvolt; Pauli spin blockade adalah penekanan transisi transport akibat aturan seleksi spin dan prinsip eksklusi Pauli.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk dua spin 1/2, S² = S(S+1)ℏ². Langkah 1: masukkan S = 0 untuk singlet sehingga S² = 0. Langkah 2: masukkan S = 1 untuk triplet sehingga S² = 2ℏ² dan bedakan kanal transisi berdasarkan spin total serta okupansi orbital.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk singlet, S² = 0(0+1)ℏ² = 0; untuk triplet, S² = 1(1+1)ℏ² = 2ℏ². Jadi, bila konfigurasi triplet tidak dapat bertransisi ke keadaan dua elektron pada orbital yang sama karena larangan Pauli, arus terhambat. Latihan: berapa nilai S² untuk triplet? (Jawaban: 2ℏ²).</p>
   <h4>Batas Cakupan</h4><p>Subbab ini membahas prinsip pembacaan melalui blockade, bukan rangkaian penguat arus, kalibrasi perangkat, implementasi kode koreksi kesalahan Buku 11, maupun kanal noise rinci Buku 15.</p>
@@ -867,8 +867,8 @@
   <h4>Tujuan</h4><p>Pembaca dapat menentukan QV dari ukuran sirkuit persegi terbesar yang memenuhi ambang keluaran heavy-output lebih dari dua pertiga.</p>
   <h4>Poin bahasan</h4><p>Benchmark QV menjalankan sirkuit acak dengan lebar dan kedalaman sama, lalu memeriksa proporsi keluaran yang probabilitas idealnya berada di atas median distribusi ideal. Faktor kedalaman efektif membatasi penilaian pada sirkuit yang masih dapat dieksekusi dengan fidelitas memadai, sehingga lebar saja tidak menentukan QV (Nielsen &amp; Chuang, 2010, Ch. 8).</p>
   <h4>Definisi &amp; notasi</h4><p>QV adalah 2^m, dengan m lebar terbesar dalam jumlah qubit pada sirkuit persegi berukuran m × m yang lolos kriteria heavy-output; proporsi keluaran dan m tidak berdimensi, sedangkan kedalaman dinyatakan dalam lapisan gerbang.</p>
-  <h4>Rumus &amp; prosedur</h4><p>QV = 2^m, dengan m = maksimum lebar sirkuit persegi yang proporsi heavy-output-nya  di atas  2/3. Langkah 1: tentukan m dan ukur proporsi heavy-output untuk sirkuit m × m. Langkah 2: jika ambang terpenuhi, hitung 2^m dan bandingkan dengan kandidat ukuran yang lebih besar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus: sirkuit 4 × 4 menghasilkan proporsi heavy-output 0,70, sehingga 0,70  di atas  2/3 dan QV = 2^4 = 16. Jawaban: QV yang dilaporkan adalah 16 jika ukuran 4 merupakan ukuran terbesar yang lolos. Latihan: jika ukuran terbesar yang lolos adalah 5, berapa QV? (Jawaban: 2^5 = 32.)</p>
+  <h4>Rumus &amp; prosedur</h4><p>QV = 2^m, dengan m = maksimum lebar sirkuit persegi yang proporsi heavy-output-nya lebih besar dari 2/3. Langkah 1: tentukan m dan ukur proporsi heavy-output untuk sirkuit m × m. Langkah 2: jika ambang terpenuhi, hitung 2^m dan bandingkan dengan kandidat ukuran yang lebih besar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus: sirkuit 4 × 4 menghasilkan proporsi heavy-output 0,70, sehingga 0,70 lebih besar dari 2/3 dan QV = 2^4 = 16. Jawaban: QV yang dilaporkan adalah 16 jika ukuran 4 merupakan ukuran terbesar yang lolos. Latihan: jika ukuran terbesar yang lolos adalah 5, berapa QV? (Jawaban: 2^5 = 32.)</p>
   <h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada definisi dan interpretasi QV, tidak membahas implementasi kode koreksi kesalahan Buku 11 maupun kanal noise rinci Buku 15.</p>
   <h4>Keterkaitan</h4><p>Subbab ini menjadi dasar perbandingan throughput pada 13B dan mengantar pembaca dari kapasitas sirkuit ke kecepatan eksekusi.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan teknis yang umum adalah menyamakan QV dengan jumlah qubit fisik, padahal nilainya ditentukan oleh ukuran sirkuit persegi terbesar yang lolos kriteria benchmark.</p>
@@ -1197,10 +1197,10 @@
   <p><strong>Catatan:</strong> Subbab ini menetapkan hubungan numerik antara frekuensi, energi, dan suhu ekuivalen agar skala perangkat dapat dibandingkan dengan satuan yang konsisten.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat mengonversi energi h f antara GHz, meV, J, dan suhu ekuivalen h f/k_B dalam mK dengan faktor konversi yang benar.</p>
-  <h4>Poin bahasan</h4><p>Dengan konstanta SI eksak h=6,62607015×10^-34 J s dan k_B=1,380649×10^-23 J/K, 1 GHz setara dengan 6,62607015×10^-25 J, 0,004135667696 meV, dan 0,04799243073 mK sebagai suhu ekuivalen h f/k_B. Suhu ekuivalen ini menyatakan skala energi, bukan otomatis suhu operasi aktual perangkat (Nielsen &amp; Chuang, 2010, Ch. 2).</p>
+  <h4>Poin bahasan</h4><p>Dengan konstanta SI eksak h=6,62607015×10^-34 J s dan k_B=1,380649×10^-23 J/K, 1 GHz setara dengan 6,62607015×10^-25 J, 0,004135667696 meV, dan 47,99243073 mK sebagai suhu ekuivalen h f/k_B. Suhu ekuivalen ini menyatakan skala energi, bukan otomatis suhu operasi aktual perangkat (Nielsen &amp; Chuang, 2010, Ch. 2).</p>
   <h4>Definisi &amp; notasi</h4><p>h adalah konstanta Planck dalam J s; k_B adalah konstanta Boltzmann dalam J/K; 1 eV=1,602176634×10^-19 J; GHz=10^9 Hz; meV=10^-3 eV; mK=10^-3 K; J adalah joule.</p>
-  <h4>Rumus &amp; prosedur</h4><p>E=hf, E(meV)=4,135667696×10^-6 f(GHz), E(J)=6,62607015×10^-25 f(GHz), dan T_eq(mK)=0,04799243073 f(GHz). Langkah 1: masukkan frekuensi dalam GHz pada faktor konversi yang sesuai; langkah 2: tulis hasil dengan satuan dan pembulatan yang dinyatakan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus: untuk f=5 GHz, E=3,313035075×10^-24 J, E=0,02067833848 meV, dan T_eq=0,2399621537 mK. Jawaban: ketiga nilai tersebut menyatakan energi hf yang sama dalam satuan berbeda serta suhu ekuivalennya; latihan: ubah 2 GHz menjadi meV (Jawaban: 0,008271335392 meV).</p>
+  <h4>Rumus &amp; prosedur</h4><p>E=hf, E(meV)=4,135667696×10^-3 f(GHz), E(J)=6,62607015×10^-25 f(GHz), dan T_eq(mK)=0,04799243073 f(GHz). Langkah 1: masukkan frekuensi dalam GHz pada faktor konversi yang sesuai; langkah 2: tulis hasil dengan satuan dan pembulatan yang dinyatakan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus: untuk f=5 GHz, E=3,313035075×10^-24 J, E=0,02067833848 meV, dan T_eq=239,9621537 mK. Jawaban: ketiga nilai tersebut menyatakan energi hf yang sama dalam satuan berbeda serta suhu ekuivalennya; latihan: ubah 2 GHz menjadi meV (Jawaban: 0,008271335392 meV).</p>
   <h4>Batas Cakupan</h4><p>Subbab ini membahas konversi energi dan suhu ekuivalen saja, tidak membahas implementasi kode koreksi kesalahan Buku 11 maupun kanal noise rinci Buku 15.</p>
   <h4>Keterkaitan</h4><p>Subbab 17E menutup bab dengan alat konversi untuk rumus 17B dan angka lembar data pada 17C.</p>
   <h4>Kesalahan umum</h4><p>Mengartikan suhu ekuivalen hf/k_B sebagai suhu fisik perangkat tanpa memeriksa kondisi operasi mencampur skala energi dengan suhu aktual.</p>
@@ -1282,4 +1282,7 @@
 <li>Griffiths, D. J., &amp; Schroeter, D. F. (2018). Introduction to Quantum Mechanics (3rd ed.). Cambridge University Press. ISBN 978-1-107-18963-8.</li>
 <li>Sakurai, J. J., &amp; Napolitano, J. (2020). Modern Quantum Mechanics (3rd ed.). Cambridge University Press. ISBN 978-1-108-47322-4.</li>
 <li>Shankar, R. (1994). Principles of Quantum Mechanics (2nd ed.). Plenum Press. ISBN 978-0-306-44790-7.</li>
+<li>Koch, J., Yu, T. M., Gambetta, J., Houck, A. A., Schuster, D. I., Majer, J., Blais, A., Devoret, M. H., Girvin, S. M., &amp; Schoelkopf, R. J. (2007). Charge-insensitive qubit design derived from the Cooper pair box. Physical Review A, 76, 042319. DOI: 10.1103/PhysRevA.76.042319.</li>
+<li>Krantz, P., Kjaergaard, M., Yan, F., Orlando, T. P., Gustavsson, S., &amp; Oliver, W. D. (2019). A quantum engineer's guide to superconducting qubits. Applied Physics Reviews, 6, 021318. DOI: 10.1063/1.5089550.</li>
+<li>Bruzewicz, C. D., Chiaverini, J., McConnell, R., &amp; Sage, J. M. (2019). Trapped-ion quantum computing: Progress and challenges. Applied Physics Reviews, 6, 021314. DOI: 10.1063/1.5088164.</li>
 </ul>
