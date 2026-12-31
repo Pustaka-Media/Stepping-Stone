@@ -758,7 +758,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pengukuran presisi mendatang oleh JUNO akan menekan ketidakpastian Δm²₂₁ hampir 10× lipat sehingga setiap perbedaan kecil terhadap data matahari Super-K/Hyper-K akan langsung menjadi alarm sensitif bagi NSI! Latihan: sebutkan perbedaan cara ukur Δm²₂₁ di matahari vs KamLAND.</p>
+  <p>Ketidakpastian Δm²₂₁ dari KamLAND sekitar 1,8 × 10⁻⁶ eV² (~2,4%), sedangkan data matahari Super-K saat ini memberikan Δm²₂₁ ≈ 6,1 × 10⁻⁵ eV² (±1,4 × 10⁻⁵ eV²), sehingga JUNO (target presisi ~0,3%, yakni ±2,2 × 10⁻⁷ eV²) akan menguji selisih ini secara tajam untuk mendeteksi kemungkinan NSI. Latihan: hitung deviasi relatif antara nilai tengah matahari dan KamLAND (Δm²₂₁ ≈ 7,5 × 10⁻⁵ eV²).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Rincian NSI dirujuk ke Blueprint Buku 12 Bab 17B.</p>
@@ -1164,7 +1164,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Seandainya eksperimen θ₁₃ hanya memiliki satu detektor jauh, ketidakpastian fluks 3% dan benjolan 5 MeV akan merusak pengukuran sin²(2θ₁₃)! Pengukuran serentak di detektor dekat menyapu bersih bias tersebut. Latihan: mengapa eksperimen satu detektor berjarak jauh lebih rentan terhadap model fluks?</p>
+  <p>Pada maksimum osilasi Daya Bay (L ≈ 1,65 km, E ≈ 4 MeV), sin²(2θ₁₃) ≈ 0,084; galat fluks tunggal 3% (ΔP = 0,03) secara langsung memicu galat relatif Δsin²(2θ₁₃)/sin²(2θ₁₃) ≈ 0,03/0,084 ≈ 36% jika tanpa detektor dekat! Latihan: hitung galat relatif bila detektor dekat menekan ketidakpastian fluks menjadi 0,2%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Identifikasi isotop fisi penyebab pasti benjolan 5 MeV masih diteliti fisikawan nuklir.</p>
@@ -1514,7 +1514,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Irisan antara kontur vertikal SNO (mengunci θ₁₂) dan pita horizontal tipis KamLAND (mengunci Δm²₂₁) menyempitkan ketidakpastian ribuan kali lipat hanya dalam satu tahun publikasi! Latihan: jelaskan mengapa kedua kontur itu saling tegak lurus di bidang parameter.</p>
+  <p>SNO mengunci sudut pencampuran tan²θ₁₂ ≈ 0,41 (±0,05) dalam rentang Δm²₂₁ lebar (~3 × 10⁻⁵ hingga 2 × 10⁻⁴ eV²), sementara pita horizontal KamLAND mengunci Δm²₂₁ = (7,53 ± 0,18) × 10⁻⁵ eV² sehingga irisan keduanya memangkas luas area parameter yang diizinkan dari ~10⁻⁵ eV² menjadi &lt;3 × 10⁻⁷ eV²! Latihan: hitung rasio pengurangan lebar pita Δm²₂₁ dari sebelum dan sesudah KamLAND.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pengukuran masa depan JUNO dibahas pada Bab 8.</p>
@@ -2024,7 +2024,7 @@
   <p>Menutup rangkaian perbandingan sumber.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan studi kasus lengkap Bab 10. <strong>Sumber:</strong> Giunti &amp; Kim (2007), Ch. 10–11.</p>
+  <p>Menyiapkan studi kasus lengkap Bab 17. <strong>Sumber:</strong> Giunti &amp; Kim (2007), Ch. 10–11.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mencampur fluks ν_e matahari ke dalam perhitungan detektor IBD berambang 1,806 MeV.</p>
@@ -2227,7 +2227,7 @@
   <p>Belum memasukkan efisiensi veto muon dan potongan energi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan studi kasus lengkap Bab 10. <strong>Sumber:</strong> Giunti &amp; Kim (2007), Ch. 11.</p>
+  <p>Menyiapkan studi kasus lengkap Bab 17. <strong>Sumber:</strong> Giunti &amp; Kim (2007), Ch. 11.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Lupa memperhitungkan faktor 1/L² atau mengacaukan GW_e dengan GW_th.</p>
@@ -3145,7 +3145,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Impliaksi panas bumi radiogenik vs panas sisa akresi</h3></summary>
+  <summary><h3>C. Implikasi panas bumi radiogenik vs panas sisa akresi</h3></summary>
 
   <p><strong>Catatan:</strong> Menilai bagaimana total panas bumi ~47 TW dibagi antara peluruhan radioaktif U/Th/K dan pendinginan primordial inti bumi.</p>
 
@@ -3638,7 +3638,7 @@
   <p>Perbandingan uji CPT yang bersih harus memasukkan ketidakpastian astrofisika inti Matahari (~1–2%) agar tidak menghasilkan klaim anomali palsu! Latihan: mengapa pengukuran KamLAND bebas dari ketidakpastian profil kerapatan bintang?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Kaitan langsung dengan metalisitas Bab 12A.</p>
+  <p>Kaitan langsung dengan metalisitas Bab 11A.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menunjang Bab 15A. <strong>Sumber:</strong> PDG &amp; Serenelli et al. (2011).</p>
@@ -3684,7 +3684,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tidak ada satu sumber pun yang mampu mengukur seluruh matriks PMNS sendirian: Matahari mengunci tanda Δm²₂₁, Daya Bay mengunci θ₁₃, dan T2K/DUNE mengunci δ_CP! Latihan: sumber mana yang paling peka terhadap sudut oktan θ₂₃?</p>
+  <p>Sebagai ilustrasi sinergi global, penggabungan presisi Daya Bay (sin²2θ₁₃ = 0,0853 ± 0,0024, galat ~2,8%) dengan KamLAND/Matahari (Δm²₂₁ ≈ 7,5 × 10⁻⁵ eV²) memangkas degenerasi pada pengukuran δ_CP di T2K/NOvA dan memperkecil ketidakpastian sin²θ₁₂ hingga ~2,5%. Latihan: sumber mana yang paling peka terhadap sudut oktan θ₂₃?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas sumber neutrino supernova.</p>
@@ -3844,7 +3844,7 @@
   <p>Integrasi profil radial produksi penuh dirujuk ke literatur riset.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memvalidasi Bab 3B dan Bab 10A. <strong>Sumber:</strong> Dokumentasi NumPy &amp; Giunti &amp; Kim (2007), Ch. 10.</p>
+  <p>Memvalidasi Bab 3B dan Bab 17A. <strong>Sumber:</strong> Dokumentasi NumPy &amp; Giunti &amp; Kim (2007), Ch. 10.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai sumbu energi linier yang memadatkan seluruh cabang pp dan ⁷Be ke sudut kiri.</p>
@@ -3893,7 +3893,7 @@
   <p>Skrip penuh disimpan di repositori pendukung penulis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memvalidasi Bab 8A dan Bab 10B. <strong>Sumber:</strong> An et al. (JUNO Collaboration, 2016).</p>
+  <p>Memvalidasi Bab 8A dan Bab 17B. <strong>Sumber:</strong> An et al. (JUNO Collaboration, 2016).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan konvolusi resolusi energi saat memprediksi sensitivitas JUNO.</p>
@@ -4194,7 +4194,7 @@
   <p>Bukan pengganti simulasi Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menunjang ketelitian Bab 10A–10B. <strong>Sumber:</strong> Giunti &amp; Kim (2007), Ch. 10–11.</p>
+  <p>Menunjang ketelitian Bab 17A–17B. <strong>Sumber:</strong> Giunti &amp; Kim (2007), Ch. 10–11.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengalikan fluks cm⁻²s⁻¹ dengan penampang lintang dalam satuan barn tanpa konversi 1 barn = 10⁻²⁴ cm².</p>
@@ -4223,7 +4223,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Ejaan baku EYD V dengan tanda koma desimal.</p>
+  <p>1 SNU = 10⁻³⁶ s⁻¹ atom⁻¹; 1 TNU = 10⁻³² proton⁻¹ tahun⁻¹; P_th (GW_th) vs P_e (GW_e).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <ol>
@@ -4454,7 +4454,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Latihan 4: Menentukan masa paparan untuk batas 0νββ dan geoneutrino</h3></summary>
+  <summary><h3>D. Latihan 4: Menentukan masa paparan geoneutrino di detektor besar</h3></summary>
 
   <p><strong>Catatan:</strong> Menghitung berapa tahun operasi yang diperlukan detektor 20 kiloton JUNO untuk mengumpulkan 2000 kejadian geoneutrino.</p>
 
@@ -4495,7 +4495,7 @@
   <p>Belum memperhitungkan efisiensi pemotongan latar reaktor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memantapkan Bab 14A dan 14E. <strong>Sumber:</strong> JUNO Collaboration (2022) &amp; Borexino (2020).</p>
+  <p>Memantapkan Bab 13A dan 13E. <strong>Sumber:</strong> JUNO Collaboration (2022) &amp; Borexino (2020).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Lupa mengonversi kiloton sintilator ke kelipatan 10³² proton bebas.</p>
@@ -4529,7 +4529,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <ol>
 
-    <li>Tinjau kembali glosarium Bab 10D.</li>
+    <li>Tinjau kembali glosarium Bab 17D.</li>
 
     <li>Periksa kesesuaian seluruh angka terhadap PDG terbaru.</li>
 
