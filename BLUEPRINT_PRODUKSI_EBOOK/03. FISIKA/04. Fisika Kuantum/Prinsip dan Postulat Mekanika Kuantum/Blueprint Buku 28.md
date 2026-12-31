@@ -10,7 +10,7 @@
   <li><strong>Nomor Buku:</strong> Blueprint Buku 28</li>
   <li><strong>Judul:</strong> Atom Hidrogen Schrödinger: Fungsi Radial dan Bilangan Kuantum</li>
   <li><strong>Level Pembaca:</strong> Mahasiswa S1 fisika/kimia fisika dan pembelajar mandiri lanjutan</li>
-  <li><strong>Jumlah Bab / Subbab:</strong> 19 bab, 95 subbab</li>
+  <li><strong>Jumlah Bab / Subbab:</strong> 19 bab, 96 subbab</li>
   <li><strong>Batas Cakupan:</strong> Solusi persamaan radial dengan potensial Coulomb nonrelativistik; bilangan kuantum n, l, m; polinomial Laguerre terkait dan harmonik bola (spherical harmonics) dengan fase Condon-Shortley; degenerasi energi Coulomb dan simetri tersembunyi Laplace-Runge-Lenz SO(4); nilai ekspektasi radial dan relasi Kramers; aturan seleksi dipol listrik E1; atom hidrogenik dan sistem eksotik; serta keadaan Rydberg dan pengantar keadaan kontinu. Buku ini TIDAK membahas pergeseran Lamb (Lamb shift), elektrodinamika kuantum (QED), maupun struktur halus relativistik Dirac secara mendalam (diserahkan ke cabang Fisika Atom, Molekul, dan Optik).</li>
 </ul>
 
@@ -456,7 +456,7 @@
   <h4>Poin bahasan</h4>
   <p>Hubungan a_0 = lambda_C_bar / alpha = r_e / alpha^2, makna fisis pemisahan skala ~137.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>alpha sekitar 1/137,036; lambda_C_bar = hbar/(m_e c) sekitar 3,8616e-13 m; r_p sekitar 0,84e-15 m [S-1].</p>
+  <p>alpha sekitar 1/137,036; lambda_C_bar = hbar/(m_e c) sekitar 3,8616e-13 m; r_p sekitar 0,84e-15 m [S-1]; radius klasik elektron r_e = e^2 / (4 pi epsilon_0 m_e c^2) sekitar 2,8179e-15 m.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Susun rasio: r_p << r_e << lambda_C_bar << a_0. Karena a_0 / r_p ~ 60.000, model inti titik sangat akurat untuk spektrum optik dasar.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -916,7 +916,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung Delta r / <r> untuk 1s (0,577), 2p (0,447), dan 10l9 (0,224). Bandingkan terhadap orbital s (l=0) yang tetap memiliki Delta r / <r> konstan besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk n = 10, l = 9, hitung <r> = 105 a_0 dan Delta r = 23,5 a_0. Latihan: hitung rasio Delta r / <r> untuk keadaan 10s (l=0).</p>
+  <p>Untuk n = 10, l = 9, hitung <r> = 105 a_0 dan Delta r = 22,91 a_0. Latihan: hitung rasio Delta r / <r> untuk keadaan 10s (l=0).</p>
   <h4>Batas Cakupan</h4>
   <p>Perbandingan semi-klasik; tidak mengimplikasikan adanya lintasan klasik tajam bagi elektron (rujukan kerangka: [S-4]).</p>
   <h4>Keterkaitan</h4>
@@ -1120,7 +1120,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>M = (1/2)(p x L - L x p) + mu alpha r / |r| [S-6].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Relasi Casimir kuantum: M^2 + L^2 + hbar^2 = -mu e^4 / (2E) (setelah penskalaan M dengan 1/sqrt(-2 mu E)) [S-6].</p>
+  <p>Relasi Casimir kuantum: A^2 + L^2 + hbar^2 = -mu Z^2 e^4 / (32 pi^2 epsilon_0^2 E) dengan A = M / sqrt(-2 mu E) [S-6].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Verifikasi sifat Hermit dari (p x L - L x p)/2 menggunakan (AB)^dagger = B^dagger A^dagger. Latihan: periksa bahwa M.L = L.M = 0 tetap berlaku pada tingkat operator.</p>
   <h4>Batas Cakupan</h4>
@@ -1151,28 +1151,6 @@
   <p>Puncak teoretis buku yang menyatukan mekanika gelombang Schrödinger dengan pendekatan matriks Pauli 1926.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap j_1 dan j_2 harus bilangan bulat saja (nilai setengah-bulat sah karena keduanya independen dan j_1 = j_2 memberi l bulat).</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Komutator aljabar Lie SO(4) dan hubungan representasi (j, j)</h3></summary>
-  <p><strong>Catatan:</strong> Merumuskan ulang vektor Laplace-Runge-Lenz ternormalisasi sebagai dua generator momentum sudut independen.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan degenerasi n^2 langsung dari dimensi representasi (2j+1)^2 tanpa menyelesaikan persamaan diferensial radial.</p>
-  <h4>Poin bahasan</h4>
-  <p>Operator J_plus = (L + A')/2 dan J_minus = (L - A')/2, relasi Casimir J_plus^2 = J_minus^2, dan pembatasan bilangan kuantum j = (n-1)/2 [S-6].</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>A' = A / sqrt(-2 m E); [J_{+,i}, J_{+,j}] = i hbar epsilon_{ijk} J_{+,k}; [J_{+,i}, J_{-,j}] = 0 [S-6].</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Substitusikan Casimir total 2(J_plus^2 + J_minus^2) = 4 j(j+1) hbar^2 ke relasi identitas L^2 + A'^2 = -m Z^2 e^4 / (32 pi^2 epsilon_0^2 E) - hbar^2 untuk memperoleh E_n = -E_1 / (2j+1)^2 [S-6].</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk j = 1 (sehingga n = 2j+1 = 3), masing-masing J_plus dan J_minus memiliki 2j+1 = 3 proyeksi sehingga jumlah keadaan adalah 3 x 3 = 9 (3s + 3p + 3d = 1 + 3 + 5 = 9). Latihan: verifikasi j = 3/2 menghasilkan n = 4 dengan 16 keadaan [S-6].</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berlaku khusus pada keadaan terikat E < 0 atom hidrogen nonrelativistik; untuk keadaan kontinu E > 0 simetri dinamik menjadi SO(3,1) [S-6].</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi derivasi Frobenius Bab 5 dan menyiapkan dasar teoretis pergeseran energi akibat gangguan non-Coulomb Bab 14.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap J_plus dan J_minus tidak saling berkomutasi atau salah memakai n = j + 1 bukan n = 2j + 1.</p>
   </details>
 </details>
 
@@ -1598,9 +1576,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Delta E_dia(1s) = (e^2 B^2 / (8 m_e)) (2 a_0^2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung rasio H_dia / H_Z ~ (e B a_0^2 n^4) / (hbar n) ~ B n^3 / (2,35e5 T).</p>
+  <p>Hitung rasio H_dia / H_Z ~ (e B a_0^2 n^4) / (hbar n) ~ B n^4 / (2,35e5 T).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk n=1 dan B=10 T, rasio H_dia/H_Z sekitar 4e-5 (dapat diabaikan). Latihan: hitung pada n berapa H_dia sebanding dengan H_Z pada medan B = 10 T (n sekitar 29).</p>
+  <p>Untuk n=1 dan B=10 T, rasio H_dia/H_Z sekitar 4e-5 (dapat diabaikan). Latihan: hitung pada n berapa H_dia sebanding dengan H_Z pada medan B = 10 T (n sekitar 12 sampai 13).</p>
   <h4>Batas Cakupan</h4>
   <p>Batas medan di mana H_dia menjadi lebih besar daripada jarak kulit Coulomb berada di luar rezim perturbasi (rujukan kerangka: [S-4]).</p>
   <h4>Keterkaitan</h4>
