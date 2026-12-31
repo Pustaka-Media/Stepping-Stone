@@ -261,7 +261,7 @@
   <p>1. Kalikan elemen $|1\rangle$ dengan $e^{i\phi}$; 2. Cek pangkat gerbang ($S^2=Z, T^2=S$); 3. Bedakan peran $S$ (Clifford) dan $T$ (non-Clifford).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung keadaan akhir setelah menerapkan $H T^2 H$ pada $|0\rangle$! <em>Kunci singkat:</em> $T^2 = S$, maka $HS|0\rangle = H|0\rangle = |+\rangle$; sedangkan pada $|+\rangle$: $HSH|+\rangle = \frac{1}{\sqrt{2}}((1+i)|0\rangle + (1-i)|1\rangle) = e^{i\pi/4}|-i\rangle$. <em>Latihan:</em> Hitung $T^\dagger T$ dan matriks $T^\dagger$ dalam bentuk diagonal.</p>
+  <p>Hitung keadaan akhir setelah menerapkan $H T^2 H$ pada $|0\rangle$! <em>Kunci singkat:</em> $T^2 = S$, maka $HS|0\rangle = H|0\rangle = |+\rangle$; sedangkan pada $|+\rangle$: $HSH|+\rangle = \frac{1}{2}((1+i)|0\rangle + (1-i)|1\rangle) = e^{i\pi/4}|-i\rangle$. <em>Latihan:</em> Hitung $T^\dagger T$ dan matriks $T^\dagger$ dalam bentuk diagonal.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini fokus pada definisi matriks $S$ dan $T$ tanpa membahas distilasi magic state.</p>
