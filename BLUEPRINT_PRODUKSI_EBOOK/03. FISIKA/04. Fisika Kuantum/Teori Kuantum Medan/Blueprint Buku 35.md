@@ -306,7 +306,7 @@
   <p>Konstanta E_0k = √(ħω_k / 2ε_0 V) disebut medan listrik per foton. Langkah: periksa satuan E_0k adalah V/m.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk λ = 500 nm (ħω = 3,97 × 10^-19 J) dalam rongga V = 1,0 × 10^-15 m³ (1 μm³), E_0k ≈ 4,74 × 10^3 V/m. Latihan: Hitung E_0k bila V diperbesar 100×. Kunci: 4,74 × 10^2 V/m (turun 10×).</p>
+  <p>Contoh: Untuk λ = 500 nm (ħω = 3,97 × 10^-19 J) dalam rongga V = 1,0 × 10^-15 m³ (1000 μm³, kubus bersisi 10 μm), E_0k ≈ 4,74 × 10^3 V/m. Latihan: Hitung E_0k bila V diperbesar 100×. Kunci: 4,74 × 10^2 V/m (turun 10×).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Persamaan fondasi buku ini.</p>
@@ -338,7 +338,7 @@
   <p>dN = 2 × [V / (2π)³] × 4π k² dk = V ω² dω / (π² c³). Langkah: kalikan dengan dω untuk mendapat jumlah mode dalam pita frekuensi sempit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada λ = 600 nm (ω = 3,14 × 10^15 rad/s) dan lebar pita Δω = 10^9 rad/s dalam V = 1 cm³ (10^-6 m³), terdapat ~3,66 × 10^5 mode. Latihan: Jika ω digandakan 2×, berapa kali naik kerapatan mode? Kunci: 4×.</p>
+  <p>Contoh: Pada λ = 600 nm (ω = 3,14 × 10^15 rad/s) dan lebar pita Δω = 10^9 rad/s dalam V = 1 cm³ (10^-6 m³), terdapat ~3.71 × 10^7 mode. Latihan: Jika ω digandakan 2×, berapa kali naik kerapatan mode? Kunci: 4×.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Batas volume rongga besar V^(1/3) &gt;&gt; λ.</p>
@@ -640,7 +640,7 @@
   <p>⟨0|a a†|0⟩ = 1 menjadi sumber suku tak nol. Langkah: substitusikan nilai V dan ω untuk menaksir ΔE_vac.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada λ = 500 nm dalam rongga mikro V = 1 μm³, ΔE_vac ≈ 4,74 kV/m! Latihan: Hitung ΔE_vac jika V = 1 m³. Kunci: 1,50 × 10^-4 V/m.</p>
+  <p>Contoh: Pada λ = 500 nm dalam rongga mikro V = 1 μm³ (10^-18 m³), ΔE_vac ≈ 1.50 × 10^5 V/m! Latihan: Hitung ΔE_vac jika V = 1 m³. Kunci: 1,50 × 10^-4 V/m.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fenomena fundamental QFT.</p>
@@ -1674,7 +1674,7 @@
   <p>E_min = (1/2)ħω &gt; 0. Langkah: analogikan dengan atom hidrogen yang tidak jatuh ke inti karena ketidakpastian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Memaksa fluktuasi listrik mengecil tajam justru membuat fluktuasi magnetik membesar mengikuti hukum ΔE·ΔB.</p>
+  <p>Contoh: Pada mode ω = 3,0 × 10^15 rad/s, energi titik nol adalah E_0 = (1/2)ħω = 1,58 × 10^-19 J (0,99 eV). Latihan: Hitung energi titik nol untuk mode 10 GHz. Kunci: 20,7 μeV.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menegaskan kesatuan konsep.</p>
@@ -1745,7 +1745,7 @@
   <p>E_0k ∝ 1 / √V_eff. Langkah: bandingkan V_eff rongga mikro terhadap 1 cm³.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada λ = 800 nm dalam V = 10 μm³, E_0k ≈ 1,2 kV/m, meningkat &gt;300× dibanding kotak 1 mm³. Latihan: Jika V diperkecil 16×, berapa kali naik E_0k? Kunci: 4×.</p>
+  <p>Contoh: Pada λ = 800 nm dalam V = 10 μm³ (10^-17 m³), E_0k ≈ 3.74 × 10^4 V/m, meningkat &gt;300× dibanding kotak 1 mm³. Latihan: Jika V diperkecil 16×, berapa kali naik E_0k? Kunci: 4×.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Dasar eksperimen Cavity QED.</p>
@@ -2008,7 +2008,7 @@
   <p>F_bola-pelat = -π³ ħ c R / (360 d³). Langkah: pastikan R &gt;&gt; d agar pendekatan PFA sah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bola emas berjari-jari R = 100 μm pada jarak d = 0,1 μm merasakan gaya tarik ~2,7 nN. Latihan: Mengapa geometri bola-pelat lebih disukai dibanding dua pelat datar? Kunci: Menghindari masalah kemiringan dan ketidaksejajaran celah.</p>
+  <p>Contoh: Bola emas berjari-jari R = 100 μm pada jarak d = 0,1 μm merasakan gaya tarik ~0.27 nN. Latihan: Mengapa geometri bola-pelat lebih disukai dibanding dua pelat datar? Kunci: Menghindari masalah kemiringan dan ketidaksejajaran celah.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Bukti empiris utama QFT vakum.</p>
@@ -2747,7 +2747,7 @@
   <p>Langkah: (1) hitung ω = 2πc/λ, (2) evaluasi ħω dalam Joule, (3) bagi 2ε_0 V lalu tarik akar kuadrat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk λ = 1000 nm (ħω = 1,986 × 10^-19 J) dalam V = 10^-12 m³ (1 mm³?), E_0k = √(1,986e-19 / 1,771e-23) = 105,9 V/m. Latihan: Hitung B_0k pada mode tersebut. Kunci: 3,53 × 10^-7 T.</p>
+  <p>Contoh: Untuk λ = 1000 nm (ħω = 1,986 × 10^-19 J) dalam V = 10^-12 m³ (kubus bersisi 100 μm), E_0k = √(1,986e-19 / 1,771e-23) = 105,9 V/m. Latihan: Hitung B_0k pada mode tersebut. Kunci: 3,53 × 10^-7 T.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Uji penguasaan Bab 2 &amp; 4.</p>
@@ -2914,7 +2914,7 @@
   <p>Cek hubungan: setiap konsep besar berasal dari relasi tunggal [a, a†] = 1. Langkah: gunakan diagram ini sebelum beralih ke teori interaksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Efek Casimir, emisi Purcell, dan antibunching seluruhnya berakar pada sifat diskrit osilator harmonik ruang-k.</p>
+  <p>Contoh: Pada mode λ = 500 nm dengan n = 3 foton, energi mode total adalah (3 + 1/2)ħω = 8,68 eV. Latihan: Berapa energi total bila n = 0 (vakum)? Kunci: 1,24 eV.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ringkasan struktural buku.</p>
@@ -2946,7 +2946,7 @@
   <p>Seluruh materi polarisasi ε_λ dan propagator bebas menjadi bekal wajib Buku 36. Langkah: bawa pemahaman a, a†, dan k²=0 ke bab pertama Buku 36.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Foton eksternal pada diagram Compton Buku 36 memakai vektor polarisasi yang sudah dipelajari di Bab 2.</p>
+  <p>Contoh: Untuk mode k sepanjang sumbu z, dua polarisasi bebas ε_1 = x̂ dan ε_2 = ŷ memenuhi k·ε = 0 dengan tepat 2 derajat kebebasan. Latihan: Berapa jumlah polarisasi bebas foton yang dipakai pada penjumlahan spin Compton di Buku 36? Kunci: 2 polarisasi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Mematuhi batas cakupan resmi.</p>
