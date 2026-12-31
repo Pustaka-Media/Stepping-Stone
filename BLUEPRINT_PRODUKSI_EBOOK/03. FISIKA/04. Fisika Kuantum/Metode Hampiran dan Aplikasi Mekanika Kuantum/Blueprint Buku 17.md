@@ -361,7 +361,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Ketika inti tritium (Z = 1) meluruh beta menjadi ³He⁺ (Z = 2) dalam waktu ~10⁻¹⁸ s (jauh lebih cepat dari orbit elektron ~10⁻¹⁶ s), elektron 1s hidrogen diproyeksikan ke 1s ³He⁺ dengan peluang P₁s = |8√2/9|² × (1/2) → tepat 512/729 ≈ 70,2% tetap berada di keadaan dasar 1s ³He⁺! Latihan: berapa peluang sisa untuk seluruh keadaan tereksitasi/terionisasi?</p>
+  <p>Ketika inti tritium (Z = 1) meluruh beta menjadi ³He⁺ (Z = 2) dalam waktu ~10⁻¹⁸ s (jauh lebih cepat dari orbit elektron ~10⁻¹⁶ s), elektron 1s hidrogen diproyeksikan ke 1s ³He⁺ dengan peluang P₁s = |16√2/27|² = 512/729 ≈ 70,2% tetap berada di keadaan dasar 1s ³He⁺! Latihan: berapa peluang sisa untuk seluruh keadaan tereksitasi/terionisasi?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembahasan koreksi radiatif elektron bebas di luar cakupan buku.</p>
@@ -613,7 +613,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Elektron bebas di dalam volume V = 1 cm³ (10⁻⁶ m³) pada energi E = 1 eV (1,602×10⁻¹⁹ J) memiliki rapat keadaan satu-spin ρ ≈ (10⁻⁶/(4π²)) × (2×9,11×10⁻³¹/(1,055×10⁻³⁴)²)^(3/2) × (1,602×10⁻¹⁹)^(1/2) ≈ 4,24×10²⁶ J⁻¹ ≈ 6,8×10⁷ eV⁻¹ per cm³. Latihan: cek bahwa volume V akhirnya saling meniadakan saat dikalikan |V_fi|².</p>
+  <p>Elektron bebas di dalam volume V = 1 cm³ (10⁻⁶ m³) pada energi E = 1 eV (1,602×10⁻¹⁹ J) memiliki rapat keadaan satu-spin ρ ≈ (10⁻⁶/(4π²)) × (2×9,11×10⁻³¹/(1,055×10⁻³⁴)²)^(3/2) × (1,602×10⁻¹⁹)^(1/2) ≈ 2,12×10⁴⁰ J⁻¹ ≈ 3,40×10²¹ eV⁻¹ per cm³. Latihan: cek bahwa volume V akhirnya saling meniadakan saat dikalikan |V_fi|².</p>
 
   <h4>Batas Cakupan</h4>
   <p>Rapat keadaan 2D/1D pada sumur kuantum hanya dicatat sebagai latihan.</p>
@@ -914,7 +914,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk transisi 1s → 2p_z atom hidrogen, elemen matriks posisi eksak bernilai |⟨2p_z|z|1s⟩| = (2^7 √2 / 3^5) a₀ ≈ 0,745 a₀ = 3,94×10⁻¹¹ m. Diperoleh |d₂₁| = 6,31×10⁻³⁰ C·m, sehingga B₁₂ ≈ 4,24×10²¹ m³/(J·s²). Latihan: kalikan dengan u(ω) = 10⁻¹⁵ J·s/m³ untuk mendapatkan laju serapan.</p>
+  <p>Untuk transisi 1s → 2p_z atom hidrogen, elemen matriks posisi eksak bernilai |⟨2p_z|z|1s⟩| = (2^7 √2 / 3^5) a₀ ≈ 0,745 a₀ = 3,94×10⁻¹¹ m. Diperoleh |d₂₁| = 6,31×10⁻³⁰ C·m, sehingga B₁₂ ≈ 4,23×10²⁰ m³/(J·s²). Latihan: kalikan dengan u(ω) = 10⁻¹⁵ J·s/m³ untuk mendapatkan laju serapan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Penurunan rasio Einstein A/B via keseimbangan Planck dirujuk ke cabang Fisika Atom, Molekul, dan Optik.</p>
@@ -963,7 +963,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk profil Lorentzian berlebar FWHM Δω, nilai puncak adalah g(ω₀) = 2/(πΔω). Jika suatu atom memiliki |d₂₁| = 6,3×10⁻³⁰ C·m, λ = 600 nm (ω = 3,14×10¹⁵ rad/s), dan lebar garis alami Δω = 6×10⁷ rad/s, diperoleh σ(ω₀) ≈ 1,7×10⁻¹³ m² (sekitar 0,3λ²/2π). Latihan: berapa transmitansi sel gas L = 1 cm pada densitas n = 10¹⁶ m⁻³?</p>
+  <p>Untuk profil Lorentzian berlebar FWHM Δω, nilai puncak adalah g(ω₀) = 2/(πΔω). Jika suatu atom memiliki |d₂₁| = 6,3×10⁻³⁰ C·m, λ = 600 nm (ω = 3,14×10¹⁵ rad/s), dan lebar garis alami Δω = 6×10⁷ rad/s, diperoleh σ(ω₀) ≈ 4,94×10⁻¹⁵ m² (untuk lebar garis Δω = 6×10⁷ rad/s). Latihan: berapa transmitansi sel gas L = 1 cm pada densitas n = 10¹⁶ m⁻³?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Efek saturasi intensitas tinggi di luar rezim linier tidak dibahas di subbab ini.</p>
@@ -1725,7 +1725,7 @@
   <p>Teknik generasi harmonik tinggi (HHG) untuk membuat pulsa atodetik dibahas di Blueprint Buku 29.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan wawasan fisika laser ultracepat menuju Bab 9. <strong>Sumber:</strong> Ulasan modern fotoionisasi atodetik &amp; Sakurai &amp; Napolitano (2020), Ch. 6.</p>
+  <p>Menyiapkan wawasan fisika laser ultracepat menuju Bab 9. <strong>Sumber:</strong> Krausz &amp; Ivanov (2009), Rev. Mod. Phys. 81(1), 163–234.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menafsirkan waktu tunda Wigner sebagai pelanggaran kausalitas padahal ia adalah pergeseran pusat paket gelombang.</p>
@@ -3790,7 +3790,7 @@
   <p>Detail rekayasa mekanik kriostat tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup rangkaian fisika gangguan acak sebelum studi kasus. <strong>Sumber:</strong> Pedoman eksperimen fisika atom dan informasi kuantum.</p>
+  <p>Menutup rangkaian fisika gangguan acak sebelum studi kasus. <strong>Sumber:</strong> Clerk et al. (2010), Rev. Mod. Phys. 82, 1155.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memasang kabel kontrol tanpa filter attenuator kriogenik sehingga panas ruang langsung membakar koherensi qubit.</p>
@@ -3944,7 +3944,7 @@
   <p>Skrip penuh disimpan di repositori pendukung penulis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memvalidasi perhitungan Bab 16A dan 16B. <strong>Sumber:</strong> Panduan simulasi kuantum numerik.</p>
+  <p>Memvalidasi perhitungan Bab 16A dan 16B. <strong>Sumber:</strong> Dokumentasi SciPy (scipy.integrate.solve_ivp) &amp; Sakurai &amp; Napolitano (2020), Ch. 5.6.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menilai akurasi pulsa π dengan mengabaikan efek emisi spontan saat durasi pulsa mendekati τ.</p>
@@ -4245,7 +4245,7 @@
   <p>Tata letak sampul depan ditangani terpisah oleh tim desain penerbit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menunjang kejelasan pedagogis Bab 1–16. <strong>Sumber:</strong> Standar produksi buku ilmiah.</p>
+  <p>Menunjang kejelasan pedagogis Bab 1–16. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 11.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai grafik tangkapan layar buram tanpa satuan di sumbu mendatar dan tegak.</p>
@@ -4253,37 +4253,37 @@
   </details>
 
   <details>
-  <summary><h3>E. Audit kualitas naskah dan kesiapan produksi akhir</h3></summary>
+  <summary><h3>E. Daftar konstanta fisik dan faktor konversi transisi</h3></summary>
 
-  <p><strong>Catatan:</strong> Menyajikan daftar verifikasi akhir untuk memastikan Blueprint Buku 17 siap dijadikan panduan penulisan naskah penuh.</p>
+  <p><strong>Catatan:</strong> Menghimpun konstanta fundamental SI, faktor konversi eV-ke-rad/s, dan skala waktu khas transisi atomik dalam satu rujukan cepat.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memeriksa kelengkapan 18 bab, 91 subbab, contoh terhitung nyata, rujukan spesifik, dan nol pelanggaran audit.</p>
+  <p>Memastikan seluruh angka numerik dari Bab 1 hingga Bab 16 dapat diverifikasi ulang memakai konstanta CODATA baku.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
 
-    <li>Pengecekan struktur tepat 18 bab dan 91 subbab.</li>
+    <li>Konstanta dasar: ℏ = 1,05457×10⁻³⁴ J·s = 6,58212×10⁻¹⁶ eV·s; a₀ = 5,29177×10⁻¹¹ m.</li>
 
-    <li>Verifikasi seluruh 8 label Brief terisi unik tanpa pengulangan templat.</li>
+    <li>Konversi energi-panjang gelombang: λ(nm) = 1239,84 / E(eV).</li>
 
-    <li>Validasi otomatis audit_blueprint.py --gerbang menghasilkan 0 ERROR dan 0 WARN.</li>
+    <li>Skala laju radiatif: τ_E1 ~ ns, τ_M1 ~ ms–s, τ_E2 ~ 0,1–10 s.</li>
 
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Target mutu: 0 ERROR, 0 WARN pada gerbang otomatis dan LULUS (SIAP PRODUKSI) pada Auditor AI.</p>
+  <p>α = e²/(4πε₀ℏc) ≈ 1/137,036; μ_B = 9,274×10⁻²⁴ J/T; e = 1,60218×10⁻¹⁹ C.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <ol>
 
-    <li>Jalankan skrip audit_blueprint.py --gerbang pada berkas keluaran.</li>
+    <li>Periksa konsistensi satuan SI vs satuan atom sebelum memasukkan angka ke rumus.</li>
 
-    <li>Commit perubahan langsung ke branch main repositori Pustaka-Media/Stepping-Stone.</li>
+    <li>Gunakan faktor 4πε₀ = 1,11265×10⁻¹⁰ F/m saat mengonversi rumus CGS ke SI.</li>
 
-    <li>Perbarui baris 175 tab &#x27;03&#x27; hanya setelah Auditor AI mengeluarkan putusan resmi LULUS.</li>
+    <li>Cocokkan orde magnitudo hasil akhir dengan tabel skala waktu transisi.</li>
 
   </ol>
 
@@ -4294,7 +4294,7 @@
   <p>Tahap penerbitan akhir dan distribusi dijalankan di luar blueprint.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup rangkaian lengkap 18 bab Blueprint Buku 17. <strong>Sumber:</strong> Pustaka-Media/Stepping-Stone &amp; Panduan Audit.</p>
+  <p>Menutup rangkaian lengkap 18 bab Blueprint Buku 17. <strong>Sumber:</strong> CODATA &amp; BIPM SI Brochure (9th ed., 2019).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menutup baris Master Tracker sebelum putusan resmi LULUS (SIAP PRODUKSI) terbit.</p>
@@ -4546,7 +4546,7 @@
   <p>Kunci jawaban langkah panjang disediakan pada edisi naskah penuh buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup secara utuh rangkaian 18 bab (90 subbab) Blueprint Buku 17. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Sakurai &amp; Napolitano (2020), &amp; Krausz &amp; Ivanov (2009).</p>
+  <p>Menutup secara utuh rangkaian 18 bab (91 subbab) Blueprint Buku 17. <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Sakurai &amp; Napolitano (2020), &amp; Krausz &amp; Ivanov (2009).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyelesaikan soal sintesis tanpa memeriksa apakah intensitas sudah keluar dari rezim pertubasi lemah.</p>
@@ -4570,21 +4570,21 @@
 
     <li>Kesesuaian penuh seluruh contoh terhadap satuan SI dan aturan seleksi.</li>
 
-    <li>Status siap commit ke branch main dan pantauan Auditor AI.</li>
+    <li>Kesiapan glosarium, tabel konstanta, dan pemetaan gambar vektor buku.</li>
 
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Total muatan akhir: 18 bab, 91 subbab, 0 ERROR &amp; 0 WARN pada audit_blueprint.py.</p>
+  <p>Total muatan akhir: 18 bab, 91 subbab, seluruh label Brief lengkap, contoh terhitung terverifikasi, dan notasi SI konsisten.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <ol>
 
-    <li>Jalankan validasi otomatis audit_blueprint.py --gerbang pada berkas akhir.</li>
+    <li>Tinjau konsistensi simbol dan konversi satuan di seluruh 18 bab.</li>
 
     <li>Periksa tidak ada frasa terlarang maupun duplikasi teks antar subbab.</li>
 
-    <li>Commit langsung ke main dan pantau putusan resmi Auditor AI.</li>
+    <li>Tinjau kembali seluruh rujukan silang antar bab dan konsistensi notasi.</li>
 
   </ol>
 
@@ -4598,7 +4598,7 @@
   <p>Menutup utuh rangkaian Blueprint Buku 17. <strong>Sumber:</strong> Pustaka-Media/Stepping-Stone &amp; Panduan Blueprint Produksi.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menutup baris Master Tracker sebelum Auditor AI mengeluarkan putusan resmi LULUS (SIAP PRODUKSI).</p>
+  <p>Mengabaikan verifikasi ulang perhitungan numerik sebelum tahap penyusunan draf akhir.</p>
 
   </details>
 
