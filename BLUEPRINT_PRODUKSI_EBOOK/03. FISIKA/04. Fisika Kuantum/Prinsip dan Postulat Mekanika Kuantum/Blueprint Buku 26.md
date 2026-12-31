@@ -4,7 +4,7 @@
 
 <p><strong>Batas Cakupan:</strong> Operator Hermitean; nilai harapan ⟨A⟩ = ⟨ψ|A|ψ⟩; komutator [x̂, p̂] = iħ; persamaan time-dependent Schrödinger. TIDAK membahas solusi eksplisit sistem spesifik seperti sumur potensial, osilator harmonik, atau atom hidrogen (dibahas di rumpun <em>Metode Hampiran</em>).</p>
 
-<p><strong>Rujukan Primer Utama:</strong> Griffiths, D. J. &amp; Schroeter, D. F. (2018), <em>Introduction to Quantum Mechanics</em>, 3rd ed., Cambridge University Press (DOI: 10.1017/9781316995433; Bab 1, Bab 2, Bab 3, dan Bab 4); NIST CODATA 2022 (SP 961, Mei 2024), <em>Fundamental Physical Constants</em> (https://physics.nist.gov/cuu/pdf/wall_2022.pdf dan https://physics.nist.gov/cuu/Constants/Table/allascii.txt).</p>
+<p><strong>Rujukan Primer Utama:</strong> Griffiths, D. J. &amp; Schroeter, D. F. (2018), <em>Introduction to Quantum Mechanics</em>, 3rd ed., Cambridge University Press (DOI: 10.1017/9781316995433; Bab 1, Bab 2, Bab 3, Bab 4, dan Bab 6); NIST CODATA 2022 (SP 961, Mei 2024), <em>Fundamental Physical Constants</em> (https://physics.nist.gov/cuu/pdf/wall_2022.pdf dan https://physics.nist.gov/cuu/Constants/Table/allascii.txt).</p>
 
 <details>
 <summary><h2>Bab 1: Mengapa Mekanika Kuantum Memakai Bahasa Operator</h2></summary>
@@ -633,7 +633,7 @@
   <p>1. Hitung ⟨Â⟩ dan ⟨Â²⟩ secara terpisah. 2. Kurangkan ⟨Â⟩² dari ⟨Â²⟩. 3. Tarik akar kuadrat untuk memperoleh simpangan baku σ_A.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada keadaan 0,36|1⟩ + 0,64|2⟩ (E₁=1, E₂=6 eV), ⟨Ĥ⟩ = 4,20 eV, ⟨Ĥ²⟩ = 0,36(1) + 0,64(36) = 23,40 eV², sehingga σ_H = sqrt(23,40 - 17,64) = 2,40 eV. Latihan: kapan simpangan baku σ_A tepat bernilai nol? (Kunci: tepat ketika |ψ⟩ merupakan vektor eigen dari Â). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 1 (§1.4) &amp; Bab 3 (§3.4)).</p>
+  <p>Contoh: pada keadaan 0,6|1⟩ + 0,8|2⟩ (E₁=1, E₂=6 eV), ⟨Ĥ⟩ = 4,20 eV, ⟨Ĥ²⟩ = 0,36(1) + 0,64(36) = 23,40 eV², sehingga σ_H = sqrt(23,40 - 17,64) = 2,40 eV. Latihan: kapan simpangan baku σ_A tepat bernilai nol? (Kunci: tepat ketika |ψ⟩ merupakan vektor eigen dari Â). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 1 (§1.4) &amp; Bab 3 (§3.4)).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Batas bawah perkalian σ_A·σ_B diturunkan lewat komutator pada Bab 9.</p>
@@ -2611,7 +2611,7 @@
   <p>1. Definisikan generator rotasi infinitesimal R̂_z(dφ) = Î − (i/ħ)L_z dφ dengan L_z = −iħ ∂/∂φ. 2. Gunakan langsung hasil komutator [L_x, L_y] = iħ L_z dari Subbab 5.D tanpa menurunkan ulang. 3. Periksa syarat simetri rotasi [R̂_z(φ), Ĥ] = 0 ⇔ [L_z, Ĥ] = 0. 4. Pastikan [L̂², L_z] = 0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: terapkan rotasi R̂_z(π/2) pada vektor posisi (1, 0, 0) (ekspektasi menuju sumbu +y). Pada sistem potensial sentral V(r) = −k/r, energi tidak bergantung sudut φ atau θ sehingga seluruh komponen L_x, L_y, L_z serta L̂² komut dengan Ĥ dan kekal. (Kunci: L̂² dan L_z simultan kekal pada V(r)). Latihan: hitung apakah potensial tak-simetris bola V(x, y, z) = (1/2)k(x² + y² + 4z²) mempertahankan kekekalan L_z dan L_x. (Kunci: L_z kekal karena simetri rotasi terhadap sumbu z; L_x tidak kekal). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 4 (§4.3) &amp; Bab 6).</p>
+  <p>Contoh: terapkan matriks rotasi R_z(π/2) = [[0, −1, 0], [1, 0, 0], [0, 0, 1]] pada vektor posisi (1, 0, 0)^T. Hasil perkalian baris-kolomnya adalah (0×1 + (−1)×0 + 0×0, 1×1 + 0×0 + 0×0, 0)^T = (0, 1, 0)^T, tepat menuju sumbu +y. Pada sistem potensial sentral V(r) = −k/r, energi tidak bergantung sudut φ atau θ sehingga seluruh komponen L_x, L_y, L_z serta L̂² komut dengan Ĥ dan kekal. (Kunci: L̂² dan L_z simultan kekal pada V(r)). Latihan: hitung apakah potensial tak-simetris bola V(x, y, z) = (1/2)k(x² + y² + 4z²) mempertahankan kekekalan L_z dan L_x. (Kunci: L_z kekal karena simetri rotasi terhadap sumbu z; L_x tidak kekal). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 4 (§4.3) &amp; Bab 6).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kopling momentum sudut (koefisien Clebsch–Gordan) atau harmonik bola eksplisit.</p>
@@ -3218,7 +3218,7 @@
   <ul>
     <li>Rujukan utama formalisme adalah Griffiths &amp; Schroeter (2018) Bab 1 dan Bab 3.</li>
     <li>data konstanta diambil dari NIST CODATA 2022 (SP 961, Mei 2024).</li>
-    <li>rujukan pendukung gelombang dan elektromagnetisme merujuk Hecht (2017) serta Tong (2015).</li>
+    <li>Pembahasan simetri dan hukum kekekalan pada Bab 15 merujuk langsung Griffiths &amp; Schroeter (2018) Bab 6.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3261,7 +3261,7 @@
   <p>1. Pastikan pemahaman penuh tentang ruang Hilbert, Hermitisitas, komutator, dan TDSE sebelum lanjut. 2. Gunakan matriks representasi Bab 8 untuk teori gangguan degenerat. 3. Manfaatkan gambaran interaksi Bab 14C untuk menurunkan aturan emas Fermi. 4. Terapkan teorema virial Bab 11E sebagai pemeriksa cepat solusi eksak baru.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sebelum melangkah ke osilator harmonik Ĥ = p̂²/(2m) + (1/2)mω²x̂², pembaca sudah memiliki alat lengkap untuk membuktikan sendiri dari Bab 5 dan Bab 8 bahwa [â, â†] = 1 dan Ĥ = ħω(â†â + 1/2) hanya menggunakan komutator kanonik [x̂, p̂] = iħ. (Kunci: seluruh sistem eksplisit bertumpu langsung pada formalisme Buku 26). Latihan: gunakan [x̂, p̂] = iħ untuk menghitung [x̂², p̂] sebagai langkah pemanasan sebelum memasuki sistem osilator harmonik. (Kunci: x̂[x̂, p̂] + [x̂, p̂]x̂ = 2iħx̂). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 1–4).</p>
+  <p>Contoh: sebelum melangkah ke osilator harmonik Ĥ = p̂²/(2m) + (1/2)mω²x̂², pembaca sudah memiliki alat lengkap untuk membuktikan sendiri dari Bab 5 dan Bab 8 bahwa [â, â†] = 1 dan Ĥ = ħω(â†â + 1/2) hanya menggunakan komutator kanonik [x̂, p̂] = iħ. (Kunci: seluruh sistem eksplisit bertumpu langsung pada formalisme Buku 26). Latihan: hitung komutator [x̂, Ĥ] untuk osilator harmonik Ĥ = p̂²/(2m) + (1/2)mω²x̂² sebagai jembatan menuju metode hampiran dan operator tangga. (Kunci: [x̂, p̂²]/(2m) = iħ p̂/m). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 1–4).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak memulai solusi eksplisit osilator harmonik, sumur potensial, atau atom hidrogen di dalam berkas Buku 26 ini.</p>
