@@ -50,7 +50,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Arus saluran nominal sisi 20 kV dihitung I_n = S_n × 1.000 / (√3 × 20).</p>
   <h4>Contoh &amp; latihan</h4><p>Pembangkit PLTM 4,0 MVA yang dihubungkan ke penyulang 20 kV memiliki arus saluran nominal I_n = 4.000 ÷ (√3 × 20) = 115,5 A. Latihan: hitung arus nominal sisi 20 kV untuk PLTMG 6,5 MVA.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas saluran transmisi 70–500 kV.</p>
-  <h4>Keterkaitan</h4><p>Menjadi peta dasar bagi Bab 2 (antarmuka trafo) dan Bab 8 (interkoneksi).</p>
+  <h4>Keterkaitan</h4><p>Menjadi peta dasar bagi Bab 2 (antarmuka trafo) dan Bab 7 (interkoneksi).</p>
   <h4>Kesalahan umum</h4><p>Menyambung generator 400 V langsung ke jaringan 20 kV tanpa verifikasi rugi dan rating trafo.</p>
   </details>
   <details>
@@ -63,7 +63,7 @@
   <h4>Rumus &amp; prosedur</h4><p>ΔV_pu ≈ (P_net × R + Q_net × X) / V² dengan P_net = P_DG − P_load.</p>
   <h4>Contoh &amp; latihan</h4><p>Penyulang 20 kV (R = 2,2 Ω, X = 1,8 Ω) dengan P_net = +3,0 MW dan Q_net = 0 mengalami kenaikan tegangan ΔV ≈ 3×10⁶ × 2,2 ÷ 20.000² = 1,65%. Latihan: hitung ΔV bila P_net = +4,5 MW.</p>
   <h4>Batas Cakupan</h4><p>Model linier berlaku untuk perubahan tegangan di bawah 10%.</p>
-  <h4>Keterkaitan</h4><p>Berlanjut ke Bab 9 (regulasi tegangan PCC).</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke Bab 8 (regulasi tegangan PCC).</p>
   <h4>Kesalahan umum</h4><p>Menganggap tegangan penyulang selalu turun sepanjang jarak dari gardu induk.</p>
   </details>
   <details>
@@ -102,7 +102,7 @@
   <h4>Rumus &amp; prosedur</h4><p>k_penetrasi = (P_DG / P_min) × 100%.</p>
   <h4>Contoh &amp; latihan</h4><p>Penyulang dengan beban minimum 2,5 MW dan PLTM 1,8 MW memiliki rasio penetrasi 72,0%. Latihan: hitung rasio bila kapasitas DG naik menjadi 2,2 MW.</p>
   <h4>Batas Cakupan</h4><p>Ketentuan izin operasi mengikuti regulasi ketenagalistrikan nasional.</p>
-  <h4>Keterkaitan</h4><p>Menjadi pengantar Bab 10 (anti-islanding).</p>
+  <h4>Keterkaitan</h4><p>Menjadi pengantar Bab 9 (anti-islanding).</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan kondisi beban minimum penyulang saat mengevaluasi arus balik.</p>
   </details>
 </details>
@@ -128,12 +128,12 @@
   <p><strong>Catatan:</strong> Fokus teknis konfigurasi grup vektor (dyn11, ynd11, ynyn0) pada generator distribusi 0,4–20 kV.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih hubungan belitan untuk mengisolasi gangguan tanah dan menyelaraskan pentanahan jaringan 20 kV.</p>
-  <h4>Poin bahasan</h4><p>Trafo Dyn11 dengan sisi HV delta atau bintang-pentanahan menentukan apakah arus urutan nol dapat menembus ke sisi generator [S4] [S5].</p>
+  <h4>Poin bahasan</h4><p>Pemilihan grup vektor (seperti Dyn11 dengan HV delta dan LV bintang-pentanahan, atau YNd11 dengan HV bintang-pentanahan) menentukan apakah arus urutan nol dapat menembus ke sisi generator [S4] [S5].</p>
   <h4>Definisi &amp; notasi</h4><p>D/d belitan delta, Y/y bintang, n/N netral keluar, angka jam pergeseran 30°.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pergeseran fasa Dyn11 adalah +30° (sisi LV tertinggal/mendahului sesuai konvensi jam IEC).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada hubungan Dyn11 (pergeseran 30°), jika arus fasa sekunder adalah 1.000 A pada tegangan 400 V, tegangan fasa-netral sisi LV adalah 400 ÷ √3 = 230,9 V. Latihan: hitung rasio tegangan lilitan fasa pada trafo 20 kV/0,4 kV Dyn11.</p>
   <h4>Batas Cakupan</h4><p>Pastikan kompatibilitas dengan pentanahan gardu induk PLN.</p>
-  <h4>Keterkaitan</h4><p>Menentukan kebutuhan proteksi 59G/64G di Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Menentukan kebutuhan proteksi 59G/64G di Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan trafo YNyn0 tanpa memeriksa jalur harmonisa ke-3.</p>
   </details>
   <details>
@@ -146,7 +146,7 @@
   <h4>Rumus &amp; prosedur</h4><p>I_sc ≈ I_n / (%Z / 100).</p>
   <h4>Contoh &amp; latihan</h4><p>Trafo 4 MVA, 20 kV (I_n = 115,5 A) dengan %Z = 6% memiliki kontribusi gangguan maksimum sisi 20 kV sebesar 115,5 ÷ 0,06 = 1,93 kA. Latihan: hitung I_sc bila %Z = 8%.</p>
   <h4>Batas Cakupan</h4><p>Asumsi sumber tegangan tak terhingga di sisi primer.</p>
-  <h4>Keterkaitan</h4><p>Menjadi masukan studi hubung singkat Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Menjadi masukan studi hubung singkat Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Memilih %Z sangat kecil tanpa mengecek kapasitas pemutusan switchgear.</p>
   </details>
   <details>
@@ -159,7 +159,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Rentang tegangan ±5% pada 20 kV memberi jendela 19,0–21,0 kV.</p>
   <h4>Contoh &amp; latihan</h4><p>Dengan tap +2,5% pada trafo 20 kV, tegangan sisi HV tanpa beban naik menjadi 20 × 1,025 = 20,50 kV. Latihan: hitung tegangan HV pada tap −5,0%.</p>
   <h4>Batas Cakupan</h4><p>Jangan mengubah posisi OCT saat trafo masih bertegangan.</p>
-  <h4>Keterkaitan</h4><p>Terhubung ke regulasi tegangan Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Terhubung ke regulasi tegangan Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Memakai tap ekstrem terus-menerus sehingga memicu over-fluxing inti trafo.</p>
   </details>
   <details>
@@ -172,7 +172,7 @@
   <h4>Rumus &amp; prosedur</h4><p>P_loss(α) = P_0 + α² P_k.</p>
   <h4>Contoh &amp; latihan</h4><p>Trafo 2.500 kVA dengan P_0 = 3,2 kW dan P_k = 22 kW pada beban α = 0,80 mengalami rugi total 3,2 + 0,64 × 22 = 17,28 kW. Latihan: hitung rugi pada beban α = 0,50.</p>
   <h4>Batas Cakupan</h4><p>Efek suhu belitan di atas 75 °C tidak dimodelkan rinci.</p>
-  <h4>Keterkaitan</h4><p>Berlanjut ke evaluasi rugi jaringan Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke evaluasi rugi jaringan Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Menghitung rugi beban trafo secara linier terhadap α.</p>
   </details>
 </details>
@@ -203,7 +203,7 @@
   <h4>Rumus &amp; prosedur</h4><p>VR = ((V_NL − V_FL) / V_FL) × 100%.</p>
   <h4>Contoh &amp; latihan</h4><p>Generator dengan V_FL = 400 V dan V_NL = 492 V saat eksitasi tetap memiliki VR = (492−400) ÷ 400 × 100% = 23,0%. Latihan: hitung VR jika V_NL = 468 V.</p>
   <h4>Batas Cakupan</h4><p>Di lapangan AVR mencegah lonjakan tegangan permanen.</p>
-  <h4>Keterkaitan</h4><p>Menjadi acuan respons AVR Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Menjadi acuan respons AVR Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Membagi selisih tegangan dengan V_NL bukan V_FL.</p>
   </details>
   <details>
@@ -216,7 +216,7 @@
   <h4>Rumus &amp; prosedur</h4><p>x_new = x_old × (S_new / S_old) × (V_old / V_new)².</p>
   <h4>Contoh &amp; latihan</h4><p>Generator 3,2 MVA dengan X''_d = 0,16 pu dikonversi ke basis sistem 10 MVA (tegangan sama): x_new = 0,16 × (10 / 3,2) = 0,50 pu. Latihan: konversi trafo 4 MVA %Z = 6% ke basis 10 MVA.</p>
   <h4>Batas Cakupan</h4><p>Pastikan basis tegangan disesuaikan rasio trafo aktual.</p>
-  <h4>Keterkaitan</h4><p>Digunakan langsung di Bab 11 (hubung singkat).</p>
+  <h4>Keterkaitan</h4><p>Digunakan langsung di Bab 10 (hubung singkat).</p>
   <h4>Kesalahan umum</h4><p>Menjumlahkan nilai pu dari rating berbeda tanpa konversi basis.</p>
   </details>
   <details>
@@ -229,7 +229,7 @@
   <h4>Rumus &amp; prosedur</h4><p>SCR = I_f(OCC) / I_f(SCC) ≈ 1 / X_d(sat, pu).</p>
   <h4>Contoh &amp; latihan</h4><p>Jika I_f(OCC) = 18 A dan I_f(SCC) = 27 A, maka SCR = 0,67 dan X_d(sat) ≈ 1,50 pu. Latihan: hitung X_d bila SCR = 0,58.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup kalkulasi kestabilan transien sudut penuh.</p>
-  <h4>Keterkaitan</h4><p>Menunjang desain AVR Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Menunjang desain AVR Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Mengharapkan respons tegangan kaku dari generator ber-SCR sangat rendah.</p>
   </details>
   <details>
@@ -242,7 +242,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Umumnya X_2 ≈ (X''_d + X''_q)/2 dan X_0 ≈ 0,05–0,15 pu.</p>
   <h4>Contoh &amp; latihan</h4><p>Generator dengan X''_d = 0,14 pu dan X''_q = 0,18 pu memiliki estimasi X_2 = (0,14+0,18)÷2 = 0,16 pu. Latihan: hitung X_2 bila X''_d = 0,12 pu dan X''_q = 0,20 pu.</p>
   <h4>Batas Cakupan</h4><p>Hanya digunakan untuk analisis gangguan tidak seimbang.</p>
-  <h4>Keterkaitan</h4><p>Dipakai ulang pada Bab 11–12 (proteksi gangguan tanah).</p>
+  <h4>Keterkaitan</h4><p>Dipakai ulang pada Bab 10–11 (proteksi gangguan tanah).</p>
   <h4>Kesalahan umum</h4><p>Menganggap Z_0 generator sama dengan Z_1.</p>
   </details>
 </details>
@@ -273,7 +273,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Q_stator = √(S_nom² − P²).</p>
   <h4>Contoh &amp; latihan</h4><p>Generator 2.500 kVA beroperasi pada P = 1.600 kW; batas reaktif statornya √(2.500²−1.600²) = 1.921 kVAr. Latihan: hitung Q_stator saat P = 2.000 kW.</p>
   <h4>Batas Cakupan</h4><p>Wajib dikonfirmasi terhadap kurva batas medan pabrikan.</p>
-  <h4>Keterkaitan</h4><p>Dasar koordinasi setpoint AVR Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Dasar koordinasi setpoint AVR Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Melewati batas arus medan saat menaikkan tegangan PCC terlalu tinggi.</p>
   </details>
   <details>
@@ -509,7 +509,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Catat batas waktu trip wajib (mandatory tripping) vs area ride-through.</p>
   <h4>Contoh &amp; latihan</h4><p>Bila tegangan jatuh ke 0,55 pu selama 0,25 s pada kurva ride-through 0,50 s, generator tetap terhubung; jika berlanjut melewati 0,50 s, relai wajib trip. Latihan: evaluasi kejadian 0,40 pu selama 0,30 s.</p>
   <h4>Batas Cakupan</h4><p>Pastikan kompatibilitas dengan kebijakan anti-islanding utilitas setempat.</p>
-  <h4>Keterkaitan</h4><p>Terkait langsung ke Bab 10 (anti-islanding) dan Bab 13 (relai 27/59/81).</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung ke Bab 9 (anti-islanding) dan Bab 11 (relai 27/59/81).</p>
   <h4>Kesalahan umum</h4><p>Menyetel relai 27 instan 0 ms yang memutus DG setiap kedip kecil.</p>
   </details>
   <details>
@@ -592,7 +592,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Relai 59 harus memutus unit sebelum tegangan merusak arrester atau isolasi trafo.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika tegangan naik dari 20,0 kV menjadi 22,6 kV, persentase kenaikan adalah 13,0% (melampaui batas 110%). Latihan: hitung nilai kV untuk batas 112%.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulas dinamika transien magnetik inti trafo.</p>
-  <h4>Keterkaitan</h4><p>Terhubung ke proteksi 59 Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Terhubung ke proteksi 59 Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan koordinasi arrester 20 kV terhadap overvoltage.</p>
   </details>
   <details>
@@ -719,7 +719,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan relai arus lebih berarah (67) untuk membedakan arah arus gangguan.</p>
   <h4>Contoh &amp; latihan</h4><p>Penyulang sehat memiliki beban normal 120 A tetapi menyalurkan arus balik gangguan 680 A ke penyulang tetangga (5,7× beban). Latihan: tentukan apakah relai non-arah pickup 450 A akan salah trip.</p>
   <h4>Batas Cakupan</h4><p>Koordinasi sudut karakteristik 67 (RCA) wajib tepat.</p>
-  <h4>Keterkaitan</h4><p>Solusi dirinci di Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Solusi dirinci di Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Memakai OCR 51 non-arah pada penyulang dengan DG besar.</p>
   </details>
   <details>
@@ -1108,7 +1108,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Availabilitas = ((Total jam − Jam gangguan − Jam PM) / Total jam) × 100%.</p>
   <h4>Contoh &amp; latihan</h4><p>Dalam setahun (8.760 jam), unit mengalami gangguan 120 jam dan PM 240 jam sehingga availabilitas = (8.760−360) ÷ 8.760 = 95,89%. Latihan: hitung availabilitas bila gangguan 200 jam dan PM 300 jam.</p>
   <h4>Batas Cakupan</h4><p>Indikator ekonomi rinci di luar cakupan kelistrikan.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan pemeliharaan ke studi kasus Bab 16–19.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan pemeliharaan ke studi kasus Bab 16–18.</p>
   <h4>Kesalahan umum</h4><p>Menggabungkan pemadaman terencana sebagai EFOR.</p>
   </details>
 </details>
