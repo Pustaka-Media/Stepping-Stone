@@ -2,5976 +2,4603 @@
 
 <h2>Daftar Bab Buku 14</h2>
 
-<p><strong>Batas Cakupan:</strong> Produksi pion/kaon dari sinar kosmik; pion peluruhan ke muon; muon flux di permukaan laut; shielding untuk eksperimen bawah tanah. TIDAK membahas dosimetri lebih lanjut (di luar 12 bidang: bidang 05 KEDOKTERAN DAN ILMU KESEHATAN)</p>
+<p><strong>Batas Cakupan:</strong> Sinar kosmik primer dan spektrum energi; interaksi hadronik pertama dan produksi pion/kaon; persamaan kaskade atmosfer dan solusi analitik; fluks muon permukaan laut dan rumus Gaisser; neutrino atmosfer; pancuran udara ekstensif (EAS); muon bawah tanah, rugi energi radiasi, dan perisai eksperimen; radiografi muon (muography); instrumen deteksi sinar kosmik dan detektor muon; dua studi kasus kaskade dan perisai; akselerasi Fermi orde 1 dan 2; interaksi elektromagnetik muon; simulasi CORSIKA dan variasi musiman; astronomi sinar gamma dan pancuran EM; interaksi neutrino atmosfer di detektor; antimateri kosmik (positron dan antiproton sekunder); cuaca antariksa, efek atmosfer, dan lingkungan penerbangan; serta latihan terpadu sintesis. TIDAK membahas dosimetri radiasi lebih lanjut (bidang 05 KEDOKTERAN DAN ILMU KESEHATAN).</p>
+
+<p><strong>Daftar Pustaka Utama Terverifikasi:</strong></p>
+<ul>
+
+  <li>Gaisser, T. K., Engel, R., &amp; Resconi, E. (2016). <em>Cosmic Rays and Particle Physics</em> (2nd ed.). Cambridge University Press. ISBN 978-0-521-01646-9.</li>
+
+  <li>Giunti, C., &amp; Kim, C. W. (2007). <em>Fundamentals of Neutrino Physics and Astrophysics</em>. Oxford University Press. ISBN 978-0-19-850871-7.</li>
+
+  <li>Perkins, D. H. (2000). <em>Introduction to High Energy Physics</em> (4th ed.). Cambridge University Press. ISBN 978-0-521-62196-0.</li>
+
+  <li>Particle Data Group (PDG). <em>Review of Particle Physics</em> (Cosmic Rays, Passage of Particles, &amp; Dark Matter).</li>
+
+</ul>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi</h2></summary>
+<summary><h2>Bab 1: Sinar Kosmik Primer dan Spektrum Energi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sinar Kosmik dan Atmosfer: Produksi dan Interaksi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Astropartikel, Neutrino, dan Sinar Kosmik). Isi bab bergerak melalui mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini; Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab pembuka mengenalkan komposisi nukleon sinar kosmik primer, spektrum hukum pangkat dari GeV hingga 10²⁰ eV, serta perisai medan magnet bumi.</p>
 
   <details>
-  <summary><h3>A. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
+  <summary><h3>A. Komposisi inti sinar kosmik primer (proton, alfa, dan inti berat)</h3></summary>
+
+  <p><strong>Catatan:</strong> Merinci fraksi kelimpahan relatif sinar kosmik galaksi yang tiba di puncak atmosfer bumi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung kontribusi fluks proton (~90%) dan helium (~9%) terhadap produksi pion atmosfer.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Komposisi jumlah: ~90% proton, ~9% alfa (⁴He), ~1% inti lebih berat (C, N, O, Fe).</li>
+
+    <li>Komposisi energi per nukleon mirip kelimpahan tata surya kecuali pengayaan Li-Be-B.</li>
+
+    <li>Asal pengayaan Li-Be-B: spallation C, N, O menumbuk gas antarbintang.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Φ_CR(E) ≈ 1,8×10⁴ · (E/GeV)^(−2,7) m⁻² s⁻¹ sr⁻¹ GeV⁻¹ (di bawah &#x27;knee&#x27;).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Identifikasi jenis partikel primer dan energi per nukleonnya.</li>
+
+    <li>Gunakan hukum pangkat E^(−2,7) untuk menaksir fluks di rentang GeV hingga TeV.</li>
+
+    <li>Catat bahwa nukleon terikat (α, C, Fe) berperilaku hampir seperti A nukleon bebas (superposisi).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum peluruhan eksponensial; aktivitas dalam becquerel diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada energi E = 100 GeV, fluks proton primer di puncak atmosfer sekitar 1,8×10⁴ × 100^(−2,7) ≈ 0,072 m⁻²s⁻¹sr⁻¹GeV⁻¹. Total laju partikel di atas beberapa GeV mencapai ~1000 partikel per m² per detik! Latihan: berapa kali lipat fluks turun saat energi naik 10× lipat?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Ruang subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teori akselerasi supernova (Fermi orde 1) diulas ringkas pada Bab 2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem peluruhan alfa menembus penghalang Coulomb (Gamow) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi masukan fluks utama produksi pion/kaon Bab 3. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 1 &amp; Ch. 2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira sinar kosmik primer didominasi foton gamma atau elektron, bukan proton dan inti atom.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
+  <summary><h3>B. Fitur &#x27;knee&#x27; (~3 PeV), &#x27;ankle&#x27; (~3 EeV), dan batas GZK</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan perubahan kemiringan indeks spektrum dari −2,7 menjadi −3,1 di knee dan kembali datar di ankle.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung ambang interaksi proton dengan foton CMB (efek Greisen-Zatsepin-Kuzmin ~5×10¹⁹ eV).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Knee (~3×10¹⁵ eV): batas maksimum akselerator sisa supernova galaksi.</li>
+
+    <li>Ankle (~3×10¹⁸ eV): peralihan menuju sumber ekstragalaktik (AGN/GRB).</li>
+
+    <li>Batas GZK (~5×10¹⁹ eV): reaksi p + γ_CMB → Δ⁺ → n + π⁺ memotong spektrum.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E_th(GZK) ≈ [(m_p + m_π)² − m_p²] / (4 ε_CMB) ≈ 5×10¹⁹ eV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Tentukan energi karakteristik foton latar kosmik ε_CMB ≈ 0,6 meV.</li>
+
+    <li>Hitung energi ambang produksi pion saat proton menumbuk foton CMB berhadapan.</li>
+
+    <li>Pahami bahwa proton di atas 5×10¹⁹ eV hanya dapat bertahan menempuh jarak &lt; 50–100 Mpc.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Foton CMB hanyalah energi gelombang mikro amat lemah (~0,6 meV), tetapi dilihat dari kerangka diam proton 10²⁰ eV (γ ≈ 10¹¹!), foton itu tergeser Doppler menjadi sinar gamma ~150 MeV—cukup kuat untuk membangkitkan resonansi Δ(1232)! Latihan: hitung faktor Lorentz γ proton pada E = 5×10¹⁹ eV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan eksperimen Auger/TA untuk energi ultra-tinggi dicatat ringkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Memberikan peta energi lengkap dari GeV hingga 10²⁰ eV. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 17 &amp; PDG.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira indeks spektrum tetap tepat −2,7 di seluruh rentang energi hingga 10²⁰ eV.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>C. Rigiditas magnetik dan batas potong geomagnetik (cutoff rigidity)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menurunkan rumus kekakuan magnetik R = pc/Ze yang mengatur pembelokan lintasan sinar kosmik bermuatan oleh medan magnet Bumi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung batas minimum energi kinetik proton agar mampu menembus atmosfer di ekuator (~15 GV) vs kutub (~0 GV).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Definisi rigiditas: R = pc / (Ze) dalam satuan Volt (GV/TV).</li>
+
+    <li>Potongan ekuator vertikal (Störmer): R_c ≈ 14,9 GV.</li>
+
+    <li>Efek timur-barat (east-west effect): kelebihan proton bermuatan positif dari arah barat!</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>R_c(λ_m) ≈ 14,9 · cos⁴(λ_m) GV (λ_m = lintang geomagnetik).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Tentukan lintang geomagnetik lokasi pengamatan λ_m.</li>
+
+    <li>Hitung R_c = 14,9 × cos⁴(λ_m) GV.</li>
+
+    <li>Konversikan rigiditas ke energi total per nukleon sesuai rasio muatan/massa Z/A.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Di Indonesia (dekat ekuator geomagnetik, λ_m ≈ 0°), medan magnet Bumi memblokir proton primer di bawah ~14,9 GeV! Sebaliknya di Kutub Utara/Selatan, seluruh proton berenergi rendah dapat masuk bebas tanpa hambatan. Latihan: hitung R_c untuk lintang geomagnetik 45°.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Peta detail cutoff geomagnetik IGRF dirujuk ke fisika magnetosfer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem peluruhan alfa menembus penghalang Coulomb (Gamow); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: peluruhan alfa menembus penghalang Coulomb (Gamow). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi dengan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjelaskan variasi geografis fluks muon dan laju neutron atmosfer. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira laju sinar kosmik di permukaan laut identik antara ekuator dan daerah kutub.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>D. Kedalaman atmosfer X (g/cm²) dan model profil eksponensial</h3></summary>
+
+  <p><strong>Catatan:</strong> Memperkenalkan besaran massa kolom atmosfer X(h) = ∫_h^∞ ρ(h&#x27;)dh&#x27; yang lebih fundamental dibanding ketinggian geometris h.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi.</p>
+  <p>Menghitung kedalaman vertikal permukaan laut X_0 ≈ 1033 g/cm² dan ketebalan miring X(θ) = X_0 / cos θ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Tinggi skala atmosfer rata-rata: h_0 ≈ 6,4–8,4 km.</li>
+
+    <li>Kedalaman total vertikal permukaan laut: X_0 ≈ 1033 g/cm² (setara 10,3 m air!).</li>
+
+    <li>Pada sudut zenit θ = 60°, ketebalan atmosfer berlipat ganda menjadi 2066 g/cm².</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>X(h) = X₀ exp(−h / h₀); X(θ) = X₀ / cos θ (pendekatan atmosfer datar θ &lt; 60°).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Tentukan ketinggian produksi h dan sudut zenit arah datang θ.</li>
+
+    <li>Evaluasi kedalaman atmosfer vertikal X(h).</li>
+
+    <li>Bagi dengan cos θ untuk memperoleh massa kolom total yang ditembus partikel.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Lapisan udara tipis di atas kepala kita memiliki massa total 1,033 kg/cm²—setara perisai timbal setebal hampir 1 meter! Itulah sebabnya kita tidak dibombardir langsung oleh proton primer GeV. Latihan: pada ketinggian berapa X(h) ≈ 100 g/cm² (lokasi puncak interaksi pertama!)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kurva Chapman untuk sudut miring mendekati horison θ &gt; 70° dibahas pada Bab 4.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem peluruhan alfa menembus penghalang Coulomb (Gamow) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Variabel utama persamaan kaskade atmosfer Bab 3. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan ketinggian h dalam km langsung di dalam rumus panjang interaksi g/cm².</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>E. Modulasi matahari (Forbush decrease &amp; siklus 11 tahun)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan mengapa fluks sinar kosmik energi rendah (&lt; 10 GeV) justru mencapai nilai MINIMUM saat aktivitas Matahari (bintik Matahari) berada di maksimum.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memahami peran angin matahari dan medan magnet heliosfer yang menyapu keluar partikel galaksi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Anti-korelasi kuat dengan siklus sunspot 11 tahun.</li>
+
+    <li>Pengaruh kecil pada energi tinggi &gt; 30 GeV.</li>
+
+    <li>Penurunan mendadak beberapa persen saat badai CME (Forbush decrease).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>E_eff = E_ISM + |Z| e Φ_mod (Φ_mod ≈ 400–1200 MV, pendekatan force-field).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Ambil potensi modulasi matahari Φ_mod pada fase solar minimum atau maksimum.</li>
+
+    <li>Geser energi partikel galaksi sebelum masuk ke magnetosfer bumi.</li>
+
+    <li>Evaluasi perubahan fluks pada pita energi 1–10 GeV.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Saat puncak aktivitas Matahari (Φ_mod ≈ 1000 MV), fluks proton 1 GeV di luar atmosfer turun drastis hingga lebih dari 50% dibanding saat Matahari tenang (Φ_mod ≈ 400 MV)! Latihan: mengapa energi di atas 100 GeV nyaris tidak terpengaruh modulasi matahari?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan detail cuaca antariksa (space weather) di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi untuk dipakai pada bab berikutnya, "Pendalaman: muon flux di permukaan laut". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: sinar Kosmik dan Atmosfer: Produksi dan Interaksi dengan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi Bab 1A. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira badai Matahari meningkatkan fluks sinar kosmik galaksi (sebenarnya menekannya!).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Pendalaman: muon flux di permukaan laut</h2></summary>
+<summary><h2>Bab 2: Interaksi Hadronik Pertama dan Produksi Pion/Kaon</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Sinar Kosmik dan Atmosfer: Produksi dan Interaksi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Astropartikel, Neutrino, dan Sinar Kosmik). Isi bab bergerak melalui bukti, data, dan contoh pendukung muon flux di permukaan laut; Batas keabsahan dan kegagalan model muon flux di permukaan laut; Salah tafsir yang lazim mengenai muon flux di permukaan laut; Sejarah singkat pemahaman tentang muon flux di permukaan laut. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: muon flux di permukaan laut sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Saat proton primer menabrak inti nitrogen atau oksigen di ketinggian ~15–20 km, energi kinetiknya diubah menjadi semburan meson bermuatan dan netral (π±, π⁰, K±).</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung muon flux di permukaan laut</h3></summary>
+  <summary><h3>A. Panjang interaksi nuklir λ_N dan ketinggian interaksi pertama</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung jarak massa rata-rata sebelum proton primer bertabrakan inelastis dengan inti udara (A ≈ 14,5).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian pendalaman: muon flux di permukaan laut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai muon flux di permukaan laut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan distribusi kedalaman interaksi pertama P(X) = (1/λ_N) exp(−X/λ_N).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam pendalaman: muon flux di permukaan laut</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung muon flux di permukaan laut pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Penampang lintang inelastis p-udara ≈ 280–300 mb (pada ~100 GeV).</li>
+
+    <li>Panjang interaksi proton di udara: λ_p ≈ 80–90 g/cm².</li>
+
+    <li>Tinggi rata-rata interaksi pertama: ~15–20 km di atas permukaan laut.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: muon flux di permukaan laut dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — muon flux di permukaan laut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: muon flux di permukaan laut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>λ_N = A · m_u / σ_inel(p-air) ≈ 85 g/cm².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada muon flux di permukaan laut bertumpu pada pakem cabang ini: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal muon flux di permukaan laut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Konversikan penampang lintang inelastis σ_inel ke satuan cm² (1 mb = 10⁻²⁷ cm²).</li>
+
+    <li>Bagi massa rata-rata inti udara (14,5 × 1,66×10⁻²⁴ g) dengan σ_inel.</li>
+
+    <li>Cocokkan kedalaman ~85 g/cm² terhadap profil atmosfer untuk menemukan ketinggian ~17 km.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: muon flux di permukaan laut diambil kasus yang memuat muon flux di permukaan laut, lalu muon flux di permukaan laut dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data muon flux di permukaan laut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga muon flux di permukaan laut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dengan λ_p ≈ 85 g/cm², peluang sebuah proton menembus seluruh atmosfer vertikal (1033 g/cm²) tanpa pernah bertumbukan sama sekali hanyalah exp(−1033/85) ≈ 5,3×10⁻⁶ (~1 dari 200.000!). Latihan: hitung λ_N jika σ_inel naik ke 350 mb pada energi PeV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: muon flux di permukaan laut. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan detail model hadronik EPOS/QGSJET di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, muon flux di permukaan laut meletakkan bekal bagi seluruh rangkaian pendalaman: muon flux di permukaan laut. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pendalaman: muon flux di permukaan laut dengan pakem peluruhan alfa menembus penghalang Coulomb (Gamow); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model muon flux di permukaan laut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian pendalaman: muon flux di permukaan laut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai muon flux di permukaan laut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: muon flux di permukaan laut</li>
-    <li>Pokok kegagalan model muon flux di permukaan laut pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah muon flux di permukaan laut, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (muon flux di permukaan laut) diurai lebih dulu, sebab kekeliruan pada pendalaman: muon flux di permukaan laut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks muon flux di permukaan laut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada muon flux di permukaan laut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: muon flux di permukaan laut yang memuat muon flux di permukaan laut: diketahui dan ditanyakan ditulis lebih dulu, pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T diterapkan pada muon flux di permukaan laut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada muon flux di permukaan laut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada muon flux di permukaan laut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: muon flux di permukaan laut. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung muon flux di permukaan laut") dan subbab berikutnya ("Salah tafsir yang lazim mengenai muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung muon flux di permukaan laut" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai muon flux di permukaan laut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian pendalaman: muon flux di permukaan laut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil muon flux di permukaan laut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai muon flux di permukaan laut dalam pendalaman: muon flux di permukaan laut</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: muon flux di permukaan laut dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (muon flux di permukaan laut) diurai lebih dulu, sebab kekeliruan pada pendalaman: muon flux di permukaan laut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada muon flux di permukaan laut bertumpu pada pakem cabang ini: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal muon flux di permukaan laut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: muon flux di permukaan laut diambil kasus yang memuat muon flux di permukaan laut, lalu muon flux di permukaan laut dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data muon flux di permukaan laut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga muon flux di permukaan laut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: muon flux di permukaan laut. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model muon flux di permukaan laut") dan subbab berikutnya ("Sejarah singkat pemahaman tentang muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model muon flux di permukaan laut" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pendalaman: muon flux di permukaan laut dengan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi titik awal penurunan persamaan kaskade Bab 3. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 4 &amp; Ch. 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada muon flux di permukaan laut, kekeliruan khas pembaca adalah tertukar antara muon flux di permukaan laut dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyangka semua proton primer bertumbukan tepat di puncak batas atmosfer (h = 100 km).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang muon flux di permukaan laut</h3></summary>
+  <summary><h3>B. Cabang produksi pion (π±, π⁰) dan kaon (K±) serta ketidakstabilannya</h3></summary>
+
+  <p><strong>Catatan:</strong> Membedakan nasib ketiga jenis meson utama: π⁰ langsung menjadi foton gamma (pancuran EM), sedangkan π± dan K± bersaing antara meluruh menjadi muon/neutrino atau bertumbukan lagi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian pendalaman: muon flux di permukaan laut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai muon flux di permukaan laut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menuliskan saluran peluruhan utama dan energi kritis masing-masing meson.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang muon flux di permukaan laut dalam pendalaman: muon flux di permukaan laut</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>π⁰ (t₀ = 8,4×10⁻¹⁷ s) → γ + γ (98,8%) — memicu pancuran elektromagnetik!</li>
+
+    <li>π± (t₀ = 2,6×10⁻⁸ s) → μ± + ν_μ (99,99%) — sumber utama muon &amp; neutrino!</li>
+
+    <li>K± (t₀ = 1,24×10⁻⁸ s) → μ± + ν_μ (63,6%) — dominan di energi tinggi (&gt; 100 GeV)!</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti muon flux di permukaan laut sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — muon flux di permukaan laut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: muon flux di permukaan laut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Masa hidup diam: τ_π± = 26,0 ns; τ_K± = 12,4 ns; τ_π⁰ = 84 as.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur muon flux di permukaan laut diringkas oleh pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi muon flux di permukaan laut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Identifikasi jenis meson yang lahir dari tumbukan hadronik pertama.</li>
+
+    <li>Bandingkan waktu hidup ter-dilasi γτ terhadap waktu tempuh menuju lapisan udara lebih padat.</li>
+
+    <li>Tentukan apakah partikel lebih mungkin meluruh (menghasilkan lepton) atau berinteraksi ulang.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus muon flux di permukaan laut dari awal sampai akhir: rumusan soal, penerapan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron pada muon flux di permukaan laut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data muon flux di permukaan laut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang muon flux di permukaan laut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Karena π⁰ memiliki waktu hidup seratus juta kali lebih singkat daripada π±, hampir seluruh π⁰ langsung meledak menjadi dua foton gamma di tempat lahirnya—mengalihkan sekitar ⅓ total energi sinar kosmik primer ke pancuran elektromagnetik! Latihan: hitung faktor dilasi Lorentz γ untuk pion 100 GeV (m_π = 139,6 MeV).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: muon flux di permukaan laut. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai muon flux di permukaan laut") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan produksi meson terpesona (charm: D, Λ_c) di energi &gt; 100 TeV dibahas ringkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai muon flux di permukaan laut" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil muon flux di permukaan laut sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan muon flux di permukaan laut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian pendalaman: muon flux di permukaan laut. Pada akhir subbab, pembaca sanggup membedakan muon flux di permukaan laut dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: muon flux di permukaan laut.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan muon flux di permukaan laut dalam pendalaman: muon flux di permukaan laut</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah muon flux di permukaan laut, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (muon flux di permukaan laut) diurai lebih dulu, sebab kekeliruan pada pendalaman: muon flux di permukaan laut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks muon flux di permukaan laut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada muon flux di permukaan laut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: muon flux di permukaan laut yang memuat muon flux di permukaan laut: diketahui dan ditanyakan ditulis lebih dulu, pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu diterapkan pada muon flux di permukaan laut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada muon flux di permukaan laut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada muon flux di permukaan laut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: muon flux di permukaan laut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang muon flux di permukaan laut" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: muon flux di permukaan laut untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan rumus energi kritis Bab 2C. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 5 &amp; PDG.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada muon flux di permukaan laut ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira pion netral π⁰ turut meluruh menjadi muon dan neutrino.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Persaingan meluruh vs berinteraksi: Energi kritis ε_π dan ε_K</h3></summary>
+
+  <p><strong>Catatan:</strong> Menurunkan energi kritis karakteristik ketika panjang peluruhan γcτ tepat sama dengan panjang interaksi nuklir λ di atmosfer.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan mengapa spektrum muon melunak tajam (indeks −3,7) di atas ~115 GeV.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Energi kritis vertikal: ε_π ≈ 115 GeV, ε_K ≈ 850 GeV.</li>
+
+    <li>Untuk E ≪ ε_π: hampir semua π± meluruh → fluks muon ∝ E^(−2,7).</li>
+
+    <li>Untuk E ≫ ε_π: sebagian besar π± bertumbukan lagi → fluks muon ∝ E^(−3,7)!</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>ε_i = (m_i c² · h_0) / (c τ_i · cos θ); h_0 ≈ 6,4 km (stratosfer).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Masukkan massa m_i, waktu hidup diam τ_i, dan tinggi skala stratosfer h₀ ≈ 6,4 km.</li>
+
+    <li>Bagi dengan cos θ untuk arah datang miring.</li>
+
+    <li>Bandingkan energi meson E terhadap ε_i.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk pion vertikal (cos θ = 1), ε_π = (0,1396 GeV × 6400 m) / (7,804 m) ≈ 114,5 GeV! Pada arah miring θ = 60° (cos θ = 0,5), energi kritis naik 2× lipat menjadi ~230 GeV karena pion melaju lebih lama di udara renggang—inilah alasan muon energi tinggi lebih banyak datang miring! Latihan: hitung ε_K untuk kaon (m_K = 493,7 MeV, cτ_K = 3,71 m).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Peran penting kaon pada fluks neutrino atmosfer energi TeV dirinci di Bab 5.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi ciri khas utama fisika kaskade atmosfer. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 5 &amp; Ch. 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira muon energi tinggi selalu paling banyak datang tepat dari atas kepala (θ = 0°).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Faktor Z (spectrum-weighted moments) dan skala Feynman</h3></summary>
+
+  <p><strong>Catatan:</strong> Memperkenalkan koefisien tak berdimensi Z_ab yang merangkum hasil kali spektrum primer curam E^(−2,7) terhadap distribusi fraksi energi x = E_b/E_a.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung kontribusi relatif nukleon-ke-pion Z_Nπ terhadap nukleon-ke-kaon Z_NK.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Definisi: Z_ab = ∫₀¹ x^(γ−1) [dN_ab/dx] dx (γ ≈ 1,7).</li>
+
+    <li>Nilai khas: Z_Nπ+ ≈ 0,046; Z_Nπ− ≈ 0,033; Z_NK+ ≈ 0,009.</li>
+
+    <li>Mengapa rasio muatan μ⁺/μ⁻ di permukaan laut bernilai ≈ 1,27 (&gt; 1)!</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasio muatan μ⁺/μ⁻ ≈ (Z_pπ+ / Z_pπ−) ≈ 1,27–1,30.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Ambil nilai momen Z untuk produksi π⁺ dan π⁻ dari proton.</li>
+
+    <li>Taksir kelebihan μ⁺ terhadap μ⁻ akibat muatan positif proton primer.</li>
+
+    <li>Verifikasi bahwa kontribusi kaon menaikkan rasio μ⁺/μ⁻ lebih tinggi di energi &gt; 1 TeV.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Karena sinar kosmik primer sebagian besar berupa proton bermuatan positif, lebih banyak π⁺ daripada π⁻ yang tercipta di atmosfer sehingga permukaan bumi selalu menerima sekitar 27% lebih banyak muon positif (μ⁺) daripada negatif (μ⁻)! Latihan: mengapa Z_ab sangat peka pada daerah x tinggi (x &gt; 0,2)?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penurunan penuh tabel Z_ab dari data akselerator dirujuk ke Gaisser et al. Ch. 4.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Input analitik persamaan kaskade Bab 3. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 4 &amp; Ch. 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira permukaan laut menerima jumlah μ⁺ dan μ⁻ tepat 50:50 sama rata.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Peluruhan pion-ke-muon dan kinematika energi terbagi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menurunkan fraksi energi rata-rata yang dibawa oleh muon (79%) dan neutrino muon (21%) dalam peluruhan dua-benda π⁺ → μ⁺ + ν_μ.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung batas energi minimum dan maksimum muon serta neutrino pada kerangka laboratorium.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Rasio massa: r_π = (m_μ / m_π)² ≈ (105,7 / 139,6)² = 0,573.</li>
+
+    <li>Rentang fraksi energi muon: r_π ≤ E_μ/E_π ≤ 1 (rata-rata ~0,79).</li>
+
+    <li>Rentang fraksi energi neutrino: 0 ≤ E_ν/E_π ≤ 1 − r_π = 0,427 (rata-rata ~0,21).</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>r_π = (m_μ / m_π)² = 0,573; ⟨E_μ⟩ ≈ 0,787 E_π; ⟨E_ν⟩ ≈ 0,213 E_π.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Hitung rasio kuadrat massa r = (m_μ/m_meson)².</li>
+
+    <li>Untuk pion: muon membawa rentang [0,573; 1,00] energi pion.</li>
+
+    <li>Untuk kaon (r_K = 0,046): neutrino dapat membawa hingga 95,4% energi kaon!</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Perbedaan kinematika inilah yang menjelaskan mengapa pada energi &gt; 100 GeV hampir seluruh neutrino atmosfer berasal dari kaon (K → μ + ν_μ mampu meneruskan hampir seluruh energi kaon ke neutrino), bukan pion! Latihan: hitung fraksi energi maksimum ν_μ dari peluruhan kaon.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan polarisasi muon atmosfer dirujuk ke Gaisser et al. Ch. 6.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan produksi meson Bab 2B ke fluks muon Bab 4. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 6 &amp; PDG.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira muon dan neutrino berbagi energi tepat 50:50 dalam peluruhan pion.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik</h2></summary>
+<summary><h2>Bab 3: Persamaan Kaskade Atmosfer dan Solusi Analitik</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sinar Kosmik dan Atmosfer: Produksi dan Interaksi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Astropartikel, Neutrino, dan Sinar Kosmik). Isi bab bergerak melalui besaran penentu dan hubungan dasar produksi pion/kaon dari sinar kosmik; Bukti, data, dan contoh pendukung produksi pion/kaon dari sinar kosmik; Penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata; Teknik pengukuran yang terkait dengan produksi pion/kaon dari sinar kosmik. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Sistem persamaan transpor diferensial (cascade equations) memodelkan evolusi seluruh komponen nukleon, pion, kaon, dan muon dari puncak atmosfer hingga permukaan tanah.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar produksi pion/kaon dari sinar kosmik</h3></summary>
+  <summary><h3>A. Bentuk umum persamaan transpor kaskade 1D</h3></summary>
+
+  <p><strong>Catatan:</strong> Menuliskan suku sumber produksi, suku kehilangan interaksi, dan suku peluruhan untuk komponen partikel i terhadap kedalaman X.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik. Pada akhir subbab, pembaca sanggup membedakan produksi pion/kaon dari sinar kosmik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik.</p>
+  <p>Memahami peran kedalaman interaksi λ_i dan kedalaman peluruhan d_i = X·(E/ε_i).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik</li>
-    <li>Pokok hubungan dasar produksi pion/kaon dari sinar kosmik pada subbab ini</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>dN_i/dX = −N_i(E,X)/λ_i − N_i(E,X)/d_i + S_i(E,X).</li>
+
+    <li>Suku sumber S_i adalah konvolusi integral produksi dari partikel induk.</li>
+
+    <li>Asumsi 1D (collinear): valid untuk energi &gt; beberapa GeV.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti produksi pion/kaon dari sinar kosmik sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Istilah penyusunnya — produksi pion/kaon dari sinar kosmik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>dN_i/dX = −[1/λ_i + ε_i / (E X cos θ)] N_i + S_i.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur produksi pion/kaon dari sinar kosmik diringkas oleh pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi produksi pion/kaon dari sinar kosmik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Tulis persamaan diferensial untuk nukleon (tanpa suku peluruhan, d_N → ∞).</li>
+
+    <li>Selesaikan secara eksak N(E, X) = N₀(E) exp(−X/Λ_N) dengan panjang atenuasi Λ_N.</li>
+
+    <li>Masukkan N(E, X) sebagai sumber produksi pion dan kaon.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus produksi pion/kaon dari sinar kosmik dari awal sampai akhir: rumusan soal, penerapan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam pada produksi pion/kaon dari sinar kosmik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data produksi pion/kaon dari sinar kosmik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang produksi pion/kaon dari sinar kosmik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dengan panjang atenuasi nukleon Λ_N ≈ 120 g/cm² (lebih panjang dari λ_N ≈ 85 g/cm² karena nukleon induk sering selamat dengan membawa ~50% energinya!), di permukaan laut (1033 g/cm²) tersisa hanya exp(−1033/120) ≈ 1,8×10⁻⁴ fraksi nukleon primer! Latihan: hitung Λ_N bila elastisitas rata-rata Z_NN = 0,29.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Simulasi Monte Carlo 3D penuh (CORSIKA) dibahas ringkas pada Bab 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, produksi pion/kaon dari sinar kosmik meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil produksi pion/kaon dari sinar kosmik sebagai bahan mentahnya.</p>
+  <p>Dasar penurunan rumus Gaisser Bab 4A. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada produksi pion/kaon dari sinar kosmik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyamakan panjang atenuasi Λ_N dengan panjang interaksi λ_N tanpa menyertakan faktor regenerasi nukleon Z_NN.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung produksi pion/kaon dari sinar kosmik</h3></summary>
+  <summary><h3>B. Panjang atenuasi Λ_N dan elastisitas tumbukan</h3></summary>
+
+  <p><strong>Catatan:</strong> Menurunkan hubungan Λ_N = λ_N / (1 − Z_NN) yang menunjukkan peran proton induk bertahan hidup sebagai leading particle.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil produksi pion/kaon dari sinar kosmik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung nilai Λ_N ≈ 120 g/cm² untuk nilai khas Z_NN ≈ 0,29.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung produksi pion/kaon dari sinar kosmik pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Saat bertabrakan, proton kehilangan rata-rata ~50% energi (inelastisitas K ≈ 0,5).</li>
+
+    <li>Karena efek bobot spektrum curam, nilai Z_NN ≈ 0,29.</li>
+
+    <li>Hasil: Λ_N = 85 / (1 − 0,29) ≈ 120 g/cm².</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti produksi pion/kaon dari sinar kosmik sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Pembaca dikenalkan pada kosakata pokoknya — produksi pion/kaon dari sinar kosmik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Λ_N = λ_N / (1 − Z_NN); N(E,X) = N₀(E) e^(−X/Λ_N).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur produksi pion/kaon dari sinar kosmik diringkas oleh pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi produksi pion/kaon dari sinar kosmik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Ambil λ_N ≈ 85 g/cm² dan momen regenerasi Z_NN ≈ 0,29.</li>
+
+    <li>Hitung 1 − Z_NN = 0,71.</li>
+
+    <li>Bagi λ_N dengan 0,71 untuk mendapatkan Λ_N.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus produksi pion/kaon dari sinar kosmik dari awal sampai akhir: rumusan soal, penerapan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta pada produksi pion/kaon dari sinar kosmik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data produksi pion/kaon dari sinar kosmik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang produksi pion/kaon dari sinar kosmik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tanpa faktor regenerasi Z_NN, fluks nukleon di puncak gunung (500 g/cm²) akan ditaksir terlalu rendah hampir 4× lipat! Latihan: hitung Λ_N jika Z_NN = 0,35.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar produksi pion/kaon dari sinar kosmik") dan subbab berikutnya ("Penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Variasi perlahan σ_inel(E) terhadap energi di energi PeV diabaikan pada hampiran dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar produksi pion/kaon dari sinar kosmik" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil produksi pion/kaon dari sinar kosmik sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok produksi pion/kaon dari sinar kosmik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata dalam besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: produksi pion/kaon dari sinar kosmik dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Pembaca dikenalkan pada kosakata pokoknya — produksi pion/kaon dari sinar kosmik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada produksi pion/kaon dari sinar kosmik bertumpu pada pakem cabang ini: peluruhan alfa menembus penghalang Coulomb (Gamow). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal produksi pion/kaon dari sinar kosmik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik diambil kasus yang memuat produksi pion/kaon dari sinar kosmik, lalu produksi pion/kaon dari sinar kosmik dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data produksi pion/kaon dari sinar kosmik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga produksi pion/kaon dari sinar kosmik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung produksi pion/kaon dari sinar kosmik") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung produksi pion/kaon dari sinar kosmik" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi Bab 3A. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada produksi pion/kaon dari sinar kosmik, kekeliruan khas pembaca adalah tertukar antara produksi pion/kaon dari sinar kosmik dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengabaikan leading particle effect dalam menaksir kedalaman penetrasi nukleon.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan produksi pion/kaon dari sinar kosmik</h3></summary>
+  <summary><h3>C. Solusi batas energi rendah dan tinggi untuk fluks pion</h3></summary>
+
+  <p><strong>Catatan:</strong> Memecahkan persamaan kaskade pion pada dua limit ekstrem (E ≪ ε_π dan E ≫ ε_π) yang menjadi dasar rumus muon Gaisser.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil produksi pion/kaon dari sinar kosmik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan peralihan mulus dari kemiringan spektrum pion E^(−2,7) menjadi E^(−3,7).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan produksi pion/kaon dari sinar kosmik dalam besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Batas E ≪ ε_π: suku peluruhan menang → peluruhan seketika.</li>
+
+    <li>Batas E ≫ ε_π: suku interaksi menang → penurunan faktor ε_π/(E cos θ).</li>
+
+    <li>Kombinasi interpolasi menghasilkan penyebut 1 + B·E cos θ / ε_π.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: produksi pion/kaon dari sinar kosmik dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (produksi pion/kaon dari sinar kosmik) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Faktor penekan pion: 1 / [1 + (1,1 E cos θ / 115 GeV)].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada produksi pion/kaon dari sinar kosmik bertumpu pada pakem cabang ini: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal produksi pion/kaon dari sinar kosmik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Evaluasi rasio E cos θ / ε_π untuk energi dan sudut zenit pilihan.</li>
+
+    <li>Jika rasio ≪ 1, hampir 100% pion meluruh menjadi muon.</li>
+
+    <li>Jika rasio ≫ 1, peluang meluruh turun seperti 1/(E cos θ).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik diambil kasus yang memuat produksi pion/kaon dari sinar kosmik, lalu produksi pion/kaon dari sinar kosmik dikerjakan mengikuti pakem peluruhan alfa menembus penghalang Coulomb (Gamow) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data produksi pion/kaon dari sinar kosmik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga produksi pion/kaon dari sinar kosmik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada energi vertikal E = 1150 GeV (10× ε_π), peluang pion meluruh menjadi muon jatuh menjadi hanya 1/(1 + 11) ≈ 8,3%! Sisa &gt;91% pion menumbuk inti udara lagi sebelum sempat meluruh. Latihan: berapa peluang meluruh pada θ = 60° untuk energi sama?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik. Ruang subbab sebelumnya ("Penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Solusi penuh menggunakan integral fungsi gamma tak lengkap dirujuk ke Gaisser et al. Ch. 5.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik dengan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Langsung menghasilkan rumus Gaisser di Bab 4A. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 5 &amp; Ch. 6.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada produksi pion/kaon dari sinar kosmik, kekeliruan khas pembaca adalah tertukar antara produksi pion/kaon dari sinar kosmik dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira pion selalu 100% berubah menjadi muon di segala energi.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam produksi pion/kaon dari sinar kosmik</h3></summary>
+  <summary><h3>D. Kontribusi pancuran elektromagnetik (Model Heitler)</h3></summary>
+
+  <p><strong>Catatan:</strong> Memaparkan model sederhana Heitler yang membagi energi partikel menjadi dua setiap satu panjang radiasi X₀ untuk menjelaskan pertumbuhan eksponensial elektron dan foton.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok produksi pion/kaon dari sinar kosmik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung kedalaman puncak pancuran X_max = X₀ ln(E₀/E_c) / ln 2.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam produksi pion/kaon dari sinar kosmik dalam besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Panjang radiasi di udara: X₀ ≈ 36,7 g/cm².</li>
+
+    <li>Energi kritis elektron di udara (rugi radiasi = ionisasi): E_c ≈ 81–86 MeV.</li>
+
+    <li>Jumlah partikel maksimum: N_max ≈ E₀ / E_c.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: produksi pion/kaon dari sinar kosmik dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — produksi pion/kaon dari sinar kosmik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>X_max ≈ X₀ · ln(E₀ / E_c) / ln 2; N(X) = 2^(X / X₀).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada produksi pion/kaon dari sinar kosmik bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal produksi pion/kaon dari sinar kosmik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung rasio energi awal terhadap energi kritis E₀ / E_c.</li>
+
+    <li>Ambil logaritma basis 2 untuk memperoleh jumlah generasi pembelahan n.</li>
+
+    <li>Kalikan n dengan panjang radiasi X₀ untuk mendapatkan X_max.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik diambil kasus yang memuat produksi pion/kaon dari sinar kosmik, lalu produksi pion/kaon dari sinar kosmik dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data produksi pion/kaon dari sinar kosmik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga produksi pion/kaon dari sinar kosmik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sebuah foton gamma 1 TeV (10⁶ MeV) yang masuk puncak atmosfer membelah hingga E_c ≈ 84 MeV, menghasilkan sekitar N_max ≈ 12.000 partikel elektron/positron/foton! Puncaknya berada di X_max ≈ 36,7 × log₂(12.000) ≈ 500 g/cm² (~5,5 km di atas permukaan laut). Latihan: hitung X_max untuk sinar gamma 100 TeV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Koreksi penuh Heitler-Matthews untuk pancuran hadronik diulas pada Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan produksi pion/kaon dari sinar kosmik" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik untuk dipakai pada bab berikutnya, "Teknik analisis terkait produksi pion/kaon dari sinar kosmik". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada produksi pion/kaon dari sinar kosmik dengan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi cabang π⁰ → γγ dari Bab 2B. <strong>Sumber:</strong> Heitler (1954) &amp; Gaisser, Engel, &amp; Resconi (2016), Ch. 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira seluruh energi pancuran EM mencapai permukaan laut sebagai satu partikel tunggal.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pemisahan komponen lunak (EM) vs keras (muon) di permukaan laut</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan asal istilah historis &#x27;komponen lunak&#x27; (terserap beberapa cm timbal) vs &#x27;komponen keras&#x27; (menembus meteran timbal!).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan rasio intensitas muon (~75% partikel bermuatan di permukaan laut) terhadap elektron/positron (~25%).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Muon mendominasi (~75%–80% partikel bermuatan di permukaan laut).</li>
+
+    <li>Elektron/positron mudah terserap oleh atap beton gedung.</li>
+
+    <li>Neutron sekunder turut hadir sebagai sisa penguapan inti udara.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fluks total bermuatan permukaan laut: ~130–140 m⁻² s⁻¹ (~100 muon + ~30 e±).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Identifikasi jenis partikel dan energi kritisnya.</li>
+
+    <li>Uji daya tembus terhadap pelat timbal setebal 10 cm (~113 g/cm²).</li>
+
+    <li>Catat bahwa hanya muon dan sebagian kecil hadron yang lolos.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Atap beton gedung setebal 50 cm (~120 g/cm²) sudah memotong habis hampir seluruh elektron/positron komponen lunak, sementara muon energi GeV melaju melewatinya hampir tanpa terganggu! Latihan: berapa g/cm² tebal pelat timbal 10 cm (ρ = 11,34 g/cm³)?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup analisis dosis radiasi biologis (bidang 05).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan pembahasan perisai eksperimen bawah tanah Bab 7. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap komponen elektron lunak sama sulitnya disaring dengan muon.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Teknik analisis terkait produksi pion/kaon dari sinar kosmik</h2></summary>
+<summary><h2>Bab 4: Fluks Muon di Permukaan Laut dan Rumus Gaisser</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sinar Kosmik dan Atmosfer: Produksi dan Interaksi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Astropartikel, Neutrino, dan Sinar Kosmik). Isi bab bergerak melalui pengertian produksi pion/kaon dari sinar kosmik dan kedudukannya dalam bab ini; Mekanisme produksi pion/kaon dari sinar kosmik langkah demi langkah; Batas keabsahan dan kegagalan model produksi pion/kaon dari sinar kosmik; Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait produksi pion/kaon dari sinar kosmik sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Muon adalah partikel bermuatan paling melimpah di permukaan bumi berkat dilasi waktu relativistiknya yang memungkinkan ia menempuh perjalanan 15 km sebelum meluruh.</p>
 
   <details>
-  <summary><h3>A. Pengertian produksi pion/kaon dari sinar kosmik dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Rumus Gaisser untuk spektrum energi dan sudut muon</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyajikan rumus analitik paling terkenal dalam fisika sinar kosmik yang menghubungkan fluks muon permukaan laut terhadap energi E_μ dan sudut zenit θ.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian teknik analisis terkait produksi pion/kaon dari sinar kosmik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai produksi pion/kaon dari sinar kosmik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung intensitas diferensial dN_μ/(dE dΩ) dari gabungan cabang pion (115 GeV) dan kaon (850 GeV).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian produksi pion/kaon dari sinar kosmik dalam teknik analisis terkait produksi pion/kaon dari sinar kosmik</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Suku pertama: cabang pion (penyebut 1 + 1,1 E cos θ / 115).</li>
+
+    <li>Suku kedua: cabang kaon (bobot 0,054, penyebut 1 + 1,1 E cos θ / 850).</li>
+
+    <li>Berlaku akurat untuk E_μ ≫ 10 GeV dan sudut θ &lt; 70°.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah produksi pion/kaon dari sinar kosmik, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Istilah penyusunnya — produksi pion/kaon dari sinar kosmik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait produksi pion/kaon dari sinar kosmik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>dN_μ/(dE dΩ) ≈ 0,14 E^(−2,7) [1/(1 + 1,1E cos θ/115) + 0,054/(1 + 1,1E cos θ/850)] cm⁻² s⁻¹ sr⁻¹ GeV⁻¹.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks produksi pion/kaon dari sinar kosmik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada produksi pion/kaon dari sinar kosmik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Masukkan energi muon E_μ dalam GeV dan cos θ.</li>
+
+    <li>Evaluasi masing-masing suku pion dan kaon.</li>
+
+    <li>Amati bahwa di atas beberapa ratus GeV, kontribusi kaon mulai menyamai dan melampaui pion!</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait produksi pion/kaon dari sinar kosmik yang memuat produksi pion/kaon dari sinar kosmik: diketahui dan ditanyakan ditulis lebih dulu, pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m diterapkan pada produksi pion/kaon dari sinar kosmik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada produksi pion/kaon dari sinar kosmik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada produksi pion/kaon dari sinar kosmik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada energi vertikal E_μ = 100 GeV, suku pion memberi 1/(1+0,96) ≈ 0,51 sedangkan suku kaon 0,054/(1+0,13) ≈ 0,048 (~9% dari pion). Pada E_μ = 5 TeV, suku pion turun ke 0,020 sedangkan kaon 0,0072 (~36%!)—membuktikan makin besar peran kaon di energi TeV. Latihan: hitung rasio kaon/pion pada E = 1 TeV vertikal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait produksi pion/kaon dari sinar kosmik. Ruang subbab berikutnya ("Mekanisme produksi pion/kaon dari sinar kosmik langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Modifikasi lengkungan bumi (Guan et al.) diperlukan untuk θ &gt; 70°.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, produksi pion/kaon dari sinar kosmik meletakkan bekal bagi seluruh rangkaian teknik analisis terkait produksi pion/kaon dari sinar kosmik. Ke depan, hasilnya diteruskan ke "Mekanisme produksi pion/kaon dari sinar kosmik langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme produksi pion/kaon dari sinar kosmik langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian teknik analisis terkait produksi pion/kaon dari sinar kosmik. Pada akhir subbab, pembaca sanggup membedakan produksi pion/kaon dari sinar kosmik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait produksi pion/kaon dari sinar kosmik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme produksi pion/kaon dari sinar kosmik langkah demi langkah dalam teknik analisis terkait produksi pion/kaon dari sinar kosmik</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti produksi pion/kaon dari sinar kosmik sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — produksi pion/kaon dari sinar kosmik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait produksi pion/kaon dari sinar kosmik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur produksi pion/kaon dari sinar kosmik diringkas oleh pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi produksi pion/kaon dari sinar kosmik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus produksi pion/kaon dari sinar kosmik dari awal sampai akhir: rumusan soal, penerapan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan pada produksi pion/kaon dari sinar kosmik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data produksi pion/kaon dari sinar kosmik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang produksi pion/kaon dari sinar kosmik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait produksi pion/kaon dari sinar kosmik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian produksi pion/kaon dari sinar kosmik dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian produksi pion/kaon dari sinar kosmik dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil produksi pion/kaon dari sinar kosmik sebagai bahan mentahnya.</p>
+  <p>Rumus standar seluruh perhitungan fluks bawah tanah Bab 7. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 6 &amp; PDG.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada produksi pion/kaon dari sinar kosmik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait produksi pion/kaon dari sinar kosmik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memakai rumus Gaisser sederhana tanpa modifikasi di energi &lt; 5 GeV (di mana peluruhan muon sangat kuat!).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model produksi pion/kaon dari sinar kosmik</h3></summary>
+  <summary><h3>B. Dilasi waktu relativistik dan jarak terbang rata-rata muon</h3></summary>
+
+  <p><strong>Catatan:</strong> Membuktikan mengapa muon (τ₀ = 2,20 μs) yang secara klasik hanya mampu menempuh 660 m tetap tiba deras di permukaan laut dari ketinggian 15 km.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian teknik analisis terkait produksi pion/kaon dari sinar kosmik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai produksi pion/kaon dari sinar kosmik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung faktor Lorentz γ = E/m_μ dan peluang bertahan muon sepanjang lintasan h = 15 km.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait produksi pion/kaon dari sinar kosmik</li>
-    <li>Pokok kegagalan model produksi pion/kaon dari sinar kosmik pada subbab ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Jarak terbang klasik: cτ₀ = 658,6 m.</li>
+
+    <li>Pada E_μ = 3 GeV: γ ≈ 28,4 → jarak terbang rata-rata γcτ₀ ≈ 18,7 km!</li>
+
+    <li>Peluang bertahan: P = exp(−h / (γcτ₀)).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti produksi pion/kaon dari sinar kosmik sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Istilah penyusunnya — produksi pion/kaon dari sinar kosmik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait produksi pion/kaon dari sinar kosmik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>P_surv = exp[−h / (γ c τ₀)]; cτ₀(μ) = 658,6 m; m_μ = 105,66 MeV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur produksi pion/kaon dari sinar kosmik diringkas oleh pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi produksi pion/kaon dari sinar kosmik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung faktor Lorentz γ = E_μ / 0,1057 GeV.</li>
+
+    <li>Kalikan γ dengan 0,6586 km untuk memperoleh jarak peluruhan rata-rata.</li>
+
+    <li>Evaluasi exp(−15 / d_decay) (belum dikurangi rugi ionisasi ~2 GeV).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus produksi pion/kaon dari sinar kosmik dari awal sampai akhir: rumusan soal, penerapan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta pada produksi pion/kaon dari sinar kosmik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data produksi pion/kaon dari sinar kosmik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang produksi pion/kaon dari sinar kosmik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Muon energi 10 GeV (γ ≈ 95) memiliki jarak terbang rata-rata 62,3 km, sehingga peluangnya mencapai permukaan laut dari ketinggian 15 km tanpa meluruh adalah exp(−15/62,3) ≈ 79%! Sebaliknya muon 0,5 GeV (γ ≈ 4,7) hanya bertahan 0,8%. Latihan: berapa energi minimum agar 50% muon bertahan menempuh 15 km?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait produksi pion/kaon dari sinar kosmik. Ruang subbab sebelumnya ("Mekanisme produksi pion/kaon dari sinar kosmik langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Koreksi rugi energi ionisasi ~2 MeV/(g/cm²) dibahas pada Bab 4C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme produksi pion/kaon dari sinar kosmik langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil produksi pion/kaon dari sinar kosmik sebagai bahan mentahnya.</p>
+  <p>Contoh klasik relativitas khusus Einstein. <strong>Sumber:</strong> Perkins (2000), Ch. 11 &amp; Gaisser et al. (2016), Ch. 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan rugi energi ionisasi ~2 GeV di atmosfer saat menaksir survival muon energi rendah.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik</h3></summary>
+  <summary><h3>C. Rugi energi ionisasi muon di atmosfer (Bethe-Bloch)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung energi rata-rata yang hilang oleh muon minimum-ionizing (MIP) saat menembus seluruh kedalaman atmosfer vertikal 1033 g/cm².</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian teknik analisis terkait produksi pion/kaon dari sinar kosmik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil produksi pion/kaon dari sinar kosmik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan mengapa muon harus lahir dengan energi minimal ~2,1 GeV untuk dapat mencapai permukaan laut.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik dalam teknik analisis terkait produksi pion/kaon dari sinar kosmik</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Laju rugi ionisasi minimum di udara: dE/dX ≈ 2,0 MeV / (g/cm²).</li>
+
+    <li>Rugi total vertikal: 2,0 × 1033 ≈ 2,07 GeV!</li>
+
+    <li>Rugi pada sudut miring θ = 60° melonjak menjadi ~4,1 GeV.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti produksi pion/kaon dari sinar kosmik sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Istilah penyusunnya — produksi pion/kaon dari sinar kosmik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait produksi pion/kaon dari sinar kosmik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ΔE_loss ≈ (2,0 MeV / (g cm⁻²)) × (X₀ / cos θ).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur produksi pion/kaon dari sinar kosmik diringkas oleh pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi produksi pion/kaon dari sinar kosmik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Tentukan kedalaman atmosfer miring X(θ) = X₀/cos θ.</li>
+
+    <li>Kalikan dengan laju ionisasi rata-rata ~2 MeV/(g/cm²).</li>
+
+    <li>Tambahkan sisa energi di permukaan laut untuk mengetahui energi lahirnya.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus produksi pion/kaon dari sinar kosmik dari awal sampai akhir: rumusan soal, penerapan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 pada produksi pion/kaon dari sinar kosmik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data produksi pion/kaon dari sinar kosmik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang produksi pion/kaon dari sinar kosmik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah muon yang tiba di pantai dengan energi terukur 1,0 GeV sebenarnya lahir di ketinggian 15 km dengan energi sekitar ~3,1 GeV! Energi rata-rata muon permukaan laut berada di sekitar ⟨E_μ⟩ ≈ 3–4 GeV. Latihan: hitung rugi energi vertikal dari puncak gunung X = 700 g/cm².</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait produksi pion/kaon dari sinar kosmik. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model produksi pion/kaon dari sinar kosmik") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rugi radiasi (bremsstrahlung &amp; produksi pasangan) mendominasi di energi &gt; 500 GeV (Bab 7B).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model produksi pion/kaon dari sinar kosmik" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil produksi pion/kaon dari sinar kosmik sebagai bahan mentahnya.</p>
+  <p>Melengkapi Bab 4B. <strong>Sumber:</strong> PDG &amp; Gaisser, Engel, &amp; Resconi (2016), Ch. 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira energi muon saat tiba di permukaan laut sama dengan saat diciptakan di stratosfer.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam produksi pion/kaon dari sinar kosmik</h3></summary>
+  <summary><h3>D. Distribusi sudut cos²θ dan aturan cepat 1 cm⁻² menit⁻¹</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengenalkan distribusi sudut empiris I(θ) = I(0) cos²θ untuk muon energi rendah (&lt; 10 GeV) dan angka keramat fluks permukaan laut.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian teknik analisis terkait produksi pion/kaon dari sinar kosmik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil produksi pion/kaon dari sinar kosmik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung laju hitung total muon menembus telapak tangan atau detektor sintilator datar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam produksi pion/kaon dari sinar kosmik dalam teknik analisis terkait produksi pion/kaon dari sinar kosmik</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Intensitas vertikal: I(0) ≈ 70 m⁻² s⁻¹ sr⁻¹.</li>
+
+    <li>Integrasi sudut: ∫₀^{π/2} cos³θ · 2π sin θ dθ = π/2.</li>
+
+    <li>Fluks total datar horizontal: ~100–110 m⁻² s⁻¹ ≈ 1 cm⁻² menit⁻¹!</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: produksi pion/kaon dari sinar kosmik dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — produksi pion/kaon dari sinar kosmik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait produksi pion/kaon dari sinar kosmik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>I(θ) ≈ I(0) cos²θ; fluks datar ≈ 100 m⁻² s⁻¹ ≈ 1 muon / (cm² · menit).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada produksi pion/kaon dari sinar kosmik bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal produksi pion/kaon dari sinar kosmik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Ukur luas permukaan horizontal detektor datar A (cm²).</li>
+
+    <li>Kalikan dengan 1 muon/(cm²·menit) untuk taksiran cepat.</li>
+
+    <li>Gunakan integrasi cos²θ × cos θ bila menghitung detektor miring.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait produksi pion/kaon dari sinar kosmik diambil kasus yang memuat produksi pion/kaon dari sinar kosmik, lalu produksi pion/kaon dari sinar kosmik dikerjakan mengikuti pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data produksi pion/kaon dari sinar kosmik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga produksi pion/kaon dari sinar kosmik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Detektor sintilator plastik seluas 10 cm × 10 cm (100 cm²) yang diletakkan datar di atas meja ruang kelas akan mendeteksi sekitar ~100 muon sinar kosmik setiap menit (~1,7 per detik)! Latihan: mengapa distribusi sudut berbalik memuncak di dekat horison pada energi &gt; 1 TeV?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait produksi pion/kaon dari sinar kosmik. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik") dan subbab berikutnya ("Sintesis sementara mengenai produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Variasi lintang geomagnetik untuk muon total di permukaan laut hanya ~10–15%.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan teknik analisis terkait produksi pion/kaon dari sinar kosmik dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Standar verifikasi cepat eksperimen laboratorium fisika. <strong>Sumber:</strong> PDG (Review of Particle Physics) &amp; Gaisser et al. (2016), Ch. 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa faktor proyeksi cos θ luasan datar saat mengintegralkan intensitas I(θ) terhadap dΩ.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai produksi pion/kaon dari sinar kosmik</h3></summary>
+  <summary><h3>E. Rasio muatan μ⁺/μ⁻ terhadap energi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan mengapa rasio μ⁺/μ⁻ tetap datar ≈ 1,27 di bawah 100 GeV lalu naik perlahan menuju ≈ 1,40 di sekitar energi TeV.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian teknik analisis terkait produksi pion/kaon dari sinar kosmik. Pada akhir subbab, pembaca sanggup membedakan produksi pion/kaon dari sinar kosmik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait produksi pion/kaon dari sinar kosmik.</p>
+  <p>Mengaitkan kenaikan rasio muatan energi tinggi terhadap dominasi kanal K⁺ → μ⁺ + ν_μ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai produksi pion/kaon dari sinar kosmik dalam teknik analisis terkait produksi pion/kaon dari sinar kosmik</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Proton memiliki kuark valensi (uud) sehingga K⁺ (us̄) jauh lebih banyak lahir dari K⁻ (ū s).</li>
+
+    <li>Asosiasi produksi p → Λ (uds) + K⁺ (us̄) tanpa pasangan kaon K⁻!</li>
+
+    <li>Konfirmasi indah struktur kuark langsung dari data muon permukaan/bawah tanah.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti produksi pion/kaon dari sinar kosmik sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — produksi pion/kaon dari sinar kosmik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait produksi pion/kaon dari sinar kosmik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>μ⁺/μ⁻: ≈ 1,27 (&lt; 100 GeV) → ≈ 1,40 (~1 TeV).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur produksi pion/kaon dari sinar kosmik diringkas oleh pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi produksi pion/kaon dari sinar kosmik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Bandingkan fraksi produksi kaon vs pion pada energi rendah dan tinggi.</li>
+
+    <li>Amati naiknya asimetri K⁺/K⁻ dibanding π⁺/π⁻.</li>
+
+    <li>Uji dengan data spektrometer magnetik MINOS/CMS/L3+C.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus produksi pion/kaon dari sinar kosmik dari awal sampai akhir: rumusan soal, penerapan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam pada produksi pion/kaon dari sinar kosmik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data produksi pion/kaon dari sinar kosmik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang produksi pion/kaon dari sinar kosmik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pengukuran rasio muatan muon bawah tanah di MINOS berhasil mengukur langsung transisi dominasi pion → kaon di atmosfer tepat di atas ~1 TeV! Latihan: mengapa di energi amat tinggi inti berat (Fe) yang mengandung lebih banyak neutron menurunkan sedikit rasio μ⁺/μ⁻?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait produksi pion/kaon dari sinar kosmik. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail pemodelan kaon berasosiasi Λ dirujuk ke Gaisser et al. Ch. 6.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam produksi pion/kaon dari sinar kosmik" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait produksi pion/kaon dari sinar kosmik untuk dipakai pada bab berikutnya, "Model teoretis untuk shielding untuk eksperimen bawah tanah". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil produksi pion/kaon dari sinar kosmik sebagai bahan mentahnya.</p>
+  <p>Melengkapi Bab 2D. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 6 &amp; PDG.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira rasio μ⁺/μ⁻ konstan tepat 1,27 hingga energi PeV.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Model teoretis untuk shielding untuk eksperimen bawah tanah</h2></summary>
+<summary><h2>Bab 5: Neutrino Atmosfer: Produksi dari Pion, Kaon, dan Muon</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sinar Kosmik dan Atmosfer: Produksi dan Interaksi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Astropartikel, Neutrino, dan Sinar Kosmik). Isi bab bergerak melalui pengertian shielding untuk eksperimen bawah tanah dan kedudukannya dalam bab ini; Mekanisme shielding untuk eksperimen bawah tanah langkah demi langkah; Batas keabsahan dan kegagalan model shielding untuk eksperimen bawah tanah; Pertanyaan terbuka terkait shielding untuk eksperimen bawah tanah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk shielding untuk eksperimen bawah tanah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Pasangan tak terpisahkan dari muon atmosfer adalah neutrino atmosfer (ν_μ, ν̄_μ, ν_e, ν̄_e) yang menjadi sumber penemuan osilasi di Super-Kamiokande.</p>
 
   <details>
-  <summary><h3>A. Pengertian shielding untuk eksperimen bawah tanah dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Rantai peluruhan pion → muon → elektron dan rasio 2 : 1</h3></summary>
+
+  <p><strong>Catatan:</strong> Menelusuri ketiga neutrino yang dihasilkan oleh satu pion bermuatan bila muonnya sempat meluruh sebelum menyentuh tanah.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shielding untuk eksperimen bawah tanah secara tepat dalam rangkaian model teoretis untuk shielding untuk eksperimen bawah tanah. Pada akhir subbab, pembaca sanggup membedakan shielding untuk eksperimen bawah tanah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk shielding untuk eksperimen bawah tanah.</p>
+  <p>Menghitung rasio awal (ν_μ + ν̄_μ)/(ν_e + ν̄_e) ≈ 2 di bawah energi ~1–2 GeV.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian shielding untuk eksperimen bawah tanah dalam model teoretis untuk shielding untuk eksperimen bawah tanah</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>π⁺ → μ⁺ + ν_μ (satu ν_μ!).</li>
+
+    <li>μ⁺ → e⁺ + ν_e + ν̄_μ (satu ν̄_μ dan satu ν_e!).</li>
+
+    <li>Total hasil: 1 ν_μ + 1 ν̄_μ + 1 ν_e → rasio μ/e tepat 2:1!</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shielding untuk eksperimen bawah tanah dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (shielding untuk eksperimen bawah tanah) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk shielding untuk eksperimen bawah tanah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>R_atm = (ν_μ + ν̄_μ) / (ν_e + ν̄_e) ≈ 2 (E &lt; 1 GeV); meningkat drastis di E &gt; 3 GeV!</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shielding untuk eksperimen bawah tanah bertumpu pada pakem cabang ini: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shielding untuk eksperimen bawah tanah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Periksa apakah muon anak sempat meluruh sebelum menghantam permukaan bumi.</li>
+
+    <li>Jika meluruh di udara (E_μ &lt; ~2 GeV), hitung 2 neutrino muon dan 1 neutrino elektron.</li>
+
+    <li>Jika menabrak tanah lebih dulu (E_μ &gt; ~3 GeV), komponen ν_e lenyap dan rasio μ/e melompat &gt; 2!</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk shielding untuk eksperimen bawah tanah diambil kasus yang memuat shielding untuk eksperimen bawah tanah, lalu shielding untuk eksperimen bawah tanah dikerjakan mengikuti pakem peluruhan alfa menembus penghalang Coulomb (Gamow) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shielding untuk eksperimen bawah tanah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shielding untuk eksperimen bawah tanah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Di energi 1 GeV hampir semua muon meluruh di udara sehingga rasio (ν_μ+ν̄_μ)/(ν_e+ν̄_e) sangat dekat 2,0. Namun di energi 10 GeV, mayoritas muon masih hidup saat menumbuk tanah lalu berhenti/menghilang, sehingga rasio melonjak melewati 5–10! Latihan: mengapa eksperimen osilasi atmosfer perlu simulasi Monte Carlo penuh?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk shielding untuk eksperimen bawah tanah. Ruang subbab berikutnya ("Mekanisme shielding untuk eksperimen bawah tanah langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan hasil osilasi Super-K dirujuk penuh ke Blueprint Buku 12 Bab 6.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, shielding untuk eksperimen bawah tanah meletakkan bekal bagi seluruh rangkaian model teoretis untuk shielding untuk eksperimen bawah tanah. Ke depan, hasilnya diteruskan ke "Mekanisme shielding untuk eksperimen bawah tanah langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan model teoretis untuk shielding untuk eksperimen bawah tanah dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme shielding untuk eksperimen bawah tanah langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shielding untuk eksperimen bawah tanah secara tepat dalam rangkaian model teoretis untuk shielding untuk eksperimen bawah tanah. Pada akhir subbab, pembaca sanggup membedakan shielding untuk eksperimen bawah tanah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk shielding untuk eksperimen bawah tanah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme shielding untuk eksperimen bawah tanah langkah demi langkah dalam model teoretis untuk shielding untuk eksperimen bawah tanah</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shielding untuk eksperimen bawah tanah sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — shielding untuk eksperimen bawah tanah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk shielding untuk eksperimen bawah tanah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shielding untuk eksperimen bawah tanah diringkas oleh pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shielding untuk eksperimen bawah tanah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shielding untuk eksperimen bawah tanah dari awal sampai akhir: rumusan soal, penerapan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron pada shielding untuk eksperimen bawah tanah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shielding untuk eksperimen bawah tanah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shielding untuk eksperimen bawah tanah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk shielding untuk eksperimen bawah tanah. Ruang subbab sebelumnya ("Pengertian shielding untuk eksperimen bawah tanah dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model shielding untuk eksperimen bawah tanah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian shielding untuk eksperimen bawah tanah dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, shielding untuk eksperimen bawah tanah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model shielding untuk eksperimen bawah tanah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shielding untuk eksperimen bawah tanah sebagai bahan mentahnya.</p>
+  <p>Menghubungkan Buku 14 langsung ke penemuan Super-Kamiokande. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada shielding untuk eksperimen bawah tanah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk shielding untuk eksperimen bawah tanah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira rasio awal ν_μ/ν_e atmosfer bernilai tepat 2,0 pada energi 100 GeV.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model shielding untuk eksperimen bawah tanah</h3></summary>
+  <summary><h3>B. Dominasi neutrino dari kaon di atas energi ~100 GeV</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan mengapa di atas ~100 GeV hampir seluruh neutrino muon atmosfer berasal dari peluruhan kaon K± bukan pion π±.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shielding untuk eksperimen bawah tanah secara tepat dalam rangkaian model teoretis untuk shielding untuk eksperimen bawah tanah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok shielding untuk eksperimen bawah tanah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan kombinasi energi kritis (850 vs 115 GeV) dan kinematika fraksi energi (0,95 vs 0,43).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk shielding untuk eksperimen bawah tanah</li>
-    <li>Pokok kegagalan model shielding untuk eksperimen bawah tanah pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>ε_K ≈ 7,4 × ε_π (kaon jauh lebih tahan meluruh di udara padat!).</li>
+
+    <li>Fraksi energi maksimum neutrino kaon: 95,4% (vs 42,7% pion!).</li>
+
+    <li>Akibatnya fluks ν_μ energi TeV dikuasai &gt; 80% oleh kaon!</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah shielding untuk eksperimen bawah tanah, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — shielding untuk eksperimen bawah tanah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk shielding untuk eksperimen bawah tanah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ambang silang dominasi kaon → ν_μ: E_ν ≈ 70–100 GeV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks shielding untuk eksperimen bawah tanah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada shielding untuk eksperimen bawah tanah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Bandingkan suku pion dan suku kaon pada rumus neutrino atmosfer Gaisser.</li>
+
+    <li>Perhatikan bobot kinematika (1 − r_K)^(γ−1) yang jauh lebih menguntungkan kaon.</li>
+
+    <li>Tentukan fraksi kaon pada E_ν = 1 TeV.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk shielding untuk eksperimen bawah tanah yang memuat shielding untuk eksperimen bawah tanah: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum peluruhan eksponensial; aktivitas dalam becquerel diterapkan pada shielding untuk eksperimen bawah tanah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada shielding untuk eksperimen bawah tanah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada shielding untuk eksperimen bawah tanah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Di atas 100 GeV, walaupun pion lahir ~7× lebih banyak daripada kaon, sifat kaon yang lebih cepat meluruh dan meneruskan hingga 95% energinya ke neutrino membuat kaon mendominasi total fluks neutrino IceCube! Latihan: hitung rasio (1 − r_K)/(1 − r_π).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk shielding untuk eksperimen bawah tanah. Ruang subbab sebelumnya ("Mekanisme shielding untuk eksperimen bawah tanah langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait shielding untuk eksperimen bawah tanah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fluks neutrino prompt (charm) di atas ~100 TeV dibahas di subbab berikutnya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme shielding untuk eksperimen bawah tanah langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, shielding untuk eksperimen bawah tanah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait shielding untuk eksperimen bawah tanah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait shielding untuk eksperimen bawah tanah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shielding untuk eksperimen bawah tanah secara tepat dalam rangkaian model teoretis untuk shielding untuk eksperimen bawah tanah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok shielding untuk eksperimen bawah tanah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait shielding untuk eksperimen bawah tanah dalam model teoretis untuk shielding untuk eksperimen bawah tanah</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shielding untuk eksperimen bawah tanah sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (shielding untuk eksperimen bawah tanah) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk shielding untuk eksperimen bawah tanah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shielding untuk eksperimen bawah tanah diringkas oleh pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shielding untuk eksperimen bawah tanah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shielding untuk eksperimen bawah tanah dari awal sampai akhir: rumusan soal, penerapan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam pada shielding untuk eksperimen bawah tanah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shielding untuk eksperimen bawah tanah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shielding untuk eksperimen bawah tanah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk shielding untuk eksperimen bawah tanah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model shielding untuk eksperimen bawah tanah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang shielding untuk eksperimen bawah tanah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model shielding untuk eksperimen bawah tanah" sebagai bekal masuk; tanpa bekal itu, shielding untuk eksperimen bawah tanah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang shielding untuk eksperimen bawah tanah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shielding untuk eksperimen bawah tanah sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang shielding untuk eksperimen bawah tanah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shielding untuk eksperimen bawah tanah secara tepat dalam rangkaian model teoretis untuk shielding untuk eksperimen bawah tanah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil shielding untuk eksperimen bawah tanah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang shielding untuk eksperimen bawah tanah dalam model teoretis untuk shielding untuk eksperimen bawah tanah</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shielding untuk eksperimen bawah tanah dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — shielding untuk eksperimen bawah tanah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk shielding untuk eksperimen bawah tanah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shielding untuk eksperimen bawah tanah bertumpu pada pakem cabang ini: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shielding untuk eksperimen bawah tanah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk shielding untuk eksperimen bawah tanah diambil kasus yang memuat shielding untuk eksperimen bawah tanah, lalu shielding untuk eksperimen bawah tanah dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shielding untuk eksperimen bawah tanah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shielding untuk eksperimen bawah tanah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk shielding untuk eksperimen bawah tanah. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait shielding untuk eksperimen bawah tanah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan shielding untuk eksperimen bawah tanah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait shielding untuk eksperimen bawah tanah" sebagai bekal masuk; tanpa bekal itu, shielding untuk eksperimen bawah tanah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan shielding untuk eksperimen bawah tanah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan model teoretis untuk shielding untuk eksperimen bawah tanah dengan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan shielding untuk eksperimen bawah tanah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shielding untuk eksperimen bawah tanah secara tepat dalam rangkaian model teoretis untuk shielding untuk eksperimen bawah tanah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil shielding untuk eksperimen bawah tanah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan shielding untuk eksperimen bawah tanah dalam model teoretis untuk shielding untuk eksperimen bawah tanah</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shielding untuk eksperimen bawah tanah dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — shielding untuk eksperimen bawah tanah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk shielding untuk eksperimen bawah tanah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shielding untuk eksperimen bawah tanah bertumpu pada pakem cabang ini: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shielding untuk eksperimen bawah tanah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk shielding untuk eksperimen bawah tanah diambil kasus yang memuat shielding untuk eksperimen bawah tanah, lalu shielding untuk eksperimen bawah tanah dikerjakan mengikuti pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shielding untuk eksperimen bawah tanah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shielding untuk eksperimen bawah tanah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk shielding untuk eksperimen bawah tanah. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang shielding untuk eksperimen bawah tanah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang shielding untuk eksperimen bawah tanah" sebagai bekal masuk; tanpa bekal itu, shielding untuk eksperimen bawah tanah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk shielding untuk eksperimen bawah tanah untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada pion peluruhan ke muon". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan model teoretis untuk shielding untuk eksperimen bawah tanah dengan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi Bab 2C dan 2E. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada shielding untuk eksperimen bawah tanah, kekeliruan khas pembaca adalah tertukar antara shielding untuk eksperimen bawah tanah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyangka pion tetap mendominasi fluks neutrino atmosfer hingga energi PeV.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Neutrino prompt dari peluruhan meson berat (charm)</h3></summary>
+
+  <p><strong>Catatan:</strong> Memperkenalkan komponen neutrino ber-spektrum keras (∝ E^(−2,7)) dari peluruhan super-cepat meson D dan Λ_c.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan mengapa pencarian neutrino prompt menjadi latar belakang tersulit bagi astronomi neutrino PeV IceCube.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Waktu hidup meson D⁰/D± sangat pendek (~10⁻¹² s) → ε_D ~ 10⁷ GeV!</li>
+
+    <li>Langsung meluruh sebelum pernah bertumbukan lagi → indeks spektrum keras E^(−2,7).</li>
+
+    <li>Komponen isotropik (tidak menunjukkan penguatan arah horison sec θ!).</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Indeks spektrum: konvensional (π/K) ≈ E^(−3,7) vs prompt (charm) ≈ E^(−2,7).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Bandingkan kemiringan energi kedua komponen di atas 100 TeV.</li>
+
+    <li>Periksa distribusi sudut zenit (datar/isotropik untuk prompt).</li>
+
+    <li>Pisahkan dari neutrino astrofisika murni berdasarkan bentuk spektrum E^(−2) hingga E^(−2,5).</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Di atas beberapa ratus TeV, spektrum konvensional (E^(−3,7)) jatuh jauh lebih curam daripada komponen prompt (E^(−2,7)), sehingga pemodelan produksi charm menjadi sangat krusial bagi astronomi neutrino IceCube! Latihan: mengapa komponen prompt bersifat isotropik di segala sudut zenit?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hasil astrofisika PeV dirujuk ke buku astronomi neutrino.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan fisika atmosfer ke teleskop IceCube. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 7 &amp; Ch. 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira fluks neutrino charm diperkuat ke arah horison sama seperti pion/kaon.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Penguatan sudut horison (sec θ enhancement) pada energi tinggi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan fenomena geometris unik: di atas ~100 GeV, neutrino atmosfer justru datang paling deras dari arah horison (θ = 90°) bukan dari atas kepala.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung peningkatan jarak efektif pion di lapisan atas atmosfer miring.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Pada arah horison, kerapatan udara berubah jauh lebih perlahan → pion punya lebih banyak waktu untuk meluruh!</li>
+
+    <li>Rasio horison/vertikal mendekati ≈ 3–5× pada energi beberapa TeV.</li>
+
+    <li>Dibatasi akhirnya oleh kelengkungan permukaan bumi.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Φ(θ) / Φ(0) ≈ 1 / cos θ (untuk E ≫ ε_π, sebelum batas kelengkungan bumi).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Evaluasi 1/cos θ untuk sudut θ = 0°, 60°, dan 80°.</li>
+
+    <li>Gunakan koreksi lengkungan bumi (cos θ*) di atas θ = 75°.</li>
+
+    <li>Bandingkan bentuk distribusi zenit di energi 1 GeV (datar) vs 1 TeV (puncak horison).</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Di bawah 1 GeV, fluks neutrino atmosfer cukup merata (simetri atas-bawah). Namun pada 1 TeV, fluks dari arah horison hampir empat kali lipat lebih deras daripada vertikal tepat di atas kepala! Latihan: berapa nilai cos θ efektif maksimum untuk atmosfer bumi tipis?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Detail parametrisasi Honda (HKAA) dirujuk ke publikasi atmosfer.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Kontras langsung terhadap distribusi cos²θ muon rendah Bab 4D. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan distribusi cos²θ muon energi rendah untuk memodelkan neutrino energi TeV.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Simulasi Monte Carlo fluks atmosfer (Honda, Bartol, MCEq)</h3></summary>
+
+  <p><strong>Catatan:</strong> Merangkum standar industri perhitungan fluks neutrino atmosfer 3D modern yang dipakai Super-K, IceCube, dan DUNE.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami sumber ketidakpastian utama fluks (~10–20% normalisasi, ~2–5% rasio μ/e).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Input: spektrum primer terukur (AMS-02, Pamela) + model interaksi hadronik + profil udara NRLMSISE.</li>
+
+    <li>Ketidakpastian utama: produksi pion/kaon ke arah maju di data akselerator.</li>
+
+    <li>Penggunaan kode cepat matriks MCEq untuk energi PeV.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketidakpastian tipikal: normalisasi ~15%; rasio (ν_μ/ν_e) ~2–3%.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Pilih tabel fluks sesuai lokasi lintang geomagnetik detektor (Kamioka, Kutub Selatan, Sanford).</li>
+
+    <li>Sertakan variasi musiman suhu stratosfer (~5% fluktuasi di IceCube).</li>
+
+    <li>Propagsikan ketidakpastian fluks sebagai nuisance parameters dalam fitting.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tabel fluks Honda dibuat khusus untuk tiap lintang detektor karena cutoff geomagnetik berbeda drastis antara Kutub Selatan (IceCube, ~0 GV) dan Jepang (Super-K, ~11 GV)! Latihan: mengapa suhu stratosfer mengubah laju muon dan neutrino musiman?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan detail kode MCEq dirujuk ke Fedynitch et al.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan teori analitik Bab 3–5 ke riset modern. <strong>Sumber:</strong> Honda et al. (2015) &amp; Gaisser et al. (2016), Ch. 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai tabel fluks atmosfer Kutub Selatan untuk menganalisis eksperimen di ekuator.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Besaran dan hubungan kunci pada pion peluruhan ke muon</h2></summary>
+<summary><h2>Bab 6: Pancuran Udara Ekstensif (Extensive Air Showers)</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Sinar Kosmik dan Atmosfer: Produksi dan Interaksi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Astropartikel, Neutrino, dan Sinar Kosmik). Isi bab bergerak melalui besaran penentu dan hubungan dasar pion peluruhan ke muon; Mekanisme pion peluruhan ke muon langkah demi langkah; Bukti, data, dan contoh pendukung pion peluruhan ke muon; Batas keabsahan dan kegagalan model pion peluruhan ke muon. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada pion peluruhan ke muon sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ketika sinar kosmik berenergi di atas 10¹⁴ eV menghantam atmosfer, jutaan hingga miliaran partikel sekunder turun serentak dalam cakram tipis selebar ratusan meter.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar pion peluruhan ke muon</h3></summary>
+  <summary><h3>A. Model Heitler-Matthews untuk pancuran hadronik</h3></summary>
+
+  <p><strong>Catatan:</strong> Memperluas model elektromagnetik Heitler dengan membagi tiap interaksi hadronik menjadi ⅔ pion bermuatan (π±) dan ⅓ pion netral (π⁰).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pion peluruhan ke muon secara tepat dalam rangkaian besaran dan hubungan kunci pada pion peluruhan ke muon. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pion peluruhan ke muon dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menurunkan ketergantungan jumlah muon N_μ ∝ A^(1−β) (E₀)^β terhadap energi dan nomor massa inti primer A.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada pion peluruhan ke muon</li>
-    <li>Pokok hubungan dasar pion peluruhan ke muon pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Rasio fraksi energi ke pancuran EM meningkat perlahan di setiap generasi.</li>
+
+    <li>Jumlah muon total: N_μ = (E₀ / E_c^π)^β dengan β ≈ 0,85–0,90.</li>
+
+    <li>Inti besi (A = 56) menghasilkan ~45%–50% lebih banyak muon dibanding proton energi sama!</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pion peluruhan ke muon, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — pion peluruhan ke muon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada pion peluruhan ke muon, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>N_μ ∝ A^(1−β) · (E₀)^β (β ≈ 0,85–0,90); X_max(A) = X_max(p) − X₀ ln A.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pion peluruhan ke muon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pion peluruhan ke muon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung energi per nukleon E₀/A untuk inti primer bermassa A.</li>
+
+    <li>Evaluasi X_max memakai prinsip superposisi A pancuran energi rendah.</li>
+
+    <li>Bandingkan jumlah muon total N_μ untuk proton vs inti besi.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada pion peluruhan ke muon yang memuat pion peluruhan ke muon: diketahui dan ditanyakan ditulis lebih dulu, pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T diterapkan pada pion peluruhan ke muon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pion peluruhan ke muon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pion peluruhan ke muon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada energi 10¹⁷ eV, inti besi (ln 56 ≈ 4,0) mencapai puncak pancuran X_max lebih tinggi di atmosfer (~75–100 g/cm² lebih dangkal!) dan melahirkan sekitar 1,7× lebih banyak muon dibanding proton tunggal pada energi sama! Latihan: hitung rasio N_μ(Fe)/N_μ(p) untuk β = 0,85.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada pion peluruhan ke muon dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme pion peluruhan ke muon langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Anomali kelebihan muon eksperimen Auger/TA (muon puzzle) dicatat ringkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pion peluruhan ke muon meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada pion peluruhan ke muon. Ke depan, hasilnya diteruskan ke "Mekanisme pion peluruhan ke muon langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan Bab 3D (Heitler EM) ke sinar kosmik ultra-tinggi. <strong>Sumber:</strong> Matthews (2005), Astropart. Phys. 22, 387 &amp; Gaisser et al. (2016), Ch. 16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pion peluruhan ke muon ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (peluruhan alfa menembus penghalang Coulomb (Gamow)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira inti besi menembus lebih dalam ke atmosfer dibanding proton pada energi total yang sama.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme pion peluruhan ke muon langkah demi langkah</h3></summary>
+  <summary><h3>B. Profil lateral NKG dan cakram waktu tiba pancuran</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan sebaran jarak tegak lurus partikel sekunder terhadap sumbu pancuran memakai jari-jari Molière dan fungsi Nishimura-Kamata-Greisen (NKG).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pion peluruhan ke muon secara tepat dalam rangkaian besaran dan hubungan kunci pada pion peluruhan ke muon. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pion peluruhan ke muon dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menaksir lebar cakram tipis partikel yang memungkinkan detektor permukaan merekonstruksi sudut datang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme pion peluruhan ke muon langkah demi langkah dalam besaran dan hubungan kunci pada pion peluruhan ke muon</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Jari-jari Molière di udara permukaan laut: R_M ≈ 79 m.</li>
+
+    <li>Tebal cakram waktu di dekat sumbu hanya beberapa nanodetik.</li>
+
+    <li>Pengukuran selisih waktu tiba antar tangki permukaan (triangulasi) memberi resolusi sudut ~1°.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pion peluruhan ke muon sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — pion peluruhan ke muon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada pion peluruhan ke muon, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>ρ(r) = (N_e / R_M²) · C(s) · (r/R_M)^(s−2) (1 + r/R_M)^(s−4,5).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pion peluruhan ke muon diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pion peluruhan ke muon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Tentukan jarak tegak lurus r dari inti pancuran terhadap jari-jari Molière R_M ≈ 79 m.</li>
+
+    <li>Evaluasi parameter umur pancuran s (s = 1 tepat di X_max).</li>
+
+    <li>Gunakan selisih waktu tiba antar stasiun permukaan untuk merekonstruksi arah sumber.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pion peluruhan ke muon dari awal sampai akhir: rumusan soal, penerapan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T pada pion peluruhan ke muon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pion peluruhan ke muon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pion peluruhan ke muon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika dua detektor permukaan berjarak d = 150 m terpicu dengan selisih waktu Δt = 250 ns, sudut miring pancuran terhadap vertikal adalah sin θ = cΔt/d = (0,3×250)/150 = 0,50 → θ = 30°! Latihan: hitung selisih waktu maksimum untuk d = 150 m.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada pion peluruhan ke muon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pion peluruhan ke muon") dan subbab berikutnya ("Bukti, data, dan contoh pendukung pion peluruhan ke muon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail simulasi detektor permukaan Pierre Auger tidak dirinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pion peluruhan ke muon" sebagai bekal masuk; tanpa bekal itu, pion peluruhan ke muon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pion peluruhan ke muon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pion peluruhan ke muon sebagai bahan mentahnya.</p>
+  <p>Melengkapi gambaran spasial pancuran udara. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pion peluruhan ke muon rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada pion peluruhan ke muon. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem peluruhan alfa menembus penghalang Coulomb (Gamow), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira seluruh jutaan partikel pancuran jatuh menumpuk di satu titik seluas beberapa meter saja.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung pion peluruhan ke muon</h3></summary>
+  <summary><h3>C. Cahaya fluoresensi nitrogen dan Cherenkov atmosfer</h3></summary>
+
+  <p><strong>Catatan:</strong> Membedakan dua mekanisme optik utama observasi pancuran: pendaran UV isotropik molekul N₂ (Auger/TA) dan kilatan Cherenkov sempit terarah (HESS/MAGIC/CTA).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pion peluruhan ke muon secara tepat dalam rangkaian besaran dan hubungan kunci pada pion peluruhan ke muon. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pion peluruhan ke muon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung sudut buka Cherenkov di udara (~1°) dan keuntungan pengamatan malam tanpa bulan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada pion peluruhan ke muon</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pion peluruhan ke muon pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Indeks bias udara permukaan laut: n − 1 ≈ 2,9×10⁻⁴ → θ_C ≈ 1,4°.</li>
+
+    <li>Cahaya fluoresensi N₂ dipancarkan isotropik pada pita 300–400 nm.</li>
+
+    <li>Hanya dapat diamati pada malam gelap cerah (duty cycle ~10–15%).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pion peluruhan ke muon sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — pion peluruhan ke muon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada pion peluruhan ke muon, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>cos θ_C = 1/(nβ) → θ_C ≈ √[2(n − 1)] ≈ 1,4° (di udara laut).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pion peluruhan ke muon diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pion peluruhan ke muon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung n − 1 atmosfer di ketinggian teleskop.</li>
+
+    <li>Evaluasi sudut kerucut Cherenkov θ_C ≈ √(2(n−1)).</li>
+
+    <li>Bandingkan sifat terarah Cherenkov vs isotropik fluoresensi N₂.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pion peluruhan ke muon dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada pion peluruhan ke muon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pion peluruhan ke muon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pion peluruhan ke muon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada teleskop gamma Cherenkov seperti HESS/CTA, pancuran foton gamma energi TeV membentuk citra elips sempit mengarah tepat ke sumber langit, sementara pancuran proton membentuk citra acak lebar yang mudah dibuang! Latihan: berapa θ_C di ketinggian gunung 4 km (ρ ≈ 0,6 ρ₀)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada pion peluruhan ke muon. Ruang subbab sebelumnya ("Mekanisme pion peluruhan ke muon langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pion peluruhan ke muon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rekonstruksi stereoskopik multi-teleskop dirujuk ke astrofisika gamma.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pion peluruhan ke muon langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pion peluruhan ke muon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pion peluruhan ke muon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pion peluruhan ke muon sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model pion peluruhan ke muon</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pion peluruhan ke muon secara tepat dalam rangkaian besaran dan hubungan kunci pada pion peluruhan ke muon. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pion peluruhan ke muon — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada pion peluruhan ke muon</li>
-    <li>Pokok kegagalan model pion peluruhan ke muon pada subbab ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pion peluruhan ke muon sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — pion peluruhan ke muon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada pion peluruhan ke muon, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pion peluruhan ke muon diringkas oleh pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pion peluruhan ke muon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pion peluruhan ke muon dari awal sampai akhir: rumusan soal, penerapan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam pada pion peluruhan ke muon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pion peluruhan ke muon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pion peluruhan ke muon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada pion peluruhan ke muon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pion peluruhan ke muon") dan subbab berikutnya ("Pertanyaan terbuka terkait pion peluruhan ke muon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pion peluruhan ke muon" sebagai bekal masuk; tanpa bekal itu, pion peluruhan ke muon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pion peluruhan ke muon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pion peluruhan ke muon sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait pion peluruhan ke muon</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pion peluruhan ke muon secara tepat dalam rangkaian besaran dan hubungan kunci pada pion peluruhan ke muon. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pion peluruhan ke muon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pion peluruhan ke muon dalam besaran dan hubungan kunci pada pion peluruhan ke muon</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pion peluruhan ke muon sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — pion peluruhan ke muon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada pion peluruhan ke muon, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pion peluruhan ke muon diringkas oleh pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pion peluruhan ke muon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pion peluruhan ke muon dari awal sampai akhir: rumusan soal, penerapan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu pada pion peluruhan ke muon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pion peluruhan ke muon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pion peluruhan ke muon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada pion peluruhan ke muon. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pion peluruhan ke muon") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pion peluruhan ke muon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pion peluruhan ke muon" sebagai bekal masuk; tanpa bekal itu, pion peluruhan ke muon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pion peluruhan ke muon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pion peluruhan ke muon sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang pion peluruhan ke muon</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pion peluruhan ke muon secara tepat dalam rangkaian besaran dan hubungan kunci pada pion peluruhan ke muon. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pion peluruhan ke muon dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pion peluruhan ke muon dalam besaran dan hubungan kunci pada pion peluruhan ke muon</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pion peluruhan ke muon, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (pion peluruhan ke muon) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada pion peluruhan ke muon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pion peluruhan ke muon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pion peluruhan ke muon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada pion peluruhan ke muon yang memuat pion peluruhan ke muon: diketahui dan ditanyakan ditulis lebih dulu, pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi diterapkan pada pion peluruhan ke muon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pion peluruhan ke muon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pion peluruhan ke muon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada pion peluruhan ke muon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pion peluruhan ke muon") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pion peluruhan ke muon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pion peluruhan ke muon" sebagai bekal masuk; tanpa bekal itu, pion peluruhan ke muon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pion peluruhan ke muon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan pion peluruhan ke muon</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pion peluruhan ke muon secara tepat dalam rangkaian besaran dan hubungan kunci pada pion peluruhan ke muon. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pion peluruhan ke muon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pion peluruhan ke muon dalam besaran dan hubungan kunci pada pion peluruhan ke muon</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pion peluruhan ke muon sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — pion peluruhan ke muon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada pion peluruhan ke muon. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pion peluruhan ke muon diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pion peluruhan ke muon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pion peluruhan ke muon dari awal sampai akhir: rumusan soal, penerapan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan pada pion peluruhan ke muon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pion peluruhan ke muon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pion peluruhan ke muon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada pion peluruhan ke muon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pion peluruhan ke muon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pion peluruhan ke muon" sebagai bekal masuk; tanpa bekal itu, pion peluruhan ke muon kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada pion peluruhan ke muon untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada pion peluruhan ke muon". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pion peluruhan ke muon sebagai bahan mentahnya.</p>
+  <p>Melengkapi teknik deteksi pancuran. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 15 &amp; Ch. 16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pion peluruhan ke muon rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada pion peluruhan ke muon. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem peluruhan alfa menembus penghalang Coulomb (Gamow), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira teleskop fluoresensi hanya peka terhadap cahaya yang menuju lurus ke arah cermin.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kandungan muon vs elektron untuk pemisahan gamma/hadron</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan mengapa rasio N_μ/N_e berperan penting memisahkan sinar gamma energi ultra-tinggi (miskin muon) dari latar belakang proton melimpah (kaya muon).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menilai penekanan latar belakang 10³–10⁴× lipat di observatorium LHAASO.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Pancuran gamma murni EM → hampir nol muon (N_μ hanya dari fotoproduksi lemah ~1%).</li>
+
+    <li>Pancuran proton/inti → kaya pion bermuatan sehingga melimpah muon.</li>
+
+    <li>Penemuan foton PeV (PeVatrons) oleh LHAASO.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kriteria pemisahan: rasio (N_μ / N_e) &lt; ambang ⇒ kandidat foton gamma.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Ukur jumlah total partikel permukaan (N_e) dan partikel penembus bawah tanah (N_μ).</li>
+
+    <li>Hitung rasio N_μ/N_e.</li>
+
+    <li>Tolak seluruh kejadian kaya muon sebagai sinar kosmik bermuatan.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada energi 1 PeV, sebuah pancuran proton melahirkan puluhan ribu muon sedangkan pancuran gamma hanya melahirkan beberapa ratus—memungkinkan LHAASO menekan latar proton lebih dari 99,99%! Latihan: mengapa detektor muon ditanam di bawah 2,5 m tanah?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan asal sumber PeVatron galaksi dirujuk ke astrofisika energi tinggi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 3D dan Bab 6A. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 15 &amp; LHAASO Collaboration.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sinar gamma tidak dapat membentuk muon sama sekali (padahal ada jalur fotoproduksi kecil).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Teka-teki kelebihan muon (Muon Puzzle) energi ultra-tinggi</h3></summary>
+
+  <p><strong>Catatan:</strong> Memaparkan salah satu masalah terbuka paling hangat fisika astropartikel: eksperimen Auger/TA mengukur ~30%–60% lebih banyak muon dibanding simulasi hadronik terbaik.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami bahwa ketidakpastian model interaksi forward-rapidity pada energi √s &gt; 100 TeV menjadi kandidat penyebab utama.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Energi pusat massa pancuran 10¹⁹ eV mencapai √s ≈ 140 TeV (10× di atas LHC!).</li>
+
+    <li>Model standar (EPOS-LHC, QGSJET-II) konsisten di energi rendah namun kurang memproduksi muon di EeV.</li>
+
+    <li>Peran penting data LHCf untuk menyetel model interaksi.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasio data/MC: R_μ ≈ 1,3–1,6 di atas 10¹⁸ eV.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Bandingkan jumlah muon terukur terhadap prediksi model hadronik terbaru.</li>
+
+    <li>Periksa evolusi rasio terhadap energi primer E₀.</li>
+
+    <li>Pahami implikasi terhadap penentuan komposisi proton vs besi.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Karena simulasi hadronik modern menaksir terlalu sedikit muon, penentuan komposisi di energi ultra-tinggi harus menyelaraskan kedua metode (kedalaman X_max vs jumlah muon N_μ)! Latihan: hitung √s untuk proton 10¹⁹ eV menumbuk proton diam (√s = √(2m_p E)).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Teori fisika baru (mis. pembentukan quark-gluon plasma awal) masih diteliti.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup rangkaian pancuran udara sebelum masuk perisai bawah tanah. <strong>Sumber:</strong> Albrecht et al. (2022) &amp; PDG.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka parameter interaksi proton di LHC (14 TeV) sudah tepat identik di energi Auger (140 TeV).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Parameter penentu dan sensitivitasnya pada pion peluruhan ke muon</h2></summary>
+<summary><h2>Bab 7: Muon Bawah Tanah, Rugi Energi Radiasi, dan Perisai Eksperimen</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sinar Kosmik dan Atmosfer: Produksi dan Interaksi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Astropartikel, Neutrino, dan Sinar Kosmik). Isi bab bergerak melalui besaran penentu dan hubungan dasar pion peluruhan ke muon; Mekanisme pion peluruhan ke muon langkah demi langkah; Batas keabsahan dan kegagalan model pion peluruhan ke muon; Salah tafsir yang lazim mengenai pion peluruhan ke muon. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada pion peluruhan ke muon sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Untuk melindungi detektor neutrino dan dark matter yang sangat peka, laboratorium dipasang jauh di dalam perut bumi memanfaatkan batuan sebagai perisai muon kosmik.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar pion peluruhan ke muon</h3></summary>
+  <summary><h3>A. Rugi energi total muon: ionisasi vs radiasi (−dE/dX = a + bE)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menurunkan persamaan rugi energi standar muon di dalam batuan yang memisahkan suku ionisasi hampir konstan (a) dari suku radiasi linier energi (bE).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pion peluruhan ke muon secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pion peluruhan ke muon. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pion peluruhan ke muon — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung energi kritis muon E_cμ = a/b ≈ 500–600 GeV di dalam batuan standar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada pion peluruhan ke muon</li>
-    <li>Pokok hubungan dasar pion peluruhan ke muon pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Suku a (ionisasi): ≈ 2,0–2,5 MeV / (g/cm²).</li>
+
+    <li>Suku b (bremsstrahlung + produksi pasangan + fotonuklir): ≈ 4×10⁻⁶ / (g/cm²).</li>
+
+    <li>Energi kritis batuan standar: E_cμ = a/b ≈ 500–600 GeV.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pion peluruhan ke muon, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Unsur istilah yang menyusunnya (pion peluruhan ke muon) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada pion peluruhan ke muon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>−dE/dX = a + b · E; a ≈ 2 MeV/(g cm⁻²), b ≈ 4×10⁻⁶ (g cm⁻²)⁻¹.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pion peluruhan ke muon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pion peluruhan ke muon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Tentukan koefisien a dan b sesuai jenis batuan atau air.</li>
+
+    <li>Bandingkan energi muon E terhadap energi kritis a/b.</li>
+
+    <li>Gunakan solusi eksponensial untuk menghitung jangkauan maksimum R(E).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada pion peluruhan ke muon yang memuat pion peluruhan ke muon: diketahui dan ditanyakan ditulis lebih dulu, pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T diterapkan pada pion peluruhan ke muon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pion peluruhan ke muon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pion peluruhan ke muon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada energi 100 GeV, ionisasi mendominasi penuh (~80%); namun pada energi 5 TeV, rugi radiasi (bE ≈ 20 MeV/(g/cm²)) sepuluh kali lebih kuat dari ionisasi—menyebabkan fluktuasi jangkauan yang sangat besar! Latihan: hitung energi kritis di dalam air (a ≈ 2,0, b ≈ 3,5×10⁻⁶).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada pion peluruhan ke muon. Ruang subbab berikutnya ("Mekanisme pion peluruhan ke muon langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rincian rumus bremsstrahlung Tsai/Kelner dirujuk ke PDG.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pion peluruhan ke muon meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada pion peluruhan ke muon. Ke depan, hasilnya diteruskan ke "Mekanisme pion peluruhan ke muon langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi dasar rumus hubungan kedalaman-energi Bab 7B. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 8 &amp; PDG.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pion peluruhan ke muon ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum peluruhan eksponensial; aktivitas dalam becquerel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan laju ionisasi konstan 2 MeV/(g/cm²) untuk menghitung jangkauan muon energi 10 TeV.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme pion peluruhan ke muon langkah demi langkah</h3></summary>
+  <summary><h3>B. Hubungan jangkauan-kedalaman dan energi minimum permukaan</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyelesaikan persamaan diferensial −dE/dX = a + bE untuk memperoleh energi permukaan minimum E_min(X) yang mampu menembus kedalaman batuan X.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pion peluruhan ke muon secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pion peluruhan ke muon. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pion peluruhan ke muon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung E_min untuk kedalaman 1 km air (1000 m.w.e.) hingga 4 km batuan (SNOLAB ~6000 m.w.e.).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme pion peluruhan ke muon langkah demi langkah dalam parameter penentu dan sensitivitasnya pada pion peluruhan ke muon</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Solusi eksponensial: E_min(X) = (a/b) [exp(bX) − 1].</li>
+
+    <li>Pada X = 1 km.w.e. (10⁵ g/cm²): E_min ≈ 250 GeV.</li>
+
+    <li>Pada X = 3 km.w.e. (3×10⁵ g/cm²): E_min ≈ 1,2 TeV; 6 km.w.e.: ~5 TeV.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pion peluruhan ke muon dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — peluruhan alfa menembus penghalang Coulomb (Gamow). Istilah penyusunnya — pion peluruhan ke muon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada pion peluruhan ke muon. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>E_min(X) = (a/b) [e^(bX) − 1]; 1 m.w.e. = 100 g/cm².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pion peluruhan ke muon bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pion peluruhan ke muon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Konversikan kedalaman vertikal h (m) dan kerapatan ρ (g/cm³) menjadi X = 100·ρ·h (g/cm²).</li>
+
+    <li>Evaluasi bX dan exp(bX) − 1.</li>
+
+    <li>Kalikan dengan energi kritis a/b ≈ 500 GeV untuk mendapatkan E_min.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada pion peluruhan ke muon diambil kasus yang memuat pion peluruhan ke muon, lalu pion peluruhan ke muon dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pion peluruhan ke muon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pion peluruhan ke muon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Laboratorium Gran Sasso (3800 m.w.e. = 3,8×10⁵ g/cm²) hanya dapat ditembus oleh muon yang lahir dengan energi di atas E_min ≈ 500 × (e¹·⁵² − 1) ≈ 1,8 TeV! Energi ekstrem ini menyaring habis &gt;99,9999% muon permukaan laut. Latihan: hitung E_min untuk terowongan sedalam 100 m batuan (ρ = 2,7 g/cm³).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada pion peluruhan ke muon. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pion peluruhan ke muon") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pion peluruhan ke muon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Efek straggling radiasi menaikkan sedikit probabilitas lolos di kedalaman ekstrem &gt; 8 km.w.e.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pion peluruhan ke muon" sebagai bekal masuk; tanpa bekal itu, pion peluruhan ke muon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pion peluruhan ke muon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada pion peluruhan ke muon dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjelaskan kurva fluks bawah tanah Bab 7C. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pion peluruhan ke muon, kekeliruan khas pembaca adalah tertukar antara pion peluruhan ke muon dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira kedalaman 1000 m air hanya memerlukan energi muon ~200 GeV secara linier untuk seluruh kedalaman.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model pion peluruhan ke muon</h3></summary>
+  <summary><h3>C. Kurva intensitas muon bawah tanah dan perbandingan laboratorium dunia</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan fluks muon terukur pada laboratorium bawah tanah utama dunia: WIPP, Soudan, Gran Sasso, Kamioka, Modane, dan SNOLAB.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pion peluruhan ke muon secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pion peluruhan ke muon. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pion peluruhan ke muon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menaksir laju muon total (m⁻²s⁻¹ atau m⁻²hari⁻¹) dari nilai kedalaman m.w.e.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada pion peluruhan ke muon</li>
-    <li>Pokok kegagalan model pion peluruhan ke muon pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Permukaan laut (0 m.w.e.): ~100 m⁻² s⁻¹.</li>
+
+    <li>Kamioka (~2700 m.w.e.): ~0,002 m⁻² s⁻¹ (~170 m⁻² hari⁻¹).</li>
+
+    <li>Gran Sasso (~3800 m.w.e.): ~0,0003 m⁻² s⁻¹ (~26 m⁻² hari⁻¹).</li>
+
+    <li>SNOLAB (~6000 m.w.e.): ~3×10⁻⁶ m⁻² s⁻¹ (~0,3 m⁻² hari⁻¹).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pion peluruhan ke muon, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Istilah penyusunnya — pion peluruhan ke muon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada pion peluruhan ke muon. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Penurunan kasar: ~1 orde besaran tiap tambahan 500–700 m.w.e.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pion peluruhan ke muon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pion peluruhan ke muon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Konversi ketebalan batuan ke kedalaman ekuivalen air m.w.e.</li>
+
+    <li>Baca atau hitung fluks terintegrasi terhadap sudut zenit.</li>
+
+    <li>Tentukan apakah masih diperlukan veto aktif tambahan untuk eksperimen target.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada pion peluruhan ke muon yang memuat pion peluruhan ke muon: diketahui dan ditanyakan ditulis lebih dulu, pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV diterapkan pada pion peluruhan ke muon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pion peluruhan ke muon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pion peluruhan ke muon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Di dalam SNOLAB (~6000 m.w.e.), sebuah detektor selebar 1 m² hanya dilewati sekitar satu buah muon setiap tiga hari! Kondisi hening luar biasa ini mutlak diperlukan bagi pencarian dark matter WIMP dan 0νββ. Latihan: urutkan Kamioka, Gran Sasso, dan SNOLAB dari paling dangkal ke paling dalam.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada pion peluruhan ke muon. Ruang subbab sebelumnya ("Mekanisme pion peluruhan ke muon langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pion peluruhan ke muon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perbedaan profil gunung (datar vs puncak runcing) turut mengubah distribusi sudut bawah tanah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pion peluruhan ke muon langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pion peluruhan ke muon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pion peluruhan ke muon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai pion peluruhan ke muon</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pion peluruhan ke muon secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pion peluruhan ke muon. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pion peluruhan ke muon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pion peluruhan ke muon dalam parameter penentu dan sensitivitasnya pada pion peluruhan ke muon</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pion peluruhan ke muon sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (pion peluruhan ke muon) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada pion peluruhan ke muon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pion peluruhan ke muon diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pion peluruhan ke muon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pion peluruhan ke muon dari awal sampai akhir: rumusan soal, penerapan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu pada pion peluruhan ke muon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pion peluruhan ke muon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pion peluruhan ke muon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada pion peluruhan ke muon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pion peluruhan ke muon") dan subbab berikutnya ("Sintesis sementara mengenai pion peluruhan ke muon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pion peluruhan ke muon" sebagai bekal masuk; tanpa bekal itu, pion peluruhan ke muon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pion peluruhan ke muon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pion peluruhan ke muon sebagai bahan mentahnya.</p>
+  <p>Melengkapi Bab 14E Blueprint Buku 12. <strong>Sumber:</strong> Mei &amp; Hime (2006), Phys. Rev. D 73, 053004 &amp; Gaisser et al. (2016), Ch. 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pion peluruhan ke muon rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada pion peluruhan ke muon. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem peluruhan alfa menembus penghalang Coulomb (Gamow), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyamakan kedalaman geometris (meter) tanpa mengalikan kerapatan batuan ρ (m.w.e.).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai pion peluruhan ke muon</h3></summary>
+  <summary><h3>D. Perisai pasif (timbal, tembaga, air) vs veto aktif (muon veto)</h3></summary>
+
+  <p><strong>Catatan:</strong> Membedakan fungsi perisai padat pasif untuk menahan gamma/neutron lingkungan dari sistem detektor veto aktif untuk menandai muon berenergi tinggi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pion peluruhan ke muon secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pion peluruhan ke muon. Pada akhir subbab, pembaca sanggup membedakan pion peluruhan ke muon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada pion peluruhan ke muon.</p>
+  <p>Menghitung mengapa perisai timbal yang terlalu tebal di permukaan laut justru dapat memperburuk latar belakang neutron!</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai pion peluruhan ke muon dalam parameter penentu dan sensitivitasnya pada pion peluruhan ke muon</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Perisai pasif: menahan sinar gamma batuan (⁴⁰K, U/Th) dan neutron termal.</li>
+
+    <li>Veto aktif: panel sintilator plastik atau tangki air Cherenkov untuk menolak sinyal muon tepat waktu.</li>
+
+    <li>Bahaya efek sekunder: muon menumbuk timbal memproduksi neutron spallation!</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pion peluruhan ke muon, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — pion peluruhan ke muon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada pion peluruhan ke muon, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Efisiensi penolakan veto khas: &gt; 99,9% untuk muon melintas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pion peluruhan ke muon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pion peluruhan ke muon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Pasang lapisan polietilen/air untuk memoderasi dan menangkap neutron lingkungan.</li>
+
+    <li>Tambahkan timbal tua rendah-radioaktif (ancient lead) atau tembaga untuk menahan gamma.</li>
+
+    <li>Kelilingi seluruh susunan dengan detektor veto aktif yang terhubung ke sistem trigger.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada pion peluruhan ke muon yang memuat pion peluruhan ke muon: diketahui dan ditanyakan ditulis lebih dulu, pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV diterapkan pada pion peluruhan ke muon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pion peluruhan ke muon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pion peluruhan ke muon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Timbal modern mengandung radioisotop ²¹⁰Pb (t₁/₂ = 22 tahun) sehingga eksperimen ultra-sensitif seperti CUORE memakai timbal kuno bangkai kapal Romawi yang sudah meluruh bersih selama 2000 tahun! Latihan: mengapa polietilen lebih baik dari timbal untuk menghentikan neutron cepat?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada pion peluruhan ke muon. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pion peluruhan ke muon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aspek dosimetri kesehatan di luar cakupan buku (bidang 05).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pion peluruhan ke muon" sebagai bekal masuk; tanpa bekal itu, pion peluruhan ke muon kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada pion peluruhan ke muon untuk dipakai pada bab berikutnya, "Mekanisme di balik muon flux di permukaan laut". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Prinsip rekayasa perlindungan eksperimen. <strong>Sumber:</strong> Mei &amp; Hime (2006) &amp; PDG.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menumpuk timbal tebal di permukaan tanah tanpa veto aktif sehingga meningkatkan produksi neutron sekunder.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Neutron spallation akibat muon di bawah tanah</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan mengapa sisa segelintir muon di kedalaman 3–4 km tetap berbahaya: mereka memiliki energi rata-rata sangat tinggi (200–400 GeV) yang memicu pancuran neutron.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menilai hubungan energi rata-rata muon ⟨E_μ⟩ terhadap hasil produksi neutron Y_n ∝ ⟨E_μ⟩^0,75.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Di permukaan: ⟨E_μ⟩ ≈ 4 GeV.</li>
+
+    <li>Di Gran Sasso (3800 m.w.e.): ⟨E_μ⟩ ≈ 270 GeV!</li>
+
+    <li>Hukum skala hasil neutron: Y_n ∝ E_μ^(0,74–0,79).</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Y_n(E_μ) ≈ a · E_μ^0,75 [neutron / (μ · g/cm²)].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Hitung energi rata-rata muon pada kedalaman bawah tanah target.</li>
+
+    <li>Evaluasi peningkatan hasil neutron per muon akibat energi ratusan GeV.</li>
+
+    <li>Pasang tangki air besar di sekeliling detektor inti (seperti XENONnT/LEGEND) untuk meredam neutron tersebut.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Walaupun laju muon di Gran Sasso sejuta kali lebih kecil dibanding permukaan, tiap muon yang lolos membawa energi rata-rata ~270 GeV sehingga melahirkan neutron berenergi hingga ratusan MeV yang mampu menembus beberapa meter batuan! Latihan: berapa rasio Y_n pada 270 GeV dibanding 4 GeV?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Kaitan langsung produksi ⁹Li/⁸He diulas pada Blueprint Buku 13 Bab 7D.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup rangkaian perisai bawah tanah. <strong>Sumber:</strong> Mei &amp; Hime (2006), Phys. Rev. D 73, 053004.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira muon bawah tanah memiliki energi rata-rata rendah 4 GeV sama seperti di permukaan laut.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Mekanisme di balik muon flux di permukaan laut</h2></summary>
+<summary><h2>Bab 8: Radiografi Muon (Muography) dan Aplikasi Praktis</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Sinar Kosmik dan Atmosfer: Produksi dan Interaksi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Astropartikel, Neutrino, dan Sinar Kosmik). Isi bab bergerak melalui pengertian muon flux di permukaan laut dan kedudukannya dalam bab ini; Mekanisme muon flux di permukaan laut langkah demi langkah; Bukti, data, dan contoh pendukung muon flux di permukaan laut; Penerapan muon flux di permukaan laut pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik muon flux di permukaan laut sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Pemanfaatan sifat tembus luar biasa muon kosmik sebagai &#x27;sinar-X raksasa alami&#x27; untuk memetakan isi dalam gunung berapi, piramida, dan kontainer kargo.</p>
 
   <details>
-  <summary><h3>A. Pengertian muon flux di permukaan laut dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Prinsip transmisi muografi atenuasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan bagaimana mengukur penurunan laju muon pada berbagai arah sudut θ, φ memetakan rapat kolom rata-rata X(θ, φ) = ∫ρ dl di dalam objek masif.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian mekanisme di balik muon flux di permukaan laut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok muon flux di permukaan laut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung sensitivitas perubahan ketebalan/kerapatan untuk mendeteksi rongga tersembunyi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian muon flux di permukaan laut dalam mekanisme di balik muon flux di permukaan laut</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Kalibrasi awal: ukur fluks langit terbuka pada arah sudut sama.</li>
+
+    <li>Bandingkan terhadap fluks setelah melewati gunung berapi atau bangunan.</li>
+
+    <li>Resolusi spasial dapat mencapai beberapa meter pada objek ratusan meter.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti muon flux di permukaan laut sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — muon flux di permukaan laut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik muon flux di permukaan laut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>T(θ, φ) = I_objek(θ, φ) / I_terbuka(θ, φ) → ∫ ρ(l) dl.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur muon flux di permukaan laut diringkas oleh pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi muon flux di permukaan laut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Arahkan teleskop muon (susunan panel sintilator) pada sudut miring menembus target.</li>
+
+    <li>Catat rasio transmisi selama berminggu-minggu hingga berbulan-bulan.</li>
+
+    <li>Bandingkan dengan simulasi geologi untuk menemukan daerah anomali berkerapatan rendah (rongga!).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus muon flux di permukaan laut dari awal sampai akhir: rumusan soal, penerapan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit pada muon flux di permukaan laut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data muon flux di permukaan laut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang muon flux di permukaan laut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Teknik muografi berhasil menemukan rongga besar tersembunyi sepanjang 30 m (&#x27;ScanPyramids Big Void&#x27;) tepat di atas Galeri Besar Piramida Khufu di Mesir tanpa mengebor satu batu pun! Latihan: mengapa objek miring dekat horison sangat bermanfaat bagi muografi?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik muon flux di permukaan laut. Ruang subbab berikutnya ("Mekanisme muon flux di permukaan laut langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rincian algoritma tomografi 3D dirujuk ke geofisika terapan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, muon flux di permukaan laut meletakkan bekal bagi seluruh rangkaian mekanisme di balik muon flux di permukaan laut. Ke depan, hasilnya diteruskan ke "Mekanisme muon flux di permukaan laut langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil muon flux di permukaan laut sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme muon flux di permukaan laut langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian mekanisme di balik muon flux di permukaan laut. Pada akhir subbab, pembaca sanggup membedakan muon flux di permukaan laut dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik muon flux di permukaan laut.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme muon flux di permukaan laut langkah demi langkah dalam mekanisme di balik muon flux di permukaan laut</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah muon flux di permukaan laut, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — muon flux di permukaan laut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik muon flux di permukaan laut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks muon flux di permukaan laut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada muon flux di permukaan laut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik muon flux di permukaan laut yang memuat muon flux di permukaan laut: diketahui dan ditanyakan ditulis lebih dulu, pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu diterapkan pada muon flux di permukaan laut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada muon flux di permukaan laut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada muon flux di permukaan laut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik muon flux di permukaan laut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian muon flux di permukaan laut dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian muon flux di permukaan laut dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Aplikasi langsung kurva atenuasi Bab 7B. <strong>Sumber:</strong> Morishima et al. (2017), Nature 552, 386 &amp; Tanaka (2014).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada muon flux di permukaan laut ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira muografi bekerja cepat seperti foto rontgen medis beberapa detik.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung muon flux di permukaan laut</h3></summary>
+  <summary><h3>B. Tomografi hamburan Coulomb berganda (MCS) untuk keamanan kargo</h3></summary>
+
+  <p><strong>Catatan:</strong> Membedakan muografi atenuasi (objek besar) dari muografi hamburan sudut (objek kecil bermassa jenis tinggi seperti uranium/timbal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian mekanisme di balik muon flux di permukaan laut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok muon flux di permukaan laut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung sudut hamburan RMS θ_0 ∝ Z / (pβ) untuk membedakan baja dari bahan nuklir berat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam mekanisme di balik muon flux di permukaan laut</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung muon flux di permukaan laut pada subbab ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Rumus Highland: θ_0 = (13,6 MeV / (βcp)) · √(x/X₀).</li>
+
+    <li>Panjang radiasi X₀ sangat pendek pada bahan Z tinggi (U: 0,32 cm, Pb: 0,56 cm vs Fe: 1,76 cm!).</li>
+
+    <li>Deteksi pasif tanpa memancarkan radiasi buatan berbahaya.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah muon flux di permukaan laut, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — muon flux di permukaan laut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik muon flux di permukaan laut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>θ_0 ≈ (13,6 MeV / E_μ) · √(x / X₀) rad.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks muon flux di permukaan laut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada muon flux di permukaan laut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Pasang pelacak muon di atas dan di bawah kontainer kargo.</li>
+
+    <li>Ukur selisih sudut datang dan keluar Δθ tiap muon.</li>
+
+    <li>Petakan titik konsentrasi hamburan besar sebagai kandidat material Z tinggi.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik muon flux di permukaan laut yang memuat muon flux di permukaan laut: diketahui dan ditanyakan ditulis lebih dulu, pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T diterapkan pada muon flux di permukaan laut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada muon flux di permukaan laut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada muon flux di permukaan laut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Muon berenergi 3 GeV yang menembus blok 10 cm mengalami hamburan RMS sebesar ~11 mrad pada besi (Fe), namun melompat tajam ke ~25 mrad pada uranium (U)—membuat penyelundupan bahan nuklir tersembunyi langsung menyala terang di citra 3D! Latihan: hitung perbandingan θ₀ antara Pb (X₀ = 0,56 cm) dan Al (X₀ = 8,9 cm).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik muon flux di permukaan laut. Ruang subbab sebelumnya ("Mekanisme muon flux di permukaan laut langkah demi langkah") dan subbab berikutnya ("Penerapan muon flux di permukaan laut pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup pembahasan standar kesehatan radiasi kargo (bidang 05).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme muon flux di permukaan laut langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan muon flux di permukaan laut pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan muon flux di permukaan laut pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian mekanisme di balik muon flux di permukaan laut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil muon flux di permukaan laut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan muon flux di permukaan laut pada kasus nyata dalam mekanisme di balik muon flux di permukaan laut</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: muon flux di permukaan laut dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — muon flux di permukaan laut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik muon flux di permukaan laut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada muon flux di permukaan laut bertumpu pada pakem cabang ini: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal muon flux di permukaan laut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik muon flux di permukaan laut diambil kasus yang memuat muon flux di permukaan laut, lalu muon flux di permukaan laut dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data muon flux di permukaan laut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga muon flux di permukaan laut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik muon flux di permukaan laut. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung muon flux di permukaan laut") dan subbab berikutnya ("Batas keabsahan dan kegagalan model muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung muon flux di permukaan laut" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan mekanisme di balik muon flux di permukaan laut dengan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi Bab 8A. <strong>Sumber:</strong> PDG (Review of Particle Physics — Passage of Particles).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada muon flux di permukaan laut, kekeliruan khas pembaca adalah tertukar antara muon flux di permukaan laut dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira muografi hamburan membutuhkan objek sebesar gunung untuk dapat bekerja.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model muon flux di permukaan laut</h3></summary>
+  <summary><h3>C. Pemantauan kubah magma gunung berapi aktif</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana teleskop muon memantau perubahan kerapatan saluran kawah (conduit) gunung berapi dari jarak aman beberapa kilometer.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian mekanisme di balik muon flux di permukaan laut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai muon flux di permukaan laut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menilai waktu integrasi data vs kecepatan pergerakan magma.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik muon flux di permukaan laut</li>
-    <li>Pokok kegagalan model muon flux di permukaan laut pada subbab ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Perbedaan kerapatan magma padat (~2,5 g/cm³) vs gas/rongga (~0,5 g/cm³).</li>
+
+    <li>Diterapkan aktif di Sakurajima, Vesuvius, Etna, dan Merapi.</li>
+
+    <li>Integrasi data dengan seismograf dan deformasi GPS.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah muon flux di permukaan laut, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — muon flux di permukaan laut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik muon flux di permukaan laut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>ΔX / X ≈ Δρ / ρ sepanjang lintasan kawah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks muon flux di permukaan laut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada muon flux di permukaan laut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Tempatkan detektor terlindung di lereng luar gunung berapi menghadap kawah.</li>
+
+    <li>Rekam fluks harian/mingguan pada arah menuju saluran magma.</li>
+
+    <li>Deteksi kenaikan fluks muon sebagai tanda naiknya kolom gas atau rongga kosong.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik muon flux di permukaan laut yang memuat muon flux di permukaan laut: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit diterapkan pada muon flux di permukaan laut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada muon flux di permukaan laut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada muon flux di permukaan laut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Di Gunung Sakurajima (Jepang), muografi mendeteksi pengosongan dan pengisian ulang magma sebelum beberapa erupsi eksplosif—memberi lapisan peringatan dini tambahan yang melengkapi seismometer! Latihan: mengapa detektor harus memiliki dua atau lebih bidang pelacak untuk menolak partikel latar?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik muon flux di permukaan laut. Ruang subbab sebelumnya ("Penerapan muon flux di permukaan laut pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan mekanika letusan vulkanik berada pada geologi/geofisika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan muon flux di permukaan laut pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem peluruhan alfa menembus penghalang Coulomb (Gamow) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Aplikasi nyata fisika sinar kosmik. <strong>Sumber:</strong> Tanaka (2014) &amp; Gaisser et al. (2016), Ch. 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira muografi mampu memotret suhu magma secara langsung.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut</h3></summary>
+  <summary><h3>D. Penanggalan kosmogenik permukaan bumi (¹⁰Be, ¹⁴C, ²⁶Al)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan secara singkat bagaimana sisa neutron dan proton sekunder sinar kosmik membentuk isotop radioaktif langka langsung di dalam kristal batuan permukaan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian mekanisme di balik muon flux di permukaan laut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok muon flux di permukaan laut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung hubungan ketebalan erosi dan umur paparan batuan dari kelimpahan isotop kosmogenik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam muon flux di permukaan laut dalam mekanisme di balik muon flux di permukaan laut</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Produksi ¹⁴C di atmosfer dari n + ¹⁴N → ¹⁴C + p.</li>
+
+    <li>Produksi ¹⁰Be in-situ di kristal kuarsa permukaan untuk menanggalkan gletser.</li>
+
+    <li>Variasi laju produksi terhadap ketinggian dan lintang geomagnetik.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: muon flux di permukaan laut dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (muon flux di permukaan laut) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik muon flux di permukaan laut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>N(t) = (P / λ) [1 − exp(−λ t)] (bila erosi diabaikan).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada muon flux di permukaan laut bertumpu pada pakem cabang ini: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal muon flux di permukaan laut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Ukur rasio isotop kosmogenik di sampel memakai Accelerator Mass Spectrometry (AMS).</li>
+
+    <li>Hitung laju produksi lokal P terkoreksi ketinggian dan cutoff lintang.</li>
+
+    <li>Selesaikan untuk umur paparan batuan t.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik muon flux di permukaan laut diambil kasus yang memuat muon flux di permukaan laut, lalu muon flux di permukaan laut dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data muon flux di permukaan laut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga muon flux di permukaan laut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Laju produksi ¹⁰Be di permukaan laut hanya ~4 atom per gram kuarsa per tahun, namun melonjak lebih dari 10× lipat di puncak pegunungan tinggi (4000 m) akibat tipisnya perisai atmosfer! Latihan: mengapa umur paruh ¹⁴C (5730 tahun) hanya cocok untuk penanggalan &lt; 50.000 tahun?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik muon flux di permukaan laut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model muon flux di permukaan laut") dan subbab berikutnya ("Sintesis sementara mengenai muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail kimia pemurnian kuarsa AMS berada pada bidang geokronologi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model muon flux di permukaan laut" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan mekanisme di balik muon flux di permukaan laut dengan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan dampak kimia atmosfer dari kaskade hadronik Bab 3. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira ¹⁴C berasal dari cahaya UV Matahari alih-alih neutron sekunder sinar kosmik.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai muon flux di permukaan laut</h3></summary>
+  <summary><h3>E. Keterbatasan efek latar dan optimasi teleskop muon portabel</h3></summary>
+
+  <p><strong>Catatan:</strong> Merangkum tantangan teknis praktis seperti partikel melaju ke belakang, variasi suhu, dan konsumsi daya lapangan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian mekanisme di balik muon flux di permukaan laut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai muon flux di permukaan laut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memahami pentingnya lapisan ketiga/empat serta pelat timbal tipis pembuang elektron lunak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai muon flux di permukaan laut dalam mekanisme di balik muon flux di permukaan laut</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Penggunaan pelat absorber baja/timbal 5 cm di antara panel sintilator untuk membuang komponen EM lunak.</li>
+
+    <li>Metode waktu terbang (Time-of-Flight) untuk membedakan muon naik vs turun.</li>
+
+    <li>Stabilitas sumber daya panel surya untuk lokasi gunung terpencil.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: muon flux di permukaan laut dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — muon flux di permukaan laut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik muon flux di permukaan laut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Resolusi sudut teleskop: Δθ ≈ p / d (p = ukuran strip sintilator, d = jarak antar bidang).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada muon flux di permukaan laut bertumpu pada pakem cabang ini: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal muon flux di permukaan laut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Pilih ukuran strip sintilator p dan jarak pisah d untuk mendapatkan Δθ target.</li>
+
+    <li>Sisipkan pelat timbal tipis guna menahan pancuran elektron berenergi rendah.</li>
+
+    <li>Verifikasi kestabilan laju hitung terhadap perubahan suhu siang-malam.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik muon flux di permukaan laut diambil kasus yang memuat muon flux di permukaan laut, lalu muon flux di permukaan laut dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data muon flux di permukaan laut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga muon flux di permukaan laut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk mendapatkan resolusi sudut 20 mrad (~1,1°), jika lebar strip sintilator p = 2 cm, maka kedua bidang pelacak cukup dipisahkan sejauh d = 2 cm / 0,02 = 1,0 m—ringkas dan mudah diangkut ke lereng gunung! Latihan: berapa Δθ bila p = 1 cm dan d = 50 cm?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik muon flux di permukaan laut. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail elektronika pembacaan SiPM di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik muon flux di permukaan laut untuk dipakai pada bab berikutnya, "Model teoretis untuk produksi pion/kaon dari sinar kosmik". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan mekanisme di balik muon flux di permukaan laut dengan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup rangkaian aplikasi praktis sinar kosmik. <strong>Sumber:</strong> Tanaka (2014) &amp; PDG.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengoperasikan teleskop muon dua-lapis tipis tanpa pelat absorber sehingga penuh pemicuan elektron lunak.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Model teoretis untuk produksi pion/kaon dari sinar kosmik</h2></summary>
+<summary><h2>Bab 9: Instrumen Deteksi Sinar Kosmik &amp; Detektor Muon Sederhana</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sinar Kosmik dan Atmosfer: Produksi dan Interaksi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Astropartikel, Neutrino, dan Sinar Kosmik). Isi bab bergerak melalui pengertian produksi pion/kaon dari sinar kosmik dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung produksi pion/kaon dari sinar kosmik; Batas keabsahan dan kegagalan model produksi pion/kaon dari sinar kosmik; Sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk produksi pion/kaon dari sinar kosmik sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Tinjauan praktis teknologi utama pengukur fluks sinar kosmik: sintilator plastik + SiPM, ruang kabut, dan pengukur neutron atmosfer.</p>
 
   <details>
-  <summary><h3>A. Pengertian produksi pion/kaon dari sinar kosmik dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Prinsip kerja sintilator plastik dan koinsidensi dua panel</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana melapisi dua panel sintilator berjarak vertikal memotong drastis pemicuan palsu kebisingan elektronik dan radioaktivitas ruang.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian model teoretis untuk produksi pion/kaon dari sinar kosmik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai produksi pion/kaon dari sinar kosmik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung rasio sinyal muon terhadap pemicuan kebetulan dua panel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian produksi pion/kaon dari sinar kosmik dalam model teoretis untuk produksi pion/kaon dari sinar kosmik</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Penangkapan cahaya biru oleh Silicon Photomultiplier (SiPM).</li>
+
+    <li>Jendela koinsidensi elektronik Δt ≈ 20–50 ns.</li>
+
+    <li>Laju acak R_acc = R₁·R₂·Δt jatuh jauh di bawah 10⁻⁵ Hz.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: produksi pion/kaon dari sinar kosmik dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — produksi pion/kaon dari sinar kosmik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk produksi pion/kaon dari sinar kosmik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>R_acc = 2 R₁ R₂ Δt (untuk R₁ = R₂ = 100 Hz, Δt = 50 ns → R_acc = 10⁻³ Hz).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada produksi pion/kaon dari sinar kosmik bertumpu pada pakem cabang ini: peluruhan alfa menembus penghalang Coulomb (Gamow). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal produksi pion/kaon dari sinar kosmik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Setel ambang diskriminator kedua panel di atas puncak kebisingan termal.</li>
+
+    <li>Hubungkan kedua keluaran ke gerbang logika AND koinsidensi.</li>
+
+    <li>Verifikasi perubahan laju hitung saat jarak vertikal antar panel diperbesar (perubahan sudut terima!).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk produksi pion/kaon dari sinar kosmik diambil kasus yang memuat produksi pion/kaon dari sinar kosmik, lalu produksi pion/kaon dari sinar kosmik dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data produksi pion/kaon dari sinar kosmik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga produksi pion/kaon dari sinar kosmik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dengan laju panel tunggal 50 Hz dan jendela koinsidensi 50 ns, kebetulan acak hanya muncul sekali setiap 4000 detik (&lt; 1/jam!) dibandingkan ~100 muon sejati setiap menit—sinyal luar biasa bersih! Latihan: bagaimana laju hitung berubah jika kedua panel disusun vertikal menyamping (horizontal direction)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk produksi pion/kaon dari sinar kosmik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas skematik PCB analog penguat cepat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, produksi pion/kaon dari sinar kosmik meletakkan bekal bagi seluruh rangkaian model teoretis untuk produksi pion/kaon dari sinar kosmik. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan model teoretis untuk produksi pion/kaon dari sinar kosmik dengan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung produksi pion/kaon dari sinar kosmik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian model teoretis untuk produksi pion/kaon dari sinar kosmik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok produksi pion/kaon dari sinar kosmik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk produksi pion/kaon dari sinar kosmik</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung produksi pion/kaon dari sinar kosmik pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti produksi pion/kaon dari sinar kosmik sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — produksi pion/kaon dari sinar kosmik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk produksi pion/kaon dari sinar kosmik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur produksi pion/kaon dari sinar kosmik diringkas oleh pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi produksi pion/kaon dari sinar kosmik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus produksi pion/kaon dari sinar kosmik dari awal sampai akhir: rumusan soal, penerapan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan pada produksi pion/kaon dari sinar kosmik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data produksi pion/kaon dari sinar kosmik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang produksi pion/kaon dari sinar kosmik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk produksi pion/kaon dari sinar kosmik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian produksi pion/kaon dari sinar kosmik dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian produksi pion/kaon dari sinar kosmik dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil produksi pion/kaon dari sinar kosmik sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model produksi pion/kaon dari sinar kosmik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian model teoretis untuk produksi pion/kaon dari sinar kosmik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil produksi pion/kaon dari sinar kosmik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk produksi pion/kaon dari sinar kosmik</li>
-    <li>Pokok kegagalan model produksi pion/kaon dari sinar kosmik pada subbab ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: produksi pion/kaon dari sinar kosmik dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — produksi pion/kaon dari sinar kosmik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk produksi pion/kaon dari sinar kosmik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada produksi pion/kaon dari sinar kosmik bertumpu pada pakem cabang ini: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal produksi pion/kaon dari sinar kosmik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk produksi pion/kaon dari sinar kosmik diambil kasus yang memuat produksi pion/kaon dari sinar kosmik, lalu produksi pion/kaon dari sinar kosmik dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data produksi pion/kaon dari sinar kosmik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga produksi pion/kaon dari sinar kosmik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk produksi pion/kaon dari sinar kosmik. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung produksi pion/kaon dari sinar kosmik") dan subbab berikutnya ("Sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung produksi pion/kaon dari sinar kosmik" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan model teoretis untuk produksi pion/kaon dari sinar kosmik dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian model teoretis untuk produksi pion/kaon dari sinar kosmik. Pada akhir subbab, pembaca sanggup membedakan produksi pion/kaon dari sinar kosmik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk produksi pion/kaon dari sinar kosmik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik dalam model teoretis untuk produksi pion/kaon dari sinar kosmik</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah produksi pion/kaon dari sinar kosmik, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — produksi pion/kaon dari sinar kosmik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk produksi pion/kaon dari sinar kosmik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks produksi pion/kaon dari sinar kosmik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada produksi pion/kaon dari sinar kosmik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk produksi pion/kaon dari sinar kosmik yang memuat produksi pion/kaon dari sinar kosmik: diketahui dan ditanyakan ditulis lebih dulu, pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV diterapkan pada produksi pion/kaon dari sinar kosmik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada produksi pion/kaon dari sinar kosmik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada produksi pion/kaon dari sinar kosmik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk produksi pion/kaon dari sinar kosmik. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model produksi pion/kaon dari sinar kosmik") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model produksi pion/kaon dari sinar kosmik" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan produksi pion/kaon dari sinar kosmik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian model teoretis untuk produksi pion/kaon dari sinar kosmik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil produksi pion/kaon dari sinar kosmik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan produksi pion/kaon dari sinar kosmik dalam model teoretis untuk produksi pion/kaon dari sinar kosmik</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah produksi pion/kaon dari sinar kosmik, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (produksi pion/kaon dari sinar kosmik) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk produksi pion/kaon dari sinar kosmik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks produksi pion/kaon dari sinar kosmik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada produksi pion/kaon dari sinar kosmik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk produksi pion/kaon dari sinar kosmik yang memuat produksi pion/kaon dari sinar kosmik: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta diterapkan pada produksi pion/kaon dari sinar kosmik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada produksi pion/kaon dari sinar kosmik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada produksi pion/kaon dari sinar kosmik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk produksi pion/kaon dari sinar kosmik. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk produksi pion/kaon dari sinar kosmik untuk dipakai pada bab berikutnya, "Pion peluruhan ke muon". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menunjang praktikum universitas Bab 4D. <strong>Sumber:</strong> PDG (Particle Detectors) &amp; Leo (1994).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada produksi pion/kaon dari sinar kosmik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghitung laju sinar kosmik hanya dengan satu panel tunggal yang tercemar sinar gamma dinding.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Monitor neutron (NM64) dan pemantauan cuaca antariksa</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan jaringan global monitor neutron permukaan bumi yang melacak modulasi matahari dan peristiwa peningkatan ground-level enhancement (GLE).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan mengapa monitor neutron paling peka pada energi primer ~1–20 GeV.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Target timbal (produksi neutron ganda) dikelilingi moderator polietilen dan tabung ³He/BF₃.</li>
+
+    <li>Jaringan stasiun global (Oulu, Rome, Jang Bogo) dengan cutoff rigiditas berbeda.</li>
+
+    <li>Deteksi langsung badai partikel energi tinggi Matahari (SEP).</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Energi tanggap efektif NM64: ~1–15 GV (bergantung cutoff lokasi).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Bandingkan laju hitung stasiun kutub (cutoff ~0,8 GV) vs ekuator (~15 GV).</li>
+
+    <li>Amati penurunan tiba-tiba beberapa % saat Forbush decrease.</li>
+
+    <li>Tandai lonjakan tajam sebagai peristiwa GLE (badai proton surya).</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jaringan monitor neutron Oulu di Finlandia (cutoff 0,8 GV) telah beroperasi kontinu sejak 1964—menjadi catatan paling panjang di bumi untuk memantau dinamika perisai matahari terhadap sinar kosmik galaksi! Latihan: mengapa stasiun di ketinggian gunung mencatat laju jauh lebih tinggi?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan dampak radiasi terhadap navigasi satelit berada di teknik antariksa.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Bab 1E. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira monitor neutron mendeteksi langsung neutron primer dari luar angkasa (neutron bebas meluruh dalam 15 menit!).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Detektor permukaan raksasa: Pierre Auger &amp; Telescope Array</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan konsep desain detektor hibrida yang menggabungkan ribuan tangki air Cherenkov permukaan dengan teleskop fluoresensi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami kebutuhan luas cakupan 3000 km² akibat jarangnya fluks sinar kosmik 10²⁰ eV (~1 partikel/km²/abad!).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Auger (Argentina): 1660 tangki air Cherenkov tersebar di area 3000 km².</li>
+
+    <li>Telescope Array (Utah): 507 sintilator permukaan + teleskop fluoresensi.</li>
+
+    <li>Kalibrasi silang energi absolut menggunakan teleskop fluoresensi.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fluks pada E = 10²⁰ eV ≈ 1 partikel / (km² · abad).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Hitung jumlah kejadian tahunan untuk luas area A = 3000 km².</li>
+
+    <li>Bandingkan efisiensi waktu hidup (duty cycle) detektor permukaan (~100%) vs fluoresensi (~15%).</li>
+
+    <li>Gunakan metode hibrida untuk memangkas galat skala energi.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk merekam hanya ~30 partikel berenergi 10²⁰ eV setiap tahun, diperlukan detektor raksasa seluas satu kota metropolitan besar (~3000 km²)! Latihan: hitung luas area yang dibutuhkan jika ingin mencatat 100 kejadian/tahun pada fluks tersebut.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Detail astronomi sumber AGN/starburst berada di astrofisika energi tinggi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Bab 1B dan Bab 6. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 17 &amp; PDG.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka sebuah detektor seukuran laboratorium kampus dapat menangkap sinar kosmik 10²⁰ eV.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pengukuran sinar kosmik di luar angkasa (AMS-02 &amp; DAMPE)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan keunggulan menempatkan spektrometer magnetik di atas atmosfer (Stasiun Luar Angkasa ISS) untuk mengukur langsung komposisi dan antimateri primer.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami penemuan kelebihan positron energi tinggi di atas 10 GeV sebagai kandidat astrofisika pulsar atau dark matter.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>AMS-02: magnet permanen kuat, mencatat &gt; 200 miliar sinar kosmik primer.</li>
+
+    <li>Pengukuran presisi rasio boron/karbon (B/C) untuk mengunci waktu tinggal di galaksi.</li>
+
+    <li>Bebas dari distorsi interaksi hadronik atmosfer.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasio B/C ∝ E^(−δ) (δ ≈ 0,3–0,5, menunjukkan difusi galaksi).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Ukur kekakuan magnetik R dan tanda muatan partikel dari arah lengkungan jejak.</li>
+
+    <li>Hitung rasio partikel sekunder/primer (mis. B/C atau e⁺/(e⁺+e⁻)).</li>
+
+    <li>Tafsirkan waktu tinggal difusi sinar kosmik di dalam cakram Bima Sakti (~10⁷ tahun).</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Penurunan tajam rasio boron-ke-karbon seiring naiknya energi membuktikan bahwa sinar kosmik berenergi tinggi lebih cepat lolos keluar dari medan magnet galaksi kita! Latihan: mengapa boron tergolong inti sekunder sedangkan karbon primer?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan detail interpretasi dark matter pada positron berlebih masih diperdebatkan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup rangkaian eksperimen langsung primer. <strong>Sumber:</strong> PDG (Cosmic Rays) &amp; Gaisser et al. (2016), Ch. 9.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira seluruh positron di sinar kosmik berasal dari ledakan bintang biasa tanpa komponen sekunder.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pencegahan interferensi latar lingkungan dan kalibrasi waktu</h3></summary>
+
+  <p><strong>Catatan:</strong> Merangkum standar praktis verifikasi eksperimen sinar kosmik agar data stabil terhadap suhu, tekanan udara, dan gangguan listrik.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung koefisien koreksi barometrik terhadap laju hitung permukaan laut.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Kenaikan tekanan udara 1 hPa menambah massa kolom atmosfer 1 g/cm² → menurunkan laju muon!</li>
+
+    <li>Koefisien barometrik khas muon permukaan: ≈ −0,15% hingga −0,20% per hPa.</li>
+
+    <li>Koreksi suhu stratosfer penting untuk muon bawah tanah energi tinggi.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>R_corr = R_meas · exp[β_baro · (P − P₀)].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Catat tekanan barometer lokal P (hPa) bersamaan dengan laju hitung muon.</li>
+
+    <li>Lakukan regresi linier ln(R) terhadap ΔP untuk mengekstrak koefisien β_baro.</li>
+
+    <li>Koreksi data mentah ke tekanan standar 1013,25 hPa.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Saat tekanan udara naik sebesar +20 hPa (perubahan cuaca biasa), laju muon di permukaan laut turun sekitar ~3%–4% semata-mata karena tambahan massa udara di atas kepala! Latihan: hitung perubahan laju neutron bila koefisien barometriknya −0,7% per hPa.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Detail koreksi musiman bawah tanah IceCube dirujuk ke Gaisser et al. Ch. 6.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi verifikasi eksperimen laboratorium. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menafsirkan penurunan laju muon akibat badai tekanan tinggi sebagai aktivitas badai Matahari.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Pion peluruhan ke muon</h2></summary>
+<summary><h2>Bab 10: Dua Studi Kasus Perhitungan Kaskade &amp; Perisai Lengkap</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Sinar Kosmik dan Atmosfer: Produksi dan Interaksi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Astropartikel, Neutrino, dan Sinar Kosmik). Isi bab bergerak melalui besaran penentu dan hubungan dasar pion peluruhan ke muon; Bukti, data, dan contoh pendukung pion peluruhan ke muon; Pertanyaan terbuka terkait pion peluruhan ke muon; Perbandingan dengan pendekatan lain dalam pion peluruhan ke muon. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pion peluruhan ke muon sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mendemonstrasikan alur penyelesaian menyeluruh dua soal klasik: taksiran energi kritis &amp; fluks muon Gaisser, serta perhitungan kedalaman perisai bawah tanah.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar pion peluruhan ke muon</h3></summary>
+  <summary><h3>A. Studi Kasus 1: Perhitungan lengkap fluks muon pada E = 100 GeV</h3></summary>
+
+  <p><strong>Catatan:</strong> Menerapkan rumus Gaisser di E_μ = 100 GeV untuk membandingkan arah vertikal (θ = 0°) terhadap miring (θ = 60°).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pion peluruhan ke muon secara tepat dalam rangkaian pion peluruhan ke muon. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pion peluruhan ke muon — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memverifikasi fenomena penguatan sudut miring (sec θ) di energi tinggi akibat meningkatnya energi kritis pion.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam pion peluruhan ke muon</li>
-    <li>Pokok hubungan dasar pion peluruhan ke muon pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Input: E_μ = 100 GeV; faktor depan 0,14 × 100^(−2,7) = 5,57×10⁻⁷.</li>
+
+    <li>Vertikal (cos θ = 1): pion = 0,511, kaon = 0,048 → total ≈ 3,11×10⁻⁷.</li>
+
+    <li>Miring 60° (cos θ = 0,5): pion = 0,676, kaon = 0,051 → total ≈ 4,05×10⁻⁷.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pion peluruhan ke muon, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — pion peluruhan ke muon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pion peluruhan ke muon, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>dN/(dE dΩ) = 0,14 E^(−2,7) [1/(1 + 1,1E cos θ/115) + 0,054/(1 + 1,1E cos θ/850)].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pion peluruhan ke muon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pion peluruhan ke muon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung faktor E^(−2,7) untuk E = 100 GeV.</li>
+
+    <li>Evaluasi suku pion dan kaon untuk cos θ = 1,0 dan cos θ = 0,5.</li>
+
+    <li>Bandingkan rasio fluks miring terhadap vertikal.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pion peluruhan ke muon yang memuat pion peluruhan ke muon: diketahui dan ditanyakan ditulis lebih dulu, pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m diterapkan pada pion peluruhan ke muon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pion peluruhan ke muon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pion peluruhan ke muon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tepat pada energi 100 GeV, fluks muon dari sudut miring 60° (~4,05×10⁻⁷) justru 30% LEBIH DERAS daripada tepat dari atas kepala (~3,11×10⁻⁷)! Bandingkan terbalik tajam dengan distribusi cos²θ di energi rendah 2 GeV di mana sudut 60° hanya 25% dari vertikal! Latihan: hitung rasio miring/vertikal pada E = 1 TeV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pion peluruhan ke muon dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung pion peluruhan ke muon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Koreksi peluruhan muon diabaikan karena sudah sangat kecil di 100 GeV.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pion peluruhan ke muon meletakkan bekal bagi seluruh rangkaian pion peluruhan ke muon. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pion peluruhan ke muon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengintegrasikan Bab 2C, Bab 3C, dan Bab 4A. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 6.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pion peluruhan ke muon ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum peluruhan eksponensial; aktivitas dalam becquerel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira fluks muon selalu maksimum di sudut vertikal pada seluruh rentang energi.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung pion peluruhan ke muon</h3></summary>
+  <summary><h3>B. Studi Kasus 2: Desain perisai batuan untuk laboratorium 2000 m.w.e.</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung energi permukaan minimum E_min dan taksiran penurunan laju muon untuk laboratorium baru sedalam 750 m di bawah batuan granit (ρ = 2,7 g/cm³).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pion peluruhan ke muon secara tepat dalam rangkaian pion peluruhan ke muon. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pion peluruhan ke muon dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggabungkan kedalaman ekivalen air, rumus eksponensial energi radiasi, dan integrasi fluks.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam pion peluruhan ke muon</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pion peluruhan ke muon pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Kedalaman massa: X = 750 m × 2,7 × 100 = 2,025×10⁵ g/cm² (2025 m.w.e.).</li>
+
+    <li>Parameter batuan: a = 2,0 MeV/(g/cm²), b = 4,0×10⁻⁶ (g/cm²)⁻¹ (a/b = 500 GeV).</li>
+
+    <li>Nilai bX = 4,0×10⁻⁶ × 2,025×10⁵ = 0,810.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pion peluruhan ke muon dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (pion peluruhan ke muon) diurai lebih dulu, sebab kekeliruan pada pion peluruhan ke muon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E_min(X) = 500 GeV · [exp(0,810) − 1].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pion peluruhan ke muon bertumpu pada pakem cabang ini: peluruhan alfa menembus penghalang Coulomb (Gamow). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pion peluruhan ke muon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Konversikan kedalaman batuan ke satuan g/cm² dan m.w.e.</li>
+
+    <li>Evaluasi bX dan eksponensial exp(bX) − 1.</li>
+
+    <li>Taksir energi permukaan minimum dan bandingkan dengan tabel laboratorium dunia.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pion peluruhan ke muon diambil kasus yang memuat pion peluruhan ke muon, lalu pion peluruhan ke muon dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pion peluruhan ke muon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pion peluruhan ke muon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk kedalaman 750 m granit (2025 m.w.e.), diperoleh E_min = 500 × (2,248 − 1) ≈ 624 GeV! Semua muon berenergi di bawah ~624 GeV tersaring habis oleh gunung, memotong fluks hingga lebih dari 10⁴ kali lipat dibanding permukaan laut! Latihan: hitung E_min untuk kedalaman 1500 m granit (4050 m.w.e.).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pion peluruhan ke muon. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pion peluruhan ke muon") dan subbab berikutnya ("Pertanyaan terbuka terkait pion peluruhan ke muon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Belum memperhitungkan fluktuasi straggling radiasi ekor tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pion peluruhan ke muon" sebagai bekal masuk; tanpa bekal itu, pion peluruhan ke muon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pion peluruhan ke muon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pion peluruhan ke muon dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengintegrasikan Bab 7A, Bab 7B, dan Bab 7C. <strong>Sumber:</strong> Mei &amp; Hime (2006) &amp; Gaisser et al. (2016), Ch. 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rugi energi linier 2 MeV/(g/cm²) yang menghasilkan E_min ≈ 405 GeV (meleset jauh 35%!).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait pion peluruhan ke muon</h3></summary>
+  <summary><h3>C. Verifikasi numerik menggunakan skrip Python sederhana</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyajikan kerangka perhitungan cepat Python untuk memvalidasi rumus Gaisser, kurva energi kritis, dan hubungan kedalaman-energi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pion peluruhan ke muon secara tepat dalam rangkaian pion peluruhan ke muon. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pion peluruhan ke muon — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membandingkan secara visual distribusi sudut energi rendah vs energi tinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait pion peluruhan ke muon dalam pion peluruhan ke muon</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Plot kurva dN/dE vs E pada sudut 0° dan 60°.</li>
+
+    <li>Verifikasi perubahan kemiringan spektrum dari −2,7 ke −3,7 di sekitar 115 GeV.</li>
+
+    <li>Hitung rasio kaon/pion secara vektor hingga 10 TeV.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pion peluruhan ke muon, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Unsur istilah yang menyusunnya (pion peluruhan ke muon) diurai lebih dulu, sebab kekeliruan pada pion peluruhan ke muon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Uji satuan keluaran: cm⁻² s⁻¹ sr⁻¹ GeV⁻¹.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pion peluruhan ke muon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pion peluruhan ke muon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Definisikan array energi logspace dari 10 GeV hingga 10 TeV.</li>
+
+    <li>Evaluasi fungsi Gaisser pada dua sudut zenit berbeda.</li>
+
+    <li>Plot pada sumbu log-log dan tandai titik silang energi kritis pion dan kaon.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pion peluruhan ke muon yang memuat pion peluruhan ke muon: diketahui dan ditanyakan ditulis lebih dulu, pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu diterapkan pada pion peluruhan ke muon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pion peluruhan ke muon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pion peluruhan ke muon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Plot log-log rumus Gaisser dalam 15 baris Python langsung memperlihatkan tiga hal sekaligus: pelunakan spektrum di 115 GeV, naiknya porsi kaon menuju TeV, dan penguatan sudut miring 60°! Latihan: tambahkan kurva kedalaman E_min(X) dari 0 hingga 6 km.w.e.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pion peluruhan ke muon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pion peluruhan ke muon") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pion peluruhan ke muon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Simulasi 3D atmosfer penuh dilakukan menggunakan CORSIKA.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pion peluruhan ke muon" sebagai bekal masuk; tanpa bekal itu, pion peluruhan ke muon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pion peluruhan ke muon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memvalidasi Bab 10A dan Bab 10B. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah pangkat 10⁴ saat mengubah satuan m⁻² ke cm⁻² pada grafik fluks.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam pion peluruhan ke muon</h3></summary>
+  <summary><h3>D. Pustaka inti, batas cakupan dosimetri, dan glosarium</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghimpun rujukan akademik terverifikasi serta menegaskan kembali bahwa dosimetri biologis berada di luar cakupan buku ini.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pion peluruhan ke muon secara tepat dalam rangkaian pion peluruhan ke muon. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pion peluruhan ke muon — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memastikan pembaca memiliki daftar pustaka akurat dan pemahaman istilah teknis baku.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pion peluruhan ke muon dalam pion peluruhan ke muon</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Gaisser, Engel, &amp; Resconi (2016), Ch. 1–8, 15–18; PDG; Mei &amp; Hime (2006).</li>
+
+    <li>Glosarium: cutoff rigidity, EAS, energi kritis, GZK, knee/ankle, m.w.e., MIP, muon puzzle, dan X_max.</li>
+
+    <li>Batas tegas: dosimetri radiasi medis/biologis berada pada bidang 05 (Kedokteran dan Ilmu Kesehatan).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pion peluruhan ke muon sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (pion peluruhan ke muon) diurai lebih dulu, sebab kekeliruan pada pion peluruhan ke muon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Ejaan baku EYD V dengan koma sebagai pemisah desimal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pion peluruhan ke muon diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pion peluruhan ke muon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Rujuk nomor bab pada label Sumber di tiap subbab.</li>
+
+    <li>Gunakan satuan g/cm² dan m.w.e. secara konsisten untuk seluruh perhitungan perisai.</li>
+
+    <li>Kunjungi bidang 05 jika membutuhkan perhitungan dosis ekuivalen Sievert.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pion peluruhan ke muon dari awal sampai akhir: rumusan soal, penerapan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m pada pion peluruhan ke muon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pion peluruhan ke muon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pion peluruhan ke muon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Satuan m.w.e. (meter water equivalent) adalah bahasa universal laboratorium bawah tanah karena menyetarakan berbagai jenis batuan (granit, kapur, garam, es) ke satu standar massa kolom air yang sama! Latihan: jelaskan arti &#x27;leading particle effect&#x27; dalam satu kalimat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pion peluruhan ke muon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pion peluruhan ke muon") dan subbab berikutnya ("Sintesis sementara mengenai pion peluruhan ke muon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penjelasan lengkap efek biologis radiasi di luar cakupan 12 bidang fisika murni.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pion peluruhan ke muon" sebagai bekal masuk; tanpa bekal itu, pion peluruhan ke muon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pion peluruhan ke muon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pion peluruhan ke muon sebagai bahan mentahnya.</p>
+  <p>Menutup rangkaian rujukan Blueprint Buku 14. <strong>Sumber:</strong> Gaisser et al. (2016) &amp; PDG.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur satuan fisika partikel (fluks/energi) dengan satuan dosimetri medis (Sievert).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai pion peluruhan ke muon</h3></summary>
+  <summary><h3>E. Peta evaluasi mandiri dan keterkaitan ke buku tetangga</h3></summary>
+
+  <p><strong>Catatan:</strong> Menutup buku dengan daftar periksa penguasaan materi serta penunjuk ke Buku 12, 13, dan rumpun astrofisika energi tinggi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pion peluruhan ke muon secara tepat dalam rangkaian pion peluruhan ke muon. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pion peluruhan ke muon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memastikan pembaca mampu menurunkan fluks muon, neutrino atmosfer, dan tebal perisai secara mandiri.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai pion peluruhan ke muon dalam pion peluruhan ke muon</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Cek pemahaman rumus energi kritis ε_π = 115 GeV dan ε_K = 850 GeV.</li>
+
+    <li>Cek kemampuan memakai rumus Gaisser dan E_min(X).</li>
+
+    <li>Cek penguasaan asal rasio awal (ν_μ/ν_e) = 2:1 dan kenaikannya di energi tinggi.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pion peluruhan ke muon dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — pion peluruhan ke muon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pion peluruhan ke muon, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Target akhir: lulus mengerjakan Studi Kasus 1 dan 2 tanpa melihat penyelesaian.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pion peluruhan ke muon bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pion peluruhan ke muon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Tinjau kembali seluruh contoh perhitungan dari Bab 1 hingga Bab 10.</li>
+
+    <li>Hubungkan fluks neutrino atmosfer Buku 14 dengan bukti osilasi Super-K di Buku 12.</li>
+
+    <li>Lanjutkan eksplorasi ke buku astrofisika energi tinggi atau teknik perisai radiasi.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pion peluruhan ke muon diambil kasus yang memuat pion peluruhan ke muon, lalu pion peluruhan ke muon dikerjakan mengikuti pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pion peluruhan ke muon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pion peluruhan ke muon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dari proton supernova di galaksi jauh hingga muon yang menembus ruang kelas dan mengintip isi Piramida Khufu, fisika sinar kosmik dan atmosfer menjadi jembatan hidup antara astrofisika, fisika partikel, dan geofisika! Latihan: sebutkan satu hubungan langsung antara Buku 14 dan Buku 12.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pion peluruhan ke muon. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam pion peluruhan ke muon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penutup seluruh rangkaian Blueprint Buku 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam pion peluruhan ke muon" sebagai bekal masuk; tanpa bekal itu, pion peluruhan ke muon kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pion peluruhan ke muon untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pion peluruhan ke muon dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup trilogi Buku 12, 13, dan 14. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016) &amp; PDG.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghafal angka ε_π = 115 GeV tanpa memahami bahwa nilainya bergantung pada cos θ.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik</h2></summary>
+<summary><h2>Bab 11: Mekanisme Akselerasi Sinar Kosmik (Fermi Orde 1 dan 2)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sinar Kosmik dan Atmosfer: Produksi dan Interaksi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Astropartikel, Neutrino, dan Sinar Kosmik). Isi bab bergerak melalui pengertian produksi pion/kaon dari sinar kosmik dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar produksi pion/kaon dari sinar kosmik; Mekanisme produksi pion/kaon dari sinar kosmik langkah demi langkah; Penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Tinjauan singkat bagaimana partikel bermuatan di ruang antarbintang dipercepat hingga energi PeV oleh gelombang kejut sisa supernova.</p>
 
   <details>
-  <summary><h3>A. Pengertian produksi pion/kaon dari sinar kosmik dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Akselerasi Fermi orde kedua (awan magnetik acak)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan konsep historis Enrico Fermi (1949) tentang tumbukan acak partikel dengan awan magnetik bergerak yang memberi tambahan energi kuadratik (v/c)².</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil produksi pion/kaon dari sinar kosmik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung rata-rata perolehan energi per tumbukan ΔE/E ≈ (4/3)(v/c)².</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian produksi pion/kaon dari sinar kosmik dalam salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Tumbukan berhadapan (head-on) sedikit lebih sering daripada mengejar (tail-on).</li>
+
+    <li>Sangat lambat karena sebanding dengan kuadrat kecepatan kecil awan (β² ~ 10⁻⁸!).</li>
+
+    <li>Kurang efisien untuk menjelaskan sinar kosmik galaksi modern.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: produksi pion/kaon dari sinar kosmik dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — produksi pion/kaon dari sinar kosmik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>⟨ΔE / E⟩ ≈ (4/3) (v / c)².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada produksi pion/kaon dari sinar kosmik bertumpu pada pakem cabang ini: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal produksi pion/kaon dari sinar kosmik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Tentukan kecepatan karakteristik awan magnetik antarbintang v.</li>
+
+    <li>Hitung β = v/c dan kuadratnya β².</li>
+
+    <li>Evaluasi jumlah tumbukan raksasa yang dibutuhkan untuk naik satu orde energi.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik diambil kasus yang memuat produksi pion/kaon dari sinar kosmik, lalu produksi pion/kaon dari sinar kosmik dikerjakan mengikuti pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data produksi pion/kaon dari sinar kosmik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga produksi pion/kaon dari sinar kosmik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dengan kecepatan awan gas antarbintang v ≈ 30 km/s (β = 10⁻⁴), tiap tumbukan hanya menaikkan energi sebesar ~10⁻⁸! Itu terlalu lambat untuk menembus PeV sebelum partikel lolos dari galaksi. Latihan: berapa kali lipat energi bertambah sesudah 10⁶ tumbukan?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teori turbulensi MHD penuh dirujuk ke astrofisika plasma.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, produksi pion/kaon dari sinar kosmik meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik dengan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar produksi pion/kaon dari sinar kosmik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai produksi pion/kaon dari sinar kosmik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik</li>
-    <li>Pokok hubungan dasar produksi pion/kaon dari sinar kosmik pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah produksi pion/kaon dari sinar kosmik, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — produksi pion/kaon dari sinar kosmik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks produksi pion/kaon dari sinar kosmik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada produksi pion/kaon dari sinar kosmik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik yang memuat produksi pion/kaon dari sinar kosmik: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum peluruhan eksponensial; aktivitas dalam becquerel diterapkan pada produksi pion/kaon dari sinar kosmik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada produksi pion/kaon dari sinar kosmik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada produksi pion/kaon dari sinar kosmik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik. Ruang subbab sebelumnya ("Pengertian produksi pion/kaon dari sinar kosmik dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme produksi pion/kaon dari sinar kosmik langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian produksi pion/kaon dari sinar kosmik dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme produksi pion/kaon dari sinar kosmik langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Kontras terhadap akselerasi Fermi orde pertama Bab 11B. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada produksi pion/kaon dari sinar kosmik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira tumbukan dengan awan diam statik dapat mempercepat partikel bermuatan.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme produksi pion/kaon dari sinar kosmik langkah demi langkah</h3></summary>
+  <summary><h3>B. Akselerasi Fermi orde pertama (Diffusive Shock Acceleration)</h3></summary>
+
+  <p><strong>Catatan:</strong> Membuktikan bagaimana gelombang kejut supernova membuat setiap penyeberangan partikel selalu berhadapan (head-on), menghasilkan hukum pangkat universal E^(−2)!</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik. Pada akhir subbab, pembaca sanggup membedakan produksi pion/kaon dari sinar kosmik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik.</p>
+  <p>Menurunkan indeks spektrum α = 1 + P_esc/(ΔE/E) ≈ 2 untuk gelombang kejut kuat rasio kompresi r = 4.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme produksi pion/kaon dari sinar kosmik langkah demi langkah dalam salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Energi bertambah linier: ΔE/E ≈ (4/3)(u_s/c) (jauh lebih cepat!).</li>
+
+    <li>Indeks sumber universal: dN/dE ∝ E^(−2,0).</li>
+
+    <li>Efek difusi galaksi melunakkannya dari −2,0 menjadi −2,7 di Bumi!</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah produksi pion/kaon dari sinar kosmik, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Istilah penyusunnya — produksi pion/kaon dari sinar kosmik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>q = (r + 2)/(r − 1); untuk gas monoatomik kuat r = 4 ⇒ q = 2,0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks produksi pion/kaon dari sinar kosmik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada produksi pion/kaon dari sinar kosmik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Ambil rasio kompresi gelombang kejut r = u₁/u₂.</li>
+
+    <li>Hitung indeks spektrum sumber q = (r+2)/(r−1).</li>
+
+    <li>Tambahkan eksponen difusi galaksi δ ≈ 0,5–0,7 untuk mencocokkan spektrum teramati −2,7.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik yang memuat produksi pion/kaon dari sinar kosmik: diketahui dan ditanyakan ditulis lebih dulu, pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron diterapkan pada produksi pion/kaon dari sinar kosmik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada produksi pion/kaon dari sinar kosmik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada produksi pion/kaon dari sinar kosmik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk gelombang kejut kuat sisa supernova (r = 4), prediksi Fermi orde pertama memberi indeks tepat −2,0. Setelah melintasi galaksi jutaan tahun dengan kebocoran difusi E^(−0,7), spektrum yang kita ukur tepat melunak menjadi E^(−2,7)! Latihan: hitung q bila gelombang kejut lemah r = 2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar produksi pion/kaon dari sinar kosmik") dan subbab berikutnya ("Penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Koreksi efek medan magnet non-linier dirujuk ke riset astrofisika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar produksi pion/kaon dari sinar kosmik" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjelaskan asal indeks −2,7 pada Bab 1A. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 12 &amp; Ch. 13.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada produksi pion/kaon dari sinar kosmik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira indeks −2,7 di Bumi merupakan indeks asli saat partikel keluar dari supernova.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata</h3></summary>
+  <summary><h3>C. Kriteria Hillas dan batas energi maksimum akselerator</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyajikan syarat geometris sederhana agar partikel tetap terkurung medan magnet B di dalam sumber berukuran R selama percepatan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai produksi pion/kaon dari sinar kosmik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung energi maksimum E_max ≈ Z e B R (v_s/c) dari diagram Hillas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata dalam salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Syarat dasar: jari-jari Larmor r_L ≤ R_sumber.</li>
+
+    <li>Sisa supernova: dapat mencapai ~10¹⁵ eV (knee!).</li>
+
+    <li>AGN/GRB ekstragalaktik: dapat mencapai ~10²⁰ eV.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: produksi pion/kaon dari sinar kosmik dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Pembaca dikenalkan pada kosakata pokoknya — produksi pion/kaon dari sinar kosmik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>E_max[EeV] ≈ Z · B[μG] · R[kpc] · β_shock.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada produksi pion/kaon dari sinar kosmik bertumpu pada pakem cabang ini: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal produksi pion/kaon dari sinar kosmik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Tentukan ukuran sumber R, kekuatan medan magnet B, dan kecepatan kejut β_shock.</li>
+
+    <li>Substitusikan ke rumus Hillas.</li>
+
+    <li>Bandingkan nilai E_max terhadap knee (3 PeV) dan batas GZK (50 EeV).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik diambil kasus yang memuat produksi pion/kaon dari sinar kosmik, lalu produksi pion/kaon dari sinar kosmik dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data produksi pion/kaon dari sinar kosmik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga produksi pion/kaon dari sinar kosmik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sisa supernova berukuran R = 5 pc (0,005 kpc), B = 100 μG, dan β = 0,03 memberi batas E_max ≈ 1 × 100 × 0,005 × 0,03 ≈ 0,015 EeV (15 PeV, tepat di atas knee!). Untuk inti besi (Z = 26), batasnya naik 26× lipat! Latihan: periksa apakah inti proton di lubang hitam AGN (B = 1 G, R = 10⁻³ pc) menembus 10²⁰ eV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme produksi pion/kaon dari sinar kosmik langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mekanisme kehilangan radiasi sinkrotron di dalam sumber dirujuk ke buku astrofisika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme produksi pion/kaon dari sinar kosmik langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik dengan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjelaskan fitur knee dan ankle Bab 1B. <strong>Sumber:</strong> Hillas (1984) &amp; Gaisser et al. (2016), Ch. 12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada produksi pion/kaon dari sinar kosmik, kekeliruan khas pembaca adalah tertukar antara produksi pion/kaon dari sinar kosmik dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira sumber kecil bermedan magnet lemah mampu mempercepat proton hingga 10²⁰ eV.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model produksi pion/kaon dari sinar kosmik</h3></summary>
+  <summary><h3>D. Difusi sinar kosmik di Bima Sakti (model leaky-box)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana medan magnet galaksi acak menjebak sinar kosmik selama ~10⁷ tahun dan mengubah rasio unsur sekunder/primer (B/C).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok produksi pion/kaon dari sinar kosmik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung ketebalan gramasi rata-rata X_esc ≈ 10 g/cm² yang dilalui sinar kosmik di galaksi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik</li>
-    <li>Pokok kegagalan model produksi pion/kaon dari sinar kosmik pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Waktu tinggal di galaksi: τ_esc ≈ 1–2 × 10⁷ tahun (pada 1 GeV).</li>
+
+    <li>Jarak lurus galaksi hanya ~1000 tahun cahaya, sehingga difusi memperpanjang jalur 10.000× lipat!</li>
+
+    <li>Pembuatan Li, Be, B dari spallation C, N, O.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti produksi pion/kaon dari sinar kosmik sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Unsur istilah yang menyusunnya (produksi pion/kaon dari sinar kosmik) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>τ_esc(E) ∝ E^(−δ) (δ ≈ 0,3–0,6); X_esc ≈ ρ_ISM · c · τ_esc.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur produksi pion/kaon dari sinar kosmik diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi produksi pion/kaon dari sinar kosmik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Ambil kerapatan rata-rata gas antarbintang (~1 atom/cm³).</li>
+
+    <li>Kalikan dengan kecepatan c dan waktu tinggal τ_esc ~ 10⁷ tahun.</li>
+
+    <li>Bandingkan X_esc (~10 g/cm²) dengan panjang interaksi C-H (~10 g/cm²).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus produksi pion/kaon dari sinar kosmik dari awal sampai akhir: rumusan soal, penerapan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan pada produksi pion/kaon dari sinar kosmik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data produksi pion/kaon dari sinar kosmik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang produksi pion/kaon dari sinar kosmik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Ketebalan massa rata-rata ~10 g/cm² yang dilalui karbon di ruang antarbintang sudah cukup untuk memecahkan sebagian besar karbon menjadi boron—itulah mengapa rasio B/C ratusan kali lebih tinggi di sinar kosmik dibanding Tata Surya! Latihan: berapa kali lipat τ_esc turun saat energi naik 100× (δ = 0,5)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik. Ruang subbab sebelumnya ("Penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Model transpor penuh GALPROP/DRAGON berada di astrofisika komputasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil produksi pion/kaon dari sinar kosmik sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai produksi pion/kaon dari sinar kosmik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik dalam salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: produksi pion/kaon dari sinar kosmik dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Istilah penyusunnya — produksi pion/kaon dari sinar kosmik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada produksi pion/kaon dari sinar kosmik bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal produksi pion/kaon dari sinar kosmik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik diambil kasus yang memuat produksi pion/kaon dari sinar kosmik, lalu produksi pion/kaon dari sinar kosmik dikerjakan mengikuti pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data produksi pion/kaon dari sinar kosmik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga produksi pion/kaon dari sinar kosmik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model produksi pion/kaon dari sinar kosmik") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model produksi pion/kaon dari sinar kosmik" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik dengan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan produksi pion/kaon dari sinar kosmik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok produksi pion/kaon dari sinar kosmik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan produksi pion/kaon dari sinar kosmik dalam salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah produksi pion/kaon dari sinar kosmik, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — produksi pion/kaon dari sinar kosmik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks produksi pion/kaon dari sinar kosmik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada produksi pion/kaon dari sinar kosmik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik yang memuat produksi pion/kaon dari sinar kosmik: diketahui dan ditanyakan ditulis lebih dulu, pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 diterapkan pada produksi pion/kaon dari sinar kosmik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada produksi pion/kaon dari sinar kosmik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada produksi pion/kaon dari sinar kosmik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang produksi pion/kaon dari sinar kosmik untuk dipakai pada bab berikutnya, "Bukti dan data mengenai produksi pion/kaon dari sinar kosmik". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjelaskan pengayaan Li-Be-B Bab 1A. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada produksi pion/kaon dari sinar kosmik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira sinar kosmik datang menempuh garis lurus dari bintang sumber menuju Bumi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kerapatan energi sinar kosmik vs cahaya bintang dan CMB</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan kesetaraan energi yang menakjubkan di ruang antarbintang: sinar kosmik (~1 eV/cm³) setara dengan energi cahaya bintang, medan magnet galaksi, dan radiasi CMB!</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung total daya yang wajib disuplai supernova galaksi (~10⁴¹ erg/s) untuk mempertahankan laju sinar kosmik.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Kerapatan energi sinar kosmik lokal: ρ_CR ≈ 1 eV/cm³.</li>
+
+    <li>Energi CMB: ~0,26 eV/cm³; medan magnet ~0,2–1 eV/cm³.</li>
+
+    <li>Efisiensi supernova ~10% sudah persis cukup menyuplai seluruh daya sinar kosmik Bima Sakti!</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>P_CR = (V_gal · ρ_CR) / τ_esc ≈ 10⁴¹ erg/s ≈ 10³⁴ W.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Kalikan volume cakram/halo galaksi dengan ρ_CR ≈ 1 eV/cm³.</li>
+
+    <li>Bagi dengan waktu tinggal τ_esc ≈ 2×10⁷ tahun.</li>
+
+    <li>Bandingkan terhadap 10% daya rata-rata ledakan supernova (10⁵¹ erg tiap ~30–100 tahun).</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Satu supernova melepas 10⁵¹ erg energi kinetik setiap ~30–100 tahun (daya rata-rata ~10⁴² erg/s). Hanya 10% efisiensi konversi saja sudah tepat memenuhi kebutuhan 10⁴¹ erg/s sinar kosmik seluruh galaksi! Latihan: hitung total daya dalam satuan Watt.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Kontribusi sinar kosmik ekstragalaktik hanya dominan di atas ankle (3 EeV).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup gambaran asal-usul sinar kosmik sebelum kembali ke kaskade atmosfer. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira energi total yang tersimpan dalam sinar kosmik galaksi jauh lebih kecil dari energi cahaya bintang.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Bukti dan data mengenai produksi pion/kaon dari sinar kosmik</h2></summary>
+<summary><h2>Bab 12: Interaksi Elektromagnetik Muon dan Partikel Sekunder</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Sinar Kosmik dan Atmosfer: Produksi dan Interaksi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Astropartikel, Neutrino, dan Sinar Kosmik). Isi bab bergerak melalui mekanisme produksi pion/kaon dari sinar kosmik langkah demi langkah; Salah tafsir yang lazim mengenai produksi pion/kaon dari sinar kosmik; Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik; Sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai produksi pion/kaon dari sinar kosmik sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Tinjauan fisis mekanisme rugi energi muon (Bethe-Bloch, bremsstrahlung, produksi pasangan, dan interaksi fotonuklir) di udara, air, dan batuan.</p>
 
   <details>
-  <summary><h3>A. Mekanisme produksi pion/kaon dari sinar kosmik langkah demi langkah</h3></summary>
+  <summary><h3>A. Rumus Bethe-Bloch dan titik minimum-ionizing (MIP)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung laju rugi energi ionisasi per satuan massa dE/dX sebagai fungsi kecepatan β dan faktor Lorentz γ.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian bukti dan data mengenai produksi pion/kaon dari sinar kosmik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok produksi pion/kaon dari sinar kosmik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan mengapa seluruh partikel bermuatan tunggal memiliki dE/dX minimum ~1,5–2,0 MeV/(g/cm²) di βγ ≈ 3–4.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme produksi pion/kaon dari sinar kosmik langkah demi langkah dalam bukti dan data mengenai produksi pion/kaon dari sinar kosmik</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Ketergantungan 1/β² pada energi rendah dan kenaikan logaritmik perlahan di energi tinggi.</li>
+
+    <li>Efek kerapatan Fermi meredam kenaikan ekstrem di medium padat.</li>
+
+    <li>Definisi praktis MIP (Minimum Ionizing Particle).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: produksi pion/kaon dari sinar kosmik dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (produksi pion/kaon dari sinar kosmik) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai produksi pion/kaon dari sinar kosmik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>−dE/dX(MIP) ≈ 2,0 MeV / (g/cm²) (udara/air/batuan ringan).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada produksi pion/kaon dari sinar kosmik bertumpu pada pakem cabang ini: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal produksi pion/kaon dari sinar kosmik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung βγ = p/(mc) partikel bermuatan.</li>
+
+    <li>Evaluasi apakah berada di sekitar daerah MIP (βγ ≈ 3–100).</li>
+
+    <li>Kalikan dengan tebal massa material (g/cm²) untuk memperoleh rugi energi.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai produksi pion/kaon dari sinar kosmik diambil kasus yang memuat produksi pion/kaon dari sinar kosmik, lalu produksi pion/kaon dari sinar kosmik dikerjakan mengikuti pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data produksi pion/kaon dari sinar kosmik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga produksi pion/kaon dari sinar kosmik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Muon energi 1 GeV (βγ ≈ 9,5) adalah contoh klasik MIP: melaju menembus 10 cm air kehilangan hanya ~20 MeV, sehingga mampu melewati puluhan sentimeter timbal tanpa berhenti! Latihan: hitung rugi ionisasi muon 1 GeV di 50 cm beton (ρ = 2,3 g/cm³).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai produksi pion/kaon dari sinar kosmik. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Distribusi fluktuasi Landau tidak diturunkan penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, produksi pion/kaon dari sinar kosmik meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai produksi pion/kaon dari sinar kosmik. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai produksi pion/kaon dari sinar kosmik dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dasar Bab 4C dan Bab 7A. <strong>Sumber:</strong> PDG (Passage of Particles Through Matter).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada produksi pion/kaon dari sinar kosmik, kekeliruan khas pembaca adalah tertukar antara produksi pion/kaon dari sinar kosmik dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira partikel yang bergerak makin lambat kehilangan energi makin sedikit (justru naik 1/β²!).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai produksi pion/kaon dari sinar kosmik</h3></summary>
+  <summary><h3>B. Bremsstrahlung muon vs elektron (faktor (m_e/m_μ)²)</h3></summary>
+
+  <p><strong>Catatan:</strong> Membuktikan mengapa muon 40.000 kali lebih kecil memancarkan sinar rem (bremsstrahlung) dibandingkan elektron pada energi yang sama.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian bukti dan data mengenai produksi pion/kaon dari sinar kosmik. Pada akhir subbab, pembaca sanggup membedakan produksi pion/kaon dari sinar kosmik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai produksi pion/kaon dari sinar kosmik.</p>
+  <p>Menghitung rasio (m_μ / m_e)² ≈ 42.750 yang menjelaskan daya tembus luar biasa muon di batuan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai produksi pion/kaon dari sinar kosmik dalam bukti dan data mengenai produksi pion/kaon dari sinar kosmik</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Rugi radiasi sebanding dengan 1/m².</li>
+
+    <li>Energi kritis elektron di udara ~84 MeV vs muon di batuan ~500 GeV!</li>
+
+    <li>Kontribusi dominan bremsstrahlung di batuan muncul di atas TeV.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: produksi pion/kaon dari sinar kosmik dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Pembaca dikenalkan pada kosakata pokoknya — produksi pion/kaon dari sinar kosmik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai produksi pion/kaon dari sinar kosmik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>(dE/dX)_brem ∝ Z² E / m²; (m_μ / m_e)² ≈ 42.750.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada produksi pion/kaon dari sinar kosmik bertumpu pada pakem cabang ini: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal produksi pion/kaon dari sinar kosmik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Bandingkan massa muon (105,7 MeV) terhadap elektron (0,511 MeV).</li>
+
+    <li>Kuadratkan rasionya untuk melihat faktor penekan radiasi.</li>
+
+    <li>Tafsirkan alasan muon mampu menembus kilometeran batuan.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai produksi pion/kaon dari sinar kosmik diambil kasus yang memuat produksi pion/kaon dari sinar kosmik, lalu produksi pion/kaon dari sinar kosmik dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data produksi pion/kaon dari sinar kosmik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga produksi pion/kaon dari sinar kosmik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika elektron 100 GeV segera meledak menjadi pancuran elektromagnetik dalam beberapa cm timbal, muon 100 GeV melaju tembus ratusan meter batuan seolah tak ada halangan! Latihan: hitung rasio rugi bremsstrahlung antara proton dan muon.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai produksi pion/kaon dari sinar kosmik. Ruang subbab sebelumnya ("Mekanisme produksi pion/kaon dari sinar kosmik langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Efek Landau-Pomeranchuk-Migdal (LPM) di energi ultra-tinggi tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme produksi pion/kaon dari sinar kosmik langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai produksi pion/kaon dari sinar kosmik dengan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi Bab 7A. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 8 &amp; PDG.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada produksi pion/kaon dari sinar kosmik, kekeliruan khas pembaca adalah tertukar antara produksi pion/kaon dari sinar kosmik dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira elektron energi GeV memiliki daya tembus sama dengan muon energi GeV.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik</h3></summary>
+  <summary><h3>C. Produksi pasangan e⁺e⁻ langsung oleh muon</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan mengapa di atas ~1 TeV, proses μ + Z → μ + Z + e⁺ + e⁻ menjadi kontributor rugi energi terbesar muon di batuan (melampaui bremsstrahlung!).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian bukti dan data mengenai produksi pion/kaon dari sinar kosmik. Pada akhir subbab, pembaca sanggup membedakan produksi pion/kaon dari sinar kosmik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai produksi pion/kaon dari sinar kosmik.</p>
+  <p>Membedakan sifat rugi energi kontinu halus produksi pasangan dari lonjakan stokastik bremsstrahlung.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik dalam bukti dan data mengenai produksi pion/kaon dari sinar kosmik</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Pada E_μ = 10 TeV, produksi pasangan menyumbang ~50% total rugi radiasi!</li>
+
+    <li>Transfer energi fraksional lebih kecil namun terjadi sangat sering.</li>
+
+    <li>Sumber pancuran mikro lokal di sepanjang jalur muon IceCube.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: produksi pion/kaon dari sinar kosmik dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Pembaca dikenalkan pada kosakata pokoknya — produksi pion/kaon dari sinar kosmik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai produksi pion/kaon dari sinar kosmik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>b_total = b_brem + b_pair + b_photo ≈ (1,6 + 2,0 + 0,4)×10⁻⁶ (g/cm²)⁻¹.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada produksi pion/kaon dari sinar kosmik bertumpu pada pakem cabang ini: peluruhan alfa menembus penghalang Coulomb (Gamow). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal produksi pion/kaon dari sinar kosmik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Jumlahkan ketiga komponen koefisien radiasi b.</li>
+
+    <li>Perhatikan dominasi produksi pasangan e⁺e⁻ pada batuan ringan.</li>
+
+    <li>Gunakan b_total dalam rumus jangkauan E_min(X).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai produksi pion/kaon dari sinar kosmik diambil kasus yang memuat produksi pion/kaon dari sinar kosmik, lalu produksi pion/kaon dari sinar kosmik dikerjakan mengikuti pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data produksi pion/kaon dari sinar kosmik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga produksi pion/kaon dari sinar kosmik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Walaupun bremsstrahlung lebih populer di buku teks, dalam batuan standar koefisien produksi pasangan b_pair sebenarnya lebih besar sekitar 25% dibanding b_brem! Latihan: berapa % porsi b_photo (fotonuklir) dari b_total?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai produksi pion/kaon dari sinar kosmik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai produksi pion/kaon dari sinar kosmik") dan subbab berikutnya ("Sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Turunan analitik QED Kelner dirujuk ke PDG.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai produksi pion/kaon dari sinar kosmik" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai produksi pion/kaon dari sinar kosmik dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian bukti dan data mengenai produksi pion/kaon dari sinar kosmik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai produksi pion/kaon dari sinar kosmik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik dalam bukti dan data mengenai produksi pion/kaon dari sinar kosmik</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah produksi pion/kaon dari sinar kosmik, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Pembaca dikenalkan pada kosakata pokoknya — produksi pion/kaon dari sinar kosmik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai produksi pion/kaon dari sinar kosmik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks produksi pion/kaon dari sinar kosmik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada produksi pion/kaon dari sinar kosmik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai produksi pion/kaon dari sinar kosmik yang memuat produksi pion/kaon dari sinar kosmik: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit diterapkan pada produksi pion/kaon dari sinar kosmik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada produksi pion/kaon dari sinar kosmik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada produksi pion/kaon dari sinar kosmik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai produksi pion/kaon dari sinar kosmik. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan produksi pion/kaon dari sinar kosmik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian bukti dan data mengenai produksi pion/kaon dari sinar kosmik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok produksi pion/kaon dari sinar kosmik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan produksi pion/kaon dari sinar kosmik dalam bukti dan data mengenai produksi pion/kaon dari sinar kosmik</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti produksi pion/kaon dari sinar kosmik sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — produksi pion/kaon dari sinar kosmik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai produksi pion/kaon dari sinar kosmik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur produksi pion/kaon dari sinar kosmik diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi produksi pion/kaon dari sinar kosmik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus produksi pion/kaon dari sinar kosmik dari awal sampai akhir: rumusan soal, penerapan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit pada produksi pion/kaon dari sinar kosmik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data produksi pion/kaon dari sinar kosmik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang produksi pion/kaon dari sinar kosmik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai produksi pion/kaon dari sinar kosmik. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai produksi pion/kaon dari sinar kosmik untuk dipakai pada bab berikutnya, "Produksi pion/kaon dari sinar kosmik". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil produksi pion/kaon dari sinar kosmik sebagai bahan mentahnya.</p>
+  <p>Menyempurnakan Bab 7A. <strong>Sumber:</strong> PDG (Review of Particle Physics).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada produksi pion/kaon dari sinar kosmik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai produksi pion/kaon dari sinar kosmik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem peluruhan alfa menembus penghalang Coulomb (Gamow), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyimpulkan bremsstrahlung adalah satu-satunya proses radiasi muon di energi TeV.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Hamburan Coulomb ganda (Multiple Coulomb Scattering)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung simpangan sudut acak yang dialami partikel bermuatan saat melintasi banyak inti atom material.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menerapkan rumus Highland untuk menilai seberapa tajam rekonstruksi arah datang muon di detektor.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Semakin tebal material dalam satuan X₀, semakin lebar sudut hamburan.</li>
+
+    <li>Berbanding terbalik dengan momentum p.</li>
+
+    <li>Menjadi batas fundamental resolusi sudut pelacak bawah tanah dan muografi MCS.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>θ_0 = [13,6 MeV / (βcp)] · z · √(x/X₀) · [1 + 0,038 ln(x/X₀)].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Hitung rasio ketebalan material terhadap panjang radiasi x/X₀.</li>
+
+    <li>Masukkan momentum p partikel dalam MeV/c.</li>
+
+    <li>Evaluasi deviasi sudut RMS θ_0 dalam radian.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Muon energi 10 GeV menembus 10 cm besi (x/X₀ ≈ 5,7) hanya mengalami hamburan sudut kecil θ₀ ≈ (13,6/10000)×√5,7 ≈ 3,2 mrad (~0,18°)! Latihan: hitung θ₀ jika energi muon turun ke 1 GeV.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ekor non-Gaussian Rutherford besar pada sudut ekstrem dirujuk ke PDG.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi prinsip muografi Bab 8B. <strong>Sumber:</strong> PDG (Passage of Particles Through Matter).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira hamburan sudut nol mutlak untuk muon karena massanya jauh lebih berat dari elektron.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Hamburan timbal balik dan pengukur panjang radiasi X₀</h3></summary>
+
+  <p><strong>Catatan:</strong> Merangkum nilai panjang radiasi X₀ material kunci yang digunakan dalam perisai dan detektor sinar kosmik.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan daya henti elektromagnetik udara, air, beton, besi, dan timbal.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Udara: X₀ = 36,6 g/cm² (~304 m).</li>
+
+    <li>Air: X₀ = 36,1 g/cm² (~36,1 cm).</li>
+
+    <li>Besi: X₀ = 13,8 g/cm² (~1,76 cm); Timbal: X₀ = 6,37 g/cm² (~0,56 cm).</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan cepat: X₀ ∝ A / [Z² ln(183/Z^(1/3))].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Ambil nilai X₀ dalam g/cm² lalu bagi kerapatan ρ untuk memperoleh panjang geometris (cm).</li>
+
+    <li>Gunakan X₀ (bukan λ_N!) untuk seluruh proses elektromagnetik.</li>
+
+    <li>Bandingkan tebal perisai yang dibutuhkan terhadap panjang radiasi.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Perhatikan bahwa 1 cm timbal (1,8 X₀) sudah setara hampir 550 meter udara dalam memicu pancuran elektromagnetik! Latihan: berapa cm air yang setara 10 cm besi dalam satuan X₀?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tabel lengkap seluruh unsur tersedia di PDG.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menunjang Bab 3D dan Bab 7D. <strong>Sumber:</strong> PDG (Review of Particle Physics).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menukar panjang radiasi X₀ (EM) dengan panjang interaksi nuklir λ_N (hadronik).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Produksi pion/kaon dari sinar kosmik</h2></summary>
+<summary><h2>Bab 13: Simulasi Atmosfer 3D (CORSIKA) dan Variasi Musiman</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Sinar Kosmik dan Atmosfer: Produksi dan Interaksi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Astropartikel, Neutrino, dan Sinar Kosmik). Isi bab bergerak melalui besaran penentu dan hubungan dasar produksi pion/kaon dari sinar kosmik; Bukti, data, dan contoh pendukung produksi pion/kaon dari sinar kosmik; Penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata; Salah tafsir yang lazim mengenai produksi pion/kaon dari sinar kosmik. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan produksi pion/kaon dari sinar kosmik sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Melengkapi solusi analitik 1D dengan pemahaman alur kerja simulasi Monte Carlo penuh serta korelasi suhu atmosfer terhadap laju muon bawah tanah.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar produksi pion/kaon dari sinar kosmik</h3></summary>
+  <summary><h3>A. Arsitektur kode standar CORSIKA untuk pancuran atmosfer</h3></summary>
+
+  <p><strong>Catatan:</strong> Memaparkan bagaimana CORSIKA melacak ratusan juta partikel sekunder di dalam atmosfer berlapis sambil menggabungkan model interaksi energi tinggi dan rendah.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian produksi pion/kaon dari sinar kosmik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil produksi pion/kaon dari sinar kosmik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memahami peran thinning algorithm untuk memangkas beban memori pada energi 10¹⁹ eV.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam produksi pion/kaon dari sinar kosmik</li>
-    <li>Pokok hubungan dasar produksi pion/kaon dari sinar kosmik pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Model energi tinggi (&gt; 80 GeV): EPOS-LHC, QGSJET-II, Sibyll.</li>
+
+    <li>Model energi rendah (&lt; 80 GeV): UrQMD, FLUKA.</li>
+
+    <li>Teknik thinning mencegah memori komputer meledak akibat miliaran elektron sekunder.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti produksi pion/kaon dari sinar kosmik sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — produksi pion/kaon dari sinar kosmik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam produksi pion/kaon dari sinar kosmik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Energi pancuran 10¹⁹ eV menghasilkan &gt; 10¹⁰ partikel sekunder.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur produksi pion/kaon dari sinar kosmik diringkas oleh pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi produksi pion/kaon dari sinar kosmik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Tetapkan jenis partikel primer, energi, sudut zenit, dan lokasi medan magnet.</li>
+
+    <li>Pilih pasangan model hadronik tinggi/rendah.</li>
+
+    <li>Jalankan pelacakan hingga tanah dan ekstrak distribusi N_e, N_μ, dan X_max.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus produksi pion/kaon dari sinar kosmik dari awal sampai akhir: rumusan soal, penerapan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron pada produksi pion/kaon dari sinar kosmik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data produksi pion/kaon dari sinar kosmik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang produksi pion/kaon dari sinar kosmik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tanpa teknik thinning (mengambil sampel berbobot dari partikel energi rendah), satu simulasi pancuran 10²⁰ eV saja akan menghabiskan ratusan gigabyte memori RAM! Latihan: mengapa medan magnet Bumi harus dimasukkan dalam simulasi 3D?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini produksi pion/kaon dari sinar kosmik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan detail kode baru CORSIKA 8 dirujuk ke literatur riset.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, produksi pion/kaon dari sinar kosmik meletakkan bekal bagi seluruh rangkaian produksi pion/kaon dari sinar kosmik. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil produksi pion/kaon dari sinar kosmik sebagai bahan mentahnya.</p>
+  <p>Melengkapi Bab 3A dan Bab 5E. <strong>Sumber:</strong> Heck et al. (1998) &amp; Gaisser et al. (2016), Ch. 16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada produksi pion/kaon dari sinar kosmik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam produksi pion/kaon dari sinar kosmik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira semua model hadronik selalu memberikan hasil N_μ identik pada energi EeV.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung produksi pion/kaon dari sinar kosmik</h3></summary>
+  <summary><h3>B. Korelasi suhu stratosfer dengan laju muon bawah tanah</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan efek atmosfer menarik: saat musim panas stratosfer memanas dan mengembang, pion memiliki ruang lebih lega untuk meluruh sehingga laju muon TeV justru NAIK!</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian produksi pion/kaon dari sinar kosmik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok produksi pion/kaon dari sinar kosmik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung variasi musiman ±2%–5% laju muon yang diamati jelas di IceCube, MINOS, dan Gran Sasso.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam produksi pion/kaon dari sinar kosmik</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung produksi pion/kaon dari sinar kosmik pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Suhu stratosfer naik → kerapatan turun → panjang interaksi λ membesar → pion lebih mudah meluruh!</li>
+
+    <li>Koefisien korelasi suhu efektif: α_T ≈ 0,8–0,95 (di energi TeV).</li>
+
+    <li>Berkebalikan dengan koreksi tekanan permukaan tanah.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti produksi pion/kaon dari sinar kosmik sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Istilah penyusunnya — produksi pion/kaon dari sinar kosmik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam produksi pion/kaon dari sinar kosmik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ΔR_μ / R_μ = α_T · (ΔT_eff / T_eff).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur produksi pion/kaon dari sinar kosmik diringkas oleh pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi produksi pion/kaon dari sinar kosmik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung suhu efektif berbobot ketinggian stratosfer T_eff.</li>
+
+    <li>Bandingkan variasi musiman laju muon bawah tanah terhadap kurva T_eff.</li>
+
+    <li>Koreksi efek ini sebelum mencari sinyal astrofisika atau modulasi dark matter (DAMA!).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus produksi pion/kaon dari sinar kosmik dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada produksi pion/kaon dari sinar kosmik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data produksi pion/kaon dari sinar kosmik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang produksi pion/kaon dari sinar kosmik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Di Kutub Selatan (IceCube), selisih suhu stratosfer musim panas vs musim dingin mencapai puluhan derajat sehingga memodulasi laju muon bawah tanah sekitar ±8% setiap tahun secara teratur! Latihan: mengapa efek suhu positif hanya kuat untuk muon berenergi tinggi (E &gt; ε_π)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini produksi pion/kaon dari sinar kosmik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar produksi pion/kaon dari sinar kosmik") dan subbab berikutnya ("Penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Debat korelasi musiman sinyal dark matter DAMA dirujuk ke literatur riset.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar produksi pion/kaon dari sinar kosmik" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil produksi pion/kaon dari sinar kosmik sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian produksi pion/kaon dari sinar kosmik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok produksi pion/kaon dari sinar kosmik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata dalam produksi pion/kaon dari sinar kosmik</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: produksi pion/kaon dari sinar kosmik dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (produksi pion/kaon dari sinar kosmik) diurai lebih dulu, sebab kekeliruan pada produksi pion/kaon dari sinar kosmik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada produksi pion/kaon dari sinar kosmik bertumpu pada pakem cabang ini: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal produksi pion/kaon dari sinar kosmik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi produksi pion/kaon dari sinar kosmik diambil kasus yang memuat produksi pion/kaon dari sinar kosmik, lalu produksi pion/kaon dari sinar kosmik dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data produksi pion/kaon dari sinar kosmik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga produksi pion/kaon dari sinar kosmik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam produksi pion/kaon dari sinar kosmik. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung produksi pion/kaon dari sinar kosmik") dan subbab berikutnya ("Salah tafsir yang lazim mengenai produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung produksi pion/kaon dari sinar kosmik" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan produksi pion/kaon dari sinar kosmik dengan pakem peluruhan alfa menembus penghalang Coulomb (Gamow); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi koreksi barometrik Bab 9E. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 6 &amp; IceCube Collaboration.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada produksi pion/kaon dari sinar kosmik, kekeliruan khas pembaca adalah tertukar antara produksi pion/kaon dari sinar kosmik dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira kenaikan suhu udara meningkatkan kerapatan sehingga menghambat peluruhan pion.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai produksi pion/kaon dari sinar kosmik</h3></summary>
+  <summary><h3>C. Keterkaitan koreksi atmosfer terhadap pencarian dark matter</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana pemahaman fisika atmosfer melindungi eksperimen bawah tanah dari kesalahan tafsir modulasi tahunan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian produksi pion/kaon dari sinar kosmik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai produksi pion/kaon dari sinar kosmik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan fasa maksimum modulasi dark matter (Juni) dari fasa maksimum suhu stratosfer (Juli/Agustus).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai produksi pion/kaon dari sinar kosmik dalam produksi pion/kaon dari sinar kosmik</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Kecepatan orbit Bumi relatif angin dark matter memuncak sekitar 2 Juni.</li>
+
+    <li>Suhu stratosfer belahan bumi utara memuncak sekitar Juli–Agustus.</li>
+
+    <li>Uji silang belahan bumi selatan (SABRE South) membalik tanda musiman atmosfer!</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti produksi pion/kaon dari sinar kosmik sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Istilah penyusunnya — produksi pion/kaon dari sinar kosmik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam produksi pion/kaon dari sinar kosmik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Fasa dark matter: sama di seluruh bumi; Fasa atmosfer: berbalik 6 bulan antar belahan!</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur produksi pion/kaon dari sinar kosmik diringkas oleh pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi produksi pion/kaon dari sinar kosmik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Bandingkan tanggal puncak sinyal tahunan terhadap kurva T_eff lokal.</li>
+
+    <li>Rancang eksperimen kembar di belahan utara dan selatan.</li>
+
+    <li>Pastikan sinyal modulasi tak bergantung musim cuaca setempat.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus produksi pion/kaon dari sinar kosmik dari awal sampai akhir: rumusan soal, penerapan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta pada produksi pion/kaon dari sinar kosmik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data produksi pion/kaon dari sinar kosmik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang produksi pion/kaon dari sinar kosmik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Membangun detektor di belahan bumi selatan adalah uji paling bersih karena musim panas Australia jatuh pada Januari (berlawanan 6 bulan dengan musim panas Eropa/AS), memisahkan tuntas efek dark matter dari atmosfer! Latihan: sebutkan fasa puncak modulasi muon di Kutub Selatan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini produksi pion/kaon dari sinar kosmik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail fisika partikel WIMP berada pada cabang Kosmologi/Partikel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil produksi pion/kaon dari sinar kosmik sebagai bahan mentahnya.</p>
+  <p>Menunjukkan relevansi lintas bidang dari fisika sinar kosmik. <strong>Sumber:</strong> PDG (Dark Matter) &amp; Gaisser et al. (2016), Ch. 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada produksi pion/kaon dari sinar kosmik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam produksi pion/kaon dari sinar kosmik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengklaim setiap modulasi sinusoidal berperiode 1 tahun di detektor bawah tanah sebagai bukti dark matter.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik</h3></summary>
+  <summary><h3>D. Latihan perbandingan efek suhu vs tekanan di dua ketinggian</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung perubahan laju muon pada musim panas (ΔT = +10 K) dan cuaca tekanan tinggi (ΔP = +15 hPa) secara terpisah.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian produksi pion/kaon dari sinar kosmik. Pada akhir subbab, pembaca sanggup membedakan produksi pion/kaon dari sinar kosmik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam produksi pion/kaon dari sinar kosmik.</p>
+  <p>Melatih analisis data eksperimen sinar kosmik nyata.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik dalam produksi pion/kaon dari sinar kosmik</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Permukaan laut (MIP rendah): tekanan dominan (−0,18%/hPa).</li>
+
+    <li>Bawah tanah dalam (TeV): suhu stratosfer dominan (+α_T ΔT/T).</li>
+
+    <li>Pemisahan efek menggunakan dua variabel cuaca simultan.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti produksi pion/kaon dari sinar kosmik sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — produksi pion/kaon dari sinar kosmik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam produksi pion/kaon dari sinar kosmik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ΔR/R = β_P ΔP + α_T (ΔT_eff / T_eff).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur produksi pion/kaon dari sinar kosmik diringkas oleh pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi produksi pion/kaon dari sinar kosmik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Evaluasi kontribusi tekanan β_P ΔP di permukaan laut.</li>
+
+    <li>Evaluasi kontribusi suhu stratosfer pada kedalaman 3000 m.w.e.</li>
+
+    <li>Tentukan koreksi cuaca mana yang wajib diprioritaskan di tiap lokasi.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus produksi pion/kaon dari sinar kosmik dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada produksi pion/kaon dari sinar kosmik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data produksi pion/kaon dari sinar kosmik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang produksi pion/kaon dari sinar kosmik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Di permukaan laut, kenaikan +15 hPa menurunkan laju muon sebesar ~2,7%, mengalahkan efek suhu kecil. Sebaliknya di kedalaman 3000 m.w.e., variasi tekanan diabaikan dan suhu stratosfer sepenuhnya mengendalikan modulasi ±3%! Latihan: hitung ΔR/R bila ΔT_eff = +11 K pada T_eff = 220 K dan α_T = 0,8.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini produksi pion/kaon dari sinar kosmik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai produksi pion/kaon dari sinar kosmik") dan subbab berikutnya ("Sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukan pengganti analisis deret waktu penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai produksi pion/kaon dari sinar kosmik" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem peluruhan alfa menembus penghalang Coulomb (Gamow); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil produksi pion/kaon dari sinar kosmik sebagai bahan mentahnya.</p>
+  <p>Memantapkan Bab 9E dan Bab 13B. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan koefisien koreksi tekanan permukaan laut pada data muon bawah tanah 3 km.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik</h3></summary>
+  <summary><h3>E. Peta evaluasi mandiri akhir dan ringkasan rumus puncak</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghimpun seluruh persamaan inti sinar kosmik dan atmosfer pada satu halaman rujukan praktis.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian produksi pion/kaon dari sinar kosmik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil produksi pion/kaon dari sinar kosmik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memastikan kesiapan akhir pembaca untuk beralih ke penulisan naskah penuh atau riset lanjutan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik dalam produksi pion/kaon dari sinar kosmik</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Spektrum primer E^(−2,7), rigiditas cutoff 14,9 cos⁴λ_m GV, dan panjang atenuasi Λ_N = 120 g/cm².</li>
+
+    <li>Energi kritis ε_π = 115 GeV &amp; ε_K = 850 GeV, rumus Gaisser, dan rasio μ⁺/μ⁻ ≈ 1,27.</li>
+
+    <li>Rugi energi muon −dE/dX = a + bE dan energi minimum bawah tanah E_min(X) = (a/b)(e^(bX)−1).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah produksi pion/kaon dari sinar kosmik, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Istilah penyusunnya — produksi pion/kaon dari sinar kosmik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam produksi pion/kaon dari sinar kosmik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Seluruh angka dan satuan terverifikasi terhadap PDG dan Gaisser et al. (2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks produksi pion/kaon dari sinar kosmik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada produksi pion/kaon dari sinar kosmik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Tinjau ulang seluruh penurunan dari Bab 1 hingga Bab 10.</li>
+
+    <li>Pastikan seluruh contoh numerik dapat dihitung ulang secara mandiri.</li>
+
+    <li>Lanjutkan ke cabang berikutnya sesuai minat (Astrofisika Energi Tinggi atau Deteksi Nuklir).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang produksi pion/kaon dari sinar kosmik yang memuat produksi pion/kaon dari sinar kosmik: diketahui dan ditanyakan ditulis lebih dulu, pakem peluruhan alfa menembus penghalang Coulomb (Gamow) diterapkan pada produksi pion/kaon dari sinar kosmik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada produksi pion/kaon dari sinar kosmik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada produksi pion/kaon dari sinar kosmik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Trilogi Blueprint Buku 12, 13, dan 14 kini menyajikan gambaran lengkap fisika astropartikel dari osilasi PMNS, fusi matahari, reaktor nuklir, hingga kaskade sinar kosmik dan perisai bawah tanah! Latihan: periksa kembali batas cakupan dosimetri sebelum melanjutkan ke proyek lain.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam produksi pion/kaon dari sinar kosmik. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penutup seluruh rangkaian Blueprint Buku 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup rangkaian 18 bab (91 subbab) Blueprint Buku 14. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016) &amp; PDG.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan perbedaan antara fluks diferensial (cm⁻²s⁻¹sr⁻¹GeV⁻¹) dan fluks terintegrasi (m⁻²s⁻¹).</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam produksi pion/kaon dari sinar kosmik</h3></summary>
+  <summary><h3>F. Lampiran cepat: konstanta dan massa partikel kunci</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyediakan lembar referensi cepat massa, waktu hidup, dan cτ₀ partikel utama yang berulang di sepanjang buku.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian produksi pion/kaon dari sinar kosmik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai produksi pion/kaon dari sinar kosmik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mencegah kesalahan nilai massa atau waktu hidup dalam perhitungan kinematika dan dilasi waktu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam produksi pion/kaon dari sinar kosmik dalam produksi pion/kaon dari sinar kosmik</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>p: 938,3 MeV; π±: 139,6 MeV (cτ = 7,80 m); π⁰: 135,0 MeV (cτ = 25 nm).</li>
+
+    <li>K±: 493,7 MeV (cτ = 3,71 m); μ±: 105,7 MeV (cτ = 658,6 m).</li>
+
+    <li>n: 939,6 MeV (τ = 878 s); e±: 0,511 MeV.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: produksi pion/kaon dari sinar kosmik dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (produksi pion/kaon dari sinar kosmik) diurai lebih dulu, sebab kekeliruan pada produksi pion/kaon dari sinar kosmik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>1 GeV/c² = 1,783×10⁻²⁷ kg; c = 2,998×10⁸ m/s.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada produksi pion/kaon dari sinar kosmik bertumpu pada pakem cabang ini: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal produksi pion/kaon dari sinar kosmik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Cocokkan nilai massa dan cτ₀ sebelum memasukkan ke rumus energi kritis atau dilasi waktu.</li>
+
+    <li>Periksa satuan energi konsisten (MeV vs GeV).</li>
+
+    <li>Simpan lembar ini sebagai panduan cepat penulis.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi produksi pion/kaon dari sinar kosmik diambil kasus yang memuat produksi pion/kaon dari sinar kosmik, lalu produksi pion/kaon dari sinar kosmik dikerjakan mengikuti pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data produksi pion/kaon dari sinar kosmik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga produksi pion/kaon dari sinar kosmik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Perhatikan perbedaan tajam cτ₀ antara π⁰ (25 nm), K± (3,7 m), π± (7,8 m), dan μ± (659 m)—selisih skala panjang inilah yang menentukan seluruh arsitektur kaskade atmosfer bumi! Latihan: cek nilai ε_π memakai m_π = 0,1396 GeV dan cτ_π = 7,80 m.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam produksi pion/kaon dari sinar kosmik. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Nilai lengkap seluruh resonansi baryon dirujuk ke PDG.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal produksi pion/kaon dari sinar kosmik untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan produksi pion/kaon dari sinar kosmik dengan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi kesiapan referensi Blueprint Buku 14. <strong>Sumber:</strong> PDG (Review of Particle Physics).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menukar nilai cτ₀ pion (7,8 m) dengan kaon (3,7 m) saat menghitung energi kritis.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah</h2></summary>
+<summary><h2>Bab 14: Astronomi Sinar Gamma dan Pancuran Elektromagnetik Atmosfer</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Sinar Kosmik dan Atmosfer: Produksi dan Interaksi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Astropartikel, Neutrino, dan Sinar Kosmik). Isi bab bergerak melalui besaran penentu dan hubungan dasar shielding untuk eksperimen bawah tanah; Mekanisme shielding untuk eksperimen bawah tanah langkah demi langkah; Bukti, data, dan contoh pendukung shielding untuk eksperimen bawah tanah; Batas keabsahan dan kegagalan model shielding untuk eksperimen bawah tanah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membandingkan pancuran atmosfer yang dipicu foton sinar gamma berenergi tinggi terhadap pancuran hadronik dari proton dan inti kosmik.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar shielding untuk eksperimen bawah tanah</h3></summary>
+  <summary><h3>A. Perkembangan kaskade elektromagnetik model Heitler</h3></summary>
+
+  <p><strong>Catatan:</strong> Menerapkan model biner Heitler untuk memahami bagaimana satu foton gamma berenergi E₀ membelah menjadi pasangan e⁺e⁻ lalu memancarkan bremsstrahlung secara berulang.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shielding untuk eksperimen bawah tanah secara tepat dalam rangkaian besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok shielding untuk eksperimen bawah tanah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung jumlah partikel maksimum N_max = E₀/E_c dan kedalaman maksimum X_max = X₀ ln(E₀/E_c)/ln(2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah</li>
-    <li>Pokok hubungan dasar shielding untuk eksperimen bawah tanah pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Setiap satu panjang radiasi X₀ ≈ 36,7 g/cm² di udara, jumlah partikel berlipat dua.</li>
+
+    <li>Kaskade berhenti tumbuh saat energi rata-rata partikel turun ke energi kritis E_c ≈ 86 MeV.</li>
+
+    <li>Sebaran lateral pancuran elektromagnetik jauh lebih sempit dibanding pancuran hadronik.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shielding untuk eksperimen bawah tanah dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Istilah penyusunnya — shielding untuk eksperimen bawah tanah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>N_max = E₀ / E_c; X_max = X₀ · ln(E₀ / E_c) / ln(2); X₀ ≈ 36,7 g/cm²; E_c ≈ 86 MeV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shielding untuk eksperimen bawah tanah bertumpu pada pakem cabang ini: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shielding untuk eksperimen bawah tanah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Konversikan energi foton primer E₀ ke satuan MeV.</li>
+
+    <li>Hitung rasio E₀/E_c dan logaritma naturalnya.</li>
+
+    <li>Kalikan dengan X₀/ln(2) ≈ 52,9 g/cm² untuk memperoleh X_max dalam g/cm².</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah diambil kasus yang memuat shielding untuk eksperimen bawah tanah, lalu shielding untuk eksperimen bawah tanah dikerjakan mengikuti pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shielding untuk eksperimen bawah tanah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shielding untuk eksperimen bawah tanah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk foton gamma 1 TeV (10⁶ MeV), E₀/E_c = 10⁶/86 ≈ 1,16 × 10⁴ partikel di puncak pancuran. Dengan ln(1,16 × 10⁴) ≈ 9,36, diperoleh X_max ≈ 36,7 × 9,36 / 0,693 ≈ 496 g/cm², setara ketinggian sekitar 5,8 km di atas permukaan laut. Latihan: hitung N_max dan X_max untuk foton 100 GeV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah. Ruang subbab berikutnya ("Mekanisme shielding untuk eksperimen bawah tanah langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Model Heitler mengabaikan fluktuasi stokastik dan efek Landau-Pomeranchuk-Migdal (LPM) di energi EeV.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, shielding untuk eksperimen bawah tanah meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah. Ke depan, hasilnya diteruskan ke "Mekanisme shielding untuk eksperimen bawah tanah langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah dengan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Perbandingan langsung dengan kaskade hadronik pada Bab 6. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada shielding untuk eksperimen bawah tanah, kekeliruan khas pembaca adalah tertukar antara shielding untuk eksperimen bawah tanah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan X₀ timbal (6,37 g/cm²) atau air (36,1 g/cm²) alih-alih udara untuk kaskade atmosfer.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme shielding untuk eksperimen bawah tanah langkah demi langkah</h3></summary>
+  <summary><h3>B. Cahaya Cherenkov atmosfer dari partikel ultra-relativistik</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung sudut pancar dan energi ambang radiasi Cherenkov bagi elektron, muon, dan pion yang melaju melebihi kecepatan cahaya dalam udara.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shielding untuk eksperimen bawah tanah secara tepat dalam rangkaian besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil shielding untuk eksperimen bawah tanah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menentukan sudut maksimum θ_C dan energi ambang E_th di permukaan laut serta ketinggian 10 km.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme shielding untuk eksperimen bawah tanah langkah demi langkah dalam besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Indeks bias udara di permukaan laut n − 1 ≈ 2,93 × 10⁻⁴ menghasilkan sudut θ_C ≈ 1,38°.</li>
+
+    <li>Kerapatan atmosfer menurun terhadap ketinggian sehingga θ_C menyempit di lapisan atas.</li>
+
+    <li>Cahaya Cherenkov terfokus dalam kolam cahaya berjari-jari sekitar 120 m di tanah.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shielding untuk eksperimen bawah tanah sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — shielding untuk eksperimen bawah tanah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>cos(θ_C) = 1 / (β n); E_th = m c² / √(1 − 1/n²) ≈ m c² / √(2δ).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shielding untuk eksperimen bawah tanah diringkas oleh pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shielding untuk eksperimen bawah tanah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Tentukan δ = n − 1 sesuai ketinggian atmosfer (δ₀ ≈ 2,93 × 10⁻⁴ di permukaan laut).</li>
+
+    <li>Hitung θ_C ≈ √(2δ) dalam radian lalu ubah ke derajat.</li>
+
+    <li>Masukkan massa diam partikel m c² (0,511 MeV untuk e⁻, 105,7 MeV untuk μ⁻) guna memperoleh E_th.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shielding untuk eksperimen bawah tanah dari awal sampai akhir: rumusan soal, penerapan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 pada shielding untuk eksperimen bawah tanah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shielding untuk eksperimen bawah tanah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shielding untuk eksperimen bawah tanah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada permukaan laut (δ = 2,93 × 10⁻⁴), √(2δ) = 0,0242 rad = 1,39°. Energi ambang elektron adalah 0,511 / 0,0242 ≈ 21,1 MeV, sedangkan untuk muon bernilai 105,7 / 0,0242 ≈ 4,37 GeV. Latihan: hitung ulang θ_C dan E_th elektron pada ketinggian 8 km bila δ = 1,2 × 10⁻⁴.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar shielding untuk eksperimen bawah tanah") dan subbab berikutnya ("Bukti, data, dan contoh pendukung shielding untuk eksperimen bawah tanah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas rekayasa cermin segmen atau elektronik kamera PMT pada teleskop Cherenkov.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar shielding untuk eksperimen bawah tanah" sebagai bekal masuk; tanpa bekal itu, shielding untuk eksperimen bawah tanah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung shielding untuk eksperimen bawah tanah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shielding untuk eksperimen bawah tanah sebagai bahan mentahnya.</p>
+  <p>Dasar fisika bagi pencitraan udara IACT pada subbab berikutnya. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 16; PDG (Review of Particle Physics, Passage of Particles).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada shielding untuk eksperimen bawah tanah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira sudut Cherenkov di udara sama besar dengan di air (41,2°).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung shielding untuk eksperimen bawah tanah</h3></summary>
+  <summary><h3>C. Teleskop Imaging Atmospheric Cherenkov (IACT) dan pemisahan gamma-hadron</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan bagaimana parameter geometri citra Hillas (width, length, alpha) membedakan pancuran sinar gamma titik dari latar belakang proton isotropik.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shielding untuk eksperimen bawah tanah secara tepat dalam rangkaian besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok shielding untuk eksperimen bawah tanah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menginterpretasikan nilai width dan length citra elips untuk menyaring lebih dari 99% latar belakang hadronik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung shielding untuk eksperimen bawah tanah pada subbab ini</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Pancuran gamma membentuk elips ramping yang sumbu utamanya mengarah tepat ke posisi sumber.</li>
+
+    <li>Pancuran hadronik memiliki sub-kaskade pion netral/bermuatan sehingga citra tampak lebar dan tak beraturan.</li>
+
+    <li>Sistem stereoskopis (H.E.S.S., MAGIC, VERITAS, CTA) merekonstruksi ketinggian puncak pancuran secara 3D.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah shielding untuk eksperimen bawah tanah, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (shielding untuk eksperimen bawah tanah) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Rasio keberhasilan penolakan latar belakang Q = ε_γ / √(ε_p) dengan ε_γ ≈ 0,5–0,7 dan ε_p ≈ 10⁻².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks shielding untuk eksperimen bawah tanah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada shielding untuk eksperimen bawah tanah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Ukur sumbu minor (width) dan mayor (length) distribusi fotoelektron pada kamera.</li>
+
+    <li>Bandingkan dengan nilai harapan simulasi pada jarak dampak yang sama (reduced scaled width).</li>
+
+    <li>Hitung sudut arah θ² terhadap posisi sumber titik di langit.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah yang memuat shielding untuk eksperimen bawah tanah: diketahui dan ditanyakan ditulis lebih dulu, pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T diterapkan pada shielding untuk eksperimen bawah tanah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada shielding untuk eksperimen bawah tanah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada shielding untuk eksperimen bawah tanah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika suatu seleksi Hillas mempertahankan efisiensi gamma ε_γ = 0,60 sementara menekan latar belakang proton menjadi ε_p = 0,01 (99% ditolak), maka faktor peningkatan sensitivitas statistik Q = 0,60 / √0,01 = 6,0 kali lipat. Latihan: hitung Q apabila ε_γ = 0,45 dan ε_p = 0,0025.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah. Ruang subbab sebelumnya ("Mekanisme shielding untuk eksperimen bawah tanah langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model shielding untuk eksperimen bawah tanah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Algoritma machine learning klasifikasi citra tingkat lanjut berada di luar cakupan buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme shielding untuk eksperimen bawah tanah langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, shielding untuk eksperimen bawah tanah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model shielding untuk eksperimen bawah tanah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperluas detektor permukaan pada Bab 9 ke astronomi TeV. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap satu teleskop IACT tunggal cukup akurat menentukan jarak dampak tanpa ambiguitas geometri.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model shielding untuk eksperimen bawah tanah</h3></summary>
+  <summary><h3>D. Observatorium array permukaan (HAWC dan LHAASO) untuk langit PeV</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan keunggulan detektor tangki air Cherenkov dan sintilator di dataran tinggi (&gt;4.000 m dpl) yang mampu mengamati langit selama 24 jam penuh.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shielding untuk eksperimen bawah tanah secara tepat dalam rangkaian besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok shielding untuk eksperimen bawah tanah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung fraksi partikel sekunder yang mencapai detektor pada kedalaman atmosfer X ≈ 600 g/cm².</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah</li>
-    <li>Pokok kegagalan model shielding untuk eksperimen bawah tanah pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Beroperasi dengan siklus tugas &gt;95% tanpa tergantung fase bulan atau cuaca cerah malam hari.</li>
+
+    <li>Kedalaman atmosfer yang tipis di dataran tinggi menempatkan detektor dekat X_max pancuran TeV–PeV.</li>
+
+    <li>LHAASO menggunakan detektor muon bawah tanah khusus untuk mencapai penolakan hadron &gt;10⁴ di atas 100 TeV.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shielding untuk eksperimen bawah tanah sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (shielding untuk eksperimen bawah tanah) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>P_mu_cut: perbandingan jumlah muon N_μ terhadap total elektron N_e untuk diskriminasi γ vs p.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shielding untuk eksperimen bawah tanah diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shielding untuk eksperimen bawah tanah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Tentukan kedalaman atmosfer vertikal pada ketinggian tapak observatorium.</li>
+
+    <li>Bandingkan dengan X_max untuk energi foton sasaran.</li>
+
+    <li>Gunakan ambang rendah jumlah muon untuk memisahkan foton primer dari proton.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shielding untuk eksperimen bawah tanah dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada shielding untuk eksperimen bawah tanah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shielding untuk eksperimen bawah tanah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shielding untuk eksperimen bawah tanah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada ketinggian 4.410 m dpl (LHAASO), kedalaman atmosfer vertikal sekitar 600 g/cm². Untuk foton 1 PeV (10⁹ MeV), X_max ≈ 36,7 × ln(10⁹/86)/0,693 ≈ 861 g/cm², sehingga partikel sekunder tiba melimpah di permukaan tanpa meredam sebelum terdeteksi. Latihan: hitung X_max untuk foton 100 TeV dan bandingkan dengan 600 g/cm².</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung shielding untuk eksperimen bawah tanah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang shielding untuk eksperimen bawah tanah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail kalibrasi elektronik TDC dan distribusi sinyal serat optik tidak dibahas mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung shielding untuk eksperimen bawah tanah" sebagai bekal masuk; tanpa bekal itu, shielding untuk eksperimen bawah tanah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang shielding untuk eksperimen bawah tanah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shielding untuk eksperimen bawah tanah sebagai bahan mentahnya.</p>
+  <p>Melengkapi pembahasan pancuran udara ekstensif di Bab 6. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 16; Perkins (2000), Ch. 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan perbedaan kedalaman atmosfer antara dataran tinggi 4.000 m dan permukaan laut (1.033 g/cm²).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang shielding untuk eksperimen bawah tanah</h3></summary>
+  <summary><h3>E. Foton latar belakang ekstragalaktik (EBL) dan serapan pasangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung pelemahan fluks sinar gamma TeV dari blazar jauh akibat produksi pasangan γ + γ_EBL → e⁺ + e⁻.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shielding untuk eksperimen bawah tanah secara tepat dalam rangkaian besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai shielding untuk eksperimen bawah tanah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan energi ambang interaksi antara foton gamma energi tinggi dan foton inframerah/optik latar belakang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang shielding untuk eksperimen bawah tanah dalam besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Energi ambang terpenuhi saat perkalian energi 2 E_γ ε_EBL ≥ 2 (m_e c²)² ≈ 0,522 MeV².</li>
+
+    <li>Foton 1 TeV paling kuat terserap oleh foton EBL sekitar panjang gelombang 1,2 μm (inframerah dekat).</li>
+
+    <li>Efek ini menciptakan batas cakrawala gamma (gamma-ray horizon) di atas pergeseran merah z ≈ 0,5 untuk energi &gt;1 TeV.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shielding untuk eksperimen bawah tanah dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — shielding untuk eksperimen bawah tanah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>E_γ,th ≈ (m_e c²)² / ε_EBL ≈ 0,261 eV·TeV / ε_EBL(eV); I_obs = I_int · exp(−τ(E_γ, z)).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shielding untuk eksperimen bawah tanah bertumpu pada pakem cabang ini: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shielding untuk eksperimen bawah tanah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Konversikan panjang gelombang foton EBL λ ke energi ε_EBL = hc/λ.</li>
+
+    <li>Hitung energi ambang foton gamma E_γ,th untuk tumbukan berhadapan (cos θ = −1).</li>
+
+    <li>Terapkan faktor eksponensial e^(−τ) dari kedalaman optik τ.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah diambil kasus yang memuat shielding untuk eksperimen bawah tanah, lalu shielding untuk eksperimen bawah tanah dikerjakan mengikuti pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shielding untuk eksperimen bawah tanah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shielding untuk eksperimen bawah tanah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk foton latar belakang inframerah dekat λ = 1,24 μm, energinya adalah ε_EBL = 1,24 eV·μm / 1,24 μm = 1,0 eV. Energi ambang tumbukan berhadapan menjadi E_γ,th = (0,511 × 10⁶ eV)² / 1,0 eV = 2,61 × 10¹¹ eV = 261 GeV. Latihan: hitung E_γ,th terhadap foton CMB (ε ≈ 6 × 10⁻⁴ eV).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model shielding untuk eksperimen bawah tanah") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam shielding untuk eksperimen bawah tanah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Model rinci evolusi bintang pembentuk EBL lintas pergeseran merah dirujuk ke kosmologi observasional.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model shielding untuk eksperimen bawah tanah" sebagai bekal masuk; tanpa bekal itu, shielding untuk eksperimen bawah tanah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam shielding untuk eksperimen bawah tanah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Berinteraksi langsung dengan batas fluks gamma sekunder PeV pada Bab 1. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 13.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam shielding untuk eksperimen bawah tanah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shielding untuk eksperimen bawah tanah secara tepat dalam rangkaian besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai shielding untuk eksperimen bawah tanah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam shielding untuk eksperimen bawah tanah dalam besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shielding untuk eksperimen bawah tanah dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — shielding untuk eksperimen bawah tanah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shielding untuk eksperimen bawah tanah bertumpu pada pakem cabang ini: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shielding untuk eksperimen bawah tanah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah diambil kasus yang memuat shielding untuk eksperimen bawah tanah, lalu shielding untuk eksperimen bawah tanah dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shielding untuk eksperimen bawah tanah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shielding untuk eksperimen bawah tanah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang shielding untuk eksperimen bawah tanah") dan subbab berikutnya ("Sintesis sementara mengenai shielding untuk eksperimen bawah tanah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang shielding untuk eksperimen bawah tanah" sebagai bekal masuk; tanpa bekal itu, shielding untuk eksperimen bawah tanah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai shielding untuk eksperimen bawah tanah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai shielding untuk eksperimen bawah tanah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shielding untuk eksperimen bawah tanah secara tepat dalam rangkaian besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok shielding untuk eksperimen bawah tanah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai shielding untuk eksperimen bawah tanah dalam besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shielding untuk eksperimen bawah tanah sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Unsur istilah yang menyusunnya (shielding untuk eksperimen bawah tanah) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shielding untuk eksperimen bawah tanah diringkas oleh pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shielding untuk eksperimen bawah tanah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shielding untuk eksperimen bawah tanah dari awal sampai akhir: rumusan soal, penerapan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 pada shielding untuk eksperimen bawah tanah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shielding untuk eksperimen bawah tanah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shielding untuk eksperimen bawah tanah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam shielding untuk eksperimen bawah tanah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam shielding untuk eksperimen bawah tanah" sebagai bekal masuk; tanpa bekal itu, shielding untuk eksperimen bawah tanah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada shielding untuk eksperimen bawah tanah untuk dipakai pada bab berikutnya, "Model teoretis untuk muon flux di permukaan laut". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shielding untuk eksperimen bawah tanah sebagai bahan mentahnya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan faktor energi ambang tanpa memperhitungkan sudut tumbukan berhadapan (1 − cos θ = 2).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Model teoretis untuk muon flux di permukaan laut</h2></summary>
+<summary><h2>Bab 15: Interaksi Neutrino Atmosfer di dalam Detektor</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sinar Kosmik dan Atmosfer: Produksi dan Interaksi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Astropartikel, Neutrino, dan Sinar Kosmik). Isi bab bergerak melalui besaran penentu dan hubungan dasar muon flux di permukaan laut; Mekanisme muon flux di permukaan laut langkah demi langkah; Batas keabsahan dan kegagalan model muon flux di permukaan laut; Teknik pengukuran yang terkait dengan muon flux di permukaan laut. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk muon flux di permukaan laut sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membahas mekanisme deteksi neutrino atmosfer melalui hamburan arus bermuatan (CC) dan arus netral (NC) di air, es, dan argon cair.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar muon flux di permukaan laut</h3></summary>
+  <summary><h3>A. Kinematika hamburan arus bermuatan kuasi-elastik (CCQE)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjabarkan reaksi ν_l + n → l⁻ + p serta ν̄_l + p → l⁺ + n yang mendominasi sinyal neutrino atmosfer sub-GeV.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian model teoretis untuk muon flux di permukaan laut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok muon flux di permukaan laut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung energi ambang produksi lepton bermuatan l dan hubungan energi terhadap sudut hamburan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk muon flux di permukaan laut</li>
-    <li>Pokok hubungan dasar muon flux di permukaan laut pada subbab ini</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Reaksi CC menghasilkan lepton bermuatan yang mengidentifikasi flavor neutrino (e atau μ).</li>
+
+    <li>Cincin Cherenkov muon tampak tajam karena jarang terhambur, sedangkan cincin elektron kabur oleh pancuran EM.</li>
+
+    <li>Energi ambang produksi tau (ν_τ) mencapai sekitar 3,5 GeV akibat massa besar lepton τ (1.777 MeV).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti muon flux di permukaan laut sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — muon flux di permukaan laut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk muon flux di permukaan laut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>E_th(ν_l → l) = m_l c² + (m_l² + 2 m_N m_l) / (2 m_N) ≈ m_l c² (untuk m_l ≪ m_N).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur muon flux di permukaan laut diringkas oleh pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi muon flux di permukaan laut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Tentukan jenis lepton yang terbentuk dan massa diamnya m_l.</li>
+
+    <li>Hitung energi ambang eksak dari invariansi massa kuadrat s = (m_N + m_l)².</li>
+
+    <li>Evaluasi rasio energi neutrino terhadap tampang lintang efektif σ_CC(E).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus muon flux di permukaan laut dari awal sampai akhir: rumusan soal, penerapan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu pada muon flux di permukaan laut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data muon flux di permukaan laut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang muon flux di permukaan laut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk produksi τ⁻ (m_τ = 1,777 GeV) pada nukleon diam (m_N = 0,939 GeV), s_min = (0,939 + 1,777)² = 7,377 GeV². Dari s = m_N² + 2 m_N E_th diperoleh E_th = (7,377 − 0,882) / (2 × 0,939) = 3,46 GeV. Latihan: hitung nilai E_th eksak untuk ν_μ.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk muon flux di permukaan laut dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme muon flux di permukaan laut langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Efek nuklir seperti pasangan dua-partikel dua-lubang (2p2h) dan korelasi jangka pendek dibahas pada monograf khusus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, muon flux di permukaan laut meletakkan bekal bagi seluruh rangkaian model teoretis untuk muon flux di permukaan laut. Ke depan, hasilnya diteruskan ke "Mekanisme muon flux di permukaan laut langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil muon flux di permukaan laut sebagai bahan mentahnya.</p>
+  <p>Melanjutkan perhitungan fluks neutrino atmosfer dari Bab 5. <strong>Sumber:</strong> Giunti &amp; Kim (2007), Ch. 5; Perkins (2000), Ch. 7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada muon flux di permukaan laut rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk muon flux di permukaan laut. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengabaikan beda massa nukleon-lepton sehingga menaksir ambang ν_τ hanya 1,78 GeV.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme muon flux di permukaan laut langkah demi langkah</h3></summary>
+  <summary><h3>B. Hamburan inelastik dalam (DIS) pada energi multi-GeV hingga TeV</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung pertumbuhan linear tampang lintang neutrino terhadap energi akibat hamburan langsung pada kuark penyusun nukleon.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian model teoretis untuk muon flux di permukaan laut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil muon flux di permukaan laut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memperkirakan laju kejadian ν_μ + N → μ⁻ + X di dalam volume detektor gigaton atau kiloton.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme muon flux di permukaan laut langkah demi langkah dalam model teoretis untuk muon flux di permukaan laut</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Pada E_ν di atas sekitar 10 GeV, σ_CC(ν_N) ≈ 0,67 × 10⁻³⁸ E_ν(GeV) cm².</li>
+
+    <li>Untuk antineutrino ν̄_μ, koefisien tampang lintangnya lebih kecil sekitar 0,34 × 10⁻³⁸ E_ν(GeV) cm².</li>
+
+    <li>Perbedaan ini muncul karena faktor helicitas (1 − y)² pada hamburan antineutrino terhadap kuark valensi.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah muon flux di permukaan laut, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — muon flux di permukaan laut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk muon flux di permukaan laut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>σ_CC(ν N) ≈ 0,67 × 10⁻³⁸ cm² · (E_ν / GeV); N_ev = N_target · Φ_ν · σ_CC · T.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks muon flux di permukaan laut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada muon flux di permukaan laut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung jumlah nukleon target N_target = M_det / m_N.</li>
+
+    <li>Evaluasi tampang lintang CC pada energi neutrino yang dipilih.</li>
+
+    <li>Kalikan dengan fluks terintegrasi waktu paparan T dan efisiensi deteksi.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk muon flux di permukaan laut yang memuat muon flux di permukaan laut: diketahui dan ditanyakan ditulis lebih dulu, pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam diterapkan pada muon flux di permukaan laut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada muon flux di permukaan laut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada muon flux di permukaan laut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dalam detektor air 50 kiloton (5 × 10¹⁰ g), jumlah nukleon N_target ≈ (5 × 10¹⁰) / (1,67 × 10⁻²⁴) = 3,0 × 10³⁴ nukleon. Pada E_ν = 100 GeV, σ_CC ≈ 6,7 × 10⁻³⁷ cm², sehingga probabilitas interaksi satu neutrino yang melintasi kolom air 40 m (n_col ≈ 2,4 × 10²⁷ cm⁻²) hanya 1,6 × 10⁻⁹. Latihan: hitung probabilitas untuk lintasan diameter Bumi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk muon flux di permukaan laut. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar muon flux di permukaan laut") dan subbab berikutnya ("Batas keabsahan dan kegagalan model muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pelemahan fluks oleh serapan Bumi baru dominan di atas energi 40 TeV.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar muon flux di permukaan laut" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mendukung interpretasi sinyal osilasi neutrino atmosfer pada Super-Kamiokande. <strong>Sumber:</strong> Giunti &amp; Kim (2007), Ch. 5; Gaisser, Engel, &amp; Resconi (2016), Ch. 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada muon flux di permukaan laut ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan nilai tampang lintang CCQE konstan di energi ratusan GeV.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model muon flux di permukaan laut</h3></summary>
+  <summary><h3>C. Rasio ganda flavor (double ratio) dan bukti defisit muon atmosfer</h3></summary>
+
+  <p><strong>Catatan:</strong> Memahami mengapa rasio data-terhadap-simulasi R = (μ/e)_data / (μ/e)_MC meniadakan ketidakpastian fluks sinar kosmik primer hingga &lt;5%.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian model teoretis untuk muon flux di permukaan laut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok muon flux di permukaan laut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung nilai R dari sampel event e-like dan μ-like serta mengaitkannya dengan osilasi ν_μ → ν_τ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk muon flux di permukaan laut</li>
-    <li>Pokok kegagalan model muon flux di permukaan laut pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Prediksi teoretis tanpa osilasi menghasilkan (ν_μ + ν̄_μ)/(ν_e + ν̄_e) ≈ 2 pada energi sub-GeV.</li>
+
+    <li>Ketidakpastian normalisasi fluks absolut (±20%) saling menghapus ketika dibagi antar-flavor.</li>
+
+    <li>Super-Kamiokande mengukur R ≈ 0,61–0,68, menjadi bukti kuat pertama osilasi neutrino atmosfer (1998).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti muon flux di permukaan laut sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — muon flux di permukaan laut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk muon flux di permukaan laut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>R = [(N_μ / N_e)_data] / [(N_μ / N_e)_MC].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur muon flux di permukaan laut diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi muon flux di permukaan laut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Pisahkan event cincin tunggal menjadi kategori μ-like dan e-like.</li>
+
+    <li>Hitung rasio (N_μ/N_e) untuk data eksperimen dan simulasi Monte Carlo tanpa osilasi.</li>
+
+    <li>Bagi rasio data dengan rasio simulasi untuk mendapatkan R dan ralat statistiknya.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus muon flux di permukaan laut dari awal sampai akhir: rumusan soal, penerapan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 pada muon flux di permukaan laut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data muon flux di permukaan laut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang muon flux di permukaan laut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika dalam sampel sub-GeV tercatat data N_μ = 1.800 dan N_e = 1.500 (rasio 1,20), sedangkan simulasi tanpa osilasi meramalkan N_μ = 3.000 dan N_e = 1.550 (rasio 1,935), maka rasio ganda R = 1,20 / 1,935 = 0,620. Nilai jauh di bawah 1,0 ini menegaskan hilangnya sekitar 38% fluks ν_μ. Latihan: hitung ketidakpastian statistik R dari error Poisson √N.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk muon flux di permukaan laut. Ruang subbab sebelumnya ("Mekanisme muon flux di permukaan laut langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Derivasi lengkap matriks PMNS tiga-flavor dibahas terpisah pada Buku 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme muon flux di permukaan laut langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil muon flux di permukaan laut sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan muon flux di permukaan laut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian model teoretis untuk muon flux di permukaan laut. Pada akhir subbab, pembaca sanggup membedakan muon flux di permukaan laut dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk muon flux di permukaan laut.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan muon flux di permukaan laut dalam model teoretis untuk muon flux di permukaan laut</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah muon flux di permukaan laut, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (muon flux di permukaan laut) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk muon flux di permukaan laut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks muon flux di permukaan laut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada muon flux di permukaan laut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk muon flux di permukaan laut yang memuat muon flux di permukaan laut: diketahui dan ditanyakan ditulis lebih dulu, pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T diterapkan pada muon flux di permukaan laut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada muon flux di permukaan laut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada muon flux di permukaan laut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk muon flux di permukaan laut. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model muon flux di permukaan laut") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model muon flux di permukaan laut" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan spektrum produksi atmosfer di Bab 5 dengan pengukuran eksperimen. <strong>Sumber:</strong> Giunti &amp; Kim (2007), Ch. 8; Perkins (2000), Ch. 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada muon flux di permukaan laut ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membandingkan jumlah absolut N_μ data langsung dengan MC tanpa menormalkan terhadap N_e.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut</h3></summary>
+  <summary><h3>D. Asimetri atas-bawah (up-down asymmetry) berdasarkan sudut zenit</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana jalur tempuh neutrino yang bervariasi dari ~15 km (atas) hingga ~12.742 km (bawah) membentuk tanda tangan osilasi geometris.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian model teoretis untuk muon flux di permukaan laut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil muon flux di permukaan laut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung parameter asimetri A = (U − D)/(U + D) dan panjang lintasan L(cos θ_z).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam muon flux di permukaan laut dalam model teoretis untuk muon flux di permukaan laut</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Neutrino dari atas (cos θ_z &gt; 0,2) menempuh ~15–50 km sehingga belum sempat berosilasi pada energi multi-GeV.</li>
+
+    <li>Neutrino dari bawah (cos θ_z &lt; −0,2) menembus Bumi ~1.000–12.742 km dan mengalami rata-rata osilasi ~50%.</li>
+
+    <li>Batas fluks alami akibat medan magnet Bumi hampir hilang untuk energi di atas 3 GeV.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah muon flux di permukaan laut, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — muon flux di permukaan laut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk muon flux di permukaan laut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>A = (U − D) / (U + D); L(θ_z) = √((R_E + h)² − R_E² sin²θ_z) − R_E cos θ_z.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks muon flux di permukaan laut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada muon flux di permukaan laut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Kelompokkan event multi-GeV berdasarkan sudut zenit ke kelas ke atas (U) dan ke bawah (D).</li>
+
+    <li>Hitung selisih (U − D) dibagi jumlah total (U + D).</li>
+
+    <li>Gunakan ralat binomial σ_A = √((1 − A²)/(U + D)) untuk mengevaluasi signifikansi.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk muon flux di permukaan laut yang memuat muon flux di permukaan laut: diketahui dan ditanyakan ditulis lebih dulu, pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun diterapkan pada muon flux di permukaan laut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada muon flux di permukaan laut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada muon flux di permukaan laut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Bila sampel μ-like multi-GeV mencatat U = 200 (datang dari bawah) dan D = 400 (datang dari atas), maka A = (200 − 400) / 600 = −0,333 dengan ralat σ_A = √((1 − 0,111)/600) = 0,038. Deviasi ini mencapai sekitar 8,7σ dari nilai nol tanpa osilasi. Latihan: hitung L untuk sudut zenit 0° dan 180° dengan R_E = 6.371 km dan h = 15 km.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk muon flux di permukaan laut. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan muon flux di permukaan laut") dan subbab berikutnya ("Sintesis sementara mengenai muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Efek materi resonansi MSW di mantel dan inti Bumi hanya diringkas secara kualitatif di sini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan muon flux di permukaan laut" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memvalidasi hubungan L/E yang diperkenalkan dalam teori produksi pion-muon Bab 5. <strong>Sumber:</strong> Giunti &amp; Kim (2007), Ch. 8; Gaisser, Engel, &amp; Resconi (2016), Ch. 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira jalur lintasan horizon (cos θ_z = 0) sama pendeknya dengan arah vertikal atas.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai muon flux di permukaan laut</h3></summary>
+  <summary><h3>E. Latar belakang neutrino atmosfer untuk detektor materi gelap (neutrino floor)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menilai batas sensitivitas dasar bagi eksperimen pencarian materi gelap WIMP akibat koheren hamburan neutrino atmosfer (CEvNS).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian model teoretis untuk muon flux di permukaan laut. Pada akhir subbab, pembaca sanggup membedakan muon flux di permukaan laut dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk muon flux di permukaan laut.</p>
+  <p>Menjelaskan mengapa neutrino atmosfer energi puluhan MeV meniru recoil inti germanium atau xenon dari WIMP bermassa &gt;10 GeV.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai muon flux di permukaan laut dalam model teoretis untuk muon flux di permukaan laut</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Neutrino ⁸B Matahari membatasi sensitivitas di massa WIMP ~6 GeV.</li>
+
+    <li>Neutrino atmosfer dan supernova difus membentuk lantai latar belakang pada massa WIMP di atas 10 GeV.</li>
+
+    <li>Pembedaan arah recoil inti (directional detection) menjadi salah satu strategi menembus batas ini.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti muon flux di permukaan laut sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — muon flux di permukaan laut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk muon flux di permukaan laut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Φ_ν,atm(E &lt; 100 MeV) ≈ 10 cm⁻² s⁻¹ yang menghasilkan ~10⁻⁴ event/(ton·tahun) pada detektor xenon.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur muon flux di permukaan laut diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi muon flux di permukaan laut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Tentukan massa target inti detektor (misal ¹³¹Xe, A = 131).</li>
+
+    <li>Hitung recoil energi maksimum E_R,max = 2 E_ν² / (M_N + 2 E_ν).</li>
+
+    <li>Bandingkan bentuk spektrum recoil terhadap sinyal WIMP bermassa 50–100 GeV.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus muon flux di permukaan laut dari awal sampai akhir: rumusan soal, penerapan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi pada muon flux di permukaan laut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data muon flux di permukaan laut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang muon flux di permukaan laut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk neutrino atmosfer berenergi E_ν = 50 MeV menumbuk inti xenon (M_N ≈ 122 GeV), energi recoil maksimum adalah E_R,max = 2 × (0,05)² / (122 + 0,1) = 4,1 × 10⁻⁵ GeV = 41 keV. Nilai ini tumpang tindih langsung dengan jendela pencarian WIMP (5–50 keV). Latihan: hitung E_R,max untuk target argon (A = 40).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk muon flux di permukaan laut. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rincian fisika partikel kandidat WIMP maupun aksion berada di luar cakupan buku sinar kosmik atmosfer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk muon flux di permukaan laut untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil muon flux di permukaan laut sebagai bahan mentahnya.</p>
+  <p>Menghubungkan batas fluks bawah tanah pada Bab 7 dengan eksperimen ultra-rendah latar belakang. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 11; PDG (Review of Particle Physics, Dark Matter).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap perisai batuan sedalam 2 km mampu menahan neutrino atmosfer seperti halnya menahan muon.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah</h2></summary>
+<summary><h2>Bab 16: Antimateri Kosmik: Positron dan Antiproton Sekunder</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Sinar Kosmik dan Atmosfer: Produksi dan Interaksi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Astropartikel, Neutrino, dan Sinar Kosmik). Isi bab bergerak melalui mekanisme shielding untuk eksperimen bawah tanah langkah demi langkah; Batas keabsahan dan kegagalan model shielding untuk eksperimen bawah tanah; Salah tafsir yang lazim mengenai shielding untuk eksperimen bawah tanah; Pertanyaan terbuka terkait shielding untuk eksperimen bawah tanah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menganalisis produksi sekunder positron dan antiproton melalui tumbukan sinar kosmik galaksi dengan gas antarbintang (ISM) serta anomali yang teramati.</p>
 
   <details>
-  <summary><h3>A. Mekanisme shielding untuk eksperimen bawah tanah langkah demi langkah</h3></summary>
+  <summary><h3>A. Produksi sekunder positron dan fraksi positron terhadap elektron</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung rantai peluruhan p + p → π⁺ + X diikuti π⁺ → μ⁺ → e⁺ yang menetapkan perilaku dasar fraksi e⁺/(e⁻ + e⁺).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shielding untuk eksperimen bawah tanah secara tepat dalam rangkaian perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok shielding untuk eksperimen bawah tanah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan prediksi model difusi murni bahwa fraksi positron seharusnya terus turun di atas 10 GeV.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme shielding untuk eksperimen bawah tanah langkah demi langkah dalam perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Elektron primer dipercepat langsung di sumber supernova, sedangkan positron sekunder lahir dari tumbukan di ISM.</li>
+
+    <li>Karena kerapatan ISM rendah dan waktu tinggal partikel turun seiring E^(−δ), rasio e⁺/e⁻ sekunder diprediksi meluruh.</li>
+
+    <li>Data PAMELA dan AMS-02 justru memperlihatkan kenaikan tajam fraksi positron di atas 10 GeV.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shielding untuk eksperimen bawah tanah sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (shielding untuk eksperimen bawah tanah) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>f_pos(E) = Φ(e⁺) / [Φ(e⁻) + Φ(e⁺)]; untuk sekunder murni f_pos(E) ∝ E^(−δ) dengan δ ≈ 0,3–0,6.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shielding untuk eksperimen bawah tanah diringkas oleh pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shielding untuk eksperimen bawah tanah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung rasio waktu peluruhan/waktu lolos partikel terhadap gas antarbintang.</li>
+
+    <li>Evaluasi rasio fluks e⁺/(e⁻ + e⁺) pada 5 GeV, 50 GeV, dan 300 GeV.</li>
+
+    <li>Bandingkan kurva prediksi sekunder murni dengan titik data AMS-02.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shielding untuk eksperimen bawah tanah dari awal sampai akhir: rumusan soal, penerapan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 pada shielding untuk eksperimen bawah tanah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shielding untuk eksperimen bawah tanah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shielding untuk eksperimen bawah tanah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika pada E = 10 GeV fraksi positron sekunder murni bernilai 0,05 dan waktu tinggal galaksi berbanding E^(−0,5), maka pada E = 100 GeV fraksi sekunder murni diperkirakan turun menjadi 0,05 × (100/10)^(−0,5) ≈ 0,016 (1,6%). Sebaliknya, observasi satelit mencatat kenaikan melampaui 10%. Latihan: hitung selisih fluks berlebih bila total fluks terukur 0,12.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model shielding untuk eksperimen bawah tanah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengklaim secara definitif bahwa kelebihan positron berasal dari pemusnahan materi gelap dibandingkan pulsar lokal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, shielding untuk eksperimen bawah tanah meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model shielding untuk eksperimen bawah tanah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shielding untuk eksperimen bawah tanah sebagai bahan mentahnya.</p>
+  <p>Memakai kanal produksi pion bermuatan dari Bab 2 dalam skala ruang antarbintang. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada shielding untuk eksperimen bawah tanah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengabaikan kehilangan energi sinkrotron dan hamburan Compton balik pada elektron/positron di atas 10 GeV.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model shielding untuk eksperimen bawah tanah</h3></summary>
+  <summary><h3>B. Produksi sekunder antiproton dan energi ambang kinematik</h3></summary>
+
+  <p><strong>Catatan:</strong> Menurunkan energi ambang produksi pasangan p + p → p + p + p + p̄ sebesar 6 m_p c² ≈ 5,63 GeV pada kerangka laboratorium.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shielding untuk eksperimen bawah tanah secara tepat dalam rangkaian perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai shielding untuk eksperimen bawah tanah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung ambang kinetik dan menjelaskan puncak khas fluks antiproton sekunder di sekitar energi 2 GeV.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah</li>
-    <li>Pokok kegagalan model shielding untuk eksperimen bawah tanah pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Tiga proton dan satu antiproton harus tercipta sekaligus untuk menjaga kelestarian bilangan barion.</li>
+
+    <li>Pada energi di bawah 2 GeV, produksi sekunder ditekan kuat oleh batas kinematik tersebut.</li>
+
+    <li>Berbeda dari positron, antiproton kehilangan energi jauh lebih lambat sehingga ideal menguji model propagasi galaksi.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah shielding untuk eksperimen bawah tanah, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — shielding untuk eksperimen bawah tanah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>s_min = (4 m_p)² = 16 m_p²; E_k,th = 6 m_p c² ≈ 5,63 GeV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks shielding untuk eksperimen bawah tanah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada shielding untuk eksperimen bawah tanah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Tetapkan massa invariansi minimum empat partikel akhir s_min = (4 m_p)².</li>
+
+    <li>Samakan dengan s = 2 m_p² + 2 m_p E_tot untuk mencari energi total proyektil.</li>
+
+    <li>Kurangi energi diam m_p c² untuk mendapatkan energi kinetik ambang.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah yang memuat shielding untuk eksperimen bawah tanah: diketahui dan ditanyakan ditulis lebih dulu, pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi diterapkan pada shielding untuk eksperimen bawah tanah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada shielding untuk eksperimen bawah tanah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada shielding untuk eksperimen bawah tanah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dengan massa diam proton m_p c² = 0,938 GeV, E_tot = (16 − 2) m_p / 2 = 7 m_p = 6,57 GeV. Maka energi kinetik ambang adalah E_k,th = 6 × 0,938 = 5,63 GeV. Pada tumbukan inti-inti (misalnya He + He), energi ambang per nukleon sedikit turun karena gerak Fermi internal. Latihan: hitung E_k,th untuk produksi pasangan antineutron p + p → p + p + n + n̄.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme shielding untuk eksperimen bawah tanah langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai shielding untuk eksperimen bawah tanah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pencarian antideuteron maupun antihelium di luar angkasa hanya disinggung secara singkat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme shielding untuk eksperimen bawah tanah langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, shielding untuk eksperimen bawah tanah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai shielding untuk eksperimen bawah tanah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai shielding untuk eksperimen bawah tanah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shielding untuk eksperimen bawah tanah secara tepat dalam rangkaian perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok shielding untuk eksperimen bawah tanah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai shielding untuk eksperimen bawah tanah dalam perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shielding untuk eksperimen bawah tanah dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (shielding untuk eksperimen bawah tanah) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shielding untuk eksperimen bawah tanah bertumpu pada pakem cabang ini: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shielding untuk eksperimen bawah tanah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah diambil kasus yang memuat shielding untuk eksperimen bawah tanah, lalu shielding untuk eksperimen bawah tanah dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shielding untuk eksperimen bawah tanah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shielding untuk eksperimen bawah tanah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model shielding untuk eksperimen bawah tanah") dan subbab berikutnya ("Pertanyaan terbuka terkait shielding untuk eksperimen bawah tanah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model shielding untuk eksperimen bawah tanah" sebagai bekal masuk; tanpa bekal itu, shielding untuk eksperimen bawah tanah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait shielding untuk eksperimen bawah tanah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah dengan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Berpasangan erat dengan analisis propagasi sekunder dari Bab 1 dan Bab 2. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 9; Perkins (2000), Ch. 10.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada shielding untuk eksperimen bawah tanah, kekeliruan khas pembaca adalah tertukar antara shielding untuk eksperimen bawah tanah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menulis energi ambang produksi antiproton sama dengan energi diam pasangan (2 m_p = 1,88 GeV).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait shielding untuk eksperimen bawah tanah</h3></summary>
+  <summary><h3>C. Rasio Boron-terhadap-Karbon (B/C) sebagai pengukur gramasi galaksi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggunakan inti sekunder seperti Litium, Berilium, dan Boron yang nyaris absen dari sintesis bintang untuk mengukur tebal lintasan materi yang ditempuh sinar kosmik.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shielding untuk eksperimen bawah tanah secara tepat dalam rangkaian perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai shielding untuk eksperimen bawah tanah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung gramasi rata-rata λ_esc(R) yang dialami sinar kosmik galaksi pada kekakuan magnetik R tertentu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait shielding untuk eksperimen bawah tanah dalam perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Karbon dan Oksigen merupakan inti primer dari ledakan supernova.</li>
+
+    <li>Spalasi inti C + p → B + X di ISM menyuplai hampir seluruh kelimpahan Boron kosmik.</li>
+
+    <li>Pada energi ~1 GeV/n, sinar kosmik menembus kolom materi rata-rata sekitar 5–10 g/cm² sebelum lolos dari galaksi.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shielding untuk eksperimen bawah tanah dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — shielding untuk eksperimen bawah tanah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>N_B / N_C ≈ (σ_{C→B} / m_p) · λ_esc(R).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shielding untuk eksperimen bawah tanah bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shielding untuk eksperimen bawah tanah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Ambil tampang lintang spalasi efektif σ_{C→B} ≈ 60 mb = 6,0 × 10⁻²⁶ cm².</li>
+
+    <li>Konversikan rasio pengamatan N_B/N_C menjadi kolom materi X dalam g/cm².</li>
+
+    <li>Bagi dengan kerapatan rata-rata gas galaksi ρ ≈ 1 atom H/cm³ untuk menaksir waktu tinggal.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah diambil kasus yang memuat shielding untuk eksperimen bawah tanah, lalu shielding untuk eksperimen bawah tanah dikerjakan mengikuti pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shielding untuk eksperimen bawah tanah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shielding untuk eksperimen bawah tanah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Bila diamati N_B/N_C = 0,25 dengan σ_{C→B} ≈ 60 mb dan massa proton m_p = 1,67 × 10⁻²⁴ g, maka λ_esc ≈ 0,25 × (1,67 × 10⁻²⁴) / (6,0 × 10⁻²⁶) ≈ 7,0 g/cm². Dengan kecepatan mendekati c dan kerapatan ISM 1 atom H/cm³, waktu tinggal sinar kosmik mencapai ~1,4 × 10⁷ tahun! Latihan: hitung ulang waktu tinggal jika kerapatan gas turun 10 kali lipat di halo galaksi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai shielding untuk eksperimen bawah tanah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan shielding untuk eksperimen bawah tanah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penguraian jaringan reaksi spalasi nuklir lengkap seluruh isotop dirujuk ke fisika nuklir astrofisika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai shielding untuk eksperimen bawah tanah" sebagai bekal masuk; tanpa bekal itu, shielding untuk eksperimen bawah tanah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan shielding untuk eksperimen bawah tanah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah dengan pakem peluruhan alfa menembus penghalang Coulomb (Gamow); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan shielding untuk eksperimen bawah tanah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shielding untuk eksperimen bawah tanah secara tepat dalam rangkaian perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok shielding untuk eksperimen bawah tanah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan shielding untuk eksperimen bawah tanah dalam perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah shielding untuk eksperimen bawah tanah, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Istilah penyusunnya — shielding untuk eksperimen bawah tanah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks shielding untuk eksperimen bawah tanah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada shielding untuk eksperimen bawah tanah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah yang memuat shielding untuk eksperimen bawah tanah: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum peluruhan eksponensial; aktivitas dalam becquerel diterapkan pada shielding untuk eksperimen bawah tanah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada shielding untuk eksperimen bawah tanah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada shielding untuk eksperimen bawah tanah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait shielding untuk eksperimen bawah tanah") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam shielding untuk eksperimen bawah tanah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait shielding untuk eksperimen bawah tanah" sebagai bekal masuk; tanpa bekal itu, shielding untuk eksperimen bawah tanah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam shielding untuk eksperimen bawah tanah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menentukan koefisien difusi yang melunakkan spektrum sumber Bab 11. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada shielding untuk eksperimen bawah tanah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira umur sinar kosmik galaksi bisa dihitung tanpa memisahkan kerapatan piringan dan halo.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam shielding untuk eksperimen bawah tanah</h3></summary>
+  <summary><h3>D. Pengamatan dari antariksa: PAMELA, AMS-02, dan DAMPE</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan rancangan instrumen magnetik luar angkasa untuk membedakan muatan listrik partikel berenergi ratusan GeV tanpa gangguan atmosfer.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shielding untuk eksperimen bawah tanah secara tepat dalam rangkaian perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai shielding untuk eksperimen bawah tanah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung kekakuan magnetik maksimum terukur (MDR) dari kekuatan medan magnet B dan resolusi posisi tracker.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam shielding untuk eksperimen bawah tanah dalam perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Penempatan di luar atmosfer menghilangkan latar belakang elektron dan pion sekunder lokal.</li>
+
+    <li>Spektrometer magnetik mampu memisahkan e⁻ dari e⁺ serta p dari p̄ menggunakan arah kelengkungan lintasan.</li>
+
+    <li>AMS-02 di Stasiun Luar Angkasa Internasional (ISS) telah mengumpulkan lebih dari 200 miliar lintasan partikel.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah shielding untuk eksperimen bawah tanah, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (shielding untuk eksperimen bawah tanah) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>R_max = (0,3 · B · L²) / (8 · σ_s) (dalam GV untuk B dalam Tesla, L dan σ_s dalam meter).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks shielding untuk eksperimen bawah tanah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada shielding untuk eksperimen bawah tanah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Masukkan medan magnet B, panjang lintasan L, serta ketelitian posisi pelacak σ_s.</li>
+
+    <li>Hitung sagitta lintasan s = 0,3 B L² / (8 R).</li>
+
+    <li>Pastikan s jauh lebih besar dari σ_s agar tanda muatan tidak terbalik (charge confusion).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah yang memuat shielding untuk eksperimen bawah tanah: diketahui dan ditanyakan ditulis lebih dulu, pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi diterapkan pada shielding untuk eksperimen bawah tanah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada shielding untuk eksperimen bawah tanah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada shielding untuk eksperimen bawah tanah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk detektor dengan B = 0,15 T, panjang L = 1,0 m, dan resolusi σ_s = 10 μm (10⁻⁵ m), kekakuan maksimum terukur adalah R_max = (0,3 × 0,15 × 1²) / (8 × 10⁻⁵) = 562,5 GV. Pada energi 1 TeV, kelengkungan menjadi terlalu lurus sehingga risiko salah-baca muatan meningkat drastis. Latihan: hitung R_max bila B ditingkatkan menjadi 1,0 T.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan shielding untuk eksperimen bawah tanah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Prosedur kalibrasi termal pelacak silikon di orbit ISS tidak dijabarkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan shielding untuk eksperimen bawah tanah" sebagai bekal masuk; tanpa bekal itu, shielding untuk eksperimen bawah tanah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami shielding untuk eksperimen bawah tanah untuk dipakai pada bab berikutnya, "Keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi pembahasan detektor permukaan di Bab 9. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 9.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira energi partikel bisa dibedakan tanda muatannya hanya dengan kalorimeter tanpa medan magnet.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Modulasi Matahari pada partikel bermuatan energi rendah (&lt;10 GeV)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung penurunan fluks sinar kosmik galaksi akibat angin Matahari menggunakan pendekatan potensial medan gaya (force-field approximation).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan pergeseran spektrum kinetik proton dan elektron selama fase maksimum dan minimum siklus 11 tahun Matahari.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Angin Matahari yang membawa medan magnet antarplanet membelokkan partikel energi rendah menjauh dari Bumi.</li>
+
+    <li>Potensial modulasi ϕ berkisar ~400 MV saat minimum Matahari hingga &gt;1.000 MV saat maksimum Matahari.</li>
+
+    <li>Efek modulasi sangat kuat di bawah 1 GeV/n dan nyaris dapat diabaikan di atas 30 GeV/n.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>J(T, ϕ) = J_LIS(T + Z e ϕ / A) · [T (T + 2 m_p)] / [(T + Z e ϕ / A)(T + Z e ϕ / A + 2 m_p)].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Tentukan potensial modulasi ϕ sesuai fase siklus Matahari.</li>
+
+    <li>Tambahkan energi Φ = Z e ϕ / A pada energi kinetik pengamatan T.</li>
+
+    <li>Kalikan fluks ruang antarbintang lokal J_LIS dengan faktor rasio momentum kuadrat.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk proton (Z = 1, A = 1) dengan energi teramati T = 1,0 GeV selama fase maksimum (ϕ = 1,0 GV ⇒ Φ = 1,0 GeV), rasio kinematiknya adalah [1,0 × (1,0 + 1,876)] / [2,0 × (2,0 + 1,876)] = 2,876 / 7,752 = 0,371! Artinya angin Matahari menekan fluks secara drastis sebelum memperhitungkan penurunan spektrum J_LIS. Latihan: hitung rasio yang sama untuk T = 10 GeV.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Efek penyimpangan tanda muatan (charge-sign dependence) akibat drift kutub Matahari hanya dibahas singkat.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengaitkan variasi temporal di Bab 13 dengan kondisi heliosfer. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan faktor modulasi yang sama pada foton netral atau neutrino yang tidak bermuatan listrik.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 17: Cuaca Antariksa, Efek Atmosfer, dan Lingkungan Penerbangan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Sinar Kosmik dan Atmosfer: Produksi dan Interaksi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Astropartikel, Neutrino, dan Sinar Kosmik). Isi bab bergerak melalui penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata; Batas keabsahan dan kegagalan model produksi pion/kaon dari sinar kosmik; Salah tafsir yang lazim mengenai produksi pion/kaon dari sinar kosmik; Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menjelaskan dampak interaksi sinar kosmik terhadap penerbangan ketinggian tinggi, perangkat semikonduktor, dan produksi isotop kosmogenik tanpa memasuki ranah dosimetri medis.</p>
 
   <details>
-  <summary><h3>A. Penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata</h3></summary>
+  <summary><h3>A. Kekakuan potong geomagnetik (geomagnetic cutoff rigidity)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menurunkan perkiraan Størmer mengenai batas kekakuan magnetik minimum agar partikel bermuatan sanggup menembus medan dipol Bumi di lintang tertentu.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil produksi pion/kaon dari sinar kosmik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung R_c di khatulistiwa, lintang menengah, dan kutub geomagnetik untuk kedatangan vertikal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata dalam keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Di khatulistiwa geomagnetik (λ = 0°), nilai potong vertikal mencapai sekitar 14,9 GV.</li>
+
+    <li>Di sekitar kutub magnet (λ ≈ 90°), garis medan terbuka sehingga partikel energi rendah bebas memasuki atmosfer.</li>
+
+    <li>Perbedaan arah timur-barat (east-west effect) membuktikan bahwa sinar kosmik primer didominasi muatan positif.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah produksi pion/kaon dari sinar kosmik, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (produksi pion/kaon dari sinar kosmik) diurai lebih dulu, sebab kekeliruan pada keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>R_c(λ) ≈ 14,9 · cos⁴(λ) GV (untuk kedatangan vertikal di dipol ideal Bumi).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks produksi pion/kaon dari sinar kosmik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada produksi pion/kaon dari sinar kosmik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Ubah lintang geomagnetik λ ke satuan radian.</li>
+
+    <li>Hitung cos⁴(λ) dan kalikan dengan konstanta dipol 14,9 GV.</li>
+
+    <li>Bandingkan dengan nilai R_c terhitung oleh model medan IGRF bila diperlukan presisi lebih tinggi.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini yang memuat produksi pion/kaon dari sinar kosmik: diketahui dan ditanyakan ditulis lebih dulu, pakem peluruhan alfa menembus penghalang Coulomb (Gamow) diterapkan pada produksi pion/kaon dari sinar kosmik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada produksi pion/kaon dari sinar kosmik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada produksi pion/kaon dari sinar kosmik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada lintang geomagnetik λ = 45°, cos(45°) = 0,7071 sehingga cos⁴(45°) = 0,25. Nilai potong vertikal R_c ≈ 14,9 × 0,25 = 3,73 GV. Artinya proton berenergi kinetik di bawah ~2,9 GeV tidak sanggup mencapai atmosfer lintang tersebut dari arah zenit. Latihan: hitung R_c untuk kota di lintang geomagnetik 5° (dekat Aceh/Indonesia).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemetaan klinis atau perhitungan dosis radiasi efektif penerbangan (Bidang 05).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, produksi pion/kaon dari sinar kosmik meletakkan bekal bagi seluruh rangkaian keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi pembahasan variasi fluks permukaan di Bab 4. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada produksi pion/kaon dari sinar kosmik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan nilai R_c = 14,9 GV secara seragam untuk seluruh lintang dan arah datang partikel.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model produksi pion/kaon dari sinar kosmik</h3></summary>
+  <summary><h3>B. Puncak Regener-Pfotzer pada kedalaman atmosfer 60–100 g/cm²</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan mengapa laju ionisasi dan jumlah partikel sekunder mencapai puncak maksimum di lapisan stratosfer bawah (ketinggian ~15–20 km) sebelum menurun ke permukaan tanah.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan produksi pion/kaon dari sinar kosmik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini.</p>
+  <p>Mengidentifikasi hubungan antara ketinggian jelajah pesawat komersial (~10–12 km) dan profil intensitas kaskade.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model produksi pion/kaon dari sinar kosmik pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Di puncak atmosfer, sinar kosmik primer mulai memicu produksi pion, muon, dan pasangan e⁺e⁻.</li>
+
+    <li>Laju partikel naik pesat hingga kedalaman ~60–100 g/cm² akibat penggandaan kaskade.</li>
+
+    <li>Setelah puncak tersebut, redaman atmosfer melebihi laju produksi sehingga fluks menurun menuju permukaan laut.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti produksi pion/kaon dari sinar kosmik sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Istilah penyusunnya — produksi pion/kaon dari sinar kosmik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Profil kedalaman vertikal puncak: X_RP ≈ 60–100 g/cm² (bergeser lebih dangkal di dekat kutub).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur produksi pion/kaon dari sinar kosmik diringkas oleh pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi produksi pion/kaon dari sinar kosmik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Petakan ketinggian terbang pesawat ke kedalaman atmosfer vertikal X(h).</li>
+
+    <li>Bandingkan X(h) terhadap kisaran maksimum Regener-Pfotzer.</li>
+
+    <li>Amati pergeseran puncak saat lintang berubah dari khatulistiwa ke lintang kutub.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus produksi pion/kaon dari sinar kosmik dari awal sampai akhir: rumusan soal, penerapan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit pada produksi pion/kaon dari sinar kosmik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data produksi pion/kaon dari sinar kosmik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang produksi pion/kaon dari sinar kosmik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pesawat jet komersial pada ketinggian 11 km (≈ 230 g/cm²) berada tepat di bawah puncak Regener-Pfotzer, dengan laju partikel sekunder jauh lebih tinggi dibandingkan di permukaan laut (1.033 g/cm²). Faktor kenaikan fluks dapat mencapai puluhan kali lipat bergantung pada lintang geomagnetik. Latihan: bandingkan kedalaman atmosfer di 11 km (230 g/cm²) dan puncak gunung 3 km (710 g/cm²).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dampak fisiologis jangka panjang maupun pedoman batas dosis awak kabin bukan cakupan buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan produksi pion/kaon dari sinar kosmik pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil produksi pion/kaon dari sinar kosmik sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai produksi pion/kaon dari sinar kosmik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan produksi pion/kaon dari sinar kosmik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai produksi pion/kaon dari sinar kosmik dalam keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah produksi pion/kaon dari sinar kosmik, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — produksi pion/kaon dari sinar kosmik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks produksi pion/kaon dari sinar kosmik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada produksi pion/kaon dari sinar kosmik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini yang memuat produksi pion/kaon dari sinar kosmik: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan diterapkan pada produksi pion/kaon dari sinar kosmik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada produksi pion/kaon dari sinar kosmik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada produksi pion/kaon dari sinar kosmik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model produksi pion/kaon dari sinar kosmik") dan subbab berikutnya ("Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model produksi pion/kaon dari sinar kosmik" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Visualisasi empiris langsung dari persamaan kaskade Bab 3. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 6.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada produksi pion/kaon dari sinar kosmik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengasumsikan intensitas sinar kosmik sekunder terus meningkat secara monoton hingga puncak atmosfer (0 g/cm²).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik</h3></summary>
+  <summary><h3>C. Single Event Upset (SEU) akibat neutron atmosfer pada elektronik</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan mekanisme fisik bagaimana neutron sekunder berenergi &gt;1 MeV menumbuk inti silikon dan membalik bit memori SRAM atau prosesor.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan produksi pion/kaon dari sinar kosmik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini.</p>
+  <p>Memperkirakan laju kegagalan lunak (soft error rate) dalam satuan FIT dari fluks neutron lokal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik dalam keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Fluks neutron termal dan cepat di permukaan laut sekitar 10⁻³ hingga 10⁻² cm⁻² s⁻¹.</li>
+
+    <li>Tumbukan neutron + ²⁸Si menghasilkan ion berat recoil yang meninggalkan jejak muatan tinggi lokal.</li>
+
+    <li>Jika muatan terkumpul melebihi muatan kritis node kapasitif Q_c, terjadi perubahan logika 0 ↔ 1.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: produksi pion/kaon dari sinar kosmik dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Unsur istilah yang menyusunnya (produksi pion/kaon dari sinar kosmik) diurai lebih dulu, sebab kekeliruan pada keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>SER (FIT) = 10⁹ jam × Φ_n × σ_SEU; Q_c = C_node · V_dd.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada produksi pion/kaon dari sinar kosmik bertumpu pada pakem cabang ini: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal produksi pion/kaon dari sinar kosmik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <ol>
+
+    <li>Identifikasi fluks neutron lokal (tingkat laut vs ketinggian 10 km).</li>
+
+    <li>Kalikan dengan tampang lintang sensitivitas perangkat σ_SEU (cm²/bit).</li>
+
+    <li>Konversikan hasil ke satuan FIT (jumlah kegagalan per 10⁹ jam operasi).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini diambil kasus yang memuat produksi pion/kaon dari sinar kosmik, lalu produksi pion/kaon dari sinar kosmik dikerjakan mengikuti pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data produksi pion/kaon dari sinar kosmik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga produksi pion/kaon dari sinar kosmik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sebuah memori avionik di pesawat terbang mengalami fluks neutron ~300× lebih tinggi dari permukaan laut. Apabila satu keping memiliki tampang lintang agregat σ_SEU = 10⁻¹⁰ cm² dan menerima fluks Φ_n = 1,5 cm⁻² s⁻¹, maka laju error mencapai 1,5 × 10⁻¹⁰ s⁻¹ = 5,4 × 10⁻⁷ jam⁻¹ = 540 FIT per keping! Latihan: hitung laju error serupa di permukaan laut (Φ_n = 0,005 cm⁻² s⁻¹).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai produksi pion/kaon dari sinar kosmik") dan subbab berikutnya ("Sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Arsitektur rangkaian koreksi error perangkat lunak (ECC) hanya disebut sebagai mitigasi umum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai produksi pion/kaon dari sinar kosmik" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini dengan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai produksi pion/kaon dari sinar kosmik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik dalam keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti produksi pion/kaon dari sinar kosmik sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Unsur istilah yang menyusunnya (produksi pion/kaon dari sinar kosmik) diurai lebih dulu, sebab kekeliruan pada keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur produksi pion/kaon dari sinar kosmik diringkas oleh pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi produksi pion/kaon dari sinar kosmik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus produksi pion/kaon dari sinar kosmik dari awal sampai akhir: rumusan soal, penerapan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi pada produksi pion/kaon dari sinar kosmik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data produksi pion/kaon dari sinar kosmik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang produksi pion/kaon dari sinar kosmik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait produksi pion/kaon dari sinar kosmik" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan produksi pion/kaon dari sinar kosmik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil produksi pion/kaon dari sinar kosmik sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan produksi pion/kaon dari sinar kosmik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan produksi pion/kaon dari sinar kosmik secara tepat dalam rangkaian keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok produksi pion/kaon dari sinar kosmik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan produksi pion/kaon dari sinar kosmik dalam keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah produksi pion/kaon dari sinar kosmik, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — produksi pion/kaon dari sinar kosmik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks produksi pion/kaon dari sinar kosmik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada produksi pion/kaon dari sinar kosmik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini yang memuat produksi pion/kaon dari sinar kosmik: diketahui dan ditanyakan ditulis lebih dulu, pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun diterapkan pada produksi pion/kaon dari sinar kosmik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada produksi pion/kaon dari sinar kosmik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada produksi pion/kaon dari sinar kosmik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang produksi pion/kaon dari sinar kosmik" sebagai bekal masuk; tanpa bekal itu, produksi pion/kaon dari sinar kosmik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan produksi pion/kaon dari sinar kosmik dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada muon flux di permukaan laut". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengaitkan produksi hadron sekunder Bab 2 dengan aplikasi teknik praktis. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 6.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada produksi pion/kaon dari sinar kosmik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (matriks PMNS: sudut surya, atmosfer, dan fase CP delta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira perisai aluminium tipis pada badan pesawat dapat menghentikan neutron cepat atmosfer.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Monitor neutron permukaan dan penurunan Forbush</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan prinsip kerja detektor monitor neutron (tipe NM64) dalam memantau variasi temporal sinar kosmik galaksi dan kejadian lontaran massa korona (CME).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi ciri penurunan cepat intensitas sinar kosmik (Forbush decrease) hingga 5–20% dalam hitungan jam.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Monitor neutron di permukaan merekam komponen nukleonik yang paling peka terhadap modulasi primer.</li>
+
+    <li>Saat awan plasma bermagnet dari Matahari melintasi Bumi, sebagian fluks galaksi tertangkis sementara.</li>
+
+    <li>Pemulihan kembali ke nilai dasar berlangsung secara eksponensial selama beberapa hari.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>ΔI/I = (I(t) − I_0) / I_0; pemulihan ≈ −A · exp(−t / τ) dengan τ ≈ 2–7 hari.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Tetapkan laju cacah garis dasar I_0 pada kondisi geomagnetik tenang.</li>
+
+    <li>Ukur penurunan maksimum I_min saat guncangan antarplanet tiba.</li>
+
+    <li>Hitung amplitudo relatif penurunan Forbush dan konstanta waktu pemulihan.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bila laju cacah rata-rata stasiun monitor neutron bernilai I_0 = 4.200 cacah/menit dan turun tajam menjadi I_min = 3.696 cacah/menit sesaat setelah kedatangan CME, maka amplitudo penurunan Forbush bernilai (3.696 − 4.200)/4.200 = −0,120 (−12,0%). Latihan: perkirakan laju cacah setelah 3 hari bila τ = 4 hari.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fisika magnetohidrodinamika rinci letusan korona Matahari dirujuk ke buku cuaca antariksa.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Berpasangan dengan variasi tekanan barometer dan suhu musiman pada Bab 13. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 2 &amp;amp; Ch. 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap kenaikan laju cacah permukaan yang dipicu fluks partikel Matahari (GLE) sama dengan penurunan Forbush.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Produksi isotop kosmogenik (¹⁴C dan ¹⁰Be) di atmosfer</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas bagaimana neutron sekunder memicu reaksi ¹⁴N(n, p)¹⁴C dan spalasi oksigen/nitrogen menjadi ¹⁰Be sebagai arsip sejarah aktivitas Matahari dan medan magnet Bumi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung hubungan antara laju produksi P, waktu paruh peluruhan, dan kesetimbangan inventaris global ¹⁴C.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Neutron termal ditangkap oleh ¹⁴N dengan tampang lintang besar menghasilkan isotop ¹⁴C (T₁/₂ = 5.730 tahun).</li>
+
+    <li>¹⁰Be (T₁/₂ = 1,39 juta tahun) melekat pada aerosol atmosfer lalu mengendap di lapisan es kutub.</li>
+
+    <li>Kadar ¹⁴C dan ¹⁰Be yang rendah menandakan aktivitas Matahari tinggi dan modulasi angin Matahari kuat.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>dN/dt = P − λ N; pada kesetimbangan sekular N_eq = P / λ = P · T₁/₂ / ln(2).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+
+    <li>Tentukan laju produksi global rata-rata per satuan luas permukaan Bumi.</li>
+
+    <li>Hitung konstanta peluruhan λ = ln(2) / T₁/₂.</li>
+
+    <li>Kalikan luas permukaan Bumi (5,10 × 10¹⁸ cm²) dengan P/λ untuk menaksir jumlah atom total.</li>
+
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan laju produksi global rata-rata ¹⁴C sekitar P ≈ 2,0 atom cm⁻² s⁻¹ dan T₁/₂ = 5.730 tahun (1,808 × 10¹¹ s), konstanta peluruhannya λ = 3,83 × 10⁻¹² s⁻¹. Jumlah kesetimbangan atom di seluruh permukaan Bumi adalah N_eq = (5,10 × 10¹⁸ × 2,0) / (3,83 × 10⁻¹²) ≈ 2,66 × 10³⁰ atom (~62 ton ¹⁴C). Latihan: hitung laju peluruhan spesifik dalam Bq/cm² pada kesetimbangan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Kalibrasi kurva arkeologi IntCal dan koreksi efek Suess bahan bakar fosil hanya dijelaskan garis besarnya.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Aplikasi interdisipliner dari komponen neutron sekunder Bab 2 dan Bab 6. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira perubahan rasio ¹⁴C di atmosfer sepenuhnya terjadi seketika tanpa jeda pencampuran laut-biosfer.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Parameter penentu dan sensitivitasnya pada muon flux di permukaan laut</h2></summary>
+<summary><h2>Bab 18: Latihan Terpadu Perhitungan Sinar Kosmik dan Sintesis</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Sinar Kosmik dan Atmosfer: Produksi dan Interaksi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Astropartikel, Neutrino, dan Sinar Kosmik). Isi bab bergerak melalui besaran penentu dan hubungan dasar muon flux di permukaan laut; Penerapan muon flux di permukaan laut pada kasus nyata; Sejarah singkat pemahaman tentang muon flux di permukaan laut; Teknik pengukuran yang terkait dengan muon flux di permukaan laut. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada muon flux di permukaan laut sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menyatukan seluruh rumus kaskade, fluks muon, neutrino atmosfer, dan perisai bawah tanah melalui persoalan sintesis terpadu berangka nyata.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar muon flux di permukaan laut</h3></summary>
+  <summary><h3>A. Masalah sintesis 1: dari spektrum primer hingga laju muon permukaan laut</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung rantai penuh dari fluks nukleon primer di E = 100 GeV menuju intensitas muon vertikal menggunakan rumus Gaisser termodifikasi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada muon flux di permukaan laut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil muon flux di permukaan laut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memvalidasi konsistensi faktor pembobot spektrum Z_NN, Z_Nπ, serta energi kritis pion ε_π = 115 GeV.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada muon flux di permukaan laut</li>
-    <li>Pokok hubungan dasar muon flux di permukaan laut pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Menggunakan nilai spektrum primer Φ_N(E) = 1,8 (E/GeV)^(−2,7) cm⁻² s⁻¹ sr⁻¹ GeV⁻¹.</li>
+
+    <li>Pada E_μ = 100 GeV, kontribusi pion (E_μ/ε_π ≈ 0,87) masih mendominasi dibandingkan kaon (ε_K = 850 GeV).</li>
+
+    <li>Menyajikan cek kewajaran terhadap hasil pengukuran eksperimen BESS dan AMS.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah muon flux di permukaan laut, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — muon flux di permukaan laut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada muon flux di permukaan laut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>dN_μ/dE_μ ≈ 0,14 E_μ^(−2,7) [1/(1 + 1,1 E_μ cosθ / 115) + 0,054/(1 + 1,1 E_μ cosθ / 850)].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks muon flux di permukaan laut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada muon flux di permukaan laut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Evaluasi E_μ^(−2,7) pada E_μ = 100 GeV.</li>
+
+    <li>Hitung suku pecahan pion dan kaon secara terpisah untuk θ = 0° (cos θ = 1).</li>
+
+    <li>Jumlahkan kedua suku lalu kalikan faktor 0,14 E_μ^(−2,7).</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada muon flux di permukaan laut yang memuat muon flux di permukaan laut: diketahui dan ditanyakan ditulis lebih dulu, pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam diterapkan pada muon flux di permukaan laut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada muon flux di permukaan laut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada muon flux di permukaan laut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada E_μ = 100 GeV dan cos θ = 1: 100^(−2,7) = 3,98 × 10⁻⁶. Suku pion = 1 / (1 + 110/115) = 0,511; suku kaon = 0,054 / (1 + 110/850) = 0,048. Total = 0,14 × 3,98 × 10⁻⁶ × (0,511 + 0,048) = 3,11 × 10⁻⁷ cm⁻² s⁻¹ sr⁻¹ GeV⁻¹. Latihan: hitung ulang rasio kaon/pion pada E_μ = 1.000 GeV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada muon flux di permukaan laut dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan muon flux di permukaan laut pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku akurat untuk E_μ ≫ 100/cos θ GeV dan sudut zenit θ &lt; 60° (abaikan kelengkungan Bumi).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, muon flux di permukaan laut meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada muon flux di permukaan laut. Ke depan, hasilnya diteruskan ke "Penerapan muon flux di permukaan laut pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem peluruhan alfa menembus penghalang Coulomb (Gamow) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Integrasi akhir materi Bab 1, Bab 3, dan Bab 4. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 6.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada muon flux di permukaan laut ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Lupa memperhitungkan perubahan rasio kaon terhadap pion saat memasuki energi TeV.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan muon flux di permukaan laut pada kasus nyata</h3></summary>
+  <summary><h3>B. Masalah sintesis 2: perhitungan kedalaman perisai bawah tanah untuk detektor langka</h3></summary>
+
+  <p><strong>Catatan:</strong> Merancang estimasi awal kedalaman batuan ekuivalen air (m w.e.) agar latar belakang muon di sebuah laboratorium bawah tanah turun di bawah target 1 muon/m²/hari.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada muon flux di permukaan laut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil muon flux di permukaan laut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menentukan energi minimum muon di permukaan yang mampu menembus kedalaman batuan standar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan muon flux di permukaan laut pada kasus nyata dalam parameter penentu dan sensitivitasnya pada muon flux di permukaan laut</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Konversi 1 km batuan standar (ρ = 2,65 g/cm³) setara dengan 2.650 m w.e.</li>
+
+    <li>Koefisien rugi energi ionisasi a ≈ 2,1 MeV/(g/cm²) dan radiatif b ≈ 4,0 × 10⁻⁶ (g/cm²)⁻¹.</li>
+
+    <li>Kedalaman &gt;3.000 m w.e. (seperti Gran Sasso dan SNOlab) meredam fluks muon 10⁶–10⁷ kali lipat.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti muon flux di permukaan laut sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — muon flux di permukaan laut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada muon flux di permukaan laut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>E_μ,min(X) = (a / b) · [exp(b X) − 1]; I_μ(X) ≈ I₀ · exp(−X / X_att).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur muon flux di permukaan laut diringkas oleh pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi muon flux di permukaan laut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Tentukan kedalaman massa X = ρ · L dalam g/cm².</li>
+
+    <li>Hitung E_μ,min yang harus dimiliki muon di permukaan laut.</li>
+
+    <li>Evaluasi estimasi fluks sisa I_μ menggunakan grafik/parameterisasi Mei-Hime.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus muon flux di permukaan laut dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada muon flux di permukaan laut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data muon flux di permukaan laut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang muon flux di permukaan laut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada kedalaman 1.000 m batuan standar (X = 2,65 × 10⁵ g/cm²), nilai bX = 4,0 × 10⁻⁶ × 2,65 × 10⁵ = 1,06. Dengan a/b = 525 GeV, diperoleh E_μ,min = 525 × (e^1,06 − 1) = 525 × 1,886 = 990 GeV (~1 TeV). Artinya hanya ekor spektrum muon berenergi sangat tinggi yang mampu mencapai laboratorium tersebut. Latihan: hitung E_μ,min pada 2.000 m batuan standar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada muon flux di permukaan laut. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar muon flux di permukaan laut") dan subbab berikutnya ("Sejarah singkat pemahaman tentang muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Struktur topografi permukaan gunung dan celah batuan asli memerlukan simulasi Monte Carlo lokal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar muon flux di permukaan laut" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil muon flux di permukaan laut sebagai bahan mentahnya.</p>
+  <p>Sintesis langsung Bab 7 dan Bab 10. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada muon flux di permukaan laut rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada muon flux di permukaan laut. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menghitung E_μ,min hanya memakai rugi ionisasi linier a·X tanpa faktor eksponensial radiatif b.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang muon flux di permukaan laut</h3></summary>
+  <summary><h3>C. Masalah sintesis 3: membandingkan fluks muon terhadap neutrino atmosfer pada 10 GeV</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan secara kuantitatif mengapa pada energi 10 GeV fluks muon permukaan masih dominan sementara pada energi sangat tinggi keduanya mendekati skala setara.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada muon flux di permukaan laut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil muon flux di permukaan laut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung faktor peluruhan muon dan cabang produksi kaon yang menentukan nisbah μ / ν_μ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang muon flux di permukaan laut dalam parameter penentu dan sensitivitasnya pada muon flux di permukaan laut</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Setiap peluruhan pion π⁺ → μ⁺ + ν_μ menghasilkan tepat satu muon dan satu neutrino muon.</li>
+
+    <li>Namun pada energi tinggi (E ≫ ε_π), pion cenderung berinteraksi terlebih dahulu sebelum meluruh.</li>
+
+    <li>Muon berenergi rendah sempat meluruh menjadi e + ν_e + ν_μ dalam perjalanan atmosfer ~15 km.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti muon flux di permukaan laut sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — muon flux di permukaan laut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada muon flux di permukaan laut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>γ c τ_μ = (E_μ / 0,1057 GeV) × 658,7 m.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur muon flux di permukaan laut diringkas oleh pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi muon flux di permukaan laut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Hitung panjang peluruhan γcτ_μ bagi muon 1 GeV, 10 GeV, dan 100 GeV.</li>
+
+    <li>Bandingkan nilai tersebut dengan jarak ketinggian produksi rata-rata h ≈ 15 km.</li>
+
+    <li>Tentukan peluang hidup muon P_surv ≈ exp(−h / γcτ_μ) secara kasar.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus muon flux di permukaan laut dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada muon flux di permukaan laut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data muon flux di permukaan laut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang muon flux di permukaan laut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk muon 10 GeV, γcτ_μ = (10/0,1057) × 658,7 m = 62,3 km, sehingga peluang bertahan menempuh 15 km tanpa meluruh (di luar efek rugi energi ionisasi) adalah e^(−15/62,3) ≈ 0,786 (78,6%). Sebaliknya untuk muon 1 GeV, γcτ_μ = 6,23 km sehingga hanya ~9% yang bertahan sebelum meluruh! Latihan: hitung γcτ_μ untuk pion bermuatan 10 GeV (cτ_π = 7,8 m).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada muon flux di permukaan laut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan muon flux di permukaan laut pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pendekatan atmosfer isotermal sederhana tidak mencakup koreksi kelengkungan sudut horisontal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan muon flux di permukaan laut pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil muon flux di permukaan laut sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan muon flux di permukaan laut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada muon flux di permukaan laut. Pada akhir subbab, pembaca sanggup membedakan muon flux di permukaan laut dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada muon flux di permukaan laut.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan muon flux di permukaan laut dalam parameter penentu dan sensitivitasnya pada muon flux di permukaan laut</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah muon flux di permukaan laut, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — muon flux di permukaan laut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada muon flux di permukaan laut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks muon flux di permukaan laut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada muon flux di permukaan laut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada muon flux di permukaan laut yang memuat muon flux di permukaan laut: diketahui dan ditanyakan ditulis lebih dulu, pakem peluruhan alfa menembus penghalang Coulomb (Gamow) diterapkan pada muon flux di permukaan laut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada muon flux di permukaan laut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada muon flux di permukaan laut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada muon flux di permukaan laut. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang muon flux di permukaan laut") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang muon flux di permukaan laut" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyatukan materi Bab 4, Bab 5, dan Bab 13. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 6 &amp;amp; Ch. 7; Perkins (2000), Ch. 10.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada muon flux di permukaan laut ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengabaikan dilatasi waktu relativistik sehingga menyimpulkan semua muon mati dalam 2,2 μs (659 m).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut</h3></summary>
+  <summary><h3>D. Masalah sintesis 4: evaluasi sudut kedatangan pancuran dan resolusi waktu detektor</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung keterlambatan waktu tiba muka pancuran datar pada dua detektor sintilator yang terpisah jarak d guna menentukan sudut zenit primer.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada muon flux di permukaan laut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai muon flux di permukaan laut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menurunkan batas ketelitian sudut Δθ dari resolusi waktu elektronik Δt.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam muon flux di permukaan laut dalam parameter penentu dan sensitivitasnya pada muon flux di permukaan laut</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Muka pancuran atmosfer berkecepatan hampir sama dengan laju cahaya c ≈ 0,30 m/ns.</li>
+
+    <li>Selisih waktu tiba antara dua titik berjarak dasar d memenuhi Δt = (d / c) sin θ.</li>
+
+    <li>Pengaturan geometri baseline &gt;10 m dengan elektronik sub-nanodetik memberikan resolusi sudut beberapa derajat.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah muon flux di permukaan laut, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — muon flux di permukaan laut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada muon flux di permukaan laut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>sin θ = c Δt / d; σ_θ ≈ (c σ_t) / (d cos θ).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks muon flux di permukaan laut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada muon flux di permukaan laut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <ol>
+
+    <li>Masukkan jarak pemisah d dan selisih waktu rata-rata Δt.</li>
+
+    <li>Hitung sin θ dan pastikan nilai tidak melampaui 1,0.</li>
+
+    <li>Hitung perambatan ralat σ_θ untuk evaluasi kualitas sudut.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada muon flux di permukaan laut yang memuat muon flux di permukaan laut: diketahui dan ditanyakan ditulis lebih dulu, pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 diterapkan pada muon flux di permukaan laut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada muon flux di permukaan laut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada muon flux di permukaan laut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada array dua detektor berjarak d = 15 m dengan selisih waktu terukur Δt = 25 ns, sin θ = (0,30 × 25)/15 = 0,50 ⇒ θ = 30,0°. Bila ketelitian pewaktu elektronik σ_t = 2 ns, resolusi sudutnya σ_θ = (0,30 × 2)/(15 × cos 30°) = 0,046 rad ≈ 2,6°. Latihan: hitung jarak dasar d minimum jika ditargetkan σ_θ ≤ 1,0° pada θ = 30°.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada muon flux di permukaan laut. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kelengkungan muka pancuran pada jarak &gt;100 m dari sumbu inti harus dimodelkan secara kuadratik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan muon flux di permukaan laut" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada muon flux di permukaan laut untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang muon flux di permukaan laut". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 19: Sejarah perkembangan pemahaman tentang muon flux di permukaan laut</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sinar Kosmik dan Atmosfer: Produksi dan Interaksi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Astropartikel, Neutrino, dan Sinar Kosmik). Isi bab bergerak melalui pengertian muon flux di permukaan laut dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung muon flux di permukaan laut; Salah tafsir yang lazim mengenai muon flux di permukaan laut; Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang muon flux di permukaan laut sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian muon flux di permukaan laut dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang muon flux di permukaan laut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil muon flux di permukaan laut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian muon flux di permukaan laut dalam sejarah perkembangan pemahaman tentang muon flux di permukaan laut</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah muon flux di permukaan laut, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (muon flux di permukaan laut) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang muon flux di permukaan laut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks muon flux di permukaan laut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada muon flux di permukaan laut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang muon flux di permukaan laut yang memuat muon flux di permukaan laut: diketahui dan ditanyakan ditulis lebih dulu, pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T diterapkan pada muon flux di permukaan laut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada muon flux di permukaan laut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada muon flux di permukaan laut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang muon flux di permukaan laut dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, muon flux di permukaan laut meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang muon flux di permukaan laut. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung muon flux di permukaan laut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang muon flux di permukaan laut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil muon flux di permukaan laut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang muon flux di permukaan laut</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung muon flux di permukaan laut pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti muon flux di permukaan laut sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — muon flux di permukaan laut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang muon flux di permukaan laut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur muon flux di permukaan laut diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi muon flux di permukaan laut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus muon flux di permukaan laut dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada muon flux di permukaan laut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data muon flux di permukaan laut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang muon flux di permukaan laut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang muon flux di permukaan laut. Ruang subbab sebelumnya ("Pengertian muon flux di permukaan laut dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian muon flux di permukaan laut dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil muon flux di permukaan laut sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai muon flux di permukaan laut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang muon flux di permukaan laut. Pada akhir subbab, pembaca sanggup membedakan muon flux di permukaan laut dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang muon flux di permukaan laut.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai muon flux di permukaan laut dalam sejarah perkembangan pemahaman tentang muon flux di permukaan laut</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah muon flux di permukaan laut, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (muon flux di permukaan laut) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang muon flux di permukaan laut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks muon flux di permukaan laut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada muon flux di permukaan laut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang muon flux di permukaan laut yang memuat muon flux di permukaan laut: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum peluruhan eksponensial; aktivitas dalam becquerel diterapkan pada muon flux di permukaan laut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada muon flux di permukaan laut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada muon flux di permukaan laut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang muon flux di permukaan laut. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung muon flux di permukaan laut") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung muon flux di permukaan laut" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Penerapan praktis langsung bagi rancangan array detektor Bab 6 dan Bab 9. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada muon flux di permukaan laut ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengabaikan faktor cos θ pada rumus ralat sudut sehingga menaksir resolusi terlalu optimis di dekat horizon.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut</h3></summary>
+  <summary><h3>E. Peta konsep lintas bab dan daftar periksa pembaca sebelum riset lanjutan</h3></summary>
+
+  <p><strong>Catatan:</strong> Merangkum benang merah fisika dari sinar kosmik primer, kaskade atmosfer, fluks muon-neutrino, deteksi bawah tanah, hingga aplikasi radiografi dan cuaca antariksa.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang muon flux di permukaan laut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil muon flux di permukaan laut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memberikan daftar periksa mandiri agar pembaca siap membaca literatur riset primer maupun menjalankan simulasi numerik lanjutan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam muon flux di permukaan laut dalam sejarah perkembangan pemahaman tentang muon flux di permukaan laut</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Pastikan satuan kedalaman atmosfer (g/cm²) selalu dibedakan dari jarak geometris (m atau km).</li>
+
+    <li>Verifikasi batas energi kritis (ε_π = 115 GeV, ε_K = 850 GeV, E_c udara = 86 MeV) pada setiap hitungan.</li>
+
+    <li>Pahami batas cakupan buku: aspek dosimetri medis berada pada kajian kesehatan terpisah.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti muon flux di permukaan laut sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (muon flux di permukaan laut) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang muon flux di permukaan laut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Checklist: (1) E_μ,min vs X; (2) θ &lt; 60° pada rumus Gaisser; (3) koreksi modifikasi Matahari &lt; 10 GeV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur muon flux di permukaan laut diringkas oleh pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi muon flux di permukaan laut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <ol>
+
+    <li>Periksa kembali apakah spektrum primer didefinisikan per nukleon atau per inti.</li>
+
+    <li>Tentukan apakah solusi analitik satu dimensi sudah cukup atau diperlukan simulasi CORSIKA 3D.</li>
+
+    <li>Validasi hasil perhitungan dengan data publik PDG atau observatorium terkait.</li>
+
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus muon flux di permukaan laut dari awal sampai akhir: rumusan soal, penerapan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 pada muon flux di permukaan laut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data muon flux di permukaan laut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang muon flux di permukaan laut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Saat mengevaluasi sinyal muon dari lereng gunung untuk proyek muografi, pembaca harus menggabungkan: (a) sudut zenit lereng (Bab 4), (b) ketebalan batuan sepanjang garis pandang (Bab 7), (c) ambang detektor sintilator (Bab 9), serta (d) variasi tekanan/suhu musiman (Bab 13). Latihan: susun diagram alur 4 langkah untuk menghitung waktu paparan minimum detektor muografi gunung berapi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang muon flux di permukaan laut. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai muon flux di permukaan laut") dan subbab berikutnya ("Sintesis sementara mengenai muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Buku ini menekankan pemahaman analitik dan estimasi orde besaran sebagai fondasi sebelum simulasi skala besar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai muon flux di permukaan laut" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil muon flux di permukaan laut sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai muon flux di permukaan laut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang muon flux di permukaan laut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok muon flux di permukaan laut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai muon flux di permukaan laut dalam sejarah perkembangan pemahaman tentang muon flux di permukaan laut</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah muon flux di permukaan laut, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (muon flux di permukaan laut) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang muon flux di permukaan laut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks muon flux di permukaan laut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada muon flux di permukaan laut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang muon flux di permukaan laut yang memuat muon flux di permukaan laut: diketahui dan ditanyakan ditulis lebih dulu, pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m diterapkan pada muon flux di permukaan laut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada muon flux di permukaan laut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada muon flux di permukaan laut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang muon flux di permukaan laut. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang muon flux di permukaan laut untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan muon flux di permukaan laut". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Contoh penerapan gagasan muon flux di permukaan laut</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sinar Kosmik dan Atmosfer: Produksi dan Interaksi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Astropartikel, Neutrino, dan Sinar Kosmik). Isi bab bergerak melalui besaran penentu dan hubungan dasar muon flux di permukaan laut; Mekanisme muon flux di permukaan laut langkah demi langkah; Penerapan muon flux di permukaan laut pada kasus nyata; Batas keabsahan dan kegagalan model muon flux di permukaan laut. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan muon flux di permukaan laut sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar muon flux di permukaan laut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian contoh penerapan gagasan muon flux di permukaan laut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai muon flux di permukaan laut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan muon flux di permukaan laut</li>
-    <li>Pokok hubungan dasar muon flux di permukaan laut pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: muon flux di permukaan laut dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — muon flux di permukaan laut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan muon flux di permukaan laut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada muon flux di permukaan laut bertumpu pada pakem cabang ini: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal muon flux di permukaan laut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan muon flux di permukaan laut diambil kasus yang memuat muon flux di permukaan laut, lalu muon flux di permukaan laut dikerjakan mengikuti pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data muon flux di permukaan laut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga muon flux di permukaan laut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan muon flux di permukaan laut. Ruang subbab berikutnya ("Mekanisme muon flux di permukaan laut langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, muon flux di permukaan laut meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan muon flux di permukaan laut. Ke depan, hasilnya diteruskan ke "Mekanisme muon flux di permukaan laut langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan muon flux di permukaan laut dengan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Penutup terpadu yang merangkai seluruh Bab 1 hingga Bab 17. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 1–18; Giunti &amp; Kim (2007), Ch. 1–14.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada muon flux di permukaan laut, kekeliruan khas pembaca adalah tertukar antara muon flux di permukaan laut dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme muon flux di permukaan laut langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian contoh penerapan gagasan muon flux di permukaan laut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil muon flux di permukaan laut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme muon flux di permukaan laut langkah demi langkah dalam contoh penerapan gagasan muon flux di permukaan laut</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: muon flux di permukaan laut dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (muon flux di permukaan laut) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan muon flux di permukaan laut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada muon flux di permukaan laut bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal muon flux di permukaan laut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan muon flux di permukaan laut diambil kasus yang memuat muon flux di permukaan laut, lalu muon flux di permukaan laut dikerjakan mengikuti pakem hukum peluruhan eksponensial; aktivitas dalam becquerel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data muon flux di permukaan laut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga muon flux di permukaan laut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan muon flux di permukaan laut. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar muon flux di permukaan laut") dan subbab berikutnya ("Penerapan muon flux di permukaan laut pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar muon flux di permukaan laut" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan muon flux di permukaan laut pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan muon flux di permukaan laut dengan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada muon flux di permukaan laut, kekeliruan khas pembaca adalah tertukar antara muon flux di permukaan laut dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan muon flux di permukaan laut pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian contoh penerapan gagasan muon flux di permukaan laut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok muon flux di permukaan laut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan muon flux di permukaan laut pada kasus nyata dalam contoh penerapan gagasan muon flux di permukaan laut</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: muon flux di permukaan laut dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — muon flux di permukaan laut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan muon flux di permukaan laut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada muon flux di permukaan laut bertumpu pada pakem cabang ini: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal muon flux di permukaan laut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan muon flux di permukaan laut diambil kasus yang memuat muon flux di permukaan laut, lalu muon flux di permukaan laut dikerjakan mengikuti pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data muon flux di permukaan laut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga muon flux di permukaan laut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan muon flux di permukaan laut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme muon flux di permukaan laut langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme muon flux di permukaan laut langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan muon flux di permukaan laut dengan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada muon flux di permukaan laut, kekeliruan khas pembaca adalah tertukar antara muon flux di permukaan laut dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model muon flux di permukaan laut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian contoh penerapan gagasan muon flux di permukaan laut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai muon flux di permukaan laut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan muon flux di permukaan laut</li>
-    <li>Pokok kegagalan model muon flux di permukaan laut pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: muon flux di permukaan laut dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — muon flux di permukaan laut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan muon flux di permukaan laut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada muon flux di permukaan laut bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal muon flux di permukaan laut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan muon flux di permukaan laut diambil kasus yang memuat muon flux di permukaan laut, lalu muon flux di permukaan laut dikerjakan mengikuti pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data muon flux di permukaan laut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga muon flux di permukaan laut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan muon flux di permukaan laut. Ruang subbab sebelumnya ("Penerapan muon flux di permukaan laut pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan muon flux di permukaan laut pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan muon flux di permukaan laut dengan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait muon flux di permukaan laut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian contoh penerapan gagasan muon flux di permukaan laut. Pada akhir subbab, pembaca sanggup membedakan muon flux di permukaan laut dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan muon flux di permukaan laut.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait muon flux di permukaan laut dalam contoh penerapan gagasan muon flux di permukaan laut</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti muon flux di permukaan laut sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — muon flux di permukaan laut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan muon flux di permukaan laut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur muon flux di permukaan laut diringkas oleh pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi muon flux di permukaan laut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus muon flux di permukaan laut dari awal sampai akhir: rumusan soal, penerapan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel pada muon flux di permukaan laut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data muon flux di permukaan laut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang muon flux di permukaan laut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan muon flux di permukaan laut. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model muon flux di permukaan laut") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model muon flux di permukaan laut" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem peluruhan alfa menembus penghalang Coulomb (Gamow); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil muon flux di permukaan laut sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian contoh penerapan gagasan muon flux di permukaan laut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok muon flux di permukaan laut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam muon flux di permukaan laut dalam contoh penerapan gagasan muon flux di permukaan laut</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: muon flux di permukaan laut dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — muon flux di permukaan laut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan muon flux di permukaan laut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada muon flux di permukaan laut bertumpu pada pakem cabang ini: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal muon flux di permukaan laut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan muon flux di permukaan laut diambil kasus yang memuat muon flux di permukaan laut, lalu muon flux di permukaan laut dikerjakan mengikuti pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data muon flux di permukaan laut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga muon flux di permukaan laut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan muon flux di permukaan laut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait muon flux di permukaan laut" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan muon flux di permukaan laut untuk dipakai pada bab berikutnya, "Muon flux di permukaan laut". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan muon flux di permukaan laut dengan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Muon flux di permukaan laut</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sinar Kosmik dan Atmosfer: Produksi dan Interaksi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Astropartikel, Neutrino, dan Sinar Kosmik). Isi bab bergerak melalui mekanisme muon flux di permukaan laut langkah demi langkah; Penerapan muon flux di permukaan laut pada kasus nyata; Salah tafsir yang lazim mengenai muon flux di permukaan laut; Pertanyaan terbuka terkait muon flux di permukaan laut. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan muon flux di permukaan laut sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme muon flux di permukaan laut langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian muon flux di permukaan laut. Pada akhir subbab, pembaca sanggup membedakan muon flux di permukaan laut dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam muon flux di permukaan laut.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme muon flux di permukaan laut langkah demi langkah dalam muon flux di permukaan laut</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: muon flux di permukaan laut dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — muon flux di permukaan laut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di muon flux di permukaan laut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada muon flux di permukaan laut bertumpu pada pakem cabang ini: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal muon flux di permukaan laut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi muon flux di permukaan laut diambil kasus yang memuat muon flux di permukaan laut, lalu muon flux di permukaan laut dikerjakan mengikuti pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data muon flux di permukaan laut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga muon flux di permukaan laut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam muon flux di permukaan laut. Ruang subbab berikutnya ("Penerapan muon flux di permukaan laut pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, muon flux di permukaan laut meletakkan bekal bagi seluruh rangkaian muon flux di permukaan laut. Ke depan, hasilnya diteruskan ke "Penerapan muon flux di permukaan laut pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan muon flux di permukaan laut dengan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada muon flux di permukaan laut, kekeliruan khas pembaca adalah tertukar antara muon flux di permukaan laut dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan muon flux di permukaan laut pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian muon flux di permukaan laut. Pada akhir subbab, pembaca sanggup membedakan muon flux di permukaan laut dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam muon flux di permukaan laut.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan muon flux di permukaan laut pada kasus nyata dalam muon flux di permukaan laut</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah muon flux di permukaan laut, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (muon flux di permukaan laut) diurai lebih dulu, sebab kekeliruan pada muon flux di permukaan laut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks muon flux di permukaan laut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada muon flux di permukaan laut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang muon flux di permukaan laut yang memuat muon flux di permukaan laut: diketahui dan ditanyakan ditulis lebih dulu, pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun diterapkan pada muon flux di permukaan laut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada muon flux di permukaan laut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada muon flux di permukaan laut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam muon flux di permukaan laut. Ruang subbab sebelumnya ("Mekanisme muon flux di permukaan laut langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme muon flux di permukaan laut langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada muon flux di permukaan laut ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai muon flux di permukaan laut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian muon flux di permukaan laut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok muon flux di permukaan laut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai muon flux di permukaan laut dalam muon flux di permukaan laut</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: muon flux di permukaan laut dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (muon flux di permukaan laut) diurai lebih dulu, sebab kekeliruan pada muon flux di permukaan laut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada muon flux di permukaan laut bertumpu pada pakem cabang ini: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal muon flux di permukaan laut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi muon flux di permukaan laut diambil kasus yang memuat muon flux di permukaan laut, lalu muon flux di permukaan laut dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data muon flux di permukaan laut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga muon flux di permukaan laut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam muon flux di permukaan laut. Ruang subbab sebelumnya ("Penerapan muon flux di permukaan laut pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan muon flux di permukaan laut pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan muon flux di permukaan laut dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada muon flux di permukaan laut, kekeliruan khas pembaca adalah tertukar antara muon flux di permukaan laut dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait muon flux di permukaan laut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian muon flux di permukaan laut. Pada akhir subbab, pembaca sanggup membedakan muon flux di permukaan laut dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam muon flux di permukaan laut.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait muon flux di permukaan laut dalam muon flux di permukaan laut</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah muon flux di permukaan laut, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — muon flux di permukaan laut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di muon flux di permukaan laut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks muon flux di permukaan laut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada muon flux di permukaan laut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang muon flux di permukaan laut yang memuat muon flux di permukaan laut: diketahui dan ditanyakan ditulis lebih dulu, pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun diterapkan pada muon flux di permukaan laut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada muon flux di permukaan laut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada muon flux di permukaan laut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini muon flux di permukaan laut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai muon flux di permukaan laut") dan subbab berikutnya ("Sejarah singkat pemahaman tentang muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai muon flux di permukaan laut" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang muon flux di permukaan laut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian muon flux di permukaan laut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai muon flux di permukaan laut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang muon flux di permukaan laut dalam muon flux di permukaan laut</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti muon flux di permukaan laut sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (muon flux di permukaan laut) diurai lebih dulu, sebab kekeliruan pada muon flux di permukaan laut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur muon flux di permukaan laut diringkas oleh pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi muon flux di permukaan laut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus muon flux di permukaan laut dari awal sampai akhir: rumusan soal, penerapan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta pada muon flux di permukaan laut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data muon flux di permukaan laut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang muon flux di permukaan laut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam muon flux di permukaan laut. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait muon flux di permukaan laut") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait muon flux di permukaan laut" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil muon flux di permukaan laut sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan muon flux di permukaan laut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian muon flux di permukaan laut. Pada akhir subbab, pembaca sanggup membedakan muon flux di permukaan laut dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam muon flux di permukaan laut.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan muon flux di permukaan laut dalam muon flux di permukaan laut</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: muon flux di permukaan laut dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — muon flux di permukaan laut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di muon flux di permukaan laut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada muon flux di permukaan laut bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal muon flux di permukaan laut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi muon flux di permukaan laut diambil kasus yang memuat muon flux di permukaan laut, lalu muon flux di permukaan laut dikerjakan mengikuti pakem hukum peluruhan eksponensial; aktivitas dalam becquerel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data muon flux di permukaan laut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga muon flux di permukaan laut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam muon flux di permukaan laut. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang muon flux di permukaan laut") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang muon flux di permukaan laut" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan muon flux di permukaan laut dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada muon flux di permukaan laut, kekeliruan khas pembaca adalah tertukar antara muon flux di permukaan laut dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam muon flux di permukaan laut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan muon flux di permukaan laut secara tepat dalam rangkaian muon flux di permukaan laut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai muon flux di permukaan laut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam muon flux di permukaan laut dalam muon flux di permukaan laut</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah muon flux di permukaan laut, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — muon flux di permukaan laut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam muon flux di permukaan laut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks muon flux di permukaan laut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada muon flux di permukaan laut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang muon flux di permukaan laut yang memuat muon flux di permukaan laut: diketahui dan ditanyakan ditulis lebih dulu, pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu diterapkan pada muon flux di permukaan laut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada muon flux di permukaan laut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada muon flux di permukaan laut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam muon flux di permukaan laut. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan muon flux di permukaan laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan muon flux di permukaan laut" sebagai bekal masuk; tanpa bekal itu, muon flux di permukaan laut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal muon flux di permukaan laut untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 22: Sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Sinar Kosmik dan Atmosfer: Produksi dan Interaksi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Astropartikel, Neutrino, dan Sinar Kosmik). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi dengan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Astropartikel, Neutrino, dan Sinar Kosmik. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: sinar Kosmik dan Atmosfer: Produksi dan Interaksi dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Langsung menjalankan simulasi perangkat lunak tanpa memverifikasi hasil orde besaran secara analitik.</p>
 
   </details>
 
