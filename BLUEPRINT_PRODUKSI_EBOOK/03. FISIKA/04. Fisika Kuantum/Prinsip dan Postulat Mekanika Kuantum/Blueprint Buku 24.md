@@ -101,7 +101,7 @@
   <h4>Poin bahasan</h4><p>Buku 24 berfokus pada hipotesis de Broglie, kecepatan fase/grup, paket gelombang, difraksi elektron/neutron/atom/molekul, serta aplikasi mikroskopi dan interferometri.</p>
   <h4>Definisi &amp; notasi</h4><p>Dualisme gelombang–partikel; interferometri materi; difraksi Bragg dan Laue.</p>
   <h4>Rumus &amp; prosedur</h4><p>Peta navigasi: gunakan Buku 24 untuk intuisi gelombang dan bukti eksperimen → lanjut ke Buku 25 (Ruang Hilbert) → Buku 26–27 (Operator &amp; Schrödinger) → Buku 30 (Heisenberg).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: ketika menganalisis puncak difraksi 54 eV Davisson–Germer, cukup gunakan λ = h/p dan hukum kisi dari Buku 24; untuk menghitung eigenenergi atom hidrogen gunakan Buku 28. Latihan: sebutkan dua buku tetangga yang melengkapi kajian formal de Broglie.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: ketika menganalisis puncak difraksi 54 eV Davisson–Germer, cukup gunakan λ = h/p dan hukum kisi dari Buku 24; untuk menghitung eigenenergi atom hidrogen gunakan Buku 28. Sebagai pembanding numerik, berkas elektron bebas Davisson–Germer berenergi kinetik 54 eV memiliki panjang gelombang λ = h/√(2m_e E) ≈ 0,167 nm (ranah Buku 24), sedangkan keadaan dasar terikat atom hidrogen memiliki energi E₁ = −13,6 eV (ranah Buku 28). Latihan: sebutkan dua buku tetangga yang melengkapi kajian formal de Broglie.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas derivasi formal komutator [x, p] = iħ secara mendalam (cakupan Buku 26 dan Buku 30).</p>
   <h4>Keterkaitan</h4><p>Menjamin tidak terjadi tumpang tindih dengan Blueprint Buku 25–31. (Sumber: [S3]).</p>
   <h4>Kesalahan umum</h4><p>Mencampuradukkan eksperimen difraksi gelombang materi sebagai pengganti bukti statistik spin Fermi–Dirac/Bose–Einstein.</p>
@@ -648,7 +648,7 @@
   <h4>Poin bahasan</h4><p>Pada saat n λ_th³ ≈ 2,612 (nilai fungsi zeta ζ(3/2)), atom-atom boson mulai menumpuk pada keadaan energi dasar tunggal membentuk gelombang materi koheren makroskopis.</p>
   <h4>Definisi &amp; notasi</h4><p>Kriteria BEC ideal: n λ_th³ = ζ(3/2) ≈ 2,612; suhu kritis T_c = [2π ħ² / (m k_B)] (n / 2,612)^(2/3).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur estimasi: untuk kerapatan khas gas encer n ~ 10¹⁹–10²⁰ m⁻³, hitung T_c pada orde ratusan nanokelvin.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: atom rubidium-87 (m ≈ 86,9 u) pada kerapatan n = 10²⁰ m⁻³ mengalami transisi BEC pada T_c ≈ 4,6 × 10⁻⁷ K (~460 nK), saat λ_th melampaui 300 nm! Latihan: mengapa gas helium cair (⁴He) membentuk superfluida pada suhu jauh lebih tinggi (~2,17 K)?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: atom rubidium-87 (m ≈ 86,9 u) pada kerapatan n = 10²⁰ m⁻³ mengalami transisi BEC pada T_c ≈ 3,98 × 10⁻⁷ K (~400 nK), saat λ_th mencapai ~297 nm! Latihan: mengapa gas helium cair (⁴He) membentuk superfluida pada suhu jauh lebih tinggi (~2,17 K)?</p>
   <h4>Batas Cakupan</h4><p>Persamaan Gross–Pitaevskii interaksi BEC dibahas di cabang Fisika Atom Lanjut.</p>
   <h4>Keterkaitan</h4><p>Puncak makroskopis konsep gelombang de Broglie termal. (Sumber: [S1], [S4]).</p>
   <h4>Kesalahan umum</h4><p>Mengira atom-atom di dalam BEC tetap memiliki posisi titik terpisah seperti bola biliar beku.</p>
@@ -972,7 +972,7 @@
   <h4>Poin bahasan</h4><p>Dua jalur elektron mengitari solenoida/torus magnetik terisolasi tempat B = 0 di sepanjang lintasan elektron; tetap muncul pergeseran fase terukur karena integral tertutup ∮ A · dl = Φ_B ≠ 0.</p>
   <h4>Definisi &amp; notasi</h4><p>Potensial vektor A (T·m); fluks magnetik terkurung Φ_B (Wb).</p>
   <h4>Rumus &amp; prosedur</h4><p>Uji pasti: bila torus superkonduktor mengurung fluks tepat Φ_B = h/(2e), frinji di dalam dan di luar torus tergeser tepat π rad (setengah periode frinji!).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: torus terkurung fluks Φ_B = 1,034 × 10⁻¹⁵ Wb (setengah kuantum fluks h/e) menggeser fase sebesar Δφ = (1,602 × 10⁻¹⁹ / 1,055 × 10⁻³⁴) × 1,034 × 10⁻¹⁵ ≈ 1,57 rad (π/2). Latihan: mengapa efek Aharonov–Bohm tidak memiliki padanan dalam mekanika klasik Newton?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: torus terkurung fluks Φ_B = 1,034 × 10⁻¹⁵ Wb (seperempat kuantum fluks h/e, atau setengah kuantum fluks superkonduktor h/(2e)) menggeser fase sebesar Δφ = (1,602 × 10⁻¹⁹ / 1,055 × 10⁻³⁴) × 1,034 × 10⁻¹⁵ ≈ 1,57 rad (π/2). Latihan: mengapa efek Aharonov–Bohm tidak memiliki padanan dalam mekanika klasik Newton?</p>
   <h4>Batas Cakupan</h4><p>Teori gauge elektrodinamika kuantum penuh berada di luar lingkup buku.</p>
   <h4>Keterkaitan</h4><p>Puncak konseptual sifat topologis fase gelombang materi. (Sumber: [S1], [S3]).</p>
   <h4>Kesalahan umum</h4><p>Mengira pergeseran fase Tonomura disebabkan oleh kebocoran garis medan magnet B langsung ke lintasan elektron.</p>
