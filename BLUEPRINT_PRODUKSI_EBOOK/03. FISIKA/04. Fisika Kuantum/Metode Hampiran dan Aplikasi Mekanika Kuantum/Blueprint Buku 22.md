@@ -54,7 +54,7 @@
   <h4>Keterkaitan</h4>
   <p>Griffiths dan Schroeter (2018), Bab 2.2. Menuju deret Taylor beda hingga Bab 1.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memasukkan konstanta hbar = 1,055e-34 langsung dalam matriksfloat32 sehingga menyebabkan underflow numerik.</p>
+  <p>Memasukkan konstanta hbar = 1,055e-34 langsung dalam matriks float32 sehingga menyebabkan underflow numerik.</p>
   </details>
   <details>
   <summary><h3>C. Konvensi Normalisasi Diskrit Fungsi Gelombang</h3></summary>
@@ -126,13 +126,13 @@
   <h4>Tujuan</h4>
   <p>Memetakan arsitektur pembelajaran 18 bab dan 91 subbab.</p>
   <h4>Poin bahasan</h4>
-  <p>Blok I Fondasi Grid &amp; Beda Hingga (Bab 1-5, 26 subbab); Blok II Matriks Hamiltonian &amp; Eigensolver (Bab 6-9, 20 subbab); Blok III Sumur Terbatas &amp; Potensial Double-Well (Bab 10-14, 25 subbab); Blok IV Visualisasi, Ekstensi 2D, &amp; Sintesis (Bab 15-18, 20 subbab).</p>
+  <p>Blok I Fondasi Grid, Matriks Hamiltonian, &amp; Eigensolver (Bab 1-5, 26 subbab); Blok II Tolok Ukur Analitik, Double-Well, &amp; Pita Energi (Bab 6-9, 20 subbab); Blok III Potensial Khusus, Visualisasi, Evolusi Waktu, Radial 3D, &amp; Heterostruktur (Bab 10-14, 25 subbab); Blok IV Ekstensi Grid 2D, Metode Orde Tinggi, Debugging, &amp; Sintesis (Bab 15-18, 20 subbab).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Total 18 bab, 91 subbab (Bab 1: A-F; Bab 2-18: A-E).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>(1) Pahami skema turunan kedua di Blok I; (2) bangun matriks tridiagonal di Blok II; (3) terapkan pada double-well di Blok III dan visualisasi di Blok IV.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pembaca yang ingin menghitung pemisahan energi tunneling pada molekul amonia dapat langsung merujuk Blok III (Bab 12-13). Latihan: Di blok mana potensial double-well dikaji? Jawaban: Blok III (Bab 12-13).</p>
+  <p>Contoh: Pembaca yang ingin menghitung pemisahan energi tunneling pada molekul amonia dapat langsung merujuk Blok II (Bab 8). Latihan: Di blok mana potensial double-well dikaji? Jawaban: Blok II (Bab 8).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup DFT atau Hartree-Fock penuh.</p>
   <h4>Keterkaitan</h4>
@@ -221,7 +221,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>(1) Kombinasikan titik i +/- 1 dan i +/- 2 untuk menghapus suku dx^2; (2) bentuk matriks pentadiagonal simetris; (3) bandingkan galat terhadap skema 3 titik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada sin(k x) dengan k dx = 0,5, skema 3 titik memiliki galat 2,07%, sedangkan skema 5 titik menurunkan galat drastis ke 0,034% (60 kali lebih akurat!). Latihan: Berapa banyak diagonal tak nol pada matriks skema 5 titik? Jawaban: 5 diagonal.</p>
+  <p>Contoh: Pada sin(k x) dengan k dx = 0,5, skema 3 titik memiliki galat 2,07%, sedangkan skema 5 titik menurunkan galat drastis ke 0,068% (30 kali lebih akurat!). Latihan: Berapa banyak diagonal tak nol pada matriks skema 5 titik? Jawaban: 5 diagonal.</p>
   <h4>Batas Cakupan</h4>
   <p>Memerlukan penanganan khusus pada dua titik terdekat batas.</p>
   <h4>Keterkaitan</h4>
