@@ -37,7 +37,7 @@
   <h4>Definisi &amp; notasi</h4><p>c = 2,99792458×10⁸ m/s; h = 6,62607015×10⁻³⁴ J·s; ν̃ dalam cm⁻¹; E dalam eV atau J.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan hc = 1239,84 eV·nm dan faktor konversi 1 eV = 8065,544 cm⁻¹; bagi E(J) dengan 1,602176634×10⁻¹⁹ J/eV (NIST, 2025).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Garis inframerah pada ν̃ = 2000 cm⁻¹ memiliki λ = 1/2000 cm = 5,00 μm dan E = 2000/8065,544 = 0,248 eV. Latihan: Konversikan λ = 589,0 nm (garis D natrium) ke cm⁻¹ dan eV.</p>
-  <h4>Batas Cakupan</h4><p>Hanya untuk perambatan radiasi dalam vakum; indeks bias udara dibahas terpisah pada Bab 15.</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk perambatan radiasi dalam vakum; indeks bias udara dibahas terpisah pada Subbab C (Bab 1.C).</p>
   <h4>Keterkaitan</h4><p>Menjadi bahasa satuan wajib bagi seluruh bab spektroskopi berikutnya (Bab 2–19).</p>
   <h4>Kesalahan umum</h4><p>Mencampur ν̃ (cm⁻¹) dengan frekuensi sudut ω = 2πν (rad/s) tanpa faktor 2πc.</p>
   </details>
@@ -64,7 +64,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hitung λ_vak = 1,000277 × λ_udara pada rentang tampak; konversi bilangan gelombang selalu memakai λ_vak (Hollas, 2004, Bab 1).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: λ_udara = 589,00 nm menghasilkan λ_vak = 589,16 nm (selisih +0,16 nm). Latihan: Hitung selisih untuk λ_udara = 400,00 nm.</p>
   <h4>Batas Cakupan</h4><p>Berlaku pada kondisi udara standar 15 °C dan 101,325 kPa tanpa koreksi kelembapan.</p>
-  <h4>Keterkaitan</h4><p>Menjadi prasyarat pembacaan tabel NIST Chemistry WebBook (Bab 18).</p>
+  <h4>Keterkaitan</h4><p>Menjadi prasyarat pembacaan tabel NIST Chemistry WebBook (Bab 17–18).</p>
   <h4>Kesalahan umum</h4><p>Menghitung ν̃ = 1/λ_udara langsung sehingga muncul galat sistematik beberapa cm⁻¹ pada UV.</p>
   </details>
   <details>
@@ -357,7 +357,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hitung λ_TPA = 2λ_1p untuk proses dua-foton identik (ω_1 = ω_2) dan cek ketergantungan laju ∝ I² (Hollas, 2004, Bab 9).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Eksitasi fluoresensi biru (400 nm) dapat dipicu laser inframerah dekat 800 nm dengan daya puncak tinggi. Latihan: Mengapa TPA memberikan resolusi kedalaman 3D yang baik dalam mikroskopi?</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulas desain pulsa laser femtodetik secara teknis.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan konteks teknik spektroskopi laser di Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan konteks teknik spektroskopi laser di Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Menganggap laju absorpsi dua-foton berbanding lurus dengan intensitas I.</p>
   </details>
   <details>
@@ -425,7 +425,7 @@
   <h4>Poin bahasan</h4><p>Ikatan nyata bersifat elastis sehingga meregang saat berputar cepat: F(J) = BJ(J+1) − DJ²(J+1)² (Hollas, 2004, Bab 5).</p>
   <h4>Definisi &amp; notasi</h4><p>D konstanta distorsi sentrifugal (cm⁻¹), biasanya D ≪ B.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung posisi garis ν̃ = 2B(J+1) − 4D(J+1)³ dan buat grafik ν̃/(J+1) terhadap (J+1)² untuk menentukan B dan D secara linear (Hollas, 2004, Bab 5).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada CO (ω_e = 2170 cm⁻¹, B_e = 1,931 cm⁻¹), distorsi sentrifugal D ≈ 4B_e³/ω_e² = 4×(1,931)³/(2170)² ≈ 6,12×10⁻⁶ cm⁻¹, sehingga jarak antar-garis menyempit sistematis pada J tinggi. Latihan: Hitung pergeseran −4DJ³ untuk J = 10.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada CO (ω_e = 2170 cm⁻¹, B_e = 1,931 cm⁻¹), distorsi sentrifugal D ≈ 4B_e³/ω_e² = 4×(1,931)³/(2170)² ≈ 6,12×10⁻⁶ cm⁻¹, sehingga jarak antar-garis menyempit sistematis pada J tinggi. Latihan: Hitung pergeseran −4D(J+1)³ untuk transisi J = 10 → 11 (jawab: ≈ −0,033 cm⁻¹).</p>
   <h4>Batas Cakupan</h4><p>Suku orde lebih tinggi H J³(J+1)³ diabaikan.</p>
   <h4>Keterkaitan</h4><p>Mengkaitkan sifat kekakuan ikatan ke frekuensi vibrasi (Bab 7).</p>
   <h4>Kesalahan umum</h4><p>Menulis suku koreksi sebagai +DJ²(J+1)² alih-alih bertanda negatif.</p>
