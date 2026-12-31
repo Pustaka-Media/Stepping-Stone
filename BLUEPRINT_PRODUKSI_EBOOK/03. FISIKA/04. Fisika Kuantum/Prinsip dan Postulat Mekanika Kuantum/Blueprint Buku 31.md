@@ -2,3213 +2,4087 @@
 
 <h2>Daftar Bab Buku 31</h2>
 
-<p><strong>Batas Cakupan:</strong> Spin-1/2; matriks Pauli; fermion vs boson; prinsip larangan Pauli; distribusi Fermi–Dirac dan Bose–Einstein; statistik makroskopik. TIDAK membahas kondensasi Bose–Einstein detail eksperimental (belum dialokasikan — kandidat buku baru).</p>
+<p><strong>Batas Cakupan:</strong> Spin-1/2; Pauli matrices; fermions vs bosons; prinsip Pauli exclusion; distribusi Fermi-Dirac dan Bose-Einstein; statistik makroskopik. TIDAK membahas kondensasi Bose-Einstein detail eksperimental (belum dialokasikan — kandidat buku baru)</p>
 
-<p><strong>Rujukan Primer Utama:</strong> Griffiths, D. J. &amp; Schroeter, D. F. (2018), <em>Introduction to Quantum Mechanics</em>, 3rd ed., Cambridge University Press (DOI: 10.1017/9781316995433; Bab 4 dan Bab 5); Schroeder, D. V. (2000), <em>An Introduction to Thermal Physics</em>, Addison-Wesley (Bab 7); NIST CODATA 2022 (SP 961, Mei 2024), <em>Fundamental Physical Constants</em> (https://physics.nist.gov/cuu/pdf/wall_2022.pdf).</p>
+<p><strong>Struktur:</strong> 18 bab, 94 subbab (5–6 subbab per bab, bervariasi), seluruhnya dilengkapi 8 label Brief baku berurutan (<code>Tujuan</code>, <code>Poin bahasan</code>, <code>Definisi &amp; notasi</code>, <code>Rumus &amp; prosedur</code>, <code>Contoh &amp; latihan</code>, <code>Batas Cakupan</code>, <code>Keterkaitan</code>, <code>Kesalahan umum</code>).</p>
+
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+  <li><strong>[S1]</strong> Sakurai, J. J., &amp; Napolitano, J. (2021). <em>Modern Quantum Mechanics</em> (3rd ed.). Cambridge University Press. ISBN 978-1-108-47322-4. <a href="https://www.cambridge.org/highereducation/books/modern-quantum-mechanics/DF43277E8AEDF83CC12EA62887C277DC">Tautan Penerbit</a>.</li>
+  <li><strong>[S2]</strong> Schroeder, D. V. (2021). <em>An Introduction to Thermal Physics</em>. Oxford University Press. ISBN 978-0-19-289555-4. <a href="https://global.oup.com/academic/product/an-introduction-to-thermal-physics-9780192895554">Tautan Penerbit</a>.</li>
+  <li><strong>[S3]</strong> Pathria, R. K., &amp; Beale, P. D. (2021). <em>Statistical Mechanics</em> (4th ed.). Elsevier / Butterworth-Heinemann. ISBN 978-0-08-102692-2. <a href="https://shop.elsevier.com/books/statistical-mechanics/pathria/978-0-08-102692-2">Tautan Penerbit</a>.</li>
+  <li><strong>[S4]</strong> Kittel, C., &amp; Kroemer, H. (1980). <em>Thermal Physics</em> (2nd ed.). W. H. Freeman / Macmillan Learning. ISBN 978-0-7167-1088-2. <a href="https://store.macmillanlearning.com/us/product/Thermal-Physics/p/0716710889">Tautan Penerbit</a>.</li>
+</ul>
 
 <details>
-<summary><h2>Bab 1: Kedudukan Spin dan Statistika Kuantum serta Batas Cakupan</h2></summary>
+<summary><h2>Bab 1: Bukti Eksperimental Spin dan Kuantisasi Ruang</h2></summary>
 
-<p><strong>Catatan:</strong> Memperkenalkan keterkaitan mendalam antara spin intrinsik partikel, sifat tak-terbedakan, dan lahirnya distribusi statistik Fermi–Dirac serta Bose–Einstein.</p>
+<p><strong>Catatan:</strong> Bab pembuka ini membangun fondasi fisik keberadaan momentum sudut intrinsik (spin) dari pengamatan eksperimental Stern-Gerlach, momen magnetik elektron, dan keterbatasan model orbital klasik [S1].</p>
 
   <details>
-  <summary><h3>A. Partikel Identik dan Sifat Tak-Terbedakan Kuantum</h3></summary>
+  <summary><h3>A. Eksperimen Stern-Gerlach dan pemisahan berkas atom perak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membedakan sifat partikel identik klasik (dapat dilacak lintasannya) dari partikel identik kuantum (tak terbedakan). Fokus subbab: Menjelaskan mengapa dua elektron atau dua foton di ruang saling tumpang tindih tidak dapat diberi label permanen.</p>
+  <p>Menganalisis gaya gradien medan magnet pada atom perak netral untuk menunjukkan kuantisasi dua nilai proyeksi spin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Dalam mekanika kuantum, paket gelombang yang bertumpang tindih menghapus lintasan individual.</li>
-    <li>akibatnya Hamiltonian invarian di bawah pertukaran label 1 ↔ 2.</li>
-    <li>seluruh observabel wajib simetris terhadap permutasi.</li>
+    <li>Konfigurasi oven, kolimator, dan magnet kutub tidak homogen</li>
+    <li>Pemisahan berkas menjadi tepat dua bintik diskret</li>
+    <li>Alasan elektron terluar 5s¹ atom Ag menentukan momen magnetik netto</li>
+    <li>Kontras terhadap prediksi pita kontinu fisika klasik</li>
+    <li>Keterkaitan hasil dua bintik dengan dimensi ruang Hilbert spin-1/2 [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>P̂₁₂ Ĥ P̂₁₂† = Ĥ; [P̂₁₂, Ĥ] = 0; P̂₁₂² = Î.</p>
+  <p>Momen magnetik μ⃗ berkaitan dengan momentum sudut spin S⃗ melalui μ⃗ = gₛ(q/2mₑ)S⃗ dengan faktor giromagnetik elektron gₛ ≈ 2,0023 dan magneton Bohr μ_B = eℏ/(2mₑ) = 9,274 × 10⁻²⁴ J/T.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Definisikan operator tukar P̂₁₂ ψ(r₁, r₂) = ψ(r₂, r₁). 2. Cek nilai eigen P̂₁₂ = ±1. 3. Pastikan |ψ(r₁, r₂)|² = |ψ(r₂, r₁)|² untuk semua konfigurasi.</p>
+  <ol>
+    <li>Tentukan gradien medan magnet ∂B_z/∂z pada sumbu berkas</li>
+    <li>Hitung gaya magnetik F_z = μ_z (∂B_z/∂z)</li>
+    <li>Gunakan kinematika t = L/v_x untuk memperoleh simpangan Δz = (1/2)(F_z/m_Ag)t²</li>
+    <li>Bandingkan simpangan ±Δz terhadap resolusi detektor</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila dua partikel berada pada keadaan simetris ψ_+(1,2) = (1/√2)[ψ_a(1)ψ_b(2) + ψ_a(2)ψ_b(1)], menukar label 1 ↔ 2 menghasilkan +ψ_+(1,2) sehingga rapat peluang |ψ_+(1,2)|² tidak berubah. Latihan: periksa apakah rapat peluang |ψ_−(1,2)|² dari keadaan antisimetris berubah di bawah P̂₁₂. (Kunci: tidak berubah karena |−1|² = +1). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 5 (§5.1–5.3)).</p>
+  <p>Atom Ag bermassa m = 1,79 × 10⁻²⁵ kg melaju pada v = 500 m/s melewati magnet sepanjang L = 0,10 m dengan ∂B_z/∂z = 200 T/m. Waktu tempuh t = 0,10 / 500 = 2,0 × 10⁻⁴ s. Gaya |F_z| = (9,274 × 10⁻²⁴)(200) = 1,855 × 10⁻²¹ N. Percepatan |a_z| = 1,855 × 10⁻²¹ / 1,79 × 10⁻²⁵ = 1,036 × 10⁴ m/s². Simpangan di ujung magnet Δz = 0,5 × 1,036 × 10⁴ × (2,0 × 10⁻⁴)² = 2,07 × 10⁻⁴ m = 0,21 mm (pemisahan total 0,41 mm). Latihan: hitung simpangan jika kelajuan berkas diturunkan menjadi 400 m/s.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas detail eksperimental kondensasi Bose–Einstein (kandidat buku baru terpisah).</p>
+  <p>Hanya meninjau gaya pada arah z dan mengabaikan gaya samping akibat ∇·B⃗ = 0 serta dispersi kecepatan termal oven.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Membuka klasifikasi boson dan fermion pada Bab 4.</p>
+  <p>Menjadi titik masuk menuju aljabar spin-1/2 pada Bab 2 dan eksperimen berurutan pada Subbab 1.B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menganggap bahwa kita tetap bisa mewarnai satu elektron merah dan satu biru untuk melacaknya saat bertumbukan.</p>
+  <p>Menganggap gaya magnet pada dipol dihasilkan oleh medan homogen B_z, bukan oleh gradien medan ∂B_z/∂z.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Spin-1/2 dan Konsekuensi Kuantisasinya</h3></summary>
+  <summary><h3>B. Eksperimen Stern-Gerlach berurutan dan ketidakterpaduan pengukuran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung nilai eigen Ŝ² = (3/4)ħ² dan proyeksi Ŝ_z = ±ħ/2 bagi elektron, proton, dan neutron. Fokus subbab: Menyajikan spin sebagai momentum sudut intrinsik yang tidak bergantung pada gerak ruang partikel.</p>
+  <p>Menjelaskan bagaimana rangkaian aparatus SG_z–SG_x–SG_z membuktikan bahwa komponen spin saling tidak kompatibel dan bersifat probabilistik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Partikel spin-1/2 memiliki dua keadaan dasar spin |↑⟩ dan |↓⟩.</li>
-    <li>besar kuadrat spin Ŝ² = (1/2)(3/2)ħ² = (3/4)ħ².</li>
-    <li>komponen sumbu z hanya mengambil +ħ/2 atau −ħ/2.</li>
+    <li>Konfigurasi dua tahap SG_z diikuti SG_z yang mempertahankan 100% berkas |+z⟩</li>
+    <li>Penyisipan SG_x yang membagi ulang berkas menjadi 50% |+x⟩ dan 50% |-x⟩</li>
+    <li>Munculnya kembali 50% |-z⟩ pada tahap SG_z ketiga</li>
+    <li>Analogi dengan polarisasi cahaya linier tiga polarizer</li>
+    <li>Kesimpulan bahwa pengukuran mengubah keadaan kuantum [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Ŝ²|s, m_s⟩ = ħ² s(s+1)|s, m_s⟩; Ŝ_z|±⟩ = ±(ħ/2)|±⟩.</p>
+  <p>Probabilitas transisi dari keadaan eigen |a⟩ ke |b⟩ dinyatakan oleh aturan Born P(b|a) = |⟨b|a⟩|², dengan |⟨±x|±z⟩|² = 1/2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tetapkan s = 1/2 sehingga dimensi ruang spin 2s + 1 = 2. 2. Evaluasi panjang vektor |S| = (√3/2)ħ. 3. Nyatakan basis spin sebagai vektor kolom (1, 0)^T dan (0, 1)^T.</p>
+  <ol>
+    <li>Susun urutan aparatus dan catat berkas mana yang diblokir</li>
+    <li>Proyeksikan keadaan masuk ke basis eigen aparatus berikutnya</li>
+    <li>Hitung peluang sebagai kuadrat modulus amplitudo transisi</li>
+    <li>Periksa normalisasi jumlah peluang keluaran sama dengan 1</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan ħ = 1,054 571 817 × 10⁻³⁴ J·s, besar proyeksi spin elektron S_z = +ħ/2 = +5,273 × 10⁻³⁵ J·s, sementara panjang vektornya |S| = √3 × 5,273 × 10⁻³⁵ ≈ 9,133 × 10⁻³⁵ J·s. Latihan: hitung besar |S| dalam satuan J·s untuk partikel spin-1 (seperti foton masif atau deuteron). (Kunci: √2 ħ ≈ 1,491 × 10⁻³⁴ J·s). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
+  <p>Masuk N₀ = 1000 atom tak terpolarisasi ke SG_z (blokir |-z⟩), lalu SG_x (blokir |-x⟩), lalu SG_z. Keluaran SG_z pertama |+z⟩: 1000 × 0,5 = 500 atom. Keluaran SG_x |+x⟩: 500 × 0,5 = 250 atom. Keluaran SG_z kedua: 125 atom |+z⟩ dan 125 atom |-z⟩ (fraksi akhir terhadap N₀ masing-masing 12,5%). Latihan: hitung fraksi keluaran bila SG_x kedua tidak memblokir |-x⟩ melainkan meneruskan keduanya secara koheren.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas spinor Dirac relativistik empat komponen.</p>
+  <p>Mengasumsikan aparatus ideal tanpa kehilangan berkas akibat tumbukan latar atau decoherence eksternal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Diperluas ke matriks Pauli lengkap pada Bab 2.</p>
+  <p>Melanjutkan Subbab 1.A dan memotivasi struktur ruang vektor kompleks Bab 2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menyebut spin-1/2 sebagai bola elektron bermuatan yang berputar pada porosnya secara klasik (akan melebihi kecepatan cahaya!).</p>
+  <p>Menyimpulkan bahwa atom memiliki nilai S_z dan S_x yang pasti secara bersamaan sebelum diukur.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Teorema Spin–Statistika (Pernyataan Fisika)</h3></summary>
+  <summary><h3>C. Kegagalan model bola berotasi klasik untuk spin elektron</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengklasifikasikan partikel elementer dan komposit ke dalam kategori boson atau fermion. Fokus subbab: Menyatakan hubungan fundamental bahwa seluruh partikel ber-spin bulat adalah boson dan ber-spin setengah bulat adalah fermion.</p>
+  <p>Membuktikan secara kuantitatif bahwa membayangkan elektron sebagai bola bermuatan klasik yang berputar melanggar batas relativistik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Boson (s = 0, 1, 2, ...): fungsi gelombang total simetris (+1) terhadap pertukaran.</li>
-    <li>Fermion (s = 1/2, 3/2, ...): fungsi gelombang total antisimetris (−1) terhadap pertukaran.</li>
-    <li>atom komposit mengikuti jumlah total fermion penyusunnya.</li>
+    <li>Perkiraan batas atas jejari elektron klasik r_e dari hamburan energi tinggi</li>
+    <li>Momentum sudut spin S = √(s(s+1))ℏ ≈ 0,866ℏ</li>
+    <li>Estimasi kelajuan tangensial permukaan elektron</li>
+    <li>Perbandingan terhadap kelajuan cahaya c = 3,0 × 10⁸ m/s</li>
+    <li>Status spin sebagai derajat kebebasan intrinsik tanpa padanan rotasi spasial [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>s ∈ ℤ ⇒ boson (P̂₁₂ = +1); s ∈ ℤ + 1/2 ⇒ fermion (P̂₁₂ = −1).</p>
+  <p>Jejari elektron klasik r_e = e²/(4πε₀ mₑ c²) ≈ 2,82 × 10⁻¹⁵ m; momen inersia bola pejal I = (2/5) mₑ r_e²; kelajuan ekuator v = r_e ω = S / ((2/5) mₑ r_e).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tentukan spin intrinsik partikel elementer. 2. Untuk atom/inti komposit, hitung jumlah total proton + neutron + elektron. 3. Jika genap → boson; jika ganjil → fermion.</p>
+  <ol>
+    <li>Tetapkan S ≈ ℏ/2 sebagai batas bawah proyeksi</li>
+    <li>Substitusi I = (2/5) mₑ r_e² ke dalam S = Iω</li>
+    <li>Selesaikan untuk kelajuan tepi v = 5S / (2 mₑ r_e)</li>
+    <li>Bandingkan rasio v/c terhadap 1</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: atom helium-4 (⁴He) terdiri dari 2 proton + 2 neutron + 2 elektron = 6 fermion (genap → BOSON!). Sebaliknya isotop helium-3 (³He) memiliki 2 proton + 1 neutron + 2 elektron = 5 fermion (ganjil → FERMION!). Latihan: klasifikasikan atom rubidium-87 (⁸⁷Rb: Z = 37, N = 50) sebagai boson atau fermion. (Kunci: 37 + 50 + 37 = 124 genap → boson). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 5 (§5.1–5.3)).</p>
+  <p>Dengan mₑ = 9,109 × 10⁻³¹ kg, ℏ = 1,055 × 10⁻³⁴ J·s, dan r_e = 2,82 × 10⁻¹⁵ m: v = 5(0,5 × 1,055 × 10⁻³⁴) / (2 × 9,109 × 10⁻³¹ × 2,82 × 10⁻¹⁵) = 2,638 × 10⁻³⁴ / 5,137 × 10⁻⁴⁵ = 5,13 × 10¹⁰ m/s ≈ 171 c! Bahkan lebih jauh melampaui c jika digunakan batas jejari eksperimental yang lebih kecil (&lt;10⁻¹⁸ m). Latihan: hitung rasio v/c untuk proton dengan r_p = 0,84 fm dan m_p = 1,67 × 10⁻²⁷ kg.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak menurunkan pembuktian penuh teorema spin–statistika dalam teori medan kuantum relativistik.</p>
+  <p>Argumen memakai mekanika klasik nonrelativistik sebagai uji konsistensi reductio ad absurdum, bukan teori elektron fisik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menentukan aturan pengisian tingkat energi di Bab 5–7.</p>
+  <p>Menegaskan perlunya deskripsi operator intrinsik pada Bab 2 dan grup SU(2) pada Bab 3.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa proton saja menentukan sifat boson/fermion sebuah atom (wajib jumlahkan proton + neutron + elektron).</p>
+  <p>Menyamakan spin-1/2 dengan rotasi mekanik literal seperti bumi mengelilingi porosnya.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas Cakupan Buku 31 terhadap Kondensasi Bose–Einstein Eksperimental</h3></summary>
+  <summary><h3>D. Faktor giromagnetik gₛ dan momen magnetik intrinsik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memetakan materi yang dituntaskan di Buku 31 dibanding kandidat buku eksperimental terpisah. Fokus subbab: Menegaskan pemisahan antara teori statistika makroskopik ideal di Buku 31 dan teknik perangkap magnetik/pendinginan laser BEC.</p>
+  <p>Membedakan faktor giromagnetik orbital g_L = 1 dengan faktor spin gₛ ≈ 2 serta dampaknya pada spektrum atom dan presesi magnetik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Buku 31 membahas spin-1/2, matriks Pauli, simetrisasi/antisimetrisasi, prinsip Pauli, distribusi Fermi–Dirac, Bose–Einstein, gas Fermi terdegenerasi, radiasi benda hitam Planck, serta suhu kritis ideal T_c; detail perangkap optik/laser BEC berada di luar cakupan.</li>
+    <li>Definisi magneton Bohr μ_B dan magneton nuklir μ_N</li>
+    <li>Nilai Dirac gₛ = 2 dan koreksi elektrodinamika kuantum gₛ ≈ 2,002319</li>
+    <li>Perbandingan besar μ_B/μ_N ≈ 1836 karena rasio massa m_p/mₑ</li>
+    <li>Implikasi pada pemisahan garis halus atom hidrogen</li>
+    <li>Relevansi pada resonansi spin elektron (ESR) dan NMR [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>T_c = (2πħ²/(mk_B)) (n / ζ(3/2))^{2/3} (teori ideal saja).</p>
+  <p>μ_z = -gₛ μ_B mₛ untuk elektron (muatan -e) dengan mₛ = ±1/2; energi interaksi Zeeman H_Z = -μ⃗ · B⃗ = gₛ μ_B (S_z/ℏ) B.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Identifikasi apakah topik termasuk teori statistika ideal atau rekayasa eksperimen BEC. 2. Tuntaskan seluruh penurunan fungsi distribusi dan termodinamika ideal di Buku 31. 3. Rujuk teknik evaporasi/pendinginan laser ke buku kandidat baru.</p>
+  <ol>
+    <li>Identifikasi tanda muatan partikel (negatif untuk elektron)</li>
+    <li>Tentukan nilai gₛ yang sesuai (≈2 untuk elektron, ≈5,586 untuk proton)</li>
+    <li>Hitung pemisahan energi ΔE = gₛ μ_B B</li>
+    <li>Konversi ke frekuensi resonansi f = ΔE/h</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menghitung suhu kritis ideal T_c gas ⁸⁷Rb dengan kerapatan n = 1,0 × 10²⁰ m⁻³ termasuk inti Buku 31 (menghasilkan orde ≈ 170 nK). Sebaliknya merancang koil magneto-optical trap (MOT) berada di luar cakupan Buku 31. Latihan: bila kerapatan gas boson ideal n dinaikkan 8 kali lipat, berapa kali lipat suhu kritis T_c meningkat? (Kunci: 8^{2/3} = 4 kali lipat). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
+  <p>Dalam medan magnet B = 0,35 T dengan gₛ = 2,0023 dan μ_B = 9,274 × 10⁻²⁴ J/T: ΔE = 2,0023 × 9,274 × 10⁻²⁴ × 0,35 = 6,50 × 10⁻²⁴ J. Frekuensi Larmor elektron f = 6,50 × 10⁻²⁴ / 6,626 × 10⁻³⁴ = 9,81 GHz (pita gelombang mikro X-band pada ESR). Latihan: hitung frekuensi resonansi proton pada B = 1,5 T dengan μ_p = 1,41 × 10⁻²⁶ J/T.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas persamaan Gross–Pitaevskii nonlinier maupun vortices superfluid eksperimental.</p>
+  <p>Pembahasan dibatasi pada medan magnet luar statis dan seragam tanpa efek hiperhalus inti.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjaga batas cakupan bersih di rumpun Prinsip dan Postulat Mekanika Kuantum.</p>
+  <p>Digunakan ulang dalam presesi Larmor (Bab 3) dan kerentanan paramagnetik Pauli (Bab 14).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mencampurkan angka interaksi hamburan s-wave eksperimental ke dalam rumus gas Bose ideal.</p>
+  <p>Melupakan tanda negatif muatan elektron sehingga menyalahartikan keadaan energi terendah terhadap arah medan B⃗.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Ringkasan Konstanta CODATA 2022 yang Digunakan</h3></summary>
+  <summary><h3>E. Klasifikasi spin partikel elementer dan bilangan kuantum setengah-bulat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menjaga konsistensi satuan eV, Kelvin, dan J·s di seluruh perhitungan termal kuantum. Fokus subbab: Menetapkan konstanta fisika baku yang menopang seluruh contoh gas Fermi, Planck, dan Bose–Einstein.</p>
+  <p>Mengelompokkan partikel dasar berdasarkan nilai spin intrinsik sebagai pengantar hubungan spin dan statistika.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Digunakan ħ = 1,054 571 817 × 10⁻³⁴ J·s, h = 6,626 070 15 × 10⁻³⁴ J·s, k_B = 1,380 649 × 10⁻²³ J/K, c = 2,997 924 58 × 10⁸ m/s, dan e = 1,602 176 634 × 10⁻¹⁹ C.</li>
+    <li>Partikel spin-0 (boson Higgs, pion)</li>
+    <li>Partikel spin-1/2 (elektron, proton, neutron, quark, neutrino)</li>
+    <li>Partikel spin-1 (foton, gluon, boson W± dan Z⁰)</li>
+    <li>Mengapa nilai spin menentukan sifat degenerasi mₛ = -s, ..., +s sebanyak 2s+1</li>
+    <li>Pratinjau perbedaan fundamental fermion dan boson [S1, S2]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>k_B T(300 K) ≈ 25,85 meV; σ_SB = 5,670 374 419 × 10⁻⁸ W/(m²·K⁴).</p>
+  <p>Nilai eigen S² adalah s(s+1)ℏ² dan S_z adalah mₛℏ dengan mₛ ∈ {-s, -s+1, ..., +s}; total proyeksi spin gₛ = 2s + 1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Konversi suhu T ke energi k_B T. 2. Gunakan 1 eV = 1,602 176 634 × 10⁻¹⁹ J untuk menyatakan energi Fermi dan potensial kimia. 3. Hitung suhu Fermi T_F = E_F / k_B.</p>
+  <ol>
+    <li>Identifikasi nilai spin s partikel target</li>
+    <li>Hitung jumlah keadaan spin bebas gₛ = 2s + 1</li>
+    <li>Tentukan besar vektor spin |S⃗| = √(s(s+1))ℏ</li>
+    <li>Catat apakah s bilangan bulat (boson) atau setengah-bulat (fermion)</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu logam memiliki energi Fermi E_F = 7,00 eV (seperti tembaga). Suhu Ferminya T_F = E_F / k_B = (7,00 × 1,602 × 10⁻¹⁹)/(1,381 × 10⁻²³) ≈ 81.200 K. Latihan: hitung T_F dalam Kelvin bila E_F = 3,15 eV (logam kalium/natrium). (Kunci: ≈ 36.600 K). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
+  <p>Untuk elektron (s = 1/2): gₛ = 2(1/2) + 1 = 2 dan |S⃗| = √(3/4)ℏ ≈ 0,866ℏ. Untuk partikel spin-1 masif (misal deuteron): gₛ = 3 dan |S⃗| = √2 ℏ ≈ 1,414ℏ. Untuk foton tak bermassa meskipun s = 1, hanya terdapat 2 keadaan polarisasi helisitas (±1) karena tidak memiliki kerangka diam. Latihan: tentukan gₛ dan |S⃗|/ℏ untuk atom spin-3/2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas variasi definisi konstanta pada standar lama sebelum redefinisi SI 2019.</p>
+  <p>Tidak mencakup partikel spin-2 (graviton teoretis) maupun kuasipartikel anyon pada sistem 2D topologis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjamin ketelitian aritmetika di seluruh 18 bab Buku 31.</p>
+  <p>Menjembatani pengantar eksperimental Bab 1 menuju statistik simetrisasi Bab 5 dan rapat keadaan Bab 12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Lupa bahwa k_B = 8,617 × 10⁻⁵ eV/K saat membagi energi dalam eV untuk mendapatkan suhu dalam Kelvin.</p>
+  <p>Mengira foton memiliki tiga keadaan proyeksi mₛ = -1, 0, +1 sebagaimana partikel spin-1 bermassa.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Aljabar Spin-1/2 dan Matriks Pauli</h2></summary>
+<summary><h2>Bab 2: Aljabar Operator Spin-1/2 dan Matriks Pauli</h2></summary>
 
-<p><strong>Catatan:</strong> Merangkum dan mendalami aljabar matriks Pauli σ_x, σ_y, σ_z sebagai fondasi representasi keadaan spin fermion elementer.</p>
+<p><strong>Catatan:</strong> Bab ini merumuskan struktur aljabar lengkap sistem dua tingkat spin-1/2 melalui matriks Pauli, relasi komutasi dan antikomutasi, spinor, serta operator proyeksi [S1].</p>
 
   <details>
-  <summary><h3>A. Definisi Eksplisit Tiga Matriks Pauli dan Operator Spin Ŝ</h3></summary>
+  <summary><h3>A. Definisi matriks Pauli dan operator spin S_x, S_y, S_z</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung nilai eigen, jejak, dan determinan ketiga matriks Pauli. Fokus subbab: Menuliskan σ_x, σ_y, σ_z beserta sifat Hermitean, uniter, involutoris, dan berjejak nol.</p>
+  <p>Membangun representasi matriks 2×2 standar dari operator komponen spin dalam basis eigen S_z.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Setiap σ_i memenuhi σ_i† = σ_i, σ_i² = I, Tr(σ_i) = 0, dan det(σ_i) = −1; operator spin Ŝ = (ħ/2)σ memenuhi komutator [Ŝ_x, Ŝ_y] = iħŜ_z.</li>
+    <li>Definisi σ_x, σ_y, dan σ_z dalam basis {|+⟩, |-⟩}</li>
+    <li>Hubungan S_i = (ℏ/2) σ_i</li>
+    <li>Sifat Hermitisitas σ_i† = σ_i dan nilai eigen real ±1</li>
+    <li>Jejak Tr(σ_i) = 0 dan determinan det(σ_i) = -1</li>
+    <li>Unitaritas matriks Pauli karena σ_i² = I [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>σ_x = [[0, 1], [1, 0]]; σ_y = [[0, −i], [i, 0]]; σ_z = [[1, 0], [0, −1]]; Ŝ = (ħ/2)σ.</p>
+  <p>σ_x = [[0, 1], [1, 0]], σ_y = [[0, -i], [i, 0]], σ_z = [[1, 0], [0, -1]]; I = [[1, 0], [0, 1]].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa entri diagonal utama σ_x, σ_y, σ_z untuk memastikan jejak 0. 2. Hitung σ_i² dan verifikasi sama dengan I. 3. Hitung determinan setiap matriks = −1.</p>
+  <ol>
+    <li>Tulis operator dalam basis |+⟩ = [1, 0]ᵀ dan |-⟩ = [0, 1]ᵀ</li>
+    <li>Periksa σ_i† = σ_i untuk memastikan observabel real</li>
+    <li>Hitung Tr(σ_i) dan det(σ_i)</li>
+    <li>Verifikasi nilai eigen melalui persamaan karakteristik det(σ_i - λI) = 0</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung nilai determinan σ_y = [[0, −i], [i, 0]]. Hasilnya det(σ_y) = (0)(0) − (−i)(i) = −(−i²) = −1. Verifikasi σ_y² = [[−i², 0], [0, −i²]] = I. Latihan: hitung matriks komutator [σ_y, σ_z] dan nyatakan dalam σ_x. (Kunci: 2iσ_x). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 4 (§4.4)).</p>
+  <p>Untuk σ_y = [[0, -i], [i, 0]]: det(σ_y - λI) = (-λ)² - (-i)(i) = λ² - 1 = 0 ⇒ λ = ±1. Nilai eigen S_y adalah ±ℏ/2. Vektor eigen untuk λ = +1 memenuhi -i b = a ⇒ |+y⟩ = (1/√2)[1, i]ᵀ. Latihan: turunkan vektor eigen |-y⟩ dan periksa ortogonalitas ⟨+y|-y⟩ = 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas matriks Gell-Mann 3×3 untuk grup SU(3).</p>
+  <p>Menggunakan representasi standar basis z (basis komputasi); perubahan basis mengubah bentuk matriks tanpa mengubah spektrum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyediakan basis spin untuk sistem dua fermion pada Bab 3.</p>
+  <p>Menjadi dasar seluruh perhitungan aljabar spin di Bab 2–4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Lupa faktor 1/2 ketika menyatakan operator spin Ŝ_i dari matriks Pauli σ_i.</p>
+  <p>Menukar posisi tanda negatif pada σ_y sehingga melanggar aturan tangan kanan [S_x, S_y] = iℏ S_z.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Identitas Perkalian, Komutator, dan Antikomutator Pauli</h3></summary>
+  <summary><h3>B. Relasi komutasi dan antikomutasi matriks Pauli</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menyederhanakan perkalian dua kombinasi linear matriks Pauli memakai identitas vektor. Fokus subbab: Menyajikan identitas terpadu σ_i σ_j = δ_{ij}I + iε_{ijk}σ_k dan aplikasi vektornya (a·σ)(b·σ).</p>
+  <p>Menggunakan identitas [σ_i, σ_j] = 2i ε_ijk σ_k dan {σ_i, σ_j} = 2δ_ij I untuk menyederhanakan perkalian operator spin secara cepat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Identitas (a·σ)(b·σ) = (a·b)I + i(a × b)·σ mengubah seluruh aljabar matriks 2×2 menjadi perkalian titik dan silang vektor 3D yang sangat cepat.</li>
+    <li>Komutator fundamental [S_i, S_j] = iℏ ε_ijk S_k</li>
+    <li>Antikomutator khusus spin-1/2 {σ_i, σ_j} = 2δ_ij I</li>
+    <li>Identitas gabungan σ_i σ_j = δ_ij I + i ε_ijk σ_k</li>
+    <li>Identitas vektor (σ⃗·a⃗)(σ⃗·b⃗) = (a⃗·b⃗)I + i σ⃗·(a⃗×b⃗)</li>
+    <li>Mengapa sifat antikomutasi tidak berlaku umum untuk spin s ≥ 1 [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>(a·σ)(b·σ) = (a·b)I + i(a × b)·σ.</p>
+  <p>ε_ijk adalah simbol Levi-Civita (+1 untuk permutasi siklik genap xyz, -1 untuk ganjil, 0 jika ada indeks kembar); δ_ij adalah delta Kronecker.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Identifikasi vektor a dan b. 2. Hitung skalar titik a·b (kalikan I). 3. Hitung vektor silang a × b (kalikan iσ). 4. Jumlahkan keduanya.</p>
+  <ol>
+    <li>Pecah hasil kali dua komponen σ_i σ_j ke bagian simetris dan antisimetris</li>
+    <li>Gunakan (1/2){σ_i, σ_j} = δ_ij I dan (1/2)[σ_i, σ_j] = i ε_ijk σ_k</li>
+    <li>Terapkan pada kombinasi linear σ⃗·a⃗</li>
+    <li>Cek kasus khusus a⃗ = b⃗ sehingga (σ⃗·a⃗)² = |a⃗|² I</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ambil a = (1, 0, 0) dan b = (0, 1, 0). Hasil (a·σ)(b·σ) = 0·I + i(0, 0, 1)·σ = iσ_z. Uji pula bila a = b = (0,6, 0,8, 0): (a·σ)² = (0,36 + 0,64)I + 0 = I. Latihan: sederhanakan ekspresi (σ_x + σ_z)². (Kunci: (1 + 1)I = 2I). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 4 (§4.4)).</p>
+  <p>Hitung (σ_x + σ_y)² menggunakan identitas: σ_x² + σ_y² + {σ_x, σ_y} = I + I + 0 = 2I. Dengan identitas vektor (a⃗ = (1,1,0)): |a⃗|² I = (1² + 1²)I = 2I. Keduanya cocok tepat. Latihan: sederhanakan (σ_x + 2σ_y + 2σ_z)² dan tentukan nilai eigennya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perluasan ke matriks Dirac gamma γ^μ.</p>
+  <p>Identitas {σ_i, σ_j} = 2δ_ij I eksklusif untuk representasi spin-1/2 dan gagal untuk matriks spin-1.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Digunakan langsung untuk menghitung operator permutasi spin Dirac pada Bab 3C.</p>
+  <p>Menentukan batas ketidakpastian ΔS_x ΔS_y dan memungkinkan ekspansi eksponensial pada Subbab 2.D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menganggap (σ_x + σ_z)² = σ_x² + 2σ_xσ_z + σ_z² tanpa mengingat bahwa σ_xσ_z + σ_zσ_x = 0.</p>
+  <p>Menganggap σ_x σ_y = σ_y σ_x padahal keduanya saling antikomutasi (σ_x σ_y = -σ_y σ_x).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Basis Eigen |±x⟩, |±y⟩, |±z⟩ dan Pengukuran Spin</h3></summary>
+  <summary><h3>C. Operator tangga S_+ dan S_- untuk spin-1/2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung peluang hasil ukur komponen spin sumbu x atau y dari keadaan awal sumbu z. Fokus subbab: Menyajikan seluruh enam spinor eigen di sepanjang ketiga sumbu Kartesius beserta peluang transisinya.</p>
+  <p>Menerapkan operator penaik dan penurun pada keadaan eigen S_z untuk menelusuri ruang Hilbert spin secara aljabar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Dua eigenbasis sumbu tegak lurus saling tak-bias: |⟨±x|±z⟩|² = |⟨±y|±z⟩|² = |⟨±x|±y⟩|² = 1/2; nilai harapan komponen tegak lurus selalu nol.</li>
+    <li>Definisi S_± = S_x ± i S_y</li>
+    <li>Representasi matriks S_+ = ℏ[[0,1],[0,0]] dan S_- = ℏ[[0,0],[1,0]]</li>
+    <li>Aksi S_+|+⟩ = 0 dan S_+|-⟩ = ℏ|+⟩</li>
+    <li>Identitas S_- S_+ = S² - S_z² - ℏ S_z</li>
+    <li>Sifat non-Hermitian dengan (S_+)† = S_- [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>|±x⟩ = (1/√2)[[1], [±1]]; |±y⟩ = (1/√2)[[1], [±i]]; |+z⟩ = [[1], [0]], |−z⟩ = [[0], [1]].</p>
+  <p>S_+ = S_x + i S_y, S_- = S_x - i S_y; relasi komutasi [S_z, S_±] = ±ℏ S_± dan [S_+, S_-] = 2ℏ S_z.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Nyatakan keadaan awal |χ⟩ dalam basis yang diinginkan. 2. Hitung hasil kali dalam ⟨eigen|χ⟩. 3. Kuadratkan modulusnya untuk memperoleh peluang pengukuran.</p>
+  <ol>
+    <li>Bentuk S_± dari kombinasi linear S_x dan S_y</li>
+    <li>Terapkan pada basis spinor |+⟩ dan |-⟩</li>
+    <li>Buktikan sifat nilpoten (S_+)² = (S_-)² = 0 khusus spin-1/2</li>
+    <li>Gunakan S_x = (S_+ + S_-)/2 dan S_y = (S_+ - S_-)/(2i) dalam perhitungan nilai harap</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu elektron pada keadaan |+y⟩ = (1/√2)(1, i)^T diukur pada sumbu x. Amplitudonya ⟨+x|+y⟩ = (1/2)(1 + i), sehingga peluang memperoleh +ħ/2 adalah |1+i|²/4 = 2/4 = 0,50 (50%). Latihan: hitung peluang mengukur −ħ/2 pada sumbu z bagi keadaan awal |−y⟩. (Kunci: |−i/√2|² = 0,50). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 4 (§4.4)).</p>
+  <p>Cek nilai harap ⟨+|S_x²|+⟩ lewat operator tangga: S_x² = (1/4)(S_+² + S_-² + S_+ S_- + S_- S_+). Pada |+⟩, hanya S_+ S_- |+⟩ = S_+(ℏ|-⟩) = ℏ²|+⟩ yang bertahan. Maka ⟨+|S_x²|+⟩ = ℏ²/4, sehingga ΔS_x = ℏ/2. Latihan: verifikasi ΔS_y = ℏ/2 untuk keadaan |-⟩ menggunakan metode yang sama.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas eksperimen Stern–Gerlach berurutan secara rinci (sudah dibahas di Buku 26).</p>
+  <p>Sifat nilpoten S_±² = 0 hanya berlaku untuk ruang dimensi dua (s = 1/2).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Membuka representasi matriks densitas spin dan polarisasi termal di Subbab 2E.</p>
+  <p>Dipakai ulang saat membangun keadaan singlet dan triplet dua spin pada Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menghilangkan faktor i pada spinor |±y⟩ sehingga tertukar dengan |±x⟩.</p>
+  <p>Menyalahartikan S_+ sebagai operator uniter atau Hermit sehingga menghitung ⟨S_+⟩ sebagai observabel real.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Operator Proyeksi Spin dan Eksponensial Rotasi Qubit</h3></summary>
+  <summary><h3>D. Fungsi matriks dan dekomposisi eksponensial exp(-i θ n̂·σ⃗ / 2)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membangun proyektor keadaan spin sepanjang arah sembarang n̂. Fokus subbab: Menuliskan proyektor P̂_±(n̂) = (1/2)(I ± n̂·σ) dan operator rotasi exp(−iθ n̂·σ/2).</p>
+  <p>Menurunkan rumus tertutup eksponensial matriks Pauli yang menjadi inti operator rotasi spin-1/2 dan gerbang kuantum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Proyektor spin memenuhi P̂_+ + P̂_− = I, P̂_±² = P̂_±, dan Tr(P̂_±) = 1; rumus eksponensial Euler cos(θ/2)I − i sin(θ/2)(n̂·σ) selalu tepat untuk semua vektor satuan n̂.</li>
+    <li>Ekspansi deret Taylor exp(-iα n̂·σ⃗)</li>
+    <li>Pemisahan suku genap (n̂·σ⃗)²ⁿ = I dan ganjil (n̂·σ⃗)²ⁿ⁺¹ = n̂·σ⃗</li>
+    <li>Bentuk tertutup cos(α)I - i sin(α)(n̂·σ⃗)</li>
+    <li>Evaluasi pada α = θ/2 untuk operator rotasi</li>
+    <li>Verifikasi sifat uniter U†U = I [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>P̂_±(n̂) = (1/2)(I ± n̂·σ); exp(−i(θ/2)n̂·σ) = cos(θ/2)I − i sin(θ/2)(n̂·σ).</p>
+  <p>exp(-i (θ/2) n̂·σ⃗) = cos(θ/2) I - i sin(θ/2) (n̂·σ⃗), di mana n̂ vektor satuan real (|n̂| = 1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pastikan n̂ adalah vektor satuan (|n̂| = 1). 2. Bentuk n̂·σ. 3. Hitung proyektor (1/2)(I ± n̂·σ) atau operator rotasi.</p>
+  <ol>
+    <li>Pastikan vektor sumbu n̂ ternormalisasi (n_x² + n_y² + n_z² = 1)</li>
+    <li>Gunakan identitas (n̂·σ⃗)² = I</li>
+    <li>Kelompokkan suku cos dan sin dari deret Taylor</li>
+    <li>Evaluasi matriks 2×2 eksplisit bila dibutuhkan</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk arah sumbu +x, P̂_+(x) = (1/2)(I + σ_x) = (1/2)[[1, 1], [1, 1]]. Uji idempotensi: P̂_+² = (1/4)[[2, 2], [2, 2]] = P̂_+. Latihan: tuliskan matriks 2×2 proyektor P̂_−(y) untuk spin-1/2 sepanjang −y. (Kunci: (1/2)[[1, i], [−i, 1]]). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 4 (§4.4)).</p>
+  <p>Untuk rotasi θ = π mengelilingi sumbu x (n̂ = x̂): U = cos(π/2)I - i sin(π/2)σ_x = -i σ_x = [[0, -i], [-i, 0]]. Diterapkan pada |+⟩ menghasilkan -i|-⟩ (membalik spin dengan fase global -i). Latihan: hitung matriks eksponensial untuk θ = π/2 mengelilingi sumbu y.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas gerbang logika multikubit CNOT (cabang informasi kuantum).</p>
+  <p>Rumus hanya berlaku jika |n̂| = 1; untuk vektor tak ternormalisasi a⃗, gunakan cos(|a⃗|)I - i sin(|a⃗|)(â·σ⃗).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan notasi proyektor Buku 26 ke aljabar fermion.</p>
+  <p>Merupakan alat hitung utama pada rotasi SU(2) (Bab 3) dan evolusi waktu medan magnet konstan.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan θ alih-alih θ/2 pada argumen eksponensial rotasi spin-1/2.</p>
+  <p>Lupa membagi θ dengan 2 saat menghubungkan matriks Pauli σ⃗ dengan sudut rotasi fisik θ.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Polarisasi Termal Spin-1/2 (Paramagnetisme Pauli Awal)</h3></summary>
+  <summary><h3>E. Spinor dua komponen, nilai harap, dan relasi ketidakpastian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menentukan magnetisasi rata-rata ⟨μ_z⟩ = μ_B tanh(μ_B B₀ / (k_B T)) untuk satu spin-1/2 bebas. Fokus subbab: Menghitung peluang termal Boltzmann dua tingkat spin dalam medan magnet B₀ pada suhu T.</p>
+  <p>Menerapkan spinor ternormalisasi χ = [α, β]ᵀ untuk menghitung distribusi hasil ukur dan nilai harap komponen spin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Dalam medan B₀, tingkat energi spin terpecah menjadi ±μ_B B₀.</li>
-    <li>peluang tingkat bawah lebih besar sehingga menghasilkan polarisasi netto tanh(μ_B B₀ / k_B T).</li>
-    <li>pada suhu ruang polarisasi sangat kecil.</li>
+    <li>Syarat normalisasi |α|² + |β|² = 1</li>
+    <li>Nilai harap ⟨S_x⟩ = ℏ Re(α*β), ⟨S_y⟩ = ℏ Im(α*β), ⟨S_z⟩ = (ℏ/2)(|α|² - |β|²)</li>
+    <li>Verifikasi panjang vektor nilai harap |⟨S⃗⟩| = ℏ/2 untuk keadaan murni</li>
+    <li>Uji ketidakpastian Robertson ΔS_x ΔS_y ≥ (ℏ/2)|⟨S_z⟩|</li>
+    <li>Makna fisik fase relatif φ antara α dan β [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>P(±) = e^{∓βμ_B B₀} / (2 cosh(βμ_B B₀)); ⟨μ_z⟩ = μ_B tanh(β μ_B B₀).</p>
+  <p>Untuk χ = [cos(θ/2), e^{iφ} sin(θ/2)]ᵀ, vektor Bloch p⃗ = (sin θ cos φ, sin θ sin φ, cos θ) dan ⟨S⃗⟩ = (ℏ/2) p⃗.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung rasio tak berdimensi x = μ_B B₀ / (k_B T). 2. Evaluasi tanh(x) (atau pendekatan x bila x jauh lebih kecil dari 1). 3. Kalikan dengan μ_B atau jumlah spin N.</p>
+  <ol>
+    <li>Normalisasi spinor terlebih dahulu jika belum bernilai 1</li>
+    <li>Hitung ⟨S_i⟩ = χ† S_i χ</li>
+    <li>Tentukan simpangan baku ΔS_i = √((ℏ/2)² - ⟨S_i⟩²)</li>
+    <li>Bandingkan produk ΔS_x ΔS_y dengan batas bawah (ℏ/2)|⟨S_z⟩|</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada medan B₀ = 1,00 T (μ_B B₀ = 57,88 μeV) dan suhu ruang T = 300 K (k_B T = 25,85 meV), nilai x = 0,00224. Polarisasi spinnya tanh(x) ≈ 0,00224 (0,224%). Pada suhu rendah T = 4,2 K (k_B T = 0,362 meV), x = 0,160 sehingga polarisasi melonjak ke ≈ 15,9%! Latihan: hitung rasio x = μ_B B₀/(k_B T) pada B₀ = 5,00 T dan T = 2,00 K. (Kunci: 289,4 μeV / 172,3 μeV ≈ 1,68; tanh(1,68) ≈ 93,3%). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
+  <p>Ambil χ = [3/5, 4i/5]ᵀ (cek: 9/25 + 16/25 = 1). Diperoleh ⟨S_z⟩ = (ℏ/2)(9 - 16)/25 = -0,14ℏ, ⟨S_x⟩ = ℏ Re((3/5)(4i/5)) = 0, dan ⟨S_y⟩ = ℏ Im(12i/25) = +0,48ℏ. Cek panjang: √(0 + 0,48² + (-0,14)²)ℏ = √(0,2304 + 0,0196)ℏ = 0,50ℏ. Maka ΔS_x = 0,50ℏ, ΔS_y = 0,14ℏ, produk ΔS_x ΔS_y = 0,07ℏ² tepat sama dengan batas (ℏ/2)|⟨S_z⟩| = 0,07ℏ². Latihan: ulangi untuk χ = [1/√2, e^{iπ/4}/√2]ᵀ.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas suseptibilitas magnetik elektron bebas dalam pita logam (paramagnetisme Pauli penuh dibahas di Bab 9).</p>
+  <p>Persamaan |⟨S⃗⟩| = ℏ/2 hanya berlaku untuk keadaan murni (pure state); keadaan campuran (mixed state) memenuhi |⟨S⃗⟩| &lt; ℏ/2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 2 dan membuka sistem banyak partikel identik di Bab 3.</p>
+  <p>Menghubungkan aljabar matriks dengan representasi geometris bola Bloch pada Bab 3.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa seluruh spin bebas sejajar 100% dengan medan 1 T pada suhu ruang.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 3: Simetrisasi, Antisimetrisasi, dan Sistem Dua Partikel Identik</h2></summary>
-
-<p><strong>Catatan:</strong> Membedakan perilaku ruang gabungan partikel terbedakan, boson identik, dan fermion identik melalui fungsi gelombang simetris dan antisimetris.</p>
-
-  <details>
-  <summary><h3>A. Fungsi Gelombang Dua Partikel: Boson vs Fermion</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menuliskan bentuk ψ_+(1,2) untuk boson dan ψ_−(1,2) untuk fermion beserta faktor normalisasinya. Fokus subbab: Membangun keadaan ternormalisasi gabungan dari dua orbital tunggal ortonormal ψ_a dan ψ_b.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keadaan gabungan boson wajib simetris ψ_+(1,2) = (1/√2)[ψ_a(1)ψ_b(2) + ψ_a(2)ψ_b(1)].</li>
-    <li>fermion wajib antisimetris ψ_−(1,2) = (1/√2)[ψ_a(1)ψ_b(2) − ψ_a(2)ψ_b(1)].</li>
-    <li>bila a = b, ψ_− tepat menjadi nol!.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>ψ_±(r₁, r₂) = (1/√2)[ ψ_a(r₁)ψ_b(r₂) ± ψ_a(r₂)ψ_b(r₁) ] (untuk a ≠ b).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa apakah orbital a dan b ortogonal dan berbeda. 2. Bila sama (a = b): boson ψ_+(1,2) = ψ_a(1)ψ_a(2) (tanpa 1/√2!); fermion ψ_− = 0 (terlarang!). 3. Bila berbeda, gunakan faktor 1/√2.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: misalkan dua boson menempati keadaan sama a = b. Konstanta normalisasi dari (1/2)[1+1+1+1] = 2 sehingga ψ_+(1,2) = ψ_a(1)ψ_a(2) (faktor 1, bukan 1/√2). Untuk dua fermion, ψ_−(1,2) = 0 (tidak mungkin ada). Latihan: uji nilai ψ_−(r, r) bila kedua fermion berada tepat di titik yang sama r₁ = r₂ = r. (Kunci: (1/√2)[ψ_a(r)ψ_b(r) − ψ_a(r)ψ_b(r)] = 0 tepat!). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 5 (§5.1–5.3)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas anyon dua dimensi yang memiliki faktor fase e^{iθ} di luar ±1.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi sumber efek bunching dan antibunching pada Subbab 3B.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memasang faktor 1/√2 pada keadaan boson ψ_a(1)ψ_a(2) yang dua indeksnya identik.</p>
+  <p>Mengabaikan fase relatif kompleks β sehingga kehilangan komponen ⟨S_y⟩ yang tidak nol.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Jarak Kuadrat Rata-Rata ⟨(x₁ − x₂)²⟩ dan Gaya Tukar (Exchange)</h3></summary>
+  <summary><h3>F. Operator proyeksi dan dekomposisi spektral matriks 2×2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung ⟨(x₁ − x₂)²⟩ = ⟨x²⟩_a + ⟨x²⟩_b − 2⟨x⟩_a⟨x⟩_b ∓ 2|⟨x⟩_{ab}|². Fokus subbab: Membuktikan bahwa boson cenderung berkumpul berdekatan (bunching) sedangkan fermion cenderung saling menjauhi (antibunching) meski tanpa interaksi gaya!</p>
+  <p>Menyatakan matriks 2×2 Hermit sembarang sebagai kombinasi linear identitas dan matriks Pauli serta membentuk proyektor keadaan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Suku interferensi silang ∓2|⟨x⟩_{ab}|² memperkecil jarak rata-rata bagi boson (tanda minus) dan memperbesarnya bagi fermion (tanda plus); ini murni akibat simetri fungsi gelombang, bukan gaya Coulomb.</li>
+    <li>Ekspansi lengkap A = a₀ I + a⃗ · σ⃗ dengan a₀ = Tr(A)/2 dan a_i = Tr(A σ_i)/2</li>
+    <li>Proyektor spin ke arah n̂: P_±(n̂) = (1/2)(I ± n̂·σ⃗)</li>
+    <li>Sifat idempoten P² = P dan kelengkapan P_+ + P_- = I</li>
+    <li>Hubungan proyektor dengan operator kerapatan ρ = (1/2)(I + r⃗·σ⃗)</li>
+    <li>Keunggulan metode proyeksi pada rangkaian pengukuran [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>⟨(x₁ − x₂)²⟩_± = ⟨(x₁ − x₂)²⟩_terbedakan ∓ 2 |⟨ψ_a|x̂|ψ_b⟩|².</p>
+  <p>P_+(n̂) = |+n̂⟩⟨+n̂| = (1/2)(I + n̂·σ⃗); memenuhi P_+² = P_+, P_-² = P_-, dan P_+ P_- = 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung jarak klasik/terbedakan ⟨(x₁ − x₂)²⟩_D. 2. Evaluasi elemen matriks tumpang tindih x_{ab} = ∫ ψ_a*(x) x ψ_b(x) dx. 3. Kurangkan 2|x_{ab}|² untuk boson atau tambahkan 2|x_{ab}|² untuk fermion.</p>
+  <ol>
+    <li>Hitung jejak Tr(A) dan Tr(A σ_i) untuk dekomposisi</li>
+    <li>Bangun P_±(n̂) untuk sumbu ukur n̂</li>
+    <li>Gunakan P(hasil = +n̂) = Tr(ρ P_+(n̂)) = (1/2)(1 + r⃗·n̂)</li>
+    <li>Verifikasi nilai eigen proyektor selalu 0 atau 1</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dalam kotak [0, L] dengan ψ_1 (n=1) dan ψ_2 (n=2), |x_{12}| = (16/9π²)L ≈ 0,180 L, sehingga 2|x_{12}|² ≈ 0,0649 L². Jarak kuadrat boson lebih rapat 0,065 L² dari terbedakan, dan fermion lebih renggang 0,065 L² dari terbedakan. Latihan: berapakah nilai 2|x_{ab}|² jika ψ_a dan ψ_b tidak saling tumpang tindih sama sekali? (Kunci: 0; efek pertukaran lenyap). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 5 (§5.1–5.3)).</p>
+  <p>Sebuah berkas berada dalam keadaan |+z⟩ (r⃗ = (0,0,1)) diukur sepanjang n̂ pada sudut θ = 60° terhadap sumbu z (n̂ = (sin 60°, 0, cos 60°)). Peluang mendapatkan hasil +ℏ/2 adalah P = Tr(P_+(ẑ) P_+(n̂)) = (1/2)(1 + ẑ·n̂) = (1/2)(1 + 0,5) = 0,75 (75%), dan hasil -ℏ/2 adalah 25%. Latihan: hitung peluang untuk θ = 120° dan θ = 180°.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas energi tukar Coulomb 3D atom helium secara penuh.</p>
+  <p>Rumus linear ρ = (1/2)(I + r⃗·σ⃗) berlaku tepat untuk sistem dua tingkat dengan |r⃗| ≤ 1.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar pemahaman fisis efek bunched foton dan tekanan degenerasi fermion.</p>
+  <p>Mempersiapkan notasi operator kerapatan untuk ensembel statistik kuantum di Bab 8 dan 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menganggap bahwa saling menjauhnya dua fermion dalam keadaan ruang antisimetris disebabkan oleh muatan listrik yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Gabungan Bagian Ruang dan Bagian Spin untuk Dua Fermion</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menentukan pasangan simetri ruang–spin yang diizinkan bagi dua elektron (atom helium). Fokus subbab: Menunjukkan bagaimana fungsi gelombang total dua elektron harus antisimetris: ruang simetris × spin antisimetris, atau ruang antisimetris × spin simetris.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Karena P̂₁₂(total) = P̂₁₂(ruang) × P̂₁₂(spin) = −1: spin singlet (antisimetris, s=0) wajib berpasangan dengan ruang simetris (parahelium); spin triplet (simetris, s=1) wajib berpasangan dengan ruang antisimetris (ortohelium).</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Singlet (s=0, −1) × Ruang Simetris (+1) = −1; Triplet (s=1, +1) × Ruang Antisimetris (−1) = −1.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Identifikasi simetri spin (singlet = −1, triplet = +1). 2. Kalikan dengan simetri ruang agar hasil akhirnya −1 (fermion) atau +1 (boson). 3. Bila keduanya sama-sama di orbital dasar 1s (ruang simetris), spin wajib singlet!</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada keadaan dasar atom helium (1s²), kedua elektron menempati orbital ruang sama yang otomatis simetris (+1). Oleh sebab itu spin keduanya wajib berada dalam keadaan singlet (s = 0, antisimetris), sehingga helium dasar tidak memiliki momen magnetik spin netto. Latihan: pada keadaan tereksitasi helium 1s2s, mana yang berenergi lebih rendah — ortohelium (triplet) atau parahelium (singlet)? (Kunci: ortohelium/triplet karena ruang antisimetris membuat kedua elektron lebih berjauhan sehingga tolakan Coulomb lebih kecil!). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 5 (§5.1–5.3)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menghitung integral pertukaran eksak 3D atom helium.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan secara langsung Bab 8 Buku 29 ke fisika atomik.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa dua fermion identik selalu harus memiliki fungsi gelombang ruang antisimetris (salah bila spinnya singlet!).</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Determinan Slater untuk N Fermion Identik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menuliskan determinan Slater untuk N = 2 dan N = 3 serta memverifikasi sifat antisimetrinya. Fokus subbab: Memformalkan konstruksi fungsi gelombang antisimetris total bagi N fermion dalam N keadaan tunggal berbeda.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menukar dua partikel identik berarti menukar dua baris determinan sehingga otomatis membalik tanda (−1); bila dua keadaan orbital-spin sama persis, dua kolom identik membuat determinan tepat nol (prinsip Pauli!).</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ψ(1, ..., N) = (1/√N!) det[ ψ_{α_j}(r_i, σ_i) ].</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Susun matriks N×N dengan baris menyatakan partikel i dan kolom menyatakan keadaan kuantum α_j. 2. Hitung determinan matriks tersebut. 3. Kalikan dengan faktor normalisasi 1/√N!.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk N = 3 fermion, terdapat 3! = 6 suku bertanda bergantian dengan faktor normalisasi 1/√6. Jika keadaan α₁ = α₂, dua kolom kembar menghasilkan det = 0. Latihan: berapa banyak suku penjumlahan dan faktor normalisasi dalam determinan Slater untuk N = 4 elektron? (Kunci: 4! = 24 suku; faktor 1/√24). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 5 (§5.1–5.3)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas metode Hartree–Fock komputasional untuk atom banyak elektron.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi dasar formal prinsip larangan Pauli pada Bab 4.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Lupa faktor normalisasi 1/√N! di depan determinan Slater.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Permanen Matriks untuk N Boson Identik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menentukan faktor normalisasi keadaan N boson bila beberapa keadaan ditempati lebih dari satu partikel. Fokus subbab: Menjelaskan analog simetris determinan Slater bagi sistem N boson identik menggunakan permanen (semua suku bertanda positif).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pada permanen, menukar dua baris tidak mengubah tanda (+1).</li>
-    <li>tidak ada larangan jumlah partikel per keadaan.</li>
-    <li>faktor normalisasi bergantung pada angka okupansi n_α masing-masing tingkat.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Faktor normalisasi = 1 / √(N! Π_α n_α!) (atau Σ permutasi unik dengan bobot √(Π n_α! / N!)).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Daftarkan bilangan okupansi n_α untuk setiap tingkat (Σ n_α = N). 2. Hitung jumlah permutasi berbeda M = N! / (Π n_α!). 3. Beri bobot 1/√M pada tiap suku konfigurasi unik.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk N = 3 boson dengan dua di keadaan a (n_a = 2) dan satu di keadaan b (n_b = 1), banyaknya susunan unik adalah M = 3!/(2!1!) = 3 suku: |aab⟩, |aba⟩, |baa⟩, masing-masing berkoefisien 1/√3. Latihan: berapa banyak suku unik untuk N = 4 boson dengan n_a = 2, n_b = 2? (Kunci: 4!/(2!2!) = 6 suku; faktor 1/√6). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 5 (§5.1–5.3)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kompleksitas komputasi permanen pada Boson Sampling.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 3 dan membuka konsekuensi prinsip larangan Pauli di Bab 4.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa jumlah suku pada fungsi simetris boson selalu N! (hanya benar bila seluruh n_α = 1).</p>
+  <p>Memakai faktor 1/2 sebelum memeriksa apakah matriks sudah dinyatakan dalam satuan Pauli (bukan S_i = ℏσ_i/2).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Prinsip Larangan Pauli dan Struktur Pengisian Energi</h2></summary>
+<summary><h2>Bab 3: Rotasi Spin-1/2 dan Grup SU(2)</h2></summary>
 
-<p><strong>Catatan:</strong> Menganalisis konsekuensi langsung antisimetri fermion terhadap larangan okupansi ganda, struktur tabel periodik, dan perhitungan energi dasar sistem banyak fermion.</p>
+<p><strong>Catatan:</strong> Bab ini mengkaji simetri rotasi tiga dimensi pada ruang spinor, menjelaskan homomorfisme dua-ke-satu SU(2) → SO(3), sifat tanda minus pada rotasi 2π, dan presesi Larmor [S1].</p>
 
   <details>
-  <summary><h3>A. Pernyataan Tegas Prinsip Larangan Pauli dan Bilangan Okupansi</h3></summary>
+  <summary><h3>A. Generator rotasi dan operator uniter U(n̂, θ)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menentukan konfigurasi energi dasar N fermion tak berinteraksi dalam sumur potensial 1D. Fokus subbab: Menegaskan bahwa untuk fermion identik, bilangan okupansi setiap keadaan kuantum tunggal hanya boleh bernilai 0 atau 1.</p>
+  <p>Menurunkan operator rotasi spin dari tuntutan kovariansi nilai harap vektor ⟨S⃗⟩ di bawah rotasi ruang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Karena n_α ∈ {0, 1}, penambahan elektron baru memaksa pengisian tingkat energi lebih tinggi; dalam satu tingkat orbital spasial dapat terisi maksimum 2 fermion spin-1/2 (m_s = +1/2 dan −1/2).</li>
+    <li>Definisi generator rotasi infinitesemal J_n = n̂·S⃗</li>
+    <li>Bentuk hingga U(n̂, θ) = exp(-i θ n̂·S⃗ / ℏ)</li>
+    <li>Pembuktian R_z(θ) S_x R_z†(θ) = S_x cos θ - S_y sin θ</li>
+    <li>Mengapa rotasi berurutan pada sumbu berbeda tidak komutatif</li>
+    <li>Hubungan dengan aljabar Lie su(2) [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fermion: n_α ∈ {0, 1}; Boson: n_α ∈ {0, 1, 2, ...}.</p>
+  <p>R(n̂, θ) = exp(-i (θ/2) n̂·σ⃗) untuk spin-1/2; matriks ini memiliki det(R) = 1 dan R† R = I (anggota grup SU(2)).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Daftarkan tingkat energi E₁, E₂, E₃, ... beserta degenerasi spin g_s = 2s + 1. 2. Isi mulai dari tingkat terendah hingga seluruh N fermion terdistribusi. 3. Jumlahkan energi seluruh partikel.</p>
+  <ol>
+    <li>Identifikasi sumbu satuan n̂ dan sudut rotasi kanan θ</li>
+    <li>Gunakan formula eksponensial Bab 2.D</li>
+    <li>Transformasikan operator melalui A' = R A R†</li>
+    <li>Verifikasi transformasi komponen vektor mengikuti matriks SO(3)</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tempatkan N = 5 elektron (s = 1/2, g_s = 2) ke dalam sumur tak hingga 1D (E_n = n²E₁). Konfigurasinya: 2 elektron di n = 1, 2 elektron di n = 2, dan 1 elektron di n = 3. Total energi dasar: (2×1 + 2×4 + 1×9)E₁ = 19 E₁ (jauh lebih tinggi dari boson yang semuanya di n = 1 memberi 5 E₁!). Latihan: hitung total energi dasar untuk N = 6 elektron di sumur 1D yang sama. (Kunci: (2×1 + 2×4 + 2×9)E₁ = 28 E₁). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 5 (§5.1–5.3)).</p>
+  <p>Rotasi θ = π/2 terhadap sumbu z: R_z(π/2) = diag(e^{-iπ/4}, e^{+iπ/4}). Evaluasi R_z S_x R_z† menghasilkan [[0, e^{-iπ/2}], [e^{+iπ/2}, 0]] (ℏ/2) = [[0, -i], [i, 0]] (ℏ/2) = S_y. Sumbu x tepat terputar menjadi sumbu y! Latihan: hitung hasil transformasi R_x(π/2) S_z R_x†(π/2).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas interaksi tolakan elektron antar kulit.</p>
+  <p>Fokus pada rotasi aktif keadaan (active rotation) dengan konvensi sudut tangan kanan positif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi motivasi langsung statistik mikroskopik di Bab 5.</p>
+  <p>Menjadi dasar pembahasan perubahan tanda 2π (Subbab 3.B) dan presesi Larmor (Subbab 3.D).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa dua elektron spin-1/2 tidak boleh berada di orbital ruang yang sama sama sekali (boleh asalkan spinnya berlawanan).</p>
+  <p>Mengira operator rotasi aktif pada ket menggunakan tanda +i alih-alih -i sehingga arah putar terbalik.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Asal Mula Struktur Kulit Atom dan Tabel Periodik</h3></summary>
+  <summary><h3>B. Rotasi 2π, fase -1, dan verifikasi interferometri neutron</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung kapasitas total kulit utama ke-n dan subkulit orbital l. Fokus subbab: Menjelaskan kapasitas maksimum tiap kulit atomik n = 1, 2, 3 sebagai 2n² akibat prinsip larangan Pauli.</p>
+  <p>Menganalisis sifat khas spinor yang memperoleh tanda minus pada rotasi penuh 360° dan baru kembali ke dirinya pada rotasi 720°.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Untuk setiap nilai l terdapat 2l + 1 orbital m_l, masing-masing menampung 2 elektron spin-1/2 sehingga kapasitas subkulit adalah 2(2l + 1); penjumlahan l = 0 hingga n − 1 menghasilkan tepat 2n².</li>
+    <li>Evaluasi R(n̂, 2π) = cos(π)I - i sin(π)n̂·σ⃗ = -I</li>
+    <li>Evaluasi R(n̂, 4π) = +I</li>
+    <li>Mengapa tanda minus tidak teramati pada satu berkas terisolasi</li>
+    <li>Prinsip interferometri neutron split-beam Rauch dkk. (1975)</li>
+    <li>Sifat homomorfisme 2-ke-1 antara SU(2) dan SO(3) [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Kapasitas subkulit = 2(2l + 1); Kapasitas kulit n = Σ_{l=0}^{n−1} 2(2l + 1) = 2n².</p>
+  <p>R(n̂, 2π)|χ⟩ = -|χ⟩ sehingga untuk interferensi dua lintasan |ψ_total⟩ = (1/√2)(|ψ₁⟩ + e^{-iθ/2}|ψ₂⟩), intensitas I(θ) ∝ 1 + cos(θ/2).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tentukan nilai n. 2. Hitung kapasitas tiap subkulit s(2), p(6), d(10), f(14). 3. Jumlahkan seluruhnya dan cocokkan dengan 2n².</p>
+  <ol>
+    <li>Hitung fase relatif δ = θ/2 akibat medan magnet di salah satu lengan interferometer</li>
+    <li>Superposisikan kedua amplitudo keluar</li>
+    <li>Hitung peluang deteksi I = |ψ_total|²</li>
+    <li>Tentukan periode sudut θ untuk kembali ke maksimum awal</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk kulit n = 3 (s, p, d), kapasitasnya adalah 2 + 6 + 10 = 18 elektron, cocok dengan 2(3)² = 18. Untuk kulit n = 4 (s, p, d, f), kapasitasnya 2 + 6 + 10 + 14 = 32 = 2(4)². Latihan: berapakah kapasitas maksimum subkulit g (l = 4) dan kulit utama n = 5? (Kunci: g = 18; kulit n = 5 = 50 elektron). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 5 (§5.1–5.3)).</p>
+  <p>Jika neutron melintasi lengan interferometer berisi medan magnet B sepanjang L sehingga sudut presesi Larmor θ = γ B L / v mencapai θ = 2π (360°), maka faktor e^{-i(2π)/2} = -1 menghasilkan interferensi destruktif penuh (I = 0)! Maksimum berikutnya baru muncul saat θ = 4π (720°). Latihan: hitung medan magnet B yang diperlukan agar θ = 2π untuk neutron λ = 0,20 nm (v ≈ 1980 m/s), L = 0,02 m, dan |γ_n| = 1,832 × 10⁸ rad/(s·T).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas aturan pengisian diagonal Madelung (n + l) untuk atom berat.</p>
+  <p>Mengabaikan atenuasi berkas dan ketidakseragaman medan tepi di dalam interferometer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan momentum sudut Buku 29 dengan arsitektur kimia seluruh unsur.</p>
+  <p>Memperjelas perbedaan topologi fermion (spin setengah-bulat) dengan boson (spin bulat) menjelang Bab 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Lupa faktor degenerasi spin 2 sehingga menulis kapasitas kulit sebagai n² alih-alih 2n².</p>
+  <p>Menyimpulkan bahwa tanda minus pada rotasi 2π hanyalah artefak matematika yang tidak memiliki dampak eksperimental.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Perbandingan Energi Dasar Boson vs Fermion vs Partikel Klasik</h3></summary>
+  <summary><h3>C. Geometri Bola Bloch untuk keadaan murni dan campuran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membandingkan E₀(boson) dan E₀(fermion) untuk N = 10 partikel dalam potensial harmonik. Fokus subbab: Menghitung rasio energi dasar untuk N partikel dalam osilator harmonik 1D.</p>
+  <p>Memetakan seluruh keadaan spin-1/2 ke titik pada atau di dalam bola satuan tiga dimensi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Seluruh N boson menumpuk di E₀ = (1/2)ħω memberi total (N/2)ħω; N fermion spin-1/2 mengisi berpasangan hingga tingkat atas sehingga energi total tumbuh seperti N²ħω/4.</li>
+    <li>Koordinat polar (θ, φ) spinor χ = [cos(θ/2), e^{iφ} sin(θ/2)]ᵀ</li>
+    <li>Kutub utara |+z⟩ (θ = 0) dan kutub selatan |-z⟩ (θ = π)</li>
+    <li>Keadaan ortogonal menempati titik antipodal pada bola Bloch</li>
+    <li>Kaitan sudut ruang 2D pada bola dengan sudut vektor keadaan</li>
+    <li>Titik interior (|r⃗| &lt; 1) untuk keadaan campuran termal [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Boson: E = N (ħω/2); Fermion (1D, s=1/2, N genap): E = (N²/4) ħω.</p>
+  <p>Peta ρ = (1/2)(I + r⃗·σ⃗) dengan r⃗ = (sin θ cos φ, sin θ sin φ, cos θ) untuk keadaan murni; kemurnian Tr(ρ²) = (1/2)(1 + |r⃗|²) [S1].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Untuk boson, kalikan N dengan energi tingkat dasar (1/2)ħω. 2. Untuk fermion spin-1/2 (N genap), isi n = 0 sampai (N/2 − 1) masing-masing 2 partikel. 3. Jumlahkan 2 Σ (n + 1/2)ħω = (N²/4)ħω.</p>
+  <ol>
+    <li>Tentukan sudut θ dari |α| = cos(θ/2) dengan 0 ≤ θ ≤ π</li>
+    <li>Tentukan azimut φ = arg(β) - arg(α)</li>
+    <li>Hitung vektor Bloch r⃗</li>
+    <li>Interpretasikan rotasi uniter SU(2) sebagai rotasi kaku titik r⃗ di permukaan bola</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk N = 10 dalam osilator 1D (ħω = 10 meV): 10 boson memiliki total energi 10×5 = 50 meV. Sebaliknya 10 fermion mengisi n = 0,1,2,3,4 masing-masing 2 partikel, memberi total (100/4)×10 = 250 meV (lima kali lebih tinggi!). Latihan: hitung rasio E_fermion / E_boson untuk N = 20 partikel dalam osilator 1D. (Kunci: (20²/4) / (20/2) = 100 / 10 = 10 kali). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 5 (§5.1–5.3)).</p>
+  <p>Keadaan |+x⟩ = (1/√2)[1, 1]ᵀ memiliki θ = π/2, φ = 0 → r⃗ = (1, 0, 0). Keadaan |-x⟩ = (1/√2)[1, -1]ᵀ memiliki θ = π/2, φ = π → r⃗ = (-1, 0, 0), yang tepat berseberangan (180°), padahal kedua ket ortogonal (90° di ruang Hilbert). Untuk keadaan campuran maksimal ρ = I/2, r⃗ = 0 dan Tr(ρ²) = 0,5. Latihan: tentukan koordinat Bloch dan Tr(ρ²) untuk ρ = 0,8|+z⟩⟨+z| + 0,2|-z⟩⟨-z|.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas efek interaksi pendek antar boson.</p>
+  <p>Pemetaan Bloch khusus untuk sistem dua tingkat (qubit); sistem 3 tingkat (spin-1) tidak direpresentasikan oleh bola 3D tunggal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperlihatkan skala perbedaan makroskopik akibat statistika kuantum.</p>
+  <p>Menyederhanakan visualisasi presesi Larmor pada Subbab 3.D dan dinamika spin paramagnetik.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menganggap bahwa untuk N besar, energi dasar gas fermion juga hanya tumbuh linear seperti N.</p>
+  <p>Mengharapkan dua ket ortogonal berjarak 90° pada permukaan bola Bloch alih-alih 180° (antipodal).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menghitung Banyaknya Keadaan Mikro (Multiplisitas Ω)</h3></summary>
+  <summary><h3>D. Presesi Larmor spin-1/2 dalam medan magnet statis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung multiplisitas Ω_MB, Ω_BE, dan Ω_FD untuk contoh kecil N = 2, g = 3. Fokus subbab: Membandingkan jumlah cara mendistribusikan N partikel ke dalam g keadaan berenergi sama untuk Maxwell–Boltzmann, Bose–Einstein, dan Fermi–Dirac.</p>
+  <p>Memecahkan persamaan Schrödinger bergantung waktu untuk spin dalam medan magnet seragam B⃗ = B₀ ẑ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Partikel terbedakan klasik: Ω_MB = g^N.</li>
-    <li>Boson identik (stars and bars): Ω_BE = C(N + g − 1, N).</li>
-    <li>Fermion identik: Ω_FD = C(g, N) (membutuhkan g ≥ N).</li>
+    <li>Hamiltonian Zeeman H = ω₀ S_z dengan frekuensi Larmor ω₀ = gₛ μ_B B₀ / ℏ</li>
+    <li>Operator evolusi waktu U(t) = exp(-i H t / ℏ) = exp(-i ω₀ t σ_z / 2)</li>
+    <li>Evolusi spinor dan nilai harap ⟨S_x(t)⟩, ⟨S_y(t)⟩, ⟨S_z(t)⟩</li>
+    <li>Kekekalan energi dan komponen sejajar medan ⟨S_z⟩</li>
+    <li>Osilasi probabilitas terukur pada arah x terhadap waktu [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Ω_MB = g^N; Ω_BE = (N + g − 1)! / (N!(g − 1)!); Ω_FD = g! / (N!(g − N)!).</p>
+  <p>Jika |χ(0)⟩ = [cos(θ/2), sin(θ/2)]ᵀ, maka ⟨S_x(t)⟩ = (ℏ/2) sin θ cos(ω₀ t), ⟨S_y(t)⟩ = (ℏ/2) sin θ sin(ω₀ t), ⟨S_z(t)⟩ = (ℏ/2) cos θ.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Identifikasi jumlah partikel N dan banyaknya keadaan tunggal g. 2. Pilih rumus sesuai jenis statistika. 3. Evaluasi faktorial dan bandingkan ketiga hasilnya.</p>
+  <ol>
+    <li>Tentukan frekuensi sudut ω₀ = |γ| B₀</li>
+    <li>Dekomposisikan keadaan awal dalam basis eigen H</li>
+    <li>Kalikan setiap suku eigen dengan faktor fase e^{-i E_n t / ℏ}</li>
+    <li>Hitung peluang transisi P(t) = |⟨target|χ(t)⟩|²</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: letakkan N = 2 partikel ke dalam g = 3 kotak keadaan. Klasik (MB): 3² = 9 cara. Boson (BE): C(4, 2) = 6 cara (3 sama kotak + 3 berbeda). Fermion (FD): C(3, 2) = 3 cara (semua harus beda kotak). Perhatikan kecenderungan relatif boson berkumpul (3/6 = 50% sama kotak vs 3/9 = 33% klasik!). Latihan: hitung Ω_MB, Ω_BE, dan Ω_FD untuk N = 3, g = 4. (Kunci: MB = 64; BE = C(6, 3) = 20; FD = C(4, 3) = 4). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
+  <p>Spin mulai pada |+x⟩ (θ = π/2) di medan B₀ ẑ. Probabilitas tetap ditemukan pada |+x⟩ saat waktu t adalah P(+x, t) = cos²(ω₀ t / 2). Spin sepenuhnya membalik ke |-x⟩ (P = 0) saat ω₀ t = π ⇒ t = π/ω₀. Jika f₀ = 28 GHz (B₀ = 1,0 T untuk elektron), maka t_flip = 1/(2 f₀) ≈ 17,9 ps. Latihan: hitung waktu pertama spin kembali ke |+x⟩.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas statistika fraksional parafermion.</p>
+  <p>Diasumsikan medan magnet homogen dan tanpa relaksasi T₁, T₂ ke lingkungan termal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi langkah awal langsung penurunan distribusi Fermi–Dirac dan Bose–Einstein di Bab 5.</p>
+  <p>Memberikan intuisi dinamika magnetisasi spin yang akan dibahas secara termal dalam Bab 14.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Memakai rumus Ω_MB = g^N/N! sebagai nilai eksak saat N sebanding g (pendekatan g jauh lebih besar dari N saja).</p>
+  <p>Menyatakan periode peluang balik P(+x, t) sebesar 2π/ω₀ namun salah menetapkan waktu pembalikan spin menjadi 2π/ω₀ (seharusnya π/ω₀).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Ringkasan Perbandingan Ciri Boson, Fermion, dan Klasik</h3></summary>
+  <summary><h3>E. Matriks rotasi spin-1/2 umum (sudut Euler)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengidentifikasi kelas statistika yang tepat dari sifat spin atau aturan okupansi suatu sistem. Fokus subbab: Menyajikan peta perbandingan tegas sifat spin, simetri, okupansi, dan kecenderungan berkumpul.</p>
+  <p>Menyusun matriks transformasi umum D^{(1/2)}(α, β, γ) untuk rotasi sebarang di ruang tiga dimensi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Klasik: terbedakan, semua okupansi boleh.</li>
-    <li>Boson: spin bulat, simetris, okupansi tak terbatas, bunching.</li>
-    <li>Fermion: spin setengah bulat, antisimetris, okupansi maks 1, antibunching.</li>
+    <li>Konvensi ZYZ Euler: R = R_z(α) R_y(β) R_z(γ)</li>
+    <li>Representasi eksplisit matriks 2×2 D^{(1/2)}</li>
+    <li>Verifikasi unitaritas dan det = +1</li>
+    <li>Sifat elemen matriks Wigner-d d^{(1/2)}_{m',m}(β)</li>
+    <li>Aplikasi dalam transformasi spinor antar pengamat [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Ω_FD ≤ Ω_BE; untuk g jauh lebih besar dari N ⇒ keduanya mendekati Ω_MB / N!.</p>
+  <p>D^{(1/2)}(α, β, γ) = [[e^{-i(α+γ)/2} cos(β/2), -e^{-i(α-γ)/2} sin(β/2)], [e^{i(α-γ)/2} sin(β/2), e^{i(α+γ)/2} cos(β/2)]].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cek spin dan sifat tak terbedakan. 2. Cek rasio g/N. 3. Bila g jauh lebih besar dari N (suhu tinggi/kerapatan rendah), pendekatan Boltzmann berlaku akurat.</p>
+  <ol>
+    <li>Susun tiga faktor eksponensial R_z(α), R_y(β), R_z(γ)</li>
+    <li>Kalikan matriks secara berurutan dari kanan ke kiri</li>
+    <li>Periksa det(D) = cos²(β/2) + sin²(β/2) = 1</li>
+    <li>Ekstrak elemen matriks d^{(1/2)} untuk α = γ = 0</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk N = 2 dan g = 100, Ω_FD = C(100,2) = 4.950, Ω_BE = C(101,2) = 5.050, dan g^N/N! = 5.000 — ketiganya sudah sangat dekat (selisih hanya ±1%). Latihan: hitung rasio Ω_FD / Ω_BE untuk N = 2 dan g = 10. (Kunci: 45 / 55 ≈ 0,818). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
+  <p>Untuk sudut Euler α = π/2, β = π, γ = 0: cos(π/2) = 0 dan sin(π/2) = 1. Elemen atas kanan adalah -e^{-iπ/2}(1) = i, dan bawah kiri adalah e^{iπ/2}(1) = i. Jadi D = [[0, i], [i, 0]] = i σ_x, dengan det = -i² = +1. Latihan: evaluasi D^{(1/2)}(0, π/2, π) dan cek D† D = I.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pengantar mekanika statistik tak-ekstensif.</p>
+  <p>Mengikuti konvensi sudut Euler aktif ZYZ (Sakurai) yang mungkin berbeda tanda jika memakai konvensi ZXZ atau rotasi pasif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 4 dan membuka penurunan ansambel kanonik besar di Bab 5.</p>
+  <p>Melengkapi kerangka simetri satu partikel sebelum mengombinasikan dua spin pada Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa pendekatan klasik Boltzmann hanya gagal di suhu 0 K (sebenarnya gagal kapan pun g ≈ N).</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 5: Ansambel Kanonik Besar dan Penurunan Fungsi Distribusi</h2></summary>
-
-<p><strong>Catatan:</strong> Menggunakan fungsi partisi besar 𝒵 untuk menurunkan secara seragam dan singkat ketiga fungsi distribusi: Maxwell–Boltzmann, Fermi–Dirac, dan Bose–Einstein.</p>
-
-  <details>
-  <summary><h3>A. Faktor Gibbs dan Fungsi Partisi Besar Satu Keadaan Tunggal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menuliskan 𝒵_1 = Σ_n exp(−β n (ε − μ)) untuk rentang okupansi n yang diizinkan. Fokus subbab: Menganalisis satu keadaan kuantum tunggal berenergi ε sebagai sistem terbuka yang bertukar energi dan partikel dengan reservoir (β, μ).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Dengan β = 1/(k_B T) dan potensial kimia μ, setiap partikel pada tingkat ε menyumbang faktor Gibbs x = e^{−β(ε − μ)}; rata-rata okupansi ⟨n⟩ = −(1/β)(∂ ln 𝒵_1 / ∂ε).</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>x = exp(−β(ε − μ)); 𝒵_1 = Σ_n x^n; ⟨n⟩ = (Σ n x^n) / (Σ x^n).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tetapkan rentang nilai n (FD: {0,1}; BE: {0,1,2,...}). 2. Jumlahkan deret geometri hingga atau tak hingga untuk memperoleh 𝒵_1. 3. Hitung ⟨n⟩ = x d(ln 𝒵_1)/dx.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: misalkan ε − μ = 0,050 eV pada suhu ruang T = 300 K (k_B T = 25,85 meV). Nilai β(ε−μ) = 50/25,85 ≈ 1,934, sehingga faktor Gibbs x = e^{−1,934} ≈ 0,145. Latihan: hitung nilai faktor Gibbs x bila ε = μ (tepat di tingkat Fermi). (Kunci: x = e^0 = 1,000). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas penurunan memakai pengali Lagrange pada mikrokanonik S = k_B ln Ω.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghasilkan langsung kedua fungsi distribusi kuantum di Subbab 5B–5C.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Membalik tanda dalam eksponen menjadi exp(+β(ε − μ)) sehingga probabilitas justru membesar di energi sangat tinggi.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penurunan Distribusi Fermi–Dirac f_FD(ε)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengevaluasi ⟨n⟩_FD pada berbagai posisi energi ε relatif terhadap potensial kimia μ. Fokus subbab: Menghitung deret dua suku 𝒵_FD = 1 + e^{−β(ε−μ)} untuk menghasilkan distribusi Fermi–Dirac eksak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Karena n hanya 0 atau 1, 𝒵_FD = 1 + x.</li>
-    <li>maka ⟨n⟩_FD = x/(1+x) = 1/(e^{β(ε−μ)} + 1).</li>
-    <li>selalu berada di dalam [0, 1].</li>
-    <li>bernilai tepat 1/2 saat ε = μ.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>f_FD(ε) = 1 / ( exp((ε − μ)/(k_B T)) + 1 ).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tulis 𝒵_FD = 1 + e^{−β(ε−μ)}. 2. Evaluasi ⟨n⟩ = (0·1 + 1·x)/(1 + x). 3. Bagi pembilang dan penyebut dengan x.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada ε − μ = +2 k_B T, f_FD = 1/(e² + 1) = 1/8,389 ≈ 0,119 (11,9%). Pada ε − μ = −2 k_B T, f_FD = 1/(e^{−2} + 1) = 0,881 (88,1%). Perhatikan sifat simetri f(μ+Δ) + f(μ−Δ) = 1! Latihan: hitung f_FD pada ε − μ = +k_B T dan −k_B T serta cek jumlahnya. (Kunci: 0,269 + 0,731 = 1,000). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas potensial kimia bergantung suhu secara rinci di bab ini (dibahas di Bab 7).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Digunakan penuh pada model elektron logam Bab 8–9.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap bahwa potensial kimia μ dapat jauh melebihi batas energi tanpa syarat (pada fermion T rendah, μ ≈ E_F positif besar).</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penurunan Distribusi Bose–Einstein f_BE(ε)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengevaluasi ⟨n⟩_BE dan menjelaskan syarat wajib μ kurang dari ε_0 untuk semua boson masif. Fokus subbab: Menjumlahkan deret geometri tak hingga 𝒵_BE = 1/(1 − e^{−β(ε−μ)}) untuk mendapatkan distribusi Bose–Einstein.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Konvergensi deret geometri tak hingga menuntut x kurang dari 1, yaitu μ kurang dari ε untuk seluruh tingkat energi; hasil rata-rata okupansi adalah 1/(e^{β(ε−μ)} − 1) yang bisa melebihi 1 tanpa batas.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>f_BE(ε) = 1 / ( exp((ε − μ)/(k_B T)) − 1 ); syarat: μ kurang dari ε₀.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tulis 𝒵_BE = Σ_{n=0}^∞ x^n = 1/(1 − x) (dengan x kurang dari 1). 2. Turunkan ln 𝒵_BE = −ln(1 − x). 3. Evaluasi ⟨n⟩ = x/(1 − x) = 1/(x⁻¹ − 1).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila ε − μ = 0,50 k_B T, maka e^{0,5} ≈ 1,649 sehingga f_BE = 1/(1,649 − 1) ≈ 1,54 (lebih dari 1 partikel per keadaan — mustahil bagi fermion!). Pada ε − μ = 0,10 k_B T, f_BE melonjak ke ≈ 9,51. Latihan: hitung f_BE bila ε − μ = 2,0 k_B T. (Kunci: 1/(e² − 1) ≈ 0,157). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kasus potensial kimia μ = 0 bagi foton (dibahas khusus di Bab 10).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi sumber rumus Planck benda hitam (Bab 10) dan suhu kritis BEC ideal (Bab 12).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memakai tanda plus di penyebut untuk boson atau mengizinkan μ lebih besar dari ε₀.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas Klasik Maxwell–Boltzmann Saat ε − μ Jauh Lebih Besar dari k_B T</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung selisih relatif antara FD, BE, dan MB pada berbagai nilai (ε − μ)/(k_B T). Fokus subbab: Menunjukkan bahwa baik distribusi Fermi–Dirac maupun Bose–Einstein tepat mereduksi menjadi exp(−β(ε−μ)) pada suhu tinggi/kerapatan rendah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Saat e^{β(ε−μ)} jauh lebih besar dari 1, angka ±1 di penyebut dapat diabaikan; kedua distribusi kuantum bergabung tepat menjadi distribusi klasik Maxwell–Boltzmann.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>f_FD(ε) ≤ f_MB(ε) = exp(−β(ε − μ)) ≤ f_BE(ε).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung y = exp(β(ε − μ)). 2. Bandingkan 1/(y + 1), 1/y, dan 1/(y − 1). 3. Periksa batas ketika y ≥ 100.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: saat ε − μ = 5 k_B T, y = e⁵ ≈ 148,4. Maka f_FD ≈ 0,00669, f_MB ≈ 0,00674, dan f_BE ≈ 0,00678 — selisih antara ketiganya kurang dari 0,7%! Latihan: berapa nilai f_FD, f_MB, dan f_BE pada ε − μ = 3 k_B T (e³ ≈ 20,09)? (Kunci: FD ≈ 0,0474; MB ≈ 0,0498; BE ≈ 0,0524). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas koreksi virial kuantum orde dua gas nyata.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menyambungkan sifat klasikal suhu tinggi dari Buku 30 Bab 16D.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa pendekatan MB selalu melebihi BE (urutan pastinya selalu FD kurang dari MB kurang dari BE).</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Fluktuasi Jumlah Partikel ⟨(Δn)²⟩ pada FD vs BE</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Membandingkan σ_n² = ⟨n⟩(1 − ⟨n⟩) untuk fermion melawan ⟨n⟩(1 + ⟨n⟩) untuk boson. Fokus subbab: Menurunkan variansi okupansi σ_n² = x d⟨n⟩/dx yang menyingkap sifat antibunching fermion dan bunching boson.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Untuk fermion, fluktuasi ditekan oleh faktor (1 − ⟨n⟩) (menjadi nol saat ⟨n⟩ = 1 penuh); untuk boson, fluktuasi diperkuat oleh faktor (1 + ⟨n⟩) (super-Poissonian).</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>FD: σ_n² = ⟨n⟩(1 − ⟨n⟩); BE: σ_n² = ⟨n⟩(1 + ⟨n⟩); MB: σ_n² = ⟨n⟩.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Gunakan identitas statistik grand kanonik σ_n² = k_B T (∂⟨n⟩/∂μ). 2. Turunkan ⟨n⟩ terhadap μ. 3. Nyatakan kembali hasilnya dalam suku ⟨n⟩ saja.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila suatu tingkat memiliki rata-rata okupansi ⟨n⟩ = 0,80 pada fermion, variansinya σ_n² = 0,80 × 0,20 = 0,16 (tertekan jauh di bawah 0,80 klasik!). Sebaliknya bila ⟨n⟩ = 5,0 pada boson, variansinya σ_n² = 5,0 × 6,0 = 30,0 (enam kali lipat Poisson klasik!). Latihan: hitung σ_n² bagi fermion saat ε = μ (⟨n⟩ = 0,50). (Kunci: 0,25, nilai variansi maksimum fermion). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas korelasi orde kedua optik g^{(2)}(0) eksperimental.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 5 dan membuka perhitungan rapat keadaan g(E) di Bab 6.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan rumus variansi Poisson σ_n² = ⟨n⟩ untuk gas boson terdegenerasi atau elektron logam.</p>
+  <p>Membalik urutan perkalian matriks Euler sehingga mengubah arah rotasi akhir.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Rapat Keadaan g(E) dalam 1D, 2D, dan 3D</h2></summary>
+<summary><h2>Bab 4: Penggabungan Dua Spin-1/2 dan Keadaan Singlet-Triplet</h2></summary>
 
-<p><strong>Catatan:</strong> Menghitung jumlah keadaan kuantum per satuan energi untuk partikel nonrelativistik dan foton guna mengubah jumlahan diskret menjadi integral makroskopik.</p>
+<p><strong>Catatan:</strong> Bab ini memaparkan aljabar ruang hasil kali tensor untuk dua partikel spin-1/2, penguraian menjadi keadaan singlet antisimetrik dan triplet simetrik, serta relevansinya bagi interaksi tukar [S1].</p>
 
   <details>
-  <summary><h3>A. Penggantian Jumlahan Diskret dengan Integral Rapat Keadaan</h3></summary>
+  <summary><h3>A. Ruang hasil kali tensor dan basis tak terkopel</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menuliskan integral partikel total N dan energi total U memakai kerapatan keadaan g(ε). Fokus subbab: Merumuskan cara mengubah N = Σ_k f(ε_k) dan U = Σ_k ε_k f(ε_k) menjadi integral terhadap energi ε.</p>
+  <p>Membangun ruang Hilbert berdimensi empat untuk sistem gabungan dua spin-1/2.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Untuk kotak makroskopik, jarak antar tingkat sangat rapat sehingga Σ_k berubah menjadi ∫ g(ε) dε; degenerasi spin g_s = 2s + 1 masuk sebagai faktor pengali di dalam g(ε).</li>
+    <li>Basis produk {|↑↑⟩, |↑↓⟩, |↓↑⟩, |↓↓⟩}</li>
+    <li>Aksi operator S_{1i} = S_i ⊗ I dan S_{2i} = I ⊗ S_i</li>
+    <li>Komutabilitas [S_{1i}, S_{2j}] = 0 untuk dua partikel berbeda</li>
+    <li>Operator spin total S⃗ = S⃗₁ + S⃗₂ dan proyeksi S_z = S_{1z} + S_{2z}</li>
+    <li>Nilai eigen S_z pada keempat basis produk [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>N = ∫_0^∞ g(ε) f(ε) dε; U = ∫_0^∞ ε g(ε) f(ε) dε.</p>
+  <p>Dimensi ruang total H = H₁ ⊗ H₂ adalah 2 × 2 = 4; operator total memenuhi S² = S₁² + S₂² + 2 S⃗₁ · S⃗₂.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung volume sel ruang k sebesar (2π/L)^d (atau (π/L)^d untuk dinding tak hingga pada oktan positif). 2. Kalikan degenerasi spin g_s. 3. Nyatakan dalam variabel energi ε lalu turunkan dN/dε.</p>
+  <ol>
+    <li>Tulis status sistem sebagai kombinasi linear 4 basis produk</li>
+    <li>Pastikan S₁ hanya bekerja pada indeks pertama dan S₂ pada indeks kedua</li>
+    <li>Hitung nilai eigen S_z = m₁ℏ + m₂ℏ</li>
+    <li>Kelompokkan subruang dengan nilai M_s yang sama (M_s = +1, 0, -1)</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dalam kotak 3D volume V = 1,00 cm³, jumlah keadaan spin-1/2 dengan ε ≤ 1,00 eV mencapai orde 10²¹ keadaan; integrasi kontinu sangat akurat tanpa kesalahan berarti. Latihan: bila volume kotak digandakan 2 kali, bagaimana perubahan nilai g(ε)? (Kunci: ikut berlipat 2 kali, karena g(ε) bersifat ekstensif ∝ V). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
+  <p>Pada |↑↓⟩, S₁z|↑↓⟩ = +(ℏ/2)|↑↓⟩ dan S₂z|↑↓⟩ = -(ℏ/2)|↑↓⟩, sehingga S_z|↑↓⟩ = 0. Begitu pula S_z|↓↑⟩ = 0. Namun, keduanya bukan keadaan eigen dari S² karena S⃗₁·S⃗₂ menukar kedua spin: S⃗₁·S⃗₂|↑↓⟩ = -(ℏ²/4)|↑↓⟩ + (ℏ²/2)|↓↑⟩. Latihan: hitung hasil aksi S⃗₁·S⃗₂ pada |↑↑⟩.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas rapat keadaan kristal periodik dekat tepi pita (van Hove singularities).</p>
+  <p>Dua partikel dianggap terbedakan pada langkah aljabar awal sebelum simetrisasi partikel identik diberlakukan di Bab 5.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi bahan pokok untuk gas Fermi (Bab 7–8) dan foton (Bab 10).</p>
+  <p>Menyiapkan ruang bagi diagonalisasi S² pada Subbab 4.B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Lupa memasukkan faktor degenerasi spin g_s = 2 untuk elektron atau polarisasi g_p = 2 untuk foton.</p>
+  <p>Mengira |↑↓⟩ sudah merupakan keadaan eigen dari operator spin total S².</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Rapat Keadaan Partikel Nonrelativistik 3D: g(ε) ∝ √ε</h3></summary>
+  <summary><h3>B. Konstruksi keadaan singlet (S=0) dan triplet (S=1)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengevaluasi nilai numerik g₃D(ε) bagi elektron bebas pada energi tertentu. Fokus subbab: Menurunkan rumus standar g₃D(ε) = g_s [V/(4π²)] (2m/ħ²)^{3/2} √ε dari bola ruang momentum.</p>
+  <p>Menurunkan empat keadaan eigen bersama dari S² dan S_z menggunakan operator penurun S_- = S_{1-} + S_{2-}.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Dalam 3D, volume ruang momentum sampai p adalah (4/3)πp³.</li>
-    <li>karena ε = p²/(2m), p³ ∝ ε^{3/2}.</li>
-    <li>turunannya terhadap ε menghasilkan ketergantungan akar kuadrat √ε.</li>
+    <li>Keadaan tertinggi |1, +1⟩ = |↑↑⟩</li>
+    <li>Penerapan S_- untuk mendapatkan |1, 0⟩ = (|↑↓⟩ + |↓↑⟩)/√2</li>
+    <li>Penerapan S_- lagi untuk memperoleh |1, -1⟩ = |↓↓⟩</li>
+    <li>Ortogonalisasi menghasilkan keadaan singlet |0, 0⟩ = (|↑↓⟩ - |↓↑⟩)/√2</li>
+    <li>Interpretasi dimensi 1/2 ⊗ 1/2 = 0 ⊕ 1 (1 + 3 = 4) [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>g₃D(ε) = g_s (V / (4π²)) (2m / ħ²)^{3/2} √ε.</p>
+  <p>Nilai eigen S²: 2ℏ² untuk ketiga keadaan triplet (S = 1) dan 0 untuk satu keadaan singlet (S = 0).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung N(p) = g_s V (4πp³/3) / h³. 2. Substitusi p = √(2mε). 3. Diferensialkan dN/dε. 4. Cek satuan g(ε) adalah J⁻¹ (atau eV⁻¹).</p>
+  <ol>
+    <li>Mulai dari |1, +1⟩ = |↑↑⟩</li>
+    <li>Gunakan S_-|s, m⟩ = ℏ√(s(s+1) - m(m-1))|s, m-1⟩</li>
+    <li>Bandingkan ruas kiri dan kanan untuk mencari koefisien Clebsch-Gordan</li>
+    <li>Tentukan |0, 0⟩ dari syarat ortogonalitas terhadap |1, 0⟩</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk elektron (g_s = 2) pada V = 1,00 m³ dan ε = 1,00 eV, nilai g₃D(1 eV) ≈ 6,81 × 10²⁷ eV⁻¹. Bila energi dinaikkan 4 kali menjadi 4,00 eV, kerapatan keadaan naik √4 = 2 kali menjadi 1,36 × 10²⁸ eV⁻¹. Latihan: hitung rasio g₃D(9 eV) / g₃D(1 eV). (Kunci: √9 = 3 kali). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
+  <p>Terapkan S_- pada |1, +1⟩: ruas kiri ℏ√(2 - 0)|1, 0⟩ = √2 ℏ |1, 0⟩. Ruas kanan (S₁- + S₂-)|↑↑⟩ = ℏ|↓↑⟩ + ℏ|↑↓⟩. Membagi dengan √2 ℏ memberi |1, 0⟩ = (|↑↓⟩ + |↓↑⟩)/√2. Dengan syarat ⟨0,0|1,0⟩ = 0 diperoleh |0, 0⟩ = (|↑↓⟩ - |↓↑⟩)/√2. Latihan: verifikasi S_+|0,0⟩ = 0 dan S_-|0,0⟩ = 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas koreksi massa efektif kristal m* dalam semikonduktor (disebut singkat di Bab 9).</p>
+  <p>Tanda relatif global pada |0,0⟩ mengikuti konvensi Condon-Shortley standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Langsung dipakai menghitung energi Fermi 3D di Bab 7A.</p>
+  <p>Kritsal untuk memahami prinsip larangan Pauli pada helium dan molekul H₂ (Bab 5–6).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengira rapat keadaan 3D konstan terhadap energi (yang konstan adalah 2D!).</p>
+  <p>Melupakan faktor normalisasi 1/√2 pada |1, 0⟩ dan |0, 0⟩ sehingga peluang total bernilai 2.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Rapat Keadaan 2D: g(ε) = Konstan</h3></summary>
+  <summary><h3>C. Operator produk titik S⃗₁·S⃗₂ dan pemisahan energi tukar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung rapat keadaan per satuan luas g₂D/A untuk gas elektron 2D (2DEG). Fokus subbab: Menurunkan g₂D(ε) = g_s m A / (2πħ²) yang sama sekali tidak bergantung pada energi ε.</p>
+  <p>Mengevaluasi Hamiltonian interaksi Heisenberg H = J S⃗₁·S⃗₂ langsung melalui nilai eigen S².</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Dalam 2D, luas lingkaran ruang k adalah πk² ∝ ε.</li>
-    <li>turunannya terhadap ε menghasilkan konstanta murni.</li>
-    <li>dasar perilaku sumur kuantum semikonduktor.</li>
+    <li>Identitas S⃗₁·S⃗₂ = (1/2)(S² - S₁² - S₂²)</li>
+    <li>Nilai eigen +(ℏ²/4) untuk triplet dan -(3ℏ²/4) untuk singlet</li>
+    <li>Energi pemisahan ΔE = E_triplet - E_singlet = J ℏ²</li>
+    <li>Kasus feromagnetik (J &lt; 0, triplet dasar) vs antiferomagnetik (J &gt; 0, singlet dasar)</li>
+    <li>Kaitan dengan pemisahan hiperhalus atom hidrogen (garis 21 cm) [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>g₂D(ε) = g_s m A / (2πħ²).</p>
+  <p>⟨S⃗₁·S⃗₂⟩ = (ℏ²/2)[S(S+1) - 3/2]; bernilai +ℏ²/4 (S = 1) dan -3ℏ²/4 (S = 0).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung N(k) = g_s A (πk²) / (2π)². 2. Substitusi k² = 2mε/ħ². 3. Diferensialkan terhadap ε.</p>
+  <ol>
+    <li>Nyatakan H dalam S², S₁², dan S₂²</li>
+    <li>Masukkan s₁ = s₂ = 1/2 sehingga S₁² + S₂² = (3/2)ℏ²</li>
+    <li>Hitung E(S=1) dan E(S=0)</li>
+    <li>Tentukan selisih energi dan frekuensi foton transisi</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk elektron bebas 2D (g_s = 2) dalam luas A = 1,00 m², g₂D/A = m_e/(πħ²) ≈ 2,61 × 10³⁷ J⁻¹m⁻² ≈ 4,18 × 10¹⁸ eV⁻¹m⁻². Nilai ini tetap sama di ε = 0,1 eV maupun ε = 5,0 eV! Latihan: untuk elektron 2D dengan rapat n = 4,18 × 10¹⁶ m⁻², hitung energi Fermi E_F = n / (g₂D/A). (Kunci: 0,010 eV = 10 meV). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
+  <p>Pada keadaan dasar atom hidrogen, interaksi hiperhalus elektron-proton memiliki ΔE ≈ 5,874 × 10⁻⁶ eV (9,411 × 10⁻²⁵ J) antara triplet (F=1, lebih tinggi) dan singlet (F=0, lebih rendah). Frekuensi transisi f = ΔE/h = 9,411 × 10⁻²⁵ / 6,626 × 10⁻³⁴ = 1,4204 GHz, setara panjang gelombang λ = c/f = 21,1 cm (garis radio astronomi ikonik). Latihan: hitung selisih energi E(triplet) - E(singlet) untuk model Jℏ² = 12 meV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kuantisasi tingkat Landau dalam medan magnet tegak lurus 2D.</p>
+  <p>Hamiltonian hanya meninjau interaksi spin isotropik tanpa medan magnet luar (efek Zeeman).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi pembanding menarik terhadap sistem 3D di Bab 7.</p>
+  <p>Menjadi jembatan fisik antara simetri spin (Bab 4) dan interaksi tukar partikel identik (Bab 5).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa makin tinggi energi di sistem 2D, rapat keadaannya makin besar.</p>
+  <p>Mengira energi keadaan triplet dan singlet sama besar atau berjarak Jℏ²/2 (seharusnya penuh Jℏ²).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Rapat Keadaan 1D: g(ε) ∝ 1/√ε</h3></summary>
+  <summary><h3>D. Simetri tukar keadaan spin dua partikel identik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menjelaskan asal singularitas 1/√ε pada tepi bawah pita kawat kuantum 1D. Fokus subbab: Menurunkan g₁D(ε) = g_s (L/(πħ)) √(m/(2ε)) yang menurun tajam saat energi meningkat.</p>
+  <p>Menganalisis bagaimana operator permutasi spin P₁₂^spin memisahkan basis menjadi sektor simetrik dan antisimetrik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Dalam 1D, jumlah keadaan p ≤ √(2mε) tumbuh seperti √ε.</li>
-    <li>turunannya terhadap ε sebanding dengan 1/√ε.</li>
-    <li>memiliki singularitas terintegralkan di ε = 0.</li>
+    <li>Aksi P₁₂^spin |χ₁ χ₂⟩ = |χ₂ χ₁⟩</li>
+    <li>Ketiga keadaan triplet bersifat simetrik (nilai eigen +1)</li>
+    <li>Keadaan singlet tunggal bersifat antisimetrik (nilai eigen -1)</li>
+    <li>Kaitan langsung P₁₂^spin = (1/2)I + (2/ℏ²) S⃗₁·S⃗₂</li>
+    <li>Implikasi bagi pasangan dengan fungsi gelombang spasial ψ(r₁, r₂) [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>g₁D(ε) = g_s (L / (π ħ)) √(m / (2 ε)).</p>
+  <p>P₁₂^spin |S, M⟩ = (-1)^{S+1} |S, M⟩; untuk S = 1 hasilnya +1, untuk S = 0 hasilnya -1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung N(p) = g_s L (2p) / h (faktor 2 untuk gerak ±p). 2. Ganti p = √(2mε). 3. Turunkan dN/dε.</p>
+  <ol>
+    <li>Tukar label partikel 1 dan 2 pada setiap keadaan basis</li>
+    <li>Tulis ulang hasil pertukaran sebagai ±1 kali keadaan awal</li>
+    <li>Pasangkan simetri spin dengan simetri spasial agar produk total sesuai jenis partikel</li>
+    <li>Periksa apakah spin singlet mengharuskan fungsi spasial simetrik pada fermion</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: saat energi turun 4 kali lipat dari ε = 4,0 meV menjadi 1,0 meV pada kawat kuantum 1D, rapat keadaan g₁D justru berlipat 2 kali lipat lebih padat. Latihan: cek apakah integral ∫_0^{E_F} g₁D(ε) dε konvergen meski g₁D(0) = ∞. (Kunci: ya, karena antiturunan ε^{−1/2} adalah 2ε^{1/2} yang bernilai 0 di ε = 0). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
+  <p>Uji identitas P₁₂^spin = (1/2)I + (2/ℏ²) S⃗₁·S⃗₂ pada singlet (S⃗₁·S⃗₂ = -3ℏ²/4): P₁₂^spin = 1/2 + (2)(-3/4) = 1/2 - 3/2 = -1. Pada triplet (S⃗₁·S⃗₂ = +ℏ²/4): P₁₂^spin = 1/2 + 1/2 = +1. Latihan: tunjukkan bahwa pada dua elektron (fermion), keadaan spasial simetrik hanya boleh berpasangan dengan spin singlet.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas struktur pita elektron nanotube karbon.</p>
+  <p>Hanya berlaku untuk dua partikel spin-1/2 identik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyandingkan ketiga dimensi ruang d = 1, 2, 3 secara utuh.</p>
+  <p>Langsung diteruskan ke postulat simetrisasi N-partikel di Bab 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Lupa faktor 2 (arah +k dan −k) saat menghitung panjang ruang k dalam 1D.</p>
+  <p>Mencampuradukkan antisimetri spin dengan antisimetri fungsi gelombang total (keduanya harus dikalikan).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Rapat Keadaan Relativistik Tak-Bermassa (Foton &amp; Fonon) 3D</h3></summary>
+  <summary><h3>E. Keterbelitan kuantum (entanglement) pada keadaan singlet Bell</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung rapat keadaan foton per satuan frekuensi sudut dan per satuan energi. Fokus subbab: Menurunkan g_foton(ω) = Vω²/(π²c³) memakai relasi dispersi linear ε = ħω = cp.</p>
+  <p>Mengidentifikasi sifat non-separabilitas keadaan singlet dan korelasi sempurna anti-sejajar di segala sumbu ukur.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Karena foton memiliki 2 polarisasi independen (bukan 3!) dan dispersi linear ω = ck, volume bola ruang k memberi ω³, sehingga turunannya memberi ω²; sangat menentukan hukum radiasi Planck.</li>
+    <li>Mengapa |0,0⟩ tidak dapat ditulis sebagai |χ_A⟩ ⊗ |χ_B⟩</li>
+    <li>Invariansi rotasi U⊗U |0,0⟩ = |0,0⟩</li>
+    <li>Korelasi pengukuran pada dua sumbu berbeda E(â, b̂) = -â·b̂</li>
+    <li>Matriks kerapatan tereduksi ρ_A = Tr_B(|0,0⟩⟨0,0|) = I/2</li>
+    <li>Konteks paradoks EPR secara konseptual [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>g_foton(ω) = V ω² / (π² c³); g_foton(ε) = V ε² / (π² ħ³ c³).</p>
+  <p>Untuk sudut relatif θ antara pengamat Alice (â) dan Bob (b̂), korelasi E(â, b̂) = ⟨(σ⃗₁·â)(σ⃗₂·b̂)⟩ = -cos θ.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Kalikan faktor polarisasi g_p = 2 dengan volume V (4πk³/3)/(2π)³. 2. Substitusikan k = ω/c. 3. Turunkan dN/dω.</p>
+  <ol>
+    <li>Periksa determinan matriks koefisien c_{ij} untuk menguji separabilitas</li>
+    <li>Hitung jejak parsial ρ_A untuk melihat entropi keterbelitan</li>
+    <li>Evaluasi korelasi -â·b̂ pada sudut tertentu</li>
+    <li>Bandingkan hasil dengan batas kasus searah (θ = 0) dan tegak lurus (θ = π/2)</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk foton cahaya hijau (λ = 500 nm, ω = 3,77 × 10¹⁵ rad/s) dalam rongga V = 1,00 m³, g_foton(ω) = ω²/(π²c³) ≈ 5,34 × 10⁴ s. Latihan: jika frekuensi foton digandakan 2 kali (λ = 250 nm, UV), berapa kali lipat g_foton(ω) bertambah? (Kunci: 2² = 4 kali). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
+  <p>Tulis |0,0⟩ dengan matriks koefisien C = (1/√2)[[0, 1], [-1, 0]]. Karena det(C) = +1/2 ≠ 0, keadaan ini terbelit maksimal (tidak dapat difaktorkan). Korelasi saat θ = 0° adalah E = -1 (selalu berlawanan), saat θ = 60° adalah E = -0,5, dan saat θ = 90° adalah E = 0. Latihan: periksa apakah |1, 0⟩ juga terbelit maksimal dengan menghitung det(C) dan ρ_A.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas modifikasi rapat keadaan optik di dalam rongga fotonik.</p>
+  <p>Dibatasi pada deskripsi aljabar dua spin tanpa membahas pengujian penuh pertidaksamaan Bell eksperimental.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Langsung dipakai untuk menurunkan hukum radiasi benda hitam Planck pada Bab 10A.</p>
+  <p>Menunjukkan konsekuensi fisik non-klasik dari ruang hasil kali tensor sebelum masuk ke statistik banyak partikel.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Memakai g_p = 3 (seperti fonon elastis 1 longitudinal + 2 transversal) untuk foton elektromagnetik (foton hanya 2 polarisasi!).</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Ringkasan Perbandingan Eksponen g(ε) Lintas Dimensi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menentukan seketika bentuk pangkat energi rapat keadaan untuk sebarang dimensi dan dispersi. Fokus subbab: Menyusun aturan praktis eksponen energi g(ε) ∝ ε^{d/s − 1} untuk dispersi ε ∝ k^s di ruang dimensi d.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Nonrelativistik (s = 2): 1D → ε^{−1/2}, 2D → ε⁰, 3D → ε^{+1/2}; Relativistik tak-bermassa (s = 1): 1D → ε⁰, 2D → ε¹, 3D → ε² (foton, grafena 2D).</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>g(ε) ∝ ε^{d/s − 1}.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Identifikasi dimensi ruang d ∈ {1, 2, 3}. 2. Identifikasi pangkat dispersi s (2 untuk nonrelativistik, 1 untuk foton/Dirac). 3. Hitung pangkat d/s − 1.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: elektron dalam lembaran grafena bersifat tak-bermassa efektif (s = 1) dan 2D (d = 2). Rumus cepat langsung memprediksi g(ε) ∝ ε^{2/1 − 1} = ε¹ (linear terhadap energi!). Latihan: tentukan pangkat energi g(ε) untuk partikel nonrelativistik (s = 2) dalam ruang 4D. (Kunci: ε^{4/2 − 1} = ε¹). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kerapatan keadaan fraktal.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 6 dan membuka kajian gas Fermi terdegenerasi pada Bab 7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mencampur rumus 3D nonrelativistik (√ε) pada sistem 3D ultrarelativistik (ε²).</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 7: Gas Fermi Terdegenerasi pada Suhu Nol Mutlak (T = 0)</h2></summary>
-
-<p><strong>Catatan:</strong> Menghitung energi Fermi E_F, momentum Fermi p_F, energi rata-rata U₀/N = (3/5)E_F, dan tekanan degenerasi P₀ = (2/5)nE_F untuk gas elektron bebas 3D.</p>
-
-  <details>
-  <summary><h3>A. Fungsi Tangga Fermi–Dirac dan Energi Fermi E_F</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung E_F dan kecepatan Fermi v_F bagi elektron konduksi logam dari kerapatan n = N/V. Fokus subbab: Menurunkan energi Fermi E_F = (ħ²/(2m))(3π²n)^{2/3} dari pengisian penuh bola ruang momentum hingga k_F.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pada T = 0, f_FD(ε) menjadi fungsi tangga Heaviside θ(E_F − ε).</li>
-    <li>semua keadaan di bawah E_F terisi penuh (1) dan di atasnya kosong (0).</li>
-    <li>nilai E_F hanya bergantung pada kerapatan n dan massa m.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>E_F = (ħ² / (2m)) (3π² n)^{2/3}; k_F = (3π² n)^{1/3}; v_F = ħ k_F / m.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung kerapatan jumlah elektron n = N/V (m⁻³). 2. Evaluasi k_F = (3π²n)^{1/3}. 3. Hitung E_F = ħ²k_F²/(2m) lalu bagi e untuk satuan eV. 4. Hitung v_F = ħk_F/m.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: logam tembaga memiliki n ≈ 8,47 × 10²⁸ m⁻³. Maka k_F = (3π² × 8,47 × 10²⁸)^{1/3} ≈ 1,36 × 10¹⁰ m⁻¹, E_F ≈ 7,03 eV, dan v_F ≈ 1,57 × 10⁶ m/s (0,52% kecepatan cahaya meski pada T = 0 K!). Latihan: hitung E_F jika kerapatan elektron suatu logam 8 kali lebih kecil (n ≈ 1,06 × 10²⁸ m⁻³). (Kunci: 7,03 / 4 ≈ 1,76 eV). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas koreksi struktur pita periodik Bloch.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi acuan dasar bagi energi total dan tekanan degenerasi pada Subbab 7B–7C.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Lupa faktor degenerasi spin g_s = 2 sehingga memperoleh koefisien (6π²n)^{2/3} alih-alih (3π²n)^{2/3}.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Energi Total Gas Fermi 3D: U₀ = (3/5) N E_F</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Membuktikan bahwa energi rata-rata per elektron bebas 3D pada T = 0 adalah tepat (3/5)E_F. Fokus subbab: Mengintegralkan ∫_0^{E_F} ε g₃D(ε) dε untuk mendapatkan energi rata-rata per fermion pada T = 0.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Karena g₃D(ε) ∝ ε^{1/2}, rasio integral ∫ε^{3/2} / ∫ε^{1/2} = (2/5)/(2/3) = 3/5; pada 2D rasio rata-ratanya 1/2 dan pada 1D sebesar 1/3.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>U₀ = (3/5) N E_F; u₀ = U₀ / N = 0,60 E_F.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tulis N = C ∫_0^{E_F} ε^{1/2} dε = (2/3) C E_F^{3/2}. 2. Tulis U₀ = C ∫_0^{E_F} ε^{3/2} dε = (2/5) C E_F^{5/2}. 3. Bagi U₀ dengan N untuk memperoleh (3/5)E_F.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dalam 1,00 m³ tembaga (n = 8,47 × 10²⁸ m⁻³, E_F = 7,03 eV), rapat energi dasar elektronnya adalah u_V = (3/5) × 8,47 × 10²⁸ × 7,03 eV ≈ 3,57 × 10²⁹ eV/m³ ≈ 5,72 × 10¹⁰ J/m³ (57,2 GJ/m³!). Latihan: hitung energi rata-rata per elektron dalam eV bila E_F = 5,51 eV (emas). (Kunci: 0,60 × 5,51 ≈ 3,31 eV). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.2–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup energi ikat ion logam.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Digunakan langsung menghitung tekanan degenerasi di Subbab 7C.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa energi rata-rata gas Fermi pada T = 0 adalah (1/2)E_F (nilai 1/2 hanya berlaku untuk gas 2D!).</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Tekanan Degenerasi Elektron P₀ = (2/5) n E_F</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung tekanan degenerasi dalam Pascal (atau GPa) dari kerapatan elektron n dan E_F. Fokus subbab: Menurunkan tekanan besar tak-nol gas Fermi pada T = 0 menggunakan relasi universal P = (2/3)(U/V) untuk partikel nonrelativistik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Dari P = −(∂U₀/∂V)_N dan U₀ ∝ V^{−2/3}, langsung diperoleh P₀ = (2/3)(U₀/V) = (2/5)nE_F; inilah sumber kekakuan ekstrem logam terhadap pemampatan dan penopang bintang katai putih.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>P₀ = (2/3)(U₀ / V) = (2/5) n E_F; P₀ ∝ n^{5/3}.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung energi total per volume U₀/V = (3/5)nE_F. 2. Kalikan faktor 2/3 untuk gas ideal nonrelativistik 3D. 3. Pastikan satuan akhir dalam Pa = J/m³.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk tembaga (U₀/V = 5,72 × 10¹⁰ J/m³), tekanan degenerasi elektron bebasnya adalah P₀ = (2/3) × 5,72 × 10¹⁰ ≈ 3,81 × 10¹⁰ Pa = 38,1 GPa (sekitar 380.000 atm!). Latihan: hitung tekanan degenerasi jika kerapatan n naik 8 kali lipat (P₀ ∝ n^{5/3}). (Kunci: 8^{5/3} = 32 kali lipat). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.2–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas tekanan degenerasi ultrarelativistik (P ∝ n^{4/3}) yang memicu batas Chandrasekhar secara rinci.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menguatkan secara eksak taksiran Heisenberg dari Buku 30 Bab 16C.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memakai faktor 1/3 (berlaku untuk gas ultrarelativistik/foton) alih-alih 2/3 untuk gas nonrelativistik.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Modulus Bulk Gas Fermi dan Kompresibilitas Logam</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung modulus bulk elektronik tembaga dan membandingkannya dengan nilai eksperimental. Fokus subbab: Menghubungkan tekanan degenerasi P₀ dengan modulus bulk B = −V(∂P/∂V) = (5/3)P₀.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Karena P₀ ∝ V^{−5/3}, turunan −V(∂P₀/∂V) menghasilkan tepat (5/3)P₀ = (2/3)nE_F; besar nilai ini menjelaskan sebagian besar ketahanan kompresi logam alkali.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>B = −V (∂P₀ / ∂V)_N = (5/3) P₀ = (2/3) n E_F.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Evaluasi tekanan degenerasi P₀ dalam GPa. 2. Kalikan dengan faktor 5/3. 3. Bandingkan dengan modulus bulk terukur logam nyata.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk tembaga dengan P₀ = 38,1 GPa, modulus bulk elektronik gas Fermi bebasnya adalah B = (5/3) × 38,1 ≈ 63,5 GPa (sekitar separuh dari nilai eksperimental tembaga ~137 GPa, sisanya berasal dari tolakan inti ion!). Latihan: hitung modulus bulk gas Fermi bebas natrium bila P₀ = 3,84 GPa. (Kunci: (5/3) × 3,84 = 6,40 GPa). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.2–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menghitung konstanta Madelung kisi kristal ionik.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan aplikasi mekanika bahan nyata dari statistika Fermi–Dirac.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa seluruh kekakuan logam murni berasal dari ikatan kovalen.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Ringkasan Perbedaan Suhu Fermi T_F vs Suhu Kerja Ruang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menilai seberapa dalam derajat degenerasi suatu gas fermion melalui rasio T / T_F. Fokus subbab: Membandingkan suhu Fermi logam (puluhan ribu Kelvin) terhadap suhu ruang (300 K).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Untuk hampir semua logam pada suhu ruang, T/T_F ≈ 0,003–0,01; akibatnya hampir seluruh elektron membeku di bawah E_F dan hanya pita tipis lebar ~k_B T di permukaan Fermi yang aktif secara termal.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Degenerasi kuat ⇔ T / T_F jauh lebih kecil dari 1; T_F = E_F / k_B.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung T_F = E_F / k_B. 2. Evaluasi rasio tak berdimensi T/T_F. 3. Jika T/T_F kurang dari 0,1, gunakan pendekatan T rendah (ekspansi Sommerfeld Bab 8).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada logam emas (E_F = 5,51 eV), T_F ≈ 63.900 K. Pada suhu ruang 300 K, rasio T/T_F ≈ 0,0047 (kurang dari 0,5%). Hanya sekitar 0,5% elektron dekat permukaan Fermi yang dapat menyerap kalor! Latihan: berapakah rasio T/T_F elektron dalam katai putih dengan E_F = 0,20 MeV dan suhu inti T = 10⁷ K (k_B T ≈ 862 eV)? (Kunci: 862 / 200.000 ≈ 0,0043 — tetap sangat terdegenerasi!). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas gas fermion ultra-dingin dalam perangkap optik.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 7 dan menjadi dasar langsung ekspansi Sommerfeld di Bab 8.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap suhu inti bintang katai putih (10⁷ K) pasti membuat elektronnya bersifat gas ideal klasik (faktanya tetap sangat terdegenerasi!).</p>
+  <p>Menganggap keadaan campuran lokal ρ_A = I/2 berarti keadaan dua partikel global |0,0⟩ juga bersifat klasik acak.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Gas Fermi pada Suhu Terhingga dan Ekspansi Sommerfeld</h2></summary>
+<summary><h2>Bab 5: Sistem Partikel Identik dan Operator Permutasi</h2></summary>
 
-<p><strong>Catatan:</strong> Menjelaskan misteri kapasitas panas elektronik logam yang sangat kecil dibanding prediksi klasik Dulong–Petit melalui ekspansi suhu rendah Sommerfeld.</p>
+<p><strong>Catatan:</strong> Bab ini merumuskan postulat fundamental partikel identik dalam mekanika kuantum, operator permutasi, dikotomi fermion dan boson, serta kerangka teorema spin-statistika [S1, S2].</p>
 
   <details>
-  <summary><h3>A. Pergeseran Potensial Kimia μ(T) Saat Suhu Naik</h3></summary>
+  <summary><h3>A. Ketidakterbedaan kuantum vs partikel klasik berlabel</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung koreksi orde dua μ(T) ≈ E_F [1 − (π²/12)(T/T_F)²] pada gas Fermi 3D. Fokus subbab: Menjelaskan mengapa potensial kimia μ(T) elektron harus sedikit turun saat suhu T meningkat agar jumlah partikel N tetap konstan.</p>
+  <p>Menjelaskan mengapa prinsip ketidakpastian melarang pelacakan lintasan individual dua partikel identik yang saling tumpang tindih.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Karena g₃D(ε) ∝ √ε menanjak naik di atas E_F, terdapat lebih banyak keadaan kosong di atas E_F daripada di bawahnya; agar N tetap konstan, μ wajib sedikit turun kuadratik terhadap T/T_F.</li>
+    <li>Pelabelan klasik melalui lintasan kontinu r⃗_i(t)</li>
+    <li>Kegagalan pelacakan ketika fungsi gelombang tumpang tindih (Δx ~ λ_th)</li>
+    <li>Degenerasi tukar (exchange degeneracy) pada Hamiltonian simetris</li>
+    <li>Tidak teramatinya label partikel secara fisik</li>
+    <li>Dampak pada cara menghitung keadaan mikro dalam statistika [S1, S2]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>μ(T) ≈ E_F [ 1 − (π² / 12) (T / T_F)² ].</p>
+  <p>Hamiltonian N partikel identik memenuhi [H, P_ij] = 0 untuk setiap permutasi indeks i ↔ j.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung rasio x = T/T_F. 2. Evaluasi faktor (π²/12)x² ≈ 0,8225 x². 3. Kurangkan dari 1 dan kalikan E_F.</p>
+  <ol>
+    <li>Tentukan panjang gelombang termal de Broglie λ_th = h/√(2π m k_B T)</li>
+    <li>Bandingkan λ_th terhadap jarak rata-rata antarpartikel d = n^{-1/3}</li>
+    <li>Tentukan rezim klasik (λ_th ≪ d) vs rezim kuantum (λ_th ≳ d)</li>
+    <li>Catat kapan simetrisasi mutlak harus diberlakukan</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk tembaga (T_F = 81.200 K, E_F = 7,03 eV) pada suhu ruang T = 300 K (x = 0,00369), koreksi (π²/12)x² ≈ 1,12 × 10⁻⁵ (hanya 0,0011%!). Pada T = 1.000 K (mendekati titik lebur), μ masih 0,012% di bawah E_F. Latihan: berapa persentase penurunan μ dari E_F saat T = 0,10 T_F? (Kunci: (π²/12)(0,01) ≈ 0,82%). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.2–7.6)).</p>
+  <p>Untuk elektron konduksi dalam tembaga (n = 8,47 × 10²⁸ m⁻³) pada T = 300 K: d = n^{-1/3} = 0,228 nm. Panjang gelombang termal λ_th = 6,626×10⁻³⁴ / √(2π × 9,109×10⁻³¹ × 1,381×10⁻²³ × 300) = 4,30 nm. Rasio λ_th/d ≈ 18,9 ≫ 1, sehingga elektron wajib diperlakukan sebagai fermion kuantum tak terbedakan! Latihan: hitung λ_th/d untuk gas helium (n = 2,5 × 10²⁵ m⁻³) pada 300 K.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas variasi μ(T) pada dimensi 2D (di mana μ konstan hingga orde eksponensial!).</p>
+  <p>Kriteria λ_th/d adalah estimasi batas rezim; efek pertukaran tetap ada secara eksak pada seluruh temperatur untuk fungsi gelombang bertumpang tindih.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi bahan pokok untuk penurunan energi termal dan kapasitas panas di Subbab 8B–8C.</p>
+  <p>Menjadi motivasi langsung bagi seluruh distribusi kuantum Bab 10–17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa potensial kimia μ meningkat seiring suhu untuk gas Fermi 3D.</p>
+  <p>Membayangkan dua elektron bertabrakan masih bisa dibedakan dengan 'mengecat' salah satunya secara mental.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Ekspansi Sommerfeld Energi Internal U(T)</h3></summary>
+  <summary><h3>B. Operator tukar P₁₂ dan sifat aljabarnya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung tambahan energi termal ΔU akibat pemanasan gas Fermi dari 0 K ke suhu T. Fokus subbab: Menyajikan rumus pendekatan energi termal gas Fermi 3D: U(T) ≈ U₀ + (π²/6) g(E_F) (k_B T)².</p>
+  <p>Menganalisis operator permutasi dua partikel, nilai eigen, serta pengaruhnya terhadap observabel simetris.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Hanya elektron dalam pita selebar ~k_B T di sekitar E_F yang tereksitasi.</li>
-    <li>fraksi elektron aktif ≈ (T/T_F) dan masing-masing menyerap energi ~k_B T.</li>
-    <li>hasil kali keduanya menghasilkan ketergantungan kuadratik (T/T_F)².</li>
+    <li>Definisi P₁₂ |a, b⟩ = |b, a⟩</li>
+    <li>Sifat involusi P₁₂² = I sehingga nilai eigen tepat ±1</li>
+    <li>Sifat Hermitis dan unitaritas P₁₂† = P₁₂ = P₁₂⁻¹</li>
+    <li>Kekekalan paritas permutasi selama evolusi waktu karena [H, P₁₂] = 0</li>
+    <li>Operator proyeksi simetrisasi S = (I + P₁₂)/2 dan antisimetrisasi A = (I - P₁₂)/2 [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>U(T) ≈ U₀ + (π² / 6) g(E_F) (k_B T)² = U₀ [ 1 + (5π² / 12)(T / T_F)² ].</p>
+  <p>P₁₂² = I ⇒ λ ∈ {+1, -1}; [P₁₂, H] = 0 menjamin keadaan simetris tetap simetris untuk semua waktu t.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Evaluasi U₀ = (3/5)NE_F. 2. Hitung rasio x = T/T_F. 3. Hitung faktor (5π²/12)x² ≈ 4,112 x². 4. Jumlahkan dengan U₀.</p>
+  <ol>
+    <li>Terapkan P₁₂ pada fungsi gelombang koordinat dan spin</li>
+    <li>Buktikan apakah H tetap invarian saat r⃗₁ ↔ r⃗₂</li>
+    <li>Bentuk proyektor (I ± P₁₂)/2 untuk memproyeksikan keadaan awal sembarang</li>
+    <li>Normalisasi keadaan hasil proyeksi</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada tembaga (T_F = 81.200 K) pada suhu T = 300 K, fraksi tambahan energi termalnya hanya 4,112 × (0,00369)² ≈ 5,6 × 10⁻⁵ (0,0056% di atas energi dasar T = 0!). Latihan: jika suhu dinaikkan 2 kali lipat menjadi 600 K, berapa kali lipat ΔU = U(T) − U₀ bertambah? (Kunci: 2² = 4 kali lipat). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.2–7.6)).</p>
+  <p>Diberikan dua keadaan ortonormal |a⟩ dan |b⟩, proyeksi antisimetrik dari |a, b⟩ adalah A|a, b⟩ = (1/2)(|a, b⟩ - |b, a⟩). Norma kuadratnya adalah ⟨a,b|A†A|a,b⟩ = ⟨a,b|A|a,b⟩ = 1/2, sehingga bentuk ternormalisasinya adalah (1/√2)(|a, b⟩ - |b, a⟩). Latihan: lakukan hal yang sama untuk proyektor simetris S|a, b⟩.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak menurunkan integral Sommerfeld penuh menggunakan bilangan Bernoulli.</p>
+  <p>Fokus pada dua partikel; sistem N ≥ 3 melibatkan grup permutasi S_N dengan jumlah elemen N!.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Langsung diturunkan terhadap T untuk memperoleh kapasitas panas elektronik di Subbab 8C.</p>
+  <p>Melengkapi operator tukar spin Bab 4.D ke seluruh derajat kebebasan partikel.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menulis U(T) = U₀ + (3/2)Nk_B T (rumus klasik yang salah besar pada logam!).</p>
+  <p>Mengira P₁₂ memiliki nilai eigen kompleks ±i karena dikaitkan dengan fungsi gelombang kompleks.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Kapasitas Panas Elektronik Linear: C_V = γ T</h3></summary>
+  <summary><h3>C. Grup simetri S_N untuk N partikel identik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung konstanta Sommerfeld γ dan membandingkan c_V elektronik terhadap c_V kisi klasik 3R. Fokus subbab: Menurunkan kapasitas panas elektronik molar c_V = (π²/2)(T/T_F) R yang sebanding linear dengan suhu T.</p>
+  <p>Menggeneralisasi permutasi pasangan ke sistem banyak partikel dan memahami faktor pembagi N!.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Turunan dU/dT menghasilkan C_V = (π²/3)g(E_F)k_B² T = (π²/2) N k_B (T/T_F).</li>
-    <li>pada suhu ruang nilainya hanya ~1–2% dari nilai klasik.</li>
-    <li>namun pada suhu sangat rendah (T kurang dari 5 K) suku linear γT mengalahkan suku kisi βT³!.</li>
+    <li>Definisi grup simetri S_N berorde N!</li>
+    <li>Dekomposisi setiap permutasi π ∈ S_N menjadi hasil kali transposisi</li>
+    <li>Tanda permutasi sgn(π) = (-1)^{jumlah transposisi}</li>
+    <li>Operator simetrisasi penuh S_N = (1/N!) Σ π dan antisimetrisasi A_N = (1/N!) Σ sgn(π) π</li>
+    <li>Mengapa dalam dimensi 3D hanya ada representasi 1D simetrik penuh dan antisimetrik penuh [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>C_V = (π² / 2) N k_B (T / T_F) = γ T; C_total = γ T + β T³.</p>
+  <p>A_N |α₁, …, α_N⟩ ∝ Σ_{π∈S_N} sgn(π) |α_{π(1)}, …, α_{π(N)}⟩; S_N |α₁, …, α_N⟩ ∝ Σ_{π∈S_N} |α_{π(1)}, …, α_{π(N)}⟩.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung γ = (π²/2) R / T_F (dengan R = 8,314 J/(mol·K)). 2. Kalikan γ dengan T untuk memperoleh kapasitas panas elektronik molar. 3. Bandingkan dengan suku fonon βT³.</p>
+  <ol>
+    <li>Daftarkan seluruh N! permutasi untuk N kecil (N = 2 atau 3)</li>
+    <li>Tentukan paritas genap (+1) atau ganjil (-1) masing-masing permutasi</li>
+    <li>Jumlahkan suku sesuai tanda sgn(π)</li>
+    <li>Hitung konstanta normalisasi berdasarkan ada/tidaknya indeks keadaan kembar</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk 1 mol tembaga (T_F = 81.200 K), konstanta Sommerfeld teoretisnya γ = (4,935 × 8,314)/81.200 ≈ 0,505 mJ/(mol·K²) (eksperimen ~0,695 mJ/(mol·K²)). Pada T = 300 K, c_V,e ≈ 0,15 J/(mol·K), hanya 0,6% dari Dulong–Petit 3R ≈ 24,9 J/(mol·K)! Latihan: hitung c_V,e molar tembaga pada T = 100 K memakai γ = 0,505 mJ/(mol·K²). (Kunci: ≈ 0,0505 J/(mol·K)). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.2–7.6)).</p>
+  <p>Untuk N = 3, terdapat 3! = 6 permutasi: 3 genap ((1,2,3), (2,3,1), (3,1,2)) dan 3 ganjil ((2,1,3), (1,3,2), (3,2,1)). Jika ketiga keadaan |a⟩, |b⟩, |c⟩ berbeda seluruhnya, faktor normalisasi baik untuk simetris maupun antisimetris adalah 1/√6. Latihan: tuliskan keenam suku antisimetrik untuk |a, b, c⟩ dan periksa hasil tukar indeks 1 ↔ 3.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas peningkatan massa efektif termal elektron m*/m akibat interaksi elektron–fonon.</p>
+  <p>Di ruang 3D, grup homotopi pertukaran mengizinkan tepat dua tipe partikel dasar (boson dan fermion), tidak termasuk anyon 2D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyelesaikan paradoks besar fisika klasik mengenai kapasitas panas logam.</p>
+  <p>Mendasari determinan Slater (Bab 6) dan permanen boson (Bab 7).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menganggap bahwa pada suhu ruang elektron bebas dalam logam menyumbang (3/2)R penuh ke kapasitas panas.</p>
+  <p>Menghitung permutasi siklik 3 unsur (1→2→3→1) sebagai permutasi ganjil (seharusnya genap karena setara 2 transposisi).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Grafik C_V / T terhadap T² untuk Pemisahan Kontribusi</h3></summary>
+  <summary><h3>D. Postulat simetrisasi: fermion dan boson</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menentukan konstanta γ (perpotongan sumbu y) dan β (kemiringan garis) dari data suhu rendah. Fokus subbab: Menunjukkan metode eksperimental standar memplot C_total/T sebagai fungsi linear T² guna membaca γ dan β.</p>
+  <p>Menyatakan aturan baku fungsi gelombang total bagi boson dan fermion serta dampak langsung pada kepadatan probabilitas jarak pendek.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Membagi C_total = γT + βT³ dengan T memberi persamaan garis lurus C_total/T = γ + βT²; suhu silang T* = √(γ/β) menandai batas di mana elektron mulai mendominasi kapasitas panas.</li>
+    <li>Keadaan fisik boson wajib simetrik total terhadap pertukaran dua partikel identik</li>
+    <li>Keadaan fisik fermion wajib antisimetrik total terhadap pertukaran dua partikel identik</li>
+    <li>Jarak rata-rata kuadrat ⟨(x₁ - x₂)²⟩ untuk boson, fermion, dan partikel terbedakan</li>
+    <li>Fenomena tarik efektif (bunching) boson vs tolak efektif (antibunching) fermion</li>
+    <li>Mengapa dua fermion identik dalam keadaan spin sama tidak bisa berada di posisi sama [S1, S2]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>C_total / T = γ + β T²; T* = √(γ / β).</p>
+  <p>Untuk fungsi ruang 1D ψ_±(x₁, x₂) = [ψ_a(x₁)ψ_b(x₂) ± ψ_b(x₁)ψ_a(x₂)]/√2: ⟨(x₁ - x₂)²⟩_± = ⟨(x₁ - x₂)²⟩_dist ∓ 2|⟨x⟩_ab|².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Susun sumbu x = T² dan sumbu y = C/T. 2. Tarik garis regresi linear. 3. Baca intersep y = γ dan gradien = β. 4. Hitung suhu transisi T* = √(γ/β).</p>
+  <ol>
+    <li>Periksa apakah elemen matriks tumpang tindih ⟨ψ_a|x|ψ_b⟩ ≠ 0</li>
+    <li>Kurangi 2|⟨x⟩_ab|² untuk boson (lebih dekat)</li>
+    <li>Tambahkan 2|⟨x⟩_ab|² untuk fermion (lebih jauh)</li>
+    <li>Bandingkan dengan partikel klasik/terbedakan</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk tembaga eksperimental (γ = 0,695 mJ/(mol·K²) dan β = 0,0475 mJ/(mol·K⁴)), suhu silang di mana kontribusi elektron menyamai kisi adalah T* = √(0,695/0,0475) ≈ 3,83 K. Di bawah 3,8 K, elektron mendominasi! Latihan: hitung C_total/T pada T = 2,0 K (T² = 4,0 K²). (Kunci: 0,695 + 4×0,0475 = 0,885 mJ/(mol·K²)). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.2–7.6)).</p>
+  <p>Untuk dua partikel dalam kotak 1D panjang L pada keadaan n=1 dan n=2: ⟨x⟩₁₂ = -16L/(9π²) ≈ -0,1801 L. Maka selisih kuadrat jarak terhadap kasus terbedakan adalah ∓2(0,1801 L)² ≈ ∓0,0649 L². Jadi boson rata-rata lebih berdekatan dan fermion lebih berjauhan murni karena simetri tukar tanpa gaya interaksi tambahan! Latihan: uji nilai ψ_-(x, x) = 0 untuk membuktikan nodal line pada x₁ = x₂.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas penyimpangan superkonduktivitas di bawah T_c.</p>
+  <p>Diasumsikan kedua partikel tidak berinteraksi (V_12 = 0) dan berada pada keadaan spin identik (simetrik).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan teori Fermi–Dirac Bab 8C dengan model fonon Debye Bab 11.</p>
+  <p>Menjadi jantung pembeda kurva Fermi-Dirac (Bab 10) dan Bose-Einstein (Bab 11).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Memplot C_total melawan T³ langsung sehingga menyulitkan pembacaan suku linear γT yang kecil.</p>
+  <p>Menyimpulkan adanya gaya elektrostatik tambahan sebagai penyebab meningkatnya ⟨(x₁ - x₂)²⟩ pada fermion bebas.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Ringkasan Faktor Koreksi (T / T_F) pada Sifat Logam</h3></summary>
+  <summary><h3>E. Hubungan spin-statistika dan aturan partikel komposit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memperkirakan orde C_V, μ(T), dan suseptibilitas Pauli dari nilai tunggal T_F. Fokus subbab: Merangkum mengapa efek suhu ruang pada logam dapat diprediksi cukup dengan mengalikan faktor T/T_F.</p>
+  <p>Merangkum pernyataan teorema spin-statistika Pauli serta aturan praktis menentukan jenis partikel komposit (atom, inti, molekul).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kapasitas panas ∝ (T/T_F).</li>
-    <li>pergeseran potensial kimia ∝ (T/T_F)².</li>
-    <li>suseptibilitas paramagnetik Pauli χ ≈ μ_B² g(E_F) bebas dari suhu (berbeda dari hukum Curie 1/T).</li>
+    <li>Pernyataan teorema spin-statistika dalam teori medan kuantum relativistik (QFT)</li>
+    <li>Fermion: spin setengah-bulat (1/2, 3/2, ...); Boson: spin bulat (0, 1, 2, ...)</li>
+    <li>Aturan paritas untuk sistem terikat: jumlah fermion genap → boson, ganjil → fermion</li>
+    <li>Contoh ⁴He (2p+2n+2e = 6 fermion → boson) vs ³He (2p+1n+2e = 5 fermion → fermion)</li>
+    <li>Batas validitas pendekatan komposit saat energi tumbukan melebihi energi ikat [S1, S2]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>χ_Pauli = μ₀ μ_B² g(E_F) / V = konstan (T kurang dari T_F).</p>
+  <p>Jika suatu objek komposit tersusun atas N_f fermion dan N_b boson, maka ia berperilaku sebagai boson bila N_f genap dan fermion bila N_f ganjil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung kerapatan keadaan pada energi Fermi g(E_F) = 3N/(2E_F). 2. Substitusi ke χ_Pauli untuk suseptibilitas magnetik logam. 3. Bandingkan dengan hukum Curie χ_Curie ∝ 1/T.</p>
+  <ol>
+    <li>Hitung jumlah fermion penyusun elementer (quark/nukleon dan elektron)</li>
+    <li>Periksa apakah jumlah N_f genap atau ganjil</li>
+    <li>Pastikan skala energi termal k_B T jauh di bawah energi ikat internal</li>
+    <li>Tetapkan statistik yang sesuai (FD atau BE)</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk logam dengan T_F = 80.000 K, fraksi elektron bebas yang berperan pada T = 300 K hanya 300/80.000 ≈ 0,375%. Itulah sebabnya suseptibilitas paramagnetik Pauli hampir tidak berubah terhadap suhu (faktor T dari fraksi aktif saling menghapus 1/T Curie!). Latihan: bila g(E_F)/V = 3n/(2E_F), tunjukkan mengapa χ_Pauli sebanding n^{1/3}. (Kunci: karena E_F ∝ n^{2/3}, sehingga n/n^{2/3} = n^{1/3}). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.2–7.6)).</p>
+  <p>Atom rubidium-87 (⁸⁷Rb) memiliki 37 proton, 50 neutron, dan 37 elektron. Total fermion N_f = 37 + 50 + 37 = 124 (genap) → ⁸⁷Rb adalah boson komposit! Sedangkan ⁴⁰K memiliki 19 proton, 21 neutron, dan 19 elektron (N_f = 59, ganjil) → fermion komposit. Latihan: klasifikasikan molekul hidrogen H₂, ion H₂⁺, dan isotop deuterium ²H sebagai boson atau fermion.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas diamagnetisme Landau elektron konduksi (sebesar −(1/3)χ_Pauli).</p>
+  <p>Bukti lengkap teorema spin-statistika memerlukan QFT relativistik (invariansi Lorentz, kausalitas lokal) dan tidak dapat dibuktikan secara tuntas hanya dari mekanika Schrödinger nonrelativistik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 8 dan membuka aplikasi astrofisika dan semikonduktor di Bab 9.</p>
+  <p>Menutup pondasi teori partikel identik sebelum mendalami konsekuensi masing-masing sektor di Bab 6 dan Bab 7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menerapkan hukum Curie 1/T pada elektron konduksi logam biasa.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 9: Aplikasi Gas Fermi: Katai Putih, Bintang Neutron, dan Semikonduktor</h2></summary>
-
-<p><strong>Catatan:</strong> Memperlihatkan jangkauan universal statistika Fermi–Dirac mulai dari elektron di chip semikonduktor hingga penopang bintang katai putih dan bintang neutron.</p>
-
-  <details>
-  <summary><h3>A. Bintang Katai Putih dan Hubungan Massa–Jari-Jari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menurunkan hukum skala unik katai putih R ∝ M^{−1/3} (semakin berat bintang, semakin kecil ukurannya!). Fokus subbab: Menyeimbangkan tekanan degenerasi elektron nonrelativistik P₀ ∝ n^{5/3} melawan tarikan gravitasi bintang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Energi gravitasi skala −GM²/R dan energi Fermi total skala N E_F ∝ M^{5/3}/R².</li>
-    <li>minimasi energi total menghasilkan jari-jari kesetimbangan sebanding M^{−1/3}.</li>
-    <li>massa khas ~0,6 M_⊙ berjari-jari seukuran Bumi!.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>E(R) ≈ α (ħ²/(m_e R²))(M/m_p)^{5/3} − β G M² / R ⇒ R ∝ M^{−1/3}.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tulis jumlah elektron N ≈ M/(2m_p) (asumsi inti karbon/oksigen Z/A = 1/2). 2. Nyatakan energi Fermi U₀ ∝ N^{5/3}/(m_e R²). 3. Minimalkan U₀ + U_grav terhadap R. 4. Pecahkan untuk R(M).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila massa katai putih dinaikkan 8 kali lipat (dalam batas nonrelativistik), jari-jarinya justru menyusut menjadi 8^{−1/3} = 1/2 kali semula, sehingga kerapatannya melonjak 64 kali lipat! Latihan: berapakah kerapatan rata-rata katai putih bermassa 1,0 M_⊙ (2×10³⁰ kg) bila jari-jarinya seukuran Bumi (6,4 × 10⁶ m)? (Kunci: ρ ≈ 2×10³⁰ / (1,1×10²¹) ≈ 1,8 × 10⁹ kg/m³ = 1,8 ton/cm³!). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.2–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menurunkan faktor numerik presisi persamaan Lane–Emden politrop n = 3/2.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi pengantar langsung batas Chandrasekhar pada Subbab 9B.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa menambah massa pada katai putih selalu membuat diameternya membesar seperti planet biasa.</p>
+  <p>Menghitung jumlah boson penyusun (seperti foton virtual) untuk menentukan sifat statistik komposit.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas Chandrasekhar (Pengantar Ultrarelativistik)</h3></summary>
+  <summary><h3>F. Potensi tukar efektif dan sifat ikatan molekul H₂</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membandingkan skala energi ultrarelativistik U_UR ∝ M^{4/3}/R melawan gravitasi −GM²/R. Fokus subbab: Menjelaskan mengapa katai putih bermassa di atas ~1,4 M_⊙ tidak dapat lagi ditopang oleh degenerasi elektron.</p>
+  <p>Menerapkan konsep simetri ruang-spin pada masalah dua elektron di atom helium dan molekul hidrogen secara konseptual.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Saat kerapatan ekstrem membuat p_F jauh lebih besar dari m_e c, dispersi berubah menjadi ε ≈ pc sehingga U₀ ∝ 1/R (sama seperti gravitasi −1/R!); bila massa melewati ~1,4 M_⊙, gravitasi selalu menang dan bintang runtuh.</li>
+    <li>Dua elektron terikat: spin singlet ↔ ruang simetrik (ikatan kovalen / parahelium)</li>
+    <li>Spin triplet ↔ ruang antisimetrik (anti-ikatan / ortohelium)</li>
+    <li>Pemisahan energi akibat tolakan Coulomb e²/(4πε₀ r₁₂) yang berbeda di dua ruang</li>
+    <li>Integral langsung J (Coulomb) vs integral tukar K (exchange)</li>
+    <li>Mengapa keadaan triplet berada lebih rendah energinya pada atom tereksitasi (aturan Hund) [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>M_Ch ≈ 1,44 M_⊙ (untuk μ_e = 2 elektron per nukleon).</p>
+  <p>E_± = E₀ + J ± K, dengan tanda + untuk spasial simetrik (singlet) dan tanda - untuk spasial antisimetrik (triplet).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ganti dispersi p²/(2m_e) dengan cp. 2. Bandingkan ketergantungan jari-jari 1/R pada kedua suku energi. 3. Setarakan koefisien untuk memperoleh massa kritis M_Ch.</p>
+  <ol>
+    <li>Hitung integral langsung J = ∫|ψ_a(1)|²|ψ_b(2)|² V₁₂ dτ</li>
+    <li>Hitung integral tukar K = ∫ψ_a*(1)ψ_b*(2) V₁₂ ψ_b(1)ψ_a(2) dτ</li>
+    <li>Evaluasi apakah tolakan positif membuat K &gt; 0</li>
+    <li>Pilih keadaan dengan energi total paling rendah</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ketika energi Fermi elektron mencapai E_F ≈ m_e c² = 0,511 MeV, kecepatan elektron mendekati cahaya dan rezim berubah dari nonrelativistik ke ultrarelativistik. Pada kerapatan ~2 × 10⁹ kg/m³ transisi ini sudah dimulai. Latihan: jika rasio proton/nukleon Z/A lebih kecil (misal 0,46 untuk besi dibanding 0,50 untuk karbon), apakah batas Chandrasekhar naik atau turun? (Kunci: M_Ch ∝ (Z/A)², sehingga turun menjadi (0,46/0,50)² × 1,44 ≈ 1,22 M_⊙). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
+  <p>Untuk konfigurasi tereksitasi helium 1s2s, jika J = 1,6 eV dan K = 0,4 eV (nilai ilustratif positif untuk tolakan Coulomb): keadaan triplet (spasial antisimetrik) berenergi E₀ + 1,6 - 0,4 = E₀ + 1,2 eV, sedangkan singlet (spasial simetrik) berenergi E₀ + 2,0 eV. Pemisahan energi sebesar 2K = 0,8 eV murni karena simetri tukar! Latihan: jelaskan mengapa pada keadaan dasar 1s² hanya keadaan singlet yang diizinkan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak menurunkan koefisien Lane–Emden politrop n = 3 secara penuh.</p>
+  <p>Pembahasan terbatas pada teori gangguan orde pertama tanpa korelasi elektron lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Membuka perbandingan skala bintang neutron di Subbab 9C.</p>
+  <p>Menghubungkan simetri dua partikel (Bab 4–5) langsung ke prinsip larangan Pauli pada Bab 6.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan rumus R ∝ M^{−1/3} terus-menerus hingga massa melewati batas Chandrasekhar.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bintang Neutron: Degenerasi Neutron</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menaksir jari-jari bintang neutron bermassa 1,4 M_⊙ sebagai R_NS ≈ R_WD / 1.839. Fokus subbab: Menerapkan rumus skala katai putih yang sama dengan mengganti massa elektron m_e menjadi massa neutron m_n ≈ 1.839 m_e.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Karena jari-jari kesetimbangan berbanding terbalik dengan massa fermion (R ∝ 1/m), bintang neutron ~1.840 kali lebih kecil dari katai putih — jari-jarinya hanya ~10–12 km!.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>R_NS ≈ (m_e / m_n) R_WD ≈ 10 km.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Bandingkan m_n/m_e ≈ 1.838,7. 2. Bagi skala jari-jari katai putih (~10⁴ km) dengan faktor ~1.800. 3. Periksa kerapatan orde nuklir ~10¹⁷ kg/m³.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sebuah bintang neutron bermassa 1,4 M_⊙ (2,8 × 10³⁰ kg) dan berjari-jari R = 10 km (1,0 × 10⁴ m) memiliki kerapatan rata-rata ρ ≈ 6,7 × 10¹⁷ kg/m³ — sebanding dengan kerapatan inti atom! Latihan: hitung rasio volume bintang neutron terhadap volume katai putih berjari-jari 6.000 km. (Kunci: (10 / 6.000)³ ≈ 4,6 × 10⁻⁹). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas interaksi nuklir kuat atau persamaan keadaan (EOS) inti bintang neutron.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan kesatuan fisika Fermi–Dirac dari logam hingga astrofisika ekstrem.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap bahwa bintang neutron ditopang oleh degenerasi elektron (ditopang oleh degenerasi neutron!).</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Elektron dan Hole dalam Semikonduktor Intrinsik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung n_i(T) ∝ T^{3/2} exp(−E_g / (2k_B T)) pada suhu ruang untuk silikon (E_g = 1,12 eV). Fokus subbab: Menerapkan distribusi Fermi–Dirac di sekitar celah pita E_g untuk menghitung kerapatan pembawa muatan intrinsik n_i.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Karena E_g jauh lebih besar dari k_B T, ekor Boltzmann berlaku akurat bagi elektron pita konduksi dan hole pita valensi.</li>
-    <li>potensial kimia berada tepat di tengah celah pita (E_g/2).</li>
-    <li>konduktivitas tumbuh eksponensial terhadap suhu.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>n_i = √(N_c N_v) exp(−E_g / (2 k_B T)); μ ≈ E_c − E_g / 2.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung k_B T (pada 300 K ≈ 25,85 meV). 2. Evaluasi eksponen −E_g/(2k_B T). 3. Kalikan faktor kerapatan efektif √(N_c N_v).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada silikon (E_g = 1,12 eV) suhu 300 K, nilai E_g/(2k_B T) = 1,12/(2×0,02585) ≈ 21,66, sehingga exp(−21,66) ≈ 3,9 × 10⁻¹⁰ (menghasilkan n_i ≈ 1,0 × 10¹⁶ m⁻³ — jauh lebih kecil daripada logam ~10²⁸ m⁻³!). Latihan: bila suhu silikon naik dari 300 K ke 350 K (k_B T = 30,16 meV), hitung faktor kenaikan eksponensial exp(−E_g/(2k_B T)). (Kunci: e^{−18,57}/e^{−21,66} ≈ e^{3,09} ≈ 22 kali!). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.2–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas doping tipe-n/tipe-p atau sambungan p-n secara mendalam.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan statistika Fermi–Dirac ke dasar seluruh teknologi elektronika modern.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Lupa faktor 2 di penyebut eksponen exp(−E_g/(2k_B T)) sehingga menaksir n_i terlampau kecil miliaran kali.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Ringkasan Perbandingan Skala E_F dan T_F Lintas Sistem</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengklasifikasikan tingkat degenerasi tiap sistem menggunakan skala E_F. Fokus subbab: Menyandingkan kerapatan n, energi Fermi E_F, dan suhu Fermi T_F bagi logam, semikonduktor terdoping, katai putih, dan bintang neutron.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Semikonduktor: meV (~100 K).</li>
-    <li>Logam: eV (~10⁴–10⁵ K).</li>
-    <li>Katai putih: 0,1–0,5 MeV (~10⁹ K).</li>
-    <li>Bintang neutron: puluhan MeV (~10¹¹ K).</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>E_F ∝ n^{2/3} / m.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Baca kerapatan partikel n dan massa fermion m. 2. Gunakan E_F = (ħ²/2m)(3π²n)^{2/3}. 3. Konversi ke eV/MeV dan bandingkan dengan k_B T sistem.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: selisih energi Fermi antara logam tembaga (~7 eV) dan katai putih (~0,2 MeV) mencapai faktor ~30.000 kali, seiring kenaikan kerapatan n sebesar ~10⁷ kali. Latihan: jika suatu semikonduktor terdoping memiliki E_F = 25 meV, berapakah suhu Fermi T_F-nya? (Kunci: ≈ 290 K, tepat di sekitar suhu ruang!). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas materi kuark ekstrem di pusat bintang neutron.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup bahasan fermion Bab 9 dan membuka gas boson foton Planck di Bab 10.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa seluruh semikonduktor berada pada rezim non-degenerat di segala level doping.</p>
+  <p>Menganggap energi pemisahan singlet-triplet pada helium berasal dari interaksi magnetik spin-spin langsung (padahal sangat kecil ~10⁻⁴ eV).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Gas Foton dan Radiasi Benda Hitam Planck</h2></summary>
+<summary><h2>Bab 6: Prinsip Larangan Pauli dan Determinan Slater</h2></summary>
 
-<p><strong>Catatan:</strong> Menerapkan distribusi Bose–Einstein dengan potensial kimia μ = 0 untuk menurunkan spektrum Planck, hukum pergeseran Wien, dan hukum Stefan–Boltzmann.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan konsekuensi langsung antisimetri fermion: prinsip larangan Pauli, konstruksi determinan Slater N-elektron, gaya tukar efektif, dan struktur kulit periodik [S1, S2].</p>
 
   <details>
-  <summary><h3>A. Mengapa Potensial Kimia Foton Bernilai Nol (μ = 0)</h3></summary>
+  <summary><h3>A. Pernyataan matematis prinsip larangan Pauli</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menuliskan fungsi distribusi Planck f_Planck(ω) = 1 / (exp(ħω/(k_B T)) − 1). Fokus subbab: Menjelaskan secara termodinamika mengapa jumlah foton dalam rongga bersuhu T tidak kekal sehingga μ = (∂F/∂N)_{T,V} = 0.</p>
+  <p>Membuktikan bahwa tidak ada dua fermion identik yang dapat menempati keadaan kuantum tunggal yang persis sama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Dinding rongga terus-menerus menyerap dan memancarkan foton baru.</li>
-    <li>jumlah total foton menyesuaikan diri untuk meminimalkan energi bebas Helmholtz F.</li>
-    <li>akibatnya ∂F/∂N = μ = 0 secara eksak.</li>
+    <li>Substitusi α₁ = α₂ pada keadaan antisimetrik menghasilkan vektor nol</li>
+    <li>Peran semua bilangan kuantum termasuk spin (n, l, m_l, m_s)</li>
+    <li>Konsekuensi jumlah hunian maksimum n_k ≤ 1 untuk setiap mode tunggal</li>
+    <li>Perbedaan ruang fasa fermion dengan partikel klasik</li>
+    <li>Dampak stabilitas materi makroskopik (mencegah keruntuhan atom) [S1, S2]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>μ_foton = 0 ⇒ ⟨n(ω)⟩ = 1 / ( exp(ħω / (k_B T)) − 1 ).</p>
+  <p>ψ_A(q₁, q₂) = (1/√2)[ψ_α(q₁)ψ_β(q₂) - ψ_β(q₁)ψ_α(q₂)] = 0 jika α = β.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tetapkan μ = 0 pada distribusi Bose–Einstein Bab 5C. 2. Ganti ε dengan ħω. 3. Periksa perilaku batas frekuensi rendah ħω jauh lebih kecil dari k_B T (mendekati k_B T/(ħω), hukum Rayleigh–Jeans!).</p>
+  <ol>
+    <li>Periksa daftar lengkap bilangan kuantum setiap fermion</li>
+    <li>Bandingkan pasangan (n, l, m_l, m_s) untuk tiap elektron</li>
+    <li>Jika ada satu saja bilangan yang berbeda, keadaan diizinkan</li>
+    <li>Jika semua sama, amplitudo total otomatis lenyap</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada frekuensi rendah ħω = 0,01 k_B T, e^{0,01} − 1 ≈ 0,01005 sehingga ⟨n⟩ ≈ 99,5 foton per mode (sangat dekat nilai klasik 100). Sebaliknya pada ħω = 10 k_B T, ⟨n⟩ ≈ 4,54 × 10⁻⁵ (tertekan eksponensial!). Latihan: hitung rata-rata okupansi mode foton pada ħω = k_B T. (Kunci: 1/(e − 1) ≈ 0,582 foton). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.2–7.6)).</p>
+  <p>Pada kulit atom n = 2, terdapat subkulit 2s (l = 0, m_l = 0) dan 2p (l = 1, m_l = -1, 0, +1), total 1 + 3 = 4 orbital spasial. Dengan 2 arah spin (m_s = ±1/2), kapasitas maksimum elektron adalah 2 × 4 = 8 elektron. Secara umum kapasitas kulit n adalah Σ_{l=0}^{n-1} 2(2l+1) = 2n². Latihan: tentukan kapasitas total elektron kulit n = 4.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas radiasi rongga non-termal atau laser.</p>
+  <p>Hanya berlaku bagi fermion identik (seperti dua elektron); elektron dan muon dapat berada pada keadaan ruang-spin yang sama.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Langsung digabungkan dengan g_foton(ω) Bab 6E untuk spektrum energi Planck di Subbab 10B.</p>
+  <p>Menjadi syarat mutlak penurunan distribusi Fermi-Dirac di Bab 10.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menganggap bahwa jumlah foton N dalam rongga hitam tetap konstan saat suhu dinding dinaikkan.</p>
+  <p>Menyatakan dua elektron tidak boleh memiliki bilangan kuantum spasial sama, padahal diperbolehkan asalkan spinnya berlawanan.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penurunan Hukum Radiasi Planck u(ω) dan u(λ)</h3></summary>
+  <summary><h3>B. Konstruksi dan sifat aljabar determinan Slater</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menuliskan densitas energi spektral u(ω) serta memeriksa batas Rayleigh–Jeans dan Wien. Fokus subbab: Mengalikan rapat keadaan foton g_foton(ω)/V dengan energi ħω dan okupansi Planck.</p>
+  <p>Menulis fungsi gelombang antisimetrik ternormalisasi untuk sistem N fermion menggunakan determinan matriks N×N.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Spektrum u(ω) = (ħω³/(π²c³)) / (e^{ħω/k_B T} − 1) memadukan batas klasik ω²T di frekuensi rendah dan peluruhan eksponensial ω³e^{−ħω/k_B T} di frekuensi tinggi, memecahkan bencana ultraviolet.</li>
+    <li>Bentuk determinan Slater dengan faktor normalisasi 1/√N!</li>
+    <li>Menukar dua baris/kolom membalik tanda determinan</li>
+    <li>Dua kolom identik otomatis membuat determinan sama dengan nol</li>
+    <li>Menghitung normalisasi ⟨Ψ|Ψ⟩ = 1 untuk spin-orbital ortonormal</li>
+    <li>Penerapan efisien pada atom berelektron banyak (Li, Be) [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>u(ω) = (ħ ω³ / (π² c³)) · 1 / (exp(ħω/(k_B T)) − 1).</p>
+  <p>Ψ(q₁, …, q_N) = (1/√N!) det[χ_{α_j}(q_i)], dengan q_i menyatakan koordinat ruang dan spin partikel ke-i.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Kalikan g_foton(ω)/V = ω²/(π²c³) dengan ħω. 2. Kalikan dengan ⟨n(ω)⟩ = 1/(e^{ħω/k_B T} − 1). 3. Untuk mengubah ke u(λ), gunakan |dω/dλ| = 2πc/λ² (bukan sekadar substitusi ω = 2πc/λ!).</p>
+  <ol>
+    <li>Susun daftar N spin-orbital ortonormal χ₁, …, χ_N</li>
+    <li>Buat matriks N×N dengan baris = partikel dan kolom = keadaan</li>
+    <li>Hitung determinan menggunakan ekspansi kofaktor</li>
+    <li>Pastikan faktor 1/√N! di luar determinan</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dalam batas frekuensi rendah, ekspansi e^x − 1 ≈ x mengubah u(ω) menjadi ω² k_B T / (π²c³) (bebas dari ħ, tepat hukum Rayleigh–Jeans!). Latihan: mengapa rumus u(λ) memiliki faktor λ^{−5} alih-alih λ^{−3}? (Kunci: ω³ ∝ λ^{−3} dikalikan Jacobian |dω/dλ| ∝ λ^{−2} memberi λ^{−5}). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.2–7.6)).</p>
+  <p>Untuk N = 3 (misal atom Litium 1s↑, 1s↓, 2s↑): Ψ = (1/√6) det[[χ₁(q₁), χ₂(q₁), χ₃(q₁)], [χ₁(q₂), χ₂(q₂), χ₃(q₂)], [χ₁(q₃), χ₂(q₃), χ₃(q₃)]]. Menukar partikel 1 dan 2 menukar baris 1 dan 2, mengalikan Ψ dengan -1. Jika χ₃ diganti χ₁, kolom 1 dan 3 identik sehingga Ψ ≡ 0. Latihan: tuliskan determinan Slater 2×2 untuk keadaan dasar Helium.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas emisivitas permukaan benda nyata (greybody).</p>
+  <p>Satu determinan Slater merupakan pendekatan partikel bebas/Hartree-Fock; interaksi kuat membutuhkan kombinasi linear banyak determinan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi sumber hukum pergeseran Wien (Subbab 10C) dan Stefan–Boltzmann (Subbab 10D).</p>
+  <p>Menjadi representasi formal bagi perhitungan energi tukar dan struktur kulit.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengubah u(ω) menjadi u(λ) hanya dengan mengganti ω = 2πc/λ tanpa mengalikan Jacobian |dω/dλ|.</p>
+  <p>Menghilangkan faktor 1/√N! sehingga gagal memenuhi normalisasi probabilitas total.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Hukum Pergeseran Wien: λ_max T = 2,898 × 10⁻³ m·K</h3></summary>
+  <summary><h3>C. Lubang Fermi dan korelasi ruang antarfermion</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung λ_max dari suhu benda hitam T menggunakan konstanta pergeseran Wien. Fokus subbab: Mencari puncak distribusi Planck u(λ) untuk menentukan suhu permukaan bintang dan radiasi kosmik CMB.</p>
+  <p>Menganalisis fungsi korelasi pasangan g(r) untuk menunjukkan bagaimana larangan Pauli menciptakan 'lubang' di sekitar fermion.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menurunkan u(λ) terhadap λ memberi persamaan transendental (x − 5)e^x + 5 = 0 dengan solusi x = hc/(λ_max k_B T) ≈ 4,965; akibatnya λ_max · T = 2,897 771 955 × 10⁻³ m·K.</li>
+    <li>Peluang menemukan dua fermion berjarak r pada spin sama mendekati nol saat r → 0</li>
+    <li>Skala jejari lubang Fermi sebanding dengan 1/k_F</li>
+    <li>Mengapa lubang Fermi muncul tanpa interaksi Coulomb</li>
+    <li>Pereduksian energi tolak rata-rata antar elektron berspin sejajar</li>
+    <li>Kontras terhadap g(r) &gt; 1 (bunching) pada gas boson bebas [S2, S3]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>λ_max · T = b = 2,897 772 × 10⁻³ m·K.</p>
+  <p>Untuk gas fermion bebas spin sejajar 3D: g_↑↑(r) = 1 - [3(sin(k_F r) - k_F r cos(k_F r)) / (k_F r)³]².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil suhu permukaan T (dalam Kelvin). 2. Bagi konstanta Wien b = 2,898 × 10⁻³ m·K dengan T. 3. Konversi hasilnya ke nm atau μm.</p>
+  <ol>
+    <li>Tetapkan limit x = k_F r → 0 memakai ekspansi sin x ≈ x - x³/6</li>
+    <li>Evaluasi g_↑↑(0) = 1 - 1 = 0</li>
+    <li>Evaluasi g_↑↑(r) saat r → ∞ mendekati 1</li>
+    <li>Bandingkan dengan korelasi spin berlawanan g_↑↓(r) = 1</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: permukaan Matahari (T ≈ 5.778 K) memancarkan puncak spektrum u(λ) pada λ_max = 2,898 × 10⁻³ / 5.778 ≈ 502 nm (cahaya hijau-biru tampak). Radiasi latar kosmik CMB (T = 2,725 K) memuncak di λ_max ≈ 1,06 mm (gelombang mikro). Latihan: hitung puncak λ_max radiasi termal tubuh manusia pada suhu T = 310 K. (Kunci: ≈ 9,35 μm, inframerah termal). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
+  <p>Untuk elektron pada logam dengan k_F ≈ 1,36 × 10¹⁰ m⁻¹ (seperti tembaga), pada jarak r = 1/(k_F) ≈ 0,074 nm (x = 1): fungsi j₁(1)/1 = (sin 1 - cos 1)/1³ ≈ 0,8415 - 0,5403 = 0,3012. Maka g_↑↑ = 1 - (3 × 0,3012)² = 1 - 0,816 = 0,184 (peluang turun lebih dari 80%). Latihan: hitung g_↑↑ pada x = k_F r = 2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perbedaan sedikit nilai puncak u(ω) (x ≈ 2,821) terhadap puncak u(λ) (x ≈ 4,965).</p>
+  <p>Rumus analitik hanya berlaku pada gas Fermi seragam tanpa interaksi pada T = 0.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengaitkan mekanika kuantum langsung dengan astrofisika observasional.</p>
+  <p>Menghubungkan larangan Pauli mikroskopik dengan tekanan degenerasi makroskopik (Bab 13).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menyamakan frekuensi puncak ν_max dengan c/λ_max (keduanya berbeda akibat faktor Jacobian!).</p>
+  <p>Mengira lubang Fermi hanya berlaku bagi pasangan elektron spin berlawanan (padahal spin berlawanan tidak berkorelasi pada gas bebas).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Hukum Stefan–Boltzmann U/V ∝ T⁴ dan Intensitas Radiasi</h3></summary>
+  <summary><h3>D. Energi keadaan dasar dan pengisian kulit atom sederhana</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung rapat energi total u = a T⁴ dan fluks daya permukaan j* = σ_SB T⁴. Fokus subbab: Mengintegralkan spektrum Planck dari ω = 0 hingga ∞ memakai integral ∫_0^∞ x³/(e^x − 1) dx = π⁴/15.</p>
+  <p>Menerapkan prinsip larangan Pauli pada pengisian tingkat energi sistem banyak fermion dalam sumur potensial maupun atom.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Integrasi menghasilkan densitas energi total proportional T⁴; fluks pancaran per satuan luas permukaan benda hitam adalah j* = (c/4)(U/V) = σ_SB T⁴ dengan σ_SB = 2π⁵k_B⁴/(15c²h³).</li>
+    <li>Aturan pengisian tingkat terendah hingga teratas (prinsip Aufbau)</li>
+    <li>Tingkat terisi penuh dan energi Fermi diskret</li>
+    <li>Mengapa energi total N fermion jauh lebih besar dari N × E₀</li>
+    <li>Peningkatan energi total secara tak linear seiring jumlah partikel</li>
+    <li>Skala energi total dalam kotak 1D vs 3D [S2]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>U / V = (π² k_B⁴ / (15 ħ³ c³)) T⁴; j* = σ_SB T⁴; σ_SB = 5,670 374 × 10⁻⁸ W/(m²·K⁴).</p>
+  <p>Pada kotak 1D panjang L dengan N fermion spin-1/2 (N genap), setiap tingkat n terisi 2 elektron hingga n_F = N/2; E_tot = 2 E₁ Σ_{n=1}^{N/2} n².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung T⁴. 2. Kalikan konstanta Stefan–Boltzmann σ_SB untuk mendapatkan daya per m². 3. Kalikan luas permukaan A untuk total luminositas.</p>
+  <ol>
+    <li>Identifikasi degenerasi tiap tingkat energi g_n</li>
+    <li>Isi tingkat dari energi terendah hingga seluruh N fermion terakomodasi</li>
+    <li>Jumlahkan E_tot = Σ n_i E_i</li>
+    <li>Bandingkan terhadap N boson yang seluruhnya menumpuk di E₁</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk Matahari (T = 5.778 K), fluks permukaan j* = 5,670 × 10⁻⁸ × (5.778)⁴ ≈ 6,32 × 10⁷ W/m² (63,2 MW/m²!). Latihan: jika suhu permukaan sebuah filamen lampu digandakan 2 kali lipat, berapa kali lipat daya radiasinya bertambah? (Kunci: 2⁴ = 16 kali lipat). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
+  <p>Untuk N = 6 fermion spin-1/2 dalam kotak 1D (E_n = n² E₁): tingkat n = 1 terisi 2 (2 E₁), n = 2 terisi 2 (8 E₁), n = 3 terisi 2 (18 E₁). Energi total E_tot = 2 + 8 + 18 = 28 E₁! Bandingkan dengan 6 boson yang semuanya berada di n = 1 dengan energi total hanya 6 E₁ (rasio 28/6 ≈ 4,67× lebih besar). Latihan: hitung E_tot untuk N = 8 fermion spin-1/2 di kotak 1D.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas proses transfer radiasi atmosferik.</p>
+  <p>Mengabaikan tolakan antarpartikel sehingga hanya memberikan energi kinetik dasar murni.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi acuan langsung bagi radiasi tekanan P = U/(3V) di Subbab 10E.</p>
+  <p>Merupakan versi diskret dari gas Fermi makroskopik yang dihitung kontinu di Bab 13.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Lupa faktor geometris 1/4 saat menghubungkan rapat energi rongga (U/V) ke fluks permukaan (j* = cU/(4V)).</p>
+  <p>Menumpuk seluruh N fermion di tingkat n = 1 ketika menghitung energi keadaan dasar.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Tekanan Radiasi dan Entropi Gas Foton</h3></summary>
+  <summary><h3>E. Stabilitas makroskopik materi dan batas tekanan degenerasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengevaluasi tekanan radiasi dan hukum ekspansi adiabatik VT³ = konstan. Fokus subbab: Menghitung tekanan gas foton P = (1/3)(U/V) dan entropi S = (4/3)(U/T) ∝ V T³.</p>
+  <p>Menghubungkan prinsip larangan Pauli dengan mengapa materi padat tidak runtuh dan memiliki kekakuan volume.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Untuk partikel tak-bermassa (ε = cp), tekanan selalu sepertiga rapat energi; ekspansi adiabatik isentropik menjaga VT³ = konstan (menjelaskan pendinginan alam semesta seiring pemuaian!).</li>
+    <li>Skala energi kinetik elektron terkompresi ΔE ~ ℏ²/(2m_e d²)</li>
+    <li>Munculnya tekanan keluar efektif P = -∂E/∂V &gt; 0</li>
+    <li>Skala tekanan bulk modulus logam dari gas elektron bebas</li>
+    <li>Analogi singkat menuju bintang katai putih (tekanan degenerasi elektron)</li>
+    <li>Pentingnya spin setengah-bulat bagi keberadaan kimia modern [S2, S3]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>P = U / (3 V); S = (4/3) (U / T); VT³ = konstan (adiabatik).</p>
+  <p>Tekanan degenerasi skala dimensional P ~ (ℏ²/m) n^{5/3}; meningkat tajam saat kerapatan n bertambah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung densitas energi U/V = (4σ_SB/c)T⁴. 2. Bagi 3 untuk tekanan P. 3. Hitung entropi S = (4/3)U/T.</p>
+  <ol>
+    <li>Tentukan kerapatan bilangan n = N/V</li>
+    <li>Hitung skala energi per partikel ε_F ~ (ℏ²/2m)(3π²n)^{2/3}</li>
+    <li>Evaluasi tekanan degenerasi P = (2/5) n ε_F</li>
+    <li>Bandingkan dengan tekanan atmosfer 1,01 × 10⁵ Pa</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada pusat Matahari (T ≈ 1,5 × 10⁷ K), densitas energi foton U/V ≈ 3,83 × 10¹³ J/m³, sehingga tekanan radiasinya P ≈ 1,28 × 10¹³ Pa ≈ 128 juta atm! Latihan: bila alam semesta memuai hingga panjang skalanya berlipat 10 kali (V naik 1.000 kali), bagaimana perubahan suhu radiasi CMB-nya? (Kunci: T turun 10 kali lipat karena T ∝ V^{−1/3}). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.2–7.6)).</p>
+  <p>Untuk elektron dalam logam tembaga (n ≈ 8,47 × 10²⁸ m⁻³, ε_F ≈ 7,00 eV = 1,12 × 10⁻¹⁸ J): tekanan degenerasi P = (2/5)(8,47 × 10²⁸)(1,12 × 10⁻¹⁸) = 3,79 × 10¹⁰ Pa ≈ 37,9 GPa (374.000 kali tekanan atmosfer!). Latihan: hitung bagaimana P berubah jika kerapatan n dilipatgandakan 8 kali.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas detail kosmologi Friedmann–Lemaître.</p>
+  <p>Tidak memperhitungkan gaya tarik elektrostatik ion positif yang menyeimbangkan tekanan degenerasi sehingga logam tidak meledak keluar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup bahasan gas foton Bab 10 menuju fonon getaran kisi di Bab 11.</p>
+  <p>Mengakhiri bagian mikroskopik Bab 1–6 dan menjadi pratinjau langsung hasil eksak Bab 13.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Memakai rasio P = (2/3)(U/V) untuk gas foton (nilai yang benar adalah 1/3).</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 11: Fonon: Model Einstein dan Model Debye Padatan</h2></summary>
-
-<p><strong>Catatan:</strong> Memperlakukan getaran kisi kristal sebagai kuasipartikel boson (fonon) ber-potensial kimia μ = 0 untuk menjelaskan kapasitas panas padatan di suhu rendah.</p>
-
-  <details>
-  <summary><h3>A. Kegagalan Klasik Dulong–Petit dan Model Einstein</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung kapasitas panas Einstein C_V(T) dari N osilator harmonik 3D berfrekuensi tunggal ω_E. Fokus subbab: Memperlihatkan mengapa kapasitas panas padatan turun menuju nol saat T → 0 (tidak tetap 3R).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Einstein mengasumsikan seluruh 3N mode getaran berfrekuensi sama ω_E.</li>
-    <li>menghasilkan peluruhan eksponensial e^{−T_E/T} saat T → 0.</li>
-    <li>berhasil menjelaskan tren penurunan meski terlalu cepat di suhu sangat rendah.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>C_E = 3 N k_B (T_E / T)² exp(T_E / T) / (exp(T_E / T) − 1)²; T_E = ħ ω_E / k_B.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung rasio x = T_E / T. 2. Evaluasi x² e^x / (e^x − 1)². 3. Kalikan dengan nilai batas tinggi 3R ≈ 24,94 J/(mol·K).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: saat suhu sangat tinggi (T = 5 T_E, x = 0,20), nilai fungsi Einstein x²e^x/(e^x−1)² ≈ 0,997 sehingga C_V ≈ 2,99 R (tepat hukum Dulong–Petit!). Saat T = 0,20 T_E (x = 5), C_V turun tajam menjadi ≈ 0,52 R. Latihan: berapakah C_E / (3R) pada suhu T = T_E (x = 1)? (Kunci: e / (e − 1)² ≈ 0,921). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.2–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas cabang fonon optik secara rinci.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi pijakan penyempurnaan oleh model Debye pada Subbab 11B.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap bahwa model Einstein cocok eksak mengikuti hukum T³ eksperimental di dekat 0 K (Einstein meluruh eksponensial, terlalu cepat).</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Model Debye: Spektrum Frekuensi hingga ω_D</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung jumlah total mode 3N untuk menetapkan frekuensi potong ω_D dan suhu Debye T_D. Fokus subbab: Mengganti frekuensi tunggal Einstein dengan spektrum akustik kontinu 3 polarisasi (1 longitudinal, 2 transversal) berfrekuensi batas ω_D.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Untuk menjaga jumlah derajat kebebasan kristal tetap 3N, integral g_fonon(ω) dω dipotong di ω_D; menghasilkan T_D = ħω_D/k_B yang khas bagi tiap bahan (Pb ≈ 105 K, Cu ≈ 343 K, Berlian ≈ 2.230 K).</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>g_fonon(ω) = (3 V ω²) / (2π² v_s³); ω_D = v_s (6π² N / V)^{1/3}; T_D = ħ ω_D / k_B.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung kecepatan bunyi efektif rata-rata v_s. 2. Hitung kerapatan atom N/V. 3. Evaluasi ω_D = v_s (6π²N/V)^{1/3}. 4. Bagi dengan k_B/ħ untuk memperoleh T_D.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: berlian memiliki ikatan karbon sangat kaku sehingga v_s sangat tinggi dan T_D ≈ 2.230 K. Pada suhu ruang (300 K), rasio T/T_D hanya 0,13 — menjelaskan mengapa kapasitas panas molar berlian pada suhu ruang baru ~6 J/(mol·K), jauh di bawah 3R ≈ 24,9 J/(mol·K)! Latihan: bila dua bahan ber-kerapatan atom sama tetapi bahan A memiliki v_s dua kali lebih cepat, berapa rasio T_D(A)/T_D(B)? (Kunci: 2 kali lebih besar). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.2–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas struktur dispersi fonon zona Brillouin penuh.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melahirkan hukum Debye T³ pada Subbab 11C.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira jumlah polarisasi fonon adalah 2 seperti foton (padatan punya 3: 1 longitudinal + 2 transversal).</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Hukum T³ Debye pada Suhu Sangat Rendah (T jauh lebih kecil dari T_D)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung kapasitas panas molar kisi pada suhu kriogenik dari nilai suhu Debye T_D. Fokus subbab: Menurunkan kapasitas panas padatan C_V = (12π⁴/5) N k_B (T/T_D)³ yang sesuai eksak dengan eksperimen.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Saat T jauh lebih kecil dari T_D, batas atas integral x_D = T_D/T → ∞ sehingga integral menghasilkan π⁴/15.</li>
-    <li>kapasitas panas sebanding T³.</li>
-    <li>menyatu dengan γT elektron di grafik Bab 8D.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>C_D(T) ≈ (12 π⁴ / 5) N k_B (T / T_D)³ ≈ 233,8 N k_B (T / T_D)³.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cek syarat T kurang dari T_D / 10. 2. Hitung rasio (T/T_D)³. 3. Kalikan dengan 233,8 × R ≈ 1.944 J/(mol·K).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk tembaga (T_D = 343 K) pada suhu T = 10,0 K, (T/T_D)³ = (10/343)³ ≈ 2,48 × 10⁻⁵. Maka c_V,kisi ≈ 1.944 × 2,48 × 10⁻⁵ ≈ 0,0482 J/(mol·K). Latihan: jika suhu diturunkan dari 10,0 K menjadi 5,0 K, berapa faktor penurunan kapasitas panas kisi Debye? (Kunci: (1/2)³ = 1/8 kali lebih kecil). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.2–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas anomali kapasitas panas linear pada kaca amorf.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi suku βT³ pada kurva pemisahan elektron–fonon Bab 8D.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan rumus hukum T³ Debye di dekat atau di atas suhu Debye T_D.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Perbandingan Foton vs Fonon sebagai Boson Tak-Kekal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengidentifikasi persamaan (μ = 0, u ∝ T⁴ di T rendah) serta perbedaan (jumlah polarisasi dan batas ω_D) keduanya. Fokus subbab: Menyandingkan kesamaan dan perbedaan utama antara radiasi elektromagnetik dan getaran kisi kristal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keduanya adalah boson tanpa kekekalan jumlah partikel (μ = 0) dan dispersi linear; perbedaan: foton punya 2 polarisasi tanpa frekuensi potong, fonon punya 3 polarisasi dengan batas potong ω_D.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Foton: g_p = 2, ω_max = ∞; Fonon: g_p = 3, ω_max = ω_D.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Bandingkan jumlah polarisasi transversal dan longitudinal. 2. Periksa ada tidaknya jarak kisi diskret a (yang memotong panjang gelombang λ_min ~ 2a).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jarak antar atom logam sekitar a ≈ 0,25 nm sehingga tidak ada getaran gelombang mekanik dengan panjang gelombang jauh di bawah ~0,50 nm (memicu batas ω_D). Sebaliknya vakum bersifat kontinu sehingga foton tidak memiliki batas potong ω_max. Latihan: bila hukum energi fonon T rendah proporsional T⁴ dan foton T⁴, mengapa kapasitas panas fonon jenuh ke 3R di T tinggi sementara foton terus tumbuh seperti T³? (Kunci: karena jumlah mode fonon terbatas 3N sedangkan mode foton tak hingga!). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.2–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas hamburan fonon–fonon (proses Umklapp).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memperdalam intuisi kesatuan statistika boson Bab 10–11.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa energi foton dalam rongga hitam juga mengalami penjenuhan seperti hukum Dulong–Petit.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Ringkasan Kapasitas Panas Logam Lintas Rentang Suhu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memprediksi rezim dominasi elektron, fonon T³, dan Dulong–Petit untuk sembarang logam. Fokus subbab: Menyatukan kontribusi elektron (γT) dan fonon (βT³ → 3R) dari mendekati 0 K hingga suhu ruang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Suhu sangat rendah (T kurang dari ~4 K): elektron γT menang.</li>
-    <li>suhu kriogenik menengah (~10–50 K): kisi βT³ menang.</li>
-    <li>suhu tinggi (T lebih dari T_D): kisi jenuh ke 3R dan elektron tetap kecil (~1%).</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>C_total = γ T + C_Debye(T/T_D).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Bandingkan T dengan suhu silang T* = √(γ/β) dan suhu Debye T_D. 2. Tentukan suku mana yang paling dominan di suhu tersebut.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada logam timbal (Pb, T_D = 105 K), pada suhu ruang 300 K sudah berada jauh di atas T_D sehingga C_total ≈ 3R ≈ 25 J/(mol·K). Sebaliknya berlian (T_D = 2.230 K) masih jauh di bawah T_D pada 300 K. Latihan: mengapa timbal mencapai Dulong–Petit lebih cepat daripada berlian? (Kunci: karena T_D timbal jauh lebih rendah, 105 K vs 2.230 K). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.2–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup kontribusi panas fase magnetik (magnon).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 11 dan membuka kondensasi Bose–Einstein ideal di Bab 12.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap bahwa pada semua bahan di suhu 300 K selalu sudah mencapai nilai Dulong–Petit 3R.</p>
+  <p>Menjelaskan kekakuan padatan murni dari tolakan Coulomb klasik tanpa memperhitungkan energi kinetik degenerasi kuantum.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Gas Boson Ideal dan Kondensasi Bose–Einstein (Teori)</h2></summary>
+<summary><h2>Bab 7: Keadaan Simetris Boson dan Operator Permanen</h2></summary>
 
-<p><strong>Catatan:</strong> Membahas batas suhu kritis T_c teoretis pada gas boson masif ideal 3D ketika potensial kimia μ menyentuh 0 dan fraksi makroskopis mulai mengisi keadaan dasar.</p>
+<p><strong>Catatan:</strong> Bab ini membedah struktur keadaan simetris untuk partikel boson, fungsi permanen sebagai pasangan determinan Slater, serta peningkatan peluang pengelompokan boson (bunching) [S1, S2].</p>
 
   <details>
-  <summary><h3>A. Batas Kapasitas Keadaan Tereksitasi N_ex,max(T)</h3></summary>
+  <summary><h3>A. Konstruksi fungsi gelombang simetris dan permanen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menurunkan N_ex,max(T) = V (mk_B T / (2πħ²))^{3/2} ζ(3/2). Fokus subbab: Menghitung jumlah maksimum boson yang dapat ditampung oleh seluruh keadaan tereksitasi (ε lebih dari 0) saat μ = 0.</p>
+  <p>Menulis keadaan simetris ternormalisasi N boson menggunakan operator permanen dan faktor degenerasi hunian n_k!.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Karena integral g₃D(ε)/(e^{βε} − 1) konvergen pada ε = 0 dengan nilai Γ(3/2)ζ(3/2) (ζ(3/2) ≈ 2,612), pada suhu cukup rendah kapasitas seluruh keadaan tereksitasi menjadi lebih kecil dari N total!.</li>
+    <li>Definisi permanen matriks tanpa faktor tanda sgn(π)</li>
+    <li>Normalisasi umum √(∏ n_k! / N!) untuk keadaan dengan hunian ganda</li>
+    <li>Perbedaan kunci saat dua atau lebih boson menempati keadaan tunggal sama</li>
+    <li>Pengecekan Ψ_S ≠ 0 meski seluruh boson berada pada α₁ = α₂ = … = α_N</li>
+    <li>Contoh tiga boson dalam dua orbital [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>N_ex,max(T) = V (m k_B T / (2π ħ²))^{3/2} ζ(3/2); ζ(3/2) ≈ 2,612.</p>
+  <p>Ψ_S(q₁, …, q_N) = √(∏_k n_k! / N!) Σ_{π distinct} |α_{π(1)}, …, α_{π(N)}⟩, atau (1/√(N! ∏ n_k!)) perm[χ_{α_j}(q_i)].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pasang syarat kritis μ = 0. 2. Substitusikan x = βε ke integral ∫ g₃D(ε)/(e^{βε} − 1) dε. 3. Evaluasi integral baku Γ(3/2)ζ(3/2) = (√π/2)(2,612). 4. Nyatakan dalam λ_th: N_ex,max = 2,612 V / λ_th³.</p>
+  <ol>
+    <li>Tentukan bilangan hunian n_k pada tiap orbital tunggal</li>
+    <li>Hitung jumlah permutasi berbeda N! / (∏ n_k!)</li>
+    <li>Bentuk penjumlahan seluruh permutasi dengan tanda +1</li>
+    <li>Bagi dengan akar jumlah permutasi berbeda agar normalisasi bernilai 1</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nilai fungsi zeta Riemann ζ(3/2) ≈ 2,612 menunjukkan bahwa tepat saat kerapatan fase n λ_th³ = 2,612, seluruh keadaan tereksitasi tepat jenuh! Latihan: bila suhu T diturunkan separuhnya (T/2), berapa fraksi sisa kapasitas maksimum N_ex,max? (Kunci: (1/2)^{3/2} = 1/(2√2) ≈ 0,354 atau 35,4%). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.2–7.6)).</p>
+  <p>Untuk N = 3 boson dengan dua partikel di |a⟩ (n_a = 2) dan satu di |b⟩ (n_b = 1): jumlah suku unik adalah 3!/(2!1!) = 3, yaitu |aab⟩, |aba⟩, |baa⟩. Jadi Ψ_S = (1/√3)(|aab⟩ + |aba⟩ + |baa⟩). Jika memakai rumus permanen penuh (3! = 6 suku dengan 2 duplikat masing-masing), pembaginya adalah √(3! × 2! × 1!) = √12 = 2√3, menghasilkan bentuk identik. Latihan: tuliskan Ψ_S ternormalisasi untuk N = 4 boson dengan n_a = 2 dan n_b = 2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kondensasi dalam perangkap harmonik eksperimental (kandidat buku baru).</p>
+  <p>Tidak memperhitungkan interaksi antarboson (asumsi gas ideal tak berinteraksi).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Langsung menghasilkan rumus suhu kritis T_c di Subbab 12B.</p>
+  <p>Menjadi kontras langsung terhadap determinan Slater Bab 6.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa jumlah total partikel N lenyap ketika integral kontinu g₃D(ε) gagal menampung sisa partikel (sisanya berkumpul di keadaan dasar ε = 0!).</p>
+  <p>Memakai faktor normalisasi 1/√N! pada boson berhunian ganda sehingga peluang total melebihi 1.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Suhu Kritis Kondensasi Bose–Einstein Ideal T_c</h3></summary>
+  <summary><h3>B. Peningkatan amplitudo pengelompokan boson (bosonic enhancement)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung suhu kritis ideal T_c bagi gas helium-4 atau gas alkali encer dari kerapatan n. Fokus subbab: Menetapkan T_c dari syarat N_ex,max(T_c) = N sehingga diperoleh n λ_th³(T_c) = ζ(3/2) ≈ 2,612.</p>
+  <p>Menghitung peluang relatif menemukan dua boson dalam keadaan sama dibandingkan dua partikel terbedakan klasik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Suhu kritis T_c = (2πħ²/(mk_B))(n/2,612)^{2/3} berbanding lurus dengan n^{2/3} dan berbanding terbalik dengan massa m; makin ringan partikel dan makin rapat gas, makin tinggi T_c.</li>
+    <li>Perbandingan jumlah keadaan mikro dua partikel dalam dua mode</li>
+    <li>Rasio peluang hunian ganda boson vs klasik (1/3 vs 1/4 → peningkatan ~33%)</li>
+    <li>Peluang dua boson masuk ke kotak yang sama pada sistem N partikel dan g mode</li>
+    <li>Kaitan intuitif dengan emisi terstimulasi laser</li>
+    <li>Batas ketika jumlah mode g ≫ N [S2]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>T_c = (2π ħ² / (m k_B)) ( n / 2,612 )^{2/3}.</p>
+  <p>Untuk N partikel dan g mode: W_MB = g^N (berlabel), W_BE = (N + g - 1)! / (N!(g - 1)!), W_FD = g! / (N!(g - N)!).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Masukkan massa atom m (kg) dan kerapatan n (m⁻³). 2. Evaluasi (n/2,612)^{2/3}. 3. Kalikan faktor 2πħ²/(mk_B). 4. Nyatakan hasil dalam Kelvin, mK, atau nK.</p>
+  <ol>
+    <li>Hitung jumlah keadaan makro/mikro untuk masing-masing statistik</li>
+    <li>Identifikasi berapa konfigurasi yang memuat hunian ganda</li>
+    <li>Bagi jumlah konfigurasi ganda dengan total W</li>
+    <li>Bandingkan fraksi peluang antara BE, MB (berlabel), dan FD</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk helium-4 cair (m ≈ 6,646 × 10⁻²⁷ kg, n ≈ 2,18 × 10²⁸ m⁻³), model gas Bose ideal memprediksi T_c ≈ 3,13 K — sangat dekat dengan titik lambda superfluid nyata (2,17 K)! Latihan: hitung perbandingan T_c bila massa atom m diperbesar 4 kali pada kerapatan yang sama. (Kunci: T_c turun 4 kali lipat). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.2–7.6)).</p>
+  <p>Untuk N = 2 partikel dan g = 2 mode (A dan B): Klasik berlabel memiliki 2² = 4 keadaan ((A,A), (B,B), (A,B), (B,A)), peluang keduanya di mode sama = 2/4 = 50%. Boson memiliki 3 keadaan (|2,0⟩, |0,2⟩, |1,1⟩), peluang keduanya di mode sama = 2/3 ≈ 66,7%! Fermion memiliki 1 keadaan (|1,1⟩), peluang = 0%. Latihan: hitung peluang keduanya berada di mode sama untuk N = 2 dan g = 10.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas interaksi antar atom yang menurunkan T_c ⁴He dari 3,13 K ke 2,17 K.</p>
+  <p>Asumsi apriori bobot sama berlaku pada energi tiap mode yang sama (degenerat).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menentukan fraksi kondensat N₀/N pada Subbab 12C.</p>
+  <p>Menyiapkan dasar kombinatorik penghitungan entropi Boltzmann pada Bab 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Lupa memasukkan nilai ζ(3/2) ≈ 2,612 sehingga menaksir T_c terlalu tinggi sekitar 90%.</p>
+  <p>Menyamakan peluang hunian ganda boson dengan model pelemparan dadu klasik.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Fraksi Kondensat Keadaan Dasar N₀ / N di Bawah T_c</h3></summary>
+  <summary><h3>C. Efek Hong-Ou-Mandel pada dua foton identik (pengantar)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung persentase partikel yang berada di kondensat pada berbagai rasio suhu T/T_c. Fokus subbab: Menurunkan rumus fraksi partikel yang menumpuk secara makroskopis di tingkat energi nol: N₀/N = 1 − (T/T_c)^{3/2}.</p>
+  <p>Menerapkan interferensi simetri boson pada dua foton yang masuk bersamaan ke beam splitter 50:50.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Untuk T ≤ T_c, potensial kimia terkunci sangat dekat dengan 0.</li>
-    <li>sisa partikel N₀ = N − N_ex,max(T) otomatis mengisi tunggal keadaan dasar ε = 0.</li>
-    <li>saat T → 0, fraksi N₀/N → 100%.</li>
+    <li>Transformasi beam splitter 50:50: a₁† → (a₃† + i a₄†)/√2, a₂† → (i a₃† + a₄†)/√2</li>
+    <li>Pembatalan destruktif komponen |1, 1⟩ (keluar terpisah)</li>
+    <li>Kemunculan eksklusif |2, 0⟩ dan |0, 2⟩ (keluar berpasangan)</li>
+    <li>Ketergantungan ketajaman 'dip' pada ketidakterbedaan polarisasi dan waktu tiba</li>
+    <li>Peran simbolis sebagai bukti langsung simetri boson [S1]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>N₀ / N = 1 − (T / T_c)^{3/2} (untuk T ≤ T_c).</p>
+  <p>Untuk dua foton identik masuk ke port 1 dan 2: |1₁, 1₂⟩ → (i/√2)(|2₃, 0₄⟩ + |0₃, 2₄⟩); peluang koinsidensi P(1₃, 1₄) = 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cek syarat T ≤ T_c (bila T lebih besar dari T_c, N₀/N ≈ 0 makroskopis). 2. Hitung rasio (T/T_c)^{3/2}. 3. Kurangkan dari 1 untuk memperoleh fraksi kondensat.</p>
+  <ol>
+    <li>Substitusi operator kreasi port masuk ke port keluar</li>
+    <li>Kalikan kedua faktor dan uraikan empat suku</li>
+    <li>Perhatikan suku silang i·i + 1·1 = -1 + 1 = 0</li>
+    <li>Evaluasi norma kuadrat suku |2,0⟩ dan |0,2⟩ masing-masing 1/2</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada suhu setengah T_c (T/T_c = 0,50), fraksi kondensat adalah 1 − 0,5^{3/2} ≈ 1 − 0,354 = 0,646 (64,6% seluruh atom berada tepat di satu keadaan kuantum yang sama!). Latihan: pada rasio suhu T/T_c berapakah tepat 87,5% (7/8) atom berada di keadaan dasar? (Kunci: (T/T_c)^{3/2} = 1/8 → T/T_c = (1/8)^{2/3} = 1/4 = 0,25). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.2–7.6)).</p>
+  <p>Dengan input foton terbedakan (misal polarisasi ortogonal H dan V), tidak terjadi pembatalan silang sehingga P(koinsidensi) = 0,5 (50%). Untuk foton identik sempurna, P(koinsidensi) = 0,0 (penurunan 100%). Jika tumpang tindih temporal gelombang η = 0,8, maka P(koinsidensi) = (1 - |η|²)/2 = (1 - 0,64)/2 = 0,18. Latihan: hitung P(koinsidensi) untuk dua fermion identik pada beam splitter 50:50 ideal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas deplesi kuantum akibat interaksi tolak antar boson.</p>
+  <p>Mengasumsikan beam splitter bebas rugi (lossless) dan tidak ada foton multipasangan dari sumber.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperlihatkan perubahan fase orde makroskopis murni akibat statistika kuantum.</p>
+  <p>Menjadi contoh modern pengelompokan boson tanpa masuk ke optika kuantum lanjut.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menulis eksponen rumus kondensat sebagai (T/T_c)² atau (T/T_c)³ (nilai 3/2 berlaku untuk gas bebas 3D; nilai 3 berlaku di perangkap harmonik 3D!).</p>
+  <p>Mengira pembatalan koinsidensi terjadi karena dua foton saling bertumbukan secara fisik di dalam kaca beam splitter.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Energi dan Tekanan Gas Boson Ideal di Bawah T_c</h3></summary>
+  <summary><h3>D. Perbandingan simetri tiga jenis partikel pada dua keadaan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung tekanan gas Bose terdegenerasi P ∝ T^{5/2} yang sama sekali independen dari volume V. Fokus subbab: Menunjukkan bahwa partikel di keadaan dasar (ε = 0) tidak menyumbang energi maupun tekanan, sehingga P(T) hanya bergantung pada T!</p>
+  <p>Merangkum struktur keadaan, nilai eigen P₁₂, dan kerapatan probabilitas gabungan untuk partikel klasik, boson, dan fermion.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Untuk T ≤ T_c, kompresi volume V hanya memindahkan partikel dari keadaan tereksitasi masuk ke kondensat ε = 0 tanpa menaikkan tekanan; menghasilkan U ∝ V T^{5/2} dan C_V ∝ T^{3/2}.</li>
+    <li>Matriks perbandingan sifat tukar: Klasik (tanpa simetri), Boson (+1), Fermion (-1)</li>
+    <li>Peluang menemukan dua partikel di titik sama P(x, x)</li>
+    <li>Untuk boson: P_BE(x,x) = 2 × P_klasik(x,x)</li>
+    <li>Untuk fermion: P_FD(x,x) = 0</li>
+    <li>Visualisasi kualitatif kontur |ψ(x₁, x₂)|² di bidang (x₁, x₂) [S1, S2]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>U(T) ∝ V T^{5/2}; P(T) = (2/3)(U/V) ∝ T^{5/2} (independen dari V!); C_V ∝ T^{3/2}.</p>
+  <p>Pada garis x₁ = x₂: |ψ_BE(x, x)|² = 2|ψ_a(x)|²|ψ_b(x)|², |ψ_dist(x, x)|² = |ψ_a(x)|²|ψ_b(x)|², |ψ_FD(x, x)|² = 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Evaluasi energi hanya dari fraksi tereksitasi N_ex. 2. Kalikan U/V dengan 2/3 untuk tekanan. 3. Amati bahwa variabel V saling menghapus dari P(T).</p>
+  <ol>
+    <li>Evaluasi ψ_±(x₁, x₂) pada x₁ = x₂</li>
+    <li>Hitung kuadrat modulusnya</li>
+    <li>Bandingkan terhadap rata-rata klasik (1/2)(|ψ_a(x)|²|ψ_b(x)|² + |ψ_b(x)|²|ψ_a(x)|²)</li>
+    <li>Catat faktor penguat 2 untuk boson dan faktor nol untuk fermion</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila suhu gas Bose di bawah T_c diturunkan dari T_c ke 0,5 T_c, tekanan uap kondensat menyusut menjadi (0,5)^{5/2} ≈ 0,177 kali lipat tekanan kritis P_c, meski volumenya diperkecil separuhnya! Latihan: berapa kali lipat C_V turun jika suhu turun dari 0,8 T_c ke 0,2 T_c? (Kunci: (0,2/0,8)^{3/2} = (1/4)^{3/2} = 1/8 kali). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.2–7.6)).</p>
+  <p>Di posisi x dimana |ψ_a(x)|² = 0,4 dan |ψ_b(x)|² = 0,5 (dalam satuan 1/L): kerapatan klasik terbedakan pada x₁ = x₂ adalah 0,4 × 0,5 = 0,20. Untuk boson, nilainya menjadi 2 × 0,20 = 0,40. Untuk fermion (spin sama), nilainya tepat 0,00. Latihan: bagaimana hasil jika dua fermion memiliki spin berlawanan (singlet)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kelonjakan puncak titik lambda kapasitas panas helium-4 cair nyata.</p>
+  <p>Diasumsikan ψ_a dan ψ_b adalah dua keadaan ortogonal berbeda; bila sama, hanya boson yang mengizinkan |ψ_a(x₁)ψ_a(x₂)|².</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi gambaran termodinamika ideal sebelum perbandingan akhir FD vs BE di Bab 13.</p>
+  <p>Menjadi penutup bagian fungsi gelombang dua partikel sebelum transisi ke statistika makroskopik Bab 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa menekan wadah gas Bose di bawah T_c akan menaikkan tekanannya seperti gas ideal biasa.</p>
+  <p>Mengira P_BE(x, x) = 2 P_klasik berlaku pula pada kasus dua boson berada di orbital identik (seharusnya faktor 1, bukan 2).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Alasan Tidak Terjadinya BEC pada Gas Bebas 1D dan 2D</h3></summary>
+  <summary><h3>E. Transisi konseptual dari fungsi gelombang ke bilangan hunian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memeriksa konvergensi integral ∫ ε^{d/2 − 1} / (e^{βε} − 1) dε saat ε → 0 untuk d = 1, 2, dan 3. Fokus subbab: Menjelaskan secara matematis mengapa integral N_ex,max divergen di ε = 0 dalam dimensi 1D dan 2D.</p>
+  <p>Memperkenalkan notasi bilangan hunian |n₁, n₂, …, n_k, …⟩ (representasi Fock) yang membebaskan kita dari label partikel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pada ε → 0, e^{βε} − 1 ≈ βε sehingga integran berlaku seperti ε^{d/2 − 2}.</li>
-    <li>untuk d = 1 (ε^{−3/2}) dan d = 2 (ε^{−1}), integral divergen ke +∞ sehingga tidak ada batas jenuh.</li>
-    <li>hanya d ≥ 3 yang mengalami BEC ideal pada T lebih dari 0.</li>
+    <li>Alasan representasi koordinat menjadi tidak praktis saat N ~ 10²³</li>
+    <li>Definisi vektor keadaan Fock berdasarkan daftar hunian tiap mode</li>
+    <li>Batasan n_k ∈ {0, 1} untuk fermion dan n_k ∈ {0, 1, 2, …} untuk boson</li>
+    <li>Kaitan energi total E = Σ n_k ε_k dan jumlah partikel N = Σ n_k</li>
+    <li>Kesederhanaan penjumlahan pada ensembel kanonik besar [S2, S3]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>d = 1: ε^{−3/2} (divergen); d = 2: ε^{−1} (divergen); d = 3: ε^{−1/2} (konvergen!).</p>
+  <p>Keadaan mikro gas ideal teridentifikasi secara unik oleh barisan bilangan hunian {n_k} dengan Σ_k n_k = N dan Σ_k n_k ε_k = E.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tulis pangkat g(ε) sebagai ε^{d/2 − 1}. 2. Bagi dengan ε dari ekspansi (e^{βε} − 1) di dekat nol. 3. Cek apakah pangkat akhir lebih besar dari −1 (syarat konvergensi).</p>
+  <ol>
+    <li>Daftarkan tingkat energi mode tunggal ε₁, ε₂, …</li>
+    <li>Tentukan aturan izin n_k sesuai jenis partikel</li>
+    <li>Hitung N dan E dari jumlah berbobot</li>
+    <li>Cek apakah ada permutasi berbeda yang dianggap sama (jawabannya: tidak ada dalam notasi Fock)</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada sistem 2D (d = 2), integran di dekat ε = 0 adalah 1/ε yang antiturunannya ln(ε) → −∞ saat ε → 0. Artinya berapa pun besar N, seluruh partikel tetap muat di keadaan tereksitasi pada suhu positif manapun! Latihan: apakah gas boson bebas nonrelativistik pada ruang 4D (d = 4) mengalami BEC? (Kunci: ya, integran ε^{4/2 − 2} = ε⁰ sangat konvergen!). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.2–7.6)).</p>
+  <p>Misalkan tiga tingkat energi ε₁ = 0, ε₂ = ε, ε₃ = 2ε dengan total E = 2ε dan N = 2. Untuk boson, keadaan yang mungkin adalah |0, 2, 0⟩ dan |1, 0, 1⟩ (2 keadaan). Untuk fermion (non-degenerat), hanya |1, 0, 1⟩ yang diizinkan (1 keadaan). Latihan: daftarkan semua keadaan {n_k} untuk N = 3 boson dengan E = 3ε pada tingkat 0, ε, 2ε, 3ε.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas transisi Berezinskii–Kosterlitz–Thouless (BKT) pada superfluid 2D.</p>
+  <p>Tidak mencakup konstruksi operator medan kuantum penciptaan/pemusnahan secara formal di luar kebutuhan statistik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup bahasan Bose–Einstein Bab 12 menuju sintesis perbandingan akhir di Bab 13.</p>
+  <p>Menjadi bahasa utama seluruh perhitungan fungsi partisi Bab 8–11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa seluruh gas boson bebas selalu mengalami BEC di semua dimensi ruang.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 13: Sintesis Termodinamika: Fermi–Dirac vs Bose–Einstein vs Klasik</h2></summary>
-
-<p><strong>Catatan:</strong> Membandingkan secara langsung tekanan, energi internal, kapasitas panas, dan potensial kimia ketiga jenis gas ideal pada suhu tinggi maupun rendah.</p>
-
-  <details>
-  <summary><h3>A. Relasi Universal Tekanan–Energi P = (2/3)(U/V) vs P = (1/3)(U/V)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menerapkan P = (2/3)(U/V) untuk partikel nonrelativistik (MB, FD, BE) dan P = (1/3)(U/V) untuk ultrarelativistik/foton. Fokus subbab: Membuktikan bahwa hubungan antara tekanan P dan densitas energi U/V hanya ditentukan oleh dispersi energi, bukan jenis statistika!</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Baik gas Maxwell–Boltzmann, Fermi–Dirac, maupun Bose–Einstein nonrelativistik 3D semuanya memenuhi P = (2/3)(U/V); yang membedakan tekanan ketiganya pada (T, V, N) sama hanyalah besar U-nya.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Nonrelativistik 3D: P = (2/3)(U/V); Ultrarelativistik 3D: P = (1/3)(U/V).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Identifikasi relasi dispersi partikel (ε = p²/2m atau ε = cp). 2. Pilih faktor 2/3 atau 1/3. 3. Hitung U/V sesuai statistika yang berlaku (FD, BE, atau MB).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada gas ideal klasik U = (3/2)Nk_B T sehingga P = (2/3)(3/2)(N/V)k_B T = nk_B T. Pada gas Fermi T = 0, U = (3/5)NE_F sehingga P = (2/3)(3/5)nE_F = (2/5)nE_F. Pada gas foton, P = U/(3V). Latihan: jika gas fermion dan gas boson nonrelativistik memiliki densitas energi U/V identik 900 J/m³, berapa tekanan masing-masing? (Kunci: keduanya sama persis 600 Pa!). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas koreksi interaksi antar partikel van der Waals.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan hasil Bab 7C, Bab 10E, dan Bab 12D dalam satu prinsip universal.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa faktor 2/3 pada P = (2/3)(U/V) berubah menjadi angka lain pada fermion atau boson.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Perbandingan Tekanan pada (T, V, N) Identik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjelaskan secara fisis mengapa fermion memberi tekanan ekstra dan boson mengurangi tekanan relatif terhadap gas klasik. Fokus subbab: Memperlihatkan urutan pasti P_BE ≤ P_klasik ≤ P_FD pada gas nonrelativistik berkerapatan dan suhu sama.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Fermion saling menjauhi (gaya tukar tolak efektif) sehingga menaikkan energi rata-rata dan tekanan; boson saling berkumpul (gaya tukar tarik efektif) sehingga menurunkan tekanan di bawah nk_B T.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>P_BE ≤ P_MB = n k_B T ≤ P_FD.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung tekanan klasik acuan P_MB = nk_B T. 2. Bandingkan koefisien virial orde dua B₂(T) = ± λ_th³ / (4√2 g_s). 3. Catat tanda plus untuk fermion dan minus untuk boson.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk koreksi kuantum ringan (nλ_th³ = 0,20, g_s = 1), P/P_MB ≈ 1 ± λ_th³ n / (4√2) ≈ 1 ± 0,035. Artinya tekanan fermion sekitar 3,5% di atas gas klasik, dan tekanan boson sekitar 3,5% di bawah gas klasik! Latihan: hitung besar koreksi relatif (dalam persen) bila nλ_th³ = 0,40 dan g_s = 1. (Kunci: ±7,1%). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menghitung koefisien virial orde ketiga ke atas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan efek bunching/antibunching Bab 3B dengan tekanan makroskopik.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menukar tanda koreksi virial kedua antara fermion (positif/naik) dan boson (negatif/turun).</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Evolusi Potensial Kimia μ(T) dari 0 K hingga Suhu Tinggi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengidentifikasi tanda μ pada rezim klasik, Fermi terdegenerasi, dan Bose terkondensasi. Fokus subbab: Melacak kurva μ(T) ketiga statistika terhadap suhu untuk satu kerapatan tetap n.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Di suhu sangat tinggi (T jauh lebih besar dari T_F/T_c), ketiganya memiliki μ negatif besar dan berimpit dengan μ_MB = k_B T ln(nλ_th³/g_s); saat T turun: μ_FD naik ke +E_F, sedangkan μ_BE naik hingga mentok di 0 pada T_c.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>μ_MB = k_B T ln(n λ_th³ / g_s); μ_FD(0) = +E_F; μ_BE(T ≤ T_c) = 0.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung fugacity z = e^{βμ}. 2. Pada suhu tinggi (z jauh lebih kecil dari 1), gunakan μ ≈ k_B T ln(nλ_th³/g_s) negatif. 3. Pada T rendah, periksa batas atas fermion (+E_F) dan boson (0).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu gas helium klasik pada T = 300 K dan 1 atm memiliki nλ_th³ ≈ 3 × 10⁻⁶, sehingga μ_MB ≈ k_B T ln(3 × 10⁻⁶) ≈ −12,7 k_B T ≈ −0,33 eV (sangat negatif). Latihan: bila gas mengalami pemampatan hingga nλ_th³ = 1, berapakah nilai μ_MB? (Kunci: k_B T ln(1) = 0). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan numerik μ(T) pada suhu transisi menengah T ≈ T_F.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan secara terpadu perilaku μ di Bab 5, Bab 8A, dan Bab 12B.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa potensial kimia gas klasik μ_MB bernilai positif pada suhu ruang.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Perilaku Kapasitas Panas C_V(T) Saat T → 0</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengurutkan kurva C_V(T) di dekat nol mutlak menurut pangkat suhu T. Fokus subbab: Membandingkan laju penurunan kapasitas panas menuju nol untuk gas Fermi, gas Bose, fonon/foton, dan padatan Einstein.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Hukum ketiga termodinamika menuntut C_V → 0 saat T → 0 bagi seluruh sistem kuantum: Fermi (∝ T), Bose ideal (∝ T^{3/2}), Fonon/Foton (∝ T³), Einstein (∝ e^{−T_E/T}).</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>C_FD ∝ T; C_BE ∝ T^{3/2}; C_Debye/foton ∝ T³; C_Einstein ∝ e^{−T_E/T}.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Kenali jenis kuasipartikel atau gas. 2. Identifikasi pangkat T rendah. 3. Bandingkan mana yang paling lambat menuju nol (pangkat terkecil mendominasi di T terendah!).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada T sangat rendah (T → 0), bila dibandingkan T¹, T^{3/2}, dan T³, suku linear fermion γT selalu paling besar karena 0,01¹ = 0,01 jauh lebih besar dari 0,01^{3/2} = 0,001 maupun 0,01³ = 10⁻⁶. Latihan: urutkan besar kapasitas panas dari terbesar ke terkecil pada T = 0,01 (skala karakteristik = 1) untuk FD, BE, dan Debye. (Kunci: FD (10⁻²) lebih besar dari BE (10⁻³) lebih besar dari Debye (10⁻⁶)). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas eksitasi energi bercelah (superkonduktor BCS).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Merangkum seluruh sifat termal Bab 8, Bab 10, Bab 11, dan Bab 12.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan kapasitas panas gas ideal klasik (3/2)Nk_B tetap berlaku hingga mendekati 0 K.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teorema Himpunan Suhu Degenerasi (T_F vs T_c vs T_q)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung rasio perbandingan T_c / T_F untuk dua gas boson dan fermion bermassa dan berkerapatan identik. Fokus subbab: Menyandingkan ketiga skala suhu kuantum yang menentukan kapan deviasi terhadap fisika klasik dimulai.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>T_F = (ħ²/2mk_B)(3π²n)^{2/3} dan T_c = (2πħ²/mk_B)(n/2,612)^{2/3}; rasio keduanya berupa konstanta numerik murni T_c / T_F ≈ 0,436 (untuk g_s = 2 pada fermion vs g_s = 1 pada boson) atau ≈ 0,275 (g_s = 1 keduanya).</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>T_c / T_F ≈ 0,436 (fermion s=1/2 vs boson s=0 pada n, m sama).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung koefisien numerik (2π / 2,612^{2/3}) ≈ 3,312. 2. Hitung koefisien Fermi (3π²)^{2/3} / 2 ≈ 4,785. 3. Bagi untuk memperoleh rasio ≈ 0,692 (bila keduanya g_s = 1: 3,312 / (6π²)^{2/3}×2 ≈ 0,436).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila gas ³He (fermion s=1/2) dan ⁴He (boson s=0) dibandingkan pada kerapatan cair sama n = 2,18 × 10²⁸ m⁻³, ⁴He mengembun pada T_c ≈ 3,13 K, sedangkan ³He memiliki suhu Fermi T_F ≈ 4,5 K (dengan massa 3/4 kali ⁴He, T_F nyata ≈ 5,0 K). Latihan: jika T_F = 100 nK untuk suatu gas fermion s = 1/2, sekitar berapakah suhu kritis T_c gas boson s = 0 berkerapatan dan bermassa sama? (Kunci: ≈ 43,6 nK — hingga faktor presisi 0,69/0,44 sesuai definisi g_s). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pasangan Cooper pada superfluiditas ³He (skala mK).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 13 dan membuka aplikasi simetri spin pada molekul diatomik di Bab 14.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa suhu degenerasi boson dan fermion berbeda beberapa orde magnitudo pada kerapatan yang sama.</p>
+  <p>Menghitung |1, 0, 1⟩ sebagai dua keadaan berbeda akibat pertukaran label partikel.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Statistika Spin Inti pada Molekul Diatomik Homonuklir (H₂ &amp; D₂)</h2></summary>
+<summary><h2>Bab 8: Dari Mekanika Kuantum ke Ensembel Statistika Makroskopik</h2></summary>
 
-<p><strong>Catatan:</strong> Memperlihatkan bukti spektroskopi paling elegan teorema spin–statistika melalui orto-hidrogen, para-hidrogen, dan intensitas garis rotasi bergantian.</p>
+<p><strong>Catatan:</strong> Bab ini menjembatani keadaan kuantum diskret menuju termodinamika makroskopik melalui konsep multiplisitas, entropi Boltzmann, batasan energi dan jumlah partikel, serta aproksimasi Stirling [S2, S4].</p>
 
   <details>
-  <summary><h3>A. Simetri Total Fungsi Gelombang Molekul H₂</h3></summary>
+  <summary><h3>A. Keadaan mikro, keadaan makro, dan postulat dasar mekanika statistika</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menentukan pasangan diizinkan antara bilangan kuantum rotasi l dan spin inti total I pada H₂. Fokus subbab: Menerapkan syarat antisimetri pertukaran dua proton identik (s = 1/2) pada keadaan vibrasi-rotasi-elektronik-spin molekul H₂.</p>
+  <p>Menetapkan prinsip probabilitas apriori sama untuk setiap keadaan mikro yang dapat diakses oleh sistem terisolasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keadaan dasar elektronik (¹Σ_g⁺) dan vibrasi (v = 0) keduanya simetris (+1).</li>
-    <li>paritas rotasi adalah (−1)^l.</li>
-    <li>agar total antisimetris (−1), l genap wajib berpasangan dengan spin singlet I = 0 (para-H₂), dan l ganjil dengan triplet I = 1 (orto-H₂).</li>
+    <li>Definisi keadaan mikro (spesifikasi penuh bilangan hunian) vs keadaan makro (N, V, E)</li>
+    <li>Postulat probabilitas apriori sama (microcanonical ensemble)</li>
+    <li>Hubungan peluang keadaan makro dengan multiplisitas Ω</li>
+    <li>Peran batas termodinamika (N → ∞) dalam mempertajam puncak distribusi</li>
+    <li>Kondisi kesetimbangan sebagai keadaan makro dengan Ω terbesar [S2, S4]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>(−1)^l × P_spin = −1 ⇒ l genap ↔ I = 0 (para); l ganjil ↔ I = 1 (orto).</p>
+  <p>P(makro) = Ω(makro) / Ω_total; untuk sistem terisolasi dengan energi E tetap, setiap keadaan mikro memiliki peluang 1/Ω.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Identifikasi jenis spin inti (proton I_p = 1/2 → fermion). 2. Cek paritas rotasi (−1)^l. 3. Pasangkan dengan simetri spin (singlet = −1, triplet = +1) agar produknya −1.</p>
+  <ol>
+    <li>Identifikasi kendala makroskopik (N, V, E)</li>
+    <li>Hitung seluruh keadaan mikro Ω yang memenuhi kendala</li>
+    <li>Bandingkan Ω untuk konfigurasi berbeda</li>
+    <li>Tentukan keadaan setimbang dari maksimum Ω</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada keadaan rotasi dasar l = 0 (genap), molekul H₂ wajib berbentuk para-H₂ (singlet I = 0, bobot statistik 1). Pada l = 1 (ganjil), wajib orto-H₂ (triplet I = 1, bobot statistik 3). Latihan: pada keadaan rotasi l = 3, apakah molekul H₂ berwujud orto atau para? (Kunci: l ganjil → orto-H₂). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 5 (§5.1–5.3)).</p>
+  <p>Pada sistem N = 4 spin-1/2 tak berinteraksi dengan total spin M_s = 0 (2 atas, 2 bawah): Ω = C(4, 2) = 6. Total keadaan mikro sistem adalah 2⁴ = 16. Peluang keadaan makro paling mungkin P(M_s = 0) = 6/16 = 37,5%. Untuk N = 100 spin, P(M_s = 0) = C(100,50)/2¹⁰⁰ ≈ 0,0796, namun rasio terhadap keadaan ekstrim C(100,0) mencapai ~10²⁹! Latihan: hitung Ω dan peluang untuk M_s = +1 pada N = 4.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas konversi lambat orto–para pada penyimpanan hidrogen cair industri.</p>
+  <p>Asumsi sistem berada dalam kesetimbangan termal terisolasi tanpa perubahan volume maupun pertukaran partikel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan secara langsung simetri Buku 29 Bab 8D dan Buku 31 Bab 3C.</p>
+  <p>Menjadi pondasi penghitungan entropi pada Subbab 8.B dan fungsi partisi Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menganggap bahwa tingkat l = 0 dapat menampung baik spin singlet maupun triplet.</p>
+  <p>Menyamakan peluang keadaan makro dengan peluang keadaan mikro individual.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Rasio Populasi 3 : 1 Orto-H₂ terhadap Para-H₂ pada Suhu Ruang</h3></summary>
+  <summary><h3>B. Entropi Boltzmann dan definisi statistik temperatur</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memprediksi intensitas garis spektrum rotasi Raman bergantian pada gas H₂ suhu ruang. Fokus subbab: Menghitung rasio statistik batas suhu tinggi antara molekul orto (degenerasi 3) dan para (degenerasi 1).</p>
+  <p>Menghubungkan multiplisitas Ω ke entropi termodinamika S serta menurunkan definisi temperatur T dan potensial kimia μ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pada suhu ruang (k_B T jauh lebih besar dari θ_rot ≈ 85,4 K), jumlah keadaan rotasi genap dan ganjil sama besar.</li>
-    <li>bobot spin 2I+1 menghasilkan rasio tepat 3 : 1 (75% orto, 25% para).</li>
-    <li>pada T → 0, kesetimbangan penuh menjadi 100% para (l = 0).</li>
+    <li>Rumus fundamental Boltzmann S = k_B ln Ω</li>
+    <li>Sifat aditif entropi untuk dua sistem bebas (Ω = Ω₁ Ω₂ ⇒ S = S₁ + S₂)</li>
+    <li>Definisi temperatur 1/T = (∂S/∂E)_{N,V}</li>
+    <li>Definisi tekanan P/T = (∂S/∂V)_{E,N} dan potensial kimia -μ/T = (∂S/∂N)_{E,V}</li>
+    <li>Syarat kesetimbangan termal, mekanik, dan kimia [S2, S4]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Rasio orto : para (T tinggi) = (I + 1) / I = 3 : 1 (untuk I_p = 1/2).</p>
+  <p>S = k_B ln Ω; dS = (1/T) dE + (P/T) dV - (μ/T) dN, dengan k_B = 1,380649 × 10⁻²³ J/K.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung bobot degenerasi spin triplet (g = 3) dan singlet (g = 1). 2. Pada suhu tinggi, ambil rasio 3 : 1. 3. Pada T sangat rendah, hanya l = 0 yang terisi (100% para).</p>
+  <ol>
+    <li>Tulis ln Ω sebagai fungsi E, V, dan N</li>
+    <li>Turunkan secara parsial terhadap E untuk memperoleh β = 1/(k_B T)</li>
+    <li>Turunkan terhadap N untuk memperoleh -βμ</li>
+    <li>Periksa apakah sistem dengan β₁ = β₂ memiliki temperatur sama</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada gas hidrogen normal di suhu 300 K, 75% molekul berstatus orto (garis l ganjil tampak 3 kali lebih terang dalam spektrum Raman!) dan 25% berstatus para. Latihan: bila rasio orto : para dihitung untuk gas fermion ber-spin inti I = 3/2, berapakah rasio (I+1)/I-nya? (Kunci: 2,5 / 1,5 = 5 : 3). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 5 (§5.1–5.3)).</p>
+  <p>Jika suatu sistem memiliki Ω(E) = c E^{f/2} (contoh gas ideal monoatomik 3D dengan f = 3N): S = k_B [ln c + (3N/2) ln E]. Turunan parsial terhadap E memberikan 1/T = (3N k_B)/(2E) ⇒ E = (3/2) N k_B T! Relasi energi rata-rata klasik muncul langsung dari statistik. Latihan: gunakan hubungan yang sama pada Ω(V) ∝ V^N untuk menurunkan hukum gas ideal PV = N k_B T.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak menghitung grafik anomali kapasitas panas rotasi H₂ normal vs kesetimbangan.</p>
+  <p>Definisi diferensial berlaku mulus pada sistem makroskopik di mana E dan N sangat besar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi bukti eksperimental langsung bahwa proton adalah fermion spin-1/2.</p>
+  <p>Memastikan konsistensi parameter β dan μ yang akan diperkenalkan lewat pengali Lagrange pada Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa saat didinginkan cepat ke 20 K tanpa katalis, H₂ otomatis langsung berubah 100% menjadi para-H₂ (laju transisi sangat lambat!).</p>
+  <p>Menghilangkan faktor logaritma natural atau menggunakan log₁₀ tanpa mengubah konstanta Boltzmann.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pembalikan Pola Intensitas pada Deuterium (D₂, Boson Spin-1)</h3></summary>
+  <summary><h3>C. Aproksimasi Stirling untuk sistem banyak partikel</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menentukan pasangan (l, I_total) yang sah dan rasio suhu tinggi orto : para untuk molekul D₂. Fokus subbab: Menunjukkan bagaimana mengganti proton (fermion) dengan deuteron (boson I = 1) membalik aturan paritas dan rasio spektrum.</p>
+  <p>Menyederhanakan faktorial besar N! dalam perhitungan bobot statistik Ω dan menguji akurasi galat relatifnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Dua spin-1 bergabung menjadi 2 ⊕ 1 ⊕ 0 (simetris: I = 2, 0 dengan total bobot 5 + 1 = 6.</li>
-    <li>antisimetris: I = 1 dengan bobot 3).</li>
-    <li>karena D₂ adalah boson (total +1), l genap berpasangan dengan bobot 6 (orto-D₂) dan l ganjil dengan bobot 3 (para-D₂) → rasio 2 : 1!.</li>
+    <li>Rumus Stirling orde pertama ln N! ≈ N ln N - N</li>
+    <li>Rumus akurat √(2πN) (N/e)^N</li>
+    <li>Kapan suku (1/2) ln(2πN) boleh diabaikan</li>
+    <li>Evaluasi galat relatif untuk N = 10, 100, dan 10²³</li>
+    <li>Penerapan berulang pada koefisien binomial dan multinomial [S2]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>D₂ (boson I_d = 1): l genap → bobot 6; l ganjil → bobot 3 ⇒ rasio 6 : 3 = 2 : 1.</p>
+  <p>ln N! = N ln N - N + (1/2) ln(2πN) + O(1/N); dalam batas termodinamika digunakan ln N! ≈ N ln N - N.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung jumlah keadaan simetris I(2I+1) + (I+1) = (I+1)(2I+1) dan antisimetris I(2I+1). 2. Untuk boson, pasangkan l genap dengan keadaan simetris. 3. Hitung rasio (I+1)/I.</p>
+  <ol>
+    <li>Terapkan logaritma pada Ω yang mengandung faktorial</li>
+    <li>Ganti setiap ln X! dengan X ln X - X</li>
+    <li>Sederhanakan suku linier yang saling menghilangkan</li>
+    <li>Cek apakah galat relatif di bawah ambang toleransi</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada molekul D₂ (I_d = 1), garis rotasi genap (l = 0, 2, 4, ...) tampak tepat 2 kali lebih terang daripada garis ganjil (l = 1, 3, 5, ...) — tepat kebalikan dari H₂! Latihan: pada molekul ¹⁶O₂ (inti oksigen-16 memiliki spin I = 0, boson), keadaan rotasi l mana yang diizinkan pada keadaan dasar elektronik ³Σ_g⁻ (yang bersifat antisimetris)? (Kunci: hanya l ganjil, sehingga separuh garis rotasi hilang total!). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 5 (§5.1–5.3)).</p>
+  <p>Untuk N = 10, nilai eksak ln(10!) = ln(3.628.800) = 15,1044. Aproksimasi sederhana N ln N - N = 23,0259 - 10 = 13,0259 (galat 13,8%). Dengan tambahan suku (1/2) ln(20π) = 2,0702 diperoleh 15,0961 (galat hanya 0,055%!). Untuk N = 100, galat rumus sederhana turun menjadi ~0,8%. Latihan: hitung galat relatif ln(50!) dengan rumus sederhana vs rumus lengkap.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas molekul heteronuklir seperti HD (tidak memiliki simetri pertukaran inti identik).</p>
+  <p>Tidak boleh dipakai untuk bilangan kecil N ≤ 5 di mana diskretisasi sangat menonjol.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengonfirmasi keindahan teorema spin–statistika pada inti komposit.</p>
+  <p>Digunakan langsung untuk menurunkan distribusi MB, FD, dan BE secara kombinatorik.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mencampurkan aturan orto/para H₂ (fermion) langsung pada D₂ (boson).</p>
+  <p>Mengabaikan suku -N sehingga hanya menulis ln N! ≈ N ln N (merusak kekekalan jumlah partikel saat diturunkan).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Energi Rotasi dan Suhu Karakteristik θ_rot Molekul H₂</h3></summary>
+  <summary><h3>D. Menghitung bobot statistik Ω untuk MB, FD, dan BE</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung energi transisi l = 0 → l = 1 dan suhu karakteristik rotasi H₂. Fokus subbab: Menghitung jarak tingkat energi rotasi E_l = l(l+1) k_B θ_rot untuk memahami kapan gejala kuantum rotasi H₂ muncul.</p>
+  <p>Menuliskan ekspresi kombinatorik eksplisit untuk jumlah cara mendistribusikan N_i partikel ke g_i keadaan dalam kelompok energi ε_i.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Karena massa proton sangat ringan, momen inersia I molekul H₂ sangat kecil sehingga θ_rot = ħ²/(2Ik_B) ≈ 85,4 K (jauh lebih tinggi dibanding N₂ ≈ 2,88 K atau O₂ ≈ 2,07 K).</li>
+    <li>Maxwell-Boltzmann (dikoreksi 1/N!): Ω_MB = ∏_i g_i^{N_i} / N_i!</li>
+    <li>Fermi-Dirac (stars and bars tanpa repetisi): Ω_FD = ∏_i g_i! / [N_i!(g_i - N_i)!]</li>
+    <li>Bose-Einstein (stars and bars dengan repetisi): Ω_BE = ∏_i (N_i + g_i - 1)! / [N_i!(g_i - 1)!]</li>
+    <li>Syarat batas g_i ≥ N_i pada fermion</li>
+    <li>Perbandingan nilai Ω untuk pasangan (g_i, N_i) yang sama [S2, S3]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>E_l = l(l + 1) ħ² / (2 I) = l(l + 1) k_B θ_rot.</p>
+  <p>Ω_MB_koreksi = ∏ (g_i^{N_i}/N_i!); Ω_FD = ∏ C(g_i, N_i); Ω_BE = ∏ C(N_i + g_i - 1, N_i).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Gunakan E_l = l(l+1)k_B θ_rot. 2. Evaluasi selisih ΔE(0→1) = 2k_B θ_rot. 3. Bandingkan ΔE dengan k_B T suhu kerja.</p>
+  <ol>
+    <li>Bagi spektrum ke pita energi sempit dengan degenerasi g_i ≫ 1</li>
+    <li>Pilih rumus Ω sesuai sifat identik dan aturan hunian</li>
+    <li>Pastikan Σ N_i = N dan Σ N_i ε_i = E</li>
+    <li>Periksa urutan selalu Ω_FD &lt; Ω_MB_koreksi &lt; Ω_BE</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk H₂ (θ_rot = 85,4 K), energi tingkat l = 1 adalah 2 k_B θ_rot ≈ 14,7 meV (setara 170,8 K). Pada suhu di bawah 50 K, sebagian besar gas H₂ terperangkap pada l = 0 sehingga kapasitas panas rotasinya membeku. Latihan: berapakah energi tingkat rotasi l = 2 untuk H₂ dalam satuan meV? (Kunci: 6 × 85,4 K × 0,08617 meV/K ≈ 44,2 meV). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
+  <p>Misalkan g_i = 4 keadaan dan N_i = 2 partikel: Ω_FD = C(4,2) = 6; Ω_MB_koreksi = 4²/2! = 16/2 = 8; Ω_BE = C(5,2) = 10. Terlihat tepat Ω_FD (6) &lt; Ω_MB (8) &lt; Ω_BE (10)! Latihan: hitung ketiganya untuk g_i = 5 dan N_i = 3.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas koreksi peregangan sentrifugal D_rot l²(l+1)².</p>
+  <p>Untuk MB klasik sejati, ada faktor N! di depan ∏(g_i^{N_i}/N_i!), namun faktor 1/N! (koreksi Gibbs) diperlukan agar entropi bersifat ekstensif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan spektrum energi diskret dengan pembekuan kapasitas panas rotasi.</p>
+  <p>Merupakan alternatif derivasi kombinatorik untuk memverifikasi hasil ensembel kanonik besar Bab 10–11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Lupa faktor 2 dalam selisih E₁ − E₀ = 2k_B θ_rot (karena 1×2 − 0×1 = 2).</p>
+  <p>Menggunakan C(g_i, N_i) ketika g_i &lt; N_i untuk fermion (hasilnya tidak terdefinisi / 0).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Ringkasan Uji Eksperimental Statistika Inti Molekul</h3></summary>
+  <summary><h3>E. Pengali Lagrange dan kondisi maksimum entropi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menentukan nilai spin inti I dari rasio terukur R = I_kuat / I_lemah = (I + 1) / I. Fokus subbab: Menyajikan panduan cepat menentukan spin inti I dari rasio intensitas garis rotasi genap/ganjil.</p>
+  <p>Menerapkan metode pengali Lagrange pada ln Ω dengan kendala N dan E tetap untuk menghasilkan bentuk umum fungsi distribusi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Jika garis ganjil hilang sama sekali → I = 0 (boson).</li>
-    <li>jika rasio 3 : 1 → I = 1/2 (fermion).</li>
-    <li>jika rasio 2 : 1 → I = 1 (boson).</li>
-    <li>jika rasio 5 : 3 → I = 3/2 (fermion).</li>
+    <li>Fungsi Lagrange L = ln Ω - α(Σ N_i - N) - β(Σ N_i ε_i - E)</li>
+    <li>Kondisi stasioner ∂L/∂N_i = 0 untuk setiap kelompok i</li>
+    <li>Penghubungan α = -βμ dan β = 1/(k_B T)</li>
+    <li>Munculnya angka 0 (MB), +1 (FD), dan -1 (BE) pada penyebut</li>
+    <li>Kesetaraan fungsional dengan metode ensembel kanonik besar [S2, S4]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>R = (I + 1) / I ⇒ I = 1 / (R − 1).</p>
+  <p>N_i / g_i = 1 / [exp(α + β ε_i) ± 1], dengan +1 untuk fermion (FD), -1 untuk boson (BE), dan 0 untuk MB.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ukur perbandingan intensitas dua garis rotasi berurutan (l genap vs ganjil). 2. Evaluasi R = I_kuat / I_lemah. 3. Hitung I = 1/(R − 1). 4. Tentukan boson/fermion dari mana yang lebih kuat (genap atau ganjil).</p>
+  <ol>
+    <li>Substitusi aproksimasi Stirling ke ln Ω</li>
+    <li>Turunkan secara parsial terhadap N_i</li>
+    <li>Kurangkan α + β ε_i dan samakan dengan nol</li>
+    <li>Selesaikan untuk rasio hunian f_i = N_i / g_i</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu molekul homonuklir memperlihatkan rasio intensitas garis bergantian sebesar 7 : 5 (R = 1,40). Maka spin intinya I = 1 / (1,40 − 1) = 1 / 0,40 = 2,5 = 5/2 (fermion!). Latihan: tentukan spin inti I apabila rasio intensitas terukur R = 3 : 2 = 1,50. (Kunci: I = 1/(1,50 − 1) = 2, boson). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 5 (§5.1–5.3)).</p>
+  <p>Untuk fermion: ∂/∂N_i [g_i ln g_i - N_i ln N_i - (g_i - N_i) ln(g_i - N_i)] = -ln N_i + ln(g_i - N_i) = ln[(g_i - N_i)/N_i]. Disamakan dengan α + βε_i memberi g_i/N_i - 1 = e^{α + βε_i}, sehingga N_i/g_i = 1 / (e^{α + βε_i} + 1). Latihan: ulangi langkah turunan yang sama untuk Ω_BE untuk memunculkan tanda -1.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas koreksi faktor Boltzmann pada garis l berbeda.</p>
+  <p>Membutuhkan asumsi g_i ≫ 1 dan N_i ≫ 1 agar turunan kontinu sah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 14 dan membuka studi kasus terpadu di Bab 15.</p>
+  <p>Diperkuat secara eksak tanpa asumsi g_i ≫ 1 melalui ensembel kanonik besar di Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Memakai I = R/(R−1) alih-alih 1/(R−1).</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 15: Studi Kasus Perhitungan Terpadu Spin dan Statistika</h2></summary>
-
-<p><strong>Catatan:</strong> Menguji seluruh materi dari Bab 1 hingga Bab 14 lewat lima studi kasus hitungan lengkap dari definisi hingga angka akhir.</p>
-
-  <details>
-  <summary><h3>A. Pengisian Energi 8 Fermion Spin-1/2 vs 8 Boson Spin-0 di Sumur 2D</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung konfigurasi dan total energi dasar untuk N = 8 fermion vs N = 8 boson. Fokus subbab: Membandingkan tingkat dasar E_tot sistem 2D persegi (E_{n_x, n_y} = (n_x² + n_y²) E₁).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Tingkat energi 2D persegi: (1,1) = 2E₁ (g_orb = 1).</li>
-    <li>(1,2),(2,1) = 5E₁ (g_orb = 2).</li>
-    <li>(2,2) = 8E₁ (g_orb = 1).</li>
-    <li>setiap orbital menampung 2 fermion spin-1/2.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Fermion: E_tot = 2(2) + 4(5) + 2(8) = 40 E₁; Boson: E_tot = 8(2) = 16 E₁.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Daftarkan pasangan (n_x, n_y) berurutan berdasarkan nilai n_x² + n_y². 2. Kalikan degenerasi orbital dengan 2 untuk fermion. 3. Isi hingga N = 8. 4. Bandingkan dengan seluruh 8 boson di (1,1).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 8 fermion menempati 2 di (1,1) [4 E₁], 4 di {(1,2),(2,1)} [20 E₁], dan 2 di (2,2) [16 E₁], memberi total 40 E₁ (2,5 kali lebih tinggi dari 8 boson di 16 E₁!). Latihan: hitung total energi dasar jika N = 6 fermion spin-1/2 di sumur 2D yang sama. (Kunci: 2(2) + 4(5) = 24 E₁). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 5 (§5.1–5.3)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas interaksi Coulomb antar partikel.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menguji penguasaan penuh Bab 4A pada sistem 2D berdegenerasi.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Lupa bahwa (1,2) dan (2,1) adalah dua keadaan orbital berbeda yang menampung total 4 elektron.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Perhitungan Lengkap Sifat Logam Perak (Ag): E_F, T_F, P₀, γ</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengevaluasi E_F, T_F, tekanan degenerasi P₀, dan konstanta Sommerfeld γ. Fokus subbab: Menghitung empat parameter makroskopik utama logam perak dari satu data kerapatan elektron n = 5,86 × 10²⁸ m⁻³.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Dengan satu masukan n dan konstanta CODATA 2022, seluruh sifat elektronik dasar logam diperoleh berurutan secara konsisten.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>E_F = (ħ²/2m_e)(3π²n)^{2/3}; P₀ = (2/5)nE_F; γ = (π²/2)R/T_F.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung k_F = (3π²n)^{1/3}. 2. Evaluasi E_F dan T_F = E_F/k_B. 3. Hitung P₀ = (2/5)nE_F dalam GPa. 4. Hitung γ = 41,03 / T_F dalam J/(mol·K²).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk perak (n = 5,86 × 10²⁸ m⁻³), diperoleh k_F = 1,20 × 10¹⁰ m⁻¹, E_F = 5,49 eV, T_F ≈ 63.700 K, P₀ ≈ 20,6 GPa, dan γ_teori ≈ 0,644 mJ/(mol·K²) (eksperimen ~0,646 mJ/(mol·K²) — cocok sangat baik!). Latihan: hitung kapasitas panas elektronik molar perak pada T = 10,0 K. (Kunci: ≈ 6,44 mJ/(mol·K)). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak memasukkan koreksi polarisasi ion kisi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Mengintegrasikan Bab 7 dan Bab 8 dalam satu perhitungan utuh.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mencampur satuan eV langsung ke rumus P₀ dalam Pascal tanpa mengalikan e = 1,602 × 10⁻¹⁹ J/eV.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Uji Fluktuasi Jumlah Partikel pada Tiga Nilai Energi Berbeda</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memverifikasi rasio Fano F = σ_n² / ⟨n⟩ (sub-Poissonian, Poissonian, super-Poissonian). Fokus subbab: Menghitung ⟨n⟩ dan variansi σ_n² bagi fermion, boson, dan partikel klasik pada ε − μ = +0,5 k_B T, +1 k_B T, dan +3 k_B T.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Faktor Fano F = 1 − ⟨n⟩ untuk FD (kurang dari 1), F = 1 untuk MB, dan F = 1 + ⟨n⟩ untuk BE (lebih dari 1).</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>F_FD = 1 − ⟨n⟩; F_MB = 1; F_BE = 1 + ⟨n⟩.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung y = e^{β(ε−μ)}. 2. Evaluasi ⟨n⟩ untuk FD, MB, dan BE. 3. Hitung σ_n² dan faktor Fano F = σ_n²/⟨n⟩.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada ε − μ = +1,0 k_B T (y ≈ 2,718): FD memberi ⟨n⟩ ≈ 0,269 dan F ≈ 0,731 (sub-Poissonian); MB memberi ⟨n⟩ ≈ 0,368 dan F = 1,000; BE memberi ⟨n⟩ ≈ 0,582 dan F ≈ 1,582 (super-Poissonian!). Latihan: hitung faktor Fano F untuk boson pada ε − μ = +0,5 k_B T (e^{0,5} ≈ 1,649). (Kunci: ⟨n⟩ ≈ 1,541; F ≈ 2,541). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas deteksi bunched foton dengan dua fotodetektor.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menguji pemahaman kuantitatif Bab 5E.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa faktor Fano boson tidak pernah bisa melebihi 2.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Perhitungan Suhu Kritis BEC dan Kapasitas Panas Debye pada Gas/Padatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung T_c untuk atom natrium-23 (m = 3,818 × 10⁻²⁶ kg, n = 2,0 × 10²⁰ m⁻³) dan c_V tembaga pada T = 4,0 K. Fokus subbab: Mengevaluasi suhu kritis ideal ²³Na dalam perangkap encer serta perbandingan c_V Debye tembaga.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gas alkali sangat encer menghasilkan T_c pada skala nanokelvin (nK), sedangkan kristal padat pada kerapatan tinggi memiliki T_D pada ratusan Kelvin.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>T_c = (2πħ²/(mk_B))(n/2,612)^{2/3}; c_V,Debye = 1.944 (T/T_D)³ J/(mol·K).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Substitusi m dan n natrium-23 ke rumus T_c. 2. Evaluasi fraksi T/T_D tembaga pada T = 4,0 K (T_D = 343 K). 3. Bandingkan c_V,kisi terhadap c_V,e = γT.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk ²³Na pada n = 2,0 × 10²⁰ m⁻³, diperoleh T_c ≈ 1,02 × 10⁻⁶ K = 1,02 μK (di batas atas orde nK–μK!). Pada tembaga T = 4,0 K, c_V,kisi ≈ 1.944 × (4/343)³ ≈ 3,08 mJ/(mol·K), sedangkan c_V,e ≈ 0,695 × 4 ≈ 2,78 mJ/(mol·K) — keduanya hampir sama besar! Latihan: hitung T_c bila kerapatan ²³Na diturunkan 1.000 kali menjadi 2,0 × 10¹⁷ m⁻³. (Kunci: 1,02 μK / 100 ≈ 10,2 nK). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak memasukkan koreksi perangkap harmonik eksperimental.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menguji penguasaan Bab 11C dan Bab 12B secara bersama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan rumus T_c ∝ n^{1/3} alih-alih n^{2/3}.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Audit Satuan, Normalisasi, dan Batas Fisika Perhitungan Statistika</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memvalidasi hasil akhir perhitungan statistika melalui batas suhu tinggi (klasik), tanda μ, dan hukum ketiga termodinamika. Fokus subbab: Menyusun checklist verifikasi tiga lapis untuk menapis kesalahan perhitungan FD, BE, Planck, dan Debye.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Selalu periksa: f_FD ∈ [0, 1].</li>
-    <li>μ_BE kurang dari ε₀.</li>
-    <li>C_V → 0 saat T → 0.</li>
-    <li>u(ω) → Rayleigh–Jeans di ħω jauh lebih kecil dari k_B T.</li>
-    <li>rasio P/(U/V) tepat 2/3 atau 1/3.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>0 ≤ f_FD ≤ 1; f_BE ≥ 0 (μ kurang dari ε₀); C_V(T→0) = 0.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa batas rentang nilai f_FD dan f_BE. 2. Pastikan μ_BE tidak pernah melewati energi dasar ε₀. 3. Uji batas T sangat tinggi terhadap rumus klasik Maxwell–Boltzmann.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila seorang siswa memperoleh f_FD(ε) = 1,25 atau f_BE(ε) = −0,40 pada suatu energi positif dengan μ = 0, dapat dipastikan ada kesalahan tanda aljabar pada eksponen atau penyebutnya. Latihan: bila rasio P/(U/V) suatu gas ultrarelativistik dihitung bernilai 0,667, koreksi ke nilai yang benar. (Kunci: 0,333 atau 1/3). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup audit numerik perangkat lunak simulasi Monte Carlo.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi protokol penjaminan mutu seluruh isi Buku 31.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menerima nilai okupansi fermion lebih besar dari 1 atau okupansi boson negatif tanpa memeriksa tanda μ.</p>
+  <p>Mengira metode pengali Lagrange berlaku untuk sistem kecil dengan N_i = 1 atau 2 (untuk sistem kecil gunakan ensembel kanonik besar).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Daftar Periksa Miskonsepsi Populer Spin dan Statistika</h2></summary>
+<summary><h2>Bab 9: Ensembel Kanonik Besar dan Fungsi Partisi</h2></summary>
 
-<p><strong>Catatan:</strong> Meluruskan lima kesalahpahaman paling lazim terkait spin, prinsip larangan Pauli, gas foton, dan kondensasi Bose–Einstein.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan kerangka paling elegan untuk statistik kuantum: ensembel kanonik besar (grand canonical ensemble) yang mengizinkan pertukaran energi dan partikel dengan reservoir [S2, S3].</p>
 
   <details>
-  <summary><h3>A. Miskonsepsi 1: Spin Elektron Adalah Rotasi Bola Klasik</h3></summary>
+  <summary><h3>A. Kontak termal dan difusif dengan reservoir</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menunjukkan bahwa kecepatan ekuator bola elektron klasik harus jauh melampaui kecepatan cahaya c. Fokus subbab: Membuktikan dengan taksiran jari-jari klasik mengapa elektron ber-spin-1/2 tidak dapat dimodelkan sebagai bola berputar.</p>
+  <p>Merumuskan probabilitas Gibbs untuk sistem kecil terbuka pada temperatur T dan potensial kimia μ tertentu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Jika elektron dianggap bola berjari-jari klasik r_e ≈ 2,82 fm (atau lebih kecil dari 10⁻¹⁸ m hasil tumbukan!), kecepatan tangensial ekuator untuk menghasilkan S_z = ħ/2 jauh melampaui c; spin adalah sifat intrinsik ruang-waktu murni.</li>
+    <li>Definisi sistem terbuka dan reservoir besar (E_R, N_R ≫ E_s, N_s)</li>
+    <li>Ekspansi Taylor entropi reservoir S_R(E_tot - E_s, N_tot - N_s)</li>
+    <li>Munculnya faktor Boltzmann-Gibbs exp(-β(E_s - μ N_s))</li>
+    <li>Peran potensial kimia μ sebagai 'biaya energi' menambah satu partikel</li>
+    <li>Keunggulan ensembel kanonik besar atas kanonik biasa untuk gas kuantum [S2, S3]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>v_eq = (5/2) S_z / (m_e r_e) lebih besar dari 100 c.</p>
+  <p>P(s) = (1/Ξ) exp[-β(E_s - μ N_s)], di mana Ξ = Σ_s exp[-β(E_s - μ N_s)] adalah fungsi partisi kanonik besar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Gunakan momen inersia bola pejal I = (2/5)m_e r_e². 2. Hitung ω = S_z / I. 3. Hitung v_eq = ω r_e = 5ħ/(4m_e r_e) dan bandingkan dengan c.</p>
+  <ol>
+    <li>Identifikasi skala energi s dan jumlah partikel N_s pada keadaan mikro s</li>
+    <li>Hitung faktor Gibbs e^{-β(E_s - μ N_s)}</li>
+    <li>Jumlahkan ke seluruh keadaan mikro s untuk memperoleh Ξ</li>
+    <li>Normalisasi probabilitas P(s) dengan membagi Ξ</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bahkan dengan jari-jari klasik besar r_e = 2,82 × 10⁻¹⁵ m, diperoleh v_eq = (5×1,055×10⁻³⁴)/(4×9,109×10⁻³¹×2,82×10⁻¹⁵) ≈ 5,13 × 10¹⁰ m/s ≈ 171 c! (Terbukti mustahil secara relativistik!). Latihan: jika batas atas jari-jari elektron eksperimental r kurang dari 10⁻¹⁸ m, berapa kelipatan c kecepatan ekuatornya? (Kunci: lebih dari 480.000 c!). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
+  <p>Misalkan satu situs adsorpsi dapat menampung 0 partikel (E = 0) atau 1 partikel (E = ε = 0,05 eV) pada k_B T = 0,025 eV dan μ = 0,025 eV. Maka faktor Gibbs untuk n = 0 adalah e⁰ = 1, dan untuk n = 1 adalah e^{-(0,05 - 0,025)/0,025} = e⁻¹ ≈ 0,3679. Jadi Ξ = 1,3679, P(0) = 73,1%, dan P(1) = 26,9%. Latihan: hitung P(1) jika μ dinaikkan menjadi 0,05 eV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas penurunan spin dari persamaan Dirac relativistik.</p>
+  <p>Reservoir harus jauh lebih besar daripada sistem agar T dan μ konstan selama fluktuasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menguatkan definisi spin intrinsik Bab 1B.</p>
+  <p>Mendasari penurunan eksak fungsi partisi mode tunggal pada Bab 10 dan Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menjelaskan konsep spin kepada pembaca pemula sebagai gasing mekanik kecil tanpa menegaskan batas analoginya.</p>
+  <p>Menukar tanda +μ menjadi -μ dalam eksponen sehingga melanggar kecenderungan μ tinggi untuk menambah partikel.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Miskonsepsi 2: Prinsip Pauli Berasal dari Tolakan Coulomb</h3></summary>
+  <summary><h3>B. Faktorisasi fungsi partisi kanonik besar menjadi mode tunggal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membandingkan gaya elektrostatik (nol pada neutron) terhadap tekanan degenerasi neutron di bintang neutron. Fokus subbab: Menegaskan bahwa prinsip larangan Pauli tetap bekerja pada partikel netral tak bermuatan seperti neutron dan atom ³He.</p>
+  <p>Membuktikan bahwa untuk partikel tak berinteraksi, Ξ total terurai bersih menjadi hasil kali fungsi partisi tiap keadaan tunggal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Neutron sama sekali tidak bermuatan listrik, tetapi tetap patuh pada prinsip larangan Pauli dan menghasilkan tekanan degenerasi raksasa yang menahan runtuhnya bintang neutron; asalnya murni antisimetri fungsi gelombang fermion.</li>
+    <li>Substitusi E = Σ n_k ε_k dan N = Σ n_k ke dalam eksponen</li>
+    <li>Sifat eksponensial jumlah menjadi produk eksponensial</li>
+    <li>Independensi jumlah hunian n_k antar mode tanpa kendala Σ n_k = N tetap</li>
+    <li>Ekspresi logaritma ln Ξ = Σ_k ln Ξ_k</li>
+    <li>Efisiensi dramatis dibanding ensembel kanonik [S2, S3]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>q_neutron = 0; P_degenerasi(neutron) ≈ 10³⁴ Pa lebih dari 0.</p>
+  <p>Ξ = ∏_k Ξ_k, dengan Ξ_k = Σ_{n_k} [exp(-β(ε_k - μ))]^{n_k}; batas penjumlahan bergantung jenis partikel.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tunjukkan dua fermion identik netral (neutron, atom ³He, neutrino). 2. Cek bahwa determinan Slater tetap nol saat dua keadaan identik. 3. Simpulkan prinsip Pauli bersifat murni kinematik/simetri.</p>
+  <ol>
+    <li>Tuliskan keadaan total dalam basis Fock |n₁, n₂, …⟩</li>
+    <li>Ubah penjumlahan majemuk menjadi produk penjumlahan tunggal</li>
+    <li>Evaluasi Ξ_k hanya untuk satu mode k</li>
+    <li>Ambil ln Ξ untuk mendapatkan potensial termodinamika besar</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bintang neutron berkerapatan 6,7 × 10¹⁷ kg/m³ ditopang oleh neutron netral tanpa muatan Coulomb bersih. Tekanan degenerasinya mencapai orde 10³⁴ Pa murni berkat statistika Fermi–Dirac! Latihan: sebutkan satu atom fermion netral yang juga mengalami tekanan degenerasi pada suhu ultra-dingin. (Kunci: atom ³He atau ⁴⁰K). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 5 (§5.1–5.3)).</p>
+  <p>Misalkan dua mode bebas ε₁ dan ε₂ masing-masing memiliki fungsi partisi Ξ₁ = 1,5 dan Ξ₂ = 2,0. Maka Ξ_total = 1,5 × 2,0 = 3,0, dan ln Ξ_total = ln(1,5) + ln(2,0) = 0,4055 + 0,6931 = 1,0986. Tidak diperlukan kendala berpasangan antar mode! Latihan: hitung Ξ_total untuk 1000 mode identik dengan Ξ_k = 1,01.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas gaya tolak inti jarak sangat pendek.</p>
+  <p>Faktorisasi eksak hanya berlaku untuk partikel tak berinteraksi (gas ideal); interaksi dua-badan merusak faktorisasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghindari kerancuan klasik dari Bab 3B.</p>
+  <p>Menjadi kunci langsung pembuktian satu baris distribusi FD (Bab 10) dan BE (Bab 11).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menyatakan prinsip Pauli hanya berlaku bagi partikel bermuatan listrik seperti elektron.</p>
+  <p>Menyatakan Ξ = Σ Ξ_k (menjumlahkan) alih-alih mengalikan ∏ Ξ_k.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Miskonsepsi 3: Dua Elektron Tidak Bisa Berada di Orbital Sama</h3></summary>
+  <summary><h3>C. Potensial termodinamika besar Φ_G = -k_B T ln Ξ</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memberikan contoh keadaan dasar helium 1s² di mana kedua elektron berada di orbital ruang identik. Fokus subbab: Meluruskan bahwa larangan Pauli melarang dua elektron menempati himpunan LENGKAP bilangan kuantum identik (n, l, m_l, m_s), bukan sekadar orbital ruang (n, l, m_l).</p>
+  <p>Menghubungkan fungsi partisi kanonik besar langsung ke tekanan, entropi, dan jumlah partikel rata-rata.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Selama bilangan kuantum spin m_s berbeda (+1/2 dan −1/2, membentuk singlet antisimetris), dua elektron sah menempati orbital ruang sama; itulah mengapa kapasitas setiap orbital ruang adalah tepat 2.</li>
+    <li>Definisi potensial besar Φ_G(T, V, μ) = U - TS - μN = -PV</li>
+    <li>Identitas fundamental Φ_G = -k_B T ln Ξ</li>
+    <li>Turunan parsial: N = -(∂Φ_G/∂μ)_{T,V}, S = -(∂Φ_G/∂T)_{V,μ}, P = -(∂Φ_G/∂V)_{T,μ}</li>
+    <li>Hubungan energi internal U = -(∂ ln Ξ / ∂β)_{z,V} + μN</li>
+    <li>Konsistensi dengan persamaan Gibbs-Duhem [S2, S3]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>1 orbital ruang (n, l, m_l) → maksimum 2 elektron (m_s = +1/2 dan −1/2).</p>
+  <p>Φ_G = -k_B T ln Ξ = -PV; ⟨N⟩ = (1/β)(∂ ln Ξ / ∂μ)_{T,V}.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cek keempat bilangan kuantum (n, l, m_l, m_s). 2. Pastikan minimal satu bilangan berbeda (misal m_s). 3. Verifikasi simetri total (ruang × spin) bernilai −1.</p>
+  <ol>
+    <li>Tentukan ln Ξ sebagai fungsi eksplisit dari β, μ, dan V</li>
+    <li>Hitung tekanan P = (k_B T / V) ln Ξ</li>
+    <li>Hitung rata-rata partikel ⟨N⟩ lewat turunan terhadap μ</li>
+    <li>Peroleh energi dalam ⟨U⟩ = -∂ ln Ξ / ∂β + μ ⟨N⟩</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada atom helium 1s², elektron 1 memiliki (1, 0, 0, +1/2) dan elektron 2 memiliki (1, 0, 0, −1/2). Karena m_s berbeda, kedua elektron sepenuhnya sah mengisi orbital 1s bersama-sama. Latihan: berapakah kapasitas elektron maksimum subkulit 3d? (Kunci: 5 orbital ruang × 2 spin = 10 elektron). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 5 (§5.1–5.3)).</p>
+  <p>Untuk gas ideal klasik dalam kotak volume V, diketahui ln Ξ = z V / λ_th³ dengan z = e^{βμ}. Maka PV = k_B T ln Ξ = k_B T (z V / λ_th³). Sementara ⟨N⟩ = z ∂(ln Ξ)/∂z = z V / λ_th³. Substitusi langsung menghasilkan PV = ⟨N⟩ k_B T! Latihan: tunjukkan untuk gas kuantum 3D nonrelativistik bahwa tetap berlaku P = (2/3)(U/V).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas aturan Hund tentang pengisian paralel orbital berbeda.</p>
+  <p>Persamaan Φ_G = -PV mengasumsikan sistem homogen makroskopik tanpa efek permukaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menegaskan ketelitian perumusan prinsip Pauli Bab 4A.</p>
+  <p>Dipakai ulang untuk menurunkan tekanan degenerasi Fermi (Bab 13) dan tekanan radiasi foton (Bab 15).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menyederhanakan prinsip Pauli terlalu jauh sehingga salah membatasi kapasitas orbital menjadi 1.</p>
+  <p>Menggunakan turunan parsial pada β konstan padahal lupa menyertakan ketergantungan μ dalam eksponen.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Miskonsepsi 4: Semua Partikel di Bawah T_c Langsung Berhenti Bergerak di Kondensat</h3></summary>
+  <summary><h3>D. Menghitung rata-rata hunian ⟨n_k⟩ dari Ξ_k</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung fraksi partikel yang MASIH berada di keadaan tereksitasi pada T = 0,90 T_c. Fokus subbab: Menjelaskan bahwa fraksi kondensat N₀/N tumbuh bertahap dari 0% di T_c hingga 100% di T = 0, bukan melompat instan 100%!</p>
+  <p>Menurunkan rumus universal rata-rata jumlah partikel pada mode energi ε_k tanpa membedakan jenis partikel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Di bawah T_c, kedua komponen hadir bersama: kondensat N₀(T) dan uap termal tereksitasi N_ex(T); bahkan pada T = 0,9 T_c, sekitar 85% atom masih berada di keadaan tereksitasi!.</li>
+    <li>Penggunaan fugasitas lokal x_k = exp[-β(ε_k - μ)]</li>
+    <li>Identitas ⟨n_k⟩ = -(1/β) ∂(ln Ξ_k)/∂ε_k</li>
+    <li>Hubungan alternatif ⟨n_k⟩ = (1/β) ∂(ln Ξ_k)/∂μ</li>
+    <li>Validitas bagi mode tunggal tanpa asumsi banyak partikel</li>
+    <li>Aplikasi pada sistem fermion dan boson sekaligus [S2]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>N_ex / N = (T / T_c)^{3/2}; N₀ / N = 1 − (T / T_c)^{3/2}.</p>
+  <p>⟨n_k⟩ = -(1/β) (∂ ln Ξ_k / ∂ε_k) = x_k (∂ ln Ξ_k / ∂x_k), dengan x_k = e^{-β(ε_k - μ)}.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Evaluasi (T/T_c)^{3/2} sebagai fraksi partikel tereksitasi. 2. Kurangkan dari 1 untuk fraksi kondensat. 3. Amati perubahan kontinu (bukan lompatan diskontinu!).</p>
+  <ol>
+    <li>Ekspresikan Ξ_k sebagai fungsi dari x_k = e^{-β(ε_k - μ)}</li>
+    <li>Hitung turunan d(ln Ξ_k)/dx_k</li>
+    <li>Kalikan hasilnya dengan x_k</li>
+    <li>Substitusi kembali x_k = e^{-β(ε_k - μ)}</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada T = 0,90 T_c, (0,90)^{3/2} ≈ 0,854, sehingga 85,4% atom masih tereksitasi dan baru 14,6% yang masuk kondensat keadaan dasar. Baru pada T = 0,30 T_c fraksi kondensat menembus 83,6%. Latihan: hitung fraksi partikel yang masih tereksitasi pada T = 0,25 T_c. (Kunci: 0,25^{3/2} = 0,125 atau 12,5%). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
+  <p>Jika suatu sistem hipotesis membolehkan maksimum 2 partikel per mode (parastatistik sederhana: n_k ∈ {0, 1, 2}), maka Ξ_k = 1 + x + x². Jadi ⟨n_k⟩ = x (1 + 2x) / (1 + x + x²). Saat x = 1 (ε_k = μ), ⟨n_k⟩ = 3/3 = 1,0 tepat di tengah antara 0 dan 2! Latihan: verifikasi hasil jika n_k ∈ {0, 1} dan jika n_k ∈ {0, 1, 2, …}.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kondensasi dalam perangkap harmonik eksperimental.</p>
+  <p>Tidak memperhitungkan kopling antar mode berbeda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Meluruskan interpretasi grafik transisi fase BEC Bab 12C.</p>
+  <p>Menjadi jembatan langsung satu langkah ke Bab 10 (FD) dan Bab 11 (BE).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menganggap suhu kritis T_c langsung membekukan seluruh 100% atom ke keadaan dasar.</p>
+  <p>Lupa tanda negatif di depan turunan terhadap ε_k sehingga menghasilkan hunian negatif.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Miskonsepsi 5: Foton Adalah Gas Ideal dengan Potensial Kimia Tidak Nol</h3></summary>
+  <summary><h3>E. Fluktuasi jumlah partikel dan varians hunian mode</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membedakan boson ber-jumlah kekal (μ kurang dari 0 di atas T_c) dari boson tak-kekal (μ = 0 di semua T). Fokus subbab: Mengulang alasan tegas mengapa foton dalam rongga hitam selalu memiliki μ = 0, berbeda dari gas boson masif seperti atom ⁴He.</p>
+  <p>Menurunkan varians ⟨(Δn_k)²⟩ = ⟨n_k²⟩ - ⟨n_k⟩² untuk memperlihatkan kontras tajam sifat bunched boson vs antibunched fermion.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Atom helium memiliki jumlah partikel N kekal sehingga membutuhkan potensial kimia μ negatif di atas T_c; foton dan fonon terus diciptakan/dimusnahkan sehingga μ identik nol di setiap suhu.</li>
+    <li>Rumus varians dari turunan kedua: ⟨(Δn_k)²⟩ = (1/β²) ∂²(ln Ξ_k)/∂μ² = k_B T (∂⟨n_k⟩/∂μ)</li>
+    <li>Hasil fermion: ⟨(Δn_k)²⟩_FD = ⟨n_k⟩(1 - ⟨n_k⟩) &lt; ⟨n_k⟩ (sub-Poissonian)</li>
+    <li>Hasil boson: ⟨(Δn_k)²⟩_BE = ⟨n_k⟩(1 + ⟨n_k⟩) &gt; ⟨n_k⟩ (super-Poissonian)</li>
+    <li>Hasil klasik: ⟨(Δn_k)²⟩_MB = ⟨n_k⟩ (Poissonian)</li>
+    <li>Makna fisik noise shot kuantum dan fluktuasi termal cahaya [S2, S3]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Atom ⁴He: N konstan ⇒ μ(T) negatif; Foton/Fonon: N tidak konstan ⇒ μ = 0 ∀ T.</p>
+  <p>⟨(Δn_k)²⟩ = ⟨n_k⟩ (1 ∓ ⟨n_k⟩); tanda − untuk fermion (FD) dan tanda + untuk boson (BE).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tanyakan apakah partikel dapat diciptakan/dimusnahkan bebas di dinding wadah. 2. Bila tidak (atom masif), cari μ dari syarat ∫ g f_BE dε = N. 3. Bila ya (foton/fonon), langsung tetapkan μ = 0.</p>
+  <ol>
+    <li>Hitung turunan pertama ⟨n_k⟩ terhadap x_k</li>
+    <li>Gunakan ⟨(Δn_k)²⟩ = x_k d⟨n_k⟩/dx_k</li>
+    <li>Bandingkan nilai varians terhadap rata-rata ⟨n_k⟩</li>
+    <li>Interpretasikan deviasi relatif Δn_k / ⟨n_k⟩</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada suhu 300 K dalam rongga V = 1,0 m³, jumlah foton termal adalah N = 2,03 × 10⁷ T³ ≈ 5,48 × 10¹⁴ foton. Saat suhu dinding dinaikkan dua kali ke 600 K, jumlah foton otomatis melonjak 8 kali lipat menjadi 4,38 × 10¹⁵ foton tanpa ada atom tambahan yang disuntikkan! Latihan: berapa kali lipat jumlah foton rongga meningkat bila suhu naik 3 kali lipat? (Kunci: 3³ = 27 kali lipat). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
+  <p>Misalkan pada suatu mode, rata-rata hunian ⟨n_k⟩ = 0,5. Untuk fermion: varians = 0,5(1 - 0,5) = 0,25 (lebih sempit dari Poisson). Untuk klasik: varians = 0,50. Untuk boson: varians = 0,5(1 + 0,5) = 0,75 (50% lebih lebar!). Pada mode foton makroskopik ⟨n_k⟩ = 100, fluktuasi boson relatif ≈ √(100×101)/100 ≈ 100,5% (fluktuasi termal sangat besar!). Latihan: hitung varians relatif untuk ⟨n_k⟩ = 0,99 pada fermion vs boson.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas gas foton di dalam rongga bermedium dengan indeks bias n ≠ 1.</p>
+  <p>Hanya valid untuk mode independen dalam kesetimbangan termal pada T dan μ tetap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 16 dan membuka peta rujukan serta daftar periksa akhir di Bab 17–18.</p>
+  <p>Diulas ulang sebagai sintesis sifat statistik kuantum pada Bab 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mencoba menyelesaikan ∫ g_foton f_BE dε = N_tetap untuk mencari μ foton pada suhu berbeda.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 17: Aplikasi Lanjut Ringkas: Gas Ultrarelativistik dan Grafena</h2></summary>
-
-<p><strong>Catatan:</strong> Memperlihatkan fleksibilitas konsep Fermi–Dirac dan Bose–Einstein di luar partikel masif nonrelativistik 3D (neutrino kosmik dan elektron Dirac 2D grafena).</p>
-
-  <details>
-  <summary><h3>A. Gas Fermion Ultrarelativistik (Neutrino Latar Kosmik)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Membuktikan bahwa densitas energi fermion tak-bermassa tepat bernilai (7/8) kali densitas energi foton per derajat kebebasan. Fokus subbab: Menurunkan energi total dan tekanan gas fermion tak-bermassa dengan dispersi ε = cp dan μ = 0.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Integral ∫_0^∞ x³/(e^x + 1) dx = (7/8)(π⁴/15); akibatnya satu jenis neutrino dan antineutrino menyumbang (7/8) kali energi radiasi foton pada suhu yang sama.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>∫_0^∞ x³/(e^x + 1) dx = (7/8) ∫_0^∞ x³/(e^x − 1) dx = (7 π⁴) / 120.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ganti tanda minus pada penyebut Planck menjadi tanda plus. 2. Gunakan identitas 1/(e^x+1) = 1/(e^x−1) − 2/(e^{2x}−1). 3. Evaluasi integral dengan substitusi u = 2x untuk menghasilkan faktor (1 − 2/2⁴) = 7/8.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dalam kosmologi awal, dua derajat polarisasi foton menyumbang faktor 2, sedangkan tiga generasi neutrino + antineutrino (g = 6) menyumbang 6 × (7/8) = 5,25 relatif terhadap satu polarisasi foton (dengan koreksi suhu T_ν/T_γ = (4/11)^{1/3}). Latihan: cek nilai 1 − 2^{1−4} untuk memastikan munculnya pecahan 7/8. (Kunci: 1 − 1/8 = 7/8 = 0,875). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas osilasi massa neutrino secara mendalam.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan kekuatan trik aljabar integral antara Bab 5B, Bab 5C, dan Bab 10D.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap bahwa satu derajat kebebasan fermion tak-bermassa menyumbang energi persis sama dengan foton.</p>
+  <p>Mengira fluktuasi relatif Δn_k/⟨n_k⟩ boson juga turun seperti 1/√⟨n_k⟩ (padahal mendekati 1 untuk cahaya termal).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Elektron Dirac 2D pada Grafena (Dispersi Linear ε = ħv_F k)</h3></summary>
+  <summary><h3>F. Batas klasik dan fugasitas z = e^{βμ}</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menentukan hubungan skala E_F = ħ v_F √(π n) (mengingat degenerasi spin 2 × lembah 2 = 4). Fokus subbab: Menghitung energi Fermi E_F ∝ √n bagi pembawa muatan dalam lembaran atom karbon tunggal grafena.</p>
+  <p>Menentukan makna fisis fugasitas z dan syarat matematis di mana seluruh distribusi kuantum berhimpit pada batas klasik Maxwell-Boltzmann.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Karena grafena bersifat 2D dengan dispersi linear (v_F ≈ 1,0 × 10⁶ m/s), rapat keadaannya linear g(ε) ∝ ε (Bab 6F); integrasi memberi n ∝ E_F² sehingga E_F ∝ √n (bukan linear n seperti 2DEG biasa!).</li>
+    <li>Definisi fugasitas (aktivitas absolut) z = exp(μ / k_B T) &gt; 0</li>
+    <li>Hubungan z dengan densitas fase klasik z ≈ n λ_th³ / g_s</li>
+    <li>Rezim non-degenerat (z ≪ 1 ⇔ μ ≪ -k_B T)</li>
+    <li>Pengaruh batas z → 1⁻ pada gas boson ideal</li>
+    <li>Nilai z ≫ 1 pada logam fermion pada suhu ruang [S2, S3]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>g_grafena(ε) = (2 A |ε|) / (π ħ² v_F²); E_F = ħ v_F √(π n).</p>
+  <p>z = e^{βμ}; batas klasik dicapai jika z e^{-βε_k} ≪ 1 untuk seluruh tingkat energi ε_k ≥ ε₀.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Kalikan degenerasi spin (2) dan lembah K/K' (2) menjadi g = 4. 2. Integralkan g(ε) dari 0 hingga E_F untuk memperoleh n = E_F²/(πħ²v_F²). 3. Pecahkan untuk E_F = ħv_F√(πn).</p>
+  <ol>
+    <li>Tentukan panjang gelombang termal λ_th</li>
+    <li>Hitung parameter degenerasi D = n λ_th³ / g_s</li>
+    <li>Periksa apakah D ≪ 1 (klasik) atau D ≳ 1 (kuantum)</li>
+    <li>Tarik kesimpulan jenis statistik yang wajib dipakai</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada kerapatan pembawa muatan khas grafena n = 1,0 × 10¹⁶ m⁻² dengan v_F = 1,0 × 10⁶ m/s, diperoleh E_F = ħv_F√(π × 10¹⁶) ≈ 1,87 × 10⁻²⁰ J ≈ 0,117 eV (117 meV). Latihan: bila kerapatan pembawa n dinaikkan 4 kali lipat melalui tegangan gerbang listrik, berapa kali lipat E_F naik? (Kunci: √4 = 2 kali menjadi ≈ 234 meV). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
+  <p>Gas nitrogen (N₂, m = 4,65 × 10⁻²⁶ kg) pada T = 300 K dan P = 1 atm (n = 2,45 × 10²⁵ m⁻³): λ_th = 6,626×10⁻³⁴ / √(2π × 4,65×10⁻²⁶ × 1,381×10⁻²³ × 300) = 1,90 × 10⁻¹¹ m. Parameter degenerasi n λ_th³ = (2,45×10²⁵)(6,89×10⁻³³) = 1,69 × 10⁻⁷ ≪ 1. Maka z ≈ 1,69 × 10⁻⁷, jauh di rezim klasik! Latihan: hitung n λ_th³ untuk gas helium (m = 6,65×10⁻²⁷ kg) pada 4 K dan 1 atm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas efek Hall kuantum anomali pada grafena.</p>
+  <p>Perhitungan fugasitas dari n λ_th³ berlaku baik hanya saat koreksi kuantum masih kecil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengilustrasikan langsung hasil aturan cepat rapat keadaan Bab 6F.</p>
+  <p>Menyatukan pemahaman transisi batas temperatur tinggi bagi Bab 10, 11, dan 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Memakai rumus E_F ∝ n^{2/3} (3D) atau E_F ∝ n (2D parabolik) pada lembaran grafena.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Gas Fermion 1D dan Kecepatan Suara Tomonaga–Luttinger</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menentukan ketergantungan kerapatan E_F ∝ n² dan tekanan P₀ ∝ n³ pada sistem 1D. Fokus subbab: Menghitung energi Fermi E_F = π²ħ²n²/(8m) untuk kawat kuantum 1D satu dimensi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Dalam 1D, jumlah keadaan p ≤ p_F adalah 2p_F L / h × 2 (spin) = 2p_F L / (πħ); menghasilkan ketergantungan p_F = πħn/2 dan E_F ∝ n².</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>E_F(1D, s=1/2) = π² ħ² n² / (8 m).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Setarakan n = 4 p_F / (2πħ) = 2 p_F / (πħ). 2. Pecahkan p_F = πħn/2. 3. Substitusikan ke E_F = p_F²/(2m).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dalam kawat kuantum 1D sepanjang L dengan kerapatan n = 1,0 × 10⁸ m⁻¹ (1 elektron per 10 nm), E_F = π²ħ²(10¹⁶)/(8m_e) ≈ 1,50 × 10⁻²² J ≈ 0,94 meV. Latihan: bila kerapatan elektron 1D digandakan 2 kali, berapa kali lipat E_F meningkat? (Kunci: 2² = 4 kali lipat). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pemisahan spin–muatan cairan Luttinger interaktif.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi ketiga dimensi d = 1, 2, 3 untuk gas Fermi.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memakai eksponen n^{2/3} (3D) pada kawat kuantum 1D.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Energi Emisi Termal dan Efek Fotolistrik Ambang (Ringkasan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung energi kinetik maksimum elektron emisi termionik/fotolistrik. Fokus subbab: Mengaitkan permukaan Fermi logam dengan fungsi kerja φ untuk pelepasan elektron keluar permukaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Energi ikat elektron tertinggi di dalam logam tepat sama dengan jarak dari E_F ke level vakum (fungsi kerja φ); elektron di bawah E_F membutuhkan energi tambahan φ + (E_F − ε).</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>E_k,max = ħ ω − φ.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Identifikasi energi foton masuk ħω = hc/λ. 2. Kurangkan fungsi kerja permukaan φ. 3. Pastikan hasilnya ≥ 0 (jika negatif tidak ada emisi).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tembaga memiliki fungsi kerja φ ≈ 4,65 eV. Untuk melepaskan elektron dari permukaan Fermi, panjang gelombang ambang cahaya adalah λ_max = hc/φ ≈ 267 nm (ultraviolet). Latihan: hitung energi kinetik maksimum elektron bila disinari foton UV λ = 200 nm (ħω ≈ 6,20 eV). (Kunci: 6,20 − 4,65 = 1,55 eV). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas arus emisi termionik Richardson–Dushman secara lengkap.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan model gas Fermi Bab 7 dengan fenomena kuantum dasar permukaan logam.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan fungsi kerja φ dengan energi Fermi E_F (φ adalah jarak ke level vakum, bukan kedalaman sumur E_F!).</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Ringkasan Pengaruh Dimensi dan Dispersi pada Fisika Statistika</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memprediksi perilaku termal kualitatif sistem baru hanya dari tiga parameter: dimensi d, dispersi s, dan spin. Fokus subbab: Menyusun peta sintesis hubungan antara (d, s, jenis spin) terhadap E_F(n), C_V(T), dan ada tidaknya BEC.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Dimensi d dan dispersi s mengatur rapat keadaan g(ε) ∝ ε^{d/s−1}, sehingga menentukan seluruh eksponen termodinamika; spin menentukan apakah mengikuti FD (Pauli), BE (BEC bila d/s lebih dari 1), atau MB.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>BEC ideal ⇔ d / s lebih dari 1 (untuk gas bebas).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tentukan d, s, dan spin partikel. 2. Hitung eksponen g(ε) = d/s − 1. 3. Untuk boson masif, periksa syarat konvergensi d/s lebih dari 1 untuk keberadaan T_c lebih dari 0.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk gas boson bebas 2D ultrarelativistik (d = 2, s = 1), rasio d/s = 2 lebih dari 1, sehingga integral ∫ ε¹/(e^{βε}−1) dε KONVERGEN! Berbeda dari boson 2D nonrelativistik (d/s = 1, divergen). Latihan: berapakah rasio d/s untuk boson 3D nonrelativistik? (Kunci: 3/2 = 1,5 lebih dari 1, sehingga BEC terjadi!). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perangkap potensial daya umum V ∝ r^α.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 17 menuju daftar periksa akhir dan penutup di Bab 18.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa aturan ketiadaan BEC 2D berlaku untuk semua dispersi energi (hanya untuk s = 2 nonrelativistik!).</p>
+  <p>Mengira z = e^{βμ} selalu kurang dari 1 untuk fermion (pada logam, μ &gt; 0 sehingga z bisa mencapai e^{270}!).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Daftar Periksa Akhir dan Penutup Rumpun Prinsip &amp; Postulat</h2></summary>
+<summary><h2>Bab 10: Penurunan Distribusi Fermi-Dirac</h2></summary>
 
-<p><strong>Catatan:</strong> Merangkum keseluruhan kerangka spin dan statistika partikel, daftar periksa praproduksi naskah, serta menutup rangkaian Prinsip dan Postulat Mekanika Kuantum.</p>
+<p><strong>Catatan:</strong> Bab ini menurunkan fungsi distribusi Fermi-Dirac secara eksak dari ensembel kanonik besar, menganalisis bentuk kurvanya terhadap temperatur, serta membuktikan simetri partikel-lubang [S2, S3].</p>
 
   <details>
-  <summary><h3>A. Sintesis Peta Konsep Spin dan Statistika Partikel</h3></summary>
+  <summary><h3>A. Fungsi partisi mode tunggal dan rata-rata hunian Fermi-Dirac</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghubungkan keenam blok bahasan: matriks Pauli, simetrisasi, prinsip Pauli, ansambel grand kanonik, gas Fermi, dan gas Bose. Fokus subbab: Menyajikan benang merah utuh mulai dari spin-1/2 dan matriks Pauli hingga aplikasi makroskopik gas Fermi dan Bose.</p>
+  <p>Menurunkan f_FD(ε) hanya dalam dua baris aljabar menggunakan larangan Pauli n_k ∈ {0, 1}.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Spin menentukan simetri pertukaran.</li>
-    <li>simetri melahirkan aturan okupansi.</li>
-    <li>ansambel grand kanonik menurunkan f_FD dan f_BE.</li>
-    <li>rapat keadaan g(ε) menghubungkan dunia mikroskopik dengan sifat makroskopik logam, bintang, dan radiasi.</li>
+    <li>Jumlah suku dalam Ξ_k tepat dua: n_k = 0 dan n_k = 1</li>
+    <li>Ξ_k = 1 + exp[-β(ε_k - μ)]</li>
+    <li>Evaluasi ⟨n_k⟩ = e^{-β(ε_k - μ)} / (1 + e^{-β(ε_k - μ)})</li>
+    <li>Penyederhanaan menjadi bentuk baku 1 / (exp[β(ε_k - μ)] + 1)</li>
+    <li>Verifikasi batas mutlak 0 ≤ f_FD(ε) ≤ 1 untuk semua T dan μ [S2, S3]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Spin → Simetri (±1) → n_α → f_FD / f_BE → g(ε) → Termodinamika Kuantum.</p>
+  <p>f_FD(ε) = 1 / [exp((ε - μ) / (k_B T)) + 1].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tentukan spin dan jenis partikel. 2. Pilih distribusi f_FD, f_BE, atau f_Planck (μ = 0). 3. Pilih g(ε) sesuai dimensi dan dispersi. 4. Integralkan untuk U, P, N, dan C_V.</p>
+  <ol>
+    <li>Tentukan selisih energi Δ = ε - μ</li>
+    <li>Hitung rasio eksponensial u = Δ / (k_B T)</li>
+    <li>Evaluasi f_FD = 1 / (e^u + 1)</li>
+    <li>Periksa kewajaran hasil berada strictly di antara 0 dan 1</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada logam perak (n = 5,86 × 10²⁸ m⁻³, fermion s = 1/2, d = 3, s = 2), alur ini langsung menghasilkan E_F = 5,49 eV, P₀ = 20,6 GPa, dan c_V,e = 0,644 T mJ/(mol·K). Latihan: sebutkan empat langkah untuk menghitung rapat energi radiasi benda hitam Planck. (Kunci: boson foton → μ = 0 → g_foton ∝ ω² → integral π⁴/15 → U/V ∝ T⁴). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
+  <p>Pada suatu logam dengan T = 300 K (k_B T = 0,02585 eV), hitung peluang terisi pada energi ε = μ + 0,05 eV: u = 0,05 / 0,02585 = 1,9342. Maka e^u = 6,9185, sehingga f_FD = 1 / (6,9185 + 1) = 0,1263 (12,6%). Pada ε = μ, f_FD = 1/(1+1) = 0,50 tepat. Latihan: hitung f_FD pada ε = μ - 0,05 eV dan jumlahkan dengan hasil sebelumnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kondensasi Bose–Einstein eksperimental lanjutan.</p>
+  <p>Fungsi berlaku untuk gas fermion ideal tak berinteraksi dalam kesetimbangan termal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Merangkum seluruh alur belajar dari Bab 1 sampai Bab 17.</p>
+  <p>Menjadi inti perhitungan logam dan semikonduktor pada Bab 13 dan Bab 14.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Memisahkan materi spin-1/2 sebagai topik terisolasi dari statistika banyak partikel.</p>
+  <p>Menetapkan batas atas f_FD = 1 sebagai peluang kumulatif seluruh gas, bukan peluang terisinya satu keadaan tunggal.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Daftar Periksa Konsistensi Notasi dan Tipografi Naskah Buku 31</h3></summary>
+  <summary><h3>B. Bentuk kurva f_FD(ε) pada T = 0 dan temperatur hingga</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menjalankan pemeriksaan mutu editorial praproduksi naskah Buku 31. Fokus subbab: Menetapkan aturan baku penulisan notasi σ_i, f_FD, f_BE, μ, E_F, T_F, T_D, T_c, dan konstanta CODATA 2022.</p>
+  <p>Menganalisis evolusi profil distribusi dari fungsi tangga Heaviside menuju transisi halus berlebar ~4 k_B T.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Bedakan tegas antara energi Fermi E_F (nilai pada T = 0) dan potensial kimia μ(T).</li>
-    <li>bedakan g_s (degenerasi spin) dan g(ε) (rapat keadaan).</li>
-    <li>pastikan seluruh angka merujuk CODATA 2022.</li>
+    <li>Batas T → 0⁺: fungsi tangga f_FD(ε) = 1 untuk ε &lt; ε_F dan 0 untuk ε &gt; ε_F</li>
+    <li>Definisi energi Fermi ε_F = μ(T = 0)</li>
+    <li>Pelunakan tepi Fermi pada rentang energi ±2 k_B T di sekitar μ</li>
+    <li>Mengapa hampir seluruh elektron jauh di bawah μ 'membeku' terhadap eksitasi termal</li>
+    <li>Gradien kurva -∂f_FD/∂ε sebagai pendekatan fungsi delta Dirac [S2]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>k_B = 1,380 649 × 10⁻²³ J/K; σ_SB = 5,670 374 419 × 10⁻⁸ W/(m²·K⁴).</p>
+  <p>Pada T &gt; 0, nilai f_FD(μ - 2 k_B T) ≈ 0,881 dan f_FD(μ + 2 k_B T) ≈ 0,119; turunan -∂f_FD/∂ε = β / [4 cosh²(β(ε-μ)/2)].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pindai konsistensi pemakaian tanda ± pada penyebut distribusi FD (+) dan BE (−). 2. Cek bahwa setiap rumus T_c memuat ζ(3/2) ≈ 2,612. 3. Pastikan semua nilai konversi eV ↔ J tepat.</p>
+  <ol>
+    <li>Sketsa garis vertikal di ε = μ tempat f_FD = 0,5</li>
+    <li>Tentukan lebar pita transisi Δε ≈ 4 k_B T</li>
+    <li>Evaluasi titik-titik uji ε = μ ± k_B T dan μ ± 2 k_B T</li>
+    <li>Amati bahwa nilai di bawah μ - 5 k_B T sudah &gt; 0,993</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: verifikasi nilai k_B dalam satuan eV/K: (1,380 649 × 10⁻²³)/(1,602 176 634 × 10⁻¹⁹) = 8,617 333 × 10⁻⁵ eV/K. Latihan: gunakan nilai ini untuk menghitung k_B T pada suhu titik didih helium-4 cair T = 4,22 K dalam meV. (Kunci: ≈ 0,364 meV). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
+  <p>Untuk tembaga (ε_F = 7,00 eV) pada T = 300 K (k_B T = 0,02585 eV), lebar pita transisi 4 k_B T ≈ 0,103 eV. Rasio elektron yang 'aktif termal' terhadap seluruh elektron kira-kira 4 k_B T / ε_F = 0,103 / 7,00 ≈ 1,48%. Lebih dari 98% elektron tidak dapat bereaksi terhadap panas suhu ruang! Latihan: hitung fraksi aktif termal pada T = 1000 K.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak mengatur tata letak sampul maupun metadata ISBN.</p>
+  <p>Mengasumsikan ε_F tetap jauh di atas k_B T (rezim gas Fermi degenerat).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjaga konsistensi tipografi di seluruh 18 bab Buku 31.</p>
+  <p>Menjelaskan secara kualitatif mengapa kapasitas kalor elektron logam sangat kecil (Bab 14).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menyamakan simbol μ dan E_F pada suhu tinggi di mana μ sebenarnya berubah negatif besar.</p>
+  <p>Mengira energi Fermi ε_F adalah energi rata-rata elektron (padahal energi rata-rata pada T=0 adalah 3/5 ε_F).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Ringkasan Perbedaan Kritis FD vs BE untuk Pembaca Cepat</h3></summary>
+  <summary><h3>C. Simetri partikel-lubang di sekitar potensial kimia</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengidentifikasi perbedaan tanda, okupansi, simetri, potensial kimia, dan fluktuasi dalam satu rujukan cepat. Fokus subbab: Menyajikan panduan komparasi ringkas lima ciri pembeda utama antara fermion dan boson.</p>
+  <p>Membuktikan identitas exact f_FD(μ + Δ) + f_FD(μ - Δ) = 1 dan menerapkannya pada fisika semikonduktor dan lubang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>(1) Penyebut: FD (+1), BE (−1).</li>
-    <li>(2) Okupansi maks: FD (1), BE (∞).</li>
-    <li>(3) Simetri: FD (−1), BE (+1).</li>
-    <li>(4) Fluktuasi: FD sub-Poisson, BE super-Poisson.</li>
-    <li>(5) Suhu rendah: FD membentuk laut Fermi, BE membentuk kondensat.</li>
+    <li>Bukti aljabar: 1/(e^x + 1) + 1/(e^{-x} + 1) = 1/(e^x + 1) + e^x/(1 + e^x) = 1</li>
+    <li>Definisi peluang kekosongan (lubang) 1 - f_FD(ε) = f_FD(2μ - ε)</li>
+    <li>Makna fisik bahwa pita transisi simetris sempurna terhadap titik (μ, 0,5)</li>
+    <li>Contoh dalam semikonduktor intrinsik: peluang elektron di E_c ≈ peluang lubang di E_v</li>
+    <li>Kemudahan perhitungan integral simetris Sommerfeld [S2, S3]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>FD: +1, n≤1, P̂=−1, F kurang dari 1; BE: −1, n≥0, P̂=+1, F lebih dari 1.</p>
+  <p>f_FD(μ + Δ) = 1 - f_FD(μ - Δ) untuk setiap Δ ∈ ℝ dan T &gt; 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cek tanda penyebut sebelum mengevaluasi integral. 2. Cek syarat μ kurang dari ε₀ bagi boson. 3. Verifikasi perilaku f(ε) di dekat ε = 0.</p>
+  <ol>
+    <li>Substitusi u = Δ/(k_B T) pada kedua sisi</li>
+    <li>Kalikan suku kedua dengan e^u / e^u</li>
+    <li>Jumlahkan kedua pecahan berpenyebut sama</li>
+    <li>Gunakan simetri untuk memprediksi peluang lubang 1 - f_FD</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: saat ε = μ + 0,1 k_B T (e^{0,1} ≈ 1,105), fermion memberi f_FD = 1/2,105 ≈ 0,475, sedangkan boson memberi f_BE = 1/0,105 ≈ 9,51 (dua puluh kali lipat lebih padat pada satu tingkat yang sama!). Latihan: bandingkan f_FD dan f_BE saat ε = μ + ln(3) k_B T. (Kunci: FD = 1/4 = 0,25; BE = 1/2 = 0,50). (Sumber: Schroeder, D. V. (2000), An Introduction to Thermal Physics, Addison-Wesley, Bab 7 (§7.1–7.6)).</p>
+  <p>Pada silikon intrinsik (E_g = 1,12 eV) pada T = 300 K (k_B T = 0,02585 eV) dengan μ di tengah celah pita (Δ = 0,56 eV): u = 0,56 / 0,02585 = 21,66. Peluang elektron di dasar pita konduksi f_FD(E_c) = 1/(e^{21,66}+1) ≈ 3,92 × 10⁻¹⁰. Karena simetri, peluang lubang di puncak pita valensi 1 - f_FD(E_v) juga tepat 3,92 × 10⁻¹⁰! Latihan: ulangi pada T = 400 K.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas statistika antara (gentile atau haldane fractional exclusion).</p>
+  <p>Simetri posisi lubang hanya berlaku tepat untuk fungsi distribusi; rapat keadaan g(E) pita konduksi dan valensi bisa berbeda sehingga menggeser μ.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Merangkum seluruh peringatan Kesalahan umum dari Bab 1 hingga Bab 17.</p>
+  <p>Dipakai ulang langsung saat menurunkan ekspansi Sommerfeld (Bab 14).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menukar tanda +1 dan −1 pada penyebut distribusi FD dan BE.</p>
+  <p>Mengira distribusi Bose-Einstein memiliki simetri serupa di sekitar μ (tidak berlaku karena BE memiliki asimtot di ε = μ).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Peta Rujukan Primer Terverifikasi Buku 31</h3></summary>
+  <summary><h3>D. Batas temperatur tinggi menuju Maxwell-Boltzmann</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menjamin ketertelusuran 100% semua penurunan rumus, nilai ζ(3/2), dan konstanta fisika. Fokus subbab: Mencatat seluruh sumber utama akademik resmi yang dikutip di sepanjang Buku 31.</p>
+  <p>Menunjukkan syarat matematis bagaimana fungsi Fermi-Dirac mereduksi ke distribusi klasik Boltzmann.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Tiga rujukan primer terverifikasi: Griffiths &amp; Schroeter (2018) Bab 4 dan Bab 5.</li>
-    <li>Schroeder (2000) *An Introduction to Thermal Physics* Bab 7.</li>
-    <li>serta NIST CODATA 2022 (SP 961, Mei 2024).</li>
+    <li>Syarat β(ε - μ) ≫ 1 atau exp[β(ε - μ)] ≫ 1</li>
+    <li>Pengabaian suku +1 pada penyebut</li>
+    <li>Pemulihan bentuk f_MB(ε) = exp[β(μ - ε)]</li>
+    <li>Kapan koreksi orde pertama f_FD ≈ f_MB (1 - f_MB) mulai penting</li>
+    <li>Pemahaman mengapa f_FD selalu sedikit lebih kecil dari f_MB [S2]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>DOI Griffiths: 10.1017/9781316995433; Schroeder (2000) Bab 7; NIST CODATA 2022.</p>
+  <p>Saat x = e^{β(ε-μ)} ≫ 1: f_FD(ε) = 1/(x+1) ≈ x⁻¹ - x⁻² + … = f_MB(1 - f_MB + …).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Verifikasi kecocokan nomor subbab Griffiths &amp; Schroeter Bab 4–5. 2. Cocokkan konstanta integral Debye/Planck/BEC pada Schroeder Bab 7. 3. Pastikan semua nilai numerik sesuai tabel wall_2022.pdf.</p>
+  <ol>
+    <li>Hitung rasio x = e^{β(ε-μ)}</li>
+    <li>Bandingkan nilai 1/(x+1) terhadap 1/x</li>
+    <li>Hitung galat relatif pemakaian MB yaitu 1/(x+1) = f_FD</li>
+    <li>Tentukan ambang galat (misal &lt;1% memerlukan f_MB &lt; 0,01)</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nilai konstanta Stefan–Boltzmann σ_SB = 2π⁵k_B⁴/(15c²h³) dihitung dari konstanta eksak SI 2019 memberi tepat 5,670 374 419 × 10⁻⁸ W/(m²·K⁴) sesuai tabel NIST CODATA 2022. Latihan: cek rasio 4σ_SB/c untuk mendapatkan konstanta densitas radiasi a = U/(VT⁴). (Kunci: ≈ 7,566 × 10⁻¹⁶ J/(m³·K⁴)). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
+  <p>Jika exp[β(ε - μ)] = 20, maka pendekatan klasik memberi f_MB = 0,0500. Nilai eksak Fermi-Dirac adalah f_FD = 1/21 = 0,0476. Galat relatif penggunaan rumus klasik adalah (0,0500 - 0,0476)/0,0476 = 5,0%. Agar galat &lt; 1%, haruslah e^{β(ε-μ)} &gt; 99. Latihan: tentukan selisih minimum (ε - μ) dalam eV pada T = 300 K agar galat klasik &lt; 1%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak memasukkan referensi jurnal penelitian lanjut tentang BEC optik.</p>
+  <p>Nilai ambang galat bergantung pada toleransi rekayasa/eksperimen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar daftar pustaka akhir edisi produksi Buku 31.</p>
+  <p>Memungkinkan perbandingan tiga kurva lengkap bersama BE pada Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengutip konstanta termodinamika dari tabel lama pra-2019 tanpa pemeriksaan ulang.</p>
+  <p>Menggunakan batas μ = 0 untuk menyatakan rezim klasik (seharusnya μ negatif besar relatif terhadap k_B T).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Penutup Rumpun Prinsip &amp; Postulat Mekanika Kuantum dan Transisi Berikutnya</h3></summary>
+  <summary><h3>E. Signifikansi fisik tanda positif pada penyebut Fermi-Dirac</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menyambungkan pemahaman partikel identik dan spin menuju perumusan kuantisasi kedua dan teori medan kuantum. Fokus subbab: Menandai tuntasnya Buku 31 sebagai buku penutup rumpun Prinsip dan Postulat Mekanika Kuantum serta mengarah ke rumpun Teori Kuantum Medan.</p>
+  <p>Memahami bagaimana larangan Pauli secara aljabar memaksa munculnya angka +1 yang membatasi hunian.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Rangkaian Prinsip dan Postulat Mekanika Kuantum (Buku 24–31) tuntas membangun fondasi penuh mekanika kuantum nonrelativistik; langkah berikutnya adalah menggabungkan mekanika kuantum dan relativitas khusus di rumpun *Teori Kuantum Medan* (Buku 32) serta mengeksplorasi kandidat buku baru tentang BEC eksperimental.</li>
+    <li>Perbandingan efek penyebut e^u + 1 vs e^u vs e^u - 1</li>
+    <li>Mengapa μ dapat melampaui ε₀ (μ &gt; ε₀) tanpa menyebabkan divergensi pada fermion</li>
+    <li>Ketiadaan singularitas di sepanjang sumbu energi real</li>
+    <li>Nilai negatif μ pada suhu tinggi vs positif pada suhu rendah</li>
+    <li>Peralihan tanda μ sebagai ciri khas fermion degenerat [S2, S3]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>QM Nonrelativistik (Buku 24–31) → Teori Kuantum Medan (Buku 32) &amp; Kandidat Buku BEC Eksperimental.</p>
+  <p>f_FD(ε) selalu halus dan terbatas di (0, 1) untuk seluruh μ ∈ (-∞, +∞) dan T &gt; 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Kuasai determinan Slater, operator â/â†, dan teorema spin–statistika sebagai bekal kuantisasi kedua. 2. Lanjutkan ke Buku 32 (*Teori Kuantum Medan*) untuk partikel penciptaan/pemusnahan relativistik. 3. Pertimbangkan buku khusus BEC eksperimental untuk perangkap optik dan Gross–Pitaevskii.</p>
+  <ol>
+    <li>Substitusi ε = μ - Δ dengan Δ &gt; 0 besar</li>
+    <li>Tunjukkan e^{-βΔ} → 0 sehingga f_FD → 1/(0+1) = 1</li>
+    <li>Bandingkan dengan kasus BE yang menjadi tak terdefinisi bila ε &lt; μ</li>
+    <li>Tandai lokasi energi μ terhadap energi dasar ε₀</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dalam kuantisasi kedua, operator pencipta c_i† dan pemusnah c_j untuk fermion memenuhi antikomutator {c_i, c_j†} = δ_{ij} yang langsung melahirkan (c_i†)² = 0 (prinsip larangan Pauli secara aljabar murni!). Latihan: buktikan secara aljabar dari {c_i†, c_i†} = 0 bahwa mustahil menciptakan dua fermion pada keadaan kuantum identik i. (Kunci: 2(c_i†)² = 0 ⇒ (c_i†)² = 0). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 5 (§5.1–5.3)).</p>
+  <p>Untuk elektron dalam emas pada T = 300 K, μ ≈ +5,53 eV sedangkan ε₀ = 0. Pada ε = ε₀ = 0, nilai eksponen (0 - 5,53)/0,02585 = -214. Maka f_FD(0) = 1 / (e^{-214} + 1) = 1 - 1,2×10⁻⁹³ ≈ 1,0000. Sistem stabil sempurna meskipun μ positif jauh melampaui ε₀. Latihan: hitung T saat μ melewati nol untuk gas Fermi 3D (petunjuk: ≈ 0,99 T_F).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak memulai kuantisasi medan Klein–Gordon atau Dirac (inti Buku 32).</p>
+  <p>Fokus pada sifat analitik distribusi tanpa membahas transisi fasa superkonduktivitas (pasangan Cooper).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup seluruh rangkaian rumpun Prinsip dan Postulat Mekanika Kuantum secara tuntas.</p>
+  <p>Menyiapkan perbandingan langsung saat menghadapi pembatasan ketat μ &lt; ε₀ pada Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menganggap mekanika kuantum nonrelativistik sudah mampu menggambarkan penciptaan dan pemusnahan pasangan partikel–antipartikel.</p>
+  <p>Menghubungkan potensial kimia negatif sebagai kesalahan aljabar pada sistem suhu tinggi.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 11: Penurunan Distribusi Bose-Einstein</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menurunkan distribusi Bose-Einstein menggunakan deret geometri tak hingga untuk hunian tak terbatas, menetapkan batas ketat potensial kimia μ &lt; ε₀, serta membandingkan tiga kurva statistik [S2, S3].</p>
+
+  <details>
+  <summary><h3>A. Deret geometri tak hingga dan fungsi partisi mode tunggal boson</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menurunkan f_BE(ε) dari ensembel kanonik besar ketika setiap mode mengizinkan n_k = 0, 1, 2, …, ∞.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ekspansi Ξ_k = Σ_{n=0}^{∞} [e^{-β(ε_k - μ)}]^n</li>
+    <li>Syarat konvergensi deret geometri: e^{-β(ε_k - μ)} &lt; 1</li>
+    <li>Bentuk tertutup Ξ_k = 1 / (1 - e^{-β(ε_k - μ)})</li>
+    <li>Penurunan rata-rata hunian ⟨n_k⟩ = 1 / (e^{β(ε_k - μ)} - 1)</li>
+    <li>Kemungkinan nilai ⟨n_k⟩ jauh melebihi 1 [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>f_BE(ε) = 1 / [exp((ε - μ) / (k_B T)) - 1], sah jika dan hanya jika ε &gt; μ.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tulis x_k = e^{-β(ε_k - μ)} dan pastikan 0 &lt; x_k &lt; 1</li>
+    <li>Evaluasi ln Ξ_k = -ln(1 - x_k)</li>
+    <li>Hitung ⟨n_k⟩ = x_k d(ln Ξ_k)/dx_k = x_k / (1 - x_k)</li>
+    <li>Bagi pembilang dan penyebut dengan x_k untuk memperoleh 1/(x_k⁻¹ - 1)</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk mode fonon atau foton (μ = 0) berenergi ε = 0,01 eV pada T = 300 K (k_B T = 0,02585 eV): u = 0,01 / 0,02585 = 0,3868. Maka e^u = 1,4723, dan f_BE = 1 / (1,4723 - 1) = 2,117 boson per mode! Jelas dapat melampaui 1 tanpa kendala. Latihan: hitung f_BE untuk mode dengan energi lebih rendah ε = 0,002 eV pada T yang sama.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Syarat konvergensi mutlak mensyaratkan μ selalu lebih kecil dari energi keadaan dasar ε₀.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi rumus dasar radiasi benda hitam (Bab 15), fonon (Bab 16), dan gas Bose (Bab 17).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan rumus deret geometri tanpa memeriksa apakah ε_k &gt; μ sehingga menghasilkan jumlah partikel negatif.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Syarat mutlak μ &lt; ε₀ dan perilaku dekat asimtot</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menganalisis mengapa potensial kimia boson tidak pernah boleh mencapai atau melewati energi keadaan dasar ε₀ pada T &gt; 0.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Divergensi f_BE(ε₀) → +∞ saat μ → ε₀⁻</li>
+    <li>Makna fisik penumpukan makroskopik partikel di keadaan dasar (pratinjau kondensasi)</li>
+    <li>Mengapa untuk N partikel tetap, μ(T) bergerak naik mendekati ε₀ saat T turun</li>
+    <li>Kasus partikel tak kekal (foton, fonon) dengan μ = 0 tepat</li>
+    <li>Mengapa μ = 0 membolehkan f_BE(ε) divergent hanya di ε = 0 (frekuensi nol) [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk gas boson kekal (N tetap), μ &lt; ε₀; saat ε₀ = 0, wajib μ &lt; 0 dan f_BE(0) = 1/(e^{-βμ} - 1) ≈ k_B T / (-μ).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Hitung jarak energi δ = ε₀ - μ</li>
+    <li>Bila δ ≪ k_B T, gunakan ekspansi e^{βδ} - 1 ≈ βδ</li>
+    <li>Tentukan populasi keadaan dasar N₀ ≈ k_B T / (ε₀ - μ)</li>
+    <li>Selesaikan untuk μ ketika N₀ diberikan</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika suatu sistem boson memiliki N₀ = 10⁶ partikel tepat di keadaan dasar ε₀ = 0 pada T = 100 nK (k_B T = 8,62 × 10⁻¹² eV), maka pendekatan δ = -μ ≈ k_B T / N₀ = 8,62 × 10⁻¹⁸ eV! Potensial kimia sangat dekat di bawah nol tetapi tetap strictly negatif. Latihan: hitung N₀ jika μ = -10⁻⁴ k_B T.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan dibatasi pada batas teoretis fungsi distribusi tanpa memasuki detail eksperimental perangkap magneto-optik BEC.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan sifat asimtotik f_BE dengan pembahasan ambang degenerasi gas Bose pada Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan potensial kimia gas boson dapat bernilai nol atau positif untuk partikel kekal (melanggar N₀ &gt; 0).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Batas energi rendah (hukum equipartisi Rayleigh-Jeans)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menunjukkan bagaimana fungsi Bose-Einstein mendekati hukum klasik k_B T / ε pada energi rendah ε ≪ k_B T ketika μ = 0.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ekspansi Taylor e^{βε} ≈ 1 + βε + (βε)²/2</li>
+    <li>Aproksimasi f_BE(ε) ≈ 1/(βε) = k_B T / ε</li>
+    <li>Kaitan dengan energi rata-rata osilator klasik ε f_BE(ε) → k_B T</li>
+    <li>Asal muara bencana ultraviolet jika aproksimasi dipakai pada ε ≫ k_B T</li>
+    <li>Koreksi orde berikutnya f_BE ≈ k_B T / ε - 1/2 [S2, S4]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk μ = 0 dan ε ≪ k_B T: f_BE(ε) ≈ (k_B T / ε) - 1/2 + ε / (12 k_B T).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Hitung u = ε / (k_B T)</li>
+    <li>Bandingkan 1/(e^u - 1) dengan 1/u</li>
+    <li>Cek kapan galat penggunaan 1/u melampaui batas tertentu</li>
+    <li>Gunakan koreksi -1/2 bila u menengah (0,1 &lt; u &lt; 1)</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada T = 300 K untuk radiasi gelombang mikro f = 100 GHz (ε = h f = 4,136 × 10⁻⁴ eV, k_B T = 0,02585 eV): u = 0,01600. Nilai eksak f_BE = 1/(e^{0,01600}-1) = 62,001. Pendekatan 1/u = 62,500 (galat 0,80%). Dengan koreksi -1/2 diperoleh 62,000 (galat &lt; 0,002%!). Latihan: hitung galat 1/u untuk cahaya tampak λ = 500 nm pada T = 300 K.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku saat μ = 0 dan ε ≪ k_B T.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mendasari limit temperatur tinggi kapasitas kalor padatan Dulong-Petit (Bab 16) dan batas Rayleigh-Jeans benda hitam (Bab 15).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira k_B T / ε tetap berlaku untuk energi tinggi ε ≫ k_B T (menyebabkan divergensi energi total).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Batas energi tinggi dan kesamaan dengan Fermi-Dirac serta MB</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membuktikan penyatuan ketiga kurva distribusi ketika exp[β(ε - μ)] ≫ 1.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengabaian suku -1 pada penyebut saat e^{β(ε-μ)} ≫ 1</li>
+    <li>Aproksimasi f_BE(ε) ≈ f_MB (1 + f_MB + …)</li>
+    <li>Ketidaksamaan universal f_FD(ε) &lt; f_MB(ε) &lt; f_BE(ε) pada nilai μ dan T sama</li>
+    <li>Penyebab perbedaan kecil: tanda +1 menurunkan dan -1 menaikkan hunian</li>
+    <li>Implikasi pada spektrum energi tinggi ekor termal (hukum Wien) [S2]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk semua u = β(ε - μ) &gt; 0: 1/(e^u + 1) &lt; e^{-u} &lt; 1/(e^u - 1).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Hitung x = e^u</li>
+    <li>Bandingkan 1/(x+1), 1/x, dan 1/(x-1)</li>
+    <li>Hitung penyimpangan relatif f_BE/f_MB - 1 ≈ 1/(x-1)</li>
+    <li>Identifikasi batas energi ekor Wien pada gas foton</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada u = 3 (e³ = 20,086): f_FD = 1/21,086 = 0,0474; f_MB = 1/20,086 = 0,0498; f_BE = 1/19,086 = 0,0524. Ketiga nilai sudah berada dalam ±5,3% dari nilai klasik MB. Pada u = 5 (e⁵ = 148,4), ketiga nilai berada dalam ±0,7% satu sama lain. Latihan: evaluasi ketiga distribusi pada u = 1 dan u = 2.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Perbandingan memakai μ sama; dalam gas fisik dengan N sama, μ_FD &gt; μ_MB &gt; μ_BE sehingga kurva dapat berpotongan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan Bab 10 dan Bab 11 sebelum menghitung rapat keadaan di Bab 12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap f_BE selalu jauh lebih besar daripada f_FD pada energi sangat tinggi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan bentuk kurva dan makna fisika tiga distribusi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun panduan visual-analitik perbedaan profil f_FD, f_MB, dan f_BE terhadap parameter tak berdimensi (ε - μ)/(k_B T).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tabel perbandingan domain, batas nilai, dan asimtot</li>
+    <li>Perilaku dekat ε = μ: f_FD = 0,5, f_MB = 1, f_BE → ∞</li>
+    <li>Mengapa partikel dengan μ = 0 (foton/fonon) hanya memiliki cabang positif u &gt; 0</li>
+    <li>Ringkasan pengaruh interaksi tukar pada okupansi rata-rata</li>
+    <li>Kesiapan menggabungkan f(ε) dengan rapat keadaan g(ε) [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Semua besaran termodinamika diperoleh dari integral I = ∫ g(ε) F(ε) f(ε) dε, dengan f(ε) ∈ {f_FD, f_MB, f_BE}.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Identifikasi jenis partikel untuk memilih tanda ±1 atau 0</li>
+    <li>Periksa rentang validitas μ (bebas untuk FD/MB, μ &lt; ε₀ untuk BE)</li>
+    <li>Padukan dengan g(ε) yang cocok untuk sistem 1D/2D/3D</li>
+    <li>Verifikasi konvergensi integral di batas bawah dan atas</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada u = 0,5: e^{0,5} = 1,6487. Nilai f_FD = 0,3775; f_MB = 0,6065; f_BE = 1,5415. Pada u = 2,0: e² = 7,3891. Nilai f_FD = 0,1192; f_MB = 0,1353; f_BE = 0,1565. Perbedaan dramatis hanya terkonsentrasi di daerah u ≲ 2! Latihan: cari nilai u positif di mana rasio f_BE / f_FD = 2,0.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Nilai numerik berlaku untuk satu nilai μ tunggal.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi penutup blok penurunan fungsi distribusi sebelum memasuki rapat keadaan kuantum Bab 12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengintegralkan f(ε) langsung tanpa mengalikannya dengan rapat keadaan g(ε).</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Rapat Keadaan Kuantum dan Ruang Momentum</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menghitung rapat keadaan kuantum g(ε) dalam ruang-k tiga, dua, dan satu dimensi untuk partikel nonrelativistik maupun ultrarelativistik beserta faktor degenerasi spin [S2, S3].</p>
+
+  <details>
+  <summary><h3>A. Partikel bebas dalam kotak 3D dan kuantisasi vektor gelombang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menurunkan jarak titik kisi di ruang-k dan jumlah keadaan per satuan volume ruang momentum.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat batas dinding kaku (gelombang berdiri, oktan positif) vs periodik (Born-von Karman)</li>
+    <li>Nilai gelombang k_i = (2π/L) n_i dengan n_i ∈ ℤ (periodik)</li>
+    <li>Volume satu keadaan di ruang-k: Δ³k = (2π/L)³ = (2π)³/V</li>
+    <li>Kesetaraan jumlah keadaan makroskopik kedua syarat batas</li>
+    <li>Konversi penjumlahan diskret Σ_k menjadi integral (V/(2π)³) ∫ d³k [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Σ_k (⋯) → g_s [V / (2π)³] ∫ (⋯) d³k = g_s [V / h³] ∫ (⋯) d³p.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tentukan panjang sisi kotak L dan volume V = L³</li>
+    <li>Hitung volume sel dasar Δ³k = (2π)³/V</li>
+    <li>Kalikan dengan degenerasi spin g_s</li>
+    <li>Ganti penjumlahan diskret menjadi integral bola di ruang-k</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah kotak kubus bervolume V = 1,0 cm³ = 10⁻⁶ m³ (L = 0,01 m) memiliki spasi gelombang Δk = 2π / 0,01 = 628,3 m⁻¹. Volume satu sel ruang-k adalah (2π)³/10⁻⁶ = 2,48 × 10⁸ m⁻³. Jadi dalam satu bola berjejari k = 10¹⁰ m⁻¹ terdapat (4/3 π k³) / Δ³k ≈ 1,69 × 10²² keadaan orbital (3,38 × 10²² dengan spin electron g_s = 2)! Latihan: hitung kerapatan keadaan di ruang-k untuk L = 1 mm.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pendekatan kontinu sah jika dimensi kotak L jauh lebih besar daripada panjang gelombang de Broglie partikel.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Merupakan perkakas utama seluruh integral termodinamika Bab 13–17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan faktor 1/8 untuk oktan positif ketika memakai syarat batas periodik (seharusnya hanya pada dinding kaku dengan k_i = π n_i / L).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Rapat keadaan 3D untuk partikel nonrelativistik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menurunkan rumus g(ε) ∝ √ε untuk elektron bebas, gas atom, dan gas Fermi/Bose 3D nonrelativistik.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Relasi dispersi parabolik ε = ℏ²k²/(2m)</li>
+    <li>Kulit bola ruang-k bervolume 4π k² dk</li>
+    <li>Substitusi k = √(2mε)/ℏ dan dk = √(m/(2ε))/ℏ dε</li>
+    <li>Ekspresi final g(ε) = [g_s V / (4π²)] (2m/ℏ²)^{3/2} √ε</li>
+    <li>Evaluasi dimensi satuan [g(ε)] = energi⁻¹ [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>g(ε) = g_s [V / (4π²)] (2m / ℏ²)^{3/2} ε^{1/2} = g_s [2π V (2m)^{3/2} / h³] √ε.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tulis dN = g_s (V / (2π)³) 4π k² dk</li>
+    <li>Nyatakan k dalam fungsi ε</li>
+    <li>Diferensialkan terhadap ε</li>
+    <li>Sederhanakan koefisien numerik dan periksa faktor g_s</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk elektron bebas (g_s = 2, m = 9,109 × 10⁻³¹ kg) dalam volume V = 1 m³: koefisien C = 2 × (1/(4π²)) × (2 × 9,109×10⁻³¹ / (1,055×10⁻³⁴)²)^{3/2} = 0,05066 × (1,637×10³⁸)^{3/2} = 1,060 × 10⁵⁶ J^{-3/2} m⁻³. Dalam satuan eV⁻¹, g(ε)/V ≈ 6,81 × 10²⁷ √(ε[eV]) m⁻³ eV⁻¹. Pada ε = 7,0 eV (energi Fermi Cu), g(ε_F)/V ≈ 1,80 × 10²⁸ m⁻³ eV⁻¹! Latihan: hitung g(ε)/V untuk atom ⁴He (g_s = 1) pada ε = 0,025 eV.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku untuk dispersi kuadratik bebas tanpa potensial periodik kisi atau massa efektif berbeda.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dipakai langsung dalam Bab 13 (Gas Fermi T=0), Bab 14 (Sommerfeld), dan Bab 17 (Gas Bose 3D).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan faktor degenerasi spin g_s = 2 untuk elektron sehingga nilai g(ε) terlalu kecil setengahnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Rapat keadaan 3D untuk partikel ultrarelativistik (foton dan fonon)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menurunkan g(ε) ∝ ε² untuk partikel berdispersi linier ε = c p = ℏ c k.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Relasi dispersi linier ε = ℏ c k (foton) atau ε = ℏ v_s k (fonon)</li>
+    <li>Substitusi k = ε/(ℏ c) dan dk = dε/(ℏ c)</li>
+    <li>Rapat keadaan g(ε) = [g_s V / (2π²)] ε² / (ℏ c)³</li>
+    <li>Bentuk dalam frekuensi ν: g(ν) = g_s (4π V ν²) / c³</li>
+    <li>Peran g_s = 2 (dua polarisasi transversal) untuk foton vs g_s = 3 untuk fonon [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>g(ε) = g_s [V / (2π² (ℏc)³)] ε²; dalam frekuensi sudut ω: g(ω) = g_s [V ω² / (2π² c³)].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tulis dN = g_s (V/(2π)³) 4π k² dk</li>
+    <li>Ganti k dengan ω/v atau ε/(ℏv)</li>
+    <li>Hitung g(ω) atau g(ε)</li>
+    <li>Sesuaikan jumlah mode polarisasi g_s</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk foton (g_s = 2) dalam rongga V = 1 m³ pada frekuensi cahaya hijau ν = 6,0 × 10¹⁴ Hz (λ = 500 nm): g(ν) = 2 × 4π × 1 × (6×10¹⁴)² / (3×10⁸)³ = 9,048 × 10³⁰ / 2,7×10²⁵ = 3,35 × 10⁵ mode·Hz⁻¹. Dalam lebar pita Δν = 1 GHz = 10⁹ Hz terdapat ~3,35 × 10¹⁴ mode foton! Latihan: hitung g(ω) untuk fonon akustik dengan v_s = 5000 m/s dan g_s = 3.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Asumsi kecepatan rambat c (atau v_s) konstan tanpa dispersi lengkung di tepi zona Brillouin.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi jantung penurunan hukum Planck (Bab 15) dan model Debye padatan (Bab 16).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan rumus partikel nonrelativistik (∝ √ε) untuk menghitung densitas keadaan foton.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Perbandingan rapat keadaan dimensi 1D, 2D, dan 3D</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengevaluasi kebergantungan daya energi g(ε) pada sistem terkungkung dimensi rendah (sumur kuantum 2D dan kawat kuantum 1D).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sistem 1D: dN = g_s (L/π) dk ⇒ g₁D(ε) ∝ ε^{-1/2} (divergensi van Hove di dasar pita)</li>
+    <li>Sistem 2D: dN = g_s (A/(2π)) k dk ⇒ g₂D(ε) = g_s m A / (2πℏ²) = konstan!</li>
+    <li>Sistem 3D: g₃D(ε) ∝ ε^{+1/2}</li>
+    <li>Implikasi bagi sifat gas Fermi 2D (nilai μ(T) eksak analitik!)</li>
+    <li>Relevansi bagi material graphene dan heterostruktur semikonduktor [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nonrelativistik: g₁D(ε) = g_s (L/πℏ)√(m/(2ε)); g₂D(ε) = g_s m A / (2πℏ²); g₃D(ε) = g_s (V/4π²)(2m/ℏ²)^{3/2}√ε.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Ganti elemen volume d^D k sesuai dimensi D (2 dk, 2πk dk, 4πk² dk)</li>
+    <li>Konversi k menjadi ε</li>
+    <li>Identifikasi pangkat energi (D/2 - 1)</li>
+    <li>Amati sifat konstan 2D ketika D = 2</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk elektron 2D bebas (g_s = 2) dalam luasan A = 1 m²: g₂D = 2 × 9,109×10⁻³¹ / (2π × (1,055×10⁻³⁴)²) = 2,60 × 10³⁷ J⁻¹ m⁻² = 4,17 × 10¹⁸ eV⁻¹ m⁻² = 4,17 × 10¹¹ eV⁻¹ cm⁻², tidak bergantung pada energi! Artinya setiap pita energi selebar 1 meV selalu berisi tepat 4,17 × 10⁸ keadaan per cm². Latihan: tentukan g₁D(ε) per meter untuk elektron pada ε = 0,1 eV.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Asumsi kurva energi bebas parabolik; struktur pita 2D seperti graphene (dispersi Dirac linier) menghasilkan g(ε) ∝ |ε|.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memberikan wawasan bagaimana dimensi memengaruhi ambang degenerasi kuantum di Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira g₂D(ε) masih naik sebanding √ε sebagaimana di ruang tiga dimensi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Degenerasi spin g_s dan koreksi energi titik nol</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memeriksa peran faktor g_s pada partikel berbeda dan batas ketika spasi energi diskret tidak boleh diganti integral.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Daftar faktor degenerasi: elektron (2), foton (2), fonon akustik (3), atom ⁴He (1), atom ³He (2)</li>
+    <li>Pengaruh g_s terhadap posisi ε_F (turun ∝ g_s^{-2/3})</li>
+    <li>Batas validitas integral saat k_B T ≲ Δε_diskret</li>
+    <li>Aturan koreksi Euler-Maclaurin bila jumlah partikel kecil</li>
+    <li>Ringkasan tabel g(ε) untuk seluruh sisa buku [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Total partikel N = ∫₀^∞ g(ε) f(ε) dε, dengan seluruh faktor spin terangkum rapi di g_s dalam g(ε).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Identifikasi spin dan massa partikel (atau polarisasi gelombang)</li>
+    <li>Tetapkan faktor g_s yang tepat</li>
+    <li>Bandingkan k_B T terhadap spasi energi dasar ε₁</li>
+    <li>Pilih pendekatan integral jika k_B T ≫ ε₁</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika elektron tidak memiliki spin (g_s = 1 alih-alih 2), untuk kerapatan bilangan n yang sama, energi Fermi ε_F ∝ (n/g_s)^{2/3} akan naik sebesar 2^{2/3} ≈ 1,587 kali lipat (naik hampir 59%!). Jadi keberadaan spin sangat menurunkan energi dasar logam! Latihan: hitung rasio ε_F partikel spin-3/2 terhadap spin-1/2 pada kerapatan n dan massa m yang sama.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Asumsi tidak ada medan magnet eksternal yang membelah degenerasi spin (pemisahan Zeeman).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi jembatan akhir bagian kerangka teori (Bab 1–12) menuju aplikasi makroskopik (Bab 13–17).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan g_s = 3 untuk foton bebas atau lupa mengalikannya pada perhitungan gas elektron.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 13: Gas Fermi Ideal pada Temperatur Nol</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menerapkan distribusi Fermi-Dirac pada T = 0 bersama rapat keadaan 3D untuk menurunkan energi Fermi, kecepatan Fermi, energi rata-rata, dan tekanan degenerasi pada logam serta bintang katai putih [S2, S3].</p>
+
+  <details>
+  <summary><h3>A. Energi Fermi ε_F dan vektor gelombang Fermi k_F</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menurunkan ekspresi eksak energi Fermi sebagai fungsi kerapatan bilangan n = N/V untuk fermion spin-1/2 dalam kotak 3D.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kondisi N = ∫₀^{ε_F} g(ε) dε pada T = 0</li>
+    <li>Kaitan k_F = (3π² n)^{1/3} untuk g_s = 2</li>
+    <li>Ekspresi ε_F = (ℏ²/(2m))(3π² n)^{2/3}</li>
+    <li>Representasi bola Fermi di ruang momentum</li>
+    <li>Perbandingan skala ε_F logam alkali vs logam mulia [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk fermion spin-1/2 (g_s = 2): k_F = (3π² n)^{1/3} dan ε_F = (ℏ² / 2m)(3π² n)^{2/3}.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tentukan kerapatan elektron bebas n = (Z ρ N_A) / M</li>
+    <li>Hitung k_F = (3π² n)^{1/3}</li>
+    <li>Substitusi ke ε_F = ℏ² k_F² / (2m)</li>
+    <li>Konversi dari Joule ke elektron-volt (1 eV = 1,602 × 10⁻¹⁹ J)</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tembaga (Cu) memiliki 1 elektron valensi per atom (Z = 1), massa jenis ρ = 8960 kg/m³, dan M = 0,06355 kg/mol. Jadi n = (8960 × 6,022×10²³)/0,06355 = 8,49 × 10²⁸ m⁻³. Maka k_F = (3π² × 8,49×10²⁸)^{1/3} = 1,360 × 10¹⁰ m⁻¹. Energi Fermi ε_F = (1,055×10⁻³⁴)² (1,360×10¹⁰)² / (2 × 9,109×10⁻³¹) = 1,129 × 10⁻¹⁸ J = 7,05 eV! Latihan: hitung k_F dan ε_F untuk natrium (Na: Z = 1, ρ = 968 kg/m³, M = 0,02299 kg/mol).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Model elektron bebas mengabaikan potensial periodik ion kisi (massa efektif m* = m_e).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi parameter referensi utama untuk seluruh ekspansi temperatur hingga di Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan nilai energi Fermi yang sama untuk semua logam tanpa memperhitungkan valensi Z dan kerapatan n.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Kecepatan Fermi v_F dan temperatur Fermi T_F</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengevaluasi skala kecepatan partikel di permukaan Fermi dan temperatur karakteristik tempat efek kuantum mendominasi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi v_F = ℏ k_F / m = √(2 ε_F / m)</li>
+    <li>Definisi temperatur Fermi T_F = ε_F / k_B</li>
+    <li>Mengapa T_F logam (~10⁴–10⁵ K) jauh di atas titik leleh logam</li>
+    <li>Perbandingan v_F (~10⁶ m/s) terhadap kelajuan termal klasik √(3 k_B T / m)</li>
+    <li>Pemeriksaan koreksi relativistik v_F / c [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>v_F = √(2 ε_F / m); T_F = ε_F / k_B.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Gunakan ε_F hasil Subbab 13.A</li>
+    <li>Hitung v_F = √(2 ε_F / m)</li>
+    <li>Cek rasio v_F/c (≪ 1 untuk nonrelativistik)</li>
+    <li>Hitung T_F = ε_F / k_B</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk tembaga (ε_F = 7,05 eV = 1,129 × 10⁻¹⁸ J): kecepatan Fermi v_F = √(2 × 1,129×10⁻¹⁸ / 9,109×10⁻³¹) = 1,57 × 10⁶ m/s ≈ 0,0052 c (nonrelativistik). Temperatur Fermi T_F = 7,05 / (8,617×10⁻⁵ eV/K) = 81.800 K! Bandingkan dengan T = 300 K: T/T_F ≈ 0,0037 ≪ 1. Latihan: hitung v_F dan T_F untuk kalium (ε_F = 2,12 eV).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Jika kerapatan sangat ekstrem (seperti bintang katai putih atau bintang neutron), v_F mendekati c sehingga dispersi relativistik harus digunakan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menentukan validitas parameter kecil T/T_F dalam ekspansi Sommerfeld (Bab 14).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira temperatur Fermi T_F berarti suhu fisik aktual logam tersebut mencapai puluhan ribu Kelvin.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Energi total keadaan dasar U₀ dan energi rata-rata ⟨ε⟩</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung energi total gas Fermi pada T = 0 melalui integrasi ∫₀^{ε_F} ε g(ε) dε.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Integral U₀ = C ∫₀^{ε_F} ε^{3/2} dε = (2/5) C ε_F^{5/2}</li>
+    <li>Hubungan dengan N = (2/3) C ε_F^{3/2}</li>
+    <li>Hasil eksak U₀ = (3/5) N ε_F</li>
+    <li>Energi rata-rata per elektron ⟨ε⟩ = (3/5) ε_F = 0,6 ε_F</li>
+    <li>Perbandingan terhadap energi nol gas klasik U_klasik(0) = 0 [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>U₀ = (3/5) N ε_F = (3/5) N k_B T_F; pada T = 0, rata-rata energi per partikel tepat 60% dari energi Fermi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tulis g(ε) = C √ε dengan C = 3N / (2 ε_F^{3/2})</li>
+    <li>Evaluasi integral ∫₀^{ε_F} ε · C ε^{1/2} dε</li>
+    <li>Bagi dengan N untuk mendapatkan ⟨ε⟩</li>
+    <li>Bandingkan dengan nilai tengah 0,5 ε_F pada sistem 2D</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk V = 1,0 cm³ tembaga (N = 8,49 × 10²² elektron, ε_F = 1,129 × 10⁻¹⁸ J): energi kinetik total keadaan dasar U₀ = 0,6 × 8,49×10²² × 1,129×10⁻¹⁸ = 57,5 kJ! Bandingkan dengan energi termal klasik (3/2) N k_B T pada 300 K yang hanya 0,53 kJ — lebih dari 100 kali lebih kecil! Latihan: buktikan bahwa pada gas Fermi 2D (g konstan), U₀ = (1/2) N ε_F.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku untuk gas bebas nonrelativistik pada T = 0 K.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Langsung melahirkan rumus tekanan degenerasi pada Subbab 13.D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira energi rata-rata elektron pada T = 0 adalah (1/2) ε_F pada sistem tiga dimensi (itu hanya benar di 2D).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Tekanan degenerasi elektron P₀ dan modulus bulk</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menurunkan persamaan keadaan P = (2/3)(U/V) serta nilai modulus bulk teoritis K = -V(∂P/∂V).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan P₀ = -(∂U₀/∂V)_N dengan U₀ ∝ V^{-2/3}</li>
+    <li>Bukti hubungan universal nonrelativistik P₀ = (2/3)(U₀/V) = (2/5) n ε_F</li>
+    <li>Turunan modulus bulk K₀ = (5/3) P₀ = (2/3) n ε_F</li>
+    <li>Perbandingan K₀ model elektron bebas terhadap modulus bulk eksperimen logam</li>
+    <li>Asal muara kekakuan logam dari larangan Pauli [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>P₀ = (2/5) n ε_F ∝ n^{5/3}; modulus bulk gas Fermi K₀ = (5/3) P₀ = (2/3) n ε_F.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Nyatakan U₀ = (3/5) N (ℏ²/2m)(3π² N / V)^{2/3}</li>
+    <li>Turunkan terhadap V dengan tanda minus untuk memperoleh P₀</li>
+    <li>Turunkan P₀ terhadap V dan kalikan -V untuk memperoleh K₀</li>
+    <li>Bandingkan hasil dengan tabel eksperimen (misal Cu ≈ 137 GPa)</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk tembaga (n = 8,49 × 10²⁸ m⁻³, ε_F = 1,129 × 10⁻¹⁸ J): tekanan degenerasi P₀ = 0,4 × 8,49×10²⁸ × 1,129×10⁻¹⁸ = 3,83 × 10¹⁰ Pa = 38,3 GPa. Modulus bulk elektron bebas K₀ = (5/3) × 38,3 = 63,9 GPa. Nilai eksperimen Cu adalah 137 GPa (elektron bebas menyumbang hampir separuh kekakuan logam!). Latihan: hitung P₀ dan K₀ untuk aluminium (n = 1,81 × 10²⁹ m⁻³, ε_F = 11,7 eV).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memasukkan interaksi tarik ion-elektron dan efek inti tertutup sehingga K₀ tidak sama persis dengan eksperimen.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar pemahaman stabilitas bintang katai putih pada Subbab 13.E.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan hukum gas ideal P = n k_B T pada T = 0 sehingga memprediksi tekanan logam lenyap (P = 0).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Aplikasi astrofisika: gas Fermi pada bintang katai putih</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menerapkan tekanan degenerasi elektron nonrelativistik untuk memperkirakan kerapatan dan keseimbangan hidrostatik katai putih.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengapa fusi berhenti dan gravitasi ditahan murni oleh tekanan degenerasi elektron</li>
+    <li>Kerapatan elektron n_e = (ρ / 2 m_p) untuk materi karbon/oksigen (Z/A ≈ 0,5)</li>
+    <li>Keseimbangan skala tekanan gravitasi P_g ~ G M² / R⁴ vs P₀ ~ (ℏ²/m_e) n_e^{5/3}</li>
+    <li>Relasi massa-jejari terbalik R ∝ M^{-1/3} (makin berat makin kecil!)</li>
+    <li>Peringatan munculnya batas relativistik (batas Chandrasekhar) [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>R ~ [ℏ² / (G m_e m_p^{5/3})] M^{-1/3} (skala order-of-magnitude untuk katai putih nonrelativistik).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Hitung jumlah elektron per volume n_e = ρ / (2 m_p)</li>
+    <li>Evaluasi energi Fermi ε_F dan bandingkan terhadap m_e c² = 0,511 MeV</li>
+    <li>Hitung tekanan degenerasi P₀ = (2/5) n_e ε_F</li>
+    <li>Tentukan apakah pendekatan nonrelativistik masih berlaku</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada katai putih khas dengan massa jenis ρ = 1,0 × 10⁹ kg/m³ dan m_p = 1,673 × 10⁻²⁷ kg: n_e = 10⁹ / (2 × 1,673×10⁻²⁷) = 2,99 × 10³⁵ m⁻³. Maka k_F = (3π² × 2,99×10³⁵)^{1/3} = 2,07 × 10¹² m⁻¹. Energi Fermi nonrelativistik ε_F = (1,055×10⁻³⁴)²(2,07×10¹²)² / (2 × 9,109×10⁻³¹) = 2,62 × 10⁻¹⁴ J = 0,163 MeV (~0,32 m_e c², sudah mulai memasuki zona transisi relativistik!). Latihan: hitung tekanan degenerasi P₀ pada kerapatan tersebut.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ketika ε_F mendekati atau melampaui m_e c² = 0,511 MeV, persamaan keadaan melunak menjadi P ∝ n^{4/3} yang membatasi massa maksimum Chandrasekhar (~1,44 M_⊙).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan universalitas statistik Fermi-Dirac dari logam laboratorium hingga bintang padat.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan massa bintang katai putih lebih besar dengan radius lebih besar (seharusnya menyusut R ∝ M^{-1/3}).</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Gas Fermi pada Temperatur Hingga dan Ekspansi Sommerfeld</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membedah perilaku gas Fermi pada temperatur 0 &lt; T ≪ T_F menggunakan ekspansi Sommerfeld untuk menghitung pergeseran μ(T), kapasitas kalor elektronik C_V ∝ T, dan kerentanan paramagnetik Pauli [S2, S3].</p>
+
+  <details>
+  <summary><h3>A. Ekspansi Sommerfeld untuk integral Fermi-Dirac</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menguasai teorema ekspansi asimtotik Sommerfeld untuk mengevaluasi integral ∫₀^∞ H(ε) f_FD(ε) dε pada temperatur rendah.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konversi integral lewat integrasi parsial ke bentuk dengan faktor -∂f_FD/∂ε</li>
+    <li>Sifat lokal tajam -∂f_FD/∂ε di sekitar ε = μ</li>
+    <li>Ekspansi Taylor H(ε) = H(μ) + H'(μ)(ε-μ) + (1/2)H''(μ)(ε-μ)² + …</li>
+    <li>Nilai integral baku I₂ = ∫_{-∞}^{∞} u² e^u/(e^u+1)² du = π²/3</li>
+    <li>Bentuk final ∫₀^∞ H(ε) f_FD dε ≈ ∫₀^μ H(ε) dε + (π²/6)(k_B T)² H'(μ) [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>∫₀^∞ H(ε) f_FD(ε) dε = ∫₀^μ H(ε) dε + (π²/6)(k_B T)² H'(μ) + (7π⁴/360)(k_B T)⁴ H'''(μ) + O((T/T_F)⁶).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Identifikasi fungsi pengali H(ε) (misal g(ε) untuk N, ε g(ε) untuk U)</li>
+    <li>Hitung integral batas 0 hingga μ</li>
+    <li>Hitung turunan pertama H'(μ) dan evaluasi pada ε ≈ ε_F</li>
+    <li>Tambahkan koreksi (π²/6)(k_B T)² H'(μ)</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Gunakan ekspansi Sommerfeld untuk menghitung koreksi kuadratik orde pertama bila H(ε) = C ε^{1/2} (rapat keadaan 3D): H'(μ) = (C/2) μ^{-1/2}. Suku koreksi pada integral N adalah (π²/6)(k_B T)² (C/2) μ^{-1/2} = (π²/12) C (k_B T)² μ^{-1/2}. Latihan: tentukan suku koreksi (π²/6)(k_B T)² H'(μ) untuk H(ε) = C ε^{3/2}.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Syarat validitas adalah k_B T ≪ μ (yakni T ≪ T_F) serta H(ε) mulus tanpa singularitas di sekitar ε = μ.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi mesin hitung analitik utama bagi Subbab 14.B hingga 14.D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan nilai I₂ = π²/6 langsung tanpa mengalikan faktor 1/2 dari deret Taylor (sehingga galat faktor 2).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Pergeseran potensial kimia μ(T) terhadap temperatur</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membuktikan mengapa potensial kimia gas Fermi 3D sedikit menurun secara kuadratik saat temperatur dinaikkan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penerapan ekspansi Sommerfeld pada kendala N konstan</li>
+    <li>Ekspansi ∫₀^μ g(ε) dε ≈ N + g(ε_F)(μ - ε_F)</li>
+    <li>Hasil eksak μ(T) ≈ ε_F [1 - (π²/12)(T/T_F)²]</li>
+    <li>Alasan fisik: karena g(ε) ∝ √ε naik terhadap energi, μ harus turun agar jumlah elektron tetap</li>
+    <li>Kasus 2D (g konstan) di mana μ(T) praktis tetap hingga suhu tinggi [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>μ(T) = ε_F [1 - (π²/12)(k_B T / ε_F)² + O((T/T_F)⁴)].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tentukan rasio t = T / T_F</li>
+    <li>Hitung faktor (π²/12) ≈ 0,8225</li>
+    <li>Evaluasi pergeseran relatif Δμ/ε_F = -0,8225 t²</li>
+    <li>Periksa tanda minus untuk gas 3D</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk tembaga (T_F = 81.800 K) pada T = 300 K: t = 300/81800 = 3,667 × 10⁻³. Pergeseran relatif Δμ/ε_F = -0,8225 × (3,667×10⁻³)² = -1,11 × 10⁻⁵ (hanya -0,0011%!). Pada T = 1000 K, pergeserannya baru -0,012% (≈ -0,86 meV). Inilah sebabnya μ ≈ ε_F sangat akurat pada suhu ruang! Latihan: hitung T saat pergeseran Δμ/ε_F mencapai -1%.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Rumus orde dua akurat hingga sekitar T/T_F ≲ 0,3.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Wajib disubstitusikan ke dalam energi dalam U(T) di Subbab 14.C agar tidak kehilangan satu suku penting.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap μ = ε_F konstan saat menghitung U(T) (menghasilkan koefisien kapasitas kalor salah 50% lebih besar!).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Energi dalam U(T) dan kapasitas kalor elektronik C_V ∝ T</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menurunkan hukum linear kapasitas kalor elektronik logam yang memecahkan teka-teki klasik Drude-Sommerfeld.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ekspansi energi dalam U(T) dengan memasukkan koreksi μ(T)</li>
+    <li>Pembatalan parsial menghasilkan U(T) = U₀ + (π²/4) N k_B T (T/T_F)</li>
+    <li>Turunan C_V = (∂U/∂T)_V = (π²/2) N k_B (T/T_F) = γ T</li>
+    <li>Kaitan koefisien Sommerfeld γ = (π²/3) k_B² g(ε_F)</li>
+    <li>Mengapa kontribusi elektron pada suhu ruang jauh lebih kecil dari Dulong-Petit (3 R) [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>C_V = (π²/2) N k_B (T / T_F) = (π²/3) k_B² g(ε_F) T; molar: c_V = γ_m T.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Hitung rasio T/T_F</li>
+    <li>Kalikan dengan (π²/2) N k_B ≈ 4,935 N k_B</li>
+    <li>Bandingkan terhadap prediksi klasik (3/2) N k_B</li>
+    <li>Evaluasi persentase kontribusi elektronik pada T = 300 K</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk 1 mol tembaga (T_F = 81.800 K, R = 8,314 J/(mol·K)) pada T = 300 K: c_V,el = (π²/2) × 8,314 × (300/81800) = 41,03 × 0,003667 = 0,150 J/(mol·K)! Bandingkan dengan nilai klasik (3/2)R = 12,47 J/(mol·K) — tereduksi lebih dari 83 kali lipat! Pada T = 300 K, kapasitas kalor getaran kisi (~24,5 J/(mol·K)) mendominasi, tetapi pada T &lt; 4 K kontribusi linear γ T mudah diukur. Latihan: hitung nilai teoritis γ_m untuk Cu dalam mJ/(mol·K²).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Eksperimen logam nyata sering memberikan γ_eks ≈ (m*/m_e) γ_bebas akibat massa efektif pita dan interaksi elektron-fonon.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pelengkap wajib kapasitas kalor kisi Debye (C_V,kisi ∝ T³) pada Bab 16 sehingga total C_V = γ T + β T³.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menurunkan T² terhadap T sehingga keliru menyatakan kapasitas kalor elektronik sebanding T².</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kerentanan paramagnetik Pauli pada gas elektron bebas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan mengapa paramagnetisme logam hampir tidak bergantung pada temperatur (berlawanan dengan hukum Curie χ ∝ 1/T).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemisahan pita energi spin-up dan spin-down sebesar ±μ_B B</li>
+    <li>Penyetaraan potensial kimia memaksa pemindahan elektron dari pita bawah ke atas</li>
+    <li>Jumlah selisih populasi N_↑ - N_↓ ≈ g(ε_F) μ_B B</li>
+    <li>Magnetisasi M = μ_B (N_↑ - N_↓)/V = μ_B² [g(ε_F)/V] B</li>
+    <li>Kerentanan Pauli χ_P = μ₀ μ_B² [g(ε_F)/V] = (3/2) μ₀ n μ_B² / ε_F [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>χ_P = (3/2) (μ₀ n μ_B²) / (k_B T_F) = χ_Curie · (3 T / (2 T_F)).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tentukan rapat keadaan di permukaan Fermi g(ε_F)/V</li>
+    <li>Hitung selisih kerapatan spin Δn = [g(ε_F)/V] μ_B B</li>
+    <li>Kalikan μ_B untuk memperoleh magnetisasi M</li>
+    <li>Bagi dengan B/μ₀ untuk memperoleh kerentanan tak berdimensi χ_P</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk tembaga (n = 8,49 × 10²⁸ m⁻³, μ_B = 9,274×10⁻²⁴ J/T, ε_F = 1,129×10⁻¹⁸ J, μ₀ = 4π×10⁻⁷ H/m): χ_P = 1,5 × (4π×10⁻⁷ × 8,49×10²⁸ × (9,274×10⁻²⁴)²) / 1,129×10⁻¹⁸ = 1,22 × 10⁻⁵ (tak berdimensi, hampir konstan terhadap T!). Sebagai perbandingan, hukum Curie klasik pada 300 K akan menghasilkan nilai ~409 kali lebih besar! Latihan: hitung χ_P untuk natrium (ε_F = 3,24 eV, n = 2,65 × 10²⁸ m⁻³).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memperhitungkan diamagnetisme orbital Landau (χ_L = -χ_P/3) serta diamagnetisme inti atom (yang membuat logam seperti Cu bersifat sedikit diamagnetik total).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan secara langsung konsep spin-1/2 (Bab 1) dengan statistik Fermi-Dirac suhu rendah (Bab 14).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan hukum Curie untuk memprediksi magnetisasi elektron konduksi logam pada suhu ruang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan perbandingan sifat gas elektron klasik vs kuantum</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyintesiskan perbedaan orde besaran kapasitas kalor, tekanan, dan kerentanan magnetik antara prediksi klasik dan Fermi-Dirac.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Energi rata-rata: (3/2) k_B T vs (3/5) ε_F</li>
+    <li>Kapasitas kalor: (3/2) N k_B (konstan) vs (π²/2) N k_B (T/T_F)</li>
+    <li>Tekanan: n k_B T vs (2/5) n ε_F</li>
+    <li>Paramagnetisme: Curie (∝ 1/T) vs Pauli (konstan)</li>
+    <li>Entropi pada T → 0 memenuhi Hukum Ketiga Termodinamika (S → 0) [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor pereduksi kuantum seragam untuk respons termal dan magnetik logam adalah rasio kecil T / T_F.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Identifikasi apakah suatu sifat merupakan respons eksitasi di permukaan Fermi</li>
+    <li>Bila ya, kalikan prediksi klasik dengan faktor orde T/T_F</li>
+    <li>Bila sifat keadaan dasar (U, P), ganti k_B T dengan ε_F</li>
+    <li>Verifikasi tren saat T → 0 (S → 0, C_V → 0)</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada logam dengan T/T_F = 0,004 (T = 300 K): rasio kapasitas kalor C_V,FD / C_V,klasik = (π²/3)(0,004) = 0,013 (1,3%); rasio kerentanan χ_Pauli / χ_Curie = 1,5(0,004) = 0,006 (0,6%). Sebaliknya rasio tekanan P_FD / P_klasik = 0,4 / 0,004 = 100 kali lebih besar! Latihan: susun ulang ketiga rasio tersebut untuk T = 30 K (T/T_F = 0,0004).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada gas Fermi ideal tanpa interaksi kuat (teori cairan Fermi Landau berada di luar buku ini).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok besar gas Fermi dan membuka blok besar gas Boson tak bermassa (Bab 15–16).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira seluruh sifat gas Fermi selalu lebih kecil dari nilai klasik (padahal tekanan dan energi total jauh lebih besar!).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Grafik log-log pemisahan kontribusi C_V/T terhadap T²</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menerapkan teknik analisis data eksperimen standar fisika zat padat untuk memisahkan koefisien elektronik γ dan kisi β.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Persamaan gabungan C_V(T) = γ T + β T³</li>
+    <li>Linearisasi C_V / T = γ + β T²</li>
+    <li>Makna perpotongan sumbu y sebagai γ (∝ g(ε_F))</li>
+    <li>Makna kemiringan garis sebagai β (∝ Θ_D⁻³)</li>
+    <li>Identifikasi temperatur silang T_cross tempat kontribusi elektron sama besar dengan kisi [S2, S4]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>C_V / T = γ + β T²; temperatur silang dicapai saat γ T = β T³ ⇒ T_cross = √(γ / β).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Plot data laboratorium sumbu y = C_V/T dan sumbu x = T²</li>
+    <li>Lakukan regresi linear pada rentang T ≪ Θ_D</li>
+    <li>Baca intersep γ dan kemiringan β</li>
+    <li>Hitung T_cross = √(γ/β) untuk mengetahui batas dominasi elektron</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk tembaga dengan γ = 0,695 mJ/(mol·K²) dan β = 0,0475 mJ/(mol·K⁴): temperatur silang T_cross = √(0,695 / 0,0475) = √14,63 = 3,83 K. Di bawah 3,83 K, kapasitas kalor elektron melampaui getaran kisi! Pada T = 1 K, C_V,el = 0,695 mJ/(mol·K) sedangkan C_V,kisi = 0,0475 mJ/(mol·K). Latihan: hitung T_cross untuk aluminium (γ = 1,35 mJ/(mol·K²), β = 0,0248 mJ/(mol·K⁴)).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Linearitas berlaku baik hanya pada suhu rendah (biasanya T ≲ Θ_D/10).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Langsung menghubungkan hasil Bab 14 (elektron) dengan Bab 16 (fonon Debye).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba mengukur γ pada suhu ruang di mana sinyal elektron tenggelam oleh getaran kisi.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 15: Gas Foton dan Radiasi Benda Hitam</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menurunkan hukum radiasi benda hitam Planck, pergeseran Wien, dan hukum Stefan-Boltzmann sebagai aplikasi paling murni statistik Bose-Einstein dengan potensial kimia μ = 0 [S2, S3].</p>
+
+  <details>
+  <summary><h3>A. Mengapa potensial kimia gas foton bernilai μ = 0</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menurunkan kondisi μ = 0 dari prinsip minimisasi energi bebas Helmholtz karena jumlah foton dalam rongga tidak kekal.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dinding rongga panas dapat menyerap dan memancarkan foton secara bebas</li>
+    <li>Kendala jumlah partikel N tidak berlaku (∂F/∂N)_{T,V} = 0</li>
+    <li>Definisi potensial kimia μ = (∂F/∂N)_{T,V} = 0</li>
+    <li>Konsekuensi f_BE(ε) = 1 / [exp(βε) - 1] (fungsi distribusi Planck)</li>
+    <li>Perbandingan terhadap atom ⁴He yang jumlahnya kekal (μ &lt; 0) [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada kesetimbangan termal radiasi rongga, jumlah foton menyesuaikan diri hingga μ = 0 tepat; f_Planck(ω) = 1 / [exp(ℏω/(k_B T)) - 1] [S2, S3].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tentukan apakah jumlah partikel sistem kekal atau dapat diciptakan/dimusnahkan</li>
+    <li>Untuk foton dalam rongga, terapkan syarat (∂F/∂N)_{T,V} = 0</li>
+    <li>Substitusi μ = 0 ke fungsi Bose-Einstein</li>
+    <li>Cek limit ε → 0 (memicu okupansi tak terbatas untuk mode DC statis)</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk cahaya kuning λ = 589 nm (ε = h c / λ = 2,105 eV) di dalam oven bersuhu T = 1500 K (k_B T = 0,1293 eV): u = 2,105/0,1293 = 16,28. Rata-rata jumlah foton per mode ⟨n⟩ = 1/(e^{16,28}-1) = 8,51 × 10⁻⁸. Namun untuk foton inframerah jauh λ = 50 μm (ε = 0,0248 eV), u = 0,192 sehingga ⟨n⟩ = 4,73 foton per mode! Latihan: hitung ⟨n⟩ untuk foton latar kosmik (CMB, T = 2,725 K) pada panjang gelombang λ = 1,9 mm.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Asumsi dinding rongga dalam kesetimbangan termal lokal; sinar laser non-termal tidak memiliki distribusi Planck.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memanfaatkan langsung hasil g(ω) ultrarelativistik dari Bab 12.C.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menetapkan jumlah foton N konstan saat menghitung energi bebas rongga radiasi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Penurunan hukum distribusi spektral Planck</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggabungkan rapat keadaan foton g(ε) dengan hunian Planck f_Planck(ε) untuk memperoleh kerapatan energi spektral u(ω) dan u(λ).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kerapatan energi u(ω) dω = (ℏω / V) g(ω) f_Planck(ω) dω</li>
+    <li>Faktor polarisasi g_s = 2 pada foton transversal</li>
+    <li>Bentuk frekuensi sudut: u(ω) = (ℏ/π²c³) ω³ / (e^{ℏω/(k_B T)} - 1)</li>
+    <li>Transformasi Jacobian |dω/dλ| = 2πc/λ² untuk memperoleh u(λ)</li>
+    <li>Pemulihan batas Rayleigh-Jeans (panjang gelombang besar) dan batas Wien (kecil) [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>u(ω) = (ℏ ω³) / [π² c³ (e^{ℏω/(k_B T)} - 1)]; u(λ) = (8π h c / λ⁵) / [e^{h c / (λ k_B T)} - 1].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Kalikan rapat keadaan per volume g(ω)/V dengan energi foton ℏω</li>
+    <li>Kalikan dengan f_BE(ω) saat μ = 0</li>
+    <li>Jika beralih ke variabel λ, gunakan u(λ) = u(ν)|dν/dλ|</li>
+    <li>Verifikasi batas λ besar memberi u(λ) ≈ 8π k_B T / λ⁴ (Rayleigh-Jeans)</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada T = 5778 K (suhu fotosfer Matahari) dan λ = 500 nm: x = hc/(λ k_B T) = (6,626×10⁻³⁴ × 3×10⁸) / (5×10⁻⁷ × 1,381×10⁻²³ × 5778) = 4,983. Maka e^x - 1 = 144,9. Faktor 8πhc/λ⁵ = 1,599 × 10¹⁴ J/m⁴. Jadi u(500 nm) = 1,599×10¹⁴ / 144,9 = 1,10 × 10¹² J/m⁴ (atau 1,10 kJ/(m³·nm)). Latihan: hitung u(λ) pada λ = 1000 nm untuk T = 5778 K.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hukum Planck berlaku untuk rongga tertutup atau benda hitam sempurna (emisivitas ε = 1).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi puncak sukses historis pertama statistik boson kuantum.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengganti ω dengan 2πc/λ tanpa menyertakan faktor Jacobian dω/dλ (menghasilkan pangkat λ salah: λ⁻³ bukan λ⁻⁵!).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Hukum pergeseran Wien dari optimasi spektrum Planck</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mencari panjang gelombang puncak λ_max dan frekuensi puncak ω_max dari turunan pertama spektrum Planck.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Substitusi tak berdimensi x = hc/(λ k_B T) pada u(λ)</li>
+    <li>Persamaan transendental untuk puncak panjang gelombang: (5 - x) e^x = 5 → x ≈ 4,9651</li>
+    <li>Konstanta pergeseran Wien b = hc/(4,9651 k_B) = 2,8978 × 10⁻³ m·K</li>
+    <li>Perbedaan lokasi puncak u(λ) vs u(ω) (x_ω ≈ 2,8214)</li>
+    <li>Mengapa λ_max · ν_max ≠ c (sifat kepadatan spektral!) [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>λ_max T = 2,8978 × 10⁻³ m·K; ℏ ω_max / (k_B T) ≈ 2,8214.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tulis u(λ) ∝ x⁵ / (e^x - 1)</li>
+    <li>Turunkan terhadap x dan samakan dengan nol</li>
+    <li>Selesaikan persamaan transendental secara numerik</li>
+    <li>Gunakan λ_max = b / T untuk menentukan suhu benda panas</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk suhu permukaan Matahari T = 5778 K: λ_max = 2,8978×10⁻³ / 5778 = 501,5 nm (cahaya hijau-biru tampak). Untuk tubuh manusia T = 310 K: λ_max = 2,8978×10⁻³ / 310 = 9,35 μm (inframerah termal). Untuk CMB T = 2,725 K: λ_max = 1,063 mm. Latihan: hitung λ_max untuk filamen lampu pijar pada T = 2900 K.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Lokasi puncak berbeda bergantung pada apakah spektrum dinyatakan per satuan λ, per satuan ν, atau per satuan jumlah foton.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memungkinkan penentuan temperatur astronomis bintang tanpa kontak fisik.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengharapkan frekuensi puncak spektrum u(ν) memenuhi ν_max = c / λ_max (padahal berbeda faktor ~1,76!).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Hukum Stefan-Boltzmann dan konstanta σ</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengintegralkan spektrum Planck di seluruh frekuensi untuk menurunkan total kerapatan energi U/V ∝ T⁴ dan fluks radiasi j* = σ T⁴.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Substitusi tak berdimensi x = ℏω/(k_B T) dalam integral U/V = ∫₀^∞ u(ω) dω</li>
+    <li>Evaluasi integral baku ∫₀^∞ x³/(e^x - 1) dx = π⁴/15</li>
+    <li>Kerapatan energi total U/V = a T⁴ dengan a = π² k_B⁴ / (15 ℏ³ c³)</li>
+    <li>Hubungan fluks keluar lubang kecil j* = (c/4)(U/V) = σ T⁴</li>
+    <li>Nilai numerik eksak σ = 5,67037 × 10⁻⁸ W/(m²·K⁴) [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>U / V = [π² k_B⁴ / (15 ℏ³ c³)] T⁴ = (4σ / c) T⁴; j* = σ T⁴.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Hitung kerapatan energi rongga U/V = a T⁴ (a ≈ 7,5657 × 10⁻¹⁶ J/(m³·K⁴))</li>
+    <li>Kalikan c/4 untuk fluks permukaan j* = σ T⁴</li>
+    <li>Kalikan luas permukaan A untuk daya pancar total P = ε σ A T⁴</li>
+    <li>Bandingkan hasil eksak untuk suhu tertentu</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dalam oven bersuhu T = 1000 K: kerapatan energi radiasi U/V = 7,566×10⁻¹⁶ × (1000)⁴ = 7,566 × 10⁻⁴ J/m³. Fluks radiasi keluar dari lubang benda hitam j* = 5,670×10⁻⁸ × (1000)⁴ = 5,67 × 10⁴ W/m² = 5,67 W/cm²! Jika luas lubang A = 2,0 cm², daya radiasinya 11,3 W. Latihan: hitung kerapatan energi dan daya total radiasi matahari (T = 5778 K, R = 6,96×10⁸ m).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Untuk permukaan nyata, sertakan faktor emisivitas 0 &lt; ε ≤ 1.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar persamaan keadaan radiasi P = (1/3)(U/V) pada Subbab 15.E.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan faktor c atau c/2 (seharusnya c/4 akibat rata-rata kosinus sudut setengah bola pada fluks isotropik).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Tekanan radiasi foton dan entropi radiasi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menurunkan tekanan radiasi P = (1/3)(U/V) serta entropi dan kapasitas kalor gas foton.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hubungan tekanan foton dari potensial besar Φ_G = -PV = -(1/3) U</li>
+    <li>Kontras P = (1/3)(U/V) (relativistik) vs P = (2/3)(U/V) (nonrelativistik)</li>
+    <li>Entropi S = (4/3) a V T³</li>
+    <li>Kapasitas kalor volume tetap C_V = 4 a V T³ ∝ T³</li>
+    <li>Hukum perluasan adiabatik V T³ = konstan (relevansi pendinginan kosmos) [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>P = (1/3) a T⁴; S = (4/3) a V T³; C_V = 4 a V T³.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Hitung ln Ξ = (V/π²c³) ∫₀^∞ ω² (-ln(1-e^{-βℏω})) dω = (1/3) β a V T⁴</li>
+    <li>Evaluasi P = (k_B T / V) ln Ξ = (1/3) a T⁴</li>
+    <li>Turunkan U = a V T⁴ terhadap T untuk memperoleh C_V</li>
+    <li>Gunakan sifat S = konstan untuk ekspansi adiabatik VT³ = konstan</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Di pusat Matahari dengan T ≈ 1,57 × 10⁷ K: tekanan radiasi foton saja mencapai P_rad = (1/3)(7,566×10⁻¹⁶)(1,57×10⁷)⁴ ≈ 1,53 × 10¹³ Pa (~150 juta atm!). (Meski besar, tekanan gas termal plasma inti matahari masih jauh lebih dominan sekitar ~2,5 × 10¹⁶ Pa). Latihan: hitung bagaimana suhu alam semesta berubah jika volume memuai 8 kali secara adiabatik.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pendekatan murni foton mengabaikan interaksi kuat dengan plasma bermuatan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan paralel matematis sempurna menuju gas fonon Debye di Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan koefisien 2/3 untuk tekanan foton padahal hanya berlaku untuk partikel masif nonrelativistik.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 16: Fonon dan Kapasitas Kalor Padatan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memodelkan getaran kisi kristal sebagai kuasipartikel boson (fonon) berpotensi kimia μ = 0 untuk menjelaskan kapasitas kalor padatan dari hukum klasik Dulong-Petit hingga hukum T³ Debye [S2, S4].</p>
+
+  <details>
+  <summary><h3>A. Kuantisasi getaran kisi sebagai kuasipartikel fonon</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menunjukkan kesetaraan matematis osilator harmonik terkopel N atom dengan gas boson tak berinteraksi bermassa efektif nol.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>3N mode normal getaran kristal tiga dimensi</li>
+    <li>Kuantisasi energi tiap mode normal E_n = (n + 1/2) ℏ ω_q</li>
+    <li>Interpretasi n sebagai jumlah fonon dalam mode q</li>
+    <li>Mengapa potensial kimia fonon μ = 0 (tidak ada kekekalan jumlah fonon)</li>
+    <li>Pemisahan cabang akustik (3 cabang: 1 LA, 2 TA) dan optik [S2, S4]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Energi termal rata-rata satu mode normal: ⟨ε_q⟩ = ℏω_q / [exp(ℏω_q / (k_B T)) - 1] (di luar energi titik nol ℏω_q/2).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Hitung total derajat kebebasan getaran 3N untuk N atom</li>
+    <li>Perlakukan tiap mode normal sebagai mode boson bebas</li>
+    <li>Substitusi energi eksitasi ℏω_q ke distribusi Bose-Einstein (μ = 0)</li>
+    <li>Abaikan energi titik nol saat menurunkan kapasitas kalor dU/dT</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Satu mol padatan monoatomik (N = N_A = 6,022 × 10²³ atom) memiliki 3 N_A = 1,807 × 10²⁴ mode normal getaran. Pada temperatur tinggi (k_B T ≫ ℏω_q), setiap mode menyimpan energi rata-rata k_B T sehingga energi total U = 3 N_A k_B T = 3 R T dan kapasitas kalor molar C_V = 3 R = 24,94 J/(mol·K) (hukum Dulong-Petit). Latihan: berapa banyak mode akustik dan optik per sel satuan pada kristal 2-atom per sel (misal NaCl)?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pendekatan harmonik mengabaikan anharmonisitas kisi (tidak menjelaskan pemuaian termal).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar pemodelan Einstein (Subbab 16.B) dan Debye (Subbab 16.C).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap fonon adalah partikel materi nyata yang dapat disimpan dalam wadah vakum terpisah dari kristal.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Model Einstein dan penurunan kapasitas kalor pada suhu rendah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menerapkan asumsi frekuensi tunggal ω_E untuk semua 3N mode guna menjelaskan pembekuan mode kuantum saat T → 0.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Asumsi 3N osilator harmonik identik berfrekuensi ω_E</li>
+    <li>Definisi temperatur Einstein Θ_E = ℏ ω_E / k_B</li>
+    <li>Rumus kapasitas kalor C_V,E = 3 N k_B (Θ_E/T)² e^{Θ_E/T} / (e^{Θ_E/T} - 1)²</li>
+    <li>Batas T ≫ Θ_E memulihkan 3 N k_B</li>
+    <li>Kegagalan eksponensial e^{-Θ_E/T} terlalu cepat saat T ≪ Θ_E dibanding eksperimen T³ [S2, S4]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>C_V,E(T) = 3 N k_B x² e^x / (e^x - 1)², dengan x = Θ_E / T.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Hitung rasio x = Θ_E / T</li>
+    <li>Evaluasi eksponensial e^x</li>
+    <li>Substitusi ke rumus C_V,E</li>
+    <li>Bandingkan terhadap nilai Dulong-Petit 3 R</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Intan memiliki Θ_E ≈ 1320 K. Pada T = 300 K (x = 1320/300 = 4,40): e^{4,40} = 81,45. Maka C_V,E = 3 R × (4,40)² × 81,45 / (80,45)² = 24,94 × 19,36 × 0,01258 = 6,07 J/(mol·K) — hanya 24% dari prediksi klasik 24,94 J/(mol·K)! Ini menjelaskan anomali terkenal mengapa kapasitas kalor intan sangat rendah di suhu ruang. Latihan: hitung C_V,E intan pada T = 1000 K.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Asumsi frekuensi tunggal gagal mengakomodasi gelombang akustik panjang (ω → 0) yang selalu aktif bahkan pada T sangat rendah.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memotivasi perbaikan krusial melalui spektrum kontinu Debye pada Subbab 16.C.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira model Einstein berlaku eksak pada T mendekati 0 K (padahal meluruh eksponensial terlalu curam).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Model Debye dan frekuensi potong ω_D</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengganti frekuensi tunggal dengan spektrum akustik kontinu ω = v_s k dan memotong integral agar tepat memuat 3N mode.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rapat keadaan fonon g(ω) = (3 V ω²) / (2π² v_s³) (1 longitudinal + 2 transversal)</li>
+    <li>Kondisi normalisasi jumlah mode: ∫₀^{ω_D} g(ω) dω = 3N</li>
+    <li>Frekuensi potong Debye ω_D = v_s (6π² N / V)^{1/3}</li>
+    <li>Definisi temperatur Debye Θ_D = ℏ ω_D / k_B</li>
+    <li>Kecepatan suara efektif v_s dari rata-rata 3/v_s³ = 1/v_L³ + 2/v_T³ [S2, S4]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>ω_D = v_s (6π² n)^{1/3}; Θ_D = ℏ ω_D / k_B, dengan n = N/V adalah kerapatan atom.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tentukan kerapatan atom n = N/V dan kecepatan suara efektif v_s</li>
+    <li>Hitung ω_D = v_s (6π² n)^{1/3}</li>
+    <li>Konversi ke Θ_D = ℏ ω_D / k_B</li>
+    <li>Cek apakah panjang gelombang potong λ_D ~ jarak antaratom</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Aluminium memiliki n = 6,02 × 10²⁸ m⁻³ dan v_s ≈ 3900 m/s. Maka ω_D = 3900 × (6π² × 6,02×10²⁸)^{1/3} = 3900 × 1,527×10¹⁰ = 5,96 × 10¹³ rad/s. Temperatur Debye Θ_D = (1,055×10⁻³⁴ × 5,96×10¹³) / 1,381×10⁻²³ ≈ 455 K (nilai literatur eksperimen Al ~428 K, sangat cocok!). Latihan: hitung ω_D dan Θ_D untuk timbal (Pb: n = 3,30×10²⁸ m⁻³, v_s ≈ 910 m/s).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pendekatan dispersi linear mengabaikan kelengkungan dispersi fonon dekat tepi zona Brillouin.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menurunkan hukum pangkat tiga Debye pada Subbab 16.D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyatukan 3 mode polarisasi fonon dengan faktor g_s = 2 milik foton (harus 3 untuk padatan 3D!).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Integral Debye dan hukum kapasitas kalor T³ pada suhu rendah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengevaluasi integral energi dan kapasitas kalor Debye untuk memulihkan hukum T³ yang terkenal akurat di laboratorium.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk integral energi U_D(T) = 9 N k_B T (T/Θ_D)³ ∫₀^{Θ_D/T} x³/(e^x - 1) dx</li>
+    <li>Batas T ≪ Θ_D: batas atas → ∞, nilai integral = π⁴/15</li>
+    <li>Hasil energi U_D ≈ (3π⁴/5) N k_B T⁴ / Θ_D³</li>
+    <li>Kapasitas kalor suhu rendah: C_V,D = (12π⁴/5) N k_B (T/Θ_D)³</li>
+    <li>Pemulihan Dulong-Petit 3 N k_B pada T ≫ Θ_D [S2, S4]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk T ≪ Θ_D: C_V,D(T) = (12π⁴ / 5) N k_B (T / Θ_D)³ ≈ 233,8 N k_B (T / Θ_D)³.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Pastikan T &lt; Θ_D / 10 agar batas atas integral dapat didekati ∞</li>
+    <li>Hitung koefisien β = (12π⁴/5) R / Θ_D³ ≈ 1944 / Θ_D³ J/(mol·K⁴)</li>
+    <li>Evaluasi C_V = β T³</li>
+    <li>Bandingkan terhadap nilai eksperimen kristal isolator atau logam</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk tembaga (Θ_D = 343 K): koefisien molar β = 1944 / (343)³ = 1944 / 4,035×10⁷ = 4,82 × 10⁻⁵ J/(mol·K⁴) = 0,0482 mJ/(mol·K⁴). Pada T = 10 K, kapasitas kalor getaran kisi adalah C_V,kisi = 0,0482 × 10³ = 48,2 mJ/(mol·K)! Bandingkan dengan kontribusi elektron γ T = 6,95 mJ/(mol·K). Latihan: hitung C_V,D untuk intan (Θ_D = 2230 K) pada T = 50 K.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hukum T³ tidak berlaku pada temperatur menengah (T ~ Θ_D/5 ke atas) di mana batas atas integral x_D = Θ_D/T tak bisa dianggap ∞.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup lingkaran analisis eksperimen C_V/T vs T² yang sudah dikenalkan di Bab 14.F.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira hukum T³ tetap berlaku hingga mendekati suhu leleh padatan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan model Einstein, Debye, dan data eksperimen</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengevaluasi kesesuaian dan keterbatasan ketiga model kapasitas kalor padatan (Dulong-Petit, Einstein, Debye).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dulong-Petit (klasik): gagal total di seluruh T &lt; Θ_D</li>
+    <li>Einstein: akurat untuk cabang optik dan T tinggi, gagal eksponensial di T → 0</li>
+    <li>Debye: sangat akurat di T rendah (T³) dan T tinggi (3R) dengan satu parameter Θ_D</li>
+    <li>Kelebihan praktis mengombinasikan Debye (cabang akustik) + Einstein (cabang optik) untuk kristal poliatomik</li>
+    <li>Keterbatasan pada material berlapis/anisotropik (grafit: perilaku ~T² pada suhu menengah) [S2, S4]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Parameter tunggal Θ_D menyerap informasi massa atom dan kekerasan ikatan (ω_D ∝ √(k_spring / M)).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tentukan apakah material logam (tambahkan γ T) atau isolator (hanya fonon)</li>
+    <li>Cek nilai Θ_D terhadap suhu kerja T</li>
+    <li>Gunakan hukum T³ jika T &lt; Θ_D/10 dan 3R jika T &gt; Θ_D</li>
+    <li>Identifikasi perlunya cabang optik bila kristal punya &gt;1 atom per sel primitif</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Material lunak dan berat seperti timbal (Pb, Θ_D = 105 K) sudah memenuhi aturan klasik Dulong-Petit (3R ≈ 24,9 J/(mol·K)) di suhu ruang (T/Θ_D = 2,86). Sebaliknya material ringan berikatan kovalen kaku seperti intan (Θ_D = 2230 K) berada jauh di rezim kuantum pada suhu ruang (T/Θ_D = 0,135). Latihan: jelaskan secara kualitatif mengapa intan memiliki Θ_D lebih dari 20× lipat timbal.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup kontribusi magnon (gelombang spin) atau transisi fasa struktural pada material magnetik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengakhiri pembahasan boson tak kekal (μ = 0) dan beralih ke gas boson bermassa kekal pada Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan hukum Debye T³ untuk memprediksi kapasitas kalor gas foton vs fonon tanpa membedakan bahwa foton tidak memiliki batas potong frekuensi ω_D.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Gas Bose Ideal Nonrelativistik dan Ambang Degenerasi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menurunkan persamaan keadaan gas Bose bermassa dengan jumlah partikel kekal (N tetap), integral polilogaritma g_ν(z), serta temperatur kritis teoretis T_c tanpa memasuki detail eksperimental perangkap BEC [S2, S3].</p>
+
+  <details>
+  <summary><h3>A. Persamaan jumlah partikel dan fugasitas z pada gas Bose 3D</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membangun ekspresi jumlah partikel tereksitasi N_ex sebagai fungsi temperatur dan fugasitas z = e^{βμ} ≤ 1.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemisahan suku keadaan dasar N₀ = z / (1 - z) dari integral kontinu N_ex</li>
+    <li>Alasan mengapa suku ε = 0 terhapus dari integral karena g(0) = 0!</li>
+    <li>Integral N_ex = (V / λ_th³) g_{3/2}(z) (untuk boson spin-0, g_s = 1)</li>
+    <li>Definisi fungsi Bose-Einstein (polilogaritma) g_ν(z) = Σ_{l=1}^∞ z^l / l^ν</li>
+    <li>Nilai batas konvergen g_{3/2}(1) = ζ(3/2) ≈ 2,6124 [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>N = N₀ + (V / λ_th³) g_{3/2}(z), dengan λ_th = h / √(2π m k_B T) dan 0 ≤ z &lt; 1.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tulis N = ∫₀^∞ g(ε) f_BE(ε) dε + N₀</li>
+    <li>Substitusi x = βε ke dalam integral</li>
+    <li>Gunakan Γ(3/2) = √π/2 untuk mendapatkan faktor 1/λ_th³</li>
+    <li>Ekspresikan hasil sebagai deret polilogaritma g_{3/2}(z)</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Ketika z = 0,5: g_{3/2}(0,5) = 0,5 + 0,25/2^{1,5} + 0,125/3^{1,5} + 0,0625/4^{1,5} + … = 0,5000 + 0,0884 + 0,0241 + 0,0078 + 0,0028 + … ≈ 0,6248. Saat z mencapai nilai maksimumnya z = 1, nilainya tidak divergen melainkan berhenti tepat pada g_{3/2}(1) = ζ(3/2) ≈ 2,6124! Latihan: hitung tiga suku pertama g_{5/2}(0,5) dan bandingkan terhadap g_{5/2}(1) = ζ(5/2) ≈ 1,3415.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fungsi polilogaritma g_{3/2}(z) terbatas di z = 1 pada 3D; pada 1D dan 2D integral g_{1/2}(z) dan g₁(z) divergen sehingga tidak ada transisi suhu kritis terbatas dalam kotak bebas seragam.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi inti langsung penurunan suhu kritis T_c pada Subbab 17.B.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan N₀ = z/(1-z) ketika mengganti penjumlahan diskret menjadi integral kontinu (menyebabkan paradoks 'hilangnya' partikel di bawah T_c!).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Temperatur kritis teoretis T_c dan fraksi keadaan dasar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung suhu ambang degenerasi T_c tempat jumlah keadaan tereksitasi maksimum sama dengan jumlah total partikel N.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kondisi ambang n λ_th(T_c)³ = g_{3/2}(1) = 2,6124</li>
+    <li>Bentuk eksplisit T_c = [h² / (2π m k_B)] [n / 2,6124]^{2/3}</li>
+    <li>Untuk T &lt; T_c: N_ex/N = (T/T_c)^{3/2}</li>
+    <li>Fraksi kondensat teoretis: N₀/N = 1 - (T/T_c)^{3/2}</li>
+    <li>Ketiadaan detail eksperimen pendinginan laser atau perangkap harmonik (sesuai batas cakupan) [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>k_B T_c = (2π ℏ² / m) [n / ζ(3/2)]^{2/3} ≈ 3,313 (ℏ² / m) n^{2/3}; untuk T ≤ T_c: N₀/N = 1 - (T/T_c)^{3/2}.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tentukan massa partikel m dan kerapatan bilangan n = N/V</li>
+    <li>Hitung T_c dari rumus 3,313 (ℏ²/m) n^{2/3} / k_B</li>
+    <li>Jika T &lt; T_c, evaluasi rasio T/T_c</li>
+    <li>Hitung fraksi makroskopik N₀/N = 1 - (T/T_c)^{3/2}</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebagai uji teoretis historis London (1938) pada kerapatan helium-4 cair (ρ = 145 kg/m³, m = 6,646×10⁻²⁷ kg → n = 2,18 × 10²⁸ m⁻³): T_c = 3,313 × (1,055×10⁻³⁴)² (2,18×10²⁸)^{2/3} / (6,646×10⁻²⁷ × 1,381×10⁻²³) ≈ 3,13 K! Nilai ini luar biasa dekat secara orde besaran dengan transisi lambda superfluid ⁴He (2,17 K), meskipun interaksi antaratom cair cukup kuat. Latihan: hitung fraksi N₀/N pada T = 0,5 T_c dan T = 0,9 T_c.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya analisis termodinamika gas Bose ideal seragam; tidak membahas eksperimen pendinginan evaporatif atau teori Gross-Pitaevskii.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi batas bawah perilaku distribusi Bose-Einstein Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan faktor 2,612 di pembilang alih-alih penyebut saat menghitung T_c.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Energi dalam, tekanan, dan kapasitas kalor gas Bose ideal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengevaluasi besaran termodinamika makroskopik gas Bose di bawah dan di atas T_c serta mengidentifikasi anomali puncak (cusp) C_V.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Energi dalam: U = (3/2) k_B T (V/λ_th³) g_{5/2}(z)</li>
+    <li>Untuk T &lt; T_c (z = 1): U ∝ T^{5/2} dan P = (2/3)(U/V) ∝ T^{5/2} (tidak bergantung pada volume V!)</li>
+    <li>Kapasitas kalor di bawah T_c: C_V = 1,926 N k_B (T/T_c)^{3/2}</li>
+    <li>Nilai puncak C_V tepat di T_c ≈ 1,926 N k_B (di atas nilai klasik 1,5 N k_B)</li>
+    <li>Kemiringan kontinu tetapi tak mulus (cusp) di T = T_c [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk T ≤ T_c: P(T) = [ζ(5/2) / λ_th³] k_B T ≈ 1,3415 k_B T / λ_th³; C_V(T_c) = (15/4)[ζ(5/2)/ζ(3/2)] N k_B ≈ 1,926 N k_B.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Periksa apakah T ≤ T_c (tetapkan z = 1) atau T &gt; T_c (cari z dari N = (V/λ_th³)g_{3/2}(z))</li>
+    <li>Hitung U = (3/2) k_B T (V/λ_th³) g_{5/2}(z)</li>
+    <li>Hitung P = (2/3) U / V</li>
+    <li>Amati bahwa saat T &lt; T_c, pemampatan volume tidak menaikkan tekanan melainkan hanya menambah N₀</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada T = T_c, rasio tekanan gas Bose terhadap tekanan gas ideal klasik pada kerapatan n dan T sama adalah P_BE / P_klasik = ζ(5/2) / ζ(3/2) = 1,3415 / 2,6124 = 0,5135! Tekanan gas boson turun hampir separuhnya akibat kecenderungan efektif saling berkelompok (bunching). Latihan: hitung rasio P_BE / P_klasik pada T = 0,5 T_c.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Gas ideal mengabaikan tolakan inti pendek antaratom; tanpa tolakan, kompresibilitas gas Bose ideal di bawah T_c bernilai tak hingga.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi kontras tajam terhadap tekanan tinggi gas Fermi (Bab 13).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira tekanan gas Bose tetap mengikuti P ∝ N/V pada temperatur di bawah T_c.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kriteria kuantifikasi degenerasi n λ_th³ ~ 1 dan dimensi rendah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Meringkas kapan efek statistik kuantum (baik FD maupun BE) wajib diperhitungkan serta mengapa dimensi 1D/2D berbeda dari 3D.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Parameter tak berdimensi universal n λ_th³ / g_s</li>
+    <li>Rezim gas klasik (n λ_th³ ≪ 1), transisi (~1), degenerat penuh (≫ 1)</li>
+    <li>Perbandingan efek dimensi: konvergensi g_{3/2}(1) di 3D vs divergensi di 1D/2D</li>
+    <li>Implikasi bagi sistem gas ultradingin 2D dalam sumur potensial (referensi konseptual)</li>
+    <li>Skala suhu degenerasi untuk elektron vs atom ringan vs molekul berat [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Efek statistik kuantum muncul saat jarak antarpartikel d = n^{-1/3} seorde dengan panjang gelombang termal λ_th = h / √(2π m k_B T).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Hitung λ_th untuk massa m dan suhu T</li>
+    <li>Hitung parameter D = n λ_th³</li>
+    <li>Klasifikasikan gas ke rezim klasik (D &lt; 0,01) atau kuantum (D ≳ 0,1)</li>
+    <li>Periksa apakah sistem berupa fermion (menuju T_F) atau boson (menuju T_c)</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bandingkan dua gas pada kerapatan identik n = 10²⁰ m⁻³: (1) Elektron (m_e = 9,11×10⁻³¹ kg) mencapai n λ_th³ = 1 saat T ≈ 0,11 K; (2) Atom ⁴He (m = 6,65×10⁻²⁷ kg, 7300× lebih berat) baru mencapai nilai tersebut pada T ≈ 15 μK! Faktor massa m pada penyebut sangat menentukan skala suhu kuantum. Latihan: hitung suhu saat D = 1 untuk gas molekul H₂ (m = 3,34×10⁻²⁷ kg) pada n = 10²⁵ m⁻³.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Kriteria T_c eksak hanya berlaku untuk partikel bebas dalam kotak 3D seragam.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan pandangan menyeluruh sebelum sintesis Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan tidak adanya superfluiditas di 2D sama sekali (padahal transisi Berezinskii-Kosterlitz-Thouless terjadi pada boson berinteraksi 2D).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan perbandingan persamaan keadaan gas ideal MB, FD, dan BE</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengekstrak koreksi virial kuantum orde kedua untuk memperlihatkan arah deviasi tekanan dari hukum gas ideal klasik.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ekspansi virial: P V / (N k_B T) = 1 ± (n λ_th³) / (2^{5/2} g_s) + …</li>
+    <li>Tanda + untuk fermion (tekanan lebih tinggi, tolak efektif)</li>
+    <li>Tanda − untuk boson (tekanan lebih rendah, tarik efektif)</li>
+    <li>Identitas universal P = (2/3)(U/V) untuk semua gas 3D nonrelativistik tak berinteraksi</li>
+    <li>Perbandingan grafik P / P_klasik terhadap T [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>P / (n k_B T) ≈ 1 ± (n λ_th³) / (4√2 g_s); (+) untuk fermion, (−) untuk boson.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Hitung parameter kecil x = n λ_th³ / g_s (x ≪ 1)</li>
+    <li>Bagi x dengan 4√2 ≈ 5,657</li>
+    <li>Tambahkan untuk fermion atau kurangkan untuk boson</li>
+    <li>Amati simetri tanda ± antara kedua jenis partikel</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk gas non-degenerat dengan g_s = 1 dan n λ_th³ = 0,20: koreksi orde kedua adalah 0,20 / 5,657 = 0,0354 (3,54%). Jadi tekanan fermion naik menjadi 1,0354 n k_B T, sedangkan tekanan boson turun menjadi 0,9646 n k_B T (kontras total 7,1% meskipun belum degenerat penuh!). Latihan: hitung rasio koreksi tekanan jika g_s = 2 (elektron) dibandingkan g_s = 1.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ekspansi virial kuantum berhenti konvergen bila n λ_th³ mendekati 1.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Merangkum seluruh temuan makroskopik Bab 13–17 secara elegan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan P = (2/3)(U/V) hanya berlaku untuk gas klasik (padahal berlaku eksak untuk seluruh gas bebas nonrelativistik 3D!).</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Sintesis, Batas Model, dan Peta Lanjutan Statistika Kuantum</h2></summary>
+
+<p><strong>Catatan:</strong> Bab penutup ini merangkum seluruh kerangka spin, simetri, dan statistika kuantum ke dalam satu peta terpadu, meninjau batas pendekatan gas ideal, serta memetakan langkah lanjutan bagi pembaca [S1, S2, S3, S4].</p>
+
+  <details>
+  <summary><h3>A. Matriks perbandingan menyeluruh MB, FD, dan BE</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyajikan sintesis terstruktur dari seluruh perbedaan mikroskopik hingga termodinamika ketiga statistik partikel.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Nilai spin dan paritas permutasi P₁₂</li>
+    <li>Aturan bilangan hunian n_k per mode tunggal</li>
+    <li>Fungsi distribusi f(ε) dan syarat potensial kimia μ</li>
+    <li>Fluktuasi mode ⟨(Δn_k)²⟩ (Poissonian, sub-, super-Poissonian)</li>
+    <li>Perilaku tekanan dan kapasitas kalor saat T → 0 [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satu tanda pembeda (0, +1, −1) dalam f(ε) = [e^{β(ε−μ)} ± 1]⁻¹ merefleksikan dua alam fisika yang sepenuhnya berlainan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Buat tabel perbandingan 3 kolom (MB, FD, BE)</li>
+    <li>Tautkan setiap baris mikroskopik (spin/simetri) ke dampak makroskopiknya (P, C_V, χ)</li>
+    <li>Identifikasi contoh sistem alam nyata untuk tiap baris</li>
+    <li>Gunakan tabel sebagai lembar diagnosis soal baru</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Misalkan diberikan data sistem misterius: pada T → 0, C_V ∝ T dan tekanan P tidak menuju nol meski gas didinginkan ekstrem. Dari matriks perbandingan, satu-satunya kandidat konsisten adalah gas Fermi degenerat (misal elektron logam atau ³He). Sebaliknya jika C_V ∝ T³ dan P ∝ T⁴, kandidatnya adalah gas foton/fonon (μ = 0). Latihan: diagnosis sistem dengan P ∝ T^{5/2} dan fraksi N₀/N = 1 - (T/T_c)^{3/2}.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Klasifikasi mengasumsikan ruang 3D standar dan partikel tanpa interaksi kuat.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi ringkasan puncak yang menyatukan Bab 1–17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghafalkan rumus tanpa memahami kaitan sebab-akibat dari spin menuju tanda ±1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Fluktuasi makroskopik, noise kuantum, dan kompresibilitas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghubungkan varians hunian mode mikroskopik (Bab 9.E) ke kompresibilitas isotermal κ_T dan noise tembak (shot noise).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hubungan fluktuasi jumlah partikel total ⟨(ΔN)²⟩ = k_B T (∂N/∂μ) = N² (k_B T / V) κ_T</li>
+    <li>Penekanan fluktuasi fermion degenerat: ⟨(ΔN)²⟩/N ≈ (3/2)(T/T_F) ≪ 1</li>
+    <li>Peningkatan fluktuasi boson dekat T_c (divergensi kompresibilitas κ_T → ∞)</li>
+    <li>Kaitan dengan hukum antibunching elektron dalam konduktor mesoskopik</li>
+    <li>Kontras terhadap efek Hanbury Brown-Twiss pada cahaya termal [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>⟨(ΔN)²⟩ / ⟨N⟩ = (1 / N) Σ_k ⟨n_k⟩ (1 ∓ ⟨n_k⟩); untuk fermion T ≪ T_F bernilai ≈ (3/2)(T/T_F).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tentukan fungsi distribusi dan rata-rata hunian</li>
+    <li>Evaluasi rasio Fano F = ⟨(ΔN)²⟩/⟨N⟩</li>
+    <li>Interpretasikan F &lt; 1 sebagai tertekan (sub-Poissonian) dan F &gt; 1 sebagai berkelompok</li>
+    <li>Hubungkan ke kompresibilitas isotermal κ_T</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada tembaga (T_F = 81.800 K) pada T = 300 K: faktor Fano gas Fermi adalah F ≈ 1,5 × (300/81800) = 0,0055! Artinya fluktuasi jumlah elektron dalam suatu subvolume ditekan lebih dari 180 kali dibanding prediksi klasik Poisson (F = 1). Latihan: hitung rasio Fano untuk satu mode cahaya termal dengan rata-rata ⟨n_k⟩ = 10.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku tepat untuk ensembel kanonik besar terbuka; dalam sistem terisolasi N tetap total fluktuasinya nol.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyempurnakan analisis fluktuasi Bab 9.E ke skala makroskopik.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira fluktuasi termal elektron selalu lebih besar dari klasik karena bergerak cepat pada v_F.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Pelanggaran pendekatan gas ideal: interaksi dan korelasi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi kondisi nyata tempat model gas ideal FD/BE gagal dan perlu diperluas menjadi teori interaksi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Peran energi interaksi Coulomb U_int vs energi kinetik Fermi ε_F (parameter r_s logam)</li>
+    <li>Pembentukan pasangan Cooper (superkonduktivitas BCS: dua fermion membentuk kuasi-boson)</li>
+    <li>Efek interaksi lemah pada gas boson (kecepatan suara Bogoliubov, superfluiditas)</li>
+    <li>Transisi fasa logam-insulator (Mott insulator) saat tolakan terlalu kuat</li>
+    <li>Kapan pendekatan gas ideal tetap sukses secara mengejutkan [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Parameter Wigner-Seitz r_s = (3/(4π n))^{1/3} / a₀ mengukur rasio energi interaksi Coulomb terhadap energi kinetik Fermi (U_int/ε_F ∝ r_s).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Hitung jarak rata-rata r_0 = (3/(4π n))^{1/3}</li>
+    <li>Bagi dengan jejari Bohr a₀ = 0,0529 nm</li>
+    <li>Evaluasi nilai r_s (logam nyata: 2 ≤ r_s ≤ 6)</li>
+    <li>Catat apakah r_s cukup kecil untuk teori gangguan atau butuh teori banyak benda</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk tembaga (n = 8,49 × 10²⁸ m⁻³): r₀ = (3/(4π × 8,49×10²⁸))^{1/3} = 1,41 × 10⁻¹⁰ m = 0,141 nm. Maka parameter r_s = 0,141 / 0,0529 ≈ 2,67! Secara naif interaksi Coulomb dan energi kinetik sama besar, namun efek penyaringan muatan (screening) dan prinsip Pauli menekan hamburan sehingga gas Fermi bebas tetap bekerja luar biasa baik! Latihan: hitung r_s untuk kalium (n = 1,40 × 10²⁸ m⁻³).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan dibatasi sebagai rambu kesadaran batas model tanpa masuk ke diagram Feynman atau teori BCS penuh.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjaga objektivitas ilmiah atas jangkauan hasil Bab 13–17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan teori elektron bebas selalu gagal hanya karena interaksi Coulomb besar tanpa mengingat peran larangan Pauli (blocking phase space).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Batas ultrarelativistik dan keruntuhan astrofisika</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Meringkas bagaimana perubahan dispersi ε = c p mengubah persamaan keadaan gas Fermi ekstrem dan memunculkan batas massa.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perubahan dispersi dari ε ∝ p² ke ε ∝ p pada kerapatan ekstrem</li>
+    <li>Pergeseran persamaan keadaan Fermi dari P ∝ n^{5/3} menjadi P ∝ n^{4/3}</li>
+    <li>Mengapa P ∝ n^{4/3} tidak lagi cukup kaku menahan gravitasi (P_g ∝ n^{4/3})</li>
+    <li>Prinsip fisis di balik batas massa Chandrasekhar katai putih (~1,44 M_⊙)</li>
+    <li>Analogi kualitatif pada bintang neutron (tekanan degenerasi neutron) [S2, S3]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada batas ultrarelativistik (ε_F ≫ m c²): ε_F = ℏ c k_F, U₀ = (3/4) N ε_F, dan P₀ = (1/3)(U₀/V) = (1/4) n ε_F ∝ n^{4/3}.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Hitung k_F = (3π² n)^{1/3}</li>
+    <li>Bandingkan ℏ c k_F terhadap m c²</li>
+    <li>Jika ℏ c k_F ≫ m c², pakai P₀ = (1/4) n (ℏ c k_F)</li>
+    <li>Perhatikan pelunakan eksponen adiabatik dari 5/3 menjadi 4/3</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk elektron dalam katai putih bermassa jenis ρ = 1,0 × 10¹⁰ kg/m³ (n_e = 2,99 × 10³⁶ m⁻³): k_F = 4,46 × 10¹² m⁻¹. Energi ultrarelativistik ℏ c k_F = (1,055×10⁻³⁴)(3×10⁸)(4,46×10¹²) = 1,41 × 10⁻¹³ J = 0,881 MeV &gt; 0,511 MeV! Maka tekanan degenerasi mendekati rezim P ∝ n^{4/3}. Latihan: hitung nilai P₀ ultrarelativistik pada kerapatan tersebut.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup persamaan Tolman-Oppenheimer-Volkoff (TOV) relativitas umum penuh maupun gaya nuklir kuat.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyempurnakan aplikasi katai putih Bab 13.E ke rezim relativistik.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan rumus nonrelativistik P ∝ n^{5/3} untuk seluruh kerapatan tinggi hingga tak terbatas.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Peta lanjutan topik fisika kuantum dan statistika</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengarahkan pembaca pada jalur studi selanjutnya sesuai batas cakupan buku.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kondensasi Bose-Einstein eksperimental, pendinginan laser, dan persamaan Gross-Pitaevskii (kandidat buku lanjutan)</li>
+    <li>Fisika zat padat: teorema Bloch, pita energi, dan semikonduktor lanjut</li>
+    <li>Mekanika statistika berinteraksi: model Ising, transisi fasa, dan grup renormalisasi</li>
+    <li>Teori medan kuantum (QFT): kuantisasi kedua dan bukti formal teorema spin-statistika</li>
+    <li>Daftar pustaka acuan primer yang dipakai di seluruh buku [S1, S2, S3, S4]</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Seluruh bab telah memenuhi Batas Cakupan buku: spin-1/2, matriks Pauli, fermion vs boson, larangan Pauli, distribusi FD &amp; BE, dan statistik makroskopik.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Pilih cabang lanjutan sesuai minat (zat padat, atom ultradingin, astrofisika, atau QFT)</li>
+    <li>Gunakan buku [S1] untuk aljabar spin/simetri lanjut</li>
+    <li>Gunakan [S2, S4] untuk aplikasi termal dan zat padat</li>
+    <li>Gunakan [S3] untuk pendekatan lanjut dan interaksi banyak benda</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pembaca yang ingin melanjutkan ke fisika semikonduktor disarankan mempelajari ulang Subbab 10.C (simetri partikel-lubang), Subbab 12.B (rapat keadaan 3D/2D), dan Subbab 14.A (integral Fermi-Dirac). Bagi peminat optika kuantum dan fotonika, pijakan terbaik adalah Subbab 7.C (efek Hong-Ou-Mandel), Subbab 9.E (fluktuasi mode), dan Bab 15 (gas foton). Latihan: rancang peta belajar pribadi 4 minggu untuk satu cabang lanjutan pilihan Anda.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Kondensasi Bose-Einstein eksperimental sengaja dibatasi sebagai pratinjau konseptual sesuai Batas Cakupan dokumen ini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup keseluruhan 18 bab dan mengembalikan pembaca ke daftar pustaka terverifikasi.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melompat langsung ke teori medan kuantum atau superfluiditas tanpa menguasai distribusi FD/BE dan rapat keadaan bebas.</p>
 
   </details>
 
