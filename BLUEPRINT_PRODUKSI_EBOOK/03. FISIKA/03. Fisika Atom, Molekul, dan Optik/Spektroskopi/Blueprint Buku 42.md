@@ -189,7 +189,7 @@
   <h4>Poin bahasan</h4><p>Absorpsi (B_{12}ρN_1), emisi spontan (A_{21}N_2), dan emisi terstimulasi (B_{21}ρN_2) menentukan dinamika populasi tingkat energi (Hollas, 2004, Bab 2).</p>
   <h4>Definisi &amp; notasi</h4><p>A_{21} (s⁻¹); B_{12}, B_{21} (m³·J⁻¹·s⁻²); ρ(ν) rapat energi spektral (J·m⁻³·Hz⁻¹).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tulis dN_2/dt = B_{12}ρN_1 − (A_{21} + B_{21}ρ)N_2 dan selesaikan untuk keadaan tunak dN_2/dt = 0 (Banwell &amp; McCash, 1994, Bab 1).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Tanpa medan radiasi (ρ = 0), populasi meluruh eksponensial N_2(t) = N_2(0) e^(−A_{21}t). Latihan: Tentukan waktu paruh jika A_{21} = 10⁸ s⁻¹.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Tanpa medan radiasi (ρ = 0) untuk transisi dengan A_{21} = 10⁸ s⁻¹ pada t = 20 ns = 2,0×10⁻⁸ s, diperoleh fraksi populasi N_2(t)/N_2(0) = e^(−A_{21}t) = e^(−2,0) ≈ 0,135 (13,5% tersisa). Latihan: Tentukan waktu paruh jika A_{21} = 10⁸ s⁻¹ (jawab: t_{1/2} = ln 2 / A_{21} ≈ 6,93 ns).</p>
   <h4>Batas Cakupan</h4><p>Sistem diasumsikan memiliki dua tingkat energi terisolasi tanpa jalur non-radiatif.</p>
   <h4>Keterkaitan</h4><p>Menjadi dasar pemahaman waktu hidup keadaan tereksitasi di Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Menganggap emisi spontan bergantung pada rapat energi radiasi ρ(ν).</p>
@@ -202,7 +202,7 @@
   <h4>Poin bahasan</h4><p>Kesetimbangan termal bersama distribusi Boltzmann N_2/N_1 = (g_2/g_1)e^(−hν/k_B T) harus cocok dengan hukum radiasi Planck (Hollas, 2004, Bab 2).</p>
   <h4>Definisi &amp; notasi</h4><p>g_1, g_2 degenerasi tingkat; ν (Hz); c (m/s).</p>
   <h4>Rumus &amp; prosedur</h4><p>Samakan ρ(ν) keadaan tunak dengan 8πhν³/c³ · 1/(e^(hν/k_B T) − 1) untuk mengekstrak rasio A/B (Hollas, 2004, Bab 2).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Karena A/B ∝ ν³, emisi spontan mendominasi wilayah UV-Vis sedangkan emisi terstimulasi relatif kuat di wilayah gelombang mikro. Latihan: Hitung rasio A/B jika ν dinaikkan 10 kali.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Menggunakan A_{21}/B_{21} = 8πhν³/c³ = 8πh/λ³, pada wilayah tampak λ = 500 nm diperoleh A_{21}/B_{21} ≈ 1,33×10⁻¹³ J·m⁻³·Hz⁻¹, sedangkan pada inframerah jauh λ = 500 μm nilainya turun menjadi ≈ 1,33×10⁻²² J·m⁻³·Hz⁻¹ (10⁹ kali lebih kecil), sehingga emisi spontan mendominasi UV-Vis dan emisi terstimulasi relatif kuat pada gelombang panjang. Latihan: Hitung faktor perubahan rasio A_{21}/B_{21} jika ν dinaikkan 10 kali (jawab: meningkat 10³ = 1.000 kali).</p>
   <h4>Batas Cakupan</h4><p>Berlaku pada vakum ruang bebas; di dalam rongga optik rapat mode berubah (efek Purcell).</p>
   <h4>Keterkaitan</h4><p>Menjelaskan mengapa laser sinar-X jauh lebih sulit dibuat daripada maser gelombang mikro.</p>
   <h4>Kesalahan umum</h4><p>Melupakan faktor degenerasi g_1 dan g_2 saat menyetarakan B_{12} dan B_{21}.</p>
@@ -777,7 +777,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan bentuk praktis Δν_D / ν_0 = 7,16×10⁻⁷ √(T / M) dengan M massa molar (g/mol) (Hollas, 2004, Bab 2).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk gas H_2O (M=18) pada 300 K, Δν_D/ν_0 ≈ 2,9×10⁻⁶; pada λ = 500 nm (ν_0 = 6×10¹⁴ Hz), Δν_D ≈ 1,75 GHz. Latihan: Mengapa gas dingin dan molekul berat menghasilkan garis lebih tajam?</p>
   <h4>Batas Cakupan</h4><p>Mengabaikan efek penyempitan Dicke pada tekanan tertentu.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar spektroskopi bebas-Doppler pada Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar spektroskopi saturasi bebas-Doppler pada Bab 16 (Subbab 16.C).</p>
   <h4>Kesalahan umum</h4><p>Menggunakan massa dalam gram langsung di dalam rumus SI tanpa konversi ke kilogram.</p>
   </details>
   <details>
@@ -788,7 +788,7 @@
   <h4>Poin bahasan</h4><p>Tumbukan elastis maupun inelastis memutus koherensi osilasi dipol, menghasilkan pelebaran homogen Lorentz Δν_P sebanding dengan tekanan P (Hollas, 2004, Bab 2).</p>
   <h4>Definisi &amp; notasi</h4><p>Δν_P = γ_P · P; γ_P koefisien pelebaran tekanan (MHz/Torr atau cm⁻¹/atm).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan Δν_P terhadap Δν_D pada tekanan sampel untuk menetapkan rezim dominan (Hollas, 2004, Bab 2).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada atmosfer bumi (1 atm), pelebaran tekanan IR (~0,1 cm⁻¹) jauh melampaui pelebaran Doppler (~0,002 cm⁻¹). Latihan: Mengapa spektroskopi rotasi gelombang mikro dilakukan pada tekanan rendah?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada tekanan atmosfer (1 atm = 760 Torr), pelebaran tekanan IR tipikal Δν_P ≈ 0,1 cm⁻¹ dibandingkan pelebaran Doppler Δν_D ≈ 0,002 cm⁻¹ (rasio Δν_P/Δν_D = 50); ketika tekanan diturunkan ke 1 Torr, Δν_P turun linear menjadi ≈ 0,1/760 ≈ 1,32×10⁻⁴ cm⁻¹ (jauh di bawah Δν_D). Latihan: Mengapa spektroskopi rotasi gelombang mikro dilakukan pada tekanan rendah?</p>
   <h4>Batas Cakupan</h4><p>Pendekatan dampak (impact approximation) berlaku selama durasi tumbukan jauh lebih pendek dari jeda antar-tumbukan.</p>
   <h4>Keterkaitan</h4><p>Digunakan untuk menganalisis atmosfer planet dan plasma.</p>
   <h4>Kesalahan umum</h4><p>Menganggap pelebaran tekanan berbentuk Gauss alih-alih Lorentz.</p>
@@ -816,7 +816,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Cek rasio I/I_sat untuk memastikan tidak terjadi pelebaran artifisial saat spektroskopi resolusi tinggi (Hollas, 2004, Bab 9).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Molekul v = 500 m/s melewati laser d = 1 mm mengalami pelebaran waktu transit ~0,5 MHz. Latihan: Bagaimana cara memperkecil pelebaran waktu transit di laboratorium?</p>
   <h4>Batas Cakupan</h4><p>Hanya pengantar parameter estimasi orde pertama.</p>
-  <h4>Keterkaitan</h4><p>Terkait langsung dengan teknik spektroskopi laser (Bab 14).</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan teknik spektroskopi laser pada Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Menaikkan daya laser sebesar-besarnya dengan harapan resolusi spektrum makin tajam.</p>
   </details>
 </details>
@@ -1024,7 +1024,7 @@
   <h4>Poin bahasan</h4><p>PMT (Tabung Pengganda Foton) unggul untuk intensitas sangat lemah berkat penguatan ~10⁶; CCD memungkinkan perekaman spektrum serentak lintas panjang gelombang (Skoog dkk., 2018, Bab 7).</p>
   <h4>Definisi &amp; notasi</h4><p>Efisiensi kuantum QE(λ); arus gelap (dark current); rentang dinamis.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan QE dan rasio sinyal terhadap derau (SNR) detektor pada wilayah UV-Vis dan NIR (Skoog dkk., 2018, Bab 7).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: CCD silikon jatuh sensitivitasnya di atas ~1050 nm karena energi foton lebih kecil dari celah pita silikon (1,12 eV). Latihan: Mengapa Pendinginan CCD menekan arus gelap?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: CCD silikon jatuh sensitivitasnya di atas ~1050 nm karena energi foton lebih kecil dari celah pita silikon (1,12 eV). Latihan: Mengapa pendinginan CCD menekan arus gelap?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas detail sirkuit penguat transimpedansi.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan analisis SNR pada Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Memakai detektor CCD silikon standar untuk spektrum mid-IR 2000 cm⁻¹.</p>
