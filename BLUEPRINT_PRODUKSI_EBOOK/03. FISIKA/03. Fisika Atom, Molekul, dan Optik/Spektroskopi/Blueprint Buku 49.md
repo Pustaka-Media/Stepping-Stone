@@ -47,7 +47,7 @@
   <p>Tidak membahas eksitasi dua foton di subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dasar seluruh diagram Jablonski Bab 1. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 1.</p>
+  <p>Dasar seluruh diagram Jablonski Bab 1. Sumber rujukan: Lakowicz (2006), Bab 1 (Introduction to Fluorescence: diagram Jablonski dan skala waktu fotofisika).</p>
 
   </details>
 
@@ -79,7 +79,7 @@
   <p>Dasar lahirnya kaidah Kasha.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Kunci pemahaman pergeseran Stokes di Bab 2. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 1.</p>
+  <p>Kunci pemahaman pergeseran Stokes di Bab 2. Sumber rujukan: Lakowicz (2006), Bab 1 (Introduction to Fluorescence: diagram Jablonski dan skala waktu fotofisika).</p>
 
   </details>
 
@@ -99,7 +99,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fluoresensi adalah pemancaran cahaya spontan dari keadaan singlet terendah S_1 kembali ke keadaan dasar S_0.</p>
+  <p>Fluoresensi adalah pemancaran cahaya spontan dari keadaan singlet terendah S_1 kembali ke keadaan dasar S_0. Notasi: k_r (laju peluruhan radiatif, s^-1), ΔS (perubahan bilangan kuantum spin).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Laju emisi: k_r (s^-1). Langkah: pastikan tidak mencampuradukkan fluoresensi (ns, ΔS=0) dengan fosforesensi (ms-s, ΔS≠0).</p>
@@ -111,7 +111,7 @@
   <p>TIDAK membahas fosforesensi lebih dari durasi mikrodetik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menegaskan batas cakupan buku. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 1.</p>
+  <p>Menegaskan batas cakupan buku. Sumber rujukan: Lakowicz (2006), Bab 1 (Introduction to Fluorescence: diagram Jablonski dan skala waktu fotofisika).</p>
 
   </details>
 
@@ -143,7 +143,7 @@
   <p>Berlaku untuk mayoritas fluorofor organik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Kunci analisis spektrofluorometer Bab 6. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 1.</p>
+  <p>Kunci analisis spektrofluorometer Bab 6. Sumber rujukan: Lakowicz (2006), Bab 1 (Introduction to Fluorescence: diagram Jablonski dan skala waktu fotofisika).</p>
 
   </details>
 
@@ -175,7 +175,7 @@
   <p>TIDAK membahas fosforesensi &gt; 1 μs.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup pemetaan jalur energi Jablonski. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 1.</p>
+  <p>Menutup pemetaan jalur energi Jablonski. Sumber rujukan: Lakowicz (2006), Bab 1 (Introduction to Fluorescence: diagram Jablonski dan skala waktu fotofisika).</p>
 
   </details>
 
@@ -207,7 +207,7 @@
   <p>TIDAK membahas fosforesensi lebih dari durasi mikrodetik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Merangkum garis waktu Jablonski sebelum masuk ke Stokes shift di Bab 2. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 1.</p>
+  <p>Merangkum garis waktu Jablonski sebelum masuk ke Stokes shift di Bab 2. Sumber rujukan: Lakowicz (2006), Bab 1 (Introduction to Fluorescence: diagram Jablonski dan skala waktu fotofisika).</p>
 
   </details>
 
@@ -234,7 +234,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Stokes shift yang lebar merupakan keuntungan terbesar spektroskopi fluoresensi karena memungkinkan filter optik membuang 100% cahaya laser pemompa.</p>
+  <p>Stokes shift (Δλ = λ_em - λ_abs; Δν̃ = ν̃_abs - ν̃_em dalam cm^-1) mengukur selisih energi puncak serapan (λ_abs) dan puncak emisi (λ_em).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Δν̃ (cm^-1) = 10^7 × (1/λ_abs - 1/λ_em), dengan λ dalam nm. Langkah: ubah kedua panjang gelombang ke bilangan gelombang sebelum mengurangkan.</p>
@@ -246,7 +246,7 @@
   <p>Dasar pemilihan filter dikroik mikroskop.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghindari kebocoran cahaya eksitasi ke detektor. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 2; Lakowicz (2006).</p>
+  <p>Menghindari kebocoran cahaya eksitasi ke detektor. Sumber rujukan: Lakowicz (2006), Bab 1 dan Bab 6 (Solvent Effects); Valeur &amp; Berberan-Santos (2012/2013), Bab 6 (efek polaritas pelarut).</p>
 
   </details>
 
@@ -278,7 +278,7 @@
   <p>Tinjauan mekanisme solvatochromism.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sangat berguna mendeteksi perubahan lipatan protein. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 2; Lakowicz (2006).</p>
+  <p>Sangat berguna mendeteksi perubahan lipatan protein. Sumber rujukan: Lakowicz (2006), Bab 1 dan Bab 6 (Solvent Effects); Valeur &amp; Berberan-Santos (2012/2013), Bab 6 (efek polaritas pelarut).</p>
 
   </details>
 
@@ -310,7 +310,7 @@
   <p>Uji kemurnian dan integritas keadaan S_1.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup kajian simetri spektral. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 2; Lakowicz (2006).</p>
+  <p>Menutup kajian simetri spektral. Sumber rujukan: Lakowicz (2006), Bab 1 dan Bab 6 (Solvent Effects); Valeur &amp; Berberan-Santos (2012/2013), Bab 6 (efek polaritas pelarut).</p>
 
   </details>
 
@@ -342,7 +342,7 @@
   <p>Penting pada spektrofluorometer kuvet.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mencegah galat kuantifikasi. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 2; Lakowicz (2006).</p>
+  <p>Mencegah galat kuantifikasi. Sumber rujukan: Lakowicz (2006), Bab 1 dan Bab 6 (Solvent Effects); Valeur &amp; Berberan-Santos (2012/2013), Bab 6 (efek polaritas pelarut).</p>
 
   </details>
 
@@ -374,7 +374,7 @@
   <p>Menutup Bab 2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Lanjut ke hasil kuantum dan lifetime Bab 3. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 2; Lakowicz (2006).</p>
+  <p>Lanjut ke hasil kuantum dan lifetime Bab 3. Sumber rujukan: Lakowicz (2006), Bab 1 dan Bab 6 (Solvent Effects); Valeur &amp; Berberan-Santos (2012/2013), Bab 6 (efek polaritas pelarut).</p>
 
   </details>
 
@@ -401,7 +401,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Hasil kuantum menentukan kecerahan mutlak sebuah molekul pewarna; tanpa nilai Φ_F tinggi, sinyal fluoresensi akan kalah oleh derau latar.</p>
+  <p>Hasil kuantum fluoresensi Φ_F (tak berdimensi, 0-1) menyatakan efisiensi emisi foton. Notasi: k_r adalah laju radiatif (s^-1) dan k_nr adalah laju non-radiatif total (s^-1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Φ_F = jumlah foton emisi / jumlah foton serap. Langkah: hitung k_r/(k_r + k_nr) dari laju peluruhan.</p>
@@ -413,7 +413,7 @@
   <p>Ukuran efisiensi radiatif utama.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menentukan kecerahan probe citra. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 3; Lakowicz (2006).</p>
+  <p>Menentukan kecerahan probe citra. Sumber rujukan: Lakowicz (2006), Bab 1 dan Bab 4 (Time-Domain Lifetime Measurements); Valeur &amp; Berberan-Santos (2012/2013), Bab 9.</p>
 
   </details>
 
@@ -445,7 +445,7 @@
   <p>Tidak mencakup fosforesensi mikrodetik/milidetik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dasar pencitraan FLIM di Bab 11. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 3; Lakowicz (2006).</p>
+  <p>Dasar pencitraan FLIM di Bab 11. Sumber rujukan: Lakowicz (2006), Bab 1 dan Bab 4 (Time-Domain Lifetime Measurements); Valeur &amp; Berberan-Santos (2012/2013), Bab 9.</p>
 
   </details>
 
@@ -477,7 +477,7 @@
   <p>Prosedur baku laboratorium fotofisika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alternatif ekonomis selain integrating sphere. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 3; Lakowicz (2006).</p>
+  <p>Alternatif ekonomis selain integrating sphere. Sumber rujukan: Lakowicz (2006), Bab 1 dan Bab 4 (Time-Domain Lifetime Measurements); Valeur &amp; Berberan-Santos (2012/2013), Bab 9.</p>
 
   </details>
 
@@ -509,7 +509,7 @@
   <p>Metrik utama pemilihan pewarna komersial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mempermudah desain eksperimen biologi. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 3; Lakowicz (2006).</p>
+  <p>Mempermudah desain eksperimen biologi. Sumber rujukan: Lakowicz (2006), Bab 1 dan Bab 4 (Time-Domain Lifetime Measurements); Valeur &amp; Berberan-Santos (2012/2013), Bab 9.</p>
 
   </details>
 
@@ -541,7 +541,7 @@
   <p>Menutup Bab 3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Persiapan masuk ke quenching dan FRET. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 3; Lakowicz (2006).</p>
+  <p>Persiapan masuk ke quenching dan FRET. Sumber rujukan: Lakowicz (2006), Bab 1 dan Bab 4 (Time-Domain Lifetime Measurements); Valeur &amp; Berberan-Santos (2012/2013), Bab 9.</p>
 
   </details>
 
@@ -568,7 +568,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Interaksi tumbukan antara molekul pemadam dan fluorofor di keadaan S_1 mengembalikan molekul ke keadaan dasar tanpa memancarkan cahaya.</p>
+  <p>Pemadaman dinamik (quenching kolisional) menurunkan intensitas (F_0 → F) dan waktu hidup (τ_0 → τ). Notasi: [Q] konsentrasi pemadam (M), k_q konstanta laju bimolekuler (M^-1 s^-1), K_SV = k_q τ_0 (M^-1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>K_SV = k_q τ_0. Langkah: plot F_0/F terhadap konsentrasi pemadam [Q] untuk memperoleh gradien K_SV.</p>
@@ -580,7 +580,7 @@
   <p>Metode baku sensor oksigen optik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Kunci pembeda dari quenching statik di subbab B. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 4; Lakowicz (2006).</p>
+  <p>Kunci pembeda dari quenching statik di subbab B. Sumber rujukan: Lakowicz (2006), Bab 8 (Quenching of Fluorescence); Valeur &amp; Berberan-Santos (2012/2013), Bab 4 (Stern-Volmer).</p>
 
   </details>
 
@@ -612,7 +612,7 @@
   <p>Tinjauan memisahkan mekanisme.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Penting pada studi pengikatan obat ke protein. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 4; Lakowicz (2006).</p>
+  <p>Penting pada studi pengikatan obat ke protein. Sumber rujukan: Lakowicz (2006), Bab 8 (Quenching of Fluorescence); Valeur &amp; Berberan-Santos (2012/2013), Bab 4 (Stern-Volmer).</p>
 
   </details>
 
@@ -644,7 +644,7 @@
   <p>Model lanjutan kuantitatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghindari salah tafsir konstanta ikat. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 4; Lakowicz (2006).</p>
+  <p>Menghindari salah tafsir konstanta ikat. Sumber rujukan: Lakowicz (2006), Bab 8 (Quenching of Fluorescence); Valeur &amp; Berberan-Santos (2012/2013), Bab 4 (Stern-Volmer).</p>
 
   </details>
 
@@ -676,7 +676,7 @@
   <p>Panduan praktis pelabelan biomolekul.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mencegah pemborosan reagen mahal. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 4; Lakowicz (2006).</p>
+  <p>Mencegah pemborosan reagen mahal. Sumber rujukan: Lakowicz (2006), Bab 8 (Quenching of Fluorescence); Valeur &amp; Berberan-Santos (2012/2013), Bab 4 (Stern-Volmer).</p>
 
   </details>
 
@@ -708,7 +708,7 @@
   <p>Menutup Bab 4.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Pengantar ideal menuju transfer energi FRET. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 4; Lakowicz (2006).</p>
+  <p>Pengantar ideal menuju transfer energi FRET. Sumber rujukan: Lakowicz (2006), Bab 8 (Quenching of Fluorescence); Valeur &amp; Berberan-Santos (2012/2013), Bab 4 (Stern-Volmer).</p>
 
   </details>
 
@@ -735,7 +735,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>FRET bertindak layaknya penggaris kuantum skala nanometer yang sangat sensitif terhadap perubahan konformasi protein dan interaksi DNA.</p>
+  <p>FRET (Förster Resonance Energy Transfer) memindahkan energi secara non-radiatif. Notasi: E efisiensi transfer (0-1), r jarak donor-akseptor (nm), R_0 jari-jari Förster (nm) saat E = 0,50.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>E = 1 / [1 + (r / R_0)^6]. Langkah: hitung efisiensi E ketika jarak r dinyatakan relatif terhadap jari-jari Förster R_0.</p>
@@ -747,7 +747,7 @@
   <p>Berlaku pada rentang jarak 1-10 nm.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Salah satu alat terpenting biofisika. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 5.</p>
+  <p>Salah satu alat terpenting biofisika. Sumber rujukan: Lakowicz (2006), Bab 13 (Energy Transfer / FRET); Valeur &amp; Berberan-Santos (2012/2013), Bab 8.</p>
 
   </details>
 
@@ -779,7 +779,7 @@
   <p>Menilai pasangan FRET optimal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dasar biosensor molekuler. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 5.</p>
+  <p>Dasar biosensor molekuler. Sumber rujukan: Lakowicz (2006), Bab 13 (Energy Transfer / FRET); Valeur &amp; Berberan-Santos (2012/2013), Bab 8.</p>
 
   </details>
 
@@ -811,7 +811,7 @@
   <p>Menghubungkan Bab 3 dengan aplikasi sel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Kunci teknik FLIM-FRET. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 5.</p>
+  <p>Kunci teknik FLIM-FRET. Sumber rujukan: Lakowicz (2006), Bab 13 (Energy Transfer / FRET); Valeur &amp; Berberan-Santos (2012/2013), Bab 8.</p>
 
   </details>
 
@@ -843,7 +843,7 @@
   <p>Aplikasi langsung deteksi biomolekul.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Penerapan paling luas di biologi sel. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 5.</p>
+  <p>Penerapan paling luas di biologi sel. Sumber rujukan: Lakowicz (2006), Bab 13 (Energy Transfer / FRET); Valeur &amp; Berberan-Santos (2012/2013), Bab 8.</p>
 
   </details>
 
@@ -875,7 +875,7 @@
   <p>Menutup Bab 5.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Siap beralih ke instrumentasi spektrofluorometer. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 5.</p>
+  <p>Siap beralih ke instrumentasi spektrofluorometer. Sumber rujukan: Lakowicz (2006), Bab 13 (Energy Transfer / FRET); Valeur &amp; Berberan-Santos (2012/2013), Bab 8.</p>
 
   </details>
 
@@ -914,7 +914,7 @@
   <p>Tinjauan desain standar L-format.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Kunci sensitivitas ekstrem fluoresensi. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 6.</p>
+  <p>Kunci sensitivitas ekstrem fluoresensi. Sumber rujukan: Lakowicz (2006), Bab 2 (Instrumentation for Fluorescence Spectroscopy: geometri 90°, monokromator, koreksi detektor).</p>
 
   </details>
 
@@ -946,7 +946,7 @@
   <p>Standar perangkat keras laboratorium.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi pilihan monokromator. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 6.</p>
+  <p>Melengkapi pilihan monokromator. Sumber rujukan: Lakowicz (2006), Bab 2 (Instrumentation for Fluorescence Spectroscopy: geometri 90°, monokromator, koreksi detektor).</p>
 
   </details>
 
@@ -978,7 +978,7 @@
   <p>Uji wajib spektroskopi encer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mencegah salah identifikasi sampel. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 6.</p>
+  <p>Mencegah salah identifikasi sampel. Sumber rujukan: Lakowicz (2006), Bab 2 (Instrumentation for Fluorescence Spectroscopy: geometri 90°, monokromator, koreksi detektor).</p>
 
   </details>
 
@@ -1010,7 +1010,7 @@
   <p>Prinsip instrumen akurat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjaga konsistensi data antar lab. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 6.</p>
+  <p>Menjaga konsistensi data antar lab. Sumber rujukan: Lakowicz (2006), Bab 2 (Instrumentation for Fluorescence Spectroscopy: geometri 90°, monokromator, koreksi detektor).</p>
 
   </details>
 
@@ -1042,7 +1042,7 @@
   <p>Menutup Bab 6.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Persiapan masuk ke pengukuran waktu hidup. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 6.</p>
+  <p>Persiapan masuk ke pengukuran waktu hidup. Sumber rujukan: Lakowicz (2006), Bab 2 (Instrumentation for Fluorescence Spectroscopy: geometri 90°, monokromator, koreksi detektor).</p>
 
   </details>
 
@@ -1081,7 +1081,7 @@
   <p>Standar riset fotofisika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dasar pencitraan FLIM Bab 11. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 7.</p>
+  <p>Dasar pencitraan FLIM Bab 11. Sumber rujukan: Lakowicz (2006), Bab 4 (Time-Domain Lifetimes / TCSPC) dan Bab 5 (Frequency-Domain Lifetimes).</p>
 
   </details>
 
@@ -1113,7 +1113,7 @@
   <p>Teknik analisis data waktu hidup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjamin akurasi FLIM-FRET. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 7.</p>
+  <p>Menjamin akurasi FLIM-FRET. Sumber rujukan: Lakowicz (2006), Bab 4 (Time-Domain Lifetimes / TCSPC) dan Bab 5 (Frequency-Domain Lifetimes).</p>
 
   </details>
 
@@ -1145,7 +1145,7 @@
   <p>Prosedur baku pengolahan data.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mencegah overfitting parameter. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 7.</p>
+  <p>Mencegah overfitting parameter. Sumber rujukan: Lakowicz (2006), Bab 4 (Time-Domain Lifetimes / TCSPC) dan Bab 5 (Frequency-Domain Lifetimes).</p>
 
   </details>
 
@@ -1177,7 +1177,7 @@
   <p>Dua jalur modern pengukur lifetime.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Keduanya menghasilkan besaran τ identik. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 7.</p>
+  <p>Keduanya menghasilkan besaran τ identik. Sumber rujukan: Lakowicz (2006), Bab 4 (Time-Domain Lifetimes / TCSPC) dan Bab 5 (Frequency-Domain Lifetimes).</p>
 
   </details>
 
@@ -1209,7 +1209,7 @@
   <p>Menutup Bab 7.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Siap masuk ke pewarna dan protein fluoresen. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 7.</p>
+  <p>Siap masuk ke pewarna dan protein fluoresen. Sumber rujukan: Lakowicz (2006), Bab 4 (Time-Domain Lifetimes / TCSPC) dan Bab 5 (Frequency-Domain Lifetimes).</p>
 
   </details>
 
@@ -1248,7 +1248,7 @@
   <p>Panduan praktis seleksi pewarna.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dasar pelabelan antibodi. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 8; Lakowicz (2006).</p>
+  <p>Dasar pelabelan antibodi. Sumber rujukan: Lakowicz (2006), Bab 3 (Fluorophores); Murphy &amp; Davidson (2012/2013), Bab 11 (pewarna dan protein fluoresen).</p>
 
   </details>
 
@@ -1280,7 +1280,7 @@
   <p>Teknik bebas label klasik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sangat berguna di biokimia protein. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 8; Lakowicz (2006).</p>
+  <p>Sangat berguna di biokimia protein. Sumber rujukan: Lakowicz (2006), Bab 3 (Fluorophores); Murphy &amp; Davidson (2012/2013), Bab 11 (pewarna dan protein fluoresen).</p>
 
   </details>
 
@@ -1312,7 +1312,7 @@
   <p>Standar utama pencitraan sel hidup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi pewarna sintetis. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 8; Lakowicz (2006).</p>
+  <p>Melengkapi pewarna sintetis. Sumber rujukan: Lakowicz (2006), Bab 3 (Fluorophores); Murphy &amp; Davidson (2012/2013), Bab 11 (pewarna dan protein fluoresen).</p>
 
   </details>
 
@@ -1344,7 +1344,7 @@
   <p>Wawasan nanomaterial optik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Koneksi menarik ke fisika kuantum. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 8; Lakowicz (2006).</p>
+  <p>Koneksi menarik ke fisika kuantum. Sumber rujukan: Lakowicz (2006), Bab 3 (Fluorophores); Murphy &amp; Davidson (2012/2013), Bab 11 (pewarna dan protein fluoresen).</p>
 
   </details>
 
@@ -1376,7 +1376,7 @@
   <p>Menutup Bab 8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Persiapan masuk ke mikroskopi fluoresensi. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 8; Lakowicz (2006).</p>
+  <p>Persiapan masuk ke mikroskopi fluoresensi. Sumber rujukan: Lakowicz (2006), Bab 3 (Fluorophores); Murphy &amp; Davidson (2012/2013), Bab 11 (pewarna dan protein fluoresen).</p>
 
   </details>
 
@@ -1415,7 +1415,7 @@
   <p>Dasar seluruh mikroskop citra fluoresensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mendasari set filter di subbab B. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 9; Lakowicz (2006).</p>
+  <p>Mendasari set filter di subbab B. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Bab 11 (Fluorescence Microscopy: epi-iluminasi, filter, resolusi) dan Bab 17 (kamera sCMOS/EMCCD).</p>
 
   </details>
 
@@ -1447,7 +1447,7 @@
   <p>Kunci citra kontras tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Standar perancangan mikroskop. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 9; Lakowicz (2006).</p>
+  <p>Standar perancangan mikroskop. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Bab 11 (Fluorescence Microscopy: epi-iluminasi, filter, resolusi) dan Bab 17 (kamera sCMOS/EMCCD).</p>
 
   </details>
 
@@ -1479,7 +1479,7 @@
   <p>Batas fisis optik klasik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memotivasi teknik super-resolusi di Bab 12. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 9; Lakowicz (2006).</p>
+  <p>Memotivasi teknik super-resolusi di Bab 12. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Bab 11 (Fluorescence Microscopy: epi-iluminasi, filter, resolusi) dan Bab 17 (kamera sCMOS/EMCCD).</p>
 
   </details>
 
@@ -1511,7 +1511,7 @@
   <p>Standar perangkat keras pencitraan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Relevan bagi eksperimen pencitraan sel. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 9; Lakowicz (2006).</p>
+  <p>Relevan bagi eksperimen pencitraan sel. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Bab 11 (Fluorescence Microscopy: epi-iluminasi, filter, resolusi) dan Bab 17 (kamera sCMOS/EMCCD).</p>
 
   </details>
 
@@ -1543,7 +1543,7 @@
   <p>Menutup Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Motivasi langsung Bab 10. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 9; Lakowicz (2006).</p>
+  <p>Motivasi langsung Bab 10. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Bab 11 (Fluorescence Microscopy: epi-iluminasi, filter, resolusi) dan Bab 17 (kamera sCMOS/EMCCD).</p>
 
   </details>
 
@@ -1582,7 +1582,7 @@
   <p>Prinsip utama CLSM.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dasar penumpukan z-stack 3D. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 10; Lakowicz (2006).</p>
+  <p>Dasar penumpukan z-stack 3D. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Bab 13 (Confocal Laser Scanning Microscopy) dan Bab 14 (Two-Photon Excitation Microscopy).</p>
 
   </details>
 
@@ -1614,7 +1614,7 @@
   <p>Penerapan rutin biologi jaringan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Keunggulan utama konfokal atas widefield. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 10; Lakowicz (2006).</p>
+  <p>Keunggulan utama konfokal atas widefield. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Bab 13 (Confocal Laser Scanning Microscopy) dan Bab 14 (Two-Photon Excitation Microscopy).</p>
 
   </details>
 
@@ -1646,7 +1646,7 @@
   <p>Pertimbangan praktis akuisisi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Penting untuk eksperimen sel hidup. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 10; Lakowicz (2006).</p>
+  <p>Penting untuk eksperimen sel hidup. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Bab 13 (Confocal Laser Scanning Microscopy) dan Bab 14 (Two-Photon Excitation Microscopy).</p>
 
   </details>
 
@@ -1678,7 +1678,7 @@
   <p>Wajib pada studi kolokalisasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjamin validitas visualisasi multi-warna. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 10; Lakowicz (2006).</p>
+  <p>Menjamin validitas visualisasi multi-warna. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Bab 13 (Confocal Laser Scanning Microscopy) dan Bab 14 (Two-Photon Excitation Microscopy).</p>
 
   </details>
 
@@ -1710,7 +1710,7 @@
   <p>Tinjauan pengantar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 10. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 10; Lakowicz (2006).</p>
+  <p>Menutup Bab 10. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Bab 13 (Confocal Laser Scanning Microscopy) dan Bab 14 (Two-Photon Excitation Microscopy).</p>
 
   </details>
 
@@ -1749,7 +1749,7 @@
   <p>Aplikasi puncak TCSPC Bab 7.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Kunci diagnostik biomedis modern. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 11.</p>
+  <p>Kunci diagnostik biomedis modern. Sumber rujukan: Lakowicz (2006), Bab 10 (Fluorescence Anisotropy) dan Bab 22 (Fluorescence-Lifetime Imaging Microscopy / FLIM).</p>
 
   </details>
 
@@ -1769,7 +1769,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Eksitasi memakai cahaya terpolarisasi linier memilih molekul yang dipolnya sejajar (photoselection); rotasi molekul selama τ mengacak kembali polarisasi tersebut.</p>
+  <p>Anisotropi fluoresensi r (tak berdimensi) mengukur depolarisasi emisi. Notasi: I_∥ dan I_⊥ adalah intensitas emisi sejajar dan tegak lurus eksitasi, serta G adalah faktor koreksi sensitivitas instrumen.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>r = (I_∥ - I_⊥) / (I_∥ + 2 I_⊥) bila G = 1. Langkah: gunakan filter polarisator terkontrol pada kedua lengan.</p>
@@ -1781,7 +1781,7 @@
   <p>Alat pengukur pengikatan obat-protein.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi informasi intensitas dan waktu hidup. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 11.</p>
+  <p>Melengkapi informasi intensitas dan waktu hidup. Sumber rujukan: Lakowicz (2006), Bab 10 (Fluorescence Anisotropy) dan Bab 22 (Fluorescence-Lifetime Imaging Microscopy / FLIM).</p>
 
   </details>
 
@@ -1813,7 +1813,7 @@
   <p>Metode standar skrining farmasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mudah diotomatisasi di microplate reader. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 11.</p>
+  <p>Mudah diotomatisasi di microplate reader. Sumber rujukan: Lakowicz (2006), Bab 10 (Fluorescence Anisotropy) dan Bab 22 (Fluorescence-Lifetime Imaging Microscopy / FLIM).</p>
 
   </details>
 
@@ -1845,7 +1845,7 @@
   <p>Penerapan lanjutan TCSPC.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 7 ke biofisika membran. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 11.</p>
+  <p>Menghubungkan Bab 7 ke biofisika membran. Sumber rujukan: Lakowicz (2006), Bab 10 (Fluorescence Anisotropy) dan Bab 22 (Fluorescence-Lifetime Imaging Microscopy / FLIM).</p>
 
   </details>
 
@@ -1877,7 +1877,7 @@
   <p>Menutup Bab 11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Beralih ke super-resolusi dan molekul tunggal. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 11.</p>
+  <p>Beralih ke super-resolusi dan molekul tunggal. Sumber rujukan: Lakowicz (2006), Bab 10 (Fluorescence Anisotropy) dan Bab 22 (Fluorescence-Lifetime Imaging Microscopy / FLIM).</p>
 
   </details>
 
@@ -1916,7 +1916,7 @@
   <p>Teknologi peraih Nobel Kimia 2014.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan puncak rekayasa optik modern. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 12; Lakowicz (2006).</p>
+  <p>Menunjukkan puncak rekayasa optik modern. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Bab 12 (TIRF) dan Bab 15 (Superresolution: STED, PALM/STORM); Lakowicz (2006), Bab 19 (FCS).</p>
 
   </details>
 
@@ -1948,7 +1948,7 @@
   <p>Tinjauan pengantar super-resolusi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Aplikasi pemetaan struktur sinaps dan sitoskeleton. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 12; Lakowicz (2006).</p>
+  <p>Aplikasi pemetaan struktur sinaps dan sitoskeleton. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Bab 12 (TIRF) dan Bab 15 (Superresolution: STED, PALM/STORM); Lakowicz (2006), Bab 19 (FCS).</p>
 
   </details>
 
@@ -1980,7 +1980,7 @@
   <p>Standar pengamatan molekul tunggal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi konfokal dan STED. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 12; Lakowicz (2006).</p>
+  <p>Melengkapi konfokal dan STED. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Bab 12 (TIRF) dan Bab 15 (Superresolution: STED, PALM/STORM); Lakowicz (2006), Bab 19 (FCS).</p>
 
   </details>
 
@@ -2012,7 +2012,7 @@
   <p>Tinjauan ringkas deteksi ultrasensitif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Jembatan ke diagnostik klinis. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 12; Lakowicz (2006).</p>
+  <p>Jembatan ke diagnostik klinis. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Bab 12 (TIRF) dan Bab 15 (Superresolution: STED, PALM/STORM); Lakowicz (2006), Bab 19 (FCS).</p>
 
   </details>
 
@@ -2044,7 +2044,7 @@
   <p>Menutup Bab 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Beralih ke aplikasi deteksi biomolekul. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 12; Lakowicz (2006).</p>
+  <p>Beralih ke aplikasi deteksi biomolekul. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Bab 12 (TIRF) dan Bab 15 (Superresolution: STED, PALM/STORM); Lakowicz (2006), Bab 19 (FCS).</p>
 
   </details>
 
@@ -2083,7 +2083,7 @@
   <p>Aplikasi diagnostik medis utama.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Kunci pengujian penyakit menular. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 13.</p>
+  <p>Kunci pengujian penyakit menular. Sumber rujukan: Lakowicz (2006), Bab 20-21 (aplikasi fluoresensi dan deteksi biomolekul); Valeur &amp; Berberan-Santos (2012/2013), Bab 10.</p>
 
   </details>
 
@@ -2115,7 +2115,7 @@
   <p>Penerapan langsung Bab 5.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Standar emas diagnostik molekuler. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 13.</p>
+  <p>Standar emas diagnostik molekuler. Sumber rujukan: Lakowicz (2006), Bab 20-21 (aplikasi fluoresensi dan deteksi biomolekul); Valeur &amp; Berberan-Santos (2012/2013), Bab 10.</p>
 
   </details>
 
@@ -2147,7 +2147,7 @@
   <p>Aplikasi klinis dan keamanan pangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Koneksi ke ELISA konvensional. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 13.</p>
+  <p>Koneksi ke ELISA konvensional. Sumber rujukan: Lakowicz (2006), Bab 20-21 (aplikasi fluoresensi dan deteksi biomolekul); Valeur &amp; Berberan-Santos (2012/2013), Bab 10.</p>
 
   </details>
 
@@ -2179,7 +2179,7 @@
   <p>Penerapan mutakhir deteksi sel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh sinergi optik dan fluida. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 13.</p>
+  <p>Contoh sinergi optik dan fluida. Sumber rujukan: Lakowicz (2006), Bab 20-21 (aplikasi fluoresensi dan deteksi biomolekul); Valeur &amp; Berberan-Santos (2012/2013), Bab 10.</p>
 
   </details>
 
@@ -2211,7 +2211,7 @@
   <p>Menutup Bab 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Relevan bagi inovasi alat kesehatan. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 13.</p>
+  <p>Relevan bagi inovasi alat kesehatan. Sumber rujukan: Lakowicz (2006), Bab 20-21 (aplikasi fluoresensi dan deteksi biomolekul); Valeur &amp; Berberan-Santos (2012/2013), Bab 10.</p>
 
   </details>
 
@@ -2250,7 +2250,7 @@
   <p>Evaluasi latar belakang nyata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mencegah klaim sinyal palsu. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 14.</p>
+  <p>Mencegah klaim sinyal palsu. Sumber rujukan: Lakowicz (2006), Bab 2 (arteak optik, hamburan, inner-filter); Murphy &amp; Davidson (2012/2013), Bab 16 (Live-Cell Imaging).</p>
 
   </details>
 
@@ -2282,7 +2282,7 @@
   <p>Prosedur praktis lab.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjaga ketelitian batas deteksi. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 14.</p>
+  <p>Menjaga ketelitian batas deteksi. Sumber rujukan: Lakowicz (2006), Bab 2 (arteak optik, hamburan, inner-filter); Murphy &amp; Davidson (2012/2013), Bab 16 (Live-Cell Imaging).</p>
 
   </details>
 
@@ -2314,7 +2314,7 @@
   <p>Kebiasaan terbaik pencitraan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyelamatkan data sampel langka. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 14.</p>
+  <p>Menyelamatkan data sampel langka. Sumber rujukan: Lakowicz (2006), Bab 2 (arteak optik, hamburan, inner-filter); Murphy &amp; Davidson (2012/2013), Bab 16 (Live-Cell Imaging).</p>
 
   </details>
 
@@ -2346,7 +2346,7 @@
   <p>Mencegah kesalahan baca kurva.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 2. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 14.</p>
+  <p>Melengkapi Bab 2. Sumber rujukan: Lakowicz (2006), Bab 2 (arteak optik, hamburan, inner-filter); Murphy &amp; Davidson (2012/2013), Bab 16 (Live-Cell Imaging).</p>
 
   </details>
 
@@ -2378,7 +2378,7 @@
   <p>Menutup Bab 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjamin integritas publikasi ilmiah. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 14.</p>
+  <p>Menjamin integritas publikasi ilmiah. Sumber rujukan: Lakowicz (2006), Bab 2 (arteak optik, hamburan, inner-filter); Murphy &amp; Davidson (2012/2013), Bab 16 (Live-Cell Imaging).</p>
 
   </details>
 
@@ -2417,7 +2417,7 @@
   <p>Rumus populer analisis ImageJ/Fiji.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Standar kuantifikasi citra sel. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 15; Lakowicz (2006).</p>
+  <p>Standar kuantifikasi citra sel. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Bab 17-18 (Fundamentals of Digital Imaging &amp; Digital Image Processing).</p>
 
   </details>
 
@@ -2449,7 +2449,7 @@
   <p>Aturan emas akuisisi kuantitatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghindari bias laporan rasio protein. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 15; Lakowicz (2006).</p>
+  <p>Menghindari bias laporan rasio protein. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Bab 17-18 (Fundamentals of Digital Imaging &amp; Digital Image Processing).</p>
 
   </details>
 
@@ -2481,7 +2481,7 @@
   <p>Standar publikasi mikroskopi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghindari klaim kolokalisasi subjektif. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 15; Lakowicz (2006).</p>
+  <p>Menghindari klaim kolokalisasi subjektif. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Bab 17-18 (Fundamentals of Digital Imaging &amp; Digital Image Processing).</p>
 
   </details>
 
@@ -2513,7 +2513,7 @@
   <p>Menghubungkan data ke ketelitian analitik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Konsisten dengan standar IUPAC. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 15; Lakowicz (2006).</p>
+  <p>Konsisten dengan standar IUPAC. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Bab 17-18 (Fundamentals of Digital Imaging &amp; Digital Image Processing).</p>
 
   </details>
 
@@ -2545,7 +2545,7 @@
   <p>Standar penerbitan jurnal ilmiah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 15. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 15; Lakowicz (2006).</p>
+  <p>Menutup Bab 15. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Bab 17-18 (Fundamentals of Digital Imaging &amp; Digital Image Processing).</p>
 
   </details>
 
@@ -2584,7 +2584,7 @@
   <p>Panduan praktis perancang eksperimen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghemat waktu dan biaya reagen. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 16; Lakowicz (2006).</p>
+  <p>Menghemat waktu dan biaya reagen. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Bab 10 (sensor optik); Murphy &amp; Davidson (2012/2013), Bab 16 (kontrol sel hidup).</p>
 
   </details>
 
@@ -2616,7 +2616,7 @@
   <p>Aplikasi canggih biosensor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 2 dan Bab 5. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 16; Lakowicz (2006).</p>
+  <p>Menghubungkan Bab 2 dan Bab 5. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Bab 10 (sensor optik); Murphy &amp; Davidson (2012/2013), Bab 16 (kontrol sel hidup).</p>
 
   </details>
 
@@ -2648,7 +2648,7 @@
   <p>Standar laboratorium kimia fisik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mendukung akurasi kuantitatif. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 16; Lakowicz (2006).</p>
+  <p>Mendukung akurasi kuantitatif. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Bab 10 (sensor optik); Murphy &amp; Davidson (2012/2013), Bab 16 (kontrol sel hidup).</p>
 
   </details>
 
@@ -2680,7 +2680,7 @@
   <p>Wajib untuk eksperimen biologi hidup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Koneksi menarik ke radikal EPR Buku 48. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 16; Lakowicz (2006).</p>
+  <p>Koneksi menarik ke radikal EPR Buku 48. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Bab 10 (sensor optik); Murphy &amp; Davidson (2012/2013), Bab 16 (kontrol sel hidup).</p>
 
   </details>
 
@@ -2712,7 +2712,7 @@
   <p>Menutup Bab 16.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Peta jalan validasi probe. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 16; Lakowicz (2006).</p>
+  <p>Peta jalan validasi probe. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Bab 10 (sensor optik); Murphy &amp; Davidson (2012/2013), Bab 16 (kontrol sel hidup).</p>
 
   </details>
 
@@ -2751,7 +2751,7 @@
   <p>Panduan meja teknisi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghemat waktu pencarian error. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 17; Lakowicz (2006).</p>
+  <p>Menghemat waktu pencarian error. Sumber rujukan: Lakowicz (2006), Bab 2 (troubleshooting spektrofluorometer); Murphy &amp; Davidson (2012/2013), Bab 11 dan Bab 16.</p>
 
   </details>
 
@@ -2783,7 +2783,7 @@
   <p>Trik harian laboratorium sel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Meningkatkan kontras secara instan. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 17; Lakowicz (2006).</p>
+  <p>Meningkatkan kontras secara instan. Sumber rujukan: Lakowicz (2006), Bab 2 (troubleshooting spektrofluorometer); Murphy &amp; Davidson (2012/2013), Bab 11 dan Bab 16.</p>
 
   </details>
 
@@ -2815,7 +2815,7 @@
   <p>Perawatan instrumen optik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mempertahankan resolusi Abbe. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 17; Lakowicz (2006).</p>
+  <p>Mempertahankan resolusi Abbe. Sumber rujukan: Lakowicz (2006), Bab 2 (troubleshooting spektrofluorometer); Murphy &amp; Davidson (2012/2013), Bab 11 dan Bab 16.</p>
 
   </details>
 
@@ -2847,7 +2847,7 @@
   <p>Diagnostik spektral.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjaga ketelitian tafsir. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 17; Lakowicz (2006).</p>
+  <p>Menjaga ketelitian tafsir. Sumber rujukan: Lakowicz (2006), Bab 2 (troubleshooting spektrofluorometer); Murphy &amp; Davidson (2012/2013), Bab 11 dan Bab 16.</p>
 
   </details>
 
@@ -2879,7 +2879,7 @@
   <p>Menutup Bab 17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Solusi praktis sehari-hari. Sumber rujukan: Murphy &amp; Davidson (2012/2013), Fundamentals of Light Microscopy and Electronic Imaging, 2nd ed. (ISBN 978-0-471-69214-0), topik bab 17; Lakowicz (2006).</p>
+  <p>Solusi praktis sehari-hari. Sumber rujukan: Lakowicz (2006), Bab 2 (troubleshooting spektrofluorometer); Murphy &amp; Davidson (2012/2013), Bab 11 dan Bab 16.</p>
 
   </details>
 
@@ -2909,7 +2909,7 @@
   <p>Menguasai konversi antar nm, cm^-1, dan eV menghindari kesalahan membandingkan Stokes shift di daerah biru vs merah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan rumus baku terkait: E(eV) = 1240 / λ(nm); Δν̃(cm^-1) = 10^7 (1/λ_abs - 1/λ_em); Puncak Raman air: bergeser 3400 cm^-1. Evaluasi satuan sebelum substitusi.</p>
+  <p>Langkah: (1) hitung E = 1240 / λ(nm) untuk kedua puncak, (2) evaluasi Δν̃ = 10^7 × (1/λ_abs - 1/λ_em), (3) periksa konsistensi ΔE = h c Δν̃.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada λ_abs = 500 nm dan λ_em = 550 nm, Δλ = 50 nm, Δν̃ = 1818 cm^-1, dan ΔE = 0,225 eV. Latihan: Hitung Δν̃ untuk λ_abs = 350 nm dan λ_em = 400 nm. Kunci: 3.571 cm^-1 (tampak lebih kecil dalam nm tetapi hampir dua kali lebih besar energinya!).</p>
@@ -2918,7 +2918,7 @@
   <p>Menegaskan pentingnya satuan energi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Uji penguasaan Bab 2. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 18.</p>
+  <p>Uji penguasaan Bab 2. Sumber rujukan: sintesis latihan kuantitatif lintas bab dari Lakowicz (2006), Bab 1, 4, 8, 10, dan 13, serta Murphy &amp; Davidson (2012/2013), Bab 6.</p>
 
   </details>
 
@@ -2941,7 +2941,7 @@
   <p>Dari dua besaran eksperimen saja (Φ dan τ), kita dapat mengekstrak langsung laju radiatif dan non-radiatif kuantum sebuah molekul.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan rumus baku terkait: Φ = k_r / (k_r + k_nr); τ = 1 / (k_r + k_nr); k_r = Φ / τ; k_nr = (1 - Φ) / τ; I(t) = I_0 exp(-t/τ). Evaluasi satuan sebelum substitusi.</p>
+  <p>Langkah: (1) konversi τ dari ns ke s, (2) hitung k_r = Φ_F / τ, (3) evaluasi k_nr = (1 - Φ_F) / τ dan cek k_r + k_nr = 1/τ.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika Φ = 0,60 dan τ = 3,0 ns, maka k_r = 2,0 × 10^8 s^-1 dan k_nr = 1,33 × 10^8 s^-1. Latihan: Hitung k_r dan k_nr bila Φ = 0,25 dan τ = 2,0 ns. Kunci: k_r = 1,25 × 10^8 s^-1; k_nr = 3,75 × 10^8 s^-1.</p>
@@ -2950,7 +2950,7 @@
   <p>Keterampilan inti fotofisika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Uji penguasaan Bab 3. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 18.</p>
+  <p>Uji penguasaan Bab 3. Sumber rujukan: sintesis latihan kuantitatif lintas bab dari Lakowicz (2006), Bab 1, 4, 8, 10, dan 13, serta Murphy &amp; Davidson (2012/2013), Bab 6.</p>
 
   </details>
 
@@ -2973,7 +2973,7 @@
   <p>Pengerjaan kuantitatif Stern-Volmer memastikan konstanta afinitas sensor oksigen atau obat dihitung benar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan rumus baku terkait: F_0/F = 1 + K_SV [Q]; k_q = K_SV / τ_0; Cek kesamaan F_0/F dengan τ_0/τ. Evaluasi satuan sebelum substitusi.</p>
+  <p>Langkah: (1) evaluasi K_SV = (F_0/F - 1) / [Q], (2) hitung k_q = K_SV / τ_0, (3) bandingkan F_0/F dengan τ_0/τ untuk uji statik vs dinamik.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Bila τ_0 = 4,0 ns dan K_SV = 40 M^-1, maka k_q = 40 / (4 × 10^-9) = 1,0 × 10^10 M^-1 s^-1 (batas difusi). Latihan: Jika F_0/F = 2,5 pada [Q] = 0,05 M, hitung K_SV. Kunci: 30 M^-1.</p>
@@ -2982,7 +2982,7 @@
   <p>Uji penguasaan Bab 4.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Relevan untuk riset sensor kimia. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 18.</p>
+  <p>Relevan untuk riset sensor kimia. Sumber rujukan: sintesis latihan kuantitatif lintas bab dari Lakowicz (2006), Bab 1, 4, 8, 10, dan 13, serta Murphy &amp; Davidson (2012/2013), Bab 6.</p>
 
   </details>
 
@@ -3005,7 +3005,7 @@
   <p>Rumus pangkat seperenam mudah dihitung bila dipraktikkan langsung pada angka pasangan pewarna standar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan rumus baku terkait: E = 1 - τ_DA / τ_D; r = R_0 [(1 - E) / E]^(1/6); Evaluasi kepekaan paling tinggi di sekitar r = R_0. Evaluasi satuan sebelum substitusi.</p>
+  <p>Langkah: (1) hitung E = 1 - τ_DA / τ_D, (2) evaluasi rasio (1 - E)/E, (3) tarik akar pangkat enam dan kalikan R_0 untuk memperoleh jarak r.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk pasangan Cy3-Cy5 (R_0 = 5,4 nm) dengan E = 0,50, r = 5,4 nm. Bila E = 0,20, (1-E)/E = 4 ⇒ r = 5,4 × 4^(1/6) = 6,80 nm. Latihan: Hitung r bila E = 0,80 dan R_0 = 5,4 nm. Kunci: 4,29 nm.</p>
@@ -3014,7 +3014,7 @@
   <p>Uji penguasaan Bab 5.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat vital analisis biofisika. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 18.</p>
+  <p>Alat vital analisis biofisika. Sumber rujukan: sintesis latihan kuantitatif lintas bab dari Lakowicz (2006), Bab 1, 4, 8, 10, dan 13, serta Murphy &amp; Davidson (2012/2013), Bab 6.</p>
 
   </details>
 
@@ -3037,7 +3037,7 @@
   <p>Dua perhitungan pendek ini sering muncul pada rancangan mikroskop dan uji ikatan protein.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan rumus baku terkait: d = 0,61 λ / NA; r = (I_∥ - I_⊥)/(I_∥ + 2 I_⊥); θ = τ / (r_0/r - 1). Evaluasi satuan sebelum substitusi.</p>
+  <p>Langkah: (1) hitung batas resolusi d = 0,61 λ / NA, (2) evaluasi r = (I_∥ - I_⊥)/(I_∥ + 2 I_⊥), (3) selesaikan θ = τ / (r_0/r - 1).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada λ = 600 nm dan NA = 1,20, d = 305 nm. Bila r_0 = 0,40, r = 0,20, dan τ = 4 ns, maka θ = 4 / (2 - 1) = 4,0 ns. Latihan: Hitung d untuk λ = 500 nm dan NA = 1,25. Kunci: 244 nm.</p>
@@ -3046,7 +3046,7 @@
   <p>Uji penguasaan Bab 9 &amp; 11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 18. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 18.</p>
+  <p>Menutup Bab 18. Sumber rujukan: sintesis latihan kuantitatif lintas bab dari Lakowicz (2006), Bab 1, 4, 8, 10, dan 13, serta Murphy &amp; Davidson (2012/2013), Bab 6.</p>
 
   </details>
 
@@ -3085,7 +3085,7 @@
   <p>Aplikasi pemantauan lingkungan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi AAS Buku 47 untuk polutan organik. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 19; Lakowicz (2006).</p>
+  <p>Melengkapi AAS Buku 47 untuk polutan organik. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Bab 10 (aplikasi material dan lingkungan); Lakowicz (2006), Bab 1-3.</p>
 
   </details>
 
@@ -3117,7 +3117,7 @@
   <p>Tinjauan singkat industri optoelektronik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan relevansi luas di dunia teknologi. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 19; Lakowicz (2006).</p>
+  <p>Menunjukkan relevansi luas di dunia teknologi. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Bab 10 (aplikasi material dan lingkungan); Lakowicz (2006), Bab 1-3.</p>
 
   </details>
 
@@ -3149,7 +3149,7 @@
   <p>Contoh visual mudah dipahami.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menegaskan prinsip Stokes shift. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 19; Lakowicz (2006).</p>
+  <p>Menegaskan prinsip Stokes shift. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Bab 10 (aplikasi material dan lingkungan); Lakowicz (2006), Bab 1-3.</p>
 
   </details>
 
@@ -3181,7 +3181,7 @@
   <p>Aplikasi praktis sehari-hari.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup ragam pemanfaatan non-biologis. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 19; Lakowicz (2006).</p>
+  <p>Menutup ragam pemanfaatan non-biologis. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Bab 10 (aplikasi material dan lingkungan); Lakowicz (2006), Bab 1-3.</p>
 
   </details>
 
@@ -3213,7 +3213,7 @@
   <p>Menutup Bab 19.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan sintesis penutup Buku 49. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Molecular Fluorescence, 2nd ed. (ISBN 978-3-527-32837-6), topik bab 19; Lakowicz (2006).</p>
+  <p>Menyiapkan sintesis penutup Buku 49. Sumber rujukan: Valeur &amp; Berberan-Santos (2012/2013), Bab 10 (aplikasi material dan lingkungan); Lakowicz (2006), Bab 1-3.</p>
 
   </details>
 
@@ -3252,7 +3252,7 @@
   <p>Rangkuman utama buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyimpulkan keutuhan konsep. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 20.</p>
+  <p>Menyimpulkan keutuhan konsep. Sumber rujukan: sintesis lintas bab dari Lakowicz (2006), Valeur &amp; Berberan-Santos (2012/2013), dan Murphy &amp; Davidson (2012/2013); jembatan internal seri Stepping-Stone.</p>
 
   </details>
 
@@ -3284,7 +3284,7 @@
   <p>Sintesis praktis laboratorium.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Bermanfaat bagi peneliti pemula. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 20.</p>
+  <p>Bermanfaat bagi peneliti pemula. Sumber rujukan: sintesis lintas bab dari Lakowicz (2006), Valeur &amp; Berberan-Santos (2012/2013), dan Murphy &amp; Davidson (2012/2013); jembatan internal seri Stepping-Stone.</p>
 
   </details>
 
@@ -3316,7 +3316,7 @@
   <p>Mematuhi batas cakupan resmi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Integritas struktural seri buku. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 20.</p>
+  <p>Integritas struktural seri buku. Sumber rujukan: sintesis lintas bab dari Lakowicz (2006), Valeur &amp; Berberan-Santos (2012/2013), dan Murphy &amp; Davidson (2012/2013); jembatan internal seri Stepping-Stone.</p>
 
   </details>
 
@@ -3348,7 +3348,7 @@
   <p>Sintesis akhir kelompok spektroskopi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup rangkaian Buku 47-49. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 20.</p>
+  <p>Menutup rangkaian Buku 47-49. Sumber rujukan: sintesis lintas bab dari Lakowicz (2006), Valeur &amp; Berberan-Santos (2012/2013), dan Murphy &amp; Davidson (2012/2013); jembatan internal seri Stepping-Stone.</p>
 
   </details>
 
@@ -3380,7 +3380,7 @@
   <p>Penutup resmi Blueprint Buku 49.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Penanda selesainya ketiga buku putaran ini. Sumber rujukan: Lakowicz (2006), Principles of Fluorescence Spectroscopy, 3rd ed. (ISBN 978-0-387-31278-1), topik bab 20.</p>
+  <p>Penanda selesainya ketiga buku putaran ini. Sumber rujukan: sintesis lintas bab dari Lakowicz (2006), Valeur &amp; Berberan-Santos (2012/2013), dan Murphy &amp; Davidson (2012/2013); jembatan internal seri Stepping-Stone.</p>
 
   </details>
 
