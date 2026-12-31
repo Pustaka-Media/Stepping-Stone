@@ -661,7 +661,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>(1) Tulis f(theta) = f_0 + 3 f_1 cos(theta); (2) hitung kuadrat modulus f f*; (3) evaluasi rasio dsigma(0)/dsigma(pi).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika k = 1 fm^-1, delta_0 = 45 derajat, delta_1 = 15 derajat, maka f_0 = 0,5+0,5i dan 3 f_1 = 0,75 cos(15)e^(15i) = ... (suku maju lebih besar dari mundur). Latihan: Jika hanya ada gelombang-s (l=0), bagaimana distribusi sudutnya? Jawaban: Isotropik sempurna di semua theta.</p>
+  <p>Contoh: Jika k = 1 fm^-1, delta_0 = 45 derajat, delta_1 = 15 derajat, maka f_0 = 0,5+0,5i dan 3 f_1 = 3 sin(15 derajat) e^(i 15 derajat) = 0,750 + 0,201i fm, sehingga f(0) = f_0 + 3 f_1 = 1,250 + 0,701i fm (dsigma/dOmega(0) = 2,05 fm^2/sr) dan f(pi) = f_0 - 3 f_1 = -0,250 + 0,299i fm (dsigma/dOmega(pi) = 0,152 fm^2/sr). Latihan: Jika hanya ada gelombang-s (l=0), bagaimana distribusi sudutnya? Jawaban: Isotropik sempurna di semua theta.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas interferensi orde tinggi s-d-f secara panjang.</p>
   <h4>Keterkaitan</h4>
@@ -1038,7 +1038,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>(1) Evaluasi j_1(ka) dan n_1(ka); (2) gunakan tan(delta_1) = j_1(ka)/n_1(ka) untuk bola keras; (3) cek limit kecil -(ka)^3/3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada bola keras k a = 0,50, j_1(0,5) = 0,1625 dan n_1(0,5) = -3,971 sehingga delta_1 = -0,0409 rad (mendekati limit -(0,5)^3/3 = -0,0417 rad). Latihan: Berapa kontribusi sigma_1 terhadap sigma_tot pada k = 1 fm^-1 dan delta_1 = -0,0409 rad? Jawaban: (12pi)(0,00167) = 0,063 fm^2.</p>
+  <p>Contoh: Pada bola keras k a = 0,50, j_1(0,5) = 0,1625 dan n_1(0,5) = -4,469 sehingga tan(delta_1) = -0,03637 dan delta_1 = -0,0364 rad (mendekati limit -(0,5)^3/3 = -0,0417 rad). Latihan: Berapa kontribusi sigma_1 terhadap sigma_tot pada k = 1 fm^-1 dan delta_1 = -0,0364 rad? Jawaban: (12pi)(0,00132) = 0,050 fm^2.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kopling spin-orbit p_1/2 dan p_3/2 di bab ini (dibahas di Bab 17.B).</p>
   <h4>Keterkaitan</h4>
@@ -1053,13 +1053,13 @@
   <h4>Tujuan</h4>
   <p>Menggabungkan gelombang-s dan gelombang-p untuk memetakan pola distribusi sudut dsigma/dOmega.</p>
   <h4>Poin bahasan</h4>
-  <p>Evaluasi eksak delta_0 = -1,0 rad dan delta_1 = -0,245 rad; pemetaan theta = 0, 90, 180 derajat.</p>
+  <p>Evaluasi eksak delta_0 = -1,0 rad dan delta_1 = -0,2146 rad; pemetaan theta = 0, 90, 180 derajat.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>f(theta) = f_0 + 3 f_1 cos(theta); sigma_tot = (4pi/k^2)[sin^2 delta_0 + 3 sin^2 delta_1].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>(1) Hitung f_0 dan f_1 kompleks; (2) evaluasi |f(0)|^2 dan |f(pi)|^2; (3) bandingkan rasio maju/mundur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada k a = 1,0, sin^2(delta_0) = 0,7081 dan 3 sin^2(delta_1) = 0,1765 sehingga sigma_tot = 4pi(0,8846)/k^2 = 11,12 a^2 (turun dari 12,57 a^2 pada k a -&gt; 0). Latihan: Hitung kontribusi persentase gelombang-p terhadap sigma_tot di k a = 1,0. Jawaban: 0,1765/0,8846 = 20,0%.</p>
+  <p>Contoh: Pada k a = 1,0, sin^2(delta_0) = 0,7081 dan 3 sin^2(delta_1) = 0,1361 sehingga sigma_tot = 4pi(0,8442)/k^2 = 10,61 a^2 (turun dari 12,57 a^2 pada k a -&gt; 0). Latihan: Hitung kontribusi persentase gelombang-p terhadap sigma_tot di k a = 1,0. Jawaban: 0,1361/0,8442 = 16,1%.</p>
   <h4>Batas Cakupan</h4>
   <p>Konvergensi untuk k a &gt; 5 sebaiknya memakai komputasi numerik.</p>
   <h4>Keterkaitan</h4>
@@ -1321,7 +1321,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>(1) Hitung parameter energi rendah 2 mu V_0 a^2 / hbar^2; (2) hitung parameter energi tinggi V_0 a / (hbar v); (3) pastikan salah satunya &lt;&lt; 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Elektron pada potensial V_0 = 5 eV, a = 0,1 nm memberi 2m V_0 a^2 / hbar^2 = 0,131 &lt;&lt; 1 sehingga Born valid bahkan di energi rendah. Latihan: Jika V_0 dinaikkan menjadi 50 eV, berapa energi kinetik E minimal agar Born energi tinggi tetap baik? Jawaban: Jauh di atas (50 x 0,1/0,2) ~ 200 eV.</p>
+  <p>Contoh: Elektron pada potensial V_0 = 0,30 eV, a = 0,1 nm (1 A) memberi 2m V_0 a^2 / hbar^2 = 0,2625 x 0,30 x 1^2 = 0,0788 &lt;&lt; 1 sehingga Born valid bahkan di energi rendah. Latihan: Jika V_0 dinaikkan menjadi 50 eV (a = 0,1 nm), berapa energi kinetik E minimal agar syarat Born energi tinggi E &gt;&gt; m V_0^2 a^2 / (2 hbar^2) terpenuhi? Jawaban: E &gt;&gt; (1/4)(0,2625)(50)^2 = 164 eV (misalnya di atas 1,6 keV).</p>
   <h4>Batas Cakupan</h4>
   <p>Metode eikonal dan Born kedua diuraikan di Bab 13.</p>
   <h4>Keterkaitan</h4>
@@ -1452,7 +1452,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>(1) Hitung kerapatan elektron |psi_100|^2; (2) tentukan F(q) = 1/(1 + q^2 a_0^2 / 4)^2; (3) kalikan dengan amplitudo Coulomb [Z - F(q)].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada q = 0, [1 - F(0)] = 0 membatalkan singularitas Coulomb sehingga dsigma/dOmega berhingga (4 a_0^2 = 0,0112 nm^2/sr)! Latihan: Apa terjadi saat q a_0 &gt;&gt; 1? Jawaban: F(q) -&gt; 0 sehingga mendekati hamburan Rutherford murni pada inti proton.</p>
+  <p>Contoh: Pada q = 0, [1 - F(0)] = 0 membatalkan singularitas Coulomb sehingga f_B1(0) = -a_0 dan dsigma/dOmega(0) berhingga sebesar a_0^2 = 0,00280 nm^2/sr (2,80 x 10^7 b/sr). Latihan: Apa terjadi saat q a_0 &gt;&gt; 1? Jawaban: F(q) -&gt; 0 sehingga mendekati hamburan Rutherford murni pada inti proton.</p>
   <h4>Batas Cakupan</h4>
   <p>Efek pertukaran elektron proyektil dan elektron atom diabaikan di energi tinggi.</p>
   <h4>Keterkaitan</h4>
