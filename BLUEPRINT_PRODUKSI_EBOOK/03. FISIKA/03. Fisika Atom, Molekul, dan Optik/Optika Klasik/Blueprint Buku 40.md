@@ -1,2098 +1,3300 @@
-<h1>Optika Fourier: Transformasi Fourier Optik dan Spatial Filtering</h1>
+<h1>Blueprint Buku 40: Optika Fourier dan Pengolahan Sinyal Optik</h1>
+
+- **Bidang:** 03. FISIKA
+- **Cabang:** 03. Fisika Atom, Molekul, dan Optik
+- **Rumpun:** Optika Klasik
+- **Nomor Slot:** 142 (Tab 03 Baris 149)
+- **Judul Kerja:** Optika Fourier dan Pengolahan Sinyal Optik: Dari Transformasi Spasial ke Sistem 4f
+- **Bahasa:** Bahasa Indonesia baku (EYD V)
+- **Sasaran Pembaca:** Mahasiswa tingkat lanjut fisika/teknik elektro, peneliti fotonika, serta insinyur optika terapan yang membutuhkan jembatan matematis sekaligus desain eksperimen meja optik sistem 4f.
+- **Prasyarat:** Kalkulus vektor dan transformasi Fourier kontinu, elektromagnetisme dasar, serta optika geometri dan gelombang dasar.
+- **Sumber Primer Otoritatif:**
+  - **[S1]** Goodman, J. W. (2017). *Introduction to Fourier Optics* (4th ed.). Macmillan Learning. ISBN `978-1-319-11916-4`. https://www.macmillanlearning.com/college/us/product/Introduction-to-Fourier-Optics/p/1319119166
+  - **[S2]** Saleh, B. E. A., &amp; Teich, M. C. (2019). *Fundamentals of Photonics* (3rd ed., 2-Volume Set). Wiley. ISBN `978-1-119-50687-4`. https://www.wiley.com/en-us/shop/general-physics/fundamentals-of-photonics-2-volume-set-3rd-edition-p-9781119750819
+  - **[S3]** Hecht, E. (2017). *Optics* (5th ed.). Pearson. ISBN `978-0-13-397722-6`. https://www.pearson.com/en-us/subject-catalog/p/optics/P200000006793/9780137526420
+  - **[S4]** Born, M., &amp; Wolf, E. (2019). *Principles of Optics* (7th ed., 60th Anniversary Edition). Cambridge University Press. ISBN `978-1-108-47743-7`. https://www.cambridge.org/gb/universitypress/subjects/physics/optics-optoelectronics-and-photonics/principles-optics-60th-anniversary-edition-7th-edition
+
+<h2>Ringkasan Eksekutif</h2>
+
+Buku ini menyusun perjalanan konseptual dan praktis dari representasi frekuensi spasial medan skalar hingga perancangan, penyaringan spasial, korelasi optik, serta kalibrasi meja optik sistem 4f. Seluruh penurunan matematis berakar pada sumber primer terverifikasi [S1]–[S4] dengan contoh numerik terhitung pada setiap subbab.
 
 <h2>Daftar Bab Buku 40</h2>
 
-<p><strong>Batas Cakupan:</strong> Bidang fokus sebagai bidang Fourier; Fourier transform lensa; spatial filtering untuk edge detection dan pola. TIDAK membahas pengolahan sinyal digital (di luar 12 bidang: bidang 08 ILMU KOMPUTER). Topik perekaman interferometrik dan rekonstruksi hologram dibahas terpisah pada <em>Blueprint Buku 41.md</em> (Holografi: Rekaman dan Rekonstruksi Gelombang).</p>
-
-<p><strong>Daftar Pustaka Utama:</strong></p>
-<ul>
-<li><strong>[S1]</strong> Goodman, J. W. (2017). <em>Introduction to Fourier Optics</em> (4th ed.). Macmillan Learning. ISBN 978-1-319-11916-4. <a href="https://www.macmillanlearning.com/college/us/product/Introduction-to-Fourier-Optics/p/1319119166">https://www.macmillanlearning.com/college/us/product/Introduction-to-Fourier-Optics/p/1319119166</a></li>
-<li><strong>[S2]</strong> Saleh, B. E. A., &amp; Teich, M. C. (2019). <em>Fundamentals of Photonics</em> (3rd ed., 2-Volume Set). Wiley. ISBN 978-1-119-50687-4. <a href="https://www.wiley.com/en-us/shop/general-physics/fundamentals-of-photonics-2-volume-set-3rd-edition-p-9781119750819">https://www.wiley.com/en-us/shop/general-physics/fundamentals-of-photonics-2-volume-set-3rd-edition-p-9781119750819</a></li>
-<li><strong>[S3]</strong> Hecht, E. (2017). <em>Optics</em> (5th ed.). Pearson. ISBN 978-0-13-397722-6. <a href="https://www.pearson.com/en-us/subject-catalog/p/optics/P200000006793/9780137526420">https://www.pearson.com/en-us/subject-catalog/p/optics/P200000006793/9780137526420</a></li>
-<li><strong>[S4]</strong> Born, M., &amp; Wolf, E. (2019). <em>Principles of Optics</em> (7th ed., 60th Anniversary Edition). Cambridge University Press. ISBN 978-1-108-47743-7. <a href="https://www.cambridge.org/gb/universitypress/subjects/physics/optics-optoelectronics-and-photonics/principles-optics-60th-anniversary-edition-7th-edition">https://www.cambridge.org/gb/universitypress/subjects/physics/optics-optoelectronics-and-photonics/principles-optics-60th-anniversary-edition-7th-edition</a></li>
-</ul>
+Terdiri atas 18 bab dan 95 subbab dengan variasi kepadatan 5–6 subbab per bab. Bagian I (Bab 1–6) membangun fondasi transformasi Fourier 2D, difraksi skalar, spektrum sudut, Fresnel, dan Fraunhofer. Bagian II (Bab 7–12) membahas transformasi Fourier oleh lensa, arsitektur 4f, penyaringan spasial, fasa kontras Zernike, dan optika schlieren. Bagian III (Bab 13–18) mencakup pencitraan kisi Abbe/Talbot, korelasi optik VanderLugt dan JTC, pengolahan citra inkoheren/hibrida, modulator cahaya spasial (SLM), efek aberasi dan apodisasi, hingga prosedur kalibrasi eksperimen meja optik.
 
 <details>
 <summary><h2>Bab 1: Fondasi Medan Optik dan Representasi Frekuensi Spasial</h2></summary>
-<p><strong>Catatan:</strong> Bab ini meletakkan dasar matematis dan fisis transformasi Fourier dua dimensi untuk medan gelombang optik monokromatik pada bidang transversal (x, y) sesuai formulasi Goodman [S1] dan Saleh &amp; Teich [S2], tanpa masuk ke algoritma pengolahan sinyal digital.</p>
-  <details>
-  <summary><h3>A. Gelombang Bidang dan Bilangan Gelombang Transversal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 1.A: gelombang bidang monokromatik (fondasi medan optik dan representasi frekuensi spasial).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca membandingkan gelombang bidang monokromatik pada gelombang bidang dan bilangan gelombang transversal dengan ketelitian numerik [S3].</p>
-  <h4>Poin bahasan</h4>
-  <p>Aspek gelombang bidang dan bilangan gelombang transversal; ekspresi fx = sin θx / λ; tinjauan λ = 632,8 nm; dampak cos θz.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kuantitas terukur λ = 632,8 nm mengikuti standar [S2] ([S3]) untuk kajian gelombang bidang dan bilangan gelombang transversal.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap hitung: susun medan awal terkait gelombang bidang dan bilangan gelombang transversal, terapkan fx = sin θx / λ, lalu evaluasi cos θz.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gelombang bidang He-Ne (λ = 632,8 nm) datang pada sudut θx = 10,0° terhadap sumbu z. Frekuensi spasial dihitung sebagai fx = sin(10,0°) / (0,0006328 mm) = 274,4 siklus/mm. Kunci jawaban: 274,4 siklus/mm (periode transversal Λx = 3,64 µm).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Uraian hanya meliputi gelombang bidang monokromatik pada optik koheren/parsial kontinu. Kecuali rekonstruksi hologram (Buku 41).</p>
-  <h4>Keterkaitan</h4>
-  <p>Fondasi awal menuju 1.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan tipikal muncul ketika parameter λ = 632,8 nm ditafsirkan tanpa memperhatikan cos θz pada konteks gelombang bidang dan bilangan gelombang transversal ([S2]).</p>
-  </details>
-  <details>
-  <summary><h3>B. Transformasi Fourier Dua Dimensi untuk Medan Kompleks</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 1.B: integrasi spektrum spasial U(x,y) ke A(fx,fy) (fondasi medan optik dan representasi frekuensi spasial).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menurunkan integrasi spektrum spasial U(x,y) ke A(fx,fy) pada transformasi fourier dua dimensi untuk medan kompleks pada rezim paraksial [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Konsep dasar integrasi spektrum spasial U(x,y) ke A(fx,fy); formulasi ∫∫ U(x,y) e^(-i2π(fx x + fy y)) dx dy; batas parameter fx, fy (siklus/mm); kaitan inversi Fourier.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi kerja fx, fy (siklus/mm) mengikuti standar [S3] ([S4]) untuk kajian transformasi fourier dua dimensi untuk medan kompleks.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Skema penentuan: susun medan awal terkait transformasi fourier dua dimensi untuk medan kompleks, terapkan ∫∫ U(x,y) e^(-i2π(fx x + fy y)) dx dy, lalu evaluasi inversi Fourier.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Komponen spektrum spasial fx = 50 siklus/mm diterangi cahaya λ = 532 nm. Sudut propagasi terkait memenuhi sin θx = fx·λ = 50 × 0,000532 = 0,0266, sehingga θx = 1,52°. Kunci jawaban: periode spasial 20,0 µm dan sudut difraksi 1,52°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Analisis difokuskan ke integrasi spektrum spasial U(x,y) ke A(fx,fy) pada optik koheren/parsial kontinu. Pencetakan hologram dibahas di Buku 41.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 1.A ke 1.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekurangtelitian lazim terjadi jika parameter fx, fy (siklus/mm) ditafsirkan tanpa memperhatikan inversi Fourier pada konteks transformasi fourier dua dimensi untuk medan kompleks ([S3]).</p>
-  </details>
-  <details>
-  <summary><h3>C. Teorema Pergeseran, Penskalaan, dan Konvolusi Spasial</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 1.C: sifat linearitas dan konvolusi pada optika linier (fondasi medan optik dan representasi frekuensi spasial).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengevaluasi sifat linearitas dan konvolusi pada optika linier pada teorema pergeseran, penskalaan, dan konvolusi spasial guna perancangan bangku optik [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip teorema pergeseran, penskalaan, dan konvolusi spasial; persamaan kerja F{U(x/a,y/b)} = |ab| A(afx,bfy); satuan a, b faktor skala; implikasi teorema Parseval.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Variabel kunci a, b faktor skala mengikuti standar [S4] ([S1]) untuk kajian teorema pergeseran, penskalaan, dan konvolusi spasial.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rangkaian analisis: susun medan awal terkait teorema pergeseran, penskalaan, dan konvolusi spasial, terapkan F{U(x/a,y/b)} = |ab| A(afx,bfy), lalu evaluasi teorema Parseval.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Apertur celah satu dimensi memiliki lebar w = 0,15 mm. Nol pertama transformasi Fourier sinc(w·fx) terletak pada fx = 1/w = 6,67 siklus/mm. Kunci jawaban: posisi nol pertama fx = 6,67 siklus/mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan terfokus pada sifat linearitas dan konvolusi pada optika linier pada optik koheren/parsial kontinu. Aspek mikroelektronika tidak dibahas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 1.B ke 1.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Bias perhitungan sering timbul saat parameter a, b faktor skala ditafsirkan tanpa memperhatikan teorema Parseval pada konteks teorema pergeseran, penskalaan, dan konvolusi spasial ([S4]).</p>
-  </details>
-  <details>
-  <summary><h3>D. Konsep Sistem Linier Invarian-Pergeseran (LSI) Optik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 1.D: respon impuls h(x,y) dan fungsi alih H(fx,fy) (fondasi medan optik dan representasi frekuensi spasial).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengkuantifikasi respon impuls h(x,y) dan fungsi alih H(fx,fy) pada konsep sistem linier invarian-pergeseran (lsi) optik memakai pendekatan skalar [S1].</p>
-  <h4>Poin bahasan</h4>
-  <p>Uraian respon impuls h(x,y) dan fungsi alih H(fx,fy); struktur Uo = Ui * h; peran h(x,y) PSF; pengecekan superposisi koheren.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Konvensi penulisan h(x,y) PSF mengikuti standar [S1] ([S2]) untuk kajian konsep sistem linier invarian-pergeseran (lsi) optik.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Metode pemecahan: susun medan awal terkait konsep sistem linier invarian-pergeseran (lsi) optik, terapkan Uo = Ui * h, lalu evaluasi superposisi koheren.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Apertur celah satu dimensi memiliki lebar w = 0,20 mm. Nol pertama transformasi Fourier sinc(w·fx) terletak pada fx = 1/w = 5,00 siklus/mm. Kunci jawaban: posisi nol pertama fx = 5,00 siklus/mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang bahasan berhenti di respon impuls h(x,y) dan fungsi alih H(fx,fy) pada optik koheren/parsial kontinu. Algoritma citra komputer dikecualikan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 1.C ke 1.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan kerap terjadi saat parameter h(x,y) PSF ditafsirkan tanpa memperhatikan superposisi koheren pada konteks konsep sistem linier invarian-pergeseran (lsi) optik ([S1]).</p>
-  </details>
-  <details>
-  <summary><h3>E. Fungsi Khusus: Rect, Circ, Comb, dan Fungsi Dirac</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 1.E: representasi apertur bukaan optik standar (fondasi medan optik dan representasi frekuensi spasial).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca memodelkan representasi apertur bukaan optik standar pada fungsi khusus: rect, circ, comb, dan fungsi dirac untuk verifikasi laboratorium [S3].</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi representasi apertur bukaan optik standar; bentuk F{rect(x/w)} = |w| sinc(w fx); makna rect(x/w), circ(r/R); relasi terhadap fungsi Bessel J1.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Besaran inti rect(x/w), circ(r/R) mengikuti standar [S2] ([S3]) untuk kajian fungsi khusus: rect, circ, comb, dan fungsi dirac.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Alur kerja: susun medan awal terkait fungsi khusus: rect, circ, comb, dan fungsi dirac, terapkan F{rect(x/w)} = |w| sinc(w fx), lalu evaluasi fungsi Bessel J1.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Apertur celah satu dimensi memiliki lebar w = 0,25 mm. Nol pertama transformasi Fourier sinc(w·fx) terletak pada fx = 1/w = 4,00 siklus/mm. Kunci jawaban: posisi nol pertama fx = 4,00 siklus/mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Topik dibatasi khusus representasi apertur bukaan optik standar pada optik koheren/parsial kontinu. Di luar domain DSP elektronik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan 1.D ke Bab 2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Salah tafsir sering berawal dari parameter rect(x/w), circ(r/R) ditafsirkan tanpa memperhatikan fungsi Bessel J1 pada konteks fungsi khusus: rect, circ, comb, dan fungsi dirac ([S2]).</p>
-  </details>
+
+<strong>Catatan:</strong> Membangun bahasa matematis transformasi Fourier dua dimensi bagi medan skalar monokromatik pada bidang transversal (x, y) merujuk Goodman [S1] dan Saleh &amp; Teich [S2], tanpa masuk ke algoritma DSP digital.
+
+<details>
+<summary><h3>A. Gelombang Bidang dan Bilangan Gelombang Transversal</h3></summary>
+
+<p>Menghubungkan sudut rambat gelombang bidang miring dengan frekuensi spasial transversal.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menurunkan pasangan (fx, fy) dari arah gelombang bidang monokromatik dan memetakan periode spasial Λx sesuai [S1] Bab 2.</p>
+
+<h4>Poin bahasan</h4>
+<p>Persamaan gelombang bidang U(x,y,z) = A exp[i(kx x + ky y + kz z)]; identitas kx = 2π fx = k cos α; relasi Λx = 1/fx; batas fx² + fy² ≤ 1/λ².</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>α, β arah kosinus terhadap sumbu x, y; fx = α/λ (siklus/m); fy = β/λ (siklus/m); k = 2π/λ (rad/m); λ panjang gelombang vakum [S1], [S2].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Hitung k = 2π/λ; tentukan α = sin θx untuk kemiringan murni di bidang xz; hitung fx = α/λ; verifikasi kz = √(k² − kx² − ky²) bernilai riil.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Laser He-Ne (λ = 632,8 nm) merambat miring θx = 12,0° di bidang xz. Frekuensi spasial fx = sin(12,0°)/632,8×10⁻⁶ mm = 328,6 siklus/mm dan periode transversal Λx = 3,04 µm. Latihan: hitung fx bila θx = 6,0°. Kunci jawaban: 165,2 siklus/mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Hanya untuk medium homogen isotropik linier bebas rugi. Efek polarisasi vektor dibahas di buku elektromagnetisme terpisah.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menjadi dasar definisi spektrum sudut Bab 3 dan peta bidang fokus Bab 7.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Menulis fx = k sin θx alih-alih (sin θx)/λ, sehingga melenceng sebesar faktor 2π [S1].</p>
+
+</details>
+
+<details>
+<summary><h3>B. Transformasi Fourier Dua Dimensi untuk Medan Kompleks</h3></summary>
+
+<p>Mengurai distribusi medan kompleks U(x,y) ke dalam superposisi harmonik spasial A(fx,fy).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca merumuskan integral Fourier maju dan invers 2D serta memahami syarat keterintegralan energi terbatas [S1] Bab 2.</p>
+
+<h4>Poin bahasan</h4>
+<p>Definisi integral Fourier 2D; syarat Dirichlet dan kelas fungsi energi terhingga; simetri Hermitian untuk medan bernilai riil; pemisahan variabel (separable).</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>U(x,y) amplitudo kompleks (V/m); F{U} = A(fx,fy) spektrum spasial (V·m); variabel konjugat (x, fx) dan (y, fy) tanpa faktor 2π pada inti eksponen [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Identifikasi apakah U(x,y) = Ux(x)Uy(y) dapat dipisahkan; hitung ∫Ux(x)e^(−i2πfxx)dx; kalikan hasil untuk komponen y; cek Parseval ∬|U|² = ∬|A|².</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Apertur Gauss 1D U(x) = exp(−π(x/w)²) dengan w = 0,40 mm menghasilkan spektrum A(fx) = w exp(−π(w·fx)²). Pada fx = 1/w = 2,50 siklus/mm, amplitudo turun menjadi exp(−π) = 0,0432. Latihan: tentukan nilai fx saat |A(fx)|/A(0) = e^(−1). Kunci jawaban: fx = 1/(w√π) = 1,41 siklus/mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Mengasumsikan medan terdefinisi kontinu di bidang R². Diskretisasi FFT berada pada ranah bidang 08 (Ilmu Komputer).</p>
+
+<h4>Keterkaitan</h4>
+<p>Memakai konsep frekuensi spasial 1.A; dipakai langsung untuk sifat penskalaan 1.C.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Memakai konvensi frekuensi sudut ωx tanpa menyesuaikan faktor normalisasi 1/(2π)² pada transformasi invers [S1].</p>
+
+</details>
+
+<details>
+<summary><h3>C. Teorema Pergeseran, Penskalaan, dan Konvolusi Spasial</h3></summary>
+
+<p>Menerapkan aljabar Fourier guna mempercepat analisis apertur tergeser dan diperbesar.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca membuktikan dan memakai teorema geser, skala, dan konvolusi 2D pada transformasi medan optik [S1], [S2].</p>
+
+<h4>Poin bahasan</h4>
+<p>Teorema pergeseran U(x−x0,y−y0) ↔ e^(−i2π(fxx0+fyy0)) A; penskalaan U(ax,by); teorema konvolusi F{g*h} = G·H; teorema Parseval untuk konservasi daya.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>x0, y0 pergeseran lateral (m); a, b faktor skala nir-dimensi; tanda * untuk konvolusi 2D; P = ∬|U|² dx dy daya optik total [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Ganti variabel u = ax−x0 dalam integral Fourier; pisahkan faktor fasa linier di luar integral; terapkan |a·b|⁻¹ pada amplitudo; verifikasi satuan hasil.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Celah selebar w1 = 0,20 mm diperkecil menjadi w2 = 0,08 mm (faktor skala a = w1/w2 = 2,50). Lobus utama spektrum melebar 2,50×: nol pertama bergeser dari 1/w1 = 5,00 siklus/mm menjadi 1/w2 = 12,50 siklus/mm. Latihan: bila celah digeser x0 = 0,50 mm, hitung beda fasa di fx = 4,00 siklus/mm. Kunci jawaban: −2π(0,50)(4,00) = −4π rad (setara 0 rad).</p>
+
+<h4>Batas Cakupan</h4>
+<p>Sifat konvolusi hanya berlaku untuk sistem linier invarian-pergeseran; tidak berlaku pada aberasi luar-sumbu berat.</p>
+
+<h4>Keterkaitan</h4>
+<p>Memperluas 1.B menuju pemodelan sistem optik LSI di subbab 1.D.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Melupakan faktor 1/|ab| di depan spektrum saat memperkecil bukaan sehingga total energi Parseval tidak lestari.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Konsep Sistem Linier Invarian-Pergeseran (LSI) Optik</h3></summary>
+
+<p>Memandang instrumen optik sebagai operator linier ber-PSF seragam pada bidang citra.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca memodelkan keluaran optik koheren sebagai konvolusi medan masukan dengan respon impuls h(x,y) menurut [S1], [S2].</p>
+
+<h4>Poin bahasan</h4>
+<p>Superposisi linier; invarian-pergeseran ruang (isoplanatisme); hubungan respon impuls h(x,y) (PSF) dan fungsi alih H(fx,fy) = F{h}; kondisi bidang isoplanatik.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Ui medan masukan; Uo medan keluaran; h(x,y) respon impuls titik (PSF amplitudo); H(fx,fy) fungsi alih amplitudo (ATF) [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Uji linearitas L{c1U1+c2U2}; uji invarian geser L{δ(x−ξ,y−η)} = h(x−ξ,y−η); hitung H = F{h}; prediksi keluaran Uo = F⁻¹{H·F{Ui}}.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah sistem LSI koheren memiliki fungsi alih persegi ideal H(fx) = rect(fx/2fc) dengan fc = 80,0 siklus/mm. Sinyal uji periodik dengan f1 = 50,0 siklus/mm diteruskan utuh (|H| = 1,00), sedangkan harmonik kedua f2 = 100,0 siklus/mm terpotong (|H| = 0,00). Latihan: berapa periode kisi terkecil yang masih lolos? Kunci jawaban: Λmin = 1/fc = 12,50 µm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Berlaku pada patch isoplanatik di mana aberasi tidak berubah terhadap posisi objek.</p>
+
+<h4>Keterkaitan</h4>
+<p>Mendasari analisis ATF/OTF di Bab 15 dan sintesis filter 4f di Bab 8.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mencampuradukkan fungsi alih amplitudo (koheren) dengan autokorelasi pupil (inkoheren) [S1].</p>
+
+</details>
+
+<details>
+<summary><h3>E. Fungsi Khusus: Rect, Circ, Comb, dan Fungsi Dirac</h3></summary>
+
+<p>Menyediakan pustaka fungsi ringkas untuk menggambarkan celah, lubang bundar, dan kisi.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca memanipulasi pasangan Fourier rect↔sinc, circ↔jinc (Bessel J1), dan comb↔comb dalam analisis bukaan [S1], [S3].</p>
+
+<h4>Poin bahasan</h4>
+<p>Definisi rect(x), circ(r), δ(x,y), comb(x); transformasi sinc(u) = sin(πu)/(πu); pasangan Hankel circ(r/R) ↔ R J1(2πRρ)/ρ; sifat sifting δ.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>r = √(x²+y²) jari-jari ruang; ρ = √(fx²+fy²) frekuensi radial; J1 fungsi Bessel jenis pertama orde satu; sinc ternormalisasi sin(πu)/(πu) [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Tuliskan geometri bukaan dalam rect atau circ ter-skala; terapkan tabel pasangan Fourier; gunakan sifat penskalaan 1.C; periksa batas nilai di ρ→0.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Bukaan lingkaran berjari-jari R = 1,50 mm dideskripsikan oleh circ(r/R). Nihil pertama spektrum jinc muncul pada 2πRρ1 = 3,8317 rad, sehingga ρ1 = 3,8317/(2π×1,50 mm) = 0,407 siklus/mm. Latihan: tentukan ρ1 bila diameter digandakan (R = 3,00 mm). Kunci jawaban: 0,203 siklus/mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Pasangan ideal mengabaikan ketebalan tepi fisik bukaan logam dan pantulan dinding tepi.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menjadi kamus simbolik bagi difraksi Fraunhofer Bab 5 dan masker filter Bab 10.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Menghilangkan faktor π pada definisi sinc sehingga posisi minimum difraksi meleset sebesar faktor π.</p>
+
+</details>
+
 </details>
 
 <details>
 <summary><h2>Bab 2: Teori Difraksi Skalar: Huygens-Fresnel dan Rayleigh-Sommerfeld</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menurunkan integral difraksi skalar dari persamaan Helmholtz dan kondisi batas Sommerfeld [S1], [S4] untuk menghubungkan distribusi medan di bidang apertur ke bidang pengamatan.</p>
-  <details>
-  <summary><h3>A. Dari Persamaan Maxwell ke Persamaan Helmholtz Skalar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 2.A: pendekatan skalar untuk media homogen isotropik (teori difraksi skalar).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca merumuskan pendekatan skalar untuk media homogen isotropik pada dari persamaan maxwell ke persamaan helmholtz skalar selaras literatur [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Konsep dasar pendekatan skalar untuk media homogen isotropik; formulasi ∇²U + k²U = 0; batas parameter k = 2π/λ; kaitan asumsi apertur besar.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Koordinat analitis k = 2π/λ mengikuti standar [S3] ([S4]) untuk kajian dari persamaan maxwell ke persamaan helmholtz skalar.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Mekanisme kalkulasi: susun medan awal terkait dari persamaan maxwell ke persamaan helmholtz skalar, terapkan ∇²U + k²U = 0, lalu evaluasi asumsi apertur besar.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Bukaan optik berdiameter d = 100,0 µm disinari pada λ = 632,8 nm dan diamati pada z = 10 mm. Bilangan gelombang k = 2π/λ = 9,929 rad/µm, sedangkan rasio bukaan terhadap panjang gelombang adalah d/λ = 158,0. Kunci jawaban: k = 9,929 rad/µm; rasio d/λ = 158,0.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Materi terarah ke pendekatan skalar untuk media homogen isotropik pada optik koheren/parsial kontinu. Tanpa membahas FFT diskret (bidang 08).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari Bab 1 menuju 2.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Ketidaktepatan lazim terlihat bila parameter k = 2π/λ ditafsirkan tanpa memperhatikan asumsi apertur besar pada konteks dari persamaan maxwell ke persamaan helmholtz skalar ([S3]).</p>
-  </details>
-  <details>
-  <summary><h3>B. Teorema Green dan Integral Difraksi Kirchhoff</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 2.B: formulasi integral permukaan tertutup di sekitar titik pengamatan (teori difraksi skalar).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca membandingkan formulasi integral permukaan tertutup di sekitar titik pengamatan pada teorema green dan integral difraksi kirchhoff memakai pendekatan skalar [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip teorema green dan integral difraksi kirchhoff; persamaan kerja U(P) = (1/4π)∬ (U ∂G/∂n - G ∂U/∂n) dS; satuan r01, n satuan; implikasi inkonsistensi syarat batas.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kuantitas terukur r01, n satuan mengikuti standar [S4] ([S1]) untuk kajian teorema green dan integral difraksi kirchhoff.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap hitung: susun medan awal terkait teorema green dan integral difraksi kirchhoff, terapkan U(P) = (1/4π)∬ (U ∂G/∂n - G ∂U/∂n) dS, lalu evaluasi inkonsistensi syarat batas.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Bukaan optik berdiameter d = 50,0 µm disinari pada λ = 532,0 nm dan diamati pada z = 20 mm. Bilangan gelombang k = 2π/λ = 11,810 rad/µm, sedangkan rasio bukaan terhadap panjang gelombang adalah d/λ = 94,0. Kunci jawaban: k = 11,810 rad/µm; rasio d/λ = 94,0.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Uraian hanya meliputi formulasi integral permukaan tertutup di sekitar titik pengamatan pada optik koheren/parsial kontinu. Tidak masuk ke teori kuantum medan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 2.A ke 2.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan tipikal muncul ketika parameter r01, n satuan ditafsirkan tanpa memperhatikan inkonsistensi syarat batas pada konteks teorema green dan integral difraksi kirchhoff ([S4]).</p>
-  </details>
-  <details>
-  <summary><h3>C. Solusi Rayleigh-Sommerfeld Tipe I dan II</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 2.C: penghapusan inkonsistensi syarat batas dengan fungsi Green ganjil (teori difraksi skalar).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menurunkan penghapusan inkonsistensi syarat batas dengan fungsi Green ganjil pada solusi rayleigh-sommerfeld tipe i dan ii sesuai kerangka [S1].</p>
-  <h4>Poin bahasan</h4>
-  <p>Uraian penghapusan inkonsistensi syarat batas dengan fungsi Green ganjil; struktur U(x,y) = (1/iλ)∬ U(ξ,η) (e^(ikr)/r) cos θ dξ dη; peran G_- = e^(ikr)/r - e^(ikr')/r'; pengecekan faktor kemiringan cos θ.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi kerja G_- = e^(ikr)/r - e^(ikr')/r' mengikuti standar [S1] ([S2]) untuk kajian solusi rayleigh-sommerfeld tipe i dan ii.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Skema penentuan: susun medan awal terkait solusi rayleigh-sommerfeld tipe i dan ii, terapkan U(x,y) = (1/iλ)∬ U(ξ,η) (e^(ikr)/r) cos θ dξ dη, lalu evaluasi faktor kemiringan cos θ.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Bukaan optik berdiameter d = 20,0 µm disinari pada λ = 632,8 nm dan diamati pada z = 30 mm. Bilangan gelombang k = 2π/λ = 9,929 rad/µm, sedangkan rasio bukaan terhadap panjang gelombang adalah d/λ = 31,6. Kunci jawaban: k = 9,929 rad/µm; rasio d/λ = 31,6.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Analisis difokuskan ke penghapusan inkonsistensi syarat batas dengan fungsi Green ganjil pada optik koheren/parsial kontinu. Pemrosesan piksel digital diserahkan ke Informatika.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 2.B ke 2.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekurangtelitian lazim terjadi jika parameter G_- = e^(ikr)/r - e^(ikr')/r' ditafsirkan tanpa memperhatikan faktor kemiringan cos θ pada konteks solusi rayleigh-sommerfeld tipe i dan ii ([S1]).</p>
-  </details>
-  <details>
-  <summary><h3>D. Prinsip Huygens-Fresnel sebagai Batas Jarak Jauh</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 2.D: reduksi Rayleigh-Sommerfeld untuk r ≫ λ (teori difraksi skalar).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengevaluasi reduksi Rayleigh-Sommerfeld untuk r ≫ λ pada prinsip huygens-fresnel sebagai batas jarak jauh mengacu konvensi [S2] dan [S3].</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi reduksi Rayleigh-Sommerfeld untuk r ≫ λ; bentuk e^(ikr)/r dengan faktor obliquity; makna r ≫ λ; relasi terhadap gelombang sferis sekunder.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Variabel kunci r ≫ λ mengikuti standar [S2] ([S3]) untuk kajian prinsip huygens-fresnel sebagai batas jarak jauh.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rangkaian analisis: susun medan awal terkait prinsip huygens-fresnel sebagai batas jarak jauh, terapkan e^(ikr)/r dengan faktor obliquity, lalu evaluasi gelombang sferis sekunder.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Bukaan optik berdiameter d = 10,0 µm disinari pada λ = 589,0 nm dan diamati pada z = 40 mm. Bilangan gelombang k = 2π/λ = 10,668 rad/µm, sedangkan rasio bukaan terhadap panjang gelombang adalah d/λ = 17,0. Kunci jawaban: k = 10,668 rad/µm; rasio d/λ = 17,0.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan terfokus pada reduksi Rayleigh-Sommerfeld untuk r ≫ λ pada optik koheren/parsial kontinu. Kecuali rekonstruksi hologram (Buku 41).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 2.C ke 2.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Bias perhitungan sering timbul saat parameter r ≫ λ ditafsirkan tanpa memperhatikan gelombang sferis sekunder pada konteks prinsip huygens-fresnel sebagai batas jarak jauh ([S2]).</p>
-  </details>
-  <details>
-  <summary><h3>E. Perbandingan Validitas Teori Kirchhoff dan Rayleigh-Sommerfeld</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 2.E: evaluasi galat pada jarak dekat terhadap λ (teori difraksi skalar).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengkuantifikasi evaluasi galat pada jarak dekat terhadap λ pada perbandingan validitas teori kirchhoff dan rayleigh-sommerfeld dengan ketelitian numerik [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Aspek perbandingan validitas teori kirchhoff dan rayleigh-sommerfeld; ekspresi selisih faktor kemiringan (1+cos θ)/2 vs cos θ; tinjauan z/λ; dampak zona dekat vs jauh.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Konvensi penulisan z/λ mengikuti standar [S3] ([S4]) untuk kajian perbandingan validitas teori kirchhoff dan rayleigh-sommerfeld.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Metode pemecahan: susun medan awal terkait perbandingan validitas teori kirchhoff dan rayleigh-sommerfeld, terapkan selisih faktor kemiringan (1+cos θ)/2 vs cos θ, lalu evaluasi zona dekat vs jauh.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Bukaan optik berdiameter d = 5,0 µm disinari pada λ = 632,8 nm dan diamati pada z = 50 mm. Bilangan gelombang k = 2π/λ = 9,929 rad/µm, sedangkan rasio bukaan terhadap panjang gelombang adalah d/λ = 7,9. Kunci jawaban: k = 9,929 rad/µm; rasio d/λ = 7,9.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang bahasan berhenti di evaluasi galat pada jarak dekat terhadap λ pada optik koheren/parsial kontinu. Pencetakan hologram dibahas di Buku 41.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 2.D ke 2.F.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan kerap terjadi saat parameter z/λ ditafsirkan tanpa memperhatikan zona dekat vs jauh pada konteks perbandingan validitas teori kirchhoff dan rayleigh-sommerfeld ([S3]).</p>
-  </details>
-  <details>
-  <summary><h3>F. Keterbatasan Teori Skalar dan Pengaruh Polarisasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 2.F: indikasi perlunya teori vektor pada bukaan sub-panjang gelombang (teori difraksi skalar).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca memodelkan indikasi perlunya teori vektor pada bukaan sub-panjang gelombang pada keterbatasan teori skalar dan pengaruh polarisasi dalam satuan SI baku [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Konsep dasar indikasi perlunya teori vektor pada bukaan sub-panjang gelombang; formulasi batas validitas skalar; batas parameter d/λ &lt; 1; kaitan transisi ke efek vektor.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Besaran inti d/λ &lt; 1 mengikuti standar [S4] ([S1]) untuk kajian keterbatasan teori skalar dan pengaruh polarisasi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Alur kerja: susun medan awal terkait keterbatasan teori skalar dan pengaruh polarisasi, terapkan batas validitas skalar, lalu evaluasi transisi ke efek vektor.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Bukaan optik berdiameter d = 0,3 µm disinari pada λ = 400,0 nm dan diamati pada z = 60 mm. Bilangan gelombang k = 2π/λ = 15,708 rad/µm, sedangkan rasio bukaan terhadap panjang gelombang adalah d/λ = 0,7. Kunci jawaban: k = 15,708 rad/µm; rasio d/λ = 0,7.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Topik dibatasi khusus indikasi perlunya teori vektor pada bukaan sub-panjang gelombang pada optik koheren/parsial kontinu. Aspek mikroelektronika tidak dibahas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan 2.E ke Bab 3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Salah tafsir sering berawal dari parameter d/λ &lt; 1 ditafsirkan tanpa memperhatikan transisi ke efek vektor pada konteks keterbatasan teori skalar dan pengaruh polarisasi ([S4]).</p>
-  </details>
+
+<strong>Catatan:</strong> Menurunkan integral difraksi ruang bebas dari persamaan Helmholtz dan teorema Green mengacu Goodman [S1] serta Born &amp; Wolf [S4].
+
+<details>
+<summary><h3>A. Dari Persamaan Maxwell ke Persamaan Helmholtz Skalar</h3></summary>
+
+<p>Mereduksi sistem persamaan vektor menjadi satu persamaan skalar bagi komponen medan.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menjelaskan asumsi medium homogen isotropik yang memungkinkan penurunan persamaan Helmholtz skalar [S1], [S4].</p>
+
+<h4>Poin bahasan</h4>
+<p>Persamaan gelombang vektor untuk E dan B; syarat ∇ε = 0; penggantian waktu monokromatik e^(−iωt); terpisahnya komponen Ex, Ey, Ez.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>∇² operator Laplacian 3D; k = 2πn/λ bilangan gelombang medium; n indeks bias; ω = 2πν frekuensi sudut optik [S4].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Mulai dari ∇×(∇×E) = −μ0ε ∂²E/∂t²; gunakan identitas ∇(∇·E)−∇²E; asumsikan ∇·E = 0 di ruang bebas; substitusikan E = U(r)e^(−iωt).</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Dalam kaca BK7 (n = 1,515) untuk laser λ0 = 632,8 nm, panjang gelombang medium λ = 632,8/1,515 = 417,7 nm dan bilangan gelombang k = 2π/λ = 15,04 rad/µm. Latihan: hitung k di vakum (n = 1,000). Kunci jawaban: 9,93 rad/µm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Tidak sah di dekat batas dielektrik tajam atau struktur logam sub-panjang gelombang.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menjadi titik awal penurunan integral Kirchhoff pada subbab 2.B.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengabaikan faktor indeks bias n pada k ketika gelombang merambat dalam media padat atau cair [S4].</p>
+
+</details>
+
+<details>
+<summary><h3>B. Teorema Green dan Integral Difraksi Kirchhoff</h3></summary>
+
+<p>Menyusun solusi nilai-batas medan optik di dalam volume tertutup.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menerapkan teorema Green kedua dengan fungsi Green sferis bebas untuk menurunkan rumus Kirchhoff [S4] Bab 8.</p>
+
+<h4>Poin bahasan</h4>
+<p>Teorema Green ∭(U∇²G − G∇²U)dV = ∬(U∂G/∂n − G∂U/∂n)dS; fungsi Green G = e^(ikr)/r; syarat radiasi Sommerfeld di tak hingga; kondisi batas Kirchhoff.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>G(r01) = exp(ikr01)/r01 fungsi Green ruang bebas; r01 jarak titik bukaan P1 ke pengamat P0; n normal luar permukaan [S4].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Pilih permukaan S tertutup berisi bukaan Σ dan setengah bola besar R→∞; keluarkan singularitas di P0 memakai bola kecil ε→0; terapkan syarat Sommerfeld.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Gelombang sferis pada λ = 532 nm diamati di r01 = 25,0 mm dari sumber titik. Faktor fasa k·r01 = (2π/0,000532)×25,0 = 295.262 rad; besar penurunan amplitudo geometris 1/r01 = 40,0 m⁻¹. Latihan: hitung penurunan intensitas relatif saat r01 naik dari 25 mm ke 50 mm. Kunci jawaban: 1/4 (25,0%).</p>
+
+<h4>Batas Cakupan</h4>
+<p>Kondisi batas Kirchhoff (U dan ∂U/∂n sekaligus nol di layar gelap) secara matematis tidak konsisten, walau akurat pada jarak jauh.</p>
+
+<h4>Keterkaitan</h4>
+<p>Diperbaiki secara ketat oleh formulasi Rayleigh-Sommerfeld pada subbab 2.C.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mencampuradukkan arah normal dalam dan luar permukaan sehingga tanda integral Kirchhoff terbalik.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Solusi Rayleigh-Sommerfeld Tipe I dan II</h3></summary>
+
+<p>Menghilangkan inkonsistensi syarat batas Kirchhoff dengan metode bayangan cermin.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menurunkan integral Rayleigh-Sommerfeld I memakai fungsi Green antisimetris G− [S1] Bab 3.</p>
+
+<h4>Poin bahasan</h4>
+<p>Metode cermin P0 terhadap layar datar; G− = e^(ikr01)/r01 − e^(ikr01')/r01' sehingga G− = 0 di layar; kemunculan faktor kemiringan cos(n,r01).</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>U(x,y) medan keluaran; U(ξ,η) medan di layar Σ; θ sudut antara r01 dan normal z; G− fungsi Green Dirichlet [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Letakkan titik bayangan P0' simetris terhadap z = 0; evaluasi ∂G−/∂n di layar; gunakan pendekatan kr01 ≫ 1 untuk menyederhanakan suku 1/(ikr01).</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pada titik pengamatan dengan sudut kemiringan θ = 30,0° terhadap normal layar, faktor obliquity Rayleigh-Sommerfeld I bernilai cos(30,0°) = 0,8660, sedangkan faktor Kirchhoff (1+cos 30°)/2 = 0,9330 (selisih 7,7%). Latihan: evaluasi kedua faktor pada θ = 0°. Kunci jawaban: keduanya tepat 1,0000.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Berlaku ketat untuk layar datar tak hingga; tidak memperhitungkan arus permukaan tepi pada celah sangat sempit.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menurunkan prinsip Huygens-Fresnel pada subbab 2.D.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Menganggap faktor obliquity dapat diabaikan pada sudut lebar di atas 45°.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Prinsip Huygens-Fresnel sebagai Batas Jarak Jauh</h3></summary>
+
+<p>Mereduksi Rayleigh-Sommerfeld menjadi penjumlahan wavelet sekunder.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca membuktikan bentuk standar integral Huygens-Fresnel beserta pergeseran fasa π/2 melalui faktor 1/(iλ) [S1], [S3].</p>
+
+<h4>Poin bahasan</h4>
+<p>Makna fisis faktor 1/(iλ); pergeseran fasa −π/2 relatif terhadap gelombang primer; superposisi wavelet sferis; hubungan dengan jarak jauh r01 ≫ λ.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>1/(iλ) = exp(−iπ/2)/λ faktor normalisasi amplitudo dan fasa wavelet sekunder; r01 = √[(x−ξ)²+(y−η)²+z²] [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Tarik faktor 1/(iλ) keluar integral Rayleigh-Sommerfeld I; nyatakan cos θ = z/r01; gunakan batas r01 ≫ λ untuk membuang suku 1/r01².</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk layar difraksi pada λ = 589 nm (garis D natrium) dan jarak z = 10,0 cm, faktor amplitudo 1/(λz) = 1/(589×10⁻⁹×0,10) = 16.977.929 m⁻². Geseran fasa awal dari 1/i adalah −π/2 rad (−90°). Latihan: hitung rasio z/λ pada kasus ini. Kunci jawaban: 169.779 panjang gelombang.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Tidak akurat dalam zona sub-panjang gelombang (z ≲ beberapa λ) di mana suku medan dekat dominan.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menjadi dasar penghampiran Fresnel Bab 4 dan Fraunhofer Bab 5.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Menulis faktor normalisasi sebagai 1/λ tanpa −i sehingga posisi fasa sumbu utama meleset seperempat periode.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Perbandingan Validitas Teori Kirchhoff dan Rayleigh-Sommerfeld</h3></summary>
+
+<p>Menilai kesepakatan dan penyimpangan kedua teori pada berbagai jarak pengamatan.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca membandingkan hasil numerik faktor kemiringan Kirchhoff dan Rayleigh-Sommerfeld I/II terhadap rasio z/λ [S1], [S4].</p>
+
+<h4>Poin bahasan</h4>
+<p>Faktor obliquity (1+cos θ)/2 vs cos θ vs 1; kesamaan pada sudut paraksial kecil; selisih penting di pinggir apertur dan sudut besar.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>θ = arctan(r⊥/z) sudut kemiringan sinar; K_K = (1+cos θ)/2; K_RS1 = cos θ; K_RS2 = 1 [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Tetapkan jari-jari bukaan a dan jarak z; hitung θmax = arctan(a/z); evaluasi K_K, K_RS1, K_RS2; hitung selisih relatif (K_K − K_RS1)/K_RS1.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pada pengamatan sudut lebar θ = 60,0°, K_RS1 = cos(60°) = 0,500, K_K = (1+0,500)/2 = 0,750, dan K_RS2 = 1,000. Di sudut paraksial θ = 10,0°, K_RS1 = 0,9848 dan K_K = 0,9924 (selisih hanya 0,77%). Latihan: berapa θ saat K_RS1 = 0,900? Kunci jawaban: 25,8°.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Perbandingan berfokus pada teori skalar; tidak melibatkan simulasi FDTD vektor.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menegaskan alasan mengapa sistem optika Fourier paraksial dapat memakai faktor kemiringan ≈ 1.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Menganggap solusi Kirchhoff keliru pada seluruh rezim optika padahal keduanya sepakat ketat pada sudut kecil.</p>
+
+</details>
+
+<details>
+<summary><h3>F. Keterbatasan Teori Skalar dan Pengaruh Polarisasi</h3></summary>
+
+<p>Menetapkan batas bawah ukuran bukaan ketika efek vektor tidak boleh diabaikan.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menentukan kapan rasio ukuran bukaan terhadap panjang gelombang d/λ memaksa peralihan ke teori difraksi vektor [S4].</p>
+
+<h4>Poin bahasan</h4>
+<p>Kopling medan tepi pada bukaan logam; ketergantungan transmisi pada polarisasi TE vs TM; kriteria praktis d ≫ λ untuk validitas skalar.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>d diameter atau lebar celah (m); rasio d/λ tak berdimensi; polarisasi TE (E sejajar celah) dan TM (E tegak lurus celah) [S4].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Hitung d/λ; jika d/λ ≥ 10 dan pengamatan berjarak z ≫ λ, teori skalar memadai; jika d/λ < 2, laporkan kebutuhan solusi Maxwell vektor.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Celah mikroskopik berlebar d = 0,30 µm disinari cahaya biru λ = 400 nm = 0,40 µm. Rasio tepat d/λ = 0,30/0,40 = 0,75 (kurang dari 1,00), sehingga teori skalar gagal dan polarisasi TE/TM harus diperhitungkan. Latihan: berapa lebar celah minimum agar d/λ = 10 pada λ = 400 nm? Kunci jawaban: 4,00 µm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Hanya menetapkan batas validitas teori skalar; perhitungan FDTD/RCWA vektor berada di luar buku ini.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menutup Bab 2 dan memberi peringatan sebelum masuk ke spektrum sudut Bab 3.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Menerapkan rumus celah tunggal Fraunhofer pada kisi sub-panjang gelombang (nano-grating) lalu berharap hasil akurat.</p>
+
+</details>
+
 </details>
 
 <details>
 <summary><h2>Bab 3: Spektrum Sudut Gelombang Bidang (Angular Spectrum)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan metode propagasi gelombang berbasis dekomposisi bidang menjadi gelombang bidang miring sesuai Goodman [S1] dan Born &amp; Wolf [S4], termasuk gelombang evanescent.</p>
-  <details>
-  <summary><h3>A. Dekomposisi Spektrum Sudut di Bidang z = 0</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 3.A: pemetaan amplitudo bidang ke arah kosinus α, β (spektrum sudut gelombang bidang (angular spectrum)).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca memetakan pemetaan amplitudo bidang ke arah kosinus α, β pada dekomposisi spektrum sudut di bidang z = 0 sesuai kerangka [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip dekomposisi spektrum sudut di bidang z = 0; persamaan kerja A(fx,fy;0) = F{U(x,y;0)}; satuan α = λfx, β = λfy; implikasi frekuensi spasial.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Simbol fisis α = λfx, β = λfy mengikuti standar [S4] ([S1]) untuk kajian dekomposisi spektrum sudut di bidang z = 0.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah baku: susun medan awal terkait dekomposisi spektrum sudut di bidang z = 0, terapkan A(fx,fy;0) = F{U(x,y;0)}, lalu evaluasi frekuensi spasial.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada λ = 632,8 nm (batas propagasi fc = 1/λ = 1.580,3 siklus/mm), komponen fx = 200,0 siklus/mm memiliki γ = √(1 - (λfx)²) = 0,9920. Kunci jawaban: mode merambat (propagating) dengan cosinus arah γ = 0,9920.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Kajian hanya mengupas pemetaan amplitudo bidang ke arah kosinus α, β pada optik koheren/parsial kontinu. Aspek mikroelektronika tidak dibahas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari Bab 2 menuju 3.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Penyimpangan hasil kerap disebabkan parameter α = λfx, β = λfy ditafsirkan tanpa memperhatikan frekuensi spasial pada konteks dekomposisi spektrum sudut di bidang z = 0 ([S4]).</p>
-  </details>
-  <details>
-  <summary><h3>B. Fungsi Alih Ruang Bebas H(fx,fy;z)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 3.B: solusi persamaan Helmholtz di domain frekuensi (spektrum sudut gelombang bidang (angular spectrum)).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca merumuskan solusi persamaan Helmholtz di domain frekuensi pada fungsi alih ruang bebas h(fx,fy;z) berbasis bukti analitis [S1].</p>
-  <h4>Poin bahasan</h4>
-  <p>Uraian solusi persamaan Helmholtz di domain frekuensi; struktur H(fx,fy;z) = exp(i2π z/λ √(1-(λfx)²-(λfy)²)); peran γ = √(1-(λfx)²-(λfy)²); pengecekan fasa propagasi.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Koordinat analitis γ = √(1-(λfx)²-(λfy)²) mengikuti standar [S1] ([S2]) untuk kajian fungsi alih ruang bebas h(fx,fy;z).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Mekanisme kalkulasi: susun medan awal terkait fungsi alih ruang bebas h(fx,fy;z), terapkan H(fx,fy;z) = exp(i2π z/λ √(1-(λfx)²-(λfy)²)), lalu evaluasi fasa propagasi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada λ = 532,0 nm (batas propagasi fc = 1/λ = 1.879,7 siklus/mm), komponen fx = 400,0 siklus/mm memiliki γ = √(1 - (λfx)²) = 0,9771. Kunci jawaban: mode merambat (propagating) dengan cosinus arah γ = 0,9771.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Materi terarah ke solusi persamaan Helmholtz di domain frekuensi pada optik koheren/parsial kontinu. Algoritma citra komputer dikecualikan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 3.A ke 3.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Ketidaktepatan lazim terlihat bila parameter γ = √(1-(λfx)²-(λfy)²) ditafsirkan tanpa memperhatikan fasa propagasi pada konteks fungsi alih ruang bebas h(fx,fy;z) ([S1]).</p>
-  </details>
-  <details>
-  <summary><h3>C. Gelombang Propagasi vs Gelombang Evanescent</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 3.C: batas frekuensi potong fc = 1/λ pada ruang bebas (spektrum sudut gelombang bidang (angular spectrum)).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca membandingkan batas frekuensi potong fc = 1/λ pada ruang bebas pada gelombang propagasi vs gelombang evanescent dengan ketelitian numerik [S3].</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi batas frekuensi potong fc = 1/λ pada ruang bebas; bentuk κ = 2π√(fx²+fy²-1/λ²); makna fx² + fy² &gt; 1/λ²; relasi terhadap peluruhan eksponensial.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kuantitas terukur fx² + fy² &gt; 1/λ² mengikuti standar [S2] ([S3]) untuk kajian gelombang propagasi vs gelombang evanescent.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap hitung: susun medan awal terkait gelombang propagasi vs gelombang evanescent, terapkan κ = 2π√(fx²+fy²-1/λ²), lalu evaluasi peluruhan eksponensial.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada λ = 632,8 nm (fc = 1.580,3 siklus/mm), komponen evanescent fx = 1.896,3 siklus/mm mempunyai konstanta peluruhan κ = 2π√(fx²-fc²) = 6,586 rad/µm. Panjang peluruhan amplitudo δ = 1/κ = 151,8 nm. Kunci jawaban: mode evanescent dengan δ = 151,8 nm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Uraian hanya meliputi batas frekuensi potong fc = 1/λ pada ruang bebas pada optik koheren/parsial kontinu. Di luar domain DSP elektronik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 3.B ke 3.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan tipikal muncul ketika parameter fx² + fy² &gt; 1/λ² ditafsirkan tanpa memperhatikan peluruhan eksponensial pada konteks gelombang propagasi vs gelombang evanescent ([S2]).</p>
-  </details>
-  <details>
-  <summary><h3>D. Panjang Peluruhan Evanescent dan Batas Resolusi Klasik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 3.D: hubungan batas difraksi dengan hilangnya komponen evanescent (spektrum sudut gelombang bidang (angular spectrum)).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menurunkan hubungan batas difraksi dengan hilangnya komponen evanescent pada panjang peluruhan evanescent dan batas resolusi klasik pada rezim paraksial [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Aspek panjang peluruhan evanescent dan batas resolusi klasik; ekspresi I(z) ∝ exp(-2κz); tinjauan δ = 1/κ; dampak kedalaman penetrasi.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi kerja δ = 1/κ mengikuti standar [S3] ([S4]) untuk kajian panjang peluruhan evanescent dan batas resolusi klasik.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Skema penentuan: susun medan awal terkait panjang peluruhan evanescent dan batas resolusi klasik, terapkan I(z) ∝ exp(-2κz), lalu evaluasi kedalaman penetrasi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada λ = 532,0 nm (fc = 1.879,7 siklus/mm), komponen evanescent fx = 2.255,6 siklus/mm mempunyai konstanta peluruhan κ = 2π√(fx²-fc²) = 7,834 rad/µm. Panjang peluruhan amplitudo δ = 1/κ = 127,6 nm. Kunci jawaban: mode evanescent dengan δ = 127,6 nm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Analisis difokuskan ke hubungan batas difraksi dengan hilangnya komponen evanescent pada optik koheren/parsial kontinu. Tanpa membahas FFT diskret (bidang 08).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 3.C ke 3.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekurangtelitian lazim terjadi jika parameter δ = 1/κ ditafsirkan tanpa memperhatikan kedalaman penetrasi pada konteks panjang peluruhan evanescent dan batas resolusi klasik ([S3]).</p>
-  </details>
-  <details>
-  <summary><h3>E. Pengaruh Apertur Terbatas pada Spektrum Sudut</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 3.E: konvolusi spektrum dengan transformasi Fourier jendela (spektrum sudut gelombang bidang (angular spectrum)).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengevaluasi konvolusi spektrum dengan transformasi Fourier jendela pada pengaruh apertur terbatas pada spektrum sudut guna perancangan bangku optik [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Konsep dasar konvolusi spektrum dengan transformasi Fourier jendela; formulasi A_terbatas = A * F{W}; batas parameter W(x,y) jendela; kaitan kebocoran spektral.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Variabel kunci W(x,y) jendela mengikuti standar [S4] ([S1]) untuk kajian pengaruh apertur terbatas pada spektrum sudut.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rangkaian analisis: susun medan awal terkait pengaruh apertur terbatas pada spektrum sudut, terapkan A_terbatas = A * F{W}, lalu evaluasi kebocoran spektral.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada λ = 632,8 nm (fc = 1.580,3 siklus/mm), komponen evanescent fx = 1.896,3 siklus/mm mempunyai konstanta peluruhan κ = 2π√(fx²-fc²) = 6,586 rad/µm. Panjang peluruhan amplitudo δ = 1/κ = 151,8 nm. Kunci jawaban: mode evanescent dengan δ = 151,8 nm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan terfokus pada konvolusi spektrum dengan transformasi Fourier jendela pada optik koheren/parsial kontinu. Tidak masuk ke teori kuantum medan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan 3.D ke Bab 4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Bias perhitungan sering timbul saat parameter W(x,y) jendela ditafsirkan tanpa memperhatikan kebocoran spektral pada konteks pengaruh apertur terbatas pada spektrum sudut ([S4]).</p>
-  </details>
+
+<strong>Catatan:</strong> Menguraikan propagasi gelombang ruang bebas sebagai penyaringan fasa di domain frekuensi spasial mengacu Goodman [S1] Bab 3 dan Born &amp; Wolf [S4].
+
+<details>
+<summary><h3>A. Dekomposisi Spektrum Sudut di Bidang z = 0</h3></summary>
+
+<p>Mengubah medan awal menjadi gelombang bidang miring.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca memetakan A(fx,fy;0) ke arah kosinus (α, β, γ) gelombang bidang [S1] Bab 3.</p>
+
+<h4>Poin bahasan</h4>
+<p>Kesetaraan α = λfx, β = λfy; syarat ortogonalitas gelombang bidang; integral invers propagasi.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>A(fx,fy;0) = F{U(x,y;0)}; α, β arah kosinus transversal; γ = √(1−α²−β²) [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Hitung Fourier 2D dari U(x,y;0); bagi sumbu dengan 1/λ untuk α, β; pisahkan α²+β² ≤ 1.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pada λ = 632,8 nm, fx = 300 siklus/mm dan fy = 400 siklus/mm memberi α = 0,1898, β = 0,2531, γ = 0,9486. Latihan: hitung sudut θ = arccos(γ). Kunci jawaban: 18,45°.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Bidang awal bebas sumber (z = 0⁺) di ruang homogen.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menyiapkan H(fx,fy;z) di 3.B.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Menyamakan spektrum sudut dengan intensitas |U|².</p>
+
+</details>
+
+<details>
+<summary><h3>B. Fungsi Alih Ruang Bebas H(fx,fy;z)</h3></summary>
+
+<p>Propagasi z sebagai perkalian fasa di domain frekuensi.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menurunkan H(fx,fy;z) dari persamaan Helmholtz [S1] Bab 3.</p>
+
+<h4>Poin bahasan</h4>
+<p>ODE d²A/dz² + (2π/λ)²(1−λ²fx²−λ²fy²)A = 0; syarat radiasi +z; faktor eksponensial fasa.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>H(fx,fy;z) = exp[i(2πz/λ)√(1−(λfx)²−(λfy)²)]; z jarak aksial (m) [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Substitusi U = F⁻¹{A} ke Helmholtz; selesaikan ODE; pilih akar positif +z.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pada λ = 532 nm, z = 10,0 µm, selisih fasa antara sumbu (fx = 0) dan fx = 600 siklus/mm ialah Δφ = 6,18 rad. Latihan: berapa Δφ jika z = 20,0 µm? Kunci jawaban: 12,36 rad.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Sah pada semua sudut selama teori skalar berlaku.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menurunkan Fresnel Bab 4 lewat ekspansi √(1−u).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Memilih tanda negatif pada eksponen propagasi maju.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Gelombang Propagasi vs Gelombang Evanescent</h3></summary>
+
+<p>Memisahkan mode pembawa daya dari mode peluruh cepat.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menentukan fc = 1/λ dan mengelompokkan mode berdasarkan fx²+fy² [S1], [S4].</p>
+
+<h4>Poin bahasan</h4>
+<p>Lingkaran unit α²+β² = 1; perubahan γ menjadi imajiner murni; sifat reaktif evanescent.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>fc = 1/λ (siklus/m); κ = 2π√(fx²+fy²−1/λ²) (m⁻¹) [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Bandingkan ρ = √(fx²+fy²) terhadap fc; ρ ≤ fc → |H| = 1; ρ > fc → |H| = exp(−κz).</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pada λ = 632,8 nm (fc = 1.580,3 siklus/mm), fx = 2.000 siklus/mm memiliki κ = 7,70 rad/µm. Latihan: hitung |H| di z = 0,50 µm. Kunci jawaban: 0,0213.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Evanescent tidak mencapai detektor jauh tanpa alat medan dekat.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menjelaskan batas resolusi klasik 3.D.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengharapkan detail < λ/2 tertangkap lensa medan jauh.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Panjang Peluruhan Evanescent dan Batas Resolusi Klasik</h3></summary>
+
+<p>Mengukur kedalaman penetrasi mode medan dekat.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung δ = 1/κ dan δI = 1/(2κ) serta maknanya bagi batas Abbe [S1], [S2].</p>
+
+<h4>Poin bahasan</h4>
+<p>Peluruhan amplitudo vs intensitas; relasi Λ < λ; asal mula batas difraksi λ/2.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>δ = 1/κ (m); δI = δ/2 (m); Λ = 1/fx (m) [S2].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Masukkan fx = 1/Λ ke κ; hitung δ = 1/κ dan bandingkan terhadap jarak kerja z.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Kisi sangat halus Λ = 250 nm pada λ = 532 nm memiliki fx = 4,00 siklus/µm, κ = 22,18 rad/µm, δ = 45,1 nm (intensitas jatuh 1/e setiap 22,5 nm). Latihan: rasio z/δ pada z = 1,0 mm? Kunci jawaban: ≈ 22.185.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Tidak membahas plasmon permukaan atau super-resolusi fluoresensi.</p>
+
+<h4>Keterkaitan</h4>
+<p>Mendasari frekuensi potong pencitraan Bab 15.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Menyamakan δ amplitudo dengan δI intensitas.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Pengaruh Apertur Terbatas pada Spektrum Sudut</h3></summary>
+
+<p>Pelebaran spektrum oleh jendela pengamatan hingga.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung pelebaran lobus utama Δfx = 1/D akibat konvolusi jendela W(x,y) [S1].</p>
+
+<h4>Poin bahasan</h4>
+<p>Perkalian ruang ↔ konvolusi frekuensi; kebocoran spektral; hubungan ukuran bukaan D dan divergensi.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>W(x,y) jendela; D lebar celah (m); Δθ = λ/D (rad) [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Modelkan apertur rect(x/D); konvolusikan spektrum dengan D sinc(D fx); hitung Δθ.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Gelombang bidang λ = 632,8 nm melewati celah D = 2,00 mm. Spektrum δ(fx) melebar menjadi sinc dengan setengah lebar Δfx = 0,50 siklus/mm (Δθ = 0,316 mrad). Latihan: hitung Δθ bila D = 0,50 mm. Kunci jawaban: 1,266 mrad.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Hanya jendela biner; apodisasi dibahas di Bab 9.D.</p>
+
+<h4>Keterkaitan</h4>
+<p>Terkait dengan SBP Bab 8.D.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengira celah kecil tetap menyisakan garis spektrum nol lebar.</p>
+
+</details>
+
 </details>
 
 <details>
 <summary><h2>Bab 4: Difraksi Fresnel dan Medan Dekat</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas pendekatan paraksial Fresnel [S1], [S3] beserta bilangan Fresnel yang menentukan rezim propagasi optik.</p>
-  <details>
-  <summary><h3>A. Ekspansi Kuadratik Jarak dan Syarat Fresnel</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 4.A: aproksimasi binomial jarak r pada eksponensial fasa (difraksi fresnel dan medan dekat).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menghitung aproksimasi binomial jarak r pada eksponensial fasa pada ekspansi kuadratik jarak dan syarat fresnel dalam satuan SI baku [S1].</p>
-  <h4>Poin bahasan</h4>
-  <p>Uraian aproksimasi binomial jarak r pada eksponensial fasa; struktur r ≈ z + [(x-ξ)²+(y-η)²]/(2z); peran z³ ≫ (π/4λ)[(x-ξ)²+(y-η)²]²_max; pengecekan batas paraksial.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Suku utama z³ ≫ (π/4λ)[(x-ξ)²+(y-η)²]²_max mengikuti standar [S1] ([S2]) untuk kajian ekspansi kuadratik jarak dan syarat fresnel.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan derivasi: susun medan awal terkait ekspansi kuadratik jarak dan syarat fresnel, terapkan r ≈ z + [(x-ξ)²+(y-η)²]/(2z), lalu evaluasi batas paraksial.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Apertur berjari-jari a = 0,50 mm diterangi cahaya λ = 532,0 nm dan diamati pada jarak z = 25 cm. Bilangan Fresnel NF = a²/(λz) = (0,0005)² / (532,0×10⁻⁹ × 0,25) = 1,88. Kunci jawaban: NF = 1,88 (rezim Fresnel).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus dikunci pada aproksimasi binomial jarak r pada eksponensial fasa pada optik koheren/parsial kontinu. Pemrosesan piksel digital diserahkan ke Informatika.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari Bab 3 menuju 4.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan umum timbul bila parameter z³ ≫ (π/4λ)[(x-ξ)²+(y-η)²]²_max ditafsirkan tanpa memperhatikan batas paraksial pada konteks ekspansi kuadratik jarak dan syarat fresnel ([S1]).</p>
-  </details>
-  <details>
-  <summary><h3>B. Integral Difraksi Fresnel dalam Bentuk Konvolusi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 4.B: penulisan Fresnel sebagai konvolusi dengan kernel fasa kuadratik (difraksi fresnel dan medan dekat).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca memetakan penulisan Fresnel sebagai konvolusi dengan kernel fasa kuadratik pada integral difraksi fresnel dalam bentuk konvolusi pada rezim paraksial [S3].</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi penulisan Fresnel sebagai konvolusi dengan kernel fasa kuadratik; bentuk U(x,y) = U0 * h; makna h(x,y) = (e^(ikz)/(iλz)) e^(iπ(x²+y²)/(λz)); relasi terhadap kernel Fresnel.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Simbol fisis h(x,y) = (e^(ikz)/(iλz)) e^(iπ(x²+y²)/(λz)) mengikuti standar [S2] ([S3]) untuk kajian integral difraksi fresnel dalam bentuk konvolusi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah baku: susun medan awal terkait integral difraksi fresnel dalam bentuk konvolusi, terapkan U(x,y) = U0 * h, lalu evaluasi kernel Fresnel.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Apertur berjari-jari a = 1,00 mm diterangi cahaya λ = 632,8 nm dan diamati pada jarak z = 50 cm. Bilangan Fresnel NF = a²/(λz) = (0,0010)² / (632,8×10⁻⁹ × 0,50) = 3,16. Kunci jawaban: NF = 3,16 (rezim Fresnel).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Kajian hanya mengupas penulisan Fresnel sebagai konvolusi dengan kernel fasa kuadratik pada optik koheren/parsial kontinu. Kecuali rekonstruksi hologram (Buku 41).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 4.A ke 4.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Penyimpangan hasil kerap disebabkan parameter h(x,y) = (e^(ikz)/(iλz)) e^(iπ(x²+y²)/(λz)) ditafsirkan tanpa memperhatikan kernel Fresnel pada konteks integral difraksi fresnel dalam bentuk konvolusi ([S2]).</p>
-  </details>
-  <details>
-  <summary><h3>C. Integral Fresnel sebagai Transformasi Fourier Berbobot Fasa</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 4.C: faktorisasi fasa kuadratik di luar dan di dalam integral (difraksi fresnel dan medan dekat).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca merumuskan faktorisasi fasa kuadratik di luar dan di dalam integral pada integral fresnel sebagai transformasi fourier berbobot fasa selaras literatur [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Aspek integral fresnel sebagai transformasi fourier berbobot fasa; ekspresi U = (e^(ikz)/(iλz)) e^(iπ(x²+y²)/(λz)) F{U0 e^(iπ(ξ²+η²)/(λz))}; tinjauan fx = x/(λz); dampak penskalaan ruang.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Koordinat analitis fx = x/(λz) mengikuti standar [S3] ([S4]) untuk kajian integral fresnel sebagai transformasi fourier berbobot fasa.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Mekanisme kalkulasi: susun medan awal terkait integral fresnel sebagai transformasi fourier berbobot fasa, terapkan U = (e^(ikz)/(iλz)) e^(iπ(x²+y²)/(λz)) F{U0 e^(iπ(ξ²+η²)/(λz))}, lalu evaluasi penskalaan ruang.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Apertur berjari-jari a = 1,50 mm diterangi cahaya λ = 532,0 nm dan diamati pada jarak z = 75 cm. Bilangan Fresnel NF = a²/(λz) = (0,0015)² / (532,0×10⁻⁹ × 0,75) = 5,64. Kunci jawaban: NF = 5,64 (rezim Fresnel).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Materi terarah ke faktorisasi fasa kuadratik di luar dan di dalam integral pada optik koheren/parsial kontinu. Pencetakan hologram dibahas di Buku 41.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 4.B ke 4.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Ketidaktepatan lazim terlihat bila parameter fx = x/(λz) ditafsirkan tanpa memperhatikan penskalaan ruang pada konteks integral fresnel sebagai transformasi fourier berbobot fasa ([S3]).</p>
-  </details>
-  <details>
-  <summary><h3>D. Bilangan Fresnel dan Pengelompokan Rezim Difraksi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 4.D: penentuan dominasi pita terang-gelap sumbu berdasarkan NF (difraksi fresnel dan medan dekat).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca membandingkan penentuan dominasi pita terang-gelap sumbu berdasarkan NF pada bilangan fresnel dan pengelompokan rezim difraksi memakai pendekatan skalar [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Konsep dasar penentuan dominasi pita terang-gelap sumbu berdasarkan NF; formulasi NF ≫ 1 (geometris), NF ~ 1 (Fresnel), NF ≪ 1 (Fraunhofer); batas parameter NF = a²/(λz); kaitan batas transisi.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kuantitas terukur NF = a²/(λz) mengikuti standar [S4] ([S1]) untuk kajian bilangan fresnel dan pengelompokan rezim difraksi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap hitung: susun medan awal terkait bilangan fresnel dan pengelompokan rezim difraksi, terapkan NF ≫ 1 (geometris), NF ~ 1 (Fresnel), NF ≪ 1 (Fraunhofer), lalu evaluasi batas transisi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Apertur berjari-jari a = 2,00 mm diterangi cahaya λ = 632,8 nm dan diamati pada jarak z = 100 cm. Bilangan Fresnel NF = a²/(λz) = (0,0020)² / (632,8×10⁻⁹ × 1,00) = 6,32. Kunci jawaban: NF = 6,32 (rezim Fresnel).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Uraian hanya meliputi penentuan dominasi pita terang-gelap sumbu berdasarkan NF pada optik koheren/parsial kontinu. Aspek mikroelektronika tidak dibahas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 4.C ke 4.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan tipikal muncul ketika parameter NF = a²/(λz) ditafsirkan tanpa memperhatikan batas transisi pada konteks bilangan fresnel dan pengelompokan rezim difraksi ([S4]).</p>
-  </details>
-  <details>
-  <summary><h3>E. Difraksi Fresnel pada Celah Lurus dan Tepi Tajam</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 4.E: struktur pinggiran tepi menggunakan integral Fresnel C dan S (difraksi fresnel dan medan dekat).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menurunkan struktur pinggiran tepi menggunakan integral Fresnel C dan S pada difraksi fresnel pada celah lurus dan tepi tajam sesuai kerangka [S1].</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip difraksi fresnel pada celah lurus dan tepi tajam; persamaan kerja C(u), S(u); satuan u = ξ√(2/(λz)); implikasi spiral Cornu.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi kerja u = ξ√(2/(λz)) mengikuti standar [S1] ([S2]) untuk kajian difraksi fresnel pada celah lurus dan tepi tajam.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Skema penentuan: susun medan awal terkait difraksi fresnel pada celah lurus dan tepi tajam, terapkan C(u), S(u), lalu evaluasi spiral Cornu.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Apertur berjari-jari a = 2,50 mm diterangi cahaya λ = 632,8 nm dan diamati pada jarak z = 125 cm. Bilangan Fresnel NF = a²/(λz) = (0,0025)² / (632,8×10⁻⁹ × 1,25) = 7,90. Kunci jawaban: NF = 7,90 (rezim Fresnel).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Analisis difokuskan ke struktur pinggiran tepi menggunakan integral Fresnel C dan S pada optik koheren/parsial kontinu. Algoritma citra komputer dikecualikan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan 4.D ke Bab 5.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekurangtelitian lazim terjadi jika parameter u = ξ√(2/(λz)) ditafsirkan tanpa memperhatikan spiral Cornu pada konteks difraksi fresnel pada celah lurus dan tepi tajam ([S1]).</p>
-  </details>
+
+<strong>Catatan:</strong> Aproksimasi paraksial Fresnel dan pengelompokan rezim propagasi via bilangan Fresnel [S1], [S3].
+
+<details>
+<summary><h3>A. Ekspansi Kuadratik Jarak dan Syarat Fresnel</h3></summary>
+
+<p>Syarat jarak minimum dari suku orde keempat ekspansi r01.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menurunkan batas galat fasa Δφ4 ≪ 1 rad dari deret binomial [S1] Bab 4.</p>
+
+<h4>Poin bahasan</h4>
+<p>Ekspansi r01 = z√[1+((x−ξ)²+(y−η)²)/z²]; pemotongan suku ke-4.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Δφ4 = π[(x−ξ)²+(y−η)²]²/(4λz³) (rad) [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Evaluasi rmax = lebar maksimum bukaan + layar; hitung z_min untuk Δφ4 ≤ π/10.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Bukaan 2a = 4,00 mm (rmax = 4,00 mm) pada λ = 532 nm memenuhi Δφ4 ≤ 0,314 rad mulai z_min = 10,6 cm. Latihan: cek Δφ4 di z = 50 cm. Kunci jawaban: 0,003 rad.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Berlaku pada sudut paraksial kecil.</p>
+
+<h4>Keterkaitan</h4>
+<p>Mendasari bentuk konvolusi 4.B.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Membuang suku kuadratik yang menjadi inti Fresnel.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Integral Difraksi Fresnel dalam Bentuk Konvolusi</h3></summary>
+
+<p>Propagasi Fresnel sebagai filter LSI kuadratik.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menuliskan h_F(x,y) dan H_F(fx,fy) dalam satuan SI [S1] Bab 4.</p>
+
+<h4>Poin bahasan</h4>
+<p>h_F = [e^(ikz)/(iλz)]e^(iπ(x²+y²)/(λz)); H_F = e^(ikz)e^(−iπλz(fx²+fy²)).</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>h_F (m⁻²); H_F nir-dimensi; z jarak (m) [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Identifikasi bentuk konvolusi U0 * h_F; transformasi Fourier ke H_F.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pada λ = 632,8 nm, z = 20,0 cm, fasa H_F di fx = 10 siklus/mm adalah −πλz fx² = -39,76 rad. Latihan: hitung pada fx = 5 siklus/mm. Kunci jawaban: -9,94 rad.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Membutuhkan sampling Nyquist di bidang spasial.</p>
+
+<h4>Keterkaitan</h4>
+<p>Dipakai di analisis sistem 4f Bab 8.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Salah tanda (+) alih-alih (−) pada H_F.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Integral Fresnel sebagai Transformasi Fourier Berbobot Fasa</h3></summary>
+
+<p>Pemfaktoran eksponen kuadratik luar dan dalam.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mengonversi integral Fresnel menjadi Fourier terboboti fasa di fx = x/(λz) [S1] Bab 4.</p>
+
+<h4>Poin bahasan</h4>
+<p>Uraian (x−ξ)² = x² − 2xξ + ξ²; pemisahan fasa luar; skala koordinat x/(λz).</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>fx = x/(λz), fy = y/(λz); bobot exp[iπ(ξ²+η²)/(λz)] [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Keluarkan fasa (x,y); kalikan U0 dengan fasa (ξ,η); evaluasi F{} di x/(λz).</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pada λ = 532 nm dan z = 40,0 cm, titik x = 2,00 mm bersesuaian dengan fx = x/(λz) = 9,40 siklus/mm. Latihan: posisi x untuk fx = 15 siklus/mm? Kunci jawaban: 3,19 mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Bila jarak cukup jauh, bobot dalam diabaikan menjadi Fraunhofer (Bab 5).</p>
+
+<h4>Keterkaitan</h4>
+<p>Jembatan ke pembuktian lensa Fourier Bab 7.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Membuang fasa kuadratik luar pada kaskade dua tahap.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Bilangan Fresnel dan Pengelompokan Rezim Difraksi</h3></summary>
+
+<p>Bilangan NF sebagai indikator cepat rezim propagasi.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung NF = a²/(λz) dan menafsirkan jumlah zona Fresnel [S1], [S3].</p>
+
+<h4>Poin bahasan</h4>
+<p>NF ≫ 1 geometris; NF ~ 1 Fresnel; NF ≪ 1 Fraunhofer.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>NF = a²/(λz); a jari-jari bukaan (m) [S3].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Konversi semua ke meter; hitung NF = a²/(λz); klasifikasikan terhadap 0,1 dan 10.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Bukaan a = 1,00 mm pada λ = 632,8 nm, z = 0,50 m memiliki NF = 3,16 (rezim Fresnel). Latihan: jarak z saat NF = 1,00? Kunci jawaban: 1,58 m.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Batas transisi bersifat kontinu, bukan diskret.</p>
+
+<h4>Keterkaitan</h4>
+<p>Saringan awal sebelum memakai Bab 5.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Memasukkan diameter D tanpa faktor 1/4.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Difraksi Fresnel pada Celah Lurus dan Tepi Tajam</h3></summary>
+
+<p>Riak tepi bayangan dengan integral Fresnel C dan S.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca memetakan koordinat tepi lurus ke variabel Cornu u [S3], [S4].</p>
+
+<h4>Poin bahasan</h4>
+<p>Spiral Cornu; intensitas tepat di tepi = 25%; puncak terang pertama ≈ 1,37 I0.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>u = ξ√[2/(λz)]; C(u), S(u) integral Fresnel [S3].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Hitung skala √(λz/2); baca jarak u ke (+0,5, +0,5) di spiral Cornu.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Tepi tajam di z = 1,00 m (λ = 632,8 nm) memiliki skala √(λz/2) = 0,562 mm; puncak pertama (u ≈ 1,22) jatuh di x1 = 0,686 mm. Latihan: intensitas di u = 0? Kunci jawaban: 25,0%.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Penahan tipis ideal dengan tepi lurus panjang.</p>
+
+<h4>Keterkaitan</h4>
+<p>Contoh konkret transisi geometris → difraksi.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengira batas geometris memiliki intensitas 50%.</p>
+
+</details>
+
 </details>
 
 <details>
 <summary><h2>Bab 5: Difraksi Fraunhofer dan Medan Jauh</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memaparkan transisi ke rezim medan jauh Fraunhofer ketika suku fasa kuadratik di dalam integral Fresnel dapat diabaikan [S1], [S3], [S4].</p>
-  <details>
-  <summary><h3>A. Syarat Fraunhofer dan Jarak Medan Jauh</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 5.A: kriteria fasa kuadratik π(ξ²+η²)max/(λz) ≪ 1 (difraksi fraunhofer dan medan jauh).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengidentifikasi kriteria fasa kuadratik π(ξ²+η²)max/(λz) ≪ 1 pada syarat fraunhofer dan jarak medan jauh selaras literatur [S3].</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi kriteria fasa kuadratik π(ξ²+η²)max/(λz) ≪ 1; bentuk U(x,y) ∝ F{U0}|_{fx=x/(λz)}; makna zF = 2D²/λ; relasi terhadap jarak minimum.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Indeks kuantitatif zF = 2D²/λ mengikuti standar [S2] ([S3]) untuk kajian syarat fraunhofer dan jarak medan jauh.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kerja analitis: susun medan awal terkait syarat fraunhofer dan jarak medan jauh, terapkan U(x,y) ∝ F{U0}|_{fx=x/(λz)}, lalu evaluasi jarak minimum.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Kisi amplitudo berperiode d = 10,0 µm disinari normal pada λ = 632,8 nm. Sudut orde difraksi pertama θ1 = arcsin(λ/d) = 3,63°. Kunci jawaban: θ1 = 3,63°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Cakupan terbatas pada kriteria fasa kuadratik π(ξ²+η²)max/(λz) ≪ 1 pada optik koheren/parsial kontinu. Di luar domain DSP elektronik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari Bab 4 menuju 5.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesilapan analisis sering terjadi akibat parameter zF = 2D²/λ ditafsirkan tanpa memperhatikan jarak minimum pada konteks syarat fraunhofer dan jarak medan jauh ([S2]).</p>
-  </details>
-  <details>
-  <summary><h3>B. Pola Difraksi Celah Tunggal Persegi Panjang</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 5.B: evaluasi fungsi sinc dan posisi minimum gelap (difraksi fraunhofer dan medan jauh).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menghitung evaluasi fungsi sinc dan posisi minimum gelap pada pola difraksi celah tunggal persegi panjang untuk verifikasi laboratorium [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Aspek pola difraksi celah tunggal persegi panjang; ekspresi I = I0 sinc²(wx/(λz)); tinjauan w lebar celah; dampak lebar lobus utama.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Suku utama w lebar celah mengikuti standar [S3] ([S4]) untuk kajian pola difraksi celah tunggal persegi panjang.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan derivasi: susun medan awal terkait pola difraksi celah tunggal persegi panjang, terapkan I = I0 sinc²(wx/(λz)), lalu evaluasi lebar lobus utama.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Kisi amplitudo berperiode d = 20,0 µm disinari normal pada λ = 532,0 nm. Sudut orde difraksi pertama θ1 = arcsin(λ/d) = 1,52°. Kunci jawaban: θ1 = 1,52°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus dikunci pada evaluasi fungsi sinc dan posisi minimum gelap pada optik koheren/parsial kontinu. Tanpa membahas FFT diskret (bidang 08).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 5.A ke 5.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan umum timbul bila parameter w lebar celah ditafsirkan tanpa memperhatikan lebar lobus utama pada konteks pola difraksi celah tunggal persegi panjang ([S3]).</p>
-  </details>
-  <details>
-  <summary><h3>C. Pola Difraksi Apertur Lingkaran dan Cakram Airy</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 5.C: distribusi Bessel order satu dan kriteria Rayleigh (difraksi fraunhofer dan medan jauh).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca memetakan distribusi Bessel order satu dan kriteria Rayleigh pada pola difraksi apertur lingkaran dan cakram airy sesuai kerangka [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Konsep dasar distribusi Bessel order satu dan kriteria Rayleigh; formulasi I = I0 [2 J1(πDr/(λz))/(πDr/(λz))]²; batas parameter D diameter apertur; kaitan sudut minimum 1,22 λ/D.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Simbol fisis D diameter apertur mengikuti standar [S4] ([S1]) untuk kajian pola difraksi apertur lingkaran dan cakram airy.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah baku: susun medan awal terkait pola difraksi apertur lingkaran dan cakram airy, terapkan I = I0 [2 J1(πDr/(λz))/(πDr/(λz))]², lalu evaluasi sudut minimum 1,22 λ/D.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Apertur lingkaran berdiameter D = 5,0 mm diterangi λ = 550 nm pada jarak medan jauh z = 0,5 m. Jari-jari cakram Airy pertama r1 = 1,22·λ·z/D = 67,10 µm. Kunci jawaban: jari-jari cakram Airy r1 = 67,10 µm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Kajian hanya mengupas distribusi Bessel order satu dan kriteria Rayleigh pada optik koheren/parsial kontinu. Tidak masuk ke teori kuantum medan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 5.B ke 5.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Penyimpangan hasil kerap disebabkan parameter D diameter apertur ditafsirkan tanpa memperhatikan sudut minimum 1,22 λ/D pada konteks pola difraksi apertur lingkaran dan cakram airy ([S4]).</p>
-  </details>
-  <details>
-  <summary><h3>D. Pola Difraksi Celah Ganda dan Kisi Amplitudo</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 5.D: interferensi banyak celah dan orde difraksi utama (difraksi fraunhofer dan medan jauh).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca merumuskan interferensi banyak celah dan orde difraksi utama pada pola difraksi celah ganda dan kisi amplitudo berbasis bukti analitis [S1].</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip pola difraksi celah ganda dan kisi amplitudo; persamaan kerja d sin θ = mλ; satuan d periode kisi; implikasi selubung difraksi.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Koordinat analitis d periode kisi mengikuti standar [S1] ([S2]) untuk kajian pola difraksi celah ganda dan kisi amplitudo.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Mekanisme kalkulasi: susun medan awal terkait pola difraksi celah ganda dan kisi amplitudo, terapkan d sin θ = mλ, lalu evaluasi selubung difraksi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Kisi amplitudo berperiode d = 40,0 µm disinari normal pada λ = 632,8 nm. Sudut orde difraksi pertama θ1 = arcsin(λ/d) = 0,91°. Kunci jawaban: θ1 = 0,91°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Materi terarah ke interferensi banyak celah dan orde difraksi utama pada optik koheren/parsial kontinu. Pemrosesan piksel digital diserahkan ke Informatika.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 5.C ke 5.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Ketidaktepatan lazim terlihat bila parameter d periode kisi ditafsirkan tanpa memperhatikan selubung difraksi pada konteks pola difraksi celah ganda dan kisi amplitudo ([S1]).</p>
-  </details>
-  <details>
-  <summary><h3>E. Kisi Fasa Sinusoidal dan Efisiensi Difraksi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 5.E: ekspansi Jacobi-Anger untuk modulasi fasa murni (difraksi fraunhofer dan medan jauh).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca membandingkan ekspansi Jacobi-Anger untuk modulasi fasa murni pada kisi fasa sinusoidal dan efisiensi difraksi dengan ketelitian numerik [S3].</p>
-  <h4>Poin bahasan</h4>
-  <p>Uraian ekspansi Jacobi-Anger untuk modulasi fasa murni; struktur η_q = Jq²(m/2); peran m indeks modulasi; pengecekan energi orde nol dan ±1.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kuantitas terukur m indeks modulasi mengikuti standar [S2] ([S3]) untuk kajian kisi fasa sinusoidal dan efisiensi difraksi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap hitung: susun medan awal terkait kisi fasa sinusoidal dan efisiensi difraksi, terapkan η_q = Jq²(m/2), lalu evaluasi energi orde nol dan ±1.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Kisi amplitudo berperiode d = 50,0 µm disinari normal pada λ = 532,0 nm. Sudut orde difraksi pertama θ1 = arcsin(λ/d) = 0,61°. Kunci jawaban: θ1 = 0,61°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Uraian hanya meliputi ekspansi Jacobi-Anger untuk modulasi fasa murni pada optik koheren/parsial kontinu. Kecuali rekonstruksi hologram (Buku 41).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 5.D ke 5.F.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan tipikal muncul ketika parameter m indeks modulasi ditafsirkan tanpa memperhatikan energi orde nol dan ±1 pada konteks kisi fasa sinusoidal dan efisiensi difraksi ([S2]).</p>
-  </details>
-  <details>
-  <summary><h3>F. Teorema Babinet dalam Difraksi Medan Jauh</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 5.F: hubungan pola difraksi apertur komplementer di luar sumbu (difraksi fraunhofer dan medan jauh).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menurunkan hubungan pola difraksi apertur komplementer di luar sumbu pada teorema babinet dalam difraksi medan jauh pada rezim paraksial [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi hubungan pola difraksi apertur komplementer di luar sumbu; bentuk I1(fx,fy) = I2(fx,fy) untuk fx,fy ≠ 0; makna U1 + U2 = U0; relasi terhadap konservasi energi.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi kerja U1 + U2 = U0 mengikuti standar [S3] ([S4]) untuk kajian teorema babinet dalam difraksi medan jauh.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Skema penentuan: susun medan awal terkait teorema babinet dalam difraksi medan jauh, terapkan I1(fx,fy) = I2(fx,fy) untuk fx,fy ≠ 0, lalu evaluasi konservasi energi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Kisi amplitudo berperiode d = 60,0 µm disinari normal pada λ = 632,8 nm. Sudut orde difraksi pertama θ1 = arcsin(λ/d) = 0,60°. Kunci jawaban: θ1 = 0,60°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Analisis difokuskan ke hubungan pola difraksi apertur komplementer di luar sumbu pada optik koheren/parsial kontinu. Pencetakan hologram dibahas di Buku 41.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan 5.E ke Bab 6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekurangtelitian lazim terjadi jika parameter U1 + U2 = U0 ditafsirkan tanpa memperhatikan konservasi energi pada konteks teorema babinet dalam difraksi medan jauh ([S3]).</p>
-  </details>
+
+<strong>Catatan:</strong> Batas medan jauh Fraunhofer dan pola bukaan klasik termasuk kisi fasa dan teorema Babinet [S1], [S3], [S4].
+
+<details>
+<summary><h3>A. Syarat Fraunhofer dan Jarak Medan Jauh</h3></summary>
+
+<p>Penghapusan fasa kuadratik masukan di jarak jauh.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menurunkan zF = 2D²/λ dari syarat fasa maksimum π/8 rad [S1] Bab 4.</p>
+
+<h4>Poin bahasan</h4>
+<p>Kriteria π(ξ²+η²)max/(λz) ≪ 1; arti fisik transformasi Fourier langsung di layar.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>D lebar maksimum objek (m); zF = 2D²/λ (m) [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Ukur D objek; hitung zF = 2D²/λ; bila z < zF pakai lensa fokus (Bab 7).</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Celah D = 2,00 mm pada λ = 632,8 nm membutuhkan zF = 12,6 m. Latihan: hitung zF jika D = 0,20 mm. Kunci jawaban: 12,6 cm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Jarak puluhan meter diatasi dengan lensa Bab 7.</p>
+
+<h4>Keterkaitan</h4>
+<p>Lanjutan pemangkasan fasa 4.C.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Menganggap jarak 30 cm sudah Fraunhofer untuk bukaan mm.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Pola Difraksi Celah Tunggal Persegi Panjang</h3></summary>
+
+<p>Distribusi sinc² dari bukaan seragam w.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menentukan minimum gelap dan lebar lobus utama celah tunggal [S3] Bab 10.</p>
+
+<h4>Poin bahasan</h4>
+<p>Minimum x_m = mλz/w; lebar lobus utama 2λz/w; puncak samping ke-1 ≈ 4,7%.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>w lebar celah (m); sinc(u) = sin(πu)/(πu) [S3].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Hitung x1 = λz/w; kalikan dua untuk lebar pusat; evaluasi sinc² di titik tengah.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Celah w = 0,10 mm, λ = 532 nm, z = 1,50 m menghasilkan x1 = 7,98 mm (lebar lobus utama 15,96 mm). Latihan: posisi minimum orde m = 3? Kunci jawaban: 23,94 mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Iluminasi normal seragam dengan panjang celah L ≫ w.</p>
+
+<h4>Keterkaitan</h4>
+<p>Selubung bagi kisi ganda 5.D.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengira lebar pusat sama dengan x1 alih-alih 2x1.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Pola Difraksi Apertur Lingkaran dan Cakram Airy</h3></summary>
+
+<p>Distribusi Bessel radial J1 dan batas Rayleigh.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung jari-jari cakram Airy r1 dan sudut θR [S1], [S4].</p>
+
+<h4>Poin bahasan</h4>
+<p>Nihil pertama J1 di 3,8317 rad; 83,8% energi di cakram pusat; kriteria Rayleigh.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>D diameter apertur (m); r1 = 1,22 λz/D; θR = 1,22 λ/D [S4].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Masukkan λ, z, D ke 1,22 λz/D; bandingkan jarak dua citra terhadap r1.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Teleskop D = 50 mm, f = 500 mm, λ = 550 nm memberi r1 = 6,71 µm (θR = 13,4 µrad). Latihan: r1 bila D = 25 mm? Kunci jawaban: 13,42 µm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Lensa bebas aberasi dan iluminasi seragam.</p>
+
+<h4>Keterkaitan</h4>
+<p>Dasar ukuran pinhole Bab 8.E.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Memakai 1,00 λ/D untuk bukaan bundar.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Pola Difraksi Celah Ganda dan Kisi Amplitudo</h3></summary>
+
+<p>Interferensi banyak celah dengan selubung sinc².</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menentukan sudut orde d sin θ = mλ dan orde hilang akibat d/w bulat [S3] Bab 10.</p>
+
+<h4>Poin bahasan</h4>
+<p>Konvolusi comb*rect; syarat orde hilang; daya pisah mN.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>d periode kisi (m); w lebar celah (m); m orde bulat [S3].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Hitung θm = arcsin(mλ/d); kalikan intensitas dengan sinc²(w sin θm/λ).</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Kisi 500 garis/mm (d = 2,00 µm, w = 1,00 µm) pada λ = 632,8 nm memberi θ1 = 18,45°, orde ke-2 hilang (d/w = 2). Latihan: orde maks merambat ⌊d/λ⌋? Kunci jawaban: 3.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Kisi amplitudo biner tipis (bukan volume Bragg).</p>
+
+<h4>Keterkaitan</h4>
+<p>Menyiapkan Bab 13 (Abbe & Talbot).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengabaikan selubung difraksi celah tunggal.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Kisi Fasa Sinusoidal dan Efisiensi Difraksi</h3></summary>
+
+<p>Distribusi daya orde q pada modulasi fasa murni.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menerapkan ekspansi Jacobi-Anger ηq = Jq²(m/2) [S1] Bab 4.</p>
+
+<h4>Poin bahasan</h4>
+<p>Transmitansi exp[i(m/2)sin(2πx/d)]; efisiensi puncak orde 1 = 33,86% (vs 6,25% amplitudo).</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>m indeks modulasi fasa (rad); Jq fungsi Bessel [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Evaluasi J0, J1, J2 pada m/2; kuadratkan untuk ηq; cek Σηq = 1.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Modulasi m/2 = 1,841 rad memberi J1 = 0,5819 sehingga η1 = 33,86%. Latihan: total daya orde +1 dan −1? Kunci jawaban: 67,72%.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Rezim tipis Raman-Nath; volume Bragg dibahas di Buku 41.</p>
+
+<h4>Keterkaitan</h4>
+<p>Dasar filter fasa Bab 9.C dan kinoform.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengira kisi fasa sinusoidal bisa mencapai 100%.</p>
+
+</details>
+
+<details>
+<summary><h3>F. Teorema Babinet dalam Difraksi Medan Jauh</h3></summary>
+
+<p>Kesamaan pola bukaan dan penghalang komplementer.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca membuktikan |A1|² = |A2|² di luar sumbu DC [S4] Bab 8.</p>
+
+<h4>Poin bahasan</h4>
+<p>U1 + U2 = U0 → A1 + A2 = δ(fx,fy); inversi tanda tanpa ubah intensitas luar sumbu.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>t2 = 1 − t1; syarat (fx,fy) ≠ (0,0) [S4].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Ganti penghalang tipis dengan bukaan identik; hitung posisi minimum celah.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Rambut d = 80,0 µm pada λ = 632,8 nm, z = 2,00 m memiliki jarak minimum x1 = 15,82 mm. Latihan: diameter kawat jika x1 = 12,66 mm? Kunci jawaban: 100,0 µm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Tidak berlaku tepat di titik DC (θ = 0).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bantu analisis penghalang high-pass 10.B.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Menerapkan Babinet tepat di puncak fokus pusat.</p>
+
+</details>
+
 </details>
 
 <details>
 <summary><h2>Bab 6: Lensa Tipis sebagai Transformator Fasa Kuadratik</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memodelkan transmisi lensa tipis sferis sebagai fungsi transmitansi fasa kuadratik paraksial dalam kerangka optika gelombang [S1], [S2].</p>
-  <details>
-  <summary><h3>A. Fungsi Transmitansi Fasa Lensa Tipis</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 6.A: selisih lintasan optik Δ(x,y) pada kelengkungan R1 dan R2 (lensa tipis sebagai transformator fasa kuadratik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menganalisis selisih lintasan optik Δ(x,y) pada kelengkungan R1 dan R2 pada fungsi transmitansi fasa lensa tipis mengacu konvensi [S3] dan [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Aspek fungsi transmitansi fasa lensa tipis; ekspresi tL(x,y) = exp(-iπ(x²+y²)/(λf)); tinjauan f panjang fokus; dampak persamaan pembuat lensa.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Parameter dominan f panjang fokus mengikuti standar [S3] ([S4]) untuk kajian fungsi transmitansi fasa lensa tipis.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi: susun medan awal terkait fungsi transmitansi fasa lensa tipis, terapkan tL(x,y) = exp(-iπ(x²+y²)/(λf)), lalu evaluasi persamaan pembuat lensa.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Lensa tipis berfokus f = 100 mm pada λ = 532,0 nm dievaluasi di jari-jari r = 5,0 mm. Besaran fasa kuadratik |φ(r)| = πr²/(λf) = 1.476,3 rad (235,0 siklus). Kunci jawaban: |φ| = 1.476,3 rad.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Lingkup kerja mencakup selisih lintasan optik Δ(x,y) pada kelengkungan R1 dan R2 pada optik koheren/parsial kontinu. Pencetakan hologram dibahas di Buku 41.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari Bab 5 menuju 6.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kerancuan konseptual muncul pada parameter f panjang fokus ditafsirkan tanpa memperhatikan persamaan pembuat lensa pada konteks fungsi transmitansi fasa lensa tipis ([S3]).</p>
-  </details>
-  <details>
-  <summary><h3>B. Tanda Fasa pada Lensa Cembung dan Cekung</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 6.B: konvensi tanda konvergen (+) versus divergen (-) (lensa tipis sebagai transformator fasa kuadratik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengidentifikasi konvensi tanda konvergen (+) versus divergen (-) pada tanda fasa pada lensa cembung dan cekung berbasis bukti analitis [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Konsep dasar konvensi tanda konvergen (+) versus divergen (-); formulasi exp(∓ i k (x²+y²)/(2|f|)); batas parameter f &gt; 0 vs f &lt; 0; kaitan kelengkungan muka gelombang.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Indeks kuantitatif f &gt; 0 vs f &lt; 0 mengikuti standar [S4] ([S1]) untuk kajian tanda fasa pada lensa cembung dan cekung.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kerja analitis: susun medan awal terkait tanda fasa pada lensa cembung dan cekung, terapkan exp(∓ i k (x²+y²)/(2|f|)), lalu evaluasi kelengkungan muka gelombang.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Lensa tipis berfokus f = 200 mm pada λ = 632,8 nm dievaluasi di jari-jari r = 5,0 mm. Besaran fasa kuadratik |φ(r)| = πr²/(λf) = 620,6 rad (98,8 siklus). Kunci jawaban: |φ| = 620,6 rad.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Cakupan terbatas pada konvensi tanda konvergen (+) versus divergen (-) pada optik koheren/parsial kontinu. Aspek mikroelektronika tidak dibahas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 6.A ke 6.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesilapan analisis sering terjadi akibat parameter f &gt; 0 vs f &lt; 0 ditafsirkan tanpa memperhatikan kelengkungan muka gelombang pada konteks tanda fasa pada lensa cembung dan cekung ([S4]).</p>
-  </details>
-  <details>
-  <summary><h3>C. Fungsi Pupil Lensa Terbatas dan Efek Vignetting</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 6.C: pengalian transmitansi fasa dengan jendela biner P(x,y) (lensa tipis sebagai transformator fasa kuadratik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menghitung pengalian transmitansi fasa dengan jendela biner P(x,y) pada fungsi pupil lensa terbatas dan efek vignetting dalam satuan SI baku [S1].</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip fungsi pupil lensa terbatas dan efek vignetting; persamaan kerja t_eff = P(x,y) tL(x,y); satuan P(x,y) pupil; implikasi pemotongan sinar miring.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Suku utama P(x,y) pupil mengikuti standar [S1] ([S2]) untuk kajian fungsi pupil lensa terbatas dan efek vignetting.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan derivasi: susun medan awal terkait fungsi pupil lensa terbatas dan efek vignetting, terapkan t_eff = P(x,y) tL(x,y), lalu evaluasi pemotongan sinar miring.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Lensa tipis berfokus f = 300 mm pada λ = 532,0 nm dievaluasi di jari-jari r = 5,0 mm. Besaran fasa kuadratik |φ(r)| = πr²/(λf) = 492,1 rad (78,3 siklus). Kunci jawaban: |φ| = 492,1 rad.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus dikunci pada pengalian transmitansi fasa dengan jendela biner P(x,y) pada optik koheren/parsial kontinu. Algoritma citra komputer dikecualikan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 6.B ke 6.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan umum timbul bila parameter P(x,y) pupil ditafsirkan tanpa memperhatikan pemotongan sinar miring pada konteks fungsi pupil lensa terbatas dan efek vignetting ([S1]).</p>
-  </details>
-  <details>
-  <summary><h3>D. Propagasi Sinar Gauss melalui Lensa Tipis</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 6.D: transformasi jari-jari pinggang w0 dan parameter q (lensa tipis sebagai transformator fasa kuadratik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca memetakan transformasi jari-jari pinggang w0 dan parameter q pada propagasi sinar gauss melalui lensa tipis pada rezim paraksial [S3].</p>
-  <h4>Poin bahasan</h4>
-  <p>Uraian transformasi jari-jari pinggang w0 dan parameter q; struktur 1/q' = 1/q - 1/f; peran q(z) = z + i zR; pengecekan fokus efektif Gauss.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Simbol fisis q(z) = z + i zR mengikuti standar [S2] ([S3]) untuk kajian propagasi sinar gauss melalui lensa tipis.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah baku: susun medan awal terkait propagasi sinar gauss melalui lensa tipis, terapkan 1/q' = 1/q - 1/f, lalu evaluasi fokus efektif Gauss.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Lensa tipis berfokus f = 400 mm pada λ = 632,8 nm dievaluasi di jari-jari r = 5,0 mm. Besaran fasa kuadratik |φ(r)| = πr²/(λf) = 310,3 rad (49,4 siklus). Kunci jawaban: |φ| = 310,3 rad.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Kajian hanya mengupas transformasi jari-jari pinggang w0 dan parameter q pada optik koheren/parsial kontinu. Di luar domain DSP elektronik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 6.C ke 6.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Penyimpangan hasil kerap disebabkan parameter q(z) = z + i zR ditafsirkan tanpa memperhatikan fokus efektif Gauss pada konteks propagasi sinar gauss melalui lensa tipis ([S2]).</p>
-  </details>
-  <details>
-  <summary><h3>E. Deviasi Paraksial dan Aberasi Sferis Tingkat Keempat</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 6.E: suku fase tambahan O((x²+y²)²) dari ekspansi tepat (lensa tipis sebagai transformator fasa kuadratik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca merumuskan suku fase tambahan O((x²+y²)²) dari ekspansi tepat pada deviasi paraksial dan aberasi sferis tingkat keempat selaras literatur [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi suku fase tambahan O((x²+y²)²) dari ekspansi tepat; bentuk Δφ_ab = k W040 (r/R)⁴; makna W040; relasi terhadap batas keakuratan lensa tipis.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Koordinat analitis W040 mengikuti standar [S3] ([S4]) untuk kajian deviasi paraksial dan aberasi sferis tingkat keempat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Mekanisme kalkulasi: susun medan awal terkait deviasi paraksial dan aberasi sferis tingkat keempat, terapkan Δφ_ab = k W040 (r/R)⁴, lalu evaluasi batas keakuratan lensa tipis.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Lensa tipis berfokus f = 500 mm pada λ = 532,0 nm dievaluasi di jari-jari r = 5,0 mm. Besaran fasa kuadratik |φ(r)| = πr²/(λf) = 295,3 rad (47,0 siklus). Kunci jawaban: |φ| = 295,3 rad.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Materi terarah ke suku fase tambahan O((x²+y²)²) dari ekspansi tepat pada optik koheren/parsial kontinu. Tanpa membahas FFT diskret (bidang 08).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan 6.D ke Bab 7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Ketidaktepatan lazim terlihat bila parameter W040 ditafsirkan tanpa memperhatikan batas keakuratan lensa tipis pada konteks deviasi paraksial dan aberasi sferis tingkat keempat ([S3]).</p>
-  </details>
+
+<strong>Catatan:</strong> Pemodelan lensa sferis paraksial sebagai modulator fasa spasial [S1] Bab 5 dan [S2].
+
+<details>
+<summary><h3>A. Fungsi Transmitansi Fasa Lensa Tipis</h3></summary>
+
+<p>Profil ketebalan lensa menjadi fasa kuadratik.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menurunkan tL(x,y) = exp[−iπ(x²+y²)/(λf)] dari pembuat lensa [S1] Bab 5.</p>
+
+<h4>Poin bahasan</h4>
+<p>Selisih sagitta s(r) ≈ r²/(2R); kontribusi kaca nΔ + udara (Δ0−Δ).</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>R1, R2 kelengkungan (m); n indeks bias; f fokus (m) [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Hitung 1/f = (n−1)(1/R1−1/R2); evaluasi |φ(r)| = πr²/(λf).</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Lensa BK7 (n = 1,515) bikonveks R1 = −R2 = 200 mm memiliki f = 194,2 mm; di λ = 532 nm dan r = 5 mm, |φ| = 760,3 rad. Latihan: f di air (n = 1,333)? Kunci jawaban: 732,4 mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Mengabaikan ketebalan aksial lensa.</p>
+
+<h4>Keterkaitan</h4>
+<p>Dasar sifat Fourier Bab 7.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Lupa indeks medium saat terendam cairan.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Tanda Fasa pada Lensa Cembung dan Cekung</h3></summary>
+
+<p>Konvensi tanda konvergen vs divergen.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca membedakan exp(−ikr²/2|f|) dan exp(+ikr²/2|f|) pada e^(−iωt) [S1], [S2].</p>
+
+<h4>Poin bahasan</h4>
+<p>Lensa cembung memperlambat tengah; cekung mempercepat tengah.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>f > 0 konvergen; f < 0 divergen [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Periksa tebal tengah vs tepi; evaluasi turunan radial sudut sinar r/|f|.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Lensa cekung f = −150 mm (λ = 632,8 nm) pada r = 3,00 mm memberi φ = +297,88 rad. Latihan: sudut divergensi θ = arctan(r/|f|)? Kunci jawaban: 1,15°.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Tanda berbalik pada konvensi e^(+iωt).</p>
+
+<h4>Keterkaitan</h4>
+<p>Menjaga konsistensi tanda di Bab 8.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mencampur e^(−iωt) dan e^(+iωt).</p>
+
+</details>
+
+<details>
+<summary><h3>C. Fungsi Pupil Lensa Terbatas dan Efek Vignetting</h3></summary>
+
+<p>Pengaruh diameter fisik bingkai pada medan tepi.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung frekuensi bebas vignetting fx_max = (R−r_obj)/(λd) [S1] Bab 5.</p>
+
+<h4>Poin bahasan</h4>
+<p>t_eff = P(x,y)tL(x,y); pemotongan berkas luar sumbu.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>R jari-jari pupil (m); r_obj tinggi objek (m) [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Kurangi R dengan r_obj; bagi oleh λd untuk fx_max.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Lensa R = 25 mm, d = 200 mm, r_obj = 10 mm (λ = 532 nm) memberi fx_max = 141,0 siklus/mm. Latihan: fx_max di pusat objek? Kunci jawaban: 235,0 siklus/mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Geometris tanpa difraksi tepi bingkai.</p>
+
+<h4>Keterkaitan</h4>
+<p>Acuan ukuran lensa Bab 7.E & 8.D.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengira seluruh D bebas vignetting bagi objek lebar.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Propagasi Sinar Gauss melalui Lensa Tipis</h3></summary>
+
+<p>Transformasi pinggang sinar mode TEM00.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung pinggang fokus w0' dan panjang Rayleigh zR' [S2] Bab 3.</p>
+
+<h4>Poin bahasan</h4>
+<p>Hukum 1/q' = 1/q − 1/f; pendekatan terkolimasi w0' ≈ λf/(πw).</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>q = z + izR; zR = πw0²/λ [S2].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Hitung w0' = λf/(πw); evaluasi zR' = πw0'²/λ.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Laser He-Ne w = 1,00 mm difokuskan f = 100 mm memberi w0' = 20,1 µm, zR' = 2,01 mm. Latihan: w0' jika f = 200 mm? Kunci jawaban: 40,3 µm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Sah saat zR ≫ f.</p>
+
+<h4>Keterkaitan</h4>
+<p>Ukuran pinhole Bab 8.E.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengabaikan geseran fokus Gauss.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Deviasi Paraksial dan Aberasi Sferis Tingkat Keempat</h3></summary>
+
+<p>Batas kerusakan model lensa tipis r⁴.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca membandingkan galat fasa W040(r/R)⁴ terhadap batas Rayleigh λ/4 [S4].</p>
+
+<h4>Poin bahasan</h4>
+<p>Suku r⁴ ekspansi bola; batas λ/4 (Rayleigh) dan λ/14 RMS (Maréchal).</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>W040 koefisien aberasi sferis; OPD beda lintasan [S4].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Hitung OPD tepi; bandingkan terhadap λ/4; cek pengecilan r ∝ (λ/4 / W040)^(1/4).</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Jika W040 = 0,80 λ pada λ = 532 nm, OPD = 425,6 nm (melebihi λ/4 = 133 nm; fasa 5,03 rad). Latihan: faktor pengecilan bukaan r agar tepat λ/4? Kunci jawaban: 0,75×.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Hanya aberasi sumbu sferis.</p>
+
+<h4>Keterkaitan</h4>
+<p>Alasan memakai dublet di Bab 18.B.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Memakai lensa tunggal f/1,5 untuk Fourier presisi.</p>
+
+</details>
+
 </details>
 
 <details>
 <summary><h2>Bab 7: Bidang Fokus Belakang sebagai Bidang Fourier</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membuktikan secara analitis bahwa distribusi medan pada bidang fokus belakang lensa merupakan transformasi Fourier spasial dari medan objek [S1], [S2].</p>
-  <details>
-  <summary><h3>A. Geometri Objek Tepat di Depan Lensa (d = 0)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 7.A: penghapusan faktor kuadratik masukan sehingga menyisakan fasa keluar (bidang fokus belakang sebagai bidang fourier).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca memodelkan penghapusan faktor kuadratik masukan sehingga menyisakan fasa keluar pada geometri objek tepat di depan lensa (d = 0) dalam satuan SI baku [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Konsep dasar penghapusan faktor kuadratik masukan sehingga menyisakan fasa keluar; formulasi U(xf,yf) = (e^(ikf)/(iλf)) e^(iπ(xf²+yf²)/(λf)) F{U0}; batas parameter d = 0, z = f; kaitan skala frekuensi fx = xf/(λf).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Besaran inti d = 0, z = f mengikuti standar [S4] ([S1]) untuk kajian geometri objek tepat di depan lensa (d = 0).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Alur kerja: susun medan awal terkait geometri objek tepat di depan lensa (d = 0), terapkan U(xf,yf) = (e^(ikf)/(iλf)) e^(iπ(xf²+yf²)/(λf)) F{U0}, lalu evaluasi skala frekuensi fx = xf/(λf).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 150 mm dan cahaya λ = 632,8 nm. Komponen frekuensi spasial fx = 20 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 1,898 mm dari sumbu optik. Kunci jawaban: xf = 1,898 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Topik dibatasi khusus penghapusan faktor kuadratik masukan sehingga menyisakan fasa keluar pada optik koheren/parsial kontinu. Tidak masuk ke teori kuantum medan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari Bab 6 menuju 7.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Salah tafsir sering berawal dari parameter d = 0, z = f ditafsirkan tanpa memperhatikan skala frekuensi fx = xf/(λf) pada konteks geometri objek tepat di depan lensa (d = 0) ([S4]).</p>
-  </details>
-  <details>
-  <summary><h3>B. Geometri Objek pada Jarak d dari Lensa</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 7.B: munculnya faktor fasa kuadratik (1 - d/f) di bidang Fourier (bidang fokus belakang sebagai bidang fourier).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menganalisis munculnya faktor fasa kuadratik (1 - d/f) di bidang Fourier pada geometri objek pada jarak d dari lensa guna perancangan bangku optik [S1].</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip geometri objek pada jarak d dari lensa; persamaan kerja faktor exp(iπ(1-d/f)(xf²+yf²)/(λf)); satuan d ≠ f; implikasi invariansi intensitas.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Parameter dominan d ≠ f mengikuti standar [S1] ([S2]) untuk kajian geometri objek pada jarak d dari lensa.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi: susun medan awal terkait geometri objek pada jarak d dari lensa, terapkan faktor exp(iπ(1-d/f)(xf²+yf²)/(λf)), lalu evaluasi invariansi intensitas.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 200 mm dan cahaya λ = 532,0 nm. Komponen frekuensi spasial fx = 40 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 4,256 mm dari sumbu optik. Kunci jawaban: xf = 4,256 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Lingkup kerja mencakup munculnya faktor fasa kuadratik (1 - d/f) di bidang Fourier pada optik koheren/parsial kontinu. Pemrosesan piksel digital diserahkan ke Informatika.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 7.A ke 7.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kerancuan konseptual muncul pada parameter d ≠ f ditafsirkan tanpa memperhatikan invariansi intensitas pada konteks geometri objek pada jarak d dari lensa ([S1]).</p>
-  </details>
-  <details>
-  <summary><h3>C. Geometri d = f: Transformasi Fourier Tepat Tanpa Fasa Kuadratik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 7.C: hilangnya faktor fasa kuadratik saat objek di bidang fokus depan (bidang fokus belakang sebagai bidang fourier).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengidentifikasi hilangnya faktor fasa kuadratik saat objek di bidang fokus depan pada geometri d = f: transformasi fourier tepat tanpa fasa kuadratik selaras literatur [S3].</p>
-  <h4>Poin bahasan</h4>
-  <p>Uraian hilangnya faktor fasa kuadratik saat objek di bidang fokus depan; struktur U(xf,yf) = (1/(iλf)) F{U0(x,y)}; peran d = f; pengecekan sistem 2f simetris.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Indeks kuantitatif d = f mengikuti standar [S2] ([S3]) untuk kajian geometri d = f: transformasi fourier tepat tanpa fasa kuadratik.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kerja analitis: susun medan awal terkait geometri d = f: transformasi fourier tepat tanpa fasa kuadratik, terapkan U(xf,yf) = (1/(iλf)) F{U0(x,y)}, lalu evaluasi sistem 2f simetris.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 250 mm dan cahaya λ = 632,8 nm. Komponen frekuensi spasial fx = 60 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 9,492 mm dari sumbu optik. Kunci jawaban: xf = 9,492 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Cakupan terbatas pada hilangnya faktor fasa kuadratik saat objek di bidang fokus depan pada optik koheren/parsial kontinu. Kecuali rekonstruksi hologram (Buku 41).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 7.B ke 7.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesilapan analisis sering terjadi akibat parameter d = f ditafsirkan tanpa memperhatikan sistem 2f simetris pada konteks geometri d = f: transformasi fourier tepat tanpa fasa kuadratik ([S2]).</p>
-  </details>
-  <details>
-  <summary><h3>D. Penskalaan Fisik Frekuensi Spasial pada Bidang Fourier</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 7.D: konversi posisi detektor (mm) menjadi frekuensi spasial (lp/mm) (bidang fokus belakang sebagai bidang fourier).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menghitung konversi posisi detektor (mm) menjadi frekuensi spasial (lp/mm) pada penskalaan fisik frekuensi spasial pada bidang fourier untuk verifikasi laboratorium [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi konversi posisi detektor (mm) menjadi frekuensi spasial (lp/mm); bentuk Δfx = Δxf / (λ f); makna xf = λ f fx; relasi terhadap pengaruh panjang fokus.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Suku utama xf = λ f fx mengikuti standar [S3] ([S4]) untuk kajian penskalaan fisik frekuensi spasial pada bidang fourier.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan derivasi: susun medan awal terkait penskalaan fisik frekuensi spasial pada bidang fourier, terapkan Δfx = Δxf / (λ f), lalu evaluasi pengaruh panjang fokus.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 150 mm dan cahaya λ = 632,8 nm. Komponen frekuensi spasial fx = 80 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 7,594 mm dari sumbu optik. Kunci jawaban: xf = 7,594 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus dikunci pada konversi posisi detektor (mm) menjadi frekuensi spasial (lp/mm) pada optik koheren/parsial kontinu. Pencetakan hologram dibahas di Buku 41.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 7.C ke 7.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan umum timbul bila parameter xf = λ f fx ditafsirkan tanpa memperhatikan pengaruh panjang fokus pada konteks penskalaan fisik frekuensi spasial pada bidang fourier ([S3]).</p>
-  </details>
-  <details>
-  <summary><h3>E. Efek Jarak Objek terhadap Batas Lebar Apertur (Vignetting)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 7.E: pembatasan komponen frekuensi tinggi ketika d > 0 (bidang fokus belakang sebagai bidang fourier).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca memetakan pembatasan komponen frekuensi tinggi ketika d > 0 pada efek jarak objek terhadap batas lebar apertur (vignetting) sesuai kerangka [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Aspek efek jarak objek terhadap batas lebar apertur (vignetting); ekspresi fx_max ≈ (R - r_obj)/(λ d); tinjauan R pupil lensa; dampak aturan pemilihan d.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Simbol fisis R pupil lensa mengikuti standar [S4] ([S1]) untuk kajian efek jarak objek terhadap batas lebar apertur (vignetting).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah baku: susun medan awal terkait efek jarak objek terhadap batas lebar apertur (vignetting), terapkan fx_max ≈ (R - r_obj)/(λ d), lalu evaluasi aturan pemilihan d.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 200 mm dan cahaya λ = 532,0 nm. Komponen frekuensi spasial fx = 100 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 10,640 mm dari sumbu optik. Kunci jawaban: xf = 10,640 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Kajian hanya mengupas pembatasan komponen frekuensi tinggi ketika d > 0 pada optik koheren/parsial kontinu. Aspek mikroelektronika tidak dibahas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan 7.D ke Bab 8.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Penyimpangan hasil kerap disebabkan parameter R pupil lensa ditafsirkan tanpa memperhatikan aturan pemilihan d pada konteks efek jarak objek terhadap batas lebar apertur (vignetting) ([S4]).</p>
-  </details>
+
+<strong>Catatan:</strong> Bukti analitis bahwa bidang fokus belakang lensa memuat transformasi Fourier spasial [S1] Bab 5.
+
+<details>
+<summary><h3>A. Geometri Objek Tepat di Depan Lensa (d = 0)</h3></summary>
+
+<p>Objek menempel pada permukaan lensa.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca membuktikan pembatalan eksponen ξ²+η² sehingga menyisakan fasa luar [S1] Bab 5.</p>
+
+<h4>Poin bahasan</h4>
+<p>Perkalian U0·tL diikuti propagasi z = f; skala fx = xf/(λf).</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>d = 0; (xf, yf) koordinat fokus [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Kalikan U0 dengan exp(−iπξ²/λf); terapkan Fresnel z = f; pertahankan fasa luar.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Celah w = 0,20 mm di depan f = 150 mm (λ = 632,8 nm) memiliki nihil pertama di xf = 0,475 mm. Latihan: apakah fasa luar memengaruhi foto |U|²? Kunci jawaban: tidak.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Iluminasi gelombang bidang normal.</p>
+
+<h4>Keterkaitan</h4>
+<p>Dasar kasus umum d ≠ 0 di 7.B.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengira fasa di d = 0 sudah datar murni.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Geometri Objek pada Jarak d dari Lensa</h3></summary>
+
+<p>Munculnya faktor kelengkungan residu (1−d/f).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menurunkan faktor exp[iπ(1−d/f)(xf²+yf²)/(λf)] [S1] Bab 5.</p>
+
+<h4>Poin bahasan</h4>
+<p>Propagasi d + lensa + propagasi f; invariansi intensitas terhadap d.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>C_d = 1 − d/f; d jarak objek (m) [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Faktorkan kelengkungan keluar integral; cek d = 0 (C = 1) dan d = f (C = 0).</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pada d = 50 mm, f = 200 mm, λ = 532 nm, C_d = 0,750; di xf = 4,0 mm fasa residu φ_res = 354,3 rad. Latihan: φ_res pada d = 200 mm? Kunci jawaban: 0,0 rad.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Tanpa vignetting di bingkai lensa.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menuju geometri 2f tepat di 7.C.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengira d mengubah skala posisi xf.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Geometri d = f: Transformasi Fourier Tepat Tanpa Fasa Kuadratik</h3></summary>
+
+<p>Sistem 2f simetris bebas kelengkungan fasa.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca membuktikan Uf = [1/(iλf)] F{U0} pada d = f [S1] Bab 5.</p>
+
+<h4>Poin bahasan</h4>
+<p>Jarak total 2f; keutuhan amplitudo dan fasa; syarat filter fasa & korelator.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>d = f; faktor amplitudo 1/(λf) (m⁻¹) [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Atur jarak objek–lensa = f dan lensa–filter = f; verifikasi fasa residu nol.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Sistem 2f (f = 250 mm, λ = 632,8 nm) sepanjang 500 mm memberi skala amplitudo 1/(λf) = 6.321.113 m⁻¹ dan fasa kuadratik 0,000 rad. Latihan: panjang 2f bila f = 150 mm? Kunci jawaban: 300 mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Posisi mekanis harus akurat dalam kedalaman fokus.</p>
+
+<h4>Keterkaitan</h4>
+<p>Separuh pertama arsitektur 4f Bab 8.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Memendekkan d < f pada korelator fasa.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Penskalaan Fisik Frekuensi Spasial pada Bidang Fourier</h3></summary>
+
+<p>Konversi mm detektor menjadi lp/mm objek.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung resolusi skala Δfx = Δxf/(λf) [S1], [S2].</p>
+
+<h4>Poin bahasan</h4>
+<p>Linieritas xf = λf·fx; pengaruh warna λ dan fokus f.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>λf konstanta skala (m²) [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Ukur jarak bintik dari DC; bagi dengan λf untuk frekuensi spasial.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Kamera piksel 5,0 µm di f = 300 mm (λ = 532 nm) memberi Δfx = 0,0313 siklus/mm per piksel. Latihan: posisi bintik kisi 100 siklus/mm? Kunci jawaban: 15,96 mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Fokus f harus akurat pada λ kerja.</p>
+
+<h4>Keterkaitan</h4>
+<p>Desain ukuran fisik masker Bab 9–11.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Memakai f lampu putih untuk laser merah.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Efek Jarak Objek terhadap Batas Lebar Apertur (Vignetting)</h3></summary>
+
+<p>Pemangkasan frekuensi tinggi saat objek jauh.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung fx_max = (R−r_obj)/(λd) untuk desain tanpa vignetting [S1] Bab 5.</p>
+
+<h4>Poin bahasan</h4>
+<p>Berkas tepi r_obj + d·λfx ≤ R; kompromi d kecil vs fasa residu.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>R jari-jari lensa; r_obj jari-jari objek [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Ukur selisih R−r_obj; bagi dengan λd untuk batas frekuensi bebas potong.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Objek r_obj = 8 mm, lensa R = 20 mm (λ = 532 nm) memberi fx_max = 112,8 siklus/mm di d = 200 mm dan 225,6 di d = 100 mm. Latihan: fx_max di d = 50 mm? Kunci jawaban: 451,1 siklus/mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Analisis geometris berkas tepi.</p>
+
+<h4>Keterkaitan</h4>
+<p>Penentuan ukuran lensa Bab 8.D.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Meletakkan objek lebar terlalu jauh dari lensa kecil.</p>
+
+</details>
+
 </details>
 
 <details>
 <summary><h2>Bab 8: Arsitektur Sistem 4f untuk Pemrosesan Optik</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menjelaskan rancangan kaskade dua lensa transformasi Fourier (konfigurasi 4f) yang menjadi tulang punggung pemfilteran spasial koheren [S1], [S2].</p>
-  <details>
-  <summary><h3>A. Tata Letak 4f Simetris dengan Dua Lensa Identik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 8.A: urutan jarak f–L1–f–Filter–f–L2–f untuk inversi spasial (arsitektur sistem 4f untuk pemrosesan optik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengkuantifikasi urutan jarak f–L1–f–Filter–f–L2–f untuk inversi spasial pada tata letak 4f simetris dengan dua lensa identik memakai pendekatan skalar [S1].</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip tata letak 4f simetris dengan dua lensa identik; persamaan kerja Uo(x,y) = -Ui(-x,-y) * h(x,y); satuan f1 = f2 = f; implikasi pembalikan sumbu koordinat.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Konvensi penulisan f1 = f2 = f mengikuti standar [S1] ([S2]) untuk kajian tata letak 4f simetris dengan dua lensa identik.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Metode pemecahan: susun medan awal terkait tata letak 4f simetris dengan dua lensa identik, terapkan Uo(x,y) = -Ui(-x,-y) * h(x,y), lalu evaluasi pembalikan sumbu koordinat.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 150 mm dan cahaya λ = 532,0 nm. Komponen frekuensi spasial fx = 20 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 1,596 mm dari sumbu optik. Kunci jawaban: xf = 1,596 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang bahasan berhenti di urutan jarak f–L1–f–Filter–f–L2–f untuk inversi spasial pada optik koheren/parsial kontinu. Algoritma citra komputer dikecualikan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari Bab 7 menuju 8.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan kerap terjadi saat parameter f1 = f2 = f ditafsirkan tanpa memperhatikan pembalikan sumbu koordinat pada konteks tata letak 4f simetris dengan dua lensa identik ([S1]).</p>
-  </details>
-  <details>
-  <summary><h3>B. Sistem 4f Asimetris dan Pembesaran Optik M = -f2/f1</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 8.B: skala ulang citra keluaran melalui rasio panjang fokus (arsitektur sistem 4f untuk pemrosesan optik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca memodelkan skala ulang citra keluaran melalui rasio panjang fokus pada sistem 4f asimetris dan pembesaran optik m = -f2/f1 untuk verifikasi laboratorium [S3].</p>
-  <h4>Poin bahasan</h4>
-  <p>Uraian skala ulang citra keluaran melalui rasio panjang fokus; struktur Uo(x,y) ∝ Ui(-x/M,-y/M); peran M = -f2/f1; pengecekan perbesaran lateral.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Besaran inti M = -f2/f1 mengikuti standar [S2] ([S3]) untuk kajian sistem 4f asimetris dan pembesaran optik m = -f2/f1.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Alur kerja: susun medan awal terkait sistem 4f asimetris dan pembesaran optik m = -f2/f1, terapkan Uo(x,y) ∝ Ui(-x/M,-y/M), lalu evaluasi perbesaran lateral.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 200 mm dan cahaya λ = 632,8 nm. Komponen frekuensi spasial fx = 40 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 5,062 mm dari sumbu optik. Kunci jawaban: xf = 5,062 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Topik dibatasi khusus skala ulang citra keluaran melalui rasio panjang fokus pada optik koheren/parsial kontinu. Di luar domain DSP elektronik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 8.A ke 8.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Salah tafsir sering berawal dari parameter M = -f2/f1 ditafsirkan tanpa memperhatikan perbesaran lateral pada konteks sistem 4f asimetris dan pembesaran optik m = -f2/f1 ([S2]).</p>
-  </details>
-  <details>
-  <summary><h3>C. Penjajaran Aksial dan Sensitivitas Pergeseran Bidang Filter</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 8.C: toleransi defokus Δz terhadap pergeseran fasa kuadratik (arsitektur sistem 4f untuk pemrosesan optik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menganalisis toleransi defokus Δz terhadap pergeseran fasa kuadratik pada penjajaran aksial dan sensitivitas pergeseran bidang filter mengacu konvensi [S3] dan [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi toleransi defokus Δz terhadap pergeseran fasa kuadratik; bentuk Δφ_err = π λ Δz (fx² + fy²); makna Δz; relasi terhadap kedalaman fokus Fourier.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Parameter dominan Δz mengikuti standar [S3] ([S4]) untuk kajian penjajaran aksial dan sensitivitas pergeseran bidang filter.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi: susun medan awal terkait penjajaran aksial dan sensitivitas pergeseran bidang filter, terapkan Δφ_err = π λ Δz (fx² + fy²), lalu evaluasi kedalaman fokus Fourier.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 250 mm dan cahaya λ = 532,0 nm. Komponen frekuensi spasial fx = 60 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 7,980 mm dari sumbu optik. Kunci jawaban: xf = 7,980 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Lingkup kerja mencakup toleransi defokus Δz terhadap pergeseran fasa kuadratik pada optik koheren/parsial kontinu. Tanpa membahas FFT diskret (bidang 08).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 8.B ke 8.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kerancuan konseptual muncul pada parameter Δz ditafsirkan tanpa memperhatikan kedalaman fokus Fourier pada konteks penjajaran aksial dan sensitivitas pergeseran bidang filter ([S3]).</p>
-  </details>
-  <details>
-  <summary><h3>D. Keterbatasan Ukuran Bidang Fourier dan Apertur Lensa</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 8.D: kapasitas ruang-lebar pita (Space-Bandwidth Product) (arsitektur sistem 4f untuk pemrosesan optik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengidentifikasi kapasitas ruang-lebar pita (Space-Bandwidth Product) pada keterbatasan ukuran bidang fourier dan apertur lensa berbasis bukti analitis [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Aspek keterbatasan ukuran bidang fourier dan apertur lensa; ekspresi fx_max = D/(2λf); tinjauan SBP = L_obj · 2 fx_max; dampak kapasitas informasi.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Indeks kuantitatif SBP = L_obj · 2 fx_max mengikuti standar [S4] ([S1]) untuk kajian keterbatasan ukuran bidang fourier dan apertur lensa.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kerja analitis: susun medan awal terkait keterbatasan ukuran bidang fourier dan apertur lensa, terapkan fx_max = D/(2λf), lalu evaluasi kapasitas informasi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 150 mm dan cahaya λ = 632,8 nm. Komponen frekuensi spasial fx = 80 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 7,594 mm dari sumbu optik. Kunci jawaban: xf = 7,594 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Cakupan terbatas pada kapasitas ruang-lebar pita (Space-Bandwidth Product) pada optik koheren/parsial kontinu. Tidak masuk ke teori kuantum medan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 8.C ke 8.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesilapan analisis sering terjadi akibat parameter SBP = L_obj · 2 fx_max ditafsirkan tanpa memperhatikan kapasitas informasi pada konteks keterbatasan ukuran bidang fourier dan apertur lensa ([S4]).</p>
-  </details>
-  <details>
-  <summary><h3>E. Konfigurasi Iluminasi Kolimasi dan Koherensi Spasial</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 8.E: peran spatial pinhole filter dalam membentuk gelombang bidang bersih (arsitektur sistem 4f untuk pemrosesan optik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menghitung peran spatial pinhole filter dalam membentuk gelombang bidang bersih pada konfigurasi iluminasi kolimasi dan koherensi spasial dalam satuan SI baku [S1].</p>
-  <h4>Poin bahasan</h4>
-  <p>Konsep dasar peran spatial pinhole filter dalam membentuk gelombang bidang bersih; formulasi d_pinhole ≈ 2,44 λ f_obj / D; batas parameter d_pinhole, f_obj, D; kaitan ukuran lubang jarum dan kolimasi.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Suku utama d_pinhole, f_obj, D mengikuti standar [S1] ([S2]) untuk kajian konfigurasi iluminasi kolimasi dan koherensi spasial.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan derivasi: susun medan awal terkait konfigurasi iluminasi kolimasi dan koherensi spasial, terapkan d_pinhole ≈ 2,44 λ f_obj / D, lalu evaluasi ukuran lubang jarum dan kolimasi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 200 mm dan cahaya λ = 632,8 nm. Komponen frekuensi spasial fx = 100 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 12,656 mm dari sumbu optik. Kunci jawaban: xf = 12,656 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus dikunci pada peran spatial pinhole filter dalam membentuk gelombang bidang bersih pada optik koheren/parsial kontinu. Pemrosesan piksel digital diserahkan ke Informatika.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 8.D ke 8.F.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan umum timbul bila parameter d_pinhole, f_obj, D ditafsirkan tanpa memperhatikan ukuran lubang jarum dan kolimasi pada konteks konfigurasi iluminasi kolimasi dan koherensi spasial ([S1]).</p>
-  </details>
-  <details>
-  <summary><h3>F. Stabilitas Mekanis dan Reduksi Refleksi Internal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 8.F: lapisan anti-refleksi dan manajemen hantu optik di bidang Fourier (arsitektur sistem 4f untuk pemrosesan optik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca memetakan lapisan anti-refleksi dan manajemen hantu optik di bidang Fourier pada stabilitas mekanis dan reduksi refleksi internal pada rezim paraksial [S3].</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip stabilitas mekanis dan reduksi refleksi internal; persamaan kerja rasio sinyal-terhadap-derau optik; satuan R &lt; 0,5%; implikasi kebersihan bidang filter.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Simbol fisis R &lt; 0,5% mengikuti standar [S2] ([S3]) untuk kajian stabilitas mekanis dan reduksi refleksi internal.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah baku: susun medan awal terkait stabilitas mekanis dan reduksi refleksi internal, terapkan rasio sinyal-terhadap-derau optik, lalu evaluasi kebersihan bidang filter.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 250 mm dan cahaya λ = 532,0 nm. Komponen frekuensi spasial fx = 120 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 15,960 mm dari sumbu optik. Kunci jawaban: xf = 15,960 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Kajian hanya mengupas lapisan anti-refleksi dan manajemen hantu optik di bidang Fourier pada optik koheren/parsial kontinu. Kecuali rekonstruksi hologram (Buku 41).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan 8.E ke Bab 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Penyimpangan hasil kerap disebabkan parameter R &lt; 0,5% ditafsirkan tanpa memperhatikan kebersihan bidang filter pada konteks stabilitas mekanis dan reduksi refleksi internal ([S2]).</p>
-  </details>
+
+<strong>Catatan:</strong> Kaskade dua lensa transformasi Fourier simetris dan asimetris untuk penyaringan spasial koheren [S1] Bab 6.
+
+<details>
+<summary><h3>A. Tata Letak 4f Simetris dengan Dua Lensa Identik</h3></summary>
+
+<p>Inversi sumbu akibat dua Fourier berurutan.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca membuktikan Uo(x,y) = −Ui(−x,−y) tanpa filter [S1] Bab 6.</p>
+
+<h4>Poin bahasan</h4>
+<p>Urutan f–L1–f–Filter–f–L2–f; panjang total 4f; pembalikan 180°.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>f1 = f2 = f; M = −1 [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Terapkan F{F{U}}(x) = U(−x); sisipkan filter H di bidang tengah.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Dua lensa f = 150 mm membentuk meja L_total = 4f = 600 mm; titik (+3,5; −2,0) mm terpetakan ke (−3,5; +2,0) mm. Latihan: panjang total bila f = 250 mm? Kunci jawaban: 1.000 mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Sumbu optik sejajar tunggal.</p>
+
+<h4>Keterkaitan</h4>
+<p>Arsitektur dasar Bab 9–14.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengabaikan pembalikan 180° di keluaran.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Sistem 4f Asimetris dan Pembesaran Optik M = −f2/f1</h3></summary>
+
+<p>Skala ulang citra melalui rasio fokus.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menurunkan M = −f2/f1 dan perubahan intensitas 1/M² [S1], [S2].</p>
+
+<h4>Poin bahasan</h4>
+<p>L1 skala λf1, L2 skala λf2; panjang meja 2(f1+f2).</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>M = −f2/f1; L_tot = 2(f1+f2) [S2].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Pilih |M| dari rasio sensor/objek; tetapkan f2 = |M|·f1.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Sistem f1 = 200 mm, f2 = 100 mm memberi M = −0,50×, L_tot = 600 mm, dan kerapatan daya 4,00×. Latihan: M dan L_tot jika f2 = 300 mm? Kunci jawaban: M = −1,50×; L_tot = 1.000 mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Pasangan lensa harus cocok f/# agar aberasi rendah.</p>
+
+<h4>Keterkaitan</h4>
+<p>Penyesuaian sensor kamera Bab 18.A.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengganti f2 tanpa menggeser kamera ke fokus baru.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Penjajaran Aksial dan Sensitivitas Pergeseran Bidang Filter</h3></summary>
+
+<p>Toleransi salah posisi Δz di tengah sistem 4f.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung Δz_max = 1/(2λfx_max²) dari batas fasa π/2 [S1] Bab 6.</p>
+
+<h4>Poin bahasan</h4>
+<p>Galat fasa Δφ_err = πλΔz(fx²+fy²); efek paling berat pada frekuensi tinggi.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Δz geseran aksial (m); fx_max batas frekuensi [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Substitusi λ dan fx_max ke Δz_max = 1/(2λfx_max²); pilih mikrometer sesuai.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk λ = 532 nm dan fx_max = 50 siklus/mm, Δz_max = 0,38 mm. Latihan: Δz_max bila fx_max = 100 siklus/mm? Kunci jawaban: 0,094 mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Hanya mengkaji geseran aksial (bukan tilt).</p>
+
+<h4>Keterkaitan</h4>
+<p>Spesifikasi tahap translasi Bab 18.C.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Menjajarkan filter hanya memakai penggaris kasar.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Keterbatasan Ukuran Bidang Fourier dan Apertur Lensa</h3></summary>
+
+<p>Kapasitas informasi Space-Bandwidth Product.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung SBP = L_obj·2fx_max dari diameter filter D [S1], [S2].</p>
+
+<h4>Poin bahasan</h4>
+<p>fx_max = D/(2λf); SBP² untuk jumlah titik 2D independen.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>L_obj lebar objek; D diameter filter [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Hitung fx_max = D/(2λf); kalikan 2·L_obj untuk SBP 1D.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>D = 40 mm, f = 200 mm, λ = 632,8 nm, L_obj = 12 mm memberi fx_max = 158,0 siklus/mm dan SBP 1D ≈ 3.793. Latihan: SBP² (2D)? Kunci jawaban: ≈ 14,38 juta.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Batas teoretis lensa bebas aberasi.</p>
+
+<h4>Keterkaitan</h4>
+<p>Batas kapasitas sebelum Bab 9.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengukur kapasitas hanya dari D tanpa fokus f.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Konfigurasi Iluminasi Kolimasi dan Koherensi Spasial</h3></summary>
+
+<p>Pembersih berkas laser memakai pinhole filter.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung diameter pinhole d_p ≈ 2,44 λ f_obj / D_beam [S2], [S3].</p>
+
+<h4>Poin bahasan</h4>
+<p>Objektif + pinhole di fokus + kolimator; pembuangan derau cincin debu.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>f_obj fokus objektif; D_beam diameter berkas masuk [S3].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Hitung cakram Airy d_Airy; pilih pinhole 1,2–1,5× lebih besar.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Laser λ = 632,8 nm, D_beam = 1,2 mm, objektif 10× (f_obj = 16 mm) memberi d_Airy = 20,6 µm (pilih pinhole 25 µm). Latihan: d_Airy pada objektif 20× (8 mm)? Kunci jawaban: 10,3 µm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Pinhole terlalu kecil memotong daya dan memicu dering.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menjamin gelombang bidang bersih di Bab 9.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Melewati tahap pinhole sehingga derau debu ikut tercitra.</p>
+
+</details>
+
+<details>
+<summary><h3>F. Stabilitas Mekanis dan Reduksi Refleksi Internal</h3></summary>
+
+<p>Menekan pantulan hantu dengan lapisan anti-refleksi.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca membandingkan rugi pantulan Fresnel kaca polos vs AR V-coat [S3].</p>
+
+<h4>Poin bahasan</h4>
+<p>R = [(n−1)/(n+1)]² (~4,2% BK7); lapisan AR R < 0,5%; meja berperedam.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>R reflektansi per muka kaca [S3].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Hitung rugi 4 muka = 1−(1−R)⁴ untuk kaca polos vs AR.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pada BK7 (n = 1,515), R polos = 4,19% (rugi 4 muka 15,7%), sedangkan AR 0,25% hanya merugi 1,00%. Latihan: transmisi total 4 muka AR 0,25%? Kunci jawaban: 99,00%.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Hanya pantulan permukaan; debu di Bab 18.D.</p>
+
+<h4>Keterkaitan</h4>
+<p>Melengkapi desain meja Bab 8.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Memasang kaca datar polos tegak lurus sumbu di fokus.</p>
+
+</details>
+
 </details>
 
 <details>
 <summary><h2>Bab 9: Prinsip Dasar Spatial Filtering dan Fungsi Alih</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas bagaimana topeng amplitudo atau fasa di bidang Fourier memodifikasi spektrum frekuensi spasial objek secara selektif [S1], [S3].</p>
-  <details>
-  <summary><h3>A. Hubungan Fungsi Alih H(fx,fy) dan Masker Filter tF(xf,yf)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 9.A: pemetaan langsung posisi fisik masker ke respon frekuensi (prinsip dasar spatial filtering dan fungsi alih).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengevaluasi pemetaan langsung posisi fisik masker ke respon frekuensi pada hubungan fungsi alih h(fx,fy) dan masker filter tf(xf,yf) mengacu konvensi [S2] dan [S3].</p>
-  <h4>Poin bahasan</h4>
-  <p>Uraian pemetaan langsung posisi fisik masker ke respon frekuensi; struktur Uo = F⁻¹{H · F{Ui}}; peran H(fx,fy) = tF(λf fx, λf fy); pengecekan sintesis filter analog.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Variabel kunci H(fx,fy) = tF(λf fx, λf fy) mengikuti standar [S2] ([S3]) untuk kajian hubungan fungsi alih h(fx,fy) dan masker filter tf(xf,yf).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rangkaian analisis: susun medan awal terkait hubungan fungsi alih h(fx,fy) dan masker filter tf(xf,yf), terapkan Uo = F⁻¹{H · F{Ui}}, lalu evaluasi sintesis filter analog.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 150 mm dan cahaya λ = 632,8 nm. Komponen frekuensi spasial fx = 20 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 1,898 mm dari sumbu optik. Kunci jawaban: xf = 1,898 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan terfokus pada pemetaan langsung posisi fisik masker ke respon frekuensi pada optik koheren/parsial kontinu. Kecuali rekonstruksi hologram (Buku 41).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari Bab 8 menuju 9.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Bias perhitungan sering timbul saat parameter H(fx,fy) = tF(λf fx, λf fy) ditafsirkan tanpa memperhatikan sintesis filter analog pada konteks hubungan fungsi alih h(fx,fy) dan masker filter tf(xf,yf) ([S2]).</p>
-  </details>
-  <details>
-  <summary><h3>B. Filter Amplitudo Biner: Stop dan Celah</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 9.B: realisasi masker gelap/terang menggunakan logam terukir atau pelat film (prinsip dasar spatial filtering dan fungsi alih).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengkuantifikasi realisasi masker gelap/terang menggunakan logam terukir atau pelat film pada filter amplitudo biner: stop dan celah dengan ketelitian numerik [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi realisasi masker gelap/terang menggunakan logam terukir atau pelat film; bentuk atenuasi komponen tertentu; makna tF ∈ {0, 1}; relasi terhadap ketajaman tepi potongan.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Konvensi penulisan tF ∈ {0, 1} mengikuti standar [S3] ([S4]) untuk kajian filter amplitudo biner: stop dan celah.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Metode pemecahan: susun medan awal terkait filter amplitudo biner: stop dan celah, terapkan atenuasi komponen tertentu, lalu evaluasi ketajaman tepi potongan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 200 mm dan cahaya λ = 532,0 nm. Komponen frekuensi spasial fx = 40 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 4,256 mm dari sumbu optik. Kunci jawaban: xf = 4,256 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang bahasan berhenti di realisasi masker gelap/terang menggunakan logam terukir atau pelat film pada optik koheren/parsial kontinu. Pencetakan hologram dibahas di Buku 41.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 9.A ke 9.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan kerap terjadi saat parameter tF ∈ {0, 1} ditafsirkan tanpa memperhatikan ketajaman tepi potongan pada konteks filter amplitudo biner: stop dan celah ([S3]).</p>
-  </details>
-  <details>
-  <summary><h3>C. Filter Fasa Murni dan Kombinasi Kompleks</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 9.C: manipulasi fasa tanpa membuang energi optik total (prinsip dasar spatial filtering dan fungsi alih).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca memodelkan manipulasi fasa tanpa membuang energi optik total pada filter fasa murni dan kombinasi kompleks dalam satuan SI baku [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Aspek filter fasa murni dan kombinasi kompleks; ekspresi transmisi daya 100%; tinjauan tF = exp(iφ(fx,fy)); dampak modulasi fasa terarah.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Besaran inti tF = exp(iφ(fx,fy)) mengikuti standar [S4] ([S1]) untuk kajian filter fasa murni dan kombinasi kompleks.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Alur kerja: susun medan awal terkait filter fasa murni dan kombinasi kompleks, terapkan transmisi daya 100%, lalu evaluasi modulasi fasa terarah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 250 mm dan cahaya λ = 632,8 nm. Komponen frekuensi spasial fx = 60 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 9,492 mm dari sumbu optik. Kunci jawaban: xf = 9,492 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Topik dibatasi khusus manipulasi fasa tanpa membuang energi optik total pada optik koheren/parsial kontinu. Aspek mikroelektronika tidak dibahas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 9.B ke 9.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Salah tafsir sering berawal dari parameter tF = exp(iφ(fx,fy)) ditafsirkan tanpa memperhatikan modulasi fasa terarah pada konteks filter fasa murni dan kombinasi kompleks ([S4]).</p>
-  </details>
-  <details>
-  <summary><h3>D. Filter Redaman Gradual (Apodisasi) untuk Menekan Osilasi Gibbs</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 9.D: fungsi Gauss atau Hamming guna mengurangi dering (ringing) (prinsip dasar spatial filtering dan fungsi alih).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menganalisis fungsi Gauss atau Hamming guna mengurangi dering (ringing) pada filter redaman gradual (apodisasi) untuk menekan osilasi gibbs guna perancangan bangku optik [S1].</p>
-  <h4>Poin bahasan</h4>
-  <p>Konsep dasar fungsi Gauss atau Hamming guna mengurangi dering (ringing); formulasi reduksi lobus samping PSF; batas parameter H(f) = exp(-f²/(2σ²)); kaitan kompromi lebar-pita.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Parameter dominan H(f) = exp(-f²/(2σ²)) mengikuti standar [S1] ([S2]) untuk kajian filter redaman gradual (apodisasi) untuk menekan osilasi gibbs.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi: susun medan awal terkait filter redaman gradual (apodisasi) untuk menekan osilasi gibbs, terapkan reduksi lobus samping PSF, lalu evaluasi kompromi lebar-pita.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 150 mm dan cahaya λ = 632,8 nm. Komponen frekuensi spasial fx = 80 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 7,594 mm dari sumbu optik. Kunci jawaban: xf = 7,594 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Lingkup kerja mencakup fungsi Gauss atau Hamming guna mengurangi dering (ringing) pada optik koheren/parsial kontinu. Algoritma citra komputer dikecualikan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 9.C ke 9.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kerancuan konseptual muncul pada parameter H(f) = exp(-f²/(2σ²)) ditafsirkan tanpa memperhatikan kompromi lebar-pita pada konteks filter redaman gradual (apodisasi) untuk menekan osilasi gibbs ([S1]).</p>
-  </details>
-  <details>
-  <summary><h3>E. Pengukuran Transmitansi dan Kalibrasi Filter Spasial</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 9.E: verifikasi profil fungsi alih memakai kisi uji standar USAF (prinsip dasar spatial filtering dan fungsi alih).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengidentifikasi verifikasi profil fungsi alih memakai kisi uji standar USAF pada pengukuran transmitansi dan kalibrasi filter spasial selaras literatur [S3].</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip pengukuran transmitansi dan kalibrasi filter spasial; persamaan kerja η = I_out / I_in; satuan MTF terukur; implikasi uji keterulangan.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Indeks kuantitatif MTF terukur mengikuti standar [S2] ([S3]) untuk kajian pengukuran transmitansi dan kalibrasi filter spasial.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kerja analitis: susun medan awal terkait pengukuran transmitansi dan kalibrasi filter spasial, terapkan η = I_out / I_in, lalu evaluasi uji keterulangan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 200 mm dan cahaya λ = 632,8 nm. Komponen frekuensi spasial fx = 100 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 12,656 mm dari sumbu optik. Kunci jawaban: xf = 12,656 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Cakupan terbatas pada verifikasi profil fungsi alih memakai kisi uji standar USAF pada optik koheren/parsial kontinu. Di luar domain DSP elektronik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan 9.D ke Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesilapan analisis sering terjadi akibat parameter MTF terukur ditafsirkan tanpa memperhatikan uji keterulangan pada konteks pengukuran transmitansi dan kalibrasi filter spasial ([S2]).</p>
-  </details>
+
+<strong>Catatan:</strong> Penyisipan masker amplitudo atau fasa di bidang Fourier untuk mensintesis fungsi alih H(fx,fy) [S1] Bab 8.
+
+<details>
+<summary><h3>A. Hubungan Fungsi Alih H(fx,fy) dan Masker Filter tF(xf,yf)</h3></summary>
+
+<p>Pemetaan posisi fisik masker ke respon frekuensi.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mengonversi spesifikasi H(fx,fy) menjadi ukuran fisik tF(xf,yf) pada fokus f [S1] Bab 8.</p>
+
+<h4>Poin bahasan</h4>
+<p>tF(xf,yf) = H(xf/(λf), yf/(λf)); sistem 4f sebagai konvolver analog.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>tF transmitansi masker; skala λf (m²) [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Substitusi fx = xf/(λf) dan fy = yf/(λf) ke profil desain H.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Filter Gaussian σf = 15 siklus/mm di f = 200 mm (λ = 632,8 nm) memiliki lebar fisik σx = λf·σf = 1,90 mm. Latihan: hitung σx bila f = 100 mm. Kunci jawaban: 0,95 mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Berlaku pada iluminasi koheren.</p>
+
+<h4>Keterkaitan</h4>
+<p>Dasar masker Bab 10–11.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Salah membagi x/f tanpa faktor λ.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Filter Amplitudo Biner: Stop dan Celah</h3></summary>
+
+<p>Topeng logam opak-transparan sederhana.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menilai kebutuhan kerapatan optik OD ≥ 3 agar kebocoran blokir ≤ 0,1% [S1], [S3].</p>
+
+<h4>Poin bahasan</h4>
+<p>tF ∈ {0, 1}; krom pada kaca; kemunculan lobus samping tepi tajam.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>OD = −log10(T); OD = 3 → T = 0,1% [S3].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Tentukan area opak; hitung T = 10^(−OD) untuk memeriksa kebocoran.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Penghalang DC krom memiliki OD = 3,5 sehingga kebocoran intensitas T = 10^(−3,5) = 0,0316%. Latihan: OD minimum agar kebocoran ≤ 0,01%? Kunci jawaban: OD ≥ 4,0.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Tidak dapat mengontrol fasa maupun menekan dering.</p>
+
+<h4>Keterkaitan</h4>
+<p>Dipakai di filter dasar Bab 10.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Memakai tinta printer biasa (OD ≈ 1,2) sehingga cahaya DC bocor ~6%.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Filter Fasa Murni dan Kombinasi Kompleks</h3></summary>
+
+<p>Modulasi fasa tanpa membuang daya optik.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung ketebalan dielektrik d = φλ/[2π(n−1)] untuk pergeseran fasa φ [S1].</p>
+
+<h4>Poin bahasan</h4>
+<p>tF = exp[iφ(fx,fy)]; efisiensi transmisi mendekati 100%.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>d ketebalan lapisan (m); n indeks bias bahan [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Pilih target fasa φ; hitung d = φλ/[2π(n−1)].</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Kuarsa (n = 1,460) untuk pergeseran π rad pada λ = 532 nm membutuhkan d = 578,3 nm. Latihan: ketebalan untuk π/2 rad (Zernike)? Kunci jawaban: 289,1 nm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Peka terhadap perubahan panjang gelombang laser.</p>
+
+<h4>Keterkaitan</h4>
+<p>Dasar pelat Zernike Bab 12 & vortex 11.D.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengharapkan filter fasa menghapus daya DC total.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Filter Redaman Gradual (Apodisasi) untuk Menekan Osilasi Gibbs</h3></summary>
+
+<p>Menghaluskan tepi masker untuk meredam dering.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca membandingkan lobus samping sinc² biner (−13,3 dB) terhadap filter Gaussian [S1], [S2].</p>
+
+<h4>Poin bahasan</h4>
+<p>Fenomena Gibbs; profil exp(−f²/2σ²); trade-off lebar lobus vs dering.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>σ standar deviasi Gaussian; PSLR (dB) [S2].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Ganti tepi biner dengan profil Gaussian; ukur penurunan puncak dering.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Filter Gaussian σ = 20 siklus/mm bebas lobus samping dengan lebar PSF σx = 1/(2πσ) = 7,96 µm. Latihan: transmitansi daya |H|² di f = 2σ? Kunci jawaban: 1,83%.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Melebarkan lobus utama PSF sedikit.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menyempurnakan filter tepi Bab 10.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Memotong Gaussian terlalu sempit di r = 1σ.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Pengukuran Transmitansi dan Kalibrasi Filter Spasial</h3></summary>
+
+<p>Verifikasi eksperimen fungsi alih masker.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung kontras Michelson C = (Imax−Imin)/(Imax+Imin) saat uji kisi USAF [S2], [S3].</p>
+
+<h4>Poin bahasan</h4>
+<p>Pemindaian profil T(xf); uji keterulangan memakai sensor daya.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>C kontras Michelson; T(xf) = I_out/I_in [S3].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Ukur puncak terang Imax dan lembah gelap Imin; hitung C.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pengukuran kisi USAF menghasilkan Imax = 180 µW/cm² dan Imin = 12 µW/cm², memberi C = 0,875. Latihan: hitung C bila Imin naik menjadi 45 µW/cm². Kunci jawaban: 0,600.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Hanya mengukur amplitudo (fasa butuh interferometer).</p>
+
+<h4>Keterkaitan</h4>
+<p>Penutup desain Bab 9.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengkalibrasi filter hanya di satu titik tengah.</p>
+
+</details>
+
 </details>
 
 <details>
 <summary><h2>Bab 10: Filter Low-Pass, High-Pass, dan Band-Pass Optik</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas tiga kelas filter frekuensi dasar untuk penghalusan, penajaman, dan isolasi pola periodik tertentu di bidang Fourier [S1], [S3].</p>
-  <details>
-  <summary><h3>A. Filter Low-Pass (Lubang Lingkaran) untuk Penghalusan Citra</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 10.A: pemotongan komponen frekuensi tinggi dan penghilangan derau bintik (filter low-pass, high-pass, dan band-pass optik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menurunkan pemotongan komponen frekuensi tinggi dan penghilangan derau bintik pada filter low-pass (lubang lingkaran) untuk penghalusan citra pada rezim paraksial [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi pemotongan komponen frekuensi tinggi dan penghilangan derau bintik; bentuk H = circ(r/R); makna fc = R/(λf); relasi terhadap batas resolusi baru.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi kerja fc = R/(λf) mengikuti standar [S3] ([S4]) untuk kajian filter low-pass (lubang lingkaran) untuk penghalusan citra.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Skema penentuan: susun medan awal terkait filter low-pass (lubang lingkaran) untuk penghalusan citra, terapkan H = circ(r/R), lalu evaluasi batas resolusi baru.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 150 mm dan cahaya λ = 632,8 nm. Komponen frekuensi spasial fx = 20 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 1,898 mm dari sumbu optik. Kunci jawaban: xf = 1,898 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Analisis difokuskan ke pemotongan komponen frekuensi tinggi dan penghilangan derau bintik pada optik koheren/parsial kontinu. Tanpa membahas FFT diskret (bidang 08).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari Bab 9 menuju 10.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekurangtelitian lazim terjadi jika parameter fc = R/(λf) ditafsirkan tanpa memperhatikan batas resolusi baru pada konteks filter low-pass (lubang lingkaran) untuk penghalusan citra ([S3]).</p>
-  </details>
-  <details>
-  <summary><h3>B. Filter High-Pass (Penghalang Sumbu) untuk Penguatan Kontras Tepi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 10.B: penghapusan komponen DC guna menyorot gradien intensitas tajam (filter low-pass, high-pass, dan band-pass optik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengevaluasi penghapusan komponen DC guna menyorot gradien intensitas tajam pada filter high-pass (penghalang sumbu) untuk penguatan kontras tepi guna perancangan bangku optik [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Aspek filter high-pass (penghalang sumbu) untuk penguatan kontras tepi; ekspresi H = 1 - circ(r/r_stop); tinjauan r_stop; dampak pergeseran rata-rata nol.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Variabel kunci r_stop mengikuti standar [S4] ([S1]) untuk kajian filter high-pass (penghalang sumbu) untuk penguatan kontras tepi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rangkaian analisis: susun medan awal terkait filter high-pass (penghalang sumbu) untuk penguatan kontras tepi, terapkan H = 1 - circ(r/r_stop), lalu evaluasi pergeseran rata-rata nol.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 200 mm dan cahaya λ = 532,0 nm. Komponen frekuensi spasial fx = 40 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 4,256 mm dari sumbu optik. Kunci jawaban: xf = 4,256 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan terfokus pada penghapusan komponen DC guna menyorot gradien intensitas tajam pada optik koheren/parsial kontinu. Tidak masuk ke teori kuantum medan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 10.A ke 10.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Bias perhitungan sering timbul saat parameter r_stop ditafsirkan tanpa memperhatikan pergeseran rata-rata nol pada konteks filter high-pass (penghalang sumbu) untuk penguatan kontras tepi ([S4]).</p>
-  </details>
-  <details>
-  <summary><h3>C. Filter Band-Pass (Cincin Anular) untuk Seleksi Skala Pola</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 10.C: ekstraksi fitur berukuran khusus di antara frekuensi fc1 dan fc2 (filter low-pass, high-pass, dan band-pass optik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengkuantifikasi ekstraksi fitur berukuran khusus di antara frekuensi fc1 dan fc2 pada filter band-pass (cincin anular) untuk seleksi skala pola memakai pendekatan skalar [S1].</p>
-  <h4>Poin bahasan</h4>
-  <p>Konsep dasar ekstraksi fitur berukuran khusus di antara frekuensi fc1 dan fc2; formulasi H = circ(r/R2) - circ(r/R1); batas parameter fc1 &lt; f &lt; fc2; kaitan seleksi ukuran butir.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Konvensi penulisan fc1 &lt; f &lt; fc2 mengikuti standar [S1] ([S2]) untuk kajian filter band-pass (cincin anular) untuk seleksi skala pola.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Metode pemecahan: susun medan awal terkait filter band-pass (cincin anular) untuk seleksi skala pola, terapkan H = circ(r/R2) - circ(r/R1), lalu evaluasi seleksi ukuran butir.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 250 mm dan cahaya λ = 632,8 nm. Komponen frekuensi spasial fx = 60 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 9,492 mm dari sumbu optik. Kunci jawaban: xf = 9,492 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang bahasan berhenti di ekstraksi fitur berukuran khusus di antara frekuensi fc1 dan fc2 pada optik koheren/parsial kontinu. Pemrosesan piksel digital diserahkan ke Informatika.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 10.B ke 10.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan kerap terjadi saat parameter fc1 &lt; f &lt; fc2 ditafsirkan tanpa memperhatikan seleksi ukuran butir pada konteks filter band-pass (cincin anular) untuk seleksi skala pola ([S1]).</p>
-  </details>
-  <details>
-  <summary><h3>D. Filter Band-Stop (Notch) untuk Penghapusan Pola Periodik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 10.D: memblokir bintik difraksi spesifik dari kisi latar belakang (filter low-pass, high-pass, dan band-pass optik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca memodelkan memblokir bintik difraksi spesifik dari kisi latar belakang pada filter band-stop (notch) untuk penghapusan pola periodik untuk verifikasi laboratorium [S3].</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip filter band-stop (notch) untuk penghapusan pola periodik; persamaan kerja H = 0 di titik orde kisi; satuan (fx0, fy0); implikasi pembersihan garis raster.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Besaran inti (fx0, fy0) mengikuti standar [S2] ([S3]) untuk kajian filter band-stop (notch) untuk penghapusan pola periodik.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Alur kerja: susun medan awal terkait filter band-stop (notch) untuk penghapusan pola periodik, terapkan H = 0 di titik orde kisi, lalu evaluasi pembersihan garis raster.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 150 mm dan cahaya λ = 632,8 nm. Komponen frekuensi spasial fx = 80 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 7,594 mm dari sumbu optik. Kunci jawaban: xf = 7,594 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Topik dibatasi khusus memblokir bintik difraksi spesifik dari kisi latar belakang pada optik koheren/parsial kontinu. Kecuali rekonstruksi hologram (Buku 41).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 10.C ke 10.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Salah tafsir sering berawal dari parameter (fx0, fy0) ditafsirkan tanpa memperhatikan pembersihan garis raster pada konteks filter band-stop (notch) untuk penghapusan pola periodik ([S2]).</p>
-  </details>
-  <details>
-  <summary><h3>E. Analisis Rasio Sinyal-Derau dan Energi Keluaran Filter</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 10.E: perhitungan daya yang diteruskan menggunakan teorema Parseval (filter low-pass, high-pass, dan band-pass optik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menganalisis perhitungan daya yang diteruskan menggunakan teorema Parseval pada analisis rasio sinyal-derau dan energi keluaran filter mengacu konvensi [S3] dan [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Uraian perhitungan daya yang diteruskan menggunakan teorema Parseval; struktur efisiensi daya optik; peran ηE = ∬|H A|² / ∬|A|²; pengecekan evaluasi sensitivitas detektor.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Parameter dominan ηE = ∬|H A|² / ∬|A|² mengikuti standar [S3] ([S4]) untuk kajian analisis rasio sinyal-derau dan energi keluaran filter.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi: susun medan awal terkait analisis rasio sinyal-derau dan energi keluaran filter, terapkan efisiensi daya optik, lalu evaluasi evaluasi sensitivitas detektor.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 200 mm dan cahaya λ = 632,8 nm. Komponen frekuensi spasial fx = 100 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 12,656 mm dari sumbu optik. Kunci jawaban: xf = 12,656 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Lingkup kerja mencakup perhitungan daya yang diteruskan menggunakan teorema Parseval pada optik koheren/parsial kontinu. Pencetakan hologram dibahas di Buku 41.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan 10.D ke Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kerancuan konseptual muncul pada parameter ηE = ∬|H A|² / ∬|A|² ditafsirkan tanpa memperhatikan evaluasi sensitivitas detektor pada konteks analisis rasio sinyal-derau dan energi keluaran filter ([S3]).</p>
-  </details>
+
+<strong>Catatan:</strong> Topeng selektif dasar di bidang Fourier untuk penghalusan, tepi, pita skala, dan notch [S1] Bab 8.
+
+<details>
+<summary><h3>A. Filter Low-Pass (Lubang Lingkaran) untuk Penghalusan Citra</h3></summary>
+
+<p>Pemotongan detail halus dan derau bintik.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung frekuensi potong fc = R/(λf) dan periode terkecil lolos [S1] Bab 8.</p>
+
+<h4>Poin bahasan</h4>
+<p>H = circ(r/R); hubungan bukaan iris dengan kabur tepi.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>R jari-jari iris (m); Λmin = 1/fc [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Atur diameter iris D = 2λf·fc tepat di bawah frekuensi derau.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Iris R = 0,80 mm di f = 200 mm (λ = 632,8 nm) menghasilkan fc = 6,32 siklus/mm (Λmin = 158,2 µm). Latihan: diameter 2R agar fc = 10 siklus/mm? Kunci jawaban: 2,53 mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Menurunkan ketajaman citra secara merata.</p>
+
+<h4>Keterkaitan</h4>
+<p>Kebalikan high-pass 10.B.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Menutup iris terlalu rapat hingga objek buram.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Filter High-Pass (Penghalang Sumbu) untuk Penguatan Kontras Tepi</h3></summary>
+
+<p>Memblokir DC latar rata untuk menonjolkan tepi.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung ukuran titik penghalang r_stop = λf·fc_low [S1], [S2].</p>
+
+<h4>Poin bahasan</h4>
+<p>H = 1 − circ(r/r_stop); prinsip medan gelap; kehilangan daya besar.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>r_stop jari-jari penghalang (m); fc_low batas bawah lolos [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Tentukan frekuensi latar lambat; pasang titik krom berdiameter 2·r_stop.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk meredam latar < 2,0 siklus/mm pada f = 250 mm, λ = 532 nm, titik penghalang berjari-jari r_stop = 0,266 mm. Latihan: fc_low jika diameter titik 1,00 mm? Kunci jawaban: 3,76 siklus/mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Membuang > 90% daya laser sehingga butuh eksposur panjang.</p>
+
+<h4>Keterkaitan</h4>
+<p>Fondasi dark-field Bab 11.A.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Titik blokir terlalu besar merusak interior objek.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Filter Band-Pass (Cincin Anular) untuk Seleksi Skala Pola</h3></summary>
+
+<p>Isolasi pita frekuensi objek tertentu.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung jari-jari dalam R1 dan luar R2 masker cincin anular [S1].</p>
+
+<h4>Poin bahasan</h4>
+<p>H = circ(r/R2) − circ(r/R1); lebar pita Δf = fc2 − fc1.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>R1 = λf·fc1; R2 = λf·fc2 [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Tetapkan f_mid ≈ 1/d_target; hitung R1 dan R2 mengapit f_mid.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pita 10–25 siklus/mm (f = 200 mm, λ = 632,8 nm) memakai R1 = 1,27 mm dan R2 = 3,16 mm. Latihan: lebar pita Δf? Kunci jawaban: 15,0 siklus/mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Sangat peka terhadap eksentrisitas pemasangan.</p>
+
+<h4>Keterkaitan</h4>
+<p>Terkait seleksi ukuran kisi Bab 13.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Cincin melayang tanpa penyangga atau kaca substrat.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Filter Band-Stop (Notch) untuk Penghapusan Pola Periodik</h3></summary>
+
+<p>Memblokir bintik orde kisi latar belakang.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menentukan koordinat fisik bintik orde (±λf·m/d, 0) untuk penutup notch [S1], [S3].</p>
+
+<h4>Poin bahasan</h4>
+<p>Isolasi pola periodik tanpa mengaburkan detail acak citra.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>fx0 = ±m/d; xf0 = ±λf·fx0 [S3].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Ukur posisi orde kisi di bidang Fourier; tutup tepat bintik dengan titik opak kecil.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Garis raster d = 40 µm (fx0 = 25 siklus/mm) di f = 150 mm, λ = 632,8 nm muncul di xf0 = ±2,37 mm. Latihan: posisi orde kedua (m = 2)? Kunci jawaban: ±4,75 mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Tidak efektif untuk derau acak (speckle).</p>
+
+<h4>Keterkaitan</h4>
+<p>Dipakai pada inspeksi wafer Bab 13.E.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Titik notch terlalu besar memakan sinyal objek.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Analisis Rasio Sinyal-Derau dan Energi Keluaran Filter</h3></summary>
+
+<p>Efisiensi daya optik berbasis teorema Parseval.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung ηE = ∬|H·A|² / ∬|A|² dan daya laser minimum [S1], [S2].</p>
+
+<h4>Poin bahasan</h4>
+<p>Porsi energi puncak DC vs pita tinggi; kebutuhan sensitivitas sensor.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>ηE efisiensi energi (%); P_out = ηE·P_in [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Integrasikan daya di zona lolos H = 1; bagi terhadap total daya masukan.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Jika 85% energi dari 10,0 mW berada di puncak DC dan diblokir high-pass ideal, daya tersisa P_out = 1,50 mW (ηE = 15,0%). Latihan: daya laser min bila sensor butuh 0,30 mW dan ηE = 3,0%? Kunci jawaban: 10,0 mW.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Mengabaikan absorpsi kaca dan pantulan Fresnel.</p>
+
+<h4>Keterkaitan</h4>
+<p>Penutup Bab 10.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengira daya citra pasca-filter tetap sebesar laser awal.</p>
+
+</details>
+
 </details>
 
 <details>
 <summary><h2>Bab 11: Deteksi Tepi Optik (Optical Edge Detection)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengkaji metode optik murni untuk mengekstrak tepi objek menggunakan pemfilteran spasial termasuk filter DC-block, diferensiator orde satu, dan filter spiral [S1], [S2].</p>
-  <details>
-  <summary><h3>A. Deteksi Tepi melalui Pemblokiran Komponen DC (Dark-Field)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 11.A: teknik medan gelap untuk menyorot kontur objek transparan atau biner (deteksi tepi optik (optical edge detection)).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca membandingkan teknik medan gelap untuk menyorot kontur objek transparan atau biner pada deteksi tepi melalui pemblokiran komponen dc (dark-field) memakai pendekatan skalar [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Aspek deteksi tepi melalui pemblokiran komponen dc (dark-field); ekspresi I_out ∝ |Ui - Ūi|²; tinjauan r_DC; dampak kontur ganda simetris.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kuantitas terukur r_DC mengikuti standar [S4] ([S1]) untuk kajian deteksi tepi melalui pemblokiran komponen dc (dark-field).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap hitung: susun medan awal terkait deteksi tepi melalui pemblokiran komponen dc (dark-field), terapkan I_out ∝ |Ui - Ūi|², lalu evaluasi kontur ganda simetris.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 150 mm dan cahaya λ = 632,8 nm. Komponen frekuensi spasial fx = 20 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 1,898 mm dari sumbu optik. Kunci jawaban: xf = 1,898 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Uraian hanya meliputi teknik medan gelap untuk menyorot kontur objek transparan atau biner pada optik koheren/parsial kontinu. Aspek mikroelektronika tidak dibahas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari Bab 10 menuju 11.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan tipikal muncul ketika parameter r_DC ditafsirkan tanpa memperhatikan kontur ganda simetris pada konteks deteksi tepi melalui pemblokiran komponen dc (dark-field) ([S4]).</p>
-  </details>
-  <details>
-  <summary><h3>B. Filter Diferensiator Spasial ∂/∂x dan ∂/∂y</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 11.B: realisasi fungsi alih linier i2πfx secara optik (deteksi tepi optik (optical edge detection)).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menurunkan realisasi fungsi alih linier i2πfx secara optik pada filter diferensiator spasial ∂/∂x dan ∂/∂y sesuai kerangka [S1].</p>
-  <h4>Poin bahasan</h4>
-  <p>Konsep dasar realisasi fungsi alih linier i2πfx secara optik; formulasi F{∂U/∂x} = i2πfx A(fx,fy); batas parameter H(fx) = i2πfx / f_max; kaitan deteksi tepi terarah.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi kerja H(fx) = i2πfx / f_max mengikuti standar [S1] ([S2]) untuk kajian filter diferensiator spasial ∂/∂x dan ∂/∂y.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Skema penentuan: susun medan awal terkait filter diferensiator spasial ∂/∂x dan ∂/∂y, terapkan F{∂U/∂x} = i2πfx A(fx,fy), lalu evaluasi deteksi tepi terarah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 200 mm dan cahaya λ = 532,0 nm. Komponen frekuensi spasial fx = 40 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 4,256 mm dari sumbu optik. Kunci jawaban: xf = 4,256 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Analisis difokuskan ke realisasi fungsi alih linier i2πfx secara optik pada optik koheren/parsial kontinu. Algoritma citra komputer dikecualikan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 11.A ke 11.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekurangtelitian lazim terjadi jika parameter H(fx) = i2πfx / f_max ditafsirkan tanpa memperhatikan deteksi tepi terarah pada konteks filter diferensiator spasial ∂/∂x dan ∂/∂y ([S1]).</p>
-  </details>
-  <details>
-  <summary><h3>C. Filter Laplacian Isotropik ∇² untuk Deteksi Tepi Segala Arah</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 11.C: fungsi alih kuadratik -(fx²+fy²) guna menonjolkan perubahan kelengkungan (deteksi tepi optik (optical edge detection)).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengevaluasi fungsi alih kuadratik -(fx²+fy²) guna menonjolkan perubahan kelengkungan pada filter laplacian isotropik ∇² untuk deteksi tepi segala arah mengacu konvensi [S2] dan [S3].</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip filter laplacian isotropik ∇² untuk deteksi tepi segala arah; persamaan kerja F{∇²U} = -4π²(fx²+fy²) A; satuan H(f) ∝ (fx² + fy²); implikasi ketajaman kontur isotropik.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Variabel kunci H(f) ∝ (fx² + fy²) mengikuti standar [S2] ([S3]) untuk kajian filter laplacian isotropik ∇² untuk deteksi tepi segala arah.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rangkaian analisis: susun medan awal terkait filter laplacian isotropik ∇² untuk deteksi tepi segala arah, terapkan F{∇²U} = -4π²(fx²+fy²) A, lalu evaluasi ketajaman kontur isotropik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 250 mm dan cahaya λ = 632,8 nm. Komponen frekuensi spasial fx = 60 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 9,492 mm dari sumbu optik. Kunci jawaban: xf = 9,492 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan terfokus pada fungsi alih kuadratik -(fx²+fy²) guna menonjolkan perubahan kelengkungan pada optik koheren/parsial kontinu. Di luar domain DSP elektronik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 11.B ke 11.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Bias perhitungan sering timbul saat parameter H(f) ∝ (fx² + fy²) ditafsirkan tanpa memperhatikan ketajaman kontur isotropik pada konteks filter laplacian isotropik ∇² untuk deteksi tepi segala arah ([S2]).</p>
-  </details>
-  <details>
-  <summary><h3>D. Filter Fasa Spiral (Vortex) untuk Deteksi Tepi Isotropik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 11.D: topeng fasa exp(iθ) sebagai transformasi Hilbert radial dua dimensi (deteksi tepi optik (optical edge detection)).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengkuantifikasi topeng fasa exp(iθ) sebagai transformasi Hilbert radial dua dimensi pada filter fasa spiral (vortex) untuk deteksi tepi isotropik dengan ketelitian numerik [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Uraian topeng fasa exp(iθ) sebagai transformasi Hilbert radial dua dimensi; struktur peningkatan tepi fase &amp; amplitudo; peran H = exp(iφ); pengecekan muatan topologis l = 1.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Konvensi penulisan H = exp(iφ) mengikuti standar [S3] ([S4]) untuk kajian filter fasa spiral (vortex) untuk deteksi tepi isotropik.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Metode pemecahan: susun medan awal terkait filter fasa spiral (vortex) untuk deteksi tepi isotropik, terapkan peningkatan tepi fase &amp; amplitudo, lalu evaluasi muatan topologis l = 1.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 150 mm dan cahaya λ = 532,0 nm. Komponen frekuensi spasial fx = 80 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 6,384 mm dari sumbu optik. Kunci jawaban: xf = 6,384 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang bahasan berhenti di topeng fasa exp(iθ) sebagai transformasi Hilbert radial dua dimensi pada optik koheren/parsial kontinu. Tanpa membahas FFT diskret (bidang 08).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 11.C ke 11.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan kerap terjadi saat parameter H = exp(iφ) ditafsirkan tanpa memperhatikan muatan topologis l = 1 pada konteks filter fasa spiral (vortex) untuk deteksi tepi isotropik ([S3]).</p>
-  </details>
-  <details>
-  <summary><h3>E. Filter Celah (Directional Slit) untuk Ekstraksi Orientasi Garis</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 11.E: pemisahan garis vertikal, horizontal, dan diagonal secara selektif (deteksi tepi optik (optical edge detection)).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca memodelkan pemisahan garis vertikal, horizontal, dan diagonal secara selektif pada filter celah (directional slit) untuk ekstraksi orientasi garis dalam satuan SI baku [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi pemisahan garis vertikal, horizontal, dan diagonal secara selektif; bentuk isolasi pita ortogonal di bidang Fourier; makna θ_slit; relasi terhadap analisis arah serat.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Besaran inti θ_slit mengikuti standar [S4] ([S1]) untuk kajian filter celah (directional slit) untuk ekstraksi orientasi garis.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Alur kerja: susun medan awal terkait filter celah (directional slit) untuk ekstraksi orientasi garis, terapkan isolasi pita ortogonal di bidang Fourier, lalu evaluasi analisis arah serat.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 200 mm dan cahaya λ = 632,8 nm. Komponen frekuensi spasial fx = 100 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 12,656 mm dari sumbu optik. Kunci jawaban: xf = 12,656 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Topik dibatasi khusus pemisahan garis vertikal, horizontal, dan diagonal secara selektif pada optik koheren/parsial kontinu. Tidak masuk ke teori kuantum medan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 11.D ke 11.F.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Salah tafsir sering berawal dari parameter θ_slit ditafsirkan tanpa memperhatikan analisis arah serat pada konteks filter celah (directional slit) untuk ekstraksi orientasi garis ([S4]).</p>
-  </details>
-  <details>
-  <summary><h3>F. Evaluasi Lebar Tepi dan Artefak Dering Optik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 11.F: kuantifikasi lebar transisi 10%–90% pada citra deteksi tepi (deteksi tepi optik (optical edge detection)).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menganalisis kuantifikasi lebar transisi 10%–90% pada citra deteksi tepi pada evaluasi lebar tepi dan artefak dering optik guna perancangan bangku optik [S1].</p>
-  <h4>Poin bahasan</h4>
-  <p>Aspek evaluasi lebar tepi dan artefak dering optik; ekspresi kompromi lebar-pita vs derau; tinjauan w_edge; dampak kriteria performa tepi.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Parameter dominan w_edge mengikuti standar [S1] ([S2]) untuk kajian evaluasi lebar tepi dan artefak dering optik.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi: susun medan awal terkait evaluasi lebar tepi dan artefak dering optik, terapkan kompromi lebar-pita vs derau, lalu evaluasi kriteria performa tepi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem transformasi Fourier memakai lensa f = 250 mm dan cahaya λ = 632,8 nm. Komponen frekuensi spasial fx = 120 siklus/mm dipetakan ke posisi bidang fokus xf = λ·f·fx = 18,984 mm dari sumbu optik. Kunci jawaban: xf = 18,984 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Lingkup kerja mencakup kuantifikasi lebar transisi 10%–90% pada citra deteksi tepi pada optik koheren/parsial kontinu. Pemrosesan piksel digital diserahkan ke Informatika.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan 11.E ke Bab 12.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kerancuan konseptual muncul pada parameter w_edge ditafsirkan tanpa memperhatikan kriteria performa tepi pada konteks evaluasi lebar tepi dan artefak dering optik ([S1]).</p>
-  </details>
+
+<strong>Catatan:</strong> Ekstraksi kontur objek secara paralel melalui dark-field, diferensiator, Laplacian, vortex, dan celah arah [S1], [S2].
+
+<details>
+<summary><h3>A. Deteksi Tepi melalui Pemblokiran Komponen DC (Dark-Field)</h3></summary>
+
+<p>Menyorot kontur dengan memadamkan latar seragam.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung intensitas tepi I_out ∝ |Ui − Ūi|² pada medan gelap [S1].</p>
+
+<h4>Poin bahasan</h4>
+<p>Penghapusan rata-rata Ūi; munculnya kontur ganda simetris.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Ūi amplitudo rata-rata; r_DC jari-jari blokir [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Hitung selisih medan terhadap latar Ūi; kuadratkan untuk intensitas.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Latar Ūi = 0,80 dan fitur Ui = 1,00 memberi intensitas tepi medan gelap |1,00−0,80|² = 0,040 di atas latar 0,000. Latihan: kontras Michelson ideal? Kunci jawaban: 1,000 (100%).</p>
+
+<h4>Batas Cakupan</h4>
+<p>Gradien lambat ikut hilang bila r_DC terlalu besar.</p>
+
+<h4>Keterkaitan</h4>
+<p>Dibandingkan diferensiator 11.B.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengharapkan garis tepi satu piksel tanpa difraksi.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Filter Diferensiator Spasial ∂/∂x dan ∂/∂y</h3></summary>
+
+<p>Turunan orde satu sebagai perkalian i2πfx.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca merancang masker H(fx) = i·fx/f_max dengan lompatan fasa π [S1] Bab 8.</p>
+
+<h4>Poin bahasan</h4>
+<p>F{∂U/∂x} = i2πfx A; kepekaan tepi tegak lurus sumbu filter.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>H(fx) = i fx/f_max; |H| ≤ 1 [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Buat gradien |fx|/f_max dan tambah pelat fasa π di separuh fx < 0.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Diferensiator pita ±40 siklus/mm pada fx = 20 siklus/mm memberi |H| = 0,500 (daya 25,0%). Latihan: transmitansi daya pada fx = 10 siklus/mm? Kunci jawaban: 6,25%.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Hanya peka pada tepi ortogonal sumbu x.</p>
+
+<h4>Keterkaitan</h4>
+<p>Diperluas isotropik di 11.C.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Lupa pelat fasa π pada separuh bidang negatif.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Filter Laplacian Isotropik ∇² untuk Deteksi Tepi Segala Arah</h3></summary>
+
+<p>Deteksi kontur tanpa bergantung sudut.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menurunkan fungsi kuadratik radial H(f_r) = −(f_r/f_max)² [S1] Bab 8.</p>
+
+<h4>Poin bahasan</h4>
+<p>F{∇²U} = −4π²(fx²+fy²)A; isotropik tanpa lompatan fasa π; peka derau tinggi.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>f_r = √(fx²+fy²); H(f_r) = −(f_r/f_max)² [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Rancang masker parabolik radial; batasi di luar R_max.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Filter Laplacian f_max = 50 siklus/mm pada f_r = 25 siklus/mm memberi |H| = 0,250 (daya 6,25%). Latihan: rasio daya f_r = 40 vs 20 siklus/mm? Kunci jawaban: 16,0×.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Peka terhadap speckle; padukan Gaussian (LoG).</p>
+
+<h4>Keterkaitan</h4>
+<p>Alternatif fasa murni di 11.D.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Memakai Laplacian tanpa batas luar penekan derau.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Filter Fasa Spiral (Vortex) untuk Deteksi Tepi Isotropik</h3></summary>
+
+<p>Pelat azimut exp(iθ) berefisiensi tinggi.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung tinggi undakan kaca pelat fasa spiral l = 1 [S1], [S2].</p>
+
+<h4>Poin bahasan</h4>
+<p>Transformasi Hilbert radial 2D; muatan topologis l; peniadaan interior datar.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>H(θ) = exp(ilθ); h_step = lλ/(n−1) [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Sejajarkan singularitas pusat vortex tepat di titik DC bidang Fourier.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pelat kaca (n = 1,520, l = 1) pada λ = 532 nm memiliki undakan h_step = 1.023,1 nm. Latihan: tinggi undakan bila l = 2? Kunci jawaban: 2.046,2 nm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Sensitif terhadap pergeseran pusat beberapa µm.</p>
+
+<h4>Keterkaitan</h4>
+<p>Alternatif daya tinggi terhadap 11.C.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Memakai pelat desain 633 nm untuk laser 532 nm.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Filter Celah (Directional Slit) untuk Ekstraksi Orientasi Garis</h3></summary>
+
+<p>Pemisahan garis atau serat berdasarkan sudut.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca memetakan sudut objek θ_obj ke sudut celah θ_slit = θ_obj + 90° [S1], [S3].</p>
+
+<h4>Poin bahasan</h4>
+<p>Ortogonalitas posisi–frekuensi; kompromi lebar celah vs selektivitas sudut.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>θ_slit = θ_obj + 90°; Δθ ≈ 2 arctan(w/(2r_f)) [S3].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Putar celah tegak lurus garis target; amati isolasi arah di keluaran.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Garis miring 35° diloloskan celah di 125°; lebar w = 0,20 mm di r_f = 2,00 mm memberi Δθ ≈ 5,7°. Latihan: θ_slit untuk garis horizontal? Kunci jawaban: 90,0°.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Garis melengkung akan terpotong di bagian luar sudut seleksi.</p>
+
+<h4>Keterkaitan</h4>
+<p>Dipakai di inspeksi kain 13.D.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Memasang celah sejajar arah garis objek.</p>
+
+</details>
+
+<details>
+<summary><h3>F. Evaluasi Lebar Tepi dan Artefak Dering Optik</h3></summary>
+
+<p>Kuantifikasi ketajaman tepi 10%–90%.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung lebar transisi w_edge ≈ 0,44/fc untuk batas difraksi [S1], [S2].</p>
+
+<h4>Poin bahasan</h4>
+<p>Rise width 10%–90%; kompromi ketajaman vs overshoot Gibbs.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>w_edge (m); fc frekuensi potong (siklus/m) [S2].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Ambil profil potongan melintang tepi; ukur jarak 10%–90% dan cek 0,44/fc.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pada fc = 40 siklus/mm, lebar transisi tepi teoritis w_edge ≈ 11,0 µm. Latihan: fc minimum agar w_edge ≤ 5,0 µm? Kunci jawaban: 88,0 siklus/mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Untuk tepi ganda dark-field gunakan FWHM.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menutup Bab 11 menuju Bab 12.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Menilai ketajaman tepi hanya secara visual.</p>
+
+</details>
+
 </details>
 
 <details>
 <summary><h2>Bab 12: Pemfilteran Fasa: Schlieren dan Mikroskopi Kontras Fasa Zernike</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan penerapan prinsip bidang Fourier untuk memvisualisasikan objek fasa transparan melalui metode Schlieren dan kontras fasa Zernike [S1], [S4].</p>
-  <details>
-  <summary><h3>A. Objek Fasa Lemah dan Pendekatan Linier exp(iφ) ≈ 1 + iφ</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 12.A: pemisahan komponen DC (1) dan komponen terdifraksi (iφ) di bidang Fourier (pemfilteran fasa).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca merumuskan pemisahan komponen DC (1) dan komponen terdifraksi (iφ) di bidang Fourier pada objek fasa lemah dan pendekatan linier exp(iφ) ≈ 1 + iφ berbasis bukti analitis [S1].</p>
-  <h4>Poin bahasan</h4>
-  <p>Konsep dasar pemisahan komponen DC (1) dan komponen terdifraksi (iφ) di bidang Fourier; formulasi U0 ≈ 1 + iφ(x,y); batas parameter φ ≪ 1 rad; kaitan ketidaklihatan pada citra biasa.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Koordinat analitis φ ≪ 1 rad mengikuti standar [S1] ([S2]) untuk kajian objek fasa lemah dan pendekatan linier exp(iφ) ≈ 1 + iφ.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Mekanisme kalkulasi: susun medan awal terkait objek fasa lemah dan pendekatan linier exp(iφ) ≈ 1 + iφ, terapkan U0 ≈ 1 + iφ(x,y), lalu evaluasi ketidaklihatan pada citra biasa.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Objek fasa lemah dengan pergeseran fasa lokal φ = 0,10 rad diamati memakai pelat fasa Zernike ±π/2 (a = 1). Intensitas ternormalisasi untuk kontras positif I+ ≈ 1 + 2φ = 1,20 dan negatif I− ≈ 1 − 2φ = 0,80. Kunci jawaban: I+ = 1,20 dan I− = 0,80.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Materi terarah ke pemisahan komponen DC (1) dan komponen terdifraksi (iφ) di bidang Fourier pada optik koheren/parsial kontinu. Pemrosesan piksel digital diserahkan ke Informatika.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari Bab 11 menuju 12.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Ketidaktepatan lazim terlihat bila parameter φ ≪ 1 rad ditafsirkan tanpa memperhatikan ketidaklihatan pada citra biasa pada konteks objek fasa lemah dan pendekatan linier exp(iφ) ≈ 1 + iφ ([S1]).</p>
-  </details>
-  <details>
-  <summary><h3>B. Pergeseran Fasa Pelat Zernike ±π/2</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 12.B: mengubah kuadratur fasa iφ menjadi perubahan intensitas terukur (pemfilteran fasa).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca membandingkan mengubah kuadratur fasa iφ menjadi perubahan intensitas terukur pada pergeseran fasa pelat zernike ±π/2 dengan ketelitian numerik [S3].</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip pergeseran fasa pelat zernike ±π/2; persamaan kerja I ≈ 1 ± 2φ(x,y); satuan H(0,0) = e^(±iπ/2); implikasi kontras positif vs negatif.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kuantitas terukur H(0,0) = e^(±iπ/2) mengikuti standar [S2] ([S3]) untuk kajian pergeseran fasa pelat zernike ±π/2.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap hitung: susun medan awal terkait pergeseran fasa pelat zernike ±π/2, terapkan I ≈ 1 ± 2φ(x,y), lalu evaluasi kontras positif vs negatif.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Objek fasa lemah dengan pergeseran fasa lokal φ = 0,20 rad diamati memakai pelat fasa Zernike ±π/2 (a = 1). Intensitas ternormalisasi untuk kontras positif I+ ≈ 1 + 2φ = 1,40 dan negatif I− ≈ 1 − 2φ = 0,60. Kunci jawaban: I+ = 1,40 dan I− = 0,60.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Uraian hanya meliputi mengubah kuadratur fasa iφ menjadi perubahan intensitas terukur pada optik koheren/parsial kontinu. Kecuali rekonstruksi hologram (Buku 41).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 12.A ke 12.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan tipikal muncul ketika parameter H(0,0) = e^(±iπ/2) ditafsirkan tanpa memperhatikan kontras positif vs negatif pada konteks pergeseran fasa pelat zernike ±π/2 ([S2]).</p>
-  </details>
-  <details>
-  <summary><h3>C. Optimasi Redaman Amplitudo pada Cincin Fasa</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 12.C: penyeimbangan amplitudo latar belakang terhadap sinyal fasa lemah (pemfilteran fasa).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menurunkan penyeimbangan amplitudo latar belakang terhadap sinyal fasa lemah pada optimasi redaman amplitudo pada cincin fasa pada rezim paraksial [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Uraian penyeimbangan amplitudo latar belakang terhadap sinyal fasa lemah; struktur I ≈ a² ± 2aφ(x,y); peran a &lt; 1 transmitansi; pengecekan peningkatan visibilitas kontras.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi kerja a &lt; 1 transmitansi mengikuti standar [S3] ([S4]) untuk kajian optimasi redaman amplitudo pada cincin fasa.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Skema penentuan: susun medan awal terkait optimasi redaman amplitudo pada cincin fasa, terapkan I ≈ a² ± 2aφ(x,y), lalu evaluasi peningkatan visibilitas kontras.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Objek fasa lemah dengan pergeseran fasa lokal φ = 0,30 rad diamati memakai pelat fasa Zernike ±π/2 (a = 1). Intensitas ternormalisasi untuk kontras positif I+ ≈ 1 + 2φ = 1,60 dan negatif I− ≈ 1 − 2φ = 0,40. Kunci jawaban: I+ = 1,60 dan I− = 0,40.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Analisis difokuskan ke penyeimbangan amplitudo latar belakang terhadap sinyal fasa lemah pada optik koheren/parsial kontinu. Pencetakan hologram dibahas di Buku 41.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 12.B ke 12.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekurangtelitian lazim terjadi jika parameter a &lt; 1 transmitansi ditafsirkan tanpa memperhatikan peningkatan visibilitas kontras pada konteks optimasi redaman amplitudo pada cincin fasa ([S3]).</p>
-  </details>
-  <details>
-  <summary><h3>D. Optika Schlieren dengan Ujung Pisau (Knife-Edge)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 12.D: pemblokiran setengah bidang Fourier untuk menampakkan gradien indeks bias (pemfilteran fasa).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengevaluasi pemblokiran setengah bidang Fourier untuk menampakkan gradien indeks bias pada optika schlieren dengan ujung pisau (knife-edge) guna perancangan bangku optik [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi pemblokiran setengah bidang Fourier untuk menampakkan gradien indeks bias; bentuk ΔI ∝ ∂n/∂x; makna H(fx) = u(fx); relasi terhadap aliran gas dan panas.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Variabel kunci H(fx) = u(fx) mengikuti standar [S4] ([S1]) untuk kajian optika schlieren dengan ujung pisau (knife-edge).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rangkaian analisis: susun medan awal terkait optika schlieren dengan ujung pisau (knife-edge), terapkan ΔI ∝ ∂n/∂x, lalu evaluasi aliran gas dan panas.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Objek fasa lemah dengan pergeseran fasa lokal φ = 0,40 rad diamati memakai pelat fasa Zernike ±π/2 (a = 1). Intensitas ternormalisasi untuk kontras positif I+ ≈ 1 + 2φ = 1,80 dan negatif I− ≈ 1 − 2φ = 0,20. Kunci jawaban: I+ = 1,80 dan I− = 0,20.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan terfokus pada pemblokiran setengah bidang Fourier untuk menampakkan gradien indeks bias pada optik koheren/parsial kontinu. Aspek mikroelektronika tidak dibahas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 12.C ke 12.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Bias perhitungan sering timbul saat parameter H(fx) = u(fx) ditafsirkan tanpa memperhatikan aliran gas dan panas pada konteks optika schlieren dengan ujung pisau (knife-edge) ([S4]).</p>
-  </details>
-  <details>
-  <summary><h3>E. Artefak Halo dan Shade-Off pada Kontras Fasa</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 12.E: dampak ukuran fisik cakram fasa terhadap objek berukuran besar (pemfilteran fasa).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengkuantifikasi dampak ukuran fisik cakram fasa terhadap objek berukuran besar pada artefak halo dan shade-off pada kontras fasa memakai pendekatan skalar [S1].</p>
-  <h4>Poin bahasan</h4>
-  <p>Aspek artefak halo dan shade-off pada kontras fasa; ekspresi distribusi cahaya di tepi objek lebar; tinjauan r_disk; dampak batas pemakaian kuantitatif.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Konvensi penulisan r_disk mengikuti standar [S1] ([S2]) untuk kajian artefak halo dan shade-off pada kontras fasa.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Metode pemecahan: susun medan awal terkait artefak halo dan shade-off pada kontras fasa, terapkan distribusi cahaya di tepi objek lebar, lalu evaluasi batas pemakaian kuantitatif.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Objek fasa lemah dengan pergeseran fasa lokal φ = 0,50 rad diamati memakai pelat fasa Zernike ±π/2 (a = 1). Intensitas ternormalisasi untuk kontras positif I+ ≈ 1 + 2φ = 2,00 dan negatif I− ≈ 1 − 2φ = 0,00. Kunci jawaban: I+ = 2,00 dan I− = 0,00.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang bahasan berhenti di dampak ukuran fisik cakram fasa terhadap objek berukuran besar pada optik koheren/parsial kontinu. Algoritma citra komputer dikecualikan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan 12.D ke Bab 13.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan kerap terjadi saat parameter r_disk ditafsirkan tanpa memperhatikan batas pemakaian kuantitatif pada konteks artefak halo dan shade-off pada kontras fasa ([S1]).</p>
-  </details>
+
+<strong>Catatan:</strong> Visualisasi objek fasa transparan lemah di bidang Fourier [S1] Bab 6 dan [S4] Bab 8.
+
+<details>
+<summary><h3>A. Objek Fasa Lemah dan Pendekatan Linier exp(iφ) ≈ 1 + iφ</h3></summary>
+
+<p>Sifat kuadratur antara DC dan sinyal terdifraksi.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca membuktikan kontras citra biasa hanya ~φ² untuk φ ≪ 1 rad [S1], [S4].</p>
+
+<h4>Poin bahasan</h4>
+<p>Ekspansi Taylor 1+iφ; |1+iφ|² ≈ 1+φ²; tak terlihatnya objek fasa murni.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>φ ≤ 0,2 rad syarat fasa lemah [S4].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Pisahkan suku DC (1) dan fluktuasi (iφ); hitung kontras tanpa filter.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Sel tipis φ = 0,10 rad tanpa filter menghasilkan I ≈ 1 + 0,010 = 1,010 (kontras 1,0%). Latihan: kontras awal bila φ = 0,05 rad? Kunci jawaban: 0,25%.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Tidak sah untuk objek tebal (φ > 0,3 rad).</p>
+
+<h4>Keterkaitan</h4>
+<p>Motivasi pelat Zernike 12.B.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Memakai linierisasi pada φ ≥ 1 rad.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Pergeseran Fasa Pelat Zernike ±π/2</h3></summary>
+
+<p>Mengubah kuadratur fasa menjadi intensitas 1 ± 2φ.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menurunkan I ≈ 1 ± 2φ dengan pergeseran DC sebesar ±π/2 [S4] Bab 8.</p>
+
+<h4>Poin bahasan</h4>
+<p>Kontras positif (+π/2) vs negatif (−π/2); lonjakan visibilitas 2φ vs φ².</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>H(0,0) = exp(±iπ/2) = ±i [S4].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Kalikan suku DC (1) dengan ±i; jumlahkan iφ; kuadratkan.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk sel φ = 0,10 rad, pelat +π/2 menghasilkan I ≈ 1,200 (kontras 20,0%, naik 20×). Latihan: I untuk pelat −π/2? Kunci jawaban: 0,800.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Cahaya terdifraksi harus lepas dari cakram DC.</p>
+
+<h4>Keterkaitan</h4>
+<p>Dioptimasi redaman di 12.C.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Menukar arti kontras terang/gelap.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Optimasi Redaman Amplitudo pada Cincin Fasa</h3></summary>
+
+<p>Penyeimbangan amplitudo latar terhadap sinyal lemah.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung kenaikan kontras 2φ/a saat daya latar diredam a² [S4].</p>
+
+<h4>Poin bahasan</h4>
+<p>H(0,0) = a exp(±iπ/2); I ≈ a² ± 2aφ; T_disk lazim 10%–25%.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>a transmitansi amplitudo (0 < a ≤ 1); T_disk = a² [S4].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Hitung a = √T_disk; evaluasi kontras relatif 2φ/a.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Objek φ = 0,04 rad dengan T_disk = 16% (a = 0,40) memberi I ≈ 0,16 ± 0,032 (kontras relatif 20,0%, naik 2,5×). Latihan: kenaikan bila T_disk = 9%? Kunci jawaban: 3,33×.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Redaman berlebih membuat derau kamera dominan.</p>
+
+<h4>Keterkaitan</h4>
+<p>Melengkapi mikroskopi Zernike.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengira redaman menaikkan resolusi optik.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Optika Schlieren dengan Ujung Pisau (Knife-Edge)</h3></summary>
+
+<p>Visualisasi gradien indeks bias aliran udara.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung kontras ΔI/I = f·εx/a_s dari sudut belok sinar εx [S2], [S3].</p>
+
+<h4>Poin bahasan</h4>
+<p>H(fx) = u(fx); sensitivitas sebanding fokus f; gradien tegak lurus pisau.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>εx = ∫(1/n)(∂n/∂x)dz; Δx = f·εx [S3].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Ubah defleksi εx menjadi pergeseran Δx = f·εx di bidang pisau; bagi dengan tinggi berkas terbuka a_s.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Defleksi εx = 0,20 mrad di f = 500 mm memberi Δx = 0,100 mm; bila a_s = 0,500 mm maka ΔI/I = 20,0%. Latihan: kontras bila f = 1.000 mm? Kunci jawaban: 40,0%.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Tidak peka gradien sejajar tepi pisau.</p>
+
+<h4>Keterkaitan</h4>
+<p>Terkait diferensiator 11.B.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Memotong berkas terlalu dalam hingga tepi kabur.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Artefak Halo dan Shade-Off pada Kontras Fasa</h3></summary>
+
+<p>Distorsi tepi terang dan peredupan tengah objek lebar.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menilai ambang lebar objek terhadap fc_halo = r_disk/(λf) pada φ = 0,08 rad [S4].</p>
+
+<h4>Poin bahasan</h4>
+<p>Kebocoran frekuensi rendah ke cakram DC; sifat semi-kuantitatif Zernike.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>fc_halo = r_disk/(λf); φ = 0,08 rad ≪ 1 [S4].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Bandingkan ukuran objek D terhadap 1/fc_halo untuk memprediksi halo.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Dengan r_disk = 0,11 mm, f = 200 mm, λ = 550 nm (fc_halo = 1,00 siklus/mm), objek fasa lemah φ = 0,08 rad selebar 5,0 mm menampilkan tepi I+ ≈ 1,16 namun tengah meredup mendekati 1,00. Latihan: lebar maks bebas shade-off parah? Kunci jawaban: ≲ 1,00 mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Untuk fasa absolut gunakan interferometri holografi (Buku 41).</p>
+
+<h4>Keterkaitan</h4>
+<p>Jembatan ke Abbe Bab 13.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Menganggap halo sebagai membran sel asli.</p>
+
+</details>
+
 </details>
 
 <details>
 <summary><h2>Bab 13: Analisis dan Seleksi Pola Periodik (Eksperimen Abbe)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menghubungkan pembentukan citra mikroskop Abbe dengan rekonstruksi selektif komponen Fourier dari struktur periodik dan kisi [S3], [S4].</p>
-  <details>
-  <summary><h3>A. Eksperimen Abbe dan Orde Difraksi Primer di Bidang Belakang</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 13.A: hubungan periode kisi d dengan sudut difraksi θm (analisis dan seleksi pola periodik (eksperimen abbe)).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca memetakan hubungan periode kisi d dengan sudut difraksi θm pada eksperimen abbe dan orde difraksi primer di bidang belakang pada rezim paraksial [S3].</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip eksperimen abbe dan orde difraksi primer di bidang belakang; persamaan kerja jarak orde di bidang fokus Δxf = λf/d; satuan sin θm = mλ/d; implikasi batas resolusi dua berkas.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Simbol fisis sin θm = mλ/d mengikuti standar [S2] ([S3]) untuk kajian eksperimen abbe dan orde difraksi primer di bidang belakang.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah baku: susun medan awal terkait eksperimen abbe dan orde difraksi primer di bidang belakang, terapkan jarak orde di bidang fokus Δxf = λf/d, lalu evaluasi batas resolusi dua berkas.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Kisi transmisi periodik dengan periode d = 50 µm disinari gelombang bidang λ = 550,0 nm. Jarak Talbot pertama zT = 2d²/λ = 9,09 mm (jarak setengah Talbot zT/2 = 4,55 mm). Kunci jawaban: zT = 9,09 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Kajian hanya mengupas hubungan periode kisi d dengan sudut difraksi θm pada optik koheren/parsial kontinu. Di luar domain DSP elektronik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari Bab 12 menuju 13.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Penyimpangan hasil kerap disebabkan parameter sin θm = mλ/d ditafsirkan tanpa memperhatikan batas resolusi dua berkas pada konteks eksperimen abbe dan orde difraksi primer di bidang belakang ([S2]).</p>
-  </details>
-  <details>
-  <summary><h3>B. Rekonstruksi Kisi dengan Memblokir Orde Ganjil atau Genap</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 13.B: pembentukan pola frekuensi ganda akibat penghapusan orde nol (analisis dan seleksi pola periodik (eksperimen abbe)).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca merumuskan pembentukan pola frekuensi ganda akibat penghapusan orde nol pada rekonstruksi kisi dengan memblokir orde ganjil atau genap selaras literatur [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Uraian pembentukan pola frekuensi ganda akibat penghapusan orde nol; struktur periode tampak menjadi d/2; peran m = ±1 saja; pengecekan sintesis harmonik optik.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Koordinat analitis m = ±1 saja mengikuti standar [S3] ([S4]) untuk kajian rekonstruksi kisi dengan memblokir orde ganjil atau genap.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Mekanisme kalkulasi: susun medan awal terkait rekonstruksi kisi dengan memblokir orde ganjil atau genap, terapkan periode tampak menjadi d/2, lalu evaluasi sintesis harmonik optik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Kisi transmisi periodik dengan periode d = 100 µm disinari gelombang bidang λ = 632,8 nm. Jarak Talbot pertama zT = 2d²/λ = 31,61 mm (jarak setengah Talbot zT/2 = 15,80 mm). Kunci jawaban: zT = 31,61 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Materi terarah ke pembentukan pola frekuensi ganda akibat penghapusan orde nol pada optik koheren/parsial kontinu. Tanpa membahas FFT diskret (bidang 08).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 13.A ke 13.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Ketidaktepatan lazim terlihat bila parameter m = ±1 saja ditafsirkan tanpa memperhatikan sintesis harmonik optik pada konteks rekonstruksi kisi dengan memblokir orde ganjil atau genap ([S3]).</p>
-  </details>
-  <details>
-  <summary><h3>C. Teori Efek Talbot (Pencitraan Ulang Sendiri Periodik)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 13.C: munculnya bayangan tajam kisi pada kelipatan jarak Talbot zT (analisis dan seleksi pola periodik (eksperimen abbe)).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca membandingkan munculnya bayangan tajam kisi pada kelipatan jarak Talbot zT pada teori efek talbot (pencitraan ulang sendiri periodik) memakai pendekatan skalar [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi munculnya bayangan tajam kisi pada kelipatan jarak Talbot zT; bentuk z_half = d²/λ (pergeseran setengah periode); makna zT = 2d²/λ; relasi terhadap interferensi Fresnel periodik.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kuantitas terukur zT = 2d²/λ mengikuti standar [S4] ([S1]) untuk kajian teori efek talbot (pencitraan ulang sendiri periodik).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap hitung: susun medan awal terkait teori efek talbot (pencitraan ulang sendiri periodik), terapkan z_half = d²/λ (pergeseran setengah periode), lalu evaluasi interferensi Fresnel periodik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Kisi transmisi periodik dengan periode d = 150 µm disinari gelombang bidang λ = 532,0 nm. Jarak Talbot pertama zT = 2d²/λ = 84,59 mm (jarak setengah Talbot zT/2 = 42,29 mm). Kunci jawaban: zT = 84,59 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Uraian hanya meliputi munculnya bayangan tajam kisi pada kelipatan jarak Talbot zT pada optik koheren/parsial kontinu. Tidak masuk ke teori kuantum medan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 13.B ke 13.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan tipikal muncul ketika parameter zT = 2d²/λ ditafsirkan tanpa memperhatikan interferensi Fresnel periodik pada konteks teori efek talbot (pencitraan ulang sendiri periodik) ([S4]).</p>
-  </details>
-  <details>
-  <summary><h3>D. Penyaringan Arah pada Jaringan Kain dan Pola Kisi 2D</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 13.D: pemilihan baris atau kolom terpisah menggunakan celah Fourier (analisis dan seleksi pola periodik (eksperimen abbe)).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menurunkan pemilihan baris atau kolom terpisah menggunakan celah Fourier pada penyaringan arah pada jaringan kain dan pola kisi 2d sesuai kerangka [S1].</p>
-  <h4>Poin bahasan</h4>
-  <p>Aspek penyaringan arah pada jaringan kain dan pola kisi 2d; ekspresi pemisahan komponen 2D ortogonal; tinjauan celah horizontal vs vertikal; dampak inspeksi cacat tekstil.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi kerja celah horizontal vs vertikal mengikuti standar [S1] ([S2]) untuk kajian penyaringan arah pada jaringan kain dan pola kisi 2d.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Skema penentuan: susun medan awal terkait penyaringan arah pada jaringan kain dan pola kisi 2d, terapkan pemisahan komponen 2D ortogonal, lalu evaluasi inspeksi cacat tekstil.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Kisi transmisi periodik dengan periode d = 200 µm disinari gelombang bidang λ = 632,8 nm. Jarak Talbot pertama zT = 2d²/λ = 126,42 mm (jarak setengah Talbot zT/2 = 63,21 mm). Kunci jawaban: zT = 126,42 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Analisis difokuskan ke pemilihan baris atau kolom terpisah menggunakan celah Fourier pada optik koheren/parsial kontinu. Pemrosesan piksel digital diserahkan ke Informatika.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 13.C ke 13.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekurangtelitian lazim terjadi jika parameter celah horizontal vs vertikal ditafsirkan tanpa memperhatikan inspeksi cacat tekstil pada konteks penyaringan arah pada jaringan kain dan pola kisi 2d ([S1]).</p>
-  </details>
-  <details>
-  <summary><h3>E. Deteksi Cacat Periodik dengan Pemblokiran Bintik Orde Kisi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 13.E: isolasi anomali lokal non-periodik pada citra wafer atau masker (analisis dan seleksi pola periodik (eksperimen abbe)).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengevaluasi isolasi anomali lokal non-periodik pada citra wafer atau masker pada deteksi cacat periodik dengan pemblokiran bintik orde kisi mengacu konvensi [S2] dan [S3].</p>
-  <h4>Poin bahasan</h4>
-  <p>Konsep dasar isolasi anomali lokal non-periodik pada citra wafer atau masker; formulasi hanya cacat acak yang tampak terang; batas parameter filter notch terbalik; kaitan inspeksi optik semikonduktor.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Variabel kunci filter notch terbalik mengikuti standar [S2] ([S3]) untuk kajian deteksi cacat periodik dengan pemblokiran bintik orde kisi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rangkaian analisis: susun medan awal terkait deteksi cacat periodik dengan pemblokiran bintik orde kisi, terapkan hanya cacat acak yang tampak terang, lalu evaluasi inspeksi optik semikonduktor.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Kisi transmisi periodik dengan periode d = 250 µm disinari gelombang bidang λ = 532,0 nm. Jarak Talbot pertama zT = 2d²/λ = 234,96 mm (jarak setengah Talbot zT/2 = 117,48 mm). Kunci jawaban: zT = 234,96 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan terfokus pada isolasi anomali lokal non-periodik pada citra wafer atau masker pada optik koheren/parsial kontinu. Kecuali rekonstruksi hologram (Buku 41).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan 13.D ke Bab 14.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Bias perhitungan sering timbul saat parameter filter notch terbalik ditafsirkan tanpa memperhatikan inspeksi optik semikonduktor pada konteks deteksi cacat periodik dengan pemblokiran bintik orde kisi ([S2]).</p>
-  </details>
+
+<strong>Catatan:</strong> Teori pembentukan citra mikroskop Abbe dan pencitraan mandiri Talbot [S3] Bab 10, [S4] Bab 8.
+
+<details>
+<summary><h3>A. Eksperimen Abbe dan Orde Difraksi Primer di Bidang Belakang</h3></summary>
+
+<p>Syarat minimal dua orde untuk melihat kisi.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung jarak orde Δxf = λf/d dan batas resolusi d_min = λ/NA [S4] Bab 8.</p>
+
+<h4>Poin bahasan</h4>
+<p>sin θm = mλ/d; penentuan keterpecahan kisi dari NA objektif.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>d periode kisi; NA = n sin θmax [S4].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Hitung θ1 = arcsin(λ/d); bandingkan sin θ1 terhadap NA.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Objektif f = 18 mm, λ = 550 nm, kisi d = 10 µm memberi Δxf = 0,990 mm. Latihan: d_min pada iluminasi normal untuk NA = 0,40? Kunci jawaban: 1,375 µm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Iluminasi miring menggandakan batas ke λ/(2NA).</p>
+
+<h4>Keterkaitan</h4>
+<p>Dasar pemblokiran orde 13.B.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengira orde nol tunggal cukup membentuk kisi.</p>
+
 </details>
 
 <details>
-<summary><h2>Bab 14: Korelasi Optik dan Filter Cocok (Matched Filtering)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menjelaskan korelasi silang optik dua dimensi menggunakan filter kompleks VanderLugt dan korelator transformasi gabungan (JTC) [S1], [S2].</p>
-  <details>
-  <summary><h3>A. Fungsi Korelasi Silang Spasial dan Puncak Korelasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 14.A: pemetaan kemiripan antara citra masukan g dan templat s (korelasi optik dan filter cocok (matched filtering)).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menghitung pemetaan kemiripan antara citra masukan g dan templat s pada fungsi korelasi silang spasial dan puncak korelasi untuk verifikasi laboratorium [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Uraian pemetaan kemiripan antara citra masukan g dan templat s; struktur F{Rgs} = G(fx,fy) S*(fx,fy); peran Rgs(Δx,Δy); pengecekan puncak autokorelasi.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Suku utama Rgs(Δx,Δy) mengikuti standar [S3] ([S4]) untuk kajian fungsi korelasi silang spasial dan puncak korelasi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan derivasi: susun medan awal terkait fungsi korelasi silang spasial dan puncak korelasi, terapkan F{Rgs} = G(fx,fy) S*(fx,fy), lalu evaluasi puncak autokorelasi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Korelator optik 4f (f = 200 mm, λ = 632,8 nm) harus melewatkan spektrum hingga fx_max = 100 siklus/mm. Diameter efektif minimum bidang filter D_min = 2λf·fx_max = 25,31 mm. Kunci jawaban: D_min = 25,31 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus dikunci pada pemetaan kemiripan antara citra masukan g dan templat s pada optik koheren/parsial kontinu. Pencetakan hologram dibahas di Buku 41.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari Bab 13 menuju 14.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan umum timbul bila parameter Rgs(Δx,Δy) ditafsirkan tanpa memperhatikan puncak autokorelasi pada konteks fungsi korelasi silang spasial dan puncak korelasi ([S3]).</p>
-  </details>
-  <details>
-  <summary><h3>B. Filter Cocok VanderLugt Berbasis Hologram Fourier</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 14.B: perekaman fase konjugat S* sebagai pola interferensi pembawa (korelasi optik dan filter cocok (matched filtering)).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca memetakan perekaman fase konjugat S* sebagai pola interferensi pembawa pada filter cocok vanderlugt berbasis hologram fourier sesuai kerangka [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi perekaman fase konjugat S* sebagai pola interferensi pembawa; bentuk suku konjugat G S* pada sudut miring; makna tF ∝ |R + S|²; relasi terhadap pemisahan orde keluaran.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Simbol fisis tF ∝ |R + S|² mengikuti standar [S4] ([S1]) untuk kajian filter cocok vanderlugt berbasis hologram fourier.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah baku: susun medan awal terkait filter cocok vanderlugt berbasis hologram fourier, terapkan suku konjugat G S* pada sudut miring, lalu evaluasi pemisahan orde keluaran.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Korelator optik 4f (f = 200 mm, λ = 632,8 nm) harus melewatkan spektrum hingga fx_max = 125 siklus/mm. Diameter efektif minimum bidang filter D_min = 2λf·fx_max = 31,64 mm. Kunci jawaban: D_min = 31,64 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Kajian hanya mengupas perekaman fase konjugat S* sebagai pola interferensi pembawa pada optik koheren/parsial kontinu. Aspek mikroelektronika tidak dibahas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 14.A ke 14.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Penyimpangan hasil kerap disebabkan parameter tF ∝ |R + S|² ditafsirkan tanpa memperhatikan pemisahan orde keluaran pada konteks filter cocok vanderlugt berbasis hologram fourier ([S4]).</p>
-  </details>
-  <details>
-  <summary><h3>C. Korelator Transformasi Gabungan (Joint Transform Correlator)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 14.C: pemrosesan paralel tanpa perlu filter terfabriksi presisi sebelumnya (korelasi optik dan filter cocok (matched filtering)).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca merumuskan pemrosesan paralel tanpa perlu filter terfabriksi presisi sebelumnya pada korelator transformasi gabungan (joint transform correlator) berbasis bukti analitis [S1].</p>
-  <h4>Poin bahasan</h4>
-  <p>Aspek korelator transformasi gabungan (joint transform correlator); ekspresi suku silang pada bidang keluaran; tinjauan I_joint = |F{g + s}|²; dampak kepekaan jarak pemisah.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Koordinat analitis I_joint = |F{g + s}|² mengikuti standar [S1] ([S2]) untuk kajian korelator transformasi gabungan (joint transform correlator).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Mekanisme kalkulasi: susun medan awal terkait korelator transformasi gabungan (joint transform correlator), terapkan suku silang pada bidang keluaran, lalu evaluasi kepekaan jarak pemisah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Korelator optik 4f (f = 200 mm, λ = 532,0 nm) harus melewatkan spektrum hingga fx_max = 150 siklus/mm. Diameter efektif minimum bidang filter D_min = 2λf·fx_max = 31,92 mm. Kunci jawaban: D_min = 31,92 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Materi terarah ke pemrosesan paralel tanpa perlu filter terfabriksi presisi sebelumnya pada optik koheren/parsial kontinu. Algoritma citra komputer dikecualikan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 14.B ke 14.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Ketidaktepatan lazim terlihat bila parameter I_joint = |F{g + s}|² ditafsirkan tanpa memperhatikan kepekaan jarak pemisah pada konteks korelator transformasi gabungan (joint transform correlator) ([S1]).</p>
-  </details>
-  <details>
-  <summary><h3>D. Sensitivitas Filter Cocok terhadap Rotasi dan Penskalaan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 14.D: penurunan puncak korelasi saat templat berputar atau berubah skala (korelasi optik dan filter cocok (matched filtering)).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca membandingkan penurunan puncak korelasi saat templat berputar atau berubah skala pada sensitivitas filter cocok terhadap rotasi dan penskalaan dengan ketelitian numerik [S3].</p>
-  <h4>Poin bahasan</h4>
-  <p>Konsep dasar penurunan puncak korelasi saat templat berputar atau berubah skala; formulasi toleransi sudut beberapa derajat; batas parameter Δθ, ΔM; kaitan keterbatasan invariansi.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kuantitas terukur Δθ, ΔM mengikuti standar [S2] ([S3]) untuk kajian sensitivitas filter cocok terhadap rotasi dan penskalaan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap hitung: susun medan awal terkait sensitivitas filter cocok terhadap rotasi dan penskalaan, terapkan toleransi sudut beberapa derajat, lalu evaluasi keterbatasan invariansi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Korelator optik 4f (f = 200 mm, λ = 632,8 nm) harus melewatkan spektrum hingga fx_max = 175 siklus/mm. Diameter efektif minimum bidang filter D_min = 2λf·fx_max = 44,30 mm. Kunci jawaban: D_min = 44,30 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Uraian hanya meliputi penurunan puncak korelasi saat templat berputar atau berubah skala pada optik koheren/parsial kontinu. Di luar domain DSP elektronik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 14.C ke 14.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan tipikal muncul ketika parameter Δθ, ΔM ditafsirkan tanpa memperhatikan keterbatasan invariansi pada konteks sensitivitas filter cocok terhadap rotasi dan penskalaan ([S2]).</p>
-  </details>
-  <details>
-  <summary><h3>E. Pengenalan Pola Huruf dan Simbol Secara Paralel</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 14.E: deteksi posisi simultan beberapa karakter dalam satu bidang masukan (korelasi optik dan filter cocok (matched filtering)).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menurunkan deteksi posisi simultan beberapa karakter dalam satu bidang masukan pada pengenalan pola huruf dan simbol secara paralel pada rezim paraksial [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip pengenalan pola huruf dan simbol secara paralel; persamaan kerja posisi puncak korelasi di bidang keluaran; satuan lokasi (xi, yi); implikasi multiplexing spasial.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Notasi kerja lokasi (xi, yi) mengikuti standar [S3] ([S4]) untuk kajian pengenalan pola huruf dan simbol secara paralel.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Skema penentuan: susun medan awal terkait pengenalan pola huruf dan simbol secara paralel, terapkan posisi puncak korelasi di bidang keluaran, lalu evaluasi multiplexing spasial.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Korelator optik 4f (f = 200 mm, λ = 532,0 nm) harus melewatkan spektrum hingga fx_max = 200 siklus/mm. Diameter efektif minimum bidang filter D_min = 2λf·fx_max = 42,56 mm. Kunci jawaban: D_min = 42,56 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Analisis difokuskan ke deteksi posisi simultan beberapa karakter dalam satu bidang masukan pada optik koheren/parsial kontinu. Tanpa membahas FFT diskret (bidang 08).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 14.D ke 14.F.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekurangtelitian lazim terjadi jika parameter lokasi (xi, yi) ditafsirkan tanpa memperhatikan multiplexing spasial pada konteks pengenalan pola huruf dan simbol secara paralel ([S3]).</p>
-  </details>
-  <details>
-  <summary><h3>F. Perbandingan SNR Korelasi pada Filter Klasik vs Phase-Only</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 14.F: peningkatan ketajaman puncak korelasi dengan menghilangkan amplitudo |S| (korelasi optik dan filter cocok (matched filtering)).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengevaluasi peningkatan ketajaman puncak korelasi dengan menghilangkan amplitudo |S| pada perbandingan snr korelasi pada filter klasik vs phase-only guna perancangan bangku optik [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Uraian peningkatan ketajaman puncak korelasi dengan menghilangkan amplitudo |S|; struktur rasio puncak terhadap latar; peran HPO = S*/|S|; pengecekan efisiensi difraksi tinggi.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Variabel kunci HPO = S*/|S| mengikuti standar [S4] ([S1]) untuk kajian perbandingan snr korelasi pada filter klasik vs phase-only.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rangkaian analisis: susun medan awal terkait perbandingan snr korelasi pada filter klasik vs phase-only, terapkan rasio puncak terhadap latar, lalu evaluasi efisiensi difraksi tinggi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Korelator optik 4f (f = 200 mm, λ = 632,8 nm) harus melewatkan spektrum hingga fx_max = 225 siklus/mm. Diameter efektif minimum bidang filter D_min = 2λf·fx_max = 56,95 mm. Kunci jawaban: D_min = 56,95 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan terfokus pada peningkatan ketajaman puncak korelasi dengan menghilangkan amplitudo |S| pada optik koheren/parsial kontinu. Tidak masuk ke teori kuantum medan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan 14.E ke Bab 15.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Bias perhitungan sering timbul saat parameter HPO = S*/|S| ditafsirkan tanpa memperhatikan efisiensi difraksi tinggi pada konteks perbandingan snr korelasi pada filter klasik vs phase-only ([S4]).</p>
-  </details>
+<summary><h3>B. Rekonstruksi Kisi dengan Memblokir Orde Ganjil atau Genap</h3></summary>
+
+<p>Penggandaan frekuensi tampak kisi.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca membuktikan periode tampak menjadi d/2 ketika orde nol diblokir [S3] Bab 10.</p>
+
+<h4>Poin bahasan</h4>
+<p>Interferensi dua berkas ±1 membentuk pola cos²(2πx/d).</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>d_img = d/2 (hanya orde ±1) [S3].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Blokir m = 0 di tengah bidang fokus; amati kerapatan garis di keluaran.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Kisi d = 50 µm tanpa orde nol menampilkan periode tampak 25 µm (40 siklus/mm). Latihan: periode jika hanya orde ±2 lolos? Kunci jawaban: 12,5 µm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Bukan super-resolusi karena ±1 tetap harus masuk lensa.</p>
+
+<h4>Keterkaitan</h4>
+<p>Bukti eksperimen teori Abbe.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengira hasil blokir DC hanya versi redup kisi asli.</p>
+
 </details>
 
 <details>
-<summary><h2>Bab 15: Analisis Frekuensi Sistem Pencitraan Koheren dan Inkoheren</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membandingkan respon frekuensi sistem pencitraan optik terbatas-difraksi antara iluminasi koheren (ATF) dan inkoheren (OTF/MTF) [S1], [S2].</p>
-  <details>
-  <summary><h3>A. Fungsi Alih Amplitudo (ATF) untuk Sistem Koheren</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 15.A: kesebandingan langsung ATF dengan fungsi pupil P(λdi fx, λdi fy) (analisis frekuensi sistem pencitraan koheren dan inkoheren).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengidentifikasi kesebandingan langsung ATF dengan fungsi pupil P(λdi fx, λdi fy) pada fungsi alih amplitudo (atf) untuk sistem koheren berbasis bukti analitis [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi kesebandingan langsung ATF dengan fungsi pupil P(λdi fx, λdi fy); bentuk frekuensi potong f0 = R/(λdi); makna H_coh(fx,fy) = P(-λdi fx, -λdi fy); relasi terhadap respon biner ideal.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Indeks kuantitatif H_coh(fx,fy) = P(-λdi fx, -λdi fy) mengikuti standar [S4] ([S1]) untuk kajian fungsi alih amplitudo (atf) untuk sistem koheren.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kerja analitis: susun medan awal terkait fungsi alih amplitudo (atf) untuk sistem koheren, terapkan frekuensi potong f0 = R/(λdi), lalu evaluasi respon biner ideal.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Objektif terbatas-difraksi memiliki bukaan numerik NA = 0,25 pada panjang gelombang λ = 550 nm. Frekuensi potong koheren f0 = NA/λ = 454,5 siklus/mm, sedangkan frekuensi potong inkoheren 2f0 = 909,1 siklus/mm. Kunci jawaban: koheren 454,5 siklus/mm; inkoheren 909,1 siklus/mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Cakupan terbatas pada kesebandingan langsung ATF dengan fungsi pupil P(λdi fx, λdi fy) pada optik koheren/parsial kontinu. Tidak masuk ke teori kuantum medan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari Bab 14 menuju 15.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesilapan analisis sering terjadi akibat parameter H_coh(fx,fy) = P(-λdi fx, -λdi fy) ditafsirkan tanpa memperhatikan respon biner ideal pada konteks fungsi alih amplitudo (atf) untuk sistem koheren ([S4]).</p>
-  </details>
-  <details>
-  <summary><h3>B. Fungsi Alih Optik (OTF) sebagai Autokorelasi Pupil</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 15.B: transformasi Fourier PSF intensitas |h|² pada pencitraan inkoheren (analisis frekuensi sistem pencitraan koheren dan inkoheren).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menghitung transformasi Fourier PSF intensitas |h|² pada pencitraan inkoheren pada fungsi alih optik (otf) sebagai autokorelasi pupil dalam satuan SI baku [S1].</p>
-  <h4>Poin bahasan</h4>
-  <p>Aspek fungsi alih optik (otf) sebagai autokorelasi pupil; ekspresi frekuensi potong 2f0; tinjauan OTF = (P ⋆ P) / (P ⋆ P)_0; dampak rentang frekuensi dua kali.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Suku utama OTF = (P ⋆ P) / (P ⋆ P)_0 mengikuti standar [S1] ([S2]) untuk kajian fungsi alih optik (otf) sebagai autokorelasi pupil.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan derivasi: susun medan awal terkait fungsi alih optik (otf) sebagai autokorelasi pupil, terapkan frekuensi potong 2f0, lalu evaluasi rentang frekuensi dua kali.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Objektif terbatas-difraksi memiliki bukaan numerik NA = 0,35 pada panjang gelombang λ = 550 nm. Frekuensi potong koheren f0 = NA/λ = 636,4 siklus/mm, sedangkan frekuensi potong inkoheren 2f0 = 1.272,7 siklus/mm. Kunci jawaban: koheren 636,4 siklus/mm; inkoheren 1.272,7 siklus/mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus dikunci pada transformasi Fourier PSF intensitas |h|² pada pencitraan inkoheren pada optik koheren/parsial kontinu. Pemrosesan piksel digital diserahkan ke Informatika.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 15.A ke 15.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan umum timbul bila parameter OTF = (P ⋆ P) / (P ⋆ P)_0 ditafsirkan tanpa memperhatikan rentang frekuensi dua kali pada konteks fungsi alih optik (otf) sebagai autokorelasi pupil ([S1]).</p>
-  </details>
-  <details>
-  <summary><h3>C. MTF dan PTF: Modulasi Kontras dan Pergeseran Fasa</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 15.C: dekomposisi polar OTF = MTF · exp(i PTF) (analisis frekuensi sistem pencitraan koheren dan inkoheren).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca memetakan dekomposisi polar OTF = MTF · exp(i PTF) pada mtf dan ptf: modulasi kontras dan pergeseran fasa pada rezim paraksial [S3].</p>
-  <h4>Poin bahasan</h4>
-  <p>Konsep dasar dekomposisi polar OTF = MTF · exp(i PTF); formulasi penurunan kontras terhadap frekuensi; batas parameter MTF = |OTF|; kaitan inversi kontras PTF = π.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Simbol fisis MTF = |OTF| mengikuti standar [S2] ([S3]) untuk kajian mtf dan ptf: modulasi kontras dan pergeseran fasa.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah baku: susun medan awal terkait mtf dan ptf: modulasi kontras dan pergeseran fasa, terapkan penurunan kontras terhadap frekuensi, lalu evaluasi inversi kontras PTF = π.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Objektif terbatas-difraksi memiliki bukaan numerik NA = 0,45 pada panjang gelombang λ = 550 nm. Frekuensi potong koheren f0 = NA/λ = 818,2 siklus/mm, sedangkan frekuensi potong inkoheren 2f0 = 1.636,4 siklus/mm. Kunci jawaban: koheren 818,2 siklus/mm; inkoheren 1.636,4 siklus/mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Kajian hanya mengupas dekomposisi polar OTF = MTF · exp(i PTF) pada optik koheren/parsial kontinu. Kecuali rekonstruksi hologram (Buku 41).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 15.B ke 15.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Penyimpangan hasil kerap disebabkan parameter MTF = |OTF| ditafsirkan tanpa memperhatikan inversi kontras PTF = π pada konteks mtf dan ptf: modulasi kontras dan pergeseran fasa ([S2]).</p>
-  </details>
-  <details>
-  <summary><h3>D. Pengaruh Aberasi Gelombang terhadap OTF dan MTF</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 15.D: penekanan MTF di frekuensi menengah akibat defokus atau aberasi sferis (analisis frekuensi sistem pencitraan koheren dan inkoheren).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca merumuskan penekanan MTF di frekuensi menengah akibat defokus atau aberasi sferis pada pengaruh aberasi gelombang terhadap otf dan mtf selaras literatur [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip pengaruh aberasi gelombang terhadap otf dan mtf; persamaan kerja penurunan area di bawah kurva MTF; satuan W(x,y); implikasi kriteria Strehl.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Koordinat analitis W(x,y) mengikuti standar [S3] ([S4]) untuk kajian pengaruh aberasi gelombang terhadap otf dan mtf.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Mekanisme kalkulasi: susun medan awal terkait pengaruh aberasi gelombang terhadap otf dan mtf, terapkan penurunan area di bawah kurva MTF, lalu evaluasi kriteria Strehl.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Objektif terbatas-difraksi memiliki bukaan numerik NA = 0,55 pada panjang gelombang λ = 550 nm. Frekuensi potong koheren f0 = NA/λ = 1.000,0 siklus/mm, sedangkan frekuensi potong inkoheren 2f0 = 2.000,0 siklus/mm. Kunci jawaban: koheren 1.000,0 siklus/mm; inkoheren 2.000,0 siklus/mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Materi terarah ke penekanan MTF di frekuensi menengah akibat defokus atau aberasi sferis pada optik koheren/parsial kontinu. Pencetakan hologram dibahas di Buku 41.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 15.C ke 15.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Ketidaktepatan lazim terlihat bila parameter W(x,y) ditafsirkan tanpa memperhatikan kriteria Strehl pada konteks pengaruh aberasi gelombang terhadap otf dan mtf ([S3]).</p>
-  </details>
-  <details>
-  <summary><h3>E. Perbandingan Kontras Koheren vs Inkoheren pada Objek Uji</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 15.E: fenomena dering tepi koheren versus penghalusan inkoheren (analisis frekuensi sistem pencitraan koheren dan inkoheren).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca membandingkan fenomena dering tepi koheren versus penghalusan inkoheren pada perbandingan kontras koheren vs inkoheren pada objek uji memakai pendekatan skalar [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Uraian fenomena dering tepi koheren versus penghalusan inkoheren; struktur perbandingan spektrum daya; peran 2f0 vs f0; pengecekan pilihan mode iluminasi.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kuantitas terukur 2f0 vs f0 mengikuti standar [S4] ([S1]) untuk kajian perbandingan kontras koheren vs inkoheren pada objek uji.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap hitung: susun medan awal terkait perbandingan kontras koheren vs inkoheren pada objek uji, terapkan perbandingan spektrum daya, lalu evaluasi pilihan mode iluminasi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Objektif terbatas-difraksi memiliki bukaan numerik NA = 0,25 pada panjang gelombang λ = 550 nm. Frekuensi potong koheren f0 = NA/λ = 454,5 siklus/mm, sedangkan frekuensi potong inkoheren 2f0 = 909,1 siklus/mm. Kunci jawaban: koheren 454,5 siklus/mm; inkoheren 909,1 siklus/mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Uraian hanya meliputi fenomena dering tepi koheren versus penghalusan inkoheren pada optik koheren/parsial kontinu. Aspek mikroelektronika tidak dibahas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan 15.D ke Bab 16.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan tipikal muncul ketika parameter 2f0 vs f0 ditafsirkan tanpa memperhatikan pilihan mode iluminasi pada konteks perbandingan kontras koheren vs inkoheren pada objek uji ([S4]).</p>
-  </details>
+<summary><h3>C. Teori Efek Talbot (Pencitraan Ulang Sendiri Periodik)</h3></summary>
+
+<p>Bayangan tajam kisi berulang tanpa lensa.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung jarak Talbot zT = 2d²/λ dan setengah Talbot d²/λ [S1], [S2].</p>
+
+<h4>Poin bahasan</h4>
+<p>Sinkronisasi fasa paraksial m²λz/d²; pergeseran setengah periode di zT/2.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>zT = 2d²/λ (m) [S2].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Substitusi d dan λ ke 2d²/λ; cek jumlah orde paraksial.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Kisi d = 100 µm pada λ = 532 nm berulang di zT = 37,59 mm (geser setengah di 18,80 mm). Latihan: zT jika d = 200 µm? Kunci jawaban: 150,38 mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Pada kisi terbatas, tajam hanya di zona pusat berkas.</p>
+
+<h4>Keterkaitan</h4>
+<p>Dasar sensor Shack-Hartmann.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengira zT linier terhadap d alih-alih d².</p>
+
 </details>
 
 <details>
-<summary><h2>Bab 16: Koherensi Parsial dalam Sistem Fourier Optik</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas perilaku transformasi Fourier dan pencitraan ketika sumber cahaya tidak sepenuhnya koheren maupun inkoheren [S1], [S4].</p>
-  <details>
-  <summary><h3>A. Fungsi Koherensi Mutual dan Teorema Van Cittert-Zernike</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 16.A: pembentukan koherensi spasial dari sumber inkoheren jauh (koherensi parsial dalam sistem fourier optik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menganalisis pembentukan koherensi spasial dari sumber inkoheren jauh pada fungsi koherensi mutual dan teorema van cittert-zernike guna perancangan bangku optik [S1].</p>
-  <h4>Poin bahasan</h4>
-  <p>Aspek fungsi koherensi mutual dan teorema van cittert-zernike; ekspresi μ12 ∝ F{I_source}; tinjauan μ12(Δx,Δy); dampak lebar koherensi spasial.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Parameter dominan μ12(Δx,Δy) mengikuti standar [S1] ([S2]) untuk kajian fungsi koherensi mutual dan teorema van cittert-zernike.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi: susun medan awal terkait fungsi koherensi mutual dan teorema van cittert-zernike, terapkan μ12 ∝ F{I_source}, lalu evaluasi lebar koherensi spasial.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sumber cahaya dengan panjang gelombang pusat λ = 550,0 nm memiliki lebar spektral Δλ = 1,0 nm. Panjang koherensi temporal Lc = λ²/Δλ = 302,50 µm. Kunci jawaban: Lc = 302,50 µm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Lingkup kerja mencakup pembentukan koherensi spasial dari sumber inkoheren jauh pada optik koheren/parsial kontinu. Algoritma citra komputer dikecualikan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari Bab 15 menuju 16.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kerancuan konseptual muncul pada parameter μ12(Δx,Δy) ditafsirkan tanpa memperhatikan lebar koherensi spasial pada konteks fungsi koherensi mutual dan teorema van cittert-zernike ([S1]).</p>
-  </details>
-  <details>
-  <summary><h3>B. Panjang Koherensi Temporal dan Pengaruh Lebar Pita Spektral</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 16.B: batasan beda lintasan optik ΔL terhadap visibilitas interferensi (koherensi parsial dalam sistem fourier optik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengidentifikasi batasan beda lintasan optik ΔL terhadap visibilitas interferensi pada panjang koherensi temporal dan pengaruh lebar pita spektral selaras literatur [S3].</p>
-  <h4>Poin bahasan</h4>
-  <p>Konsep dasar batasan beda lintasan optik ΔL terhadap visibilitas interferensi; formulasi ΔL &lt; Lc untuk interferensi tajam; batas parameter Lc = λ²/Δλ; kaitan pengaruh sumber LED vs laser.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Indeks kuantitatif Lc = λ²/Δλ mengikuti standar [S2] ([S3]) untuk kajian panjang koherensi temporal dan pengaruh lebar pita spektral.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kerja analitis: susun medan awal terkait panjang koherensi temporal dan pengaruh lebar pita spektral, terapkan ΔL &lt; Lc untuk interferensi tajam, lalu evaluasi pengaruh sumber LED vs laser.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sumber cahaya dengan panjang gelombang pusat λ = 632,8 nm memiliki lebar spektral Δλ = 3,0 nm. Panjang koherensi temporal Lc = λ²/Δλ = 133,48 µm. Kunci jawaban: Lc = 133,48 µm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Cakupan terbatas pada batasan beda lintasan optik ΔL terhadap visibilitas interferensi pada optik koheren/parsial kontinu. Di luar domain DSP elektronik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 16.A ke 16.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesilapan analisis sering terjadi akibat parameter Lc = λ²/Δλ ditafsirkan tanpa memperhatikan pengaruh sumber LED vs laser pada konteks panjang koherensi temporal dan pengaruh lebar pita spektral ([S2]).</p>
-  </details>
-  <details>
-  <summary><h3>C. Pencitraan Koheren Parsial menurut Formulasi Hopkins</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 16.C: fungsi koherensi silang transmisi (TCC) untuk iluminasi sumber luas (koherensi parsial dalam sistem fourier optik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menghitung fungsi koherensi silang transmisi (TCC) untuk iluminasi sumber luas pada pencitraan koheren parsial menurut formulasi hopkins untuk verifikasi laboratorium [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip pencitraan koheren parsial menurut formulasi hopkins; persamaan kerja TCC(f1,f2); satuan J_o; implikasi transisi kontinu ATF ke OTF.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Suku utama J_o mengikuti standar [S3] ([S4]) untuk kajian pencitraan koheren parsial menurut formulasi hopkins.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan derivasi: susun medan awal terkait pencitraan koheren parsial menurut formulasi hopkins, terapkan TCC(f1,f2), lalu evaluasi transisi kontinu ATF ke OTF.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sumber cahaya dengan panjang gelombang pusat λ = 550,0 nm memiliki lebar spektral Δλ = 5,0 nm. Panjang koherensi temporal Lc = λ²/Δλ = 60,50 µm. Kunci jawaban: Lc = 60,50 µm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus dikunci pada fungsi koherensi silang transmisi (TCC) untuk iluminasi sumber luas pada optik koheren/parsial kontinu. Tanpa membahas FFT diskret (bidang 08).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 16.B ke 16.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan umum timbul bila parameter J_o ditafsirkan tanpa memperhatikan transisi kontinu ATF ke OTF pada konteks pencitraan koheren parsial menurut formulasi hopkins ([S3]).</p>
-  </details>
-  <details>
-  <summary><h3>D. Pengaruh Sudut Iluminasi Sumber terhadap Resolusi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 16.D: pergeseran batas frekuensi efektif akibat iluminasi miring (NA_illum) (koherensi parsial dalam sistem fourier optik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca memetakan pergeseran batas frekuensi efektif akibat iluminasi miring (NA_illum) pada pengaruh sudut iluminasi sumber terhadap resolusi sesuai kerangka [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Uraian pergeseran batas frekuensi efektif akibat iluminasi miring (NA_illum); struktur faktor koherensi σ = NA_c/NA_obj; peran f_max = (NA_obj + NA_c)/λ; pengecekan prinsip iluminasi Köhler.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Simbol fisis f_max = (NA_obj + NA_c)/λ mengikuti standar [S4] ([S1]) untuk kajian pengaruh sudut iluminasi sumber terhadap resolusi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah baku: susun medan awal terkait pengaruh sudut iluminasi sumber terhadap resolusi, terapkan faktor koherensi σ = NA_c/NA_obj, lalu evaluasi prinsip iluminasi Köhler.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sumber cahaya dengan panjang gelombang pusat λ = 550,0 nm memiliki lebar spektral Δλ = 7,0 nm. Panjang koherensi temporal Lc = λ²/Δλ = 43,21 µm. Kunci jawaban: Lc = 43,21 µm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Kajian hanya mengupas pergeseran batas frekuensi efektif akibat iluminasi miring (NA_illum) pada optik koheren/parsial kontinu. Tidak masuk ke teori kuantum medan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 16.C ke 16.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Penyimpangan hasil kerap disebabkan parameter f_max = (NA_obj + NA_c)/λ ditafsirkan tanpa memperhatikan prinsip iluminasi Köhler pada konteks pengaruh sudut iluminasi sumber terhadap resolusi ([S4]).</p>
-  </details>
-  <details>
-  <summary><h3>E. Mitigasi Bintik Laser (Speckle) dengan Reduksi Koherensi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 16.E: penggunaan diffuser berputar untuk menghaluskan derau koheren (koherensi parsial dalam sistem fourier optik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca merumuskan penggunaan diffuser berputar untuk menghaluskan derau koheren pada mitigasi bintik laser (speckle) dengan reduksi koherensi berbasis bukti analitis [S1].</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi penggunaan diffuser berputar untuk menghaluskan derau koheren; bentuk penurunan kontras speckle; makna C_speckle = 1/√N; relasi terhadap kualitas citra keluaran.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Koordinat analitis C_speckle = 1/√N mengikuti standar [S1] ([S2]) untuk kajian mitigasi bintik laser (speckle) dengan reduksi koherensi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Mekanisme kalkulasi: susun medan awal terkait mitigasi bintik laser (speckle) dengan reduksi koherensi, terapkan penurunan kontras speckle, lalu evaluasi kualitas citra keluaran.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sumber cahaya dengan panjang gelombang pusat λ = 632,8 nm memiliki lebar spektral Δλ = 9,0 nm. Panjang koherensi temporal Lc = λ²/Δλ = 44,49 µm. Kunci jawaban: Lc = 44,49 µm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Materi terarah ke penggunaan diffuser berputar untuk menghaluskan derau koheren pada optik koheren/parsial kontinu. Pemrosesan piksel digital diserahkan ke Informatika.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan 16.D ke Bab 17.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Ketidaktepatan lazim terlihat bila parameter C_speckle = 1/√N ditafsirkan tanpa memperhatikan kualitas citra keluaran pada konteks mitigasi bintik laser (speckle) dengan reduksi koherensi ([S1]).</p>
-  </details>
+<summary><h3>D. Penyaringan Arah pada Jaringan Kain dan Pola Kisi 2D</h3></summary>
+
+<p>Isolasi benang vertikal vs horizontal.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca memilih orientasi celah Fourier ortogonal untuk memisahkan kisi 2D [S1], [S3].</p>
+
+<h4>Poin bahasan</h4>
+<p>Spektrum silang fx (garis vertikal) dan fy (garis horizontal).</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>dx, dy periode anyaman; celah vertikal → fy [S3].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Tutup satu lengan silang spektrum; amati arah benang tersisa.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Ayakan 20 baris/mm (vertikal) dan 10 baris/mm (horizontal) di f = 200 mm, λ = 632,8 nm memiliki orde ±1 di x = ±2,53 mm dan y = ±1,27 mm. Latihan: posisi x untuk 25 baris/mm? Kunci jawaban: ±3,16 mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Cacat acak di luar silang dapat ikut teredam.</p>
+
+<h4>Keterkaitan</h4>
+<p>Lanjutan celah 11.E.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Membuka celah sejajar garis target.</p>
+
 </details>
 
 <details>
-<summary><h2>Bab 17: Modulasi Muka Gelombang: SLM dan Elemen Optik Difraktif</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas perangkat keras analog modern yang memodulasi amplitudo dan fasa langsung di bidang Fourier seperti SLM kristal cair dan DOE [S1], [S2].</p>
-  <details>
-  <summary><h3>A. Modulator Cahaya Spasial Kristal Cair (LC-SLM)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 17.A: kendali fasa elektrik per piksel dengan pergeseran hingga 2π (modulasi muka gelombang).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca memodelkan kendali fasa elektrik per piksel dengan pergeseran hingga 2π pada modulator cahaya spasial kristal cair (lc-slm) untuk verifikasi laboratorium [S3].</p>
-  <h4>Poin bahasan</h4>
-  <p>Konsep dasar kendali fasa elektrik per piksel dengan pergeseran hingga 2π; formulasi fx_Nyq = 1/(2p); batas parameter pitch p, N×N piksel; kaitan efisiensi orde nol.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Besaran inti pitch p, N×N piksel mengikuti standar [S2] ([S3]) untuk kajian modulator cahaya spasial kristal cair (lc-slm).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Alur kerja: susun medan awal terkait modulator cahaya spasial kristal cair (lc-slm), terapkan fx_Nyq = 1/(2p), lalu evaluasi efisiensi orde nol.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>SLM dengan pitch piksel p = 8,0 µm digunakan pada λ = 532,0 nm. Frekuensi Nyquist fx_Nyq = 1/(2p) = 62,50 siklus/mm dengan sudut difraksi maksimum θ_max = 1,91° (efisiensi DOE 2-level teoritis = 40,5%). Kunci jawaban: fx_Nyq = 62,50 siklus/mm; θ_max = 1,91°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Topik dibatasi khusus kendali fasa elektrik per piksel dengan pergeseran hingga 2π pada optik koheren/parsial kontinu. Kecuali rekonstruksi hologram (Buku 41).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari Bab 16 menuju 17.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Salah tafsir sering berawal dari parameter pitch p, N×N piksel ditafsirkan tanpa memperhatikan efisiensi orde nol pada konteks modulator cahaya spasial kristal cair (lc-slm) ([S2]).</p>
-  </details>
-  <details>
-  <summary><h3>B. Sudut Difraksi Maksimum dan Replikasi Orde Tinggi SLM</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 17.B: dampak struktur piksel diskret pada pembentukan bidang Fourier (modulasi muka gelombang).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menganalisis dampak struktur piksel diskret pada pembentukan bidang Fourier pada sudut difraksi maksimum dan replikasi orde tinggi slm mengacu konvensi [S3] dan [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip sudut difraksi maksimum dan replikasi orde tinggi slm; persamaan kerja selubung sinc(p fx); satuan θ_max ≈ λ/(2p); implikasi pemisahan orde replika.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Parameter dominan θ_max ≈ λ/(2p) mengikuti standar [S3] ([S4]) untuk kajian sudut difraksi maksimum dan replikasi orde tinggi slm.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi: susun medan awal terkait sudut difraksi maksimum dan replikasi orde tinggi slm, terapkan selubung sinc(p fx), lalu evaluasi pemisahan orde replika.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>SLM dengan pitch piksel p = 10,0 µm digunakan pada λ = 532,0 nm. Frekuensi Nyquist fx_Nyq = 1/(2p) = 50,00 siklus/mm dengan sudut difraksi maksimum θ_max = 1,52° (efisiensi DOE 4-level teoritis = 81,1%). Kunci jawaban: fx_Nyq = 50,00 siklus/mm; θ_max = 1,52°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Lingkup kerja mencakup dampak struktur piksel diskret pada pembentukan bidang Fourier pada optik koheren/parsial kontinu. Pencetakan hologram dibahas di Buku 41.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 17.A ke 17.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kerancuan konseptual muncul pada parameter θ_max ≈ λ/(2p) ditafsirkan tanpa memperhatikan pemisahan orde replika pada konteks sudut difraksi maksimum dan replikasi orde tinggi slm ([S3]).</p>
-  </details>
-  <details>
-  <summary><h3>C. Cermin Terdeformasi (Deformable Mirrors) untuk Koreksi Fasa</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 17.C: kompensasi aberasi muka gelombang secara real-time di bidang pupil (modulasi muka gelombang).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengidentifikasi kompensasi aberasi muka gelombang secara real-time di bidang pupil pada cermin terdeformasi (deformable mirrors) untuk koreksi fasa berbasis bukti analitis [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Uraian kompensasi aberasi muka gelombang secara real-time di bidang pupil; struktur φ_kor = -φ_ab; peran stroke, jumlah aktuator; pengecekan peningkatan rasio Strehl.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Indeks kuantitatif stroke, jumlah aktuator mengikuti standar [S4] ([S1]) untuk kajian cermin terdeformasi (deformable mirrors) untuk koreksi fasa.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kerja analitis: susun medan awal terkait cermin terdeformasi (deformable mirrors) untuk koreksi fasa, terapkan φ_kor = -φ_ab, lalu evaluasi peningkatan rasio Strehl.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>SLM dengan pitch piksel p = 12,0 µm digunakan pada λ = 632,8 nm. Frekuensi Nyquist fx_Nyq = 1/(2p) = 41,67 siklus/mm dengan sudut difraksi maksimum θ_max = 1,51° (efisiensi DOE 8-level teoritis = 95,0%). Kunci jawaban: fx_Nyq = 41,67 siklus/mm; θ_max = 1,51°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Cakupan terbatas pada kompensasi aberasi muka gelombang secara real-time di bidang pupil pada optik koheren/parsial kontinu. Aspek mikroelektronika tidak dibahas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 17.B ke 17.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesilapan analisis sering terjadi akibat parameter stroke, jumlah aktuator ditafsirkan tanpa memperhatikan peningkatan rasio Strehl pada konteks cermin terdeformasi (deformable mirrors) untuk koreksi fasa ([S4]).</p>
-  </details>
-  <details>
-  <summary><h3>D. Elemen Optik Difraktif (DOE) dan Kuantisasi Fasa Bertingkat</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 17.D: hubungan jumlah tingkat fasa L dengan efisiensi difraksi maksimum (modulasi muka gelombang).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menghitung hubungan jumlah tingkat fasa L dengan efisiensi difraksi maksimum pada elemen optik difraktif (doe) dan kuantisasi fasa bertingkat dalam satuan SI baku [S1].</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi hubungan jumlah tingkat fasa L dengan efisiensi difraksi maksimum; bentuk η = sinc²(1/L); makna L = 2^m; relasi terhadap trade-off biaya fabrikasi.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Suku utama L = 2^m mengikuti standar [S1] ([S2]) untuk kajian elemen optik difraktif (doe) dan kuantisasi fasa bertingkat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan derivasi: susun medan awal terkait elemen optik difraktif (doe) dan kuantisasi fasa bertingkat, terapkan η = sinc²(1/L), lalu evaluasi trade-off biaya fabrikasi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>SLM dengan pitch piksel p = 14,0 µm digunakan pada λ = 532,0 nm. Frekuensi Nyquist fx_Nyq = 1/(2p) = 35,71 siklus/mm dengan sudut difraksi maksimum θ_max = 1,09° (efisiensi DOE 16-level teoritis = 98,7%). Kunci jawaban: fx_Nyq = 35,71 siklus/mm; θ_max = 1,09°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus dikunci pada hubungan jumlah tingkat fasa L dengan efisiensi difraksi maksimum pada optik koheren/parsial kontinu. Algoritma citra komputer dikecualikan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 17.C ke 17.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan umum timbul bila parameter L = 2^m ditafsirkan tanpa memperhatikan trade-off biaya fabrikasi pada konteks elemen optik difraktif (doe) dan kuantisasi fasa bertingkat ([S1]).</p>
-  </details>
-  <details>
-  <summary><h3>E. Modulator Akusto-Optik (AOM) untuk Seleksi Frekuensi Temporal-Spasial</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 17.E: difraksi Bragg oleh gelombang ultrasonik berjalannya di kristal (modulasi muka gelombang).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca memetakan difraksi Bragg oleh gelombang ultrasonik berjalannya di kristal pada modulator akusto-optik (aom) untuk seleksi frekuensi temporal-spasial pada rezim paraksial [S3].</p>
-  <h4>Poin bahasan</h4>
-  <p>Aspek modulator akusto-optik (aom) untuk seleksi frekuensi temporal-spasial; ekspresi pergeseran frekuensi f_s; tinjauan θ_B = λ/(2Λ); dampak pemandu berkas cepat.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Simbol fisis θ_B = λ/(2Λ) mengikuti standar [S2] ([S3]) untuk kajian modulator akusto-optik (aom) untuk seleksi frekuensi temporal-spasial.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah baku: susun medan awal terkait modulator akusto-optik (aom) untuk seleksi frekuensi temporal-spasial, terapkan pergeseran frekuensi f_s, lalu evaluasi pemandu berkas cepat.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>SLM dengan pitch piksel p = 16,0 µm digunakan pada λ = 632,8 nm. Frekuensi Nyquist fx_Nyq = 1/(2p) = 31,25 siklus/mm dengan sudut difraksi maksimum θ_max = 1,13° (efisiensi DOE 32-level teoritis = 99,7%). Kunci jawaban: fx_Nyq = 31,25 siklus/mm; θ_max = 1,13°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Kajian hanya mengupas difraksi Bragg oleh gelombang ultrasonik berjalannya di kristal pada optik koheren/parsial kontinu. Di luar domain DSP elektronik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan 17.D ke Bab 18.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Penyimpangan hasil kerap disebabkan parameter θ_B = λ/(2Λ) ditafsirkan tanpa memperhatikan pemandu berkas cepat pada konteks modulator akusto-optik (aom) untuk seleksi frekuensi temporal-spasial ([S2]).</p>
-  </details>
+<summary><h3>E. Deteksi Cacat Periodik dengan Pemblokiran Bintik Orde Kisi</h3></summary>
+
+<p>Isolasi anomali non-periodik wafer.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung penguatan rasio daya cacat terhadap latar setelah blokir notch [S1], [S2].</p>
+
+<h4>Poin bahasan</h4>
+<p>Pemisahan energi periodik (bintik diskret) dari cacat acak (tersebar).</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>G_SNR faktor penguatan kontras cacat [S2].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Blokir seluruh orde (m,n) kisi sehat; hitung rasio sisa latar.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Jika 96% daya di kisi dan 4% di cacat, blokir notch 99% menaikkan rasio cacat/latar dari 0,042 menjadi 4,17 (100×). Latihan: sisa daya latar bila blokir 95%? Kunci jawaban: 4,8%.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Cacat berperiode persis sama ikut terblokir.</p>
+
+<h4>Keterkaitan</h4>
+<p>Penutup Bab 13 menuju Bab 14.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Dipakai pada objek non-periodik tunggal.</p>
+
+</details>
+
 </details>
 
 <details>
-<summary><h2>Bab 18: Sintesis Sistem Optika Fourier dan Batas Instrumentasi Fisik</h2></summary>
-<p><strong>Catatan:</strong> Bab ini merangkum alur desain sistem 4f lengkap, toleransi optomekanik, dan batasan ketat antara pemrosesan analog optik versus domain digital [S1], [S2].</p>
-  <details>
-  <summary><h3>A. Metodologi Perancangan Sistem 4f dari Spesifikasi Resolusi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 18.A: pemilihan f, D, λ, dan ukuran filter dari kebutuhan frekuensi spasial (sintesis sistem optika fourier dan batas instrumentasi fisik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengkuantifikasi pemilihan f, D, λ, dan ukuran filter dari kebutuhan frekuensi spasial pada metodologi perancangan sistem 4f dari spesifikasi resolusi dengan ketelitian numerik [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip metodologi perancangan sistem 4f dari spesifikasi resolusi; persamaan kerja cek SBP dan vignetting; satuan D ≥ 2 λ f fx_max; implikasi verifikasi batas paraksial.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Konvensi penulisan D ≥ 2 λ f fx_max mengikuti standar [S3] ([S4]) untuk kajian metodologi perancangan sistem 4f dari spesifikasi resolusi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Metode pemecahan: susun medan awal terkait metodologi perancangan sistem 4f dari spesifikasi resolusi, terapkan cek SBP dan vignetting, lalu evaluasi verifikasi batas paraksial.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Perancangan sistem 4f memakai objek selebar L = 10 mm, lensa f = 200 mm, λ = 532,0 nm, dan batas frekuensi fx_max = 50 siklus/mm. Produk ruang-lebar pita satu dimensi SBP = L·2fx_max = 1.000 serta diameter minimum bidang filter D_min = 10,64 mm. Kunci jawaban: SBP = 1.000; D_min = 10,64 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang bahasan berhenti di pemilihan f, D, λ, dan ukuran filter dari kebutuhan frekuensi spasial pada optik koheren/parsial kontinu. Tanpa membahas FFT diskret (bidang 08).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari Bab 17 menuju 18.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan kerap terjadi saat parameter D ≥ 2 λ f fx_max ditafsirkan tanpa memperhatikan verifikasi batas paraksial pada konteks metodologi perancangan sistem 4f dari spesifikasi resolusi ([S3]).</p>
-  </details>
-  <details>
-  <summary><h3>B. Anggaran Aberasi dan Kesesuaian Lensa Akromatik vs Planokonkaf</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 18.B: pengurangan aberasi sferis pada bidang Fourier menggunakan dublet (sintesis sistem optika fourier dan batas instrumentasi fisik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca memodelkan pengurangan aberasi sferis pada bidang Fourier menggunakan dublet pada anggaran aberasi dan kesesuaian lensa akromatik vs planokonkaf dalam satuan SI baku [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Uraian pengurangan aberasi sferis pada bidang Fourier menggunakan dublet; struktur toleransi MTF desain; peran f/# ≥ 5; pengecekan pilihan kaca optik.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Besaran inti f/# ≥ 5 mengikuti standar [S4] ([S1]) untuk kajian anggaran aberasi dan kesesuaian lensa akromatik vs planokonkaf.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Alur kerja: susun medan awal terkait anggaran aberasi dan kesesuaian lensa akromatik vs planokonkaf, terapkan toleransi MTF desain, lalu evaluasi pilihan kaca optik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Perancangan sistem 4f memakai objek selebar L = 20 mm, lensa f = 200 mm, λ = 532,0 nm, dan batas frekuensi fx_max = 50 siklus/mm. Produk ruang-lebar pita satu dimensi SBP = L·2fx_max = 2.000 serta diameter minimum bidang filter D_min = 10,64 mm. Kunci jawaban: SBP = 2.000; D_min = 10,64 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Topik dibatasi khusus pengurangan aberasi sferis pada bidang Fourier menggunakan dublet pada optik koheren/parsial kontinu. Tidak masuk ke teori kuantum medan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 18.A ke 18.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Salah tafsir sering berawal dari parameter f/# ≥ 5 ditafsirkan tanpa memperhatikan pilihan kaca optik pada konteks anggaran aberasi dan kesesuaian lensa akromatik vs planokonkaf ([S4]).</p>
-  </details>
-  <details>
-  <summary><h3>C. Kalibrasi Bidang Fourier dan Pengukuran dengan Target Resolusi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 18.C: prosedur eksperimen validasi posisi fokus tepat dan skala fx (sintesis sistem optika fourier dan batas instrumentasi fisik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menganalisis prosedur eksperimen validasi posisi fokus tepat dan skala fx pada kalibrasi bidang fourier dan pengukuran dengan target resolusi guna perancangan bangku optik [S1].</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi prosedur eksperimen validasi posisi fokus tepat dan skala fx; bentuk pengukuran Δxf vs 1/d; makna USAF 1951; relasi terhadap akurasi penskalaan.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Parameter dominan USAF 1951 mengikuti standar [S1] ([S2]) untuk kajian kalibrasi bidang fourier dan pengukuran dengan target resolusi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi: susun medan awal terkait kalibrasi bidang fourier dan pengukuran dengan target resolusi, terapkan pengukuran Δxf vs 1/d, lalu evaluasi akurasi penskalaan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Perancangan sistem 4f memakai objek selebar L = 30 mm, lensa f = 200 mm, λ = 632,8 nm, dan batas frekuensi fx_max = 50 siklus/mm. Produk ruang-lebar pita satu dimensi SBP = L·2fx_max = 3.000 serta diameter minimum bidang filter D_min = 12,66 mm. Kunci jawaban: SBP = 3.000; D_min = 12,66 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Lingkup kerja mencakup prosedur eksperimen validasi posisi fokus tepat dan skala fx pada optik koheren/parsial kontinu. Pemrosesan piksel digital diserahkan ke Informatika.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 18.B ke 18.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kerancuan konseptual muncul pada parameter USAF 1951 ditafsirkan tanpa memperhatikan akurasi penskalaan pada konteks kalibrasi bidang fourier dan pengukuran dengan target resolusi ([S1]).</p>
-  </details>
-  <details>
-  <summary><h3>D. Evaluasi Kebisingan Optik: Hamburan Debu, Speckle, dan Cahaya Liar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 18.D: pengaruh partikel debu permukaan lensa pada bidang Fourier (sintesis sistem optika fourier dan batas instrumentasi fisik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengidentifikasi pengaruh partikel debu permukaan lensa pada bidang Fourier pada evaluasi kebisingan optik: hamburan debu, speckle, dan cahaya liar selaras literatur [S3].</p>
-  <h4>Poin bahasan</h4>
-  <p>Aspek evaluasi kebisingan optik: hamburan debu, speckle, dan cahaya liar; ekspresi strategi pembersihan &amp; baffle; tinjauan SNR optik; dampak batas deteksi radiometrik.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Indeks kuantitatif SNR optik mengikuti standar [S2] ([S3]) untuk kajian evaluasi kebisingan optik: hamburan debu, speckle, dan cahaya liar.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kerja analitis: susun medan awal terkait evaluasi kebisingan optik: hamburan debu, speckle, dan cahaya liar, terapkan strategi pembersihan &amp; baffle, lalu evaluasi batas deteksi radiometrik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Perancangan sistem 4f memakai objek selebar L = 40 mm, lensa f = 200 mm, λ = 532,0 nm, dan batas frekuensi fx_max = 50 siklus/mm. Produk ruang-lebar pita satu dimensi SBP = L·2fx_max = 4.000 serta diameter minimum bidang filter D_min = 10,64 mm. Kunci jawaban: SBP = 4.000; D_min = 10,64 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Cakupan terbatas pada pengaruh partikel debu permukaan lensa pada bidang Fourier pada optik koheren/parsial kontinu. Kecuali rekonstruksi hologram (Buku 41).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dari 18.C ke 18.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesilapan analisis sering terjadi akibat parameter SNR optik ditafsirkan tanpa memperhatikan batas deteksi radiometrik pada konteks evaluasi kebisingan optik: hamburan debu, speckle, dan cahaya liar ([S2]).</p>
-  </details>
-  <details>
-  <summary><h3>E. Batas Disiplin: Pemrosesan Optik Analog vs Pengolahan Sinyal Digital</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 18.E: perbandingan kecepatan cahaya dan paralelisme analog terhadap fleksibilitas digital (sintesis sistem optika fourier dan batas instrumentasi fisik).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca menghitung perbandingan kecepatan cahaya dan paralelisme analog terhadap fleksibilitas digital pada batas disiplin: pemrosesan optik analog vs pengolahan sinyal digital untuk verifikasi laboratorium [S4].</p>
-  <h4>Poin bahasan</h4>
-  <p>Konsep dasar perbandingan kecepatan cahaya dan paralelisme analog terhadap fleksibilitas digital; formulasi transisi ke bidang 08 Ilmu Komputer; batas parameter latensi ~ L/c; kaitan kapan memilih optik analog.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Suku utama latensi ~ L/c mengikuti standar [S3] ([S4]) untuk kajian batas disiplin: pemrosesan optik analog vs pengolahan sinyal digital.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan derivasi: susun medan awal terkait batas disiplin: pemrosesan optik analog vs pengolahan sinyal digital, terapkan transisi ke bidang 08 Ilmu Komputer, lalu evaluasi kapan memilih optik analog.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Perancangan sistem 4f memakai objek selebar L = 50 mm, lensa f = 200 mm, λ = 632,8 nm, dan batas frekuensi fx_max = 50 siklus/mm. Produk ruang-lebar pita satu dimensi SBP = L·2fx_max = 5.000 serta diameter minimum bidang filter D_min = 12,66 mm. Kunci jawaban: SBP = 5.000; D_min = 12,66 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus dikunci pada perbandingan kecepatan cahaya dan paralelisme analog terhadap fleksibilitas digital pada optik koheren/parsial kontinu. Pencetakan hologram dibahas di Buku 41.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sintesis akhir dari 18.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan umum timbul bila parameter latensi ~ L/c ditafsirkan tanpa memperhatikan kapan memilih optik analog pada konteks batas disiplin: pemrosesan optik analog vs pengolahan sinyal digital ([S3]).</p>
-  </details>
+<summary><h2>Bab 14: Korelasi Optik dan Filter Terpadan (VanderLugt)</h2></summary>
+
+<strong>Catatan:</strong> Sintesis filter kompleks konjugat untuk pengenalan pola optik, korelasi silang, dan deteksi target dalam derau mengacu Goodman [S1] Bab 8 serta Saleh &amp; Teich [S2] Bab 4.
+
+<details>
+<summary><h3>A. Konvolusi versus Korelasi Silang Spasial</h3></summary>
+
+<p>Membedakan pembalikan koordinat pada keluaran sistem 4f.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca memisahkan lokasi puncak korelasi dari puncak konvolusi pada bidang keluaran sistem 4f [S1] Bab 8.</p>
+
+<h4>Poin bahasan</h4>
+<p>Definisi (g ⊗ h)(x) = ∫ g(ξ) h*(ξ−x) dξ; spektrum korelasi G(fx)H*(fx); pembalikan koordinat ganda pada arsitektur 4f.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>⊗ operator korelasi silang; * konjugat kompleks; (x0, y0) koordinat target pada masukan [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Ubah tanda koordinat pada transformasi balik 4f; bandingkan posisi puncak G·H terhadap G·H*.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Objek target berada di x0 = +3,20 mm dan y0 = −1,40 mm pada masukan sistem 4f f1 = f2 = 250 mm. Dengan filter konjugat H*, puncak autokorelasi muncul di koordinat terbalik x = -3,20 mm, y = +1,40 mm. Latihan: bila target digeser ke (+4,50; +2,10) mm, di mana lokasi puncak? Kunci jawaban: (−4,50; −2,10) mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Berlaku pada iluminasi koheren dengan sensitivitas tinggi terhadap rotasi dan skala target.</p>
+
+<h4>Keterkaitan</h4>
+<p>Memperluas fungsi alih 9.A menjadi filter kompleks penuh.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengira sistem 4f tanpa pembalikan koordinat langsung menghasilkan korelasi alih-alih konvolusi [S1].</p>
+
 </details>
+
+<details>
+<summary><h3>B. Konstruksi Filter Terpadan Klasik VanderLugt</h3></summary>
+
+<p>Merekam fasa konjugat spektrum target menggunakan berkas referensi miring.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung sudut berkas referensi minimum agar suku korelasi terpisah dari suku DC dan konvolusi [S1] Bab 8.</p>
+
+<h4>Poin bahasan</h4>
+<p>Interferensi |S(fx,fy) + R exp(−i2πfx·b)|²; empat suku transmisi; pemisahan spasial di bidang keluaran; kondisi b > 3W/2.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>S(fx,fy) spektrum target; R amplitudo referensi; b = f sin θr; W lebar objek [S1], [S2].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Ukur lebar maksimum objek W; hitung jarak geser minimum b = 1,5W; tentukan sudut θr = arcsin(b/f).</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Objek karakter berukuran W = 4,0 mm dipasang pada sistem f = 300 mm. Agar tiga suku di bidang keluaran bebas tumpang tindih, diperlukan pergeseran minimal b = 1,5 × 4,0 = 6,00 mm sehingga sudut referensi θr ≥ arcsin(6,0/300) = 1,15°. Latihan: hitung θr jika f = 400 mm dan W = 4,0 mm. Kunci jawaban: 0,86°.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Terbatas oleh resolusi medium perekam holografik atau piksel SLM.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menggunakan prinsip interferensi fasa yang sama dengan hologram off-axis.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Memakai sudut referensi terlalu kecil sehingga puncak korelasi menumpuk di ekor suku DC [S1].</p>
+
+</details>
+
+<details>
+<summary><h3>C. Filter Terpadan Fasa-Saja (POF) untuk Puncak Tajam</h3></summary>
+
+<p>Menekan bobot amplitudo rendah guna mempertajam rasio puncak terhadap lantai sisi.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca membandingkan efisiensi energi dan ketajaman puncak antara filter terpadan klasik dan POF [S1], [S2].</p>
+
+<h4>Poin bahasan</h4>
+<p>H_POF(fx,fy) = S*(fx,fy)/|S(fx,fy)| = exp(−iφS); efisiensi difraksi η mendekati 100%; peningkatan SNR puncak korelasi.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>φS fasa spektrum target; η rasio daya difraksi terhadap daya insiden [S2].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Normalisasi amplitudo filter ke satuan di setiap frekuensi spasial; evaluasi lebar puncak autokorelasi.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah filter amplitudo klasik melewatkan rata-rata 12% daya insiden, sedangkan filter fasa-saja biner transparan melewatkan 40,5% pada orde pertama (4/π² = 40,5%). Penguatan efisiensi orde pertama mencapai 3,38×. Latihan: berapa efisiensi ideal POF kontinu tanpa rugi serapan? Kunci jawaban: 100%.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Sangat rentan terhadap derau frekuensi tinggi apabila amplitudo sinyal target lemah.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menjadi dasar filter korelasi berbasis SLM fasa Bab 16.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Menganggap POF kebal terhadap rotasi objek padahal sensitivitas sudutnya lebih tajam dari CMF.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Korelator Transformasi Gabungan (JTC)</h3></summary>
+
+<p>Melakukan korelasi dua objek secara paralel di bidang masukan tanpa filter tersintesis awal.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung frekuensi pita interferensi JTC dan jarak pemisahan dua citra masukan [S2] Bab 4.</p>
+
+<h4>Poin bahasan</h4>
+<p>Spektrum daya gabungan |G + R|² = |G|² + |R|² + 2|G||R|cos(2πfx·2d + Δφ); periode frinji Λf = λf/(2d).</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>2d jarak pusat-ke-pusat antara objek uji dan referensi di bidang masukan; Λf periode frinji [S2].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Susun citra uji dan referensi terpisah sejauh 2d; rekam spektrum daya di kamera; lakukan transformasi Fourier kedua.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Dua objek berjarak 2d = 8,0 mm disinari λ = 632,8 nm pada lensa f = 250 mm. Periode frinji interferensi di bidang fokus adalah Λf = λf/(2d) = 19,78 µm. Latihan: jika sensor memiliki piksel 4,9 µm, berapa piksel per periode frinji? Kunci jawaban: 4,04 piksel.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Membutuhkan kamera beresolusi tinggi agar frinji tidak mengalami aliasing spasial.</p>
+
+<h4>Keterkaitan</h4>
+<p>Alternatif bebas-penjajaran terhadap arsitektur VanderLugt 14.B.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Meletakkan kedua objek terlalu dekat sehingga puncak korelasi menyatu dengan puncak DC di tahap kedua.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Sensitivitas Rotasi, Skala, dan Toleransi Korelasi Optik</h3></summary>
+
+<p>Mengukur penurunan puncak korelasi akibat ketidakselarasan sudut dan perbesaran objek.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung batas rotasi maksimum yang masih mempertahankan puncak korelasi di atas 50% [S1], [S2].</p>
+
+<h4>Poin bahasan</h4>
+<p>Lebar sudut penerimaan Δθ ≈ 1/(W·fmax); pengaruh ketidaksesuaian skala ΔM terhadap pergeseran frekuensi spasial.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Δθ toleransi rotasi (rad); fmax frekuensi spasial dominan objek (siklus/m) [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Tentukan perkalian ruang-bandwidth W·fmax; hitung Δθ ≈ 1/(W·fmax) dalam derajat; rancang bank filter multi-sudut.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Target berdiameter W = 5,0 mm didominasi frekuensi fmax = 8,0 siklus/mm. Toleransi rotasi pendekatan adalah Δθ ≈ 1/(5,0 × 8,0) = 0,025 rad (1,43°). Untuk cakupan 360° penuh diperlukan sekitar 252 filter rotasi. Latihan: hitung Δθ jika fmax = 4,0 siklus/mm. Kunci jawaban: 2,86°.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Batas ini bersifat estimasi orde pertama; objek simetris radial jauh lebih toleran terhadap rotasi.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menutup analisis pengenalan pola koheren sebelum beralih ke inkoheren Bab 15.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Menganggap korelator optik klasik bersifat invarian terhadap rotasi dan skala secara alami.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 15: Pengolahan Citra Inkoheren, OTF, dan Arsitektur Hibrida</h2></summary>
+
+<strong>Catatan:</strong> Menganalisis batasan penyaringan pada iluminasi inkoheren serta menggabungkan keunggulan paralelisme optik dengan fleksibilitas komputasi digital [S1] Bab 6, [S4] Bab 9.
+
+<details>
+<summary><h3>A. Fungsi Alih Optik (OTF) sebagai Autokorelasi Pupil</h3></summary>
+
+<p>Menghubungkan pupil kompleks koheren dengan respon frekuensi sistem inkoheren.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menurunkan batas potong OTF (2fc) dari autokorelasi pupil lingkaran [S1] Bab 6.</p>
+
+<h4>Poin bahasan</h4>
+<p>H_OTF(fx,fy) = (P ⊗ P)(λdi·fx, λdi·fy) / ∬|P|²; frekuensi potong inkoheren f_inc = 2 f_coh = D/(λdi).</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>D diameter pupil; di jarak bayangan; MTF = |H_OTF|; PTF = arg(H_OTF) [S1], [S4].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Geser dua salinan pupil sejauh Δx = λdi·fx; hitung luas irisan; bagi dengan luas pupil total.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Lensa f/4 (NA = 0,125) pada λ = 550 nm memiliki frekuensi potong koheren fc = NA/λ = 227,3 siklus/mm dan batas potong inkoheren f_inc = 2fc = 454,5 siklus/mm. Latihan: pada fx = fc, berapa nilai MTF lensa lingkaran bebas aberasi? Kunci jawaban: ≈0,391 (39,1%).</p>
+
+<h4>Batas Cakupan</h4>
+<p>OTF tidak dapat negatif secara bebas pada sistem bebas-aberasi sehingga filter penajam langsung terbatas.</p>
+
+<h4>Keterkaitan</h4>
+<p>Melengkapi teori PSF dan CSF sistem koheren sebelumnya.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Menyamakan frekuensi potong koheren dan inkoheren sehingga salah faktor 2 [S1].</p>
+
+</details>
+
+<details>
+<summary><h3>B. Keterbatasan Penyaringan Negatif pada Intensitas Inkoheren</h3></summary>
+
+<p>Menjelaskan mengapa sistem inkoheren murni tidak dapat mengurangi intensitas secara langsung.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menjelaskan kendala non-negativitas PSF dan solusi bias dua-kanal [S1], [S2].</p>
+
+<h4>Poin bahasan</h4>
+<p>I_out = I_in * PSF dengan PSF = |h|² ≥ 0; tidak dapat melakukan diferensiasi orde dua (Laplacian) langsung dalam satu kanal optik.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>PSF fungsi sebar titik intensitas; ΔI bias intensitas untuk pengurangan elektronik [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Pisahkan bobot positif h+ dan negatif h−; citrakan keduanya melalui pupil berbeda; kurangkan secara elektronik.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk mengimplementasikan kernel pengurang kontras dengan bobot +1 dan −0,6, jalur pertama menyumbang +1,00 dan jalur kedua −0,60. Tanpa bias elektronik, kontras minimum yang mungkin pada jalur tunggal positif adalah terbatas oleh nilai MTF ≥ 0; dengan rasio bobot 1:0,6 pada dual-kanal, daya sinyal efektif pada keluaran selisih menjadi 0,40 untuk komponen DC dan 1,60 untuk komponen yang berbalik fasa. Latihan: hitung rasio penguatan AC/DC untuk bobot +1 dan −0,8. Kunci jawaban: 1,80 / 0,20 = 9,00.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Teknik dua-kanal rentan terhadap ketidakselarasan registrasi piksel antarkamera.</p>
+
+<h4>Keterkaitan</h4>
+<p>Memotivasi pendekatan optoelektronik hibrida di subbab 15.C.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mencoba merancang filter high-pass optik murni pada lampu pijar tak-koheren satu jalur.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Pemrosesan Hibrida Optik-Elektronik untuk Ekstraksi Tepi</h3></summary>
+
+<p>Menggabungkan konvolusi optik berkecepatan cahaya dengan deteksi dan ambang batas digital.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca membagi beban komputasi antara domain optik analog dan domain digital [S2] Bab 4.</p>
+
+<h4>Poin bahasan</h4>
+<p>Konvolusi optik paralel O(1) waktu rambat; kuantisasi ADC; koreksi offset dan nonlinieritas di prosesor digital.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>t_prop = 4f/c waktu latensi optik; B kedalaman bit ADC; SNR_q = 6,02B + 1,76 dB [S2].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Ukur latensi propagasi 4f; bandingkan dengan operasi FFT 2D digital; pilih titik pembagian tugas.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Sistem 4f sepanjang 4f = 0,80 m memiliki waktu rambat cahaya t_prop = 0,80 / (3,00×10⁸) = 2,67 ns. Dengan kamera 12-bit, batas SNR kuantisasi teoretis adalah 6,02(12) + 1,76 = 74,00 dB. Latihan: berapa t_prop jika f = 150 mm (panjang 4f = 0,60 m)? Kunci jawaban: 2,00 ns.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Kecepatan sistem hibrida pada praktiknya dibatasi oleh laju bingkai SLM dan sensor kamera.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menjadi jembatan menuju arsitektur SLM real-time Bab 16.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengabaikan waktu penyegaran kamera saat mengklaim laju proses gigahertz hanya dari waktu rambat cahaya.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Perhitungan Rasio Kontras dan Efek Selimut Cahaya Latar (Stray Light)</h3></summary>
+
+<p>Menilai dampak pantulan parasit terhadap kualitas citra terfilter inkoheren.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung penurunan modulasi keluaran akibat cahaya liar seragam [S3] Bab 10, [S4].</p>
+
+<h4>Poin bahasan</h4>
+<p>M_eff = M_ideal / (1 + I_stray / I_mean); peningkatan rasio kontras melalui pelapis anti-pantul (AR) dan diafragma.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>M_ideal modulasi tanpa cahaya liar; I_stray intensitas latar parasit; I_mean rerata sinyal [S3].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Ukur I_max, I_min dengan objek gelap referensi; hitung I_stray; substitusi ke rumus modulasi efektif.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah citra memiliki modulasi ideal M_ideal = 0,82 dan rata-rata sinyal I_mean = 100 unit. Bila cahaya liar seragam dari pantulan lensa menyumbang I_stray = 18 unit, modulasi turun menjadi M_eff = 0,82 / (1 + 0,18) = 0,695. Latihan: batas maksimum I_stray agar M_eff ≥ 0,75? Kunci jawaban: 9,33 unit.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Diasumsikan cahaya liar tersebar merata; pantulan hantu lokal membutuhkan ray tracing.</p>
+
+<h4>Keterkaitan</h4>
+<p>Terkait langsung dengan kalibrasi anti-pantul pada meja optik Bab 18.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengira penurunan kontras hanya berasal dari aberasi lensa tanpa memeriksa pantulan ruang.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Pencitraan Kedalaman Fokus Diperpanjang (Wavefront Coding)</h3></summary>
+
+<p>Memakai masker fasa kubik di pupil inkoheren agar PSF kebal terhadap defokus.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung faktor deviasi fasa kubik α pada masker wavefront coding [S1], [S2].</p>
+
+<h4>Poin bahasan</h4>
+<p>Φ(u,v) = α(u³ + v³) pada pupil ternormalisasi; stabilitas MTF terhadap parameter defokus W20.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>α koefisien fasa kubik (rad); W20 koefisien defokus gelombang [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Tetapkan rentang defokus target; pilih α sehingga MTF tetap di atas ambang nol; siapkan filter restorasi digital.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk lensa yang beroperasi pada batas defokus W20 = 3λ, dipilih masker fasa kubik dengan α = 20 rad (≈3,18λ di tepi pupil). Rasio α/(2π·W20/λ) = 1,06 menjaga fungsi MTF tidak memiliki nol tajam di dalam rentang kerja. Latihan: bila α diperkecil menjadi 10 rad pada W20 = 3λ, berapa rasio stabilitasnya? Kunci jawaban: 0,53.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Memerlukan tahap dekonvolusi digital pasca-penangkapan sehingga tidak menghasilkan citra tajam langsung di sensor.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menunjukkan sinergi elegan antara optika Fourier inkoheren dan dekoder digital.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Memakai masker fasa kubik terlalu kecil (α ≈ 1 rad) sehingga titik nol MTF tetap muncul saat defokus.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 16: Modulator Cahaya Spasial (SLM) dan Pemrosesan Real-Time</h2></summary>
+
+<strong>Catatan:</strong> Mengonversi filter statis menjadi masker dapat-diprogram menggunakan teknologi kristal cair LCoS dan cermin mikro DMD [S2] Bab 18, [S3] Bab 8.
+
+<details>
+<summary><h3>A. Geometri Piksel, Fill Factor, dan Orde Difraksi Parasitik SLM</h3></summary>
+
+<p>Menganalisis pemborosan energi akibat celah mati antar-piksel pada panel SLM.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung efisiensi orde nol dan posisi sudut orde replika kisi piksel [S1], [S2].</p>
+
+<h4>Poin bahasan</h4>
+<p>Transmisi kisi 2D berekor fill factor FF = (a/p)²; efisiensi orde nol ~ FF²; sudut replika θ_pix ≈ λ/p.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>p jarak antar-piksel (pitch); a lebar aktif piksel; FF rasio luas aktif [S2].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Ambil spesifikasi pitch p dan FF dari lembar data SLM; hitung θ_pix = arcsin(λ/p); verifikasi posisi orde parasit di bidang fokus.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>SLM LCoS memiliki pitch p = 8,0 µm dan fill factor linier a/p = 0,92 (FF = 84,6%). Pada λ = 632,8 nm, orde replika pertama terletak pada sudut θ_pix = arcsin(0,6328/8,0) = 4,54°. Latihan: hitung θ_pix pada λ = 532 nm untuk pitch p = 6,4 µm. Kunci jawaban: 4,77°.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Bila jarak f pendek, orde replika berdekatan dengan batas bidang kamera.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menentukan ukuran filter efektif pada sistem 4f terprogram.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengabaikan celah mati antar-piksel dan mengasumsikan seluruh daya terkumpul pada orde utama.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Modulasi Fasa-Murni LCoS dan Kurva Kalibrasi Grayscale</h3></summary>
+
+<p>Memetakan level tegangan digital 8-bit ke pergeseran fasa linier 0 sampai 2π rad.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung sensitivitas fasa per tingkat abu-abu dan galat kuantisasi fasa [S2] Bab 18.</p>
+
+<h4>Poin bahasan</h4>
+<p>Δφ(G) = 2π·G/255 setelah koreksi LUT; galat fasa kuantisasi rms σ_φ = Δφ_step/√12.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>G level grayscale 0–255; LUT tabel pencari kalibrasi fasa; σ_φ simpangan baku fasa [S2].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Ukur kurva fasa via interferometri; invertasikan menjadi LUT linier; hitung galat kuantisasi langkah.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Panel LCoS 8-bit (256 tingkat) yang dikalibrasi penuh dari 0 hingga 2π rad memiliki langkah fasa Δφ_step = 2π/255 = 0,0246 rad (1,41°). Galat rms kuantisasi adalah σ_φ = Δφ_step/√12 = 0,0071 rad. Latihan: berapa Δφ_step jika panel beroperasi pada rentang 4π rad? Kunci jawaban: 0,0493 rad.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Bekerja optimal hanya pada satu panjang gelombang desain dan polarisasi linier tertentu.</p>
+
+<h4>Keterkaitan</h4>
+<p>Prasyarat pembuatan filter fasa-saja (POF) 14.C yang akurat.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Memakai nilai grayscale mentah tanpa kalibrasi LUT sehingga kurva fasa non-linier dan bocor ke amplitudo.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Digital Micromirror Device (DMD) untuk Filter Biner Berkecepatan Tinggi</h3></summary>
+
+<p>Memanfaatkan cermin mikro biner kHz untuk pemrograman topeng amplitudo cepat.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung laju pembaruan pola dan kondisi sudut difraksi miring (blaze) DMD [S2], [S3].</p>
+
+<h4>Poin bahasan</h4>
+<p>Cermin miring ±12°; frekuensi bingkai 10–30 kHz; kehilangan daya akibat modulasi biner murni.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>θ_tilt sudut miring cermin (±12°); f_frame laju bingkai DMD (Hz) [S3].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Sesuaikan sudut datang berkas agar memenuhi kondisi pantulan blaze; sinkronkan pemicu kamera dengan f_frame.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Panel DMD dengan pitch p = 7,56 µm dan sudut miring cermin ±12° disinari λ = 532 nm. Untuk penguatan efisiensi blaze, beda fasa antar-cermin harus kelipatan 2π: Δφ = (2π/λ)·2p·sin(12°). Diperoleh jumlah gelombang N = 2p·sin(12°)/λ = 5,91. Latihan: pada laju 20 kHz, berapa durasi satu pola? Kunci jawaban: 50 µs.</p>
+
+<h4>Batas Cakupan</h4>
+<p>DMD tidak menghasilkan modulasi fasa kontinu langsung tanpa pengodean Lee hologram.</p>
+
+<h4>Keterkaitan</h4>
+<p>Melengkapi pilihan SLM LCoS 16.B untuk aplikasi butuh kecepatan tinggi.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Menyinari DMD tegak lurus tanpa memeriksa syarat blaze sehingga efisiensi orde utama jatuh drastis.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Efek Cross-Talk Antar-Piksel dan Kebocoran Medan Tepian</h3></summary>
+
+<p>Mengevaluasi penyebaran respon fasa di batas loncatan tinggi seperti pada hologram sawtooth.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung penurunan efisiensi difraksi akibat lebar transisi tepi antar-piksel [S1], [S2].</p>
+
+<h4>Poin bahasan</h4>
+<p>η_eff ≈ η_ideal · (1 − w_edge/Λ)² pada kisi blazed berperiode Λ dengan lebar transisi w_edge.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Λ periode kisi (piksel); w_edge lebar transisi tepi (piksel) [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Ukur lebar transisi medan listrik tepian; bandingkan dengan periode kisi; terapkan pembatasan frekuensi maksimum.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah kisi fasa sawtooth diprogram dengan periode Λ = 8 piksel pada LCoS yang memiliki lebar kebocoran tepi w_edge = 1,2 piksel. Efisiensi difraksi relatif turun menjadi (1 − 1,2/8)² = 72,2%. Latihan: berapa efisiensi relatif bila Λ diperbesar ke 16 piksel? Kunci jawaban: 85,6%.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Efek fringing field menguat ketika beda tegangan antar-piksel tetangga sangat besar.</p>
+
+<h4>Keterkaitan</h4>
+<p>Membatasi desain filter gradien fasa tajam di Bab 17.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Memprogram kisi dengan periode hanya 2–3 piksel pada LCoS tebal lalu mengharapkan efisiensi >90%.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Pengodean Amplitudo-Fasa Kompleks pada SLM Fasa-Saja (Arrizón)</h3></summary>
+
+<p>Menyintesis modulasi kompleks penuh dengan memodulasi kedalaman fasa lokal.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca memetakan amplitudo A ∈ [0, 1] melalui inversi fungsi Bessel J1 pada skema pengodean fasa [S1], [S2].</p>
+
+<h4>Poin bahasan</h4>
+<p>T(x,y) = exp[i·M(x,y)·sin(φ(x,y) + 2πfx0·x)]; amplitudo orde pertama proporsional J1(M).</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>M kedalaman modulasi fasa (rad); J1 fungsi Bessel orde satu; fx0 pembawa spasial [S2].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Hitung invers J1(A) untuk setiap piksel; tambahkan kemiringan pembawa 2πfx0·x; pisahkan orde +1 di bidang keluaran.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Maksimum pertama fungsi Bessel J1(M) terjadi pada M ≈ 1,841 rad dengan nilai puncak J1(1,841) = 0,582. Jadi efisiensi daya maksimum orde pertama yang mungkin pada pengodean ini adalah (0,582)² = 33,9%. Latihan: bila M disetel 1,0 rad (J1 ≈ 0,440), berapa fraksi daya di orde +1? Kunci jawaban: 19,4%.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Memakan ruang bandwidth spasial karena keberadaan frekuensi pembawa fx0.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menjadi penutup teknologi SLM sebelum analisis aberasi sistem Bab 17.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Menganggap J1(M) terus naik tanpa batas ketika M > 1,84 rad sehingga kontras berbalik.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Efek Aberasi, Apodisasi, dan Batas Resolusi Sistem 4f</h2></summary>
+
+<strong>Catatan:</strong> Menganalisis degradasi fungsi alih akibat cacat gelombang lensa serta teknik optimasi pupil untuk menekan dering pinggir [S1] Bab 6, [S4] Bab 9.
+
+<details>
+<summary><h3>A. Aberasi Bola dan Koma sebagai Penyaring Fasa Parasit di Pupil</h3></summary>
+
+<p>Menyatakan aberasi gelombang Seidel sebagai faktor pengali fasa kompleks exp(ikW).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung rasio Strehl dari simpangan baku kesalahan gelombang σ_W (kriteria Maréchal) [S4] Bab 9.</p>
+
+<h4>Poin bahasan</h4>
+<p>P_eff(x,y) = P(x,y) exp[i k W(x,y)]; kriteria Maréchal S ≈ 1 − (2π σ_W/λ)² untuk σ_W ≤ λ/14.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>W(x,y) fungsi aberasi gelombang; σ_W rms kesalahan muka gelombang; S rasio Strehl [S4].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Evaluasi W dari polinomial Zernike atau Seidel; hitung rms σ_W; verifikasi syarat S ≥ 0,80.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah lensa Fourier memiliki aberasi bola sisa dengan simpangan baku σ_W = λ/18. Menurut pendekatan Maréchal, rasio Strehl adalah S ≈ 1 − (2π/18)² = 0,878. Karena S > 0,80, sistem masih tergolong terbatas-difraksi. Latihan: hitung S apabila σ_W = λ/10. Kunci jawaban: 0,605.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Rumus Maréchal akurat hanya pada aberasi lemah (S > 0,7); untuk aberasi berat perlu integral PSF numerik.</p>
+
+<h4>Keterkaitan</h4>
+<p>Melengkapi model lensa tipis ideal Bab 7 dengan ketidaksempurnaan nyata.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Menggunakan nilai puncak-ke-lembah (PV) langsung pada rumus Maréchal alih-alih nilai rms σ_W [S4].</p>
+
+</details>
+
+<details>
+<summary><h3>B. Apodisasi Pupil dengan Jendela Gauss dan Hamming</h3></summary>
+
+<p>Menekan cincin difraksi sisi (sidelobe) PSF dengan melemahkan tepi bukaan.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca membandingkan lebar lobus utama terhadap peredaman lobus sisi antara apertur rata dan apodisasi [S1], [S3].</p>
+
+<h4>Poin bahasan</h4>
+<p>P_apod(r) = cos^n(πr/D) atau exp(−r²/w²); trade-off pelebaran lobus utama vs penurunan sidelobe −13 dB ke −30 dB.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>D diameter pupil; w jari-jari pinggang Gauss; rasio sidelobe (dB) [S3].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Pilih fungsi jendela sesuai target kontras sidelobe; hitung ulang resolusi FWHM; kompensasi penurunan daya transmisi.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Bukaan celah segiempat murni menghasilkan lobus sisi pertama sebesar −13,3 dB (4,7% dari puncak). Dengan apodisasi jendela Hann, lobus sisi pertama turun ke −31,5 dB (0,071% dari puncak), tetapi lebar lobus utama melebar 1,62×. Latihan: jika FWHM awal adalah 10 µm, berapa FWHM setelah apodisasi Hann? Kunci jawaban: 16,2 µm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Apodisasi amplitudo selalu menyerap sebagian daya cahaya sehingga menurunkan kecerahan total.</p>
+
+<h4>Keterkaitan</h4>
+<p>Berfungsi langsung sebagai penekan efek dering Gibbs di keluaran sistem 4f.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengira apodisasi dapat mempersempit lobus utama sekaligus menekan lobus sisi secara bersamaan.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Batas Resolusi Rayleigh versus Sparrow dalam Pencitraan Koheren</h3></summary>
+
+<p>Menilai jarak pemisahan dua titik objek pada iluminasi koheren sefasa dan beda-fasa.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung jarak Rayleigh Δx = 0,61λ/NA dan membandingkan efek fasa relatif [S3] Bab 10, [S4] Bab 8.</p>
+
+<h4>Poin bahasan</h4>
+<p>Kriteria Rayleigh (penurunan intensitas tengah 26,5% untuk inkoheren); interferensi konstruktif pada dua titik koheren sefasa.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>NA = n sin θ; Δx jarak resolusi lateral minimum (µm) [S4].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Tentukan λ dan NA sistem; hitung Δx_R = 0,61λ/NA; periksa beda fasa sumber koheren.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Objektif NA = 0,25 pada λ = 532 nm memiliki jarak batas Rayleigh inkoheren Δx_R = 0,61 × 0,532 / 0,25 = 1,30 µm. Untuk dua titik koheren sefasa, puncak tengah saling menguatkan sehingga diperlukan pemisahan lebih besar (≈0,82λ/NA = 1,74 µm). Latihan: hitung Δx_R inkoheren jika NA = 0,40. Kunci jawaban: 0,81 µm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Kriteria Rayleigh mengasumsikan sumber sama terang dan sistem bebas aberasi.</p>
+
+<h4>Keterkaitan</h4>
+<p>Berhubungan langsung dengan fungsi sebar titik pada sistem mikroskopi 13.A.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Menerapkan faktor 0,61λ/NA secara kaku pada dua sumber koheren sefasa yang saling berinterferensi.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Fenomena Dering Gibbs akibat Pemotongan Frekuensi Tajam</h3></summary>
+
+<p>Memahami osilasi tepi tajam citra saat memakai filter celah keras (hard stop).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung amplitudo lonjakan tepi Gibbs (≈9%) dan cara peredamannya [S1] Bab 2.</p>
+
+<h4>Poin bahasan</h4>
+<p>Overshoot ~ 8,95% pada lompatan fungsi tangga akibat pemotongan spektrum sinc; peredaman via filter tepi lunak (raised cosine).</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>f_cut frekuensi potong filter; τ lebar transisi roll-off [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Periksa ketajaman tepi masker filter; ganti tepi biner dengan transisi halus; amati amplitudo overshoot.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pada citra tangga dengan intensitas rendah 0,10 dan tinggi 0,90 (tinggi lompatan ΔI = 0,80), filter biner ideal menimbulkan puncak dering Gibbs sekitar 0,90 + 0,0895 × 0,80 = 0,972 dan lembah di tepi bawah sekitar 0,10 − 0,0895 × 0,80 = 0,028. Latihan: hitung overshoot mutlak untuk ΔI = 0,50. Kunci jawaban: 0,045.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Menambah nilai f_cut hanya memampatkan lebar dering tetapi tidak menghilangkan persentase lonjakannya.</p>
+
+<h4>Keterkaitan</h4>
+<p>Diperbaiki dengan teknik apodisasi subbab 17.B.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengira lonjakan dering Gibbs dapat ditekan hingga 0% hanya dengan menaikkan resolusi lensa bertepi tajam.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Efek Vignetting pada Objek Lebar di Luar Sumbu</h3></summary>
+
+<p>Menghitung kehilangan cahaya sudut tepi objek ketika bukaan lensa terbatas.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca merancang diameter lensa Fourier minimum agar seluruh spektrum sudut terakomodasi tanpa vignetting [S1] Bab 5.</p>
+
+<h4>Poin bahasan</h4>
+<p>D_lens ≥ W_obj + 2·f·tan(θ_max); kompromi ukuran fisik lensa terhadap bidang pandang bebas-vignetting.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>W_obj lebar objek masukan; θ_max sudut difraksi tertinggi; D_lens diameter bukaan bersih [S1].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Tentukan frekuensi maksimum target fmax; hitung θ_max ≈ λ·fmax; jumlahkan lebar berkas dan tepi objek.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Objek berdiameter W_obj = 12,0 mm diproses pada sistem f = 200 mm, λ = 632,8 nm dengan frekuensi tertinggi fmax = 40 siklus/mm. Sudut difraksi maksimum θ_max = 0,0006328 × 40 = 0,0253 rad. Diameter lensa minimum tanpa vignetting adalah D_lens ≥ 12,0 + 2(200)(0,0253) = 22,12 mm. Latihan: hitung D_lens jika f = 300 mm. Kunci jawaban: 27,18 mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Bila objek diletakkan rapat di depan lensa (d = 0), vignetting berkurang meski muncul kelengkungan fasa kuadratik.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menjadi parameter awal pemilihan komponen eksperimen Bab 18.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Memilih lensa berdiameter sama persis dengan ukuran objek tanpa memberi ruang bagi difraksi miring [S1].</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Desain Eksperimen, Kalibrasi, dan Toleransi Meja Optik</h2></summary>
+
+<strong>Catatan:</strong> Prosedur perakitan praktis, pemilihan lensa kolimator dan Fourier, teknik penjajaran sumbu, serta stabilitas getaran meja optik [S3] Bab 10, [S1] Bab 5.
+
+<details>
+<summary><h3>A. Pemilihan Sumber Laser, Panjang Koherensi, dan Spasial Filtering Awal</h3></summary>
+
+<p>Menghasilkan gelombang bidang bersih berdistribusi rata menggunakan lubang jarum (pinhole).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung diameter lubang jarum optimal d_pin = 2λf_obj/D_beam [S3] Bab 10.</p>
+
+<h4>Poin bahasan</h4>
+<p>Ekspander berkas dengan objektif mikroskop dan pinhole; ukuran pinggang difraksi w0 = λf_obj/(πw_in); jarak Rayleigh zR.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>f_obj fokus objektif ekspander; D_beam diameter berkas masuk; d_pin diameter pinhole [S3].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Pilih objektif ekspander sesuai rasio perbesaran M = f_coll/f_obj; hitung diameter bintik fokus; pasang pinhole sebesar 1,2–1,5× diameter bintik.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Berkas laser He-Ne (λ = 632,8 nm, diameter D_beam = 1,0 mm) difokuskan objektif f_obj = 10,0 mm (NA ≈ 0,05). Ukuran diameter lubang jarum ideal mendekati 2λf_obj/D_beam = 2 × 0,0006328 × 10 / 1,0 = 12,7 µm (dipilih pinhole standar 15 µm). Latihan: hitung diameter jika D_beam = 2,0 mm. Kunci jawaban: 6,3 µm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Pinhole terlalu kecil memangkas daya utama; terlalu besar meloloskan derau frekuensi spasial tinggi.</p>
+
+<h4>Keterkaitan</h4>
+<p>Langkah pertama sebelum kolimasi dan pemasangan objek masukan.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Memasang pinhole sebelum mengonfirmasi fokus objektif berada di sumbu optik laser.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Pemilihan Lensa Fourier: Planokonveks, Akromat, atau Doublet Khusus</h3></summary>
+
+<p>Memilih konfigurasi lensa yang meminimalkan aberasi bola pada fokus kolimasi dan bidang spektrum.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menentukan orientasi pemasangan lensa Planokonveks yang benar untuk sinar sejajar [S3] Bab 6.</p>
+
+<h4>Poin bahasan</h4>
+<p>Permukaan cembung lensa Planokonveks harus menghadap berkas kolimasi sejajar guna membagi sudut bias merata; keunggulan doublet akromat.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>f/N rasio bukaan lensa (f-number); Δx_spot ukuran bintik fokus akibat aberasi bola [S3].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Bandingkan nilai f/N sistem; pilih Planokonveks (permukaan cembung ke arah berkas sejajar) untuk f/N ≥ 8 atau doublet akromat untuk f/N < 8.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk lensa berfokus f = 200 mm dan bukaan D = 50 mm (f/4), pemakaian lensa tunggal Planokonveks terpasang terbalik (sisi datar menghadap berkas sejajar) menimbulkan aberasi bola beberapa kali lipat lebih besar dibandingkan orientasi benar (sisi cembung menghadap berkas sejajar), dan masih melampaui batas difraksi. Dengan memilih doublet akromat f/4 atau menaikkan f/N ke f/10 (D = 20 mm), ukuran bintik fokus turun drastis ke diameter Airy 2,44λ(f/N) = 15,4 µm pada f/10. Latihan: hitung diameter Airy untuk f/8 pada λ = 532 nm. Kunci jawaban: 10,4 µm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Doublet akromat sangat baik untuk sumbu dekat tetapi tetap butuh desain lensa Fourier khusus untuk sudut besar.</p>
+
+<h4>Keterkaitan</h4>
+<p>Mencegah penurunan Strehl yang dianalisis pada subbab 17.A.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Memasang lensa Planokonveks dengan sisi datar menghadap berkas kolimasi sejajar sehingga aberasi bola membengkak [S3].</p>
+
+</details>
+
+<details>
+<summary><h3>C. Prosedur Penjajaran Sumbu Optik dan Kolimasi via Shear Plate</h3></summary>
+
+<p>Memastikan jarak tepat f antara objek, lensa, dan masker filter dengan presisi sub-milimeter.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mendeteksi error kolimasi dari kemiringan garis interferensi pelat geser (shear plate) [S3] Bab 9.</p>
+
+<h4>Poin bahasan</h4>
+<p>Frinji sejajar garis referensi = kolimasi sempurna; sudut kemiringan θ_fringe sebanding dengan defokus Δz; radius kelengkungan R = s·d_f/(λ·sin θ).</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>s jarak geser lateral pelat; d_f jarak antar-frinji; θ_fringe sudut terhadap referensi [S3].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Sisipkan shear plate di jalur berkas kolimasi; putar lensa hingga garis frinji sejajar sumbu acuan; kunci posisi dudukan.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Saat memeriksa berkas kolimasi λ = 632,8 nm dengan pelat geser berjarak s = 10 mm dan jarak frinji d_f = 5,0 mm, terlihat kemiringan kecil sehingga pergeseran relatif menunjukkan R = s·d_f/λ ≈ 79,0 m. Bila kolimasi disetel lebih halus hingga d_f = 2,0 mm dengan kemiringan mendekati 0°, radius kelengkungan R melampaui ratusan meter. Latihan: berapa defokus sisa Δz untuk f = 200 mm jika R = 40 m? Kunci jawaban: f²/R = 1,00 mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Sangat sensitif terhadap getaran udara dan kemiringan pemegang lensa saat penguncian sekrup.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menjamin posisi bidang fokus tempat masker filter diletakkan benar-benar tepat.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Menyelaraskan kolimasi hanya mengandalkan pengamatan ukuran bintik di dinding jauh dengan mata telanjang.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Toleransi Pergeseran Lateral dan Aksial Masker di Bidang Fourier</h3></summary>
+
+<p>Menghitung batas presisi stage translasi XYZ agar filter bekerja sesuai rancangan.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menurunkan batas toleransi pergeseran lateral Δx_F dan aksial Δz_F pada filter spasial [S1], [S3].</p>
+
+<h4>Poin bahasan</h4>
+<p>Batas geser aksial ≈ ±2λ(f/N)² (kedalaman fokus DOF); batas geser lateral ≤ 10% lebar lobus orde nol.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>DOF kedalaman fokus bidang Fourier; Δx_F toleransi lateral (µm) [S3].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Hitung diameter bintik fokus 2w0 dan kedalaman fokus 2zR; pilih mikrometer stage dengan resolusi minimal 1/10 dari batas tersebut.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Sistem 4f memakai lensa f = 250 mm dan bukaan berkas D = 25 mm (f/10) pada λ = 632,8 nm. Kedalaman fokus bidang Fourier adalah DOF = ±2λ(f/N)² = ±126,6 µm (±0,127 mm). Ukuran bintik Airy d_A = 2,44λ(f/N) = 15,4 µm, sehingga batas geser lateral 10% menuntut presisi ≈ 1,54 µm. Latihan: hitung DOF bila f/N = 8. Kunci jawaban: ±81,0 µm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Filter terpadan VanderLugt memiliki toleransi lateral jauh lebih ketat daripada filter high-pass sederhana.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menentukan spesifikasi stage XYZ yang harus dipasang di bidang tengah 4f.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Memakai pemegang filter tetap tanpa mikrometer sehingga orde nol gagal tersaring tepat di tengah.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Anggaran Stabilitas Mekanik, Termal, dan Getaran Meja Optik</h3></summary>
+
+<p>Menilai pergeseran fasa interferometrik akibat perubahan suhu dan getaran lantai.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menghitung pergeseran optik jalur (ΔOPL) akibat pemuaian batang meja optik [S3], [S4].</p>
+
+<h4>Poin bahasan</h4>
+<p>ΔOPL = n·α_CTE·L·ΔT; batas getaran δx ≤ λ/20 untuk kestabilan interferometri filter VanderLugt.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>α_CTE koefisien muai termal (K⁻¹); L panjang jalur; ΔT perubahan suhu ruang (°C) [S3].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Identifikasi material meja (baja tahan karat atau aluminium); hitung ΔOPL untuk ΔT ruang; terapkan isolasi pneumatik bila diperlukan.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Jalur optik sepanjang L = 0,80 m pada pelat aluminium (α_CTE = 23×10⁻⁶ K⁻¹) mengalami perubahan suhu ΔT = 0,50 °C. Pemuaian panjang adalah ΔL = 23×10⁻⁶ × 0,80 × 0,50 = 9,20 µm, setara pergeseran fasa 14,5 panjang gelombang pada λ = 632,8 nm. Latihan: hitung ΔL bila memakai meja baja tahan karat (α_CTE = 11×10⁻⁶ K⁻¹). Kunci jawaban: 4,40 µm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Sistem pengolahan amplitudo inkoheren jauh lebih kebal terhadap muai termal daripada perekaman filter holografik.</p>
+
+<h4>Keterkaitan</h4>
+<p>Parameter penutup perancangan laboratorium sebelum produksi skala prototipe.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Mengabaikan aliran udara AC ruang laboratorium yang memicu turbulensi fasa di jalur berkas terbuka.</p>
+
+</details>
+
+<details>
+<summary><h3>F. Daftar Periksa Validasi dan Pengukuran Kinerja Akhir Sistem 4f</h3></summary>
+
+<p>Prosedur pengujian kuantitatif guna memastikan sistem siap dipakai riset atau industri.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca menjalankan uji USAF 1951, rasio daya, dan keselarasan spektrum sebagai standar penerimaan [S1], [S3].</p>
+
+<h4>Poin bahasan</h4>
+<p>Uji resolusi target USAF 1951 (f_res = 2^(G + (E−1)/6) pasangan garis/mm); efisiensi throughput total; uji stabilitas 30 menit.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>G grup USAF; E elemen USAF; f_res frekuensi spasial target (lp/mm) [S3].</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Citra target USAF 1951 tanpa filter; catat elemen terakhir yang terurai jelas; aktifkan filter dan verifikasi perubahan spektrum.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pada uji sistem 4f tanpa filter, target USAF 1951 terurai jelas sampai Grup G = 5, Elemen E = 4. Resolusi spasial terukur adalah f_res = 2^(5 + 3/6) = 2^(5,5) = 45,25 lp/mm (lebar satu garis ≈ 11,05 µm). Latihan: hitung f_res untuk Grup 6, Elemen 2. Kunci jawaban: 71,84 lp/mm.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Pengukuran kontras subjektif dengan mata perlu dikonfirmasi melalui profil intensitas kamera linier.</p>
+
+<h4>Keterkaitan</h4>
+<p>Menjadi penutup keseluruhan siklus teori-ke-eksperimen buku ini.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Menyatakan sistem lolos kalibrasi hanya dari tampilan kualitatif tanpa mencatat grup/elemen USAF dan profil daya.</p>
+
+</details>
+
+</details>
+
+<h2>Glosarium Ringkas</h2>
+
+- **Apodisasi:** Pembobotan amplitudo pupil untuk menekan lobus sisi (sidelobe) pola difraksi dengan mengorbankan sedikit lebar lobus utama.
+- **Frekuensi Spasial (fx, fy):** Ukuran kerapatan variasi medan optik terhadap posisi transversal, bersatuan siklus/m atau siklus/mm.
+- **Fungsi Alih Optik (OTF):** Autokorelasi fungsi pupil ternormalisasi yang memetakan transfer kontras dan fasa pada pencitraan inkoheren.
+- **Modulator Cahaya Spasial (SLM):** Perangkat optoelektronik (LCoS atau DMD) untuk memodulasi amplitudo atau fasa cahaya secara terprogram piksel demi piksel.
+- **Rasio Strehl:** Perbandingan intensitas puncak PSF sistem nyata beraberasi terhadap intensitas puncak ideal terbatas-difraksi.
+- **Sistem 4f:** Rangkaian dua lensa Fourier konfokal berjarak total 4f yang memetakan bidang masukan ke bidang frekuensi lalu kembali ke bidang keluaran terbalik.
+
+<h2>Daftar Pustaka</h2>
+
+1. Goodman, J. W. (2017). *Introduction to Fourier Optics* (4th ed.). Macmillan Learning. ISBN `978-1-319-11916-4`. https://www.macmillanlearning.com/college/us/product/Introduction-to-Fourier-Optics/p/1319119166
+2. Saleh, B. E. A., &amp; Teich, M. C. (2019). *Fundamentals of Photonics* (3rd ed., 2-Volume Set). Wiley. ISBN `978-1-119-50687-4`. https://www.wiley.com/en-us/shop/general-physics/fundamentals-of-photonics-2-volume-set-3rd-edition-p-9781119750819
+3. Hecht, E. (2017). *Optics* (5th ed.). Pearson. ISBN `978-0-13-397722-6`. https://www.pearson.com/en-us/subject-catalog/p/optics/P200000006793/9780137526420
+4. Born, M., &amp; Wolf, E. (2019). *Principles of Optics* (7th ed., 60th Anniversary Edition). Cambridge University Press. ISBN `978-1-108-47743-7`. https://www.cambridge.org/gb/universitypress/subjects/physics/optics-optoelectronics-and-photonics/principles-optics-60th-anniversary-edition-7th-edition
