@@ -77,7 +77,7 @@
   <h4>Definisi &amp; notasi</h4><p>ε (L·mol⁻¹·cm⁻¹); E_1%^1cm (serapan larutan 1% b/v pada l = 1 cm).</p>
   <h4>Rumus &amp; prosedur</h4><p>Konversikan E_1%^1cm ke ε melalui hubungan ε = E_1%^1cm × M_r / 10 (Skoog dkk., 2018, Bab 13).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk analit dengan M_r = 200 g/mol dan E_1%^1cm = 500, maka ε = 500 × 200 / 10 = 10.000 L·mol⁻¹·cm⁻¹. Latihan: Ubah %T = 25% menjadi absorbansi A.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengulang penurunan diferensial beer-lambert dari Buku 42.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulang penurunan diferensial Beer-Lambert dari Buku 42.</p>
   <h4>Keterkaitan</h4><p>Menjadi bahasa satuan wajib Bab 8–16.</p>
   <h4>Kesalahan umum</h4><p>Lupa membagi faktor 10 saat mengonversi E_1%^1cm ke absorptivitas molar ε.</p>
   </details>
@@ -296,11 +296,11 @@
   <p><strong>Catatan:</strong> Peran heteroatom cincin dalam absorpsi UV 260 nm asam nukleat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menjelaskan alasan DNA/RNA diukur pada 260 nm.</p>
-  <h4>Poin bahasan</h4><p>Basa purin (adenin, guanin) dan pirimidin (sitosin, timin, urasil) memiliki pita π→π* sangat kuat di ~260 nm; rasio A_260/A_280 menilai kemurnian asam nukleat (Skoog dkk., 2018, Bab 14).</p>
+  <h4>Poin bahasan</h4><p>Basa purin (adenin, guanin) dan pirimidin (sitosin, timin, urasil) menampilkan pita serapan π→π* sangat kuat di sekitar 260 nm akibat transisi terkonjugasi cincin heteroaromatik (Skoog dkk., 2018, Bab 14).</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio A_260/A_280 (~1,8 untuk DNA murni; ~2,0 untuk RNA murni).</p>
   <h4>Rumus &amp; prosedur</h4><p>Ukur absorbansi pada 260, 280, dan 230 nm setelah mengoreksi latar belakang 320 nm (Skoog dkk., 2018, Bab 14).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Rasio A_260/A_280 = 1,4 mengindikasikan kontaminasi protein atau fenol signifikan. Latihan: Faktor konversi standar apa yang dipakai untuk dsDNA pada A_260 = 1,0 (kuvet 1 cm)? (50 μg/mL).</p>
-  <h4>Batas Cakupan</h4><p>UV-Vis tidak membedakan DNA utuh dari nukleotida bebas atau RNA.</p>
+  <h4>Batas Cakupan</h4><p>UV-Vis tidak membedakan DNA utuh dari nukleotida bebas atau RNA; protokol evaluasi rasio kemurnian A_260/A_280 dan faktor konversi konsentrasi dibahas khusus pada Bab 13B.</p>
   <h4>Keterkaitan</h4><p>Diterapkan lebih lanjut pada analisis biokimia Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Mengira A_260/A_280 &gt; 2,2 selalu berarti DNA sangat murni (sering menandakan RNA berlebih).</p>
   </details>
@@ -410,7 +410,7 @@
   <p><strong>Catatan:</strong> Batas bawah transparansi pelarut umum.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memilih pelarut bebas interferensi pada daerah analitik.</p>
-  <h4>Poin bahasan</h4><p>Batas UV cut-off (1 cm): air 190 nm, asetonitril 190 nm, metanol 205 nm, etanol 205 nm, DMSO 268 nm, kloroform 245 nm, aseton 330 nm (Skoog dkk., 2018, Bab 13).</p>
+  <h4>Poin bahasan</h4><p>Pilih pelarut dengan batas UV cut-off jauh di bawah λ analit, misalnya asetonitril (~190 nm) dibanding kloroform (~245 nm) atau aseton (~330 nm); perhatikan pula keberadaan zat penstabil (seperti etanol pada kloroform). Tabel lengkap UV cut-off pelarut lazim disajikan pada Bab 19C (Skoog dkk., 2018, Bab 13).</p>
   <h4>Definisi &amp; notasi</h4><p>UV cut-off (nm); kemurnian grade spektroskopi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan pelarut dengan cut-off minimal 15–20 nm di bawah λ analitik dan pastikan blanko berasal dari batch yang sama (Skoog dkk., 2018, Bab 13).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk melarutkan senyawa organik tak larut air dan mengukur pada 220 nm, asetonitril jauh lebih baik daripada aseton atau kloroform. Latihan: Apakah etanol 96% kualitas teknis aman untuk pengukuran 210 nm?</p>
@@ -522,7 +522,7 @@
   <h4>Poin bahasan</h4><p>Instrumen mikro-volume menjepit tetesan sampel pada kolom tegangan permukaan dengan lintasan optik pendek (0,05–1,0 mm) sehingga mampu mengukur sampel amat pekat tanpa pengenceran (Skoog dkk., 2018, Bab 13).</p>
   <h4>Definisi &amp; notasi</h4><p>Faktor normalisasi ke lintasan 10 mm.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan viskositas dan kebersihan pedestal sebelum dan sesudah tetesan diukur (Skoog dkk., 2018, Bab 13).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: DNA konsentrasi 2.000 ng/μL dapat diukur langsung pada lintasan 0,1 mm tanpa pengenceran 1:50. Latihan: Mengapa sampel pelarut volatil (etanol/heksana) sulit diukur stabil di mikro-volume terbuka?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: DNA konsentrasi 2.000 ng/μL setara A_260 = 40 pada kuvet 10 mm, sehingga pada lintasan mikro-volume 0,1 mm terbaca A_260 = 0,40 (langsung masuk rentang linear tanpa pengenceran 1:50). Latihan: Mengapa sampel pelarut volatil (etanol/heksana) sulit diukur stabil di mikro-volume terbuka?</p>
   <h4>Batas Cakupan</h4><p>Akurasi pada konsentrasi sangat rendah (&lt;5 ng/μL) kalah dari uji fluorometri.</p>
   <h4>Keterkaitan</h4><p>Menutup bab perangkat keras sebelum masuk ke kalibrasi kuantitatif (Bab 8).</p>
   <h4>Kesalahan umum</h4><p>Memakai nilai A mentah lintasan 0,1 mm tanpa mengonversinya ke setara 1 cm.</p>
@@ -610,7 +610,7 @@
   <h4>Poin bahasan</h4><p>Dengan sifat aditif Beer: A(λ_1) = ε_{11} c_1 + ε_{21} c_2 dan A(λ_2) = ε_{12} c_1 + ε_{22} c_2 (untuk l = 1 cm) (Skoog dkk., 2018, Bab 14).</p>
   <h4>Definisi &amp; notasi</h4><p>Matriks absorptivitas molar E; determinan det(E).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih pasangan λ_1 dan λ_2 yang memaksimalkan selisih rasio ε_1/ε_2 agar determinan besar dan galat tak teramplifikasi (Skoog dkk., 2018, Bab 14).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Penentuan simultan pewarna tartrazina dan biru berlian pada minuman. Latihan: Uji kestabilan solusi jika λ_1 = 420 nm dan λ_2 = 425 nm (buruk/ill-conditioned).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Penentuan simultan tartrazina (λ_1 = 426 nm) dan biru berlian (λ_2 = 630 nm) pada b = 1 cm dengan matriks ε (L·mol⁻¹·cm⁻¹): pada 426 nm (ε_1 = 22.000, ε_2 = 1.500) dan 630 nm (ε_1 = 200, ε_2 = 130.000). Jika terukur A_426 = 0,460 dan A_630 = 0,654 (det = 2,860×10⁹), diperoleh c_1 ≈ 2,06×10⁻⁵ mol·L⁻¹ dan c_2 ≈ 5,00×10⁻⁶ mol·L⁻¹. Latihan: Uji kestabilan solusi jika λ_1 = 420 nm dan λ_2 = 425 nm (buruk/ill-conditioned).</p>
   <h4>Batas Cakupan</h4><p>Gagal jika kedua komponen bereaksi membentuk kompleks baru.</p>
   <h4>Keterkaitan</h4><p>Menerapkan sifat aditif Buku 42 dalam format operasional.</p>
   <h4>Kesalahan umum</h4><p>Menghitung ε campuran dari jumlah absorptivitas murni tanpa memeriksa potensi interaksi antar-spesi.</p>
@@ -680,7 +680,7 @@
   <h4>Poin bahasan</h4><p>Untuk padatan opak tebal, fungsi F(R_∞) = (1 − R_∞)² / (2 R_∞) = K / S sebanding dengan koefisien serapan K dibagi koefisien hamburan S (Skoog dkk., 2018, Bab 14).</p>
   <h4>Definisi &amp; notasi</h4><p>R_∞ reflektansi difus relatif terhadap standar putih (BaSO_4 atau Spectralon).</p>
   <h4>Rumus &amp; prosedur</h4><p>Ukur sampel bubuk halus menggunakan bola integrasi (integrating sphere) lalu terapkan F(R_∞) (Skoog dkk., 2018, Bab 14).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Karakterisasi serapan TiO_2 putih atau oksida besi bubuk tanpa pelarutan. Latihan: Mengapa ukuran partikel bubuk memengaruhi nilai F(R_∞)?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada karakterisasi TiO_2 bubuk dengan reflektansi terukur R_∞ = 0,20 (20%), fungsi Kubelka-Munk bernilai F(R_∞) = (1 − 0,20)² / (2 × 0,20) = 1,60. Latihan: Mengapa ukuran partikel bubuk memengaruhi nilai F(R_∞)?</p>
   <h4>Batas Cakupan</h4><p>Asumsi hamburan isotropik dan ketebalan tak hingga (biasanya &gt;2 mm).</p>
   <h4>Keterkaitan</h4><p>Mendasari penentuan celah pita semikonduktor (subbab B).</p>
   <h4>Kesalahan umum</h4><p>Memakai nilai absorbansi transmisi langsung untuk padatan yang tidak transparan.</p>
@@ -926,9 +926,9 @@
   <p><strong>Catatan:</strong> Membedakan hamburan sel dari absorpsi molekuler sejati.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menjelaskan batas linearitas OD_600 pada kultur bakteri.</p>
-  <h4>Poin bahasan</h4><p>OD_600 terutama mengukur hamburan cahaya oleh partikel sel bukan serapan elektronik sejati; karena geometri optik detektor berbeda, nilai OD_600 dapat bervariasi antar-merek alat (Skoog dkk., 2018, Bab 18).</p>
+  <h4>Poin bahasan</h4><p>OD_600 terutama mengukur hamburan cahaya oleh partikel sel bukan serapan elektronik sejati; karena geometri optik detektor berbeda, nilai OD_600 dapat bervariasi antar-merek alat (Skoog dkk., 2018, Bab 13–14).</p>
   <h4>Definisi &amp; notasi</h4><p>OD_600; batas linearitas praktis (0,1–0,8).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Encerkan kultur pekat (misal OD_600 &gt; 1,0) dengan media segar agar tetap dalam rentang linear dan kalibrasi terhadap berat kering atau CFU (Skoog dkk., 2018, Bab 18).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Encerkan kultur pekat (misal OD_600 &gt; 1,0) dengan media segar agar tetap dalam rentang linear dan kalibrasi terhadap berat kering atau CFU (Skoog dkk., 2018, Bab 13–14).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Nilai OD_600 = 0,6 pada E. coli umumnya menandai fase pertumbuhan logaritmik tengah. Latihan: Mengapa media pertumbuhan kosong harus dijadikan blanko?</p>
   <h4>Batas Cakupan</h4><p>Tidak membedakan sel hidup dari sel mati.</p>
   <h4>Keterkaitan</h4><p>Menerapkan konsep hamburan partikel Buku 42.</p>
@@ -1055,7 +1055,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu membandingkan pita serapan material terhadap spektrum AM1.5G.</p>
   <h4>Poin bahasan</h4><p>Material penyerap surya ideal memiliki serapan kuat (ε &gt; 10⁴) merentang dari UV hingga inframerah dekat (~800–1100 nm) agar arus foto maksimum (Skoog dkk., 2018, Bab 14).</p>
   <h4>Definisi &amp; notasi</h4><p>Ambang serapan λ_onset; estimasi E_g ≈ 1239,84 / λ_onset.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tentukan λ_onset dari garis singgung sisi merah spektrum serapan film tipis atauPlot Tauc (Bab 10) (Skoog dkk., 2018, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan λ_onset dari garis singgung sisi merah spektrum serapan film tipis atau Plot Tauc (Bab 10) (Skoog dkk., 2018, Bab 14).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Perovskit MAPbI_3 memiliki tepi serapan ~790 nm setara celah pita ~1,57 eV. Latihan: Mengapa TiO_2 murni tidak menyerap cahaya tampak?</p>
   <h4>Batas Cakupan</h4><p>Pengukuran efisiensi sel surya akhir tetap memakai solar simulator dan EQE.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan plot Tauc Bab 10 ke rekayasa energi.</p>
@@ -1082,7 +1082,7 @@
   <h4>Poin bahasan</h4><p>%Degradasi = ((A_0 − A_t)/A_0) × 100%; pastikan tidak terjadi sekadar adsorpsi gelap dengan melakukan fase keseimbangan gelap awal (Skoog dkk., 2018, Bab 14).</p>
   <h4>Definisi &amp; notasi</h4><p>A_0 absorbansi setelah kesetimbangan gelap; laju pseudo-orde pertama ln(A_0/A_t) = k_app t.</p>
   <h4>Rumus &amp; prosedur</h4><p>Sentrifugasi suspensi katalis atau saring dengan membran 0,22 μm sebelum membaca UV-Vis agar bebas hamburan (Skoog dkk., 2018, Bab 14).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Penurunan pita metilen biru 664 nm dari 0,80 ke 0,20 dalam 60 menit menunjukkan 75% degradasi (k_app = 0,023 min⁻¹). Latihan: Mengapa pergeseran λ_max ke biru saat degradasi menandakan N-demetilasi bukan mineralisasi penuh?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada skrining degradasi fotokatalitik Rodamin B (λ_max = 554 nm), penurunan absorbansi dari 0,80 ke 0,20 dalam 60 menit menunjukkan 75% degradasi (k_app = ln(4)/60 ≈ 0,023 min⁻¹). Latihan: Mengapa pergeseran λ_max Rodamin B ke arah biru selama penyinaran menandakan de-etilasi parsial, bukan mineralisasi penuh?</p>
   <h4>Batas Cakupan</h4><p>Penurunan warna bukan bukti mineralisasi total menjadi CO_2 dan H_2O (butuh uji TOC).</p>
   <h4>Keterkaitan</h4><p>Menyatukan kinetika Bab 14 dengan aplikasi lingkungan.</p>
   <h4>Kesalahan umum</h4><p>Mengukur suspensi fotokatalis yang masih keruh langsung tanpa pemisahan partikel.</p>
