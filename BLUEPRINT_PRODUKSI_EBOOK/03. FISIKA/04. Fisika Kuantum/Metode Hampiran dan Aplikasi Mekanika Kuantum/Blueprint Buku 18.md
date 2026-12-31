@@ -210,7 +210,7 @@
   <p>Jika kita menambahkan kondisi kendala ⟨ψ|ψ⟩ = 1 lewat pengali λ, variasi δ(⟨ψ|H|ψ⟩ − λ⟨ψ|ψ⟩) = 0 secara langsung memaksa H|ψ⟩ = λ|ψ⟩. Nilai stasioner fungsional tersebut tepat bernilai eigen λ = E_n! Latihan: periksa apakah variasi pada keadaan eksitasi pertama merupakan minimum lokal atau titik pelana.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Pendekatan formal fungsional densitas (DFT Hohenberg-Kohn) dibahas singkat di Bab 11E.</p>
+  <p>Pendekatan formal fungsional densitas (DFT Hohenberg-Kohn) dibahas singkat di Bab 10C.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjembatani intuisi mekanika klasik ke optimasi linier Rayleigh-Ritz Bab 5. <strong>Sumber:</strong> Sakurai &amp; Napolitano (2020), Modern Quantum Mechanics (3rd ed.), Ch. 5.4.</p>
@@ -256,7 +256,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika suatu fungsi uji memberi ⟨H⟩ = −0,490 a.u. dengan σ_E = 0,040 a.u. (σ_E² = 0,0016) dan diketahui E₁ ≥ −0,125 a.u., maka batas bawah Temple adalah E₀ ≥ −0,490 − 0,0016/(−0,125 + 0,490) ≈ −0,4944 a.u.! Nilai eksak E₀ = −0,5000? Periksa ulang bila fungsi uji berada tepat di dekat ambang. Latihan: mengapa menghitung ⟨H²⟩ lebih sulit untuk fungsi berpatah?</p>
+  <p>Jika suatu fungsi uji memberi ⟨H⟩ = −0,490 a.u. dengan σ_E = 0,070 a.u. (σ_E² = 0,0049) dan diketahui E₁ ≥ −0,125 a.u., maka batas bawah Temple adalah E₀ ≥ −0,490 − 0,0049/(−0,125 + 0,490) ≈ −0,5034 a.u., yang secara sah mengurung energi keadaan dasar eksak hidrogen E₀ = −0,5000 a.u. Latihan: mengapa menghitung ⟨H²⟩ lebih sulit untuk fungsi berpatah?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembahasan metode Eckart dan Stevenson lanjut di luar cakupan buku.</p>
@@ -312,7 +312,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk osilator anharmonik kuartik V(x) = c·x⁴ (T = −ℏ²/2m d²/dx²), fungsi uji Gaussian memberi E(β) = ℏ²β/(2m) + 3c/(16β²). Turunan dE/dβ = 0 menghasilkan β* = (3mc/(4ℏ²))^(1/3) dan E_min = (3/4)·(3/4)^(1/3) · (ℏ⁴c/m²)^(1/3) ≈ 1,082 (ℏ⁴c/m²)^(1/3), hanya meleset ~2% dari nilai numerik eksak 1,060! Latihan: uji fungsi yang sama untuk V(x) = ½mω²x².</p>
+  <p>Untuk osilator anharmonik kuartik V(x) = c·x⁴ (T = −ℏ²/2m d²/dx²), fungsi uji Gaussian memberi E(β) = ℏ²β/(2m) + 3c/(16β²). Turunan dE/dβ = 0 menghasilkan β* = (3mc/(4ℏ²))^(1/3) dan E_min = (3/4)·(3/4)^(1/3) · (ℏ⁴c/m²)^(1/3) ≈ 0,681 (ℏ⁴c/m²)^(1/3), hanya meleset ~2,0% dari nilai numerik eksak ≈ 0,668 (ℏ⁴c/m²)^(1/3)! Latihan: uji fungsi yang sama untuk V(x) = ½mω²x².</p>
 
   <h4>Batas Cakupan</h4>
   <p>Kombinasi Gaussian multi-pusat untuk molekul dibahas di Bab 9.</p>
@@ -619,7 +619,7 @@
   <p>Ekspansi Padé dan penjumlahan Borel untuk deret divergen di luar cakupan bab.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan keunggulan nyata variasi atas pertubasi Bab 16. <strong>Sumber:</strong> Sakurai &amp; Napolitano (2020), Ch. 5.4.</p>
+  <p>Menunjukkan keunggulan nyata variasi atas pertubasi Buku 16. <strong>Sumber:</strong> Sakurai &amp; Napolitano (2020), Ch. 5.4.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan rumus pertubasi orde satu pada λ = 1 lalu melaporkan hasil yang meleset lebih dari 50%.</p>
@@ -662,7 +662,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan fungsi uji x e^(−αx), diperoleh E(α) = ℏ²α²/(2m) + 3mg/(2α). Minimasi menghasilkan α* = (3m²g/(2ℏ²))^(1/3) dan E_min = (9/4)·(3/2)^(1/3)·E_g ≈ 2,476 E_g (atau tepat 2,476 vs 2,338 → galat 5,9%!). Untuk neutron di gravitasi bumi, E_g ≈ 0,602 peV sehingga E₀ ≈ 1,41 peV. Latihan: coba ψ(x) = x e^(−βx²) untuk melihat apakah galatnya lebih kecil.</p>
+  <p>Dengan fungsi uji x e^(−αx), diperoleh E(α) = ℏ²α²/(2m) + 3mg/(2α). Minimasi menghasilkan α* = (3m²g/(2ℏ²))^(1/3) dan E_min = (3/2)·(9/2)^(1/3)·E_g ≈ 2,476 E_g (dibanding akar Airy eksak 2,338 E_g → galat 5,9%!). Untuk neutron di gravitasi bumi, E_g ≈ 0,602 peV sehingga E₀ ≈ 1,41 peV. Latihan: coba ψ(x) = x e^(−βx²) untuk melihat apakah galatnya lebih kecil.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Eksperimen pantulan neutron ultra-dingin Nesvizhevsky dicatat sebagai validasi nyata.</p>
@@ -1323,7 +1323,7 @@
   <p>Pada atom helium (Bab 7), pertubasi orde pertama memberi E⁽¹⁾ = −74,83 eV (galat 5,3%), yang sama persis dengan metode variasi bila Z_eff ditahan pada Z = 2! Namun variasi memungkinkan Z_eff turun menjadi 27/16 sehingga langsung memperbaiki energi ke −77,49 eV (galat hanya 1,9%). Latihan: bandingkan hasil ini terhadap nilai eksperimen −79,005 eV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Metode coupled-cluster dan DFT dibahas ringkas di Bab 11.</p>
+  <p>Metode coupled-cluster dan DFT dibahas ringkas di Bab 10.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjembatani Buku 16 (pertubasi) dengan Bab 7–8 (helium dan H₂). <strong>Sumber:</strong> Griffiths &amp; Schroeter (2018), Ch. 8.2 &amp; Sakurai &amp; Napolitano (2020), Ch. 5.4.</p>
@@ -1473,7 +1473,7 @@
   <p>Komputasi numerik penuh Hartree-Fock/CI berada pada Buku 22 Fisika Kuantum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan batas teoritis variasi terhadap metode modern Bab 11. <strong>Sumber:</strong> Szabo &amp; Ostlund (1996), Ch. 4.</p>
+  <p>Menghubungkan batas teoritis variasi terhadap metode modern Bab 10. <strong>Sumber:</strong> Szabo &amp; Ostlund (1996), Ch. 4.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mencoba menyelesaikan masalah banyak-elektron dengan fungsi uji produk tunggal yang melanggar prinsip Pauli.</p>
@@ -1673,7 +1673,7 @@
   <p>Meski fungsi orbital terbaik dicari secara tak terbatas, model produk tunggal tetap mentok di −2,86168 E_h, masih meleset 26,4 kkal/mol dari kenyataan! Itu menunjukkan batas fundamental dari pengabaian korelasi sesaat r₁₂. Latihan: mengapa energi korelasi selalu bernilai negatif?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Pendalaman persamaan Hartree-Fock iteratif SCF dibahas pada Bab 11.</p>
+  <p>Pendalaman persamaan Hartree-Fock iteratif SCF dibahas pada Bab 10A.</p>
 
   <h4>Keterkaitan</h4>
   <p>Memotivasi fungsi uji Hylleraas yang memuat r₁₂ secara eksplisit pada Bab 7D. <strong>Sumber:</strong> Szabo &amp; Ostlund (1996), Ch. 2.</p>
@@ -2684,7 +2684,7 @@
   <p>Kode produksi berskala besar disimpan untuk Buku 22.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memvalidasi Bab 12A dan Bab 12B. <strong>Sumber:</strong> Dokumentasi SciPy &amp; Griffiths &amp; Schroeter (2018), Ch. 8.</p>
+  <p>Memvalidasi Bab 11A dan Bab 11B. <strong>Sumber:</strong> Dokumentasi SciPy &amp; Griffiths &amp; Schroeter (2018), Ch. 8.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai `numpy.linalg.eig` umum yang rentan mengembalikan angka kompleks kecil alih-alih `eigh` untuk matriks simetris.</p>
@@ -3139,7 +3139,7 @@
   <p>Koreksi batas halus lapisan tipis di tepi awan R_TF dirujuk ke literatur lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi optimasi Gaussian pada Bab 14A. <strong>Sumber:</strong> Pethick &amp; Smith (2008), Bose-Einstein Condensation in Dilute Gases.</p>
+  <p>Melengkapi optimasi Gaussian pada Bab 13A. <strong>Sumber:</strong> Pethick &amp; Smith (2008), Bose-Einstein Condensation in Dilute Gases.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai hampiran Thomas-Fermi pada kondensat berinteraksi tarik (a_s &lt; 0).</p>
@@ -3391,7 +3391,7 @@
   <p>Ekspansi jangkauan efektif (effective range r₀) dicatat sebagai ekstensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan asal parameter panjang hamburan a_s yang dipakai di Bab 14. <strong>Sumber:</strong> Sakurai &amp; Napolitano (2020), Ch. 6.4.</p>
+  <p>Menjelaskan asal parameter panjang hamburan a_s yang dipakai di Bab 13. <strong>Sumber:</strong> Sakurai &amp; Napolitano (2020), Ch. 6.4.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira penampang lintang hamburan energi nol sama dengan luas bayangan klasik πR².</p>
@@ -3640,7 +3640,7 @@
   <p>Keadaan klasik Néel memberi energi per situs −0,250 J, sedangkan pasangan singlet terbelit langsung memangkasnya menjadi −0,375 J (selisih besar 0,125 J!). Sebagai pembanding, solusi eksak Bethe ansatz menghasilkan −0,443 J per situs. Latihan: cek energi rata-rata sebuah pasangan singlet terisolasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Pengenalan Matrix Product States (MPS/DMRG) diulas singkat pada Bab 16E.</p>
+  <p>Pengenalan Matrix Product States (MPS/DMRG) diulas singkat pada Bab 15E.</p>
 
   <h4>Keterkaitan</h4>
   <p>Memperlihatkan peran penting entanglement dalam fungsi uji variasi. <strong>Sumber:</strong> Auerbach (1994) &amp; Shankar (1994), Ch. 16.</p>
@@ -4001,51 +4001,51 @@
   </details>
 
   <details>
-  <summary><h3>E. Audit ketelitian akhir dan serah terima Blueprint Buku 18</h3></summary>
+  <summary><h3>E. Uji konvergensi ukuran basis dan ekstrapolasi batas lengkap (CBS)</h3></summary>
 
-  <p><strong>Catatan:</strong> Menutup seluruh rangkaian 18 bab dengan pemeriksaan kelengkapan struktur, rujukan, dan kepatuhan gerbang kualitas otomatis.</p>
+  <p><strong>Catatan:</strong> Menunjukkan cara mengekstrapolasi deret energi dari basis terbatas (N = 2, 3, 4) menuju batas basis lengkap (Complete Basis Set).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memastikan seluruh 91 subbab unik, terverifikasi angkanya, dan bebas pelanggaran audit_blueprint.py.</p>
+  <p>Menaksir energi sisa tak tertangkap oleh pemotongan basis menggunakan hukum konvergensi eksponensial atau pangkat X⁻³.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
 
-    <li>Konfirmasi 18 bab dengan variasi jumlah subbab (91 subbab total).</li>
+    <li>Konvergensi cepat bagian Hartree-Fock (eksponensial e^(−aX)) terhadap konvergensi lambat korelasi (pangkat X⁻³).</li>
 
-    <li>Seluruh 8 label Brief terisi unik dan konsisten.</li>
+    <li>Rumus ekstrapolasi dua-titik Helgaker: E_corr(∞) ≈ [X³E(X) − Y³E(Y)] / (X³ − Y³).</li>
 
-    <li>Siap di-commit langsung ke branch main repositori.</li>
+    <li>Kriteria konvergensi praktis: selisih antar tingkat basis berturutan &lt; 1 mE_h.</li>
 
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Target mutu: 0 ERROR, 0 WARN pada audit_blueprint.py --gerbang.</p>
+  <p>E_corr(X) = E_CBS + A · X⁻³ (X = nomor kardinal basis, mis. 2 untuk DZ, 3 untuk TZ, 4 untuk QZ).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <ol>
 
-    <li>Jalankan validasi otomatis audit_blueprint.py --gerbang.</li>
+    <li>Hitung energi korelasi menggunakan dua tingkat basis berurutan (misal cc-pVDZ dan cc-pVTZ).</li>
 
-    <li>Commit perubahan langsung ke main tanpa PR/branch.</li>
+    <li>Substitusikan kedua nilai energi ke rumus Helgaker X⁻³ untuk mengestimasi batas CBS.</li>
 
-    <li>Perbarui baris 176 tab &#x27;03&#x27; setelah Auditor AI mengeluarkan LULUS (SIAP PRODUKSI).</li>
+    <li>Verifikasi apakah energi CBS yang dihasilkan masih konsisten dengan batas eksperimen.</li>
 
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Seluruh 18 bab Blueprint Buku 18 kini mencakup dasar teorema Rayleigh-Ritz hingga sistem modern seperti titik kuantum, BEC Gross-Pitaevskii, hamburan Kohn/Schwinger, dan VQE kuantum. Latihan: tinjau kembali indeks bab sebelum menyusun naskah bab pertama.</p>
+  <p>Untuk atom helium dengan E_corr(X=2) = −0,0350 E_h dan E_corr(X=3) = −0,0399 E_h, ekstrapolasi dua-titik memberi E_CBS = [27(−0,0399) − 8(−0,0350)] / 19 ≈ −0,04196 E_h—hampir tepat menyentuh nilai eksak −0,04204 E_h! Latihan: hitung hasil ekstrapolasi bila memakai X = 3 dan X = 4.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tahap penerbitan akhir di luar lingkup blueprint.</p>
+  <p>Basis korelasi-konsisten skala besar dirujuk ke literatur kimia kuantum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup seluruh rangkaian 18 bab Blueprint Buku 18. <strong>Sumber:</strong> Pustaka-Media/Stepping-Stone &amp; Panduan Audit.</p>
+  <p>Melengkapi panduan stabilitas numerik Bab 16A–16D. <strong>Sumber:</strong> Helgaker et al. (1997), J. Chem. Phys. 106, 9639 &amp; Szabo &amp; Ostlund (1996).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menutup baris tracker sebelum putusan resmi Auditor AI terbit.</p>
+  <p>Mengekstrapolasi energi total tanpa memisahkan komponen HF dan korelasi.</p>
 
   </details>
 
@@ -4078,7 +4078,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>E_var = (3/2)[c²ℏ²/(4πm)]^(1/3) ≈ 1,032 · (c²ℏ²/(2m))^(1/3) (vs eksak 1,019).</p>
+  <p>E_var = 3[c²ℏ²/(16πm)]^(1/3) ≈ 1,024 · (c²ℏ²/(2m))^(1/3) (vs eksak 1,019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <ol>
@@ -4092,7 +4092,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Galat metode Gaussian pada potensial V(x) = c|x| hanyalah (1,032 − 1,019)/1,019 ≈ 1,3%! Perhatikan bahwa rasio ⟨V⟩/⟨T⟩ tepat bernilai 2,0000 sesuai k = 1. Latihan: bandingkan hasil ini dengan fungsi uji eksponensial e^(−α|x|).</p>
+  <p>Galat metode Gaussian pada potensial V(x) = c|x| hanyalah (1,024 − 1,019)/1,019 ≈ 0,5%! Perhatikan bahwa rasio ⟨V⟩/⟨T⟩ tepat bernilai 2,0000 sesuai k = 1. Latihan: bandingkan hasil ini dengan fungsi uji eksponensial e^(−α|x|).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fungsi Airy penuh diulas pada Blueprint Buku 19.</p>
@@ -4106,28 +4106,28 @@
   </details>
 
   <details>
-  <summary><h3>B. Latihan 2: Sumur segitiga terpotong dan fungsi polinomial</h3></summary>
+  <summary><h3>B. Latihan 2: Sumur terpotong berdasar parabolik</h3></summary>
 
-  <p><strong>Catatan:</strong> Membandingkan akurasi polinomial orde dua vs kombinasi linier dua suku pada kotak [0, a].</p>
+  <p><strong>Catatan:</strong> Menguji fungsi uji kosinus cos(πx/a) pada kotak [−a/2, a/2] yang memiliki tambahan potensial kecil V(x) = V₀(2x/a)².</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung penurunan galat saat menambah satu fungsi basis baru.</p>
+  <p>Menghitung batas atas energi keadaan dasar dan membandingkannya dengan pertubasi orde pertama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
 
-    <li>Basis 1: φ₁ = x(a−x).</li>
+    <li>Fungsi uji dasar: φ₁ = √(2/a) cos(πx/a) memenuhi batas dinding keras.</li>
 
-    <li>Basis 2: φ₂ = x²(a−x)².</li>
+    <li>Nilai harap ⟨x²⟩ = a²/12 − a²/(2π²) ≈ 0,03267 a².</li>
 
-    <li>Penerapan teorema pemisahan Hylleraas-Undheim.</li>
+    <li>Kontribusi potensial: ⟨V⟩ = 4V₀(1/12 − 1/(2π²)) ≈ 0,1307 V₀.</li>
 
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>E₀^(1) = 10,000 E₁⁰/π² → E₀^(2) = 9,8697 E₁⁰/π² (galat 0,001%).</p>
+  <p>E_var = E₁⁰ + 0,1307 V₀ (untuk V₀ = 5 E₁⁰ → E_var = 1,653 E₁⁰).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <ol>
@@ -4141,7 +4141,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan hanya dua suku polinomial aljabar sederhana, energi kotak sudah cocok hingga empat angka di belakang koma tanpa satu pun fungsi trigonometri! Latihan: cari taksiran energi eksitasi genap pertama E₂.</p>
+  <p>Pada V₀ = 5 E₁⁰, penambahan suku basis kedua cos(3πx/a) menurunkan energi variasi dari 1,653 E₁⁰ menjadi sekitar 1,622 E₁⁰—membuktikan prinsip penyisipan Hylleraas-Undheim! Latihan: hitung nilai harap ⟨V⟩ untuk cos(3πx/a).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menggunakan basis sinus yang sudah eksak.</p>
@@ -4155,28 +4155,28 @@
   </details>
 
   <details>
-  <summary><h3>C. Latihan 3: Ionisasi helium dan perbandingan Z_eff</h3></summary>
+  <summary><h3>C. Latihan 3: Energi ikat ion dua-elektron berilium Be²⁺ (Z = 4)</h3></summary>
 
-  <p><strong>Catatan:</strong> Memverifikasi hubungan energi total He, He⁺, dan He²⁺ untuk menentukan energi ionisasi pertama dan kedua.</p>
+  <p><strong>Catatan:</strong> Menerapkan rumus variasi perisai Z_eff pada ion bermuatan inti tinggi Z = 4 untuk melihat penurunan galat relatif.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung selisih E(He⁺) − E(He) memakai hasil variasi Z* = 27/16.</p>
+  <p>Menghitung energi total Be²⁺, energi ionisasi ketiga I₃ = E(Be³⁺) − E(Be²⁺), dan membandingkannya dengan eksperimen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
 
-    <li>E(He²⁺) = 0 eV; E(He⁺) = −54,42 eV (eksak).</li>
+    <li>E(Be³⁺) = −13,606 × 4² = −217,7 eV (eksak satu-elektron).</li>
 
-    <li>E(He, variasi) = −77,49 eV vs eksperimen −79,01 eV.</li>
+    <li>Z*(Be²⁺) = 4 − 5/16 = 3,6875 → E_var = −(3,6875)² × 27,211 = −369,99 eV.</li>
 
-    <li>Energi ionisasi pertama I₁ = E(He⁺) − E(He).</li>
+    <li>Nilai eksperimen Be²⁺: E_eksak ≈ −371,6 eV (I₃ ≈ 153,9 eV).</li>
 
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>I₁(var) = 23,07 eV (vs eksak 24,59 eV, galat −6,2%).</p>
+  <p>I₃(Be²⁺, var) = 369,99 − 217,7 = 152,3 eV (galat hanya −1,0%!).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <ol>
@@ -4190,7 +4190,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Meski energi total helium hanya meleset 1,9%, selisihnya terhadap He⁺ menghasilkan galat 6,2% pada energi ionisasi pertama—contoh klasik bagaimana galat kecil di angka besar membesar saat dikurangkan! Latihan: ulangi perhitungan untuk ion Li⁺ → Li²⁺.</p>
+  <p>Pada Z = 4, galat relatif energi total Be²⁺ turun menjadi hanya 0,43% (vs 1,92% pada He) karena gaya inti-elektron Z = 4 makin mendominasi tolakan antar-elektron 1/r₁₂! Latihan: hitung galat relatif pada ion karbon C⁴⁺ (Z = 6).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Efek massa tereduksi inti helium diabaikan.</p>
@@ -4493,7 +4493,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Persamaan Roothaan-Hall pada Bab 11B sengaja dibatasi pada struktur aljabar FC = SCε sebagai jembatan konsep, bukan penurunan kode 1000 baris solver molekul poliatomik (milik Buku 22). Latihan: sebutkan batas tegas antara Buku 18 dan Buku 16.</p>
+  <p>Persamaan Roothaan-Hall pada Bab 10B sengaja dibatasi pada struktur aljabar FC = SCε sebagai jembatan konsep, bukan penurunan kode 1000 baris solver molekul poliatomik (milik Buku 22). Latihan: sebutkan batas tegas antara Buku 18 dan Buku 16.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Koherensi katalog seri Pustaka-Media/Stepping-Stone.</p>
@@ -4507,51 +4507,51 @@
   </details>
 
   <details>
-  <summary><h3>E. Audit kualitas naskah dan kesiapan commit akhir</h3></summary>
+  <summary><h3>E. Peta evaluasi mandiri pembaca dan alur pemilihan metode</h3></summary>
 
-  <p><strong>Catatan:</strong> Menutup rangkaian Blueprint Buku 18 dengan memastikan seluruh struktur, perhitungan angka, dan rujukan primer lolos gerbang kendali mutu.</p>
+  <p><strong>Catatan:</strong> Membantu pembaca memeriksa penguasaan mandiri atas tiga pilar buku: teorema Rayleigh-Ritz, optimasi parameter non-linier, dan matriks sekular.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memverifikasi kelengkapan 18 bab (91 subbab) serta ketiadaan error/warning pada audit otomatis.</p>
+  <p>Menghubungkan setiap jenis persoalan mekanika kuantum ke teknik variasi paling efisien.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
 
-    <li>Pemeriksaan jumlah bab dan variasi subbab sesuai Pasal 7.</li>
+    <li>Cek pemahaman syarat kelayakan fungsi uji (batas, kontinuitas, dan normalisasi).</li>
 
-    <li>Verifikasi seluruh 8 label Brief terisi unik tanpa duplikasi templat.</li>
+    <li>Cek penguasaan Teorema Virial dan determinan sekular det(H − ES) = 0.</li>
 
-    <li>Kesiapan commit langsung ke main dan pemantauan Auditor AI.</li>
+    <li>Cek kemampuan menafsirkan batas atas energi dan energi korelasi pada He serta H₂.</li>
 
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Target mutu: 0 ERROR, 0 WARN pada audit_blueprint.py --gerbang.</p>
+  <p>E_corr(X) = E_CBS + A · X⁻³ (X = nomor kardinal basis, mis. 2 untuk DZ, 3 untuk TZ, 4 untuk QZ).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <ol>
 
-    <li>Jalankan skrip audit_blueprint.py --gerbang.</li>
+    <li>Tinjau ulang seluruh contoh perhitungan Bab 2, Bab 5, Bab 7, dan Bab 8 tanpa melihat penyelesaian.</li>
 
-    <li>Commit berkas langsung ke branch main repositori Pustaka-Media/Stepping-Stone.</li>
+    <li>Kerjakan latihan variasi sistem baru pada Bab 17 sebagai uji komprehensif.</li>
 
-    <li>Tunggu putusan resmi LULUS (SIAP PRODUKSI) sebelum menutup baris 176 tab &#x27;03&#x27;.</li>
+    <li>Bandingkan hasil analitik sendiri terhadap skrip verifikasi numerik Python Bab 11C.</li>
 
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Blueprint Buku 18 telah merangkum teori variasi dari pembuktian dasar (Bab 1) hingga atom helium (Bab 7), molekul H₂⁺/H₂ (Bab 8), basis Gaussian (Bab 9), dan jembatan ke HF/DFT (Bab 11). Latihan: cek ulang rasio Teorema Virial di setiap contoh atomik.</p>
+  <p>Sebagai uji mandiri terakhir: jika potensial V(r) = −V₀ e^(−r/a) diberikan pada 3D, pembaca dapat segera memilih fungsi uji e^(−αr), menghitung ⟨T⟩ dan ⟨V⟩, dan menentukan ambang munculnya keadaan terikat. Latihan: cek kembali perbandingan akurasi STO-1G vs STO-3G pada Bab 9B.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tahap penerbitan akhir berada di luar cakupan blueprint.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup seluruh rangkaian Blueprint Buku 18. <strong>Sumber:</strong> Pustaka-Media/Stepping-Stone &amp; Panduan Audit.</p>
+  <p>Menutup seluruh rangkaian Blueprint Buku 18. <strong>Sumber:</strong> Helgaker et al. (1997), J. Chem. Phys. 106, 9639 &amp; Szabo &amp; Ostlund (1996).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengubah status Master Tracker ke Selesai sebelum Auditor AI mengeluarkan putusan resmi LULUS.</p>
+  <p>Melewati uji Teorema Virial saat mengevaluasi hasil optimasi skala parameter baru.</p>
 
   </details>
 
