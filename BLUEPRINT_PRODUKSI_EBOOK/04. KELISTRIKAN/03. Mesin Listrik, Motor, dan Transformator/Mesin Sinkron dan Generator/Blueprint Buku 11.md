@@ -104,7 +104,7 @@
 <h4>Poin bahasan</h4><p>Tegangan terminal generator dan bus perlu cukup dekat agar tidak timbul arus perata besar; frekuensinya perlu dekat agar sudut relatif tidak bergeser cepat; sudut fasa perlu dekat nol pada saat penutupan; dan urutan fasa harus sama agar pasangan fasa yang dikopel benar. Keempat syarat saling melengkapi, bukan saling menggantikan [S1] [S2].</p>
 <h4>Definisi &amp; notasi</h4><p>V<sub>g</sub> dan V<sub>b</sub> adalah tegangan generator dan bus pada besaran ukur yang sama, umumnya tegangan antar-fasa RMS. f<sub>g</sub> dan f<sub>b</sub> adalah frekuensi masing-masing, sedangkan Δθ adalah sudut fasa generator dikurangi sudut fasa bus. Urutan fasa menyatakan urutan waktu lintasan fasa, misalnya ABC atau ACB.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung selisih tegangan ΔV = |V<sub>g</sub> − V<sub>b</sub>| dan selisih frekuensi Δf = f<sub>g</sub> − f<sub>b</sub>. Verifikasi urutan fasa dengan alat uji urutan fasa sebelum kopling. Sesuaikan tegangan eksitasi dan kecepatan penggerak mula, kemudian tunggu Δθ mendekati nol dalam jendela yang ditentukan sebelum memberi perintah tutup pemutus.</p>
-<h4>Contoh &amp; latihan</h4><p>Bus bernilai 400 V dan generator 396 V. Selisih tegangan adalah |396 − 400| = 4 V, atau 4/400 × 100% = 1%. Jika frekuensi generator 50,05 Hz dan bus 50,00 Hz, maka Δf = 0,05 Hz. Apabila beda sudut terukur 8°, kedua nilai beda tersebut tidak dengan sendirinya membuktikan urutan fasa benar; urutan tetap harus diuji terpisah. Latihan: untuk bus 415 V dan generator 407 V, hitung persentase selisih tegangan terhadap bus dan nyatakan pemeriksaan lain yang belum terjawab.</p>
+<h4>Contoh &amp; latihan</h4><p>Bus tegangan menengah bernilai 6.600 V dan generator 6.534 V. Selisih tegangan adalah |6.534 − 6.600| = 66 V, atau 66/6.600 × 100% = 1%. Jika frekuensi generator 50,05 Hz dan bus 50,00 Hz, maka Δf = 0,05 Hz. Apabila beda sudut terukur 8°, kedua nilai beda tersebut tidak dengan sendirinya membuktikan urutan fasa benar; urutan tetap harus diuji terpisah. Latihan: untuk bus 415 V dan generator 407 V, hitung persentase selisih tegangan terhadap bus dan nyatakan pemeriksaan lain yang belum terjawab.</p>
 <h4>Batas Cakupan</h4><p>Pembahasan berfokus pada sinkronisasi generator sinkron ke bus. Bab ini tidak membahas islanding, rancangan sistem proteksi menyeluruh, atau prosedur kerja langsung pada peralatan bertegangan.</p>
 <h4>Keterkaitan</h4><p>Empat pemeriksaan ini menjadi dasar untuk membaca diagram fasor pada Subbab B, memahami laju perubahan sudut pada Subbab C, dan menafsirkan batas sinkronisasi pada Subbab D.</p>
 <h4>Kesalahan umum</h4><p>Menganggap frekuensi yang sama menjamin sudut fasa sudah sesuai, menyamakan urutan fasa dengan sudut sesaat, atau membandingkan tegangan dengan besaran ukur yang berbeda.</p>
@@ -432,7 +432,7 @@
 <h4>Poin bahasan</h4><p>Arus tiga fasa yang seimbang dan berurutan membentuk medan magnet berputar. Menukar dua fasa membalik urutan fasa dan arah rotasi medan. Prinsip ini menjelaskan mengapa pertukaran konduktor bukan koreksi yang boleh dilakukan tanpa verifikasi, terutama ketika generator akan diparalelkan dengan bus [S1][S2].</p>
 <h4>Definisi &amp; notasi</h4><p>Frekuensi listrik dinyatakan dengan f dalam hertz dan jumlah kutub mesin dengan P. Kecepatan sinkron medan magnet adalah n<sub>s</sub> dalam putaran per menit. Arah rotasi medan ditentukan oleh urutan waktu arus pada fasa-fasa stator.</p>
 <h4>Rumus &amp; prosedur</h4><p>Kecepatan sinkron memenuhi n<sub>s</sub> = 120f/P. Persamaan ini menentukan besar kecepatan, bukan arah putaran; arah bergantung pada urutan fasa. Untuk verifikasi, bandingkan urutan fasa generator dengan bus menggunakan metode ukur yang disetujui, tanpa menjadikan percobaan perubahan sambungan pada sistem bertegangan sebagai metode pemeriksaan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: mesin empat kutub pada 50 Hz memiliki n<sub>s</sub> = 120 × 50 / 4 = 1.500 putaran per menit. Jika urutan tiga fasa dibalik dengan menukar dua fasa, besar n<sub>s</sub> tetap 1.500 putaran per menit, tetapi arah medan magnet berbalik. Latihan: hitung kecepatan sinkron mesin enam kutub pada 60 Hz dan nyatakan apakah rumus tersebut menentukan arah medan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: mesin dua kutub pada 50 Hz memiliki n<sub>s</sub> = 120 × 50 / 2 = 3.000 putaran per menit. Jika urutan tiga fasa dibalik dengan menukar dua fasa, besar n<sub>s</sub> tetap 3.000 putaran per menit, tetapi arah medan magnet berbalik. Latihan: hitung kecepatan sinkron mesin enam kutub pada 60 Hz dan nyatakan apakah rumus tersebut menentukan arah medan.</p>
 <h4>Batas Cakupan</h4><p>Uraian berfokus pada prinsip medan putar untuk memahami urutan fasa. Pembahasan tidak mencakup prosedur pengawatan mesin yang sedang beroperasi atau operasi islanding.</p>
 <h4>Keterkaitan</h4><p>Prinsip rotasi medan menjelaskan mengapa detektor urutan fasa memberikan indikasi berbeda untuk RST dan RTS. Hasil verifikasi ini melengkapi pemeriksaan sinkronisasi sebelum penutupan pemutus.</p>
 <h4>Kesalahan umum</h4><p>Menyimpulkan arah medan hanya dari nilai frekuensi, atau menganggap pembalikan urutan mengubah besar kecepatan sinkron. Frekuensi dan jumlah kutub menentukan besar kecepatan; urutan menentukan arah.</p>
@@ -446,7 +446,7 @@
 <h4>Poin bahasan</h4><p>Phase sequence meter menunjukkan urutan fasa sumber yang diuji, dengan cara dan batas penggunaan mengikuti spesifikasi alat. Lampu sinkronisasi atau rangkaian pengukuran melalui P.T. membantu membandingkan tegangan antarsumber dan perubahan sudut fasa, tetapi susunan indikator harus sesuai rancangan. Hasil urutan fasa perlu diperiksa sebelum menafsirkan kondisi lampu untuk penyinkronan [S1][S4].</p>
 <h4>Definisi &amp; notasi</h4><p>Phase sequence meter adalah alat ukur yang mengindikasikan urutan fasa pada terminal pengukuran. P.T. adalah potential transformer atau transformator tegangan yang menurunkan tegangan untuk pengukuran dan rangkaian indikasi sesuai desain. Lampu sinkronisasi menunjukkan hubungan tegangan yang ditentukan oleh topologi pemasangannya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Ikuti rating tegangan, kategori ukur, diagram sambungan, dan petunjuk alat; pengukuran pada instalasi bertegangan harus dilakukan personel berwenang dengan alat pelindung dan prosedur setempat. Catat urutan generator dan bus secara terpisah. Jangan memakai nyala atau padam lampu sebagai bukti tunggal bahwa urutan fasa benar, karena indikasinya bergantung pada rangkaian lampu dan koneksi P.T.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: alat yang disetujui untuk sistem 400 V menunjukkan RST pada bus dan RTS pada generator. Hasil ini menyatakan urutan tidak cocok; pembacaan tegangan 400 V pada kedua sisi tidak mengubah kesimpulan tersebut. Latihan: sebuah phase sequence meter menunjukkan urutan yang sama pada bus dan generator, tetapi satu lampu sinkronisasi menyala terang. Sebutkan dua pemeriksaan lain yang diperlukan sebelum menyimpulkan kondisi penyinkronan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: alat yang disetujui untuk sistem 400 V menunjukkan RST pada bus dan RTS pada generator. Hasil ini menyatakan urutan tidak cocok; pada bus 400 V antarfasa (V<sub>p</sub> = 400/√3 ≈ 230,9 V), dua fasa yang tertukar mengalami beda sudut 120° sehingga tegangan selisih antarfasa mencapai |ΔV| = 2 × 230,9 × sin 60° = 400 V (dan hingga 2 × 400 = 800 V pada kondisi ekstrem antarfasa berlawanan saat sudut putar terus berubah), jauh melampaui toleransi aman sinkronisasi. Latihan: sebuah phase sequence meter menunjukkan urutan yang sama pada bus dan generator, tetapi satu lampu sinkronisasi menyala terang. Sebutkan dua pemeriksaan lain yang diperlukan sebelum menyimpulkan kondisi penyinkronan.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas interpretasi alat ukur dan indikator pada konteks penyinkronan. Tidak memberikan instruksi pengawatan lapangan yang spesifik dan tidak membahas operasi islanding.</p>
 <h4>Keterkaitan</h4><p>Hasil phase sequence meter memastikan urutan sebelum analisis beda tegangan dan sudut fasa. Lampu sinkronisasi atau P.T. menjadi bagian pemeriksaan berikutnya, bersama kecocokan tegangan dan frekuensi.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan phase sequence meter di luar ratingnya, mengabaikan urutan probe, atau memperlakukan indikasi satu lampu sebagai pengganti pemeriksaan urutan fasa dan parameter sinkronisasi lainnya.</p>
@@ -544,7 +544,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Inventarisasi beban sekunder yang tersambung, tentukan fungsi masing-masing rangkaian, lalu cocokkan kebutuhan akurasi dan burden dengan nameplate serta spesifikasi perangkat. Gunakan standar yang dinyatakan pabrikan untuk menafsirkan batas kinerja; jangan menerapkan toleransi dari kelas atau standar lain tanpa verifikasi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Satu PT memiliki sirkuit sekunder terpisah yang pada nameplate ditandai untuk pengukuran dan proteksi. Meter tegangan dipasang pada sirkuit pengukuran dan relai pada sirkuit proteksi. Keduanya harus diperiksa terhadap kelas dan burden sirkuit masing-masing; penandaan pada satu sirkuit tidak otomatis berlaku bagi sirkuit yang lain.</p>
+<p>Contoh: Satu PT memiliki sirkuit sekunder terpisah yang pada nameplate ditandai untuk pengukuran dan proteksi. Meter tegangan dipasang pada sirkuit pengukuran dan relai pada sirkuit proteksi. Sebagai verifikasi numerik, apabila belitan pengukuran berkapasitas burden 15 VA dibebani voltmeter 3 VA, synchroscope 5 VA, dan rugi kabel sekunder 2 VA, maka total beban 10 VA (66,7% rating) masih memenuhi syarat kelas akurasi; jika total beban mencapai 18 VA (120%), rasio pengukuran berisiko menyimpang. Penandaan pada satu sirkuit tidak otomatis berlaku bagi sirkuit yang lain.</p>
 <p>Latihan: Nameplate PT mencantumkan kelas dan burden untuk dua sirkuit sekunder. Buat daftar informasi yang perlu dicocokkan sebelum meter dan relai dihubungkan ke masing-masing sirkuit.</p>
 <h4>Batas Cakupan</h4>
 <p>Bab ini tidak menetapkan angka toleransi kelas yang berlaku untuk semua PT. Rujuk standar yang dinyatakan pada nameplate, spesifikasi proyek, dan dokumentasi pabrikan.</p>
@@ -590,7 +590,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Ikuti urutan kerja yang disahkan untuk instalasi: identifikasi rangkaian dan sumbernya; informasikan pekerjaan kepada pihak terkait; isolasi sesuai prosedur; terapkan penguncian dan pelabelan; verifikasi ketiadaan tegangan dengan alat yang sesuai; lakukan pekerjaan hanya dalam batas izin kerja; lalu pasang kembali penutup dan pengaman, lepaskan penguncian sesuai prosedur, dan verifikasi status rangkaian sebelum pengoperasian. Jika rangkaian tidak dapat dipastikan aman, hentikan pekerjaan dan minta penilaian personel berwenang.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebelum inspeksi sekering pada rangkaian sekunder PT 110 V, petugas mengacu pada diagram, mengamankan sumber sesuai prosedur lokasi, menerapkan penguncian dan pelabelan, lalu memverifikasi ketiadaan tegangan dengan alat yang sesuai. Setelah kondisi aman dikonfirmasi, sekering diperiksa dan hanya diganti dengan tipe serta rating yang ditentukan pabrikan. Nilai 110 V adalah tegangan nominal sekunder, bukan pernyataan bahwa rangkaian aman disentuh.</p>
+<p>Contoh: Untuk PT berkapasitas burden 30 VA pada tegangan sekunder 110 V, arus nominal sekunder adalah I<sub>n</sub> = 30 ÷ 110 ≈ 0,27 A sehingga rating sekering umumnya dipilih pada kisaran 1 A–2 A sesuai kurva koordinasi pabrikan agar tidak putus oleh lonjakan magnetisasi sesaat. Sebelum inspeksi sekering pada rangkaian sekunder PT 110 V, petugas mengacu pada diagram, mengamankan sumber sesuai prosedur lokasi, menerapkan penguncian dan pelabelan, lalu memverifikasi ketiadaan tegangan dengan alat yang sesuai. Setelah kondisi aman dikonfirmasi, sekering diperiksa dan hanya diganti dengan tipe serta rating yang ditentukan pabrikan. Nilai 110 V adalah tegangan nominal sekunder, bukan pernyataan bahwa rangkaian aman disentuh.</p>
 <p>Latihan: Susun urutan pemeriksaan dokumen dan pengamanan yang harus dipenuhi sebelum teknisi berwenang memeriksa sekering sekunder PT, termasuk tindakan jika ketiadaan tegangan tidak dapat dipastikan.</p>
 <h4>Batas Cakupan</h4>
 <p>Uraian ini bukan instruksi untuk bekerja langsung pada peralatan bertegangan. Prosedur rinci, alat pelindung, jarak aman, dan metode isolasi ditentukan oleh peraturan serta prosedur keselamatan instalasi yang berlaku.</p>
@@ -868,7 +868,7 @@
 </ol>
 
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh:</strong> Bus dan generator sama-sama memiliki tegangan nominal 400 V. Saat pengukuran menunjukkan 400 V pada bus dan 396 V pada generator, maka <em>ΔV% = 100 × (396 − 400) / 400 = −1%</em>. Tanda negatif menunjukkan tegangan generator 1% di bawah tegangan bus. Angka ini hanya contoh pengukuran; kelayakannya sebagai batas izin harus ditetapkan oleh spesifikasi proyek.</p>
+<p><strong>Contoh:</strong> Bus dan generator sama-sama memiliki tegangan nominal 11.000 V. Saat pengukuran menunjukkan 11.000 V pada bus dan 10.890 V pada generator, maka <em>ΔV% = 100 × (10.890 − 11.000) / 11.000 = −1%</em>. Tanda negatif menunjukkan tegangan generator 1% di bawah tegangan bus. Angka ini hanya contoh pengukuran; kelayakannya sebagai batas izin harus ditetapkan oleh spesifikasi proyek.</p>
 <p><strong>Latihan:</strong> Tuliskan empat besaran listrik yang perlu diperiksa sebelum perintah penutupan, lalu jelaskan mengapa pemeriksaan urutan fase tidak dapat digantikan oleh pemeriksaan beda frekuensi.</p>
 
 <h4>Batas Cakupan</h4>
@@ -1109,7 +1109,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk model ideal: V<sub>b</sub> = konstan dan f<sub>b</sub> = konstan. Kecepatan sinkron terkait dengan frekuensi melalui n<sub>s</sub> = 120f/P, dengan n<sub>s</sub> dalam putaran per menit dan P jumlah kutub. Dalam praktik, ukur tegangan, frekuensi, urutan fase, dan beda sudut sebelum sinkronisasi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: generator empat kutub pada sistem 50 Hz memiliki kecepatan sinkron n<sub>s</sub> = 120 × 50 ÷ 4 = 1.500 putaran per menit. Dalam model bus tak terhingga, perubahan beban satu generator tidak mengubah frekuensi bus 50 Hz secara berarti. Latihan: hitung kecepatan sinkron mesin enam kutub pada frekuensi bus 50 Hz.</p>
+<p>Contoh: generator enam kutub pada sistem 60 Hz memiliki kecepatan sinkron n<sub>s</sub> = 120 × 60 ÷ 6 = 1.200 putaran per menit. Dalam model bus tak terhingga, perubahan beban satu generator tidak mengubah frekuensi bus 60 Hz secara berarti. Latihan: hitung kecepatan sinkron mesin enam kutub pada frekuensi bus 50 Hz.</p>
 <h4>Batas Cakupan</h4>
 <p>Model ini tidak memprediksi perubahan frekuensi atau tegangan yang besar pada jaringan lemah. Bab ini tidak membahas islanding.</p>
 <h4>Keterkaitan</h4>
@@ -1679,7 +1679,8 @@
 <details>
 <summary><h3>A. Dasar Isochronous Load Sharing dan Respons Frekuensi</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada hubungan antara pengendali kecepatan, frekuensi sistem, dan pembagian daya aktif.</p>
-<p><strong>Brief:</strong> Subbab ini memperkenalkan pengaturan isochronous serta menjelaskan mengapa pembagian beban aktif memerlukan koordinasi saat beberapa unit bekerja bersama.</p>
+<p><strong>Catatan:</strong> Subbab ini memperkenalkan pengaturan isochronous serta menjelaskan mengapa pembagian beban aktif memerlukan koordinasi saat beberapa unit bekerja bersama.</p>
+  <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan fungsi pengendali isochronous dalam menjaga frekuensi dan prinsip pembagian daya aktif di antara generator paralel.</p>
 <h4>Poin bahasan</h4>
@@ -1689,7 +1690,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk generator sinkron dengan jumlah kutub <strong>N<sub>p</sub></strong>, hubungan kecepatan sinkron dan frekuensi adalah <strong>n<sub>s</sub> = 120f/N<sub>p</sub></strong>, dengan n<sub>s</sub> dalam putaran per menit. Prosedur konseptual: ukur frekuensi dan daya aktif, bandingkan frekuensi dengan referensi, lalu sesuaikan perintah bahan bakar atau torsi penggerak mula. Pada sistem paralel, gunakan skema pembagian beban yang disetujui agar koreksi tiap unit tidak saling bertentangan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh:</strong> Generator empat kutub pada frekuensi 50 Hz mempunyai kecepatan sinkron n<sub>s</sub> = 120 × 50 ÷ 4 = 1.500 rpm. Jika pengendali isochronous mempertahankan referensi 50 Hz, frekuensi sasaran tetap 50 Hz saat beban berubah, selama kapasitas dan respons penggerak mula mencukupi.</p>
+<p><strong>Contoh:</strong> Generator delapan kutub pada frekuensi 50 Hz mempunyai kecepatan sinkron n<sub>s</sub> = 120 × 50 ÷ 8 = 750 rpm. Jika pengendali isochronous mempertahankan referensi 50 Hz, frekuensi sasaran tetap 50 Hz saat beban berubah, selama kapasitas dan respons penggerak mula mencukupi.</p>
 <p><strong>Latihan:</strong> Hitung kecepatan sinkron generator enam kutub pada frekuensi 50 Hz.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini tidak membahas dinamika rinci mesin penggerak, desain kendali otomatis, ataupun operasi islanding. Penjelasan berfokus pada respons frekuensi dan pembagian daya aktif.</p>
@@ -1702,7 +1703,8 @@
 <details>
 <summary><h3>B. Load Sharing Line Analog dan Digital</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada pertukaran sinyal pembagian beban dan konsekuensi pemasangan serta konfigurasi komunikasi.</p>
-<p><strong>Brief:</strong> Subbab ini membandingkan load sharing line analog dengan pertukaran data digital melalui CAN atau Ethernet, termasuk pemeriksaan dasar sebelum unit diparalelkan.</p>
+<p><strong>Catatan:</strong> Subbab ini membandingkan load sharing line analog dengan pertukaran data digital melalui CAN atau Ethernet, termasuk pemeriksaan dasar sebelum unit diparalelkan.</p>
+  <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menguraikan bagaimana sinyal load sharing membantu beberapa pengendali membagi daya aktif dan apa yang harus diperiksa pada antarmuka komunikasinya.</p>
 <h4>Poin bahasan</h4>
@@ -1725,7 +1727,8 @@
 <details>
 <summary><h3>C. Perbedaan Droop dan Isochronous</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada karakteristik frekuensi terhadap beban dan dampaknya pada operasi paralel.</p>
-<p><strong>Brief:</strong> Subbab ini membedakan respons droop dan isochronous serta menunjukkan cara membaca setelan droop sebagai kemiringan karakteristik governor.</p>
+<p><strong>Catatan:</strong> Subbab ini membedakan respons droop dan isochronous serta menunjukkan cara membaca setelan droop sebagai kemiringan karakteristik governor.</p>
+  <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membedakan cara kedua mode merespons perubahan beban dan memahami mengapa droop memudahkan pembagian beban tanpa sinyal komunikasi aktif antarpengendali.</p>
 <h4>Poin bahasan</h4>
@@ -1748,7 +1751,8 @@
 <details>
 <summary><h3>D. Risiko Hunting pada Dua Unit Isochronous Tanpa Komunikasi</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada interaksi koreksi governor ketika dua unit mencoba mempertahankan frekuensi yang sama tanpa koordinasi pembagian beban.</p>
-<p><strong>Brief:</strong> Subbab ini menjelaskan penyebab hunting, gejala yang dapat diamati, dan pendekatan pencegahan melalui rancangan sistem yang disetujui produsen.</p>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan penyebab hunting, gejala yang dapat diamati, dan pendekatan pencegahan melalui rancangan sistem yang disetujui produsen.</p>
+  <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mengenali mengapa dua pengendali isochronous tanpa mekanisme koordinasi dapat saling berlawanan dalam mengoreksi daya dan menimbulkan osilasi pembagian beban.</p>
 <h4>Poin bahasan</h4>
@@ -1771,7 +1775,8 @@
 <details>
 <summary><h3>E. Kombinasi Unit Base-Load Droop dan Swing Unit Isochronous</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada pembagian peran unit droop yang memasok beban dasar dan unit isochronous yang menyeimbangkan perubahan beban.</p>
-<p><strong>Brief:</strong> Subbab ini menguraikan cara kerja kombinasi tersebut, contoh perhitungan daya, serta batas operasi dan proteksi yang perlu diperhatikan.</p>
+<p><strong>Catatan:</strong> Subbab ini menguraikan cara kerja kombinasi tersebut, contoh perhitungan daya, serta batas operasi dan proteksi yang perlu diperhatikan.</p>
+  <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan pembagian peran antara unit base-load dalam mode droop dan swing unit dalam mode isochronous tanpa menyamakan fungsi pengaturan daya aktif dengan pengaturan daya reaktif.</p>
 <h4>Poin bahasan</h4>
@@ -2049,7 +2054,8 @@
 
 <details><summary><h3>A. Dasar Lintasan Impedansi Kehilangan Eksitasi pada Bidang R-X</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada perubahan impedansi terukur ketika eksitasi generator menurun atau hilang.</p>
-<p><strong>Brief:</strong> Menghubungkan kondisi medan rotor dengan pengukuran impedansi rele ANSI 40 dan lintasan pada bidang R-X.</p>
+<p><strong>Catatan:</strong> Menghubungkan kondisi medan rotor dengan pengukuran impedansi rele ANSI 40 dan lintasan pada bidang R-X.</p>
+  <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan mengapa kehilangan eksitasi dapat membuat impedansi yang terlihat dari terminal generator bergerak ke wilayah operasi rele.</p>
 <h4>Poin bahasan</h4>
@@ -2070,7 +2076,8 @@
 
 <details><summary><h3>B. Koordinasi Offset Mho Zone 1 dan Zone 2 ANSI 40</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada cakupan, waktu tunda, dan koordinasi dua zona karakteristik offset mho.</p>
-<p><strong>Brief:</strong> Menyusun pendekatan setting berbasis data mesin dan studi lintasan impedansi, bukan memakai angka generik sebagai aturan.</p>
+<p><strong>Catatan:</strong> Menyusun pendekatan setting berbasis data mesin dan studi lintasan impedansi, bukan memakai angka generik sebagai aturan.</p>
+  <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memahami fungsi zona pertama dan kedua serta alasan penggunaan offset dan penundaan waktu yang terkoordinasi.</p>
 <h4>Poin bahasan</h4>
@@ -2091,7 +2098,8 @@
 
 <details><summary><h3>C. ANSI 46 dan Batas Pemanasan Rotor akibat Arus Urutan Negatif</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada arus urutan negatif I<sub>2</sub>, pemanasan rotor, dan batas termal I<sub>2</sub><sup>2</sup>·t.</p>
-<p><strong>Brief:</strong> Menguraikan cara rele ANSI 46 mengawasi ketidakseimbangan arus dan mengoordinasikan respons terhadap kemampuan termal mesin.</p>
+<p><strong>Catatan:</strong> Menguraikan cara rele ANSI 46 mengawasi ketidakseimbangan arus dan mengoordinasikan respons terhadap kemampuan termal mesin.</p>
+  <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan hubungan arus urutan negatif dengan pemanasan rotor serta penggunaan batas integral termal dalam proteksi.</p>
 <h4>Poin bahasan</h4>
@@ -2112,7 +2120,8 @@
 
 <details><summary><h3>D. Koordinasi Alarm dan Trip saat Generator Beroperasi Paralel</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada urutan respons operator dan proteksi saat ANSI 40 atau ANSI 46 mendeteksi kondisi abnormal.</p>
-<p><strong>Brief:</strong> Membedakan alarm sebagai peringatan dari trip sebagai tindakan proteksi, dengan mempertimbangkan beban aktif dan reaktif bersama.</p>
+<p><strong>Catatan:</strong> Membedakan alarm sebagai peringatan dari trip sebagai tindakan proteksi, dengan mempertimbangkan beban aktif dan reaktif bersama.</p>
+  <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menyusun kerangka koordinasi alarm dan trip yang mempertimbangkan waktu respons rele, batas mesin, serta keadaan operasi paralel.</p>
 <h4>Poin bahasan</h4>
@@ -2133,7 +2142,8 @@
 
 <details><summary><h3>E. Membedakan Kehilangan Eksitasi dari Ayunan Daya Stabil</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada perubahan lintasan impedansi dan bukti pendukung untuk membedakan kehilangan eksitasi dari ayunan daya stabil.</p>
-<p><strong>Brief:</strong> Menghindari trip yang tidak tepat dengan menilai dinamika lintasan, status eksitasi, daya reaktif, dan respons rele secara terpadu.</p>
+<p><strong>Catatan:</strong> Menghindari trip yang tidak tepat dengan menilai dinamika lintasan, status eksitasi, daya reaktif, dan respons rele secara terpadu.</p>
+  <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mengenali bahwa lintasan impedansi sesaat yang mendekati zona proteksi tidak dengan sendirinya membuktikan kehilangan eksitasi.</p>
 <h4>Poin bahasan</h4>
