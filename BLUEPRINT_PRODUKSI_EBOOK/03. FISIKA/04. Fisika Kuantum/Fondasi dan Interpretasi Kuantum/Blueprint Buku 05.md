@@ -133,7 +133,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan batas cakupan awal untuk menjaga kedalaman konseptual yang seimbang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menghitung pergeseran Compton pada sudut $90^\circ$ termasuk Buku 05; merancang catu daya tabung sinar-X tidak termasuk [S1]. Latihan: apakah rekayasa cryogenic lengkap *dilution fridge* dibahas di Buku 05? (jawaban: tidak, kandidat buku instrumentasi baru).</p>
+  <p>Contoh: menghitung pergeseran Compton pada sudut $90^\circ$ termasuk Buku 05; merancang catu daya tabung sinar-X tidak termasuk [S1]. Latihan: apakah rekayasa cryogenic lengkap <em>dilution fridge</em> dibahas di Buku 05? (jawaban: tidak, kandidat buku instrumentasi baru).</p>
   <h4>Batas Cakupan</h4>
   <p>Batas disiplin terjaga.</p>
   <h4>Keterkaitan</h4>
@@ -284,7 +284,7 @@
   <h4>Tujuan</h4>
   <p>Menghitung jarak antar-frinji $\Delta y=\lambda L/d$ di layar [S1].</p>
   <h4>Poin bahasan</h4>
-  <p>Jarak celah $d$; jarak layar $L$; interferensi diri sendiri (*self-interference*).</p>
+  <p>Jarak celah $d$; jarak layar $L$; interferensi diri sendiri (<em>self-interference</em>).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$\Delta y=\frac{\lambda L}{d}$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -334,7 +334,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bila detektor hanya memberi tahu jalur dengan kepastian $D=0{,}60$, maka visibilitas frinji masih boleh mencapai $V=0{,}80$ [S1]. Latihan: pada $D=1$ (jalur pasti), berapa $V$? (jawaban: tepat nol).</p>
   <h4>Batas Cakupan</h4>
-  <p>Selaras dengan eksperimen *quantum eraser* (Buku 04 Bab 9.D).</p>
+  <p>Selaras dengan eksperimen <em>quantum eraser</em> (Buku 04 Bab 9.D).</p>
   <h4>Keterkaitan</h4>
   <p>Jembatan ke Bab 4.</p>
   <h4>Kesalahan umum</h4>
@@ -502,7 +502,7 @@
   <p><strong>Catatan:</strong> Menghubungkan osilator harmonik kuantum ($E_0=\frac{1}{2}\hbar\omega$) dengan getaran vakum setiap mode medan EM.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menjelaskan mengapa elektron bergetar sedikit (*zitterbewegung*/fluktuasi Welton) di sekitar inti [S1].</p>
+  <p>Menjelaskan mengapa elektron bergetar sedikit (<em>zitterbewegung</em>/fluktuasi Welton) di sekitar inti [S1].</p>
   <h4>Poin bahasan</h4>
   <p>Energi titik nol $\frac{1}{2}\hbar\omega$ per mode; ketidakpastian $\langle\mathbf{E}\rangle=0$ tetapi $\langle\mathbf{E}^2\rangle>0$.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -571,7 +571,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Keduanya menghilang saat $\hbar\to 0$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tunjukkan bagaimana perubahan syarat batas cermin (persiapan *cavity QED*) dapat mengubah laju peluruhan spontan atom.</p>
+  <p>Tunjukkan bagaimana perubahan syarat batas cermin (persiapan <em>cavity QED</em>) dapat mengubah laju peluruhan spontan atom.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: mengurung atom di dalam rongga kecil menekan mode vakum resonan sehingga memperpanjang umur hidup keadaan tereksitasi (efek Purcell/inhibisi) [S2]. Latihan: mengapa eksperimen Casimir tidak membutuhkan gas atau elektron bebas? (jawaban: gaya berasal dari perubahan spektrum mode vakum EM oleh syarat batas pelat).</p>
   <h4>Batas Cakupan</h4>
@@ -601,11 +601,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: untuk pasangan foton singlet pada sudut polarisator $\theta=0^\circ$, hasil keduanya selalu berlawanan ($E=-1$); pada $\theta=45^\circ$, korelasi nol ($E=0$) [S3]. Latihan: berapa korelasi $E$ pada $\theta=22{,}5^\circ$? (jawaban: $-\cos 45^\circ\approx -0{,}707$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak melanggar larangan komunikasi lebih cepat dari cahaya (*no-signaling*).</p>
+  <p>Tidak melanggar larangan komunikasi lebih cepat dari cahaya (<em>no-signaling</em>).</p>
   <h4>Keterkaitan</h4>
   <p>Dasar ketaksamaan CHSH Bab 6.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira *entanglement* memungkinkan pengiriman pesan instan antar galaksi.</p>
+  <p>Mengira <em>entanglement</em> memungkinkan pengiriman pesan instan antar galaksi.</p>
   </details>
   <details>
   <summary><h3>B. Ketaksamaan CHSH dan Batas Klasik vs Kuantum</h3></summary>
@@ -633,7 +633,7 @@
   <p><strong>Catatan:</strong> Menjelaskan inovasi Alain Aspect mengubah pilihan arah polarisator saat foton sudah berada di udara.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menilai syarat celah kausal (*locality loophole*) $L/c > t_{\text{switch}}$ [S1].</p>
+  <p>Menilai syarat celah kausal (<em>locality loophole</em>) $L/c > t_{\text{switch}}$ [S1].</p>
   <h4>Poin bahasan</h4>
   <p>Kaskade atom kalsium penghasil pasangan foton; waktu sakelar $\sim 10$ ns.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -643,7 +643,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pada jarak stasiun $L=12$ m, cahaya butuh $40$ ns untuk saling bertukar sinyal, sehingga sakelar $10$ ns menutup jalur komunikasi klasik saat foton terbang [S1]. Latihan: berapa jarak minimum agar waktu terbang mencapai $1\ \mu\text{s}$? (jawaban: $300$ m).</p>
   <h4>Batas Cakupan</h4>
-  <p>Celah efisiensi deteksi (*detection loophole*) baru ditutup penuh dalam uji *loophole-free* 2015.</p>
+  <p>Celah efisiensi deteksi (<em>detection loophole</em>) baru ditutup penuh dalam uji <em>loophole-free</em> 2015.</p>
   <h4>Keterkaitan</h4>
   <p>Tonggak Nobel Fisika 2022.</p>
   <h4>Kesalahan umum</h4>
@@ -662,7 +662,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan efisiensi detektor foto historis ($\sim 5$–$20\%$) dengan detektor superkonduktor modern ($>90\%$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: detektor superkonduktor SNSPD modern mampu melampaui efisiensi $90\%$ sehingga menutup celah *fair sampling* secara tuntas [S3]. Latihan: mengapa efisiensi $10\%$ dulu membuka celah deteksi? (jawaban: secara prinsip sifat lokal bisa menyembunyikan hasil pada 90% foton yang hilang).</p>
+  <p>Contoh: detektor superkonduktor SNSPD modern mampu melampaui efisiensi $90\%$ sehingga menutup celah <em>fair sampling</em> secara tuntas [S3]. Latihan: mengapa efisiensi $10\%$ dulu membuka celah deteksi? (jawaban: secara prinsip sifat lokal bisa menyembunyikan hasil pada 90% foton yang hilang).</p>
   <h4>Batas Cakupan</h4>
   <p>Ringkasan perkembangan historis–modern.</p>
   <h4>Keterkaitan</h4>
@@ -677,7 +677,7 @@
   <h4>Tujuan</h4>
   <p>Menilai tanda kehadiran penyadap (Eve) melalui jatuhnya nilai $S$ di bawah $2{,}828$ [S3].</p>
   <h4>Poin bahasan</h4>
-  <p>Korelasi *monogamy of entanglement*; uji Bell langsung sebagai audit keamanan.</p>
+  <p>Korelasi <em>monogamy of entanglement</em>; uji Bell langsung sebagai audit keamanan.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Kehadiran penyadap menurunkan $S\to\le 2$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -732,7 +732,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bila satu atom di rongga kosong ($n=0$) berosilasi pada $2g/(2\pi)=50$ kHz, maka dengan $n=3$ foton osilasinya menjadi $50\sqrt{4}=100$ kHz [S2]. Latihan: pada $n=8$ foton, berapa rasio $\Omega_8/\Omega_0$? (jawaban: $3\times$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya rezim *strong coupling* ($g\gg\kappa,\gamma$).</p>
+  <p>Hanya rezim <em>strong coupling</em> ($g\gg\kappa,\gamma$).</p>
   <h4>Keterkaitan</h4>
   <p>Dasar pengukuran foton tak merusak Bab 7.C.</p>
   <h4>Kesalahan umum</h4>
@@ -740,7 +740,7 @@
   </details>
   <details>
   <summary><h3>C. Pengukuran Foton Tak Merusak (QND)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan bagaimana melewatkan atom Rydberg *off-resonant* ($\Delta\gg g$) menggeser fase atom sebesar $\phi_0=g^2 t/\Delta$ per foton tanpa menyerap fotonnya.</p>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana melewatkan atom Rydberg <em>off-resonant</em> ($\Delta\gg g$) menggeser fase atom sebesar $\phi_0=g^2 t/\Delta$ per foton tanpa menyerap fotonnya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menghitung jumlah foton dari pergeseran fase interferometer Ramsey atom [S2].</p>
@@ -963,7 +963,7 @@
   <p><strong>Catatan:</strong> Membuktikan bahwa statistik lokal di masing-masing stasiun Alice dan Bob selalu acak 50:50 sehingga tak ada informasi klasik terkirim.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menjelaskan teorema *no-signaling* secara intuitif [S3].</p>
+  <p>Menjelaskan teorema <em>no-signaling</em> secara intuitif [S3].</p>
   <h4>Poin bahasan</h4>
   <p>Hasil lokal tak bergantung pada pilihan sudut pasangan.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -977,7 +977,7 @@
   <h4>Keterkaitan</h4>
   <p>Koreksi langsung Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyebut *entanglement* sebagai 'telepati kuantum'.</p>
+  <p>Menyebut <em>entanglement</em> sebagai 'telepati kuantum'.</p>
   </details>
   <details>
   <summary><h3>D. Salah Paham: Lamb Shift Berarti Atom Tidak Stabil</h3></summary>
@@ -998,7 +998,7 @@
   <h4>Keterkaitan</h4>
   <p>Menjaga ketelitian fisika atom.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira *quantum fluctuations* merusak kestabilan atom.</p>
+  <p>Mengira <em>quantum fluctuations</em> merusak kestabilan atom.</p>
   </details>
   <details>
   <summary><h3>E. Salah Paham: Efek Fotolistrik Membuktikan Cahaya Bukan Gelombang</h3></summary>
@@ -1054,7 +1054,7 @@
   <h4>Tujuan</h4>
   <p>Membandingkan $F_{\text{Casimir}}$ dengan $F_{\text{elektrostatik}}\propto V^2/d^2$ [S2].</p>
   <h4>Poin bahasan</h4>
-  <p>Kalibrasi tegangan kompensasi minimum (*patch potentials*).</p>
+  <p>Kalibrasi tegangan kompensasi minimum (<em>patch potentials</em>).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$F_{\text{es}}=\frac{\pi\varepsilon_0 R V^2}{d}$ (bola–pelat) [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1070,7 +1070,7 @@
   </details>
   <details>
   <summary><h3>C. Arus Gelap dan Efisiensi Deteksi pada Uji Bell</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan bagaimana klik palsu detektor (*dark counts*) dan kehilangan foton menurunkan visibilitas $V$ dan parameter $S$.</p>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana klik palsu detektor (<em>dark counts</em>) dan kehilangan foton menurunkan visibilitas $V$ dan parameter $S$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menghitung penurunan nilai $S_{\text{ukur}}=V\cdot 2\sqrt{2}$ akibat visibilitas $<1$ [S3].</p>
@@ -1079,11 +1079,11 @@
   <h4>Definisi &amp; notasi</h4>
   <p>$S_{\text{ukur}}=V\cdot 2\sqrt{2}>2\iff V>\frac{1}{\sqrt{2}}\approx 70{,}7\%$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kurangkan klik latar koinsidensi acak (*accidentals*) dengan jujur sebelum menghitung $S$ (atau tetap laporkan data mentah).</p>
+  <p>Kurangkan klik latar koinsidensi acak (<em>accidentals</em>) dengan jujur sebelum menghitung $S$ (atau tetap laporkan data mentah).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bila noise menurunkan visibilitas dari $100\%$ ke $80\%$, nilai $S$ turun ke $0{,}80(2{,}828)=2{,}26$ (masih melanggar 2!) [S3]. Latihan: bila visibilitas hanya $65\%$, apakah uji Bell masih melanggar batas klasik? (jawaban: tidak, $S=1{,}84<2$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Menjelaskan ketatnya standar uji *loophole-free*.</p>
+  <p>Menjelaskan ketatnya standar uji <em>loophole-free</em>.</p>
   <h4>Keterkaitan</h4>
   <p>Praktik baik Bab 6.</p>
   <h4>Kesalahan umum</h4>
@@ -1180,7 +1180,7 @@
   </details>
   <details>
   <summary><h3>C. Supremasi/Keunggulan Kuantum pada Prosesor Superkonduktor</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan konsep *random circuit sampling* (RCS) sebagai uji batas kemampuan simulasi komputer klasik.</p>
+  <p><strong>Catatan:</strong> Menjelaskan konsep <em>random circuit sampling</em> (RCS) sebagai uji batas kemampuan simulasi komputer klasik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Membandingkan ruang keadaan Hilbert $2^N$ pada $N=53$ qubit terhadap RAM klasik [S3].</p>
@@ -1201,7 +1201,7 @@
   </details>
   <details>
   <summary><h3>D. Pencitraan Interferometri dan Teleskop Kuantum</h3></summary>
-  <p><strong>Catatan:</strong> Menyinggung sekilas pemanfaatan *squeezed light* pada detektor gelombang gravitasi LIGO untuk menekan derau tembakan.</p>
+  <p><strong>Catatan:</strong> Menyinggung sekilas pemanfaatan <em>squeezed light</em> pada detektor gelombang gravitasi LIGO untuk menekan derau tembakan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menghitung peningkatan jangkauan SNR ketika derau ditekan sebesar 3 dB [S1].</p>
@@ -1231,7 +1231,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kriteria utama: konsistensi multi-laboratorium [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan sejarah replikasi cepat eksperimen Aspect dan *loophole-free* Bell 2015.</p>
+  <p>Bandingkan sejarah replikasi cepat eksperimen Aspect dan <em>loophole-free</em> Bell 2015.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pada 2015, tiga kelompok independen (Delft, NIST, Wina) melaporkan uji Bell bebas-celah dalam kurun waktu beberapa bulan sehingga konsensus ilmiah terbentuk amat cepat [S1]. Latihan: mengapa satu klaim tanpa replikasi tidak langsung dianggap 'landmark'? (jawaban: karena risiko galat sistematis tersembunyi).</p>
   <h4>Batas Cakupan</h4>
@@ -1324,7 +1324,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pada $d=100$ nm, $P_C=13{,}0$ Pa, sedangkan berat pelat Si $1\ \mu\text{m}$ hanyalah $2330(10^{-6})(9{,}81)=0{,}0229$ Pa (gaya Casimir $568\times$ lebih besar!) [S2]. Latihan: pada jarak berapa $P_C$ turun menyamai $0{,}0229$ Pa? (jawaban: $\approx 488$ nm).</p>
   <h4>Batas Cakupan</h4>
-  <p>Menjelaskan fenomena *stiction* pada MEMS.</p>
+  <p>Menjelaskan fenomena <em>stiction</em> pada MEMS.</p>
   <h4>Keterkaitan</h4>
   <p>Menguji Bab 5.C.</p>
   <h4>Kesalahan umum</h4>
@@ -1430,9 +1430,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>$\sigma_{\text{bersih}}=\sqrt{\sigma_{\text{on}}^2+\sigma_{\text{off}}^2}$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ukur latar secara bergantian untuk meredam *drift* suhu atau tegangan lambat.</p>
+  <p>Ukur latar secara bergantian untuk meredam <em>drift</em> suhu atau tegangan lambat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila $S_{\text{on}}=100\pm 6$ dan $S_{\text{off}}=20\pm 8$, maka sinyal bersih $S=80\pm\sqrt{36+64}=80\pm 10$ [S1]. Latihan: mengapa selisih *on/off* mengurangi risiko galat sistematis *drift* lambat? (jawaban: karena latar dan sinyal diukur pada kondisi suhu/alat hampir identik).</p>
+  <p>Contoh: bila $S_{\text{on}}=100\pm 6$ dan $S_{\text{off}}=20\pm 8$, maka sinyal bersih $S=80\pm\sqrt{36+64}=80\pm 10$ [S1]. Latihan: mengapa selisih <em>on/off</em> mengurangi risiko galat sistematis <em>drift</em> lambat? (jawaban: karena latar dan sinyal diukur pada kondisi suhu/alat hampir identik).</p>
   <h4>Batas Cakupan</h4>
   <p>Praktik standar semua laboratorium fisika presisi.</p>
   <h4>Keterkaitan</h4>
@@ -1442,10 +1442,10 @@
   </details>
   <details>
   <summary><h3>E. Etika Pelaporan Data dan Bahaya Bias Konfirmasi</h3></summary>
-  <p><strong>Catatan:</strong> Mengulas pentingnya melaporkan seluruh data uji tanpa membuang *outlier* secara sembarangan (*cherry-picking*).</p>
+  <p><strong>Catatan:</strong> Mengulas pentingnya melaporkan seluruh data uji tanpa membuang <em>outlier</em> secara sembarangan (<em>cherry-picking</em>).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menerapkan prinsip analisis *blind* (data disembunyikan hingga protokol analisis dikunci) [S1].</p>
+  <p>Menerapkan prinsip analisis <em>blind</em> (data disembunyikan hingga protokol analisis dikunci) [S1].</p>
   <h4>Poin bahasan</h4>
   <p>Integritas ilmiah; dokumentasi protokol pembersihan data.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1453,7 +1453,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan contoh historis bagaimana ekspektasi awal sempat memengaruhi estimasi awal tetes minyak Millikan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada eksperimen modern seperti uji Bell dan pengukuran $g-2$ muon, para peneliti melakukan *blind analysis* (mengunci nilai ofset tersembunyi) sampai seluruh kode analisis selesai [S1]. Latihan: mengapa *blind analysis* efektif melawan bias konfirmasi? (jawaban: karena mencegah peneliti tanpa sadar menghentikan perbaikan galat saat angka sudah dekat dengan prediksi favorit).</p>
+  <p>Contoh: pada eksperimen modern seperti uji Bell dan pengukuran $g-2$ muon, para peneliti melakukan <em>blind analysis</em> (mengunci nilai ofset tersembunyi) sampai seluruh kode analisis selesai [S1]. Latihan: mengapa <em>blind analysis</em> efektif melawan bias konfirmasi? (jawaban: karena mencegah peneliti tanpa sadar menghentikan perbaikan galat saat angka sudah dekat dengan prediksi favorit).</p>
   <h4>Batas Cakupan</h4>
   <p>Wawasan metodologi ilmiah.</p>
   <h4>Keterkaitan</h4>
@@ -1559,11 +1559,11 @@
   <h4>Poin bahasan</h4>
   <p>Keacakan sejati (tidak deterministik) vs keacakan semu (algoritma klasik).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>1 bit acak sejati per foton pada *beam splitter* 50:50 ideal [S3].</p>
+  <p>1 bit acak sejati per foton pada <em>beam splitter</em> 50:50 ideal [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tunjukkan bagaimana uji Bell memperluas jaminan keacakan menjadi *device-independent*.</p>
+  <p>Tunjukkan bagaimana uji Bell memperluas jaminan keacakan menjadi <em>device-independent</em>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: apabila dua detektor ideal seimbang membaca $10^7$ foton tunggal per detik, dihasilkan aliran acak sejati $10$ Mbps [S3]. Latihan: mengapa algoritma komputer biasa tidak bisa menghasilkan keacakan sejati tanpa sumber fisik? (jawaban: karena bersifat deterministik dari nilai awal *seed*).</p>
+  <p>Contoh: apabila dua detektor ideal seimbang membaca $10^7$ foton tunggal per detik, dihasilkan aliran acak sejati $10$ Mbps [S3]. Latihan: mengapa algoritma komputer biasa tidak bisa menghasilkan keacakan sejati tanpa sumber fisik? (jawaban: karena bersifat deterministik dari nilai awal <em>seed</em>).</p>
   <h4>Batas Cakupan</h4>
   <p>Menutup Bab 14.</p>
   <h4>Keterkaitan</h4>
@@ -1675,7 +1675,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh &amp; kunci: $\Omega_{15}/(2\pi)=40(4)=160$ kHz; $\tau_{\text{cav}}=3{,}2\times 10^{10}/(2\pi\times 5{,}11\times 10^{10})\approx 99{,}7$ ms [S2]. Latihan: berapa kali lipat $\Omega_3$ dibanding $\Omega_0$? (jawaban: $\sqrt{4}=2\times$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Rezim *strong coupling*.</p>
+  <p>Rezim <em>strong coupling</em>.</p>
   <h4>Keterkaitan</h4>
   <p>Menguji Bab 7.</p>
   <h4>Kesalahan umum</h4>
@@ -1712,7 +1712,7 @@
   <p><strong>Catatan:</strong> Menyelaraskan istilah eksperimental standar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Membedakan *stopping potential*, *Compton wavelength*, *Bell inequality*, *quantum non-demolition*, dan *zero-point energy* [S1].</p>
+  <p>Membedakan <em>stopping potential</em>, <em>Compton wavelength</em>, <em>Bell inequality</em>, <em>quantum non-demolition</em>, dan <em>zero-point energy</em> [S1].</p>
   <h4>Poin bahasan</h4>
   <p>Potensial henti, panjang gelombang Compton, ketaksamaan Bell, pengukuran tak merusak (QND), energi titik nol.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1726,7 +1726,7 @@
   <h4>Keterkaitan</h4>
   <p>Mendukung seluruh bab buku.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menerjemahkan *dark count* secara kaku tanpa konteks derau detektor.</p>
+  <p>Menerjemahkan <em>dark count</em> secara kaku tanpa konteks derau detektor.</p>
   </details>
   <details>
   <summary><h3>C. Daftar Periksa Kesiapan Pembaca</h3></summary>
@@ -1822,7 +1822,7 @@
   <p><strong>Catatan:</strong> Menyinggung ide modern menempatkan dua nanopartikel diamagnetik dalam superposisi lalu mengamati keterikatan gravitasionalnya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menjelaskan mengapa bila gravitasi mampu memicu *entanglement*, maka gravitasi harus bersifat kuantum [S3].</p>
+  <p>Menjelaskan mengapa bila gravitasi mampu memicu <em>entanglement</em>, maka gravitasi harus bersifat kuantum [S3].</p>
   <h4>Poin bahasan</h4>
   <p>Uji Bose–Marletto–Vedral (BMV); kebutuhan isolasi ultra-tinggi dari gaya Casimir.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1849,7 +1849,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kesenjangan terkenal $\sim 120$ orde besar dalam teori sederhana [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tekankan bahwa efek Casimir hanya mengukur *selisih* energi vakum, bukan nilai absolutnya.</p>
+  <p>Tekankan bahwa efek Casimir hanya mengukur <em>selisih</em> energi vakum, bukan nilai absolutnya.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: meski gaya Casimir membuktikan perubahan energi vakum akibat syarat batas adalah nyata, ia tidak langsung menentukan rapat energi gravitasi ruang bebas [S2]. Latihan: besaran mana yang peka terhadap nilai absolut energi vakum? (jawaban: gravitasi / kelengkungan ruang-waktu).</p>
   <h4>Batas Cakupan</h4>
@@ -1929,7 +1929,7 @@
   </details>
   <details>
   <summary><h3>B. Estafet Resmi ke Buku 06 (Kuantum Gravitasi)</h3></summary>
-  <p><strong>Catatan:</strong> Menandai berakhirnya pembahasan eksperimen terverifikasi menuju batas teori *Kuantum Gravitasi: Masalah dan Pendekatan Awal*.</p>
+  <p><strong>Catatan:</strong> Menandai berakhirnya pembahasan eksperimen terverifikasi menuju batas teori <em>Kuantum Gravitasi: Masalah dan Pendekatan Awal</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menjelaskan pergeseran sifat bukti dari laboratorium (Buku 05) ke masalah konseptual–teoretis skala Planck (Buku 06) [S2].</p>

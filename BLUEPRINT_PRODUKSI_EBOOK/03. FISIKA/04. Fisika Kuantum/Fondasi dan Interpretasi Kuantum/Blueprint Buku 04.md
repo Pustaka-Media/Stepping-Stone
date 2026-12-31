@@ -104,15 +104,15 @@
   <p><strong>Catatan:</strong> Menyajikan alur Bab 2–18 serta menegaskan batas cakupan Buku 04 terhadap rumpun Metode Hampiran dan Buku 05.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mengenali topik inti Buku 04: matriks kerapatan, keterikatan $S$–$E$, *pointer states*, waktu dekoherensi, dan jembatan klasik [S3].</p>
+  <p>Mengenali topik inti Buku 04: matriks kerapatan, keterikatan $S$–$E$, <em>pointer states</em>, waktu dekoherensi, dan jembatan klasik [S3].</p>
   <h4>Poin bahasan</h4>
-  <p>Daftar bab inti: formalisme $\rho$ (Bab 2–3), model dephasing (Bab 4–6), *pointer states* &amp; darwinisme kuantum (Bab 7–9), eksperimen &amp; aplikasi (Bab 10–18).</p>
+  <p>Daftar bab inti: formalisme $\rho$ (Bab 2–3), model dephasing (Bab 4–6), <em>pointer states</em> &amp; darwinisme kuantum (Bab 7–9), eksperimen &amp; aplikasi (Bab 10–18).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Peta estafet: Buku 04 (dekoherensi konseptual) $\to$ Buku 05 (eksperimen landmark) [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan setiap pembahasan matematis tetap pada tingkat fondasi tanpa turunan persamaan master Lindblad penuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menghitung jejak parsial sistem dua-qubit termasuk Buku 04; menurunkan bentuk generator GKSL/Lindblad lengkap milik rumpun Metode Hampiran [S3]. Latihan: apakah eksperimen *cavity QED* dibahas mendalam di Buku 04? (jawaban: hanya singkat; ulasan utamanya di Buku 05).</p>
+  <p>Contoh: menghitung jejak parsial sistem dua-qubit termasuk Buku 04; menurunkan bentuk generator GKSL/Lindblad lengkap milik rumpun Metode Hampiran [S3]. Latihan: apakah eksperimen <em>cavity QED</em> dibahas mendalam di Buku 04? (jawaban: hanya singkat; ulasan utamanya di Buku 05).</p>
   <h4>Batas Cakupan</h4>
   <p>Batas disiplin terjaga ketat.</p>
   <h4>Keterkaitan</h4>
@@ -226,7 +226,7 @@
   <h4>Batas Cakupan</h4>
   <p>Visualisasi Bloch persis hanya untuk sistem dua-tingkat (qubit).</p>
   <h4>Keterkaitan</h4>
-  <p>Mempermudah intuisi *phase damping* Bab 4.</p>
+  <p>Mempermudah intuisi <em>phase damping</em> Bab 4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap titik di dalam bola Bloch adalah keadaan murni beramplitudo kecil.</p>
   </details>
@@ -292,7 +292,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: saat $\langle E_1|E_0\rangle=0$ (lingkungan dapat membedakan $|0\rangle$ dan $|1\rangle$ sempurna), $\rho_S=\operatorname{diag}(|\alpha|^2,|\beta|^2)$ tanpa koherensi sama sekali [S3]. Latihan: bila $\langle E_1|E_0\rangle=1$ (lingkungan tak berubah), bagaimana $\rho_S$? (jawaban: kembali murni $|\psi\rangle\langle\psi|$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pembuktian ketunggalan *no-signaling*.</p>
+  <p>Tidak membahas pembuktian ketunggalan <em>no-signaling</em>.</p>
   <h4>Keterkaitan</h4>
   <p>Inti mekanisme dekoherensi seluruh buku.</p>
   <h4>Kesalahan umum</h4>
@@ -338,22 +338,22 @@
   <h4>Keterkaitan</h4>
   <p>Menegaskan batas apa yang diselesaikan dan tidak diselesaikan oleh dekoherensi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengklaim dekoherensi saja sudah membuktikan mekanisme *collapse* tunggal secara eksak.</p>
+  <p>Mengklaim dekoherensi saja sudah membuktikan mekanisme <em>collapse</em> tunggal secara eksak.</p>
   </details>
   <details>
   <summary><h3>E. Kemungkinan Rekoherensi dan Skala Waktu Poincaré</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan mengapa secara teoretis $r(t)$ dapat kembali bernilai 1 bila lingkungan berukuran sangat kecil ($N$ sedikit).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Membandingkan osilasi *revival* pada $N=2$ vs waktu tunggu astronomis pada $N\sim 10^{23}$ [S3].</p>
+  <p>Membandingkan osilasi <em>revival</em> pada $N=2$ vs waktu tunggu astronomis pada $N\sim 10^{23}$ [S3].</p>
   <h4>Poin bahasan</h4>
-  <p>Irreversibilitas efektif (*FAPP — For All Practical Purposes*) akibat ukuran ruang Hilbert lingkungan.</p>
+  <p>Irreversibilitas efektif (<em>FAPP — For All Practical Purposes</em>) akibat ukuran ruang Hilbert lingkungan.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Waktu rekurensi meningkat eksponensial terhadap ukuran lingkungan $N$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tunjukkan secara kualitatif bahwa mengembalikan fase $10^{23}$ foton menyebar jauh ke angkasa secara praktis mustahil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: satu qubit yang berkopling ke tepat 1 qubit lingkungan menunjukkan revivals penuh tiap periode $\pi/g$, sedangkan kopling ke udara terbuka tidak pernah kembali dalam umur alam semesta [S3]. Latihan: mengapa eksperimen *quantum eraser* dapat memulihkan interferensi? (jawaban: karena lingkungan hanya berisi 1 derajat kebebasan terkendali yang diukur ulang).</p>
+  <p>Contoh: satu qubit yang berkopling ke tepat 1 qubit lingkungan menunjukkan revivals penuh tiap periode $\pi/g$, sedangkan kopling ke udara terbuka tidak pernah kembali dalam umur alam semesta [S3]. Latihan: mengapa eksperimen <em>quantum eraser</em> dapat memulihkan interferensi? (jawaban: karena lingkungan hanya berisi 1 derajat kebebasan terkendali yang diukur ulang).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan batas eksak teorema rekurensi Poincaré klasik.</p>
   <h4>Keterkaitan</h4>
@@ -379,13 +379,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ganti $1-p=e^{-\gamma t}$ untuk menghubungkan model langkah diskrit dengan peluruhan waktu kontinu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika dalam satu siklus probabilitas $p=0{,}10$, setelah 10 siklus faktor koherensi tersisa $(0{,}90)^5\approx 0{,}590$ [S3]. Latihan: apakah populasi $\rho_{00}$ dan $\rho_{11}$ berubah akibat kanal *phase damping*? (jawaban: tidak, tetap konstan).</p>
+  <p>Contoh: jika dalam satu siklus probabilitas $p=0{,}10$, setelah 10 siklus faktor koherensi tersisa $(0{,}90)^5\approx 0{,}590$ [S3]. Latihan: apakah populasi $\rho_{00}$ dan $\rho_{11}$ berubah akibat kanal <em>phase damping</em>? (jawaban: tidak, tetap konstan).</p>
   <h4>Batas Cakupan</h4>
   <p>Bentuk kontinu penuh diselesaikan di rumpun Metode Hampiran.</p>
   <h4>Keterkaitan</h4>
   <p>Model dasar qubit Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menukar $\sqrt{1-p}$ menjadi $1-p$ pada definisi standar *phase damping*.</p>
+  <p>Menukar $\sqrt{1-p}$ menjadi $1-p$ pada definisi standar <em>phase damping</em>.</p>
   </details>
   <details>
   <summary><h3>B. Model Tumbukan Partikel Udara (Joos–Zeh)</h3></summary>
@@ -421,7 +421,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Identifikasi apakah profil peluruhan awal berbentuk parabolik (Gaussian) atau linear (eksponensial).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada titik kuantum GaAs, ribuan spin inti menghasilkan medan acak yang memicu $T_2^*\sim 10$ ns, namun pulsa *spin echo* memperpanjangnya ribuan kali lipat [S3]. Latihan: mengapa pulsa *echo* efektif pada *spin bath* lambat? (jawaban: karena membalik evolusi fase dari medan acak statis).</p>
+  <p>Contoh: pada titik kuantum GaAs, ribuan spin inti menghasilkan medan acak yang memicu $T_2^*\sim 10$ ns, namun pulsa <em>spin echo</em> memperpanjangnya ribuan kali lipat [S3]. Latihan: mengapa pulsa <em>echo</em> efektif pada <em>spin bath</em> lambat? (jawaban: karena membalik evolusi fase dari medan acak statis).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan diagram Feynman atau ekspansi klaster korelasi.</p>
   <h4>Keterkaitan</h4>
@@ -585,15 +585,15 @@
 
 <details>
 <summary><h2>Bab 6: Pointer States dan Seleksi Lingkungan (Einselection)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menjelaskan mengapa lingkungan tidak memilih sembarang basis, melainkan menyisakan basis tertentu yang stabil disebut *pointer states*.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan mengapa lingkungan tidak memilih sembarang basis, melainkan menyisakan basis tertentu yang stabil disebut <em>pointer states</em>.</p>
   <details>
   <summary><h3>A. Kriteria Komutasi dengan Hamiltonian Interaksi</h3></summary>
   <p><strong>Catatan:</strong> Menunjukkan bahwa keadaan eigen yang berkomutasi dengan $H_{SE}$ ($[H_{SE}, \Pi_n]=0$) tidak ikut terbelit lebih lanjut.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menguji apakah basis $z$ atau basis $x$ yang menjadi *pointer state* untuk kopling $H_{SE}=g\sigma_z\otimes B$ [S3].</p>
+  <p>Menguji apakah basis $z$ atau basis $x$ yang menjadi <em>pointer state</em> untuk kopling $H_{SE}=g\sigma_z\otimes B$ [S3].</p>
   <h4>Poin bahasan</h4>
-  <p>Istilah *einselection* (*environment-induced superselection*); operator proyeksi $\Pi_n=|n\rangle\langle n|$.</p>
+  <p>Istilah <em>einselection</em> (<em>environment-induced superselection</em>); operator proyeksi $\Pi_n=|n\rangle\langle n|$.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$[H_{SE}, \Pi_n]=0$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -605,7 +605,7 @@
   <h4>Keterkaitan</h4>
   <p>Konsep pusat seluruh Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira *pointer states* selalu harus berupa basis energi eigen sistem.</p>
+  <p>Mengira <em>pointer states</em> selalu harus berupa basis energi eigen sistem.</p>
   </details>
   <details>
   <summary><h3>B. Mengapa Posisi Menang Atas Superposisi Posisi</h3></summary>
@@ -641,7 +641,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Evolusikan beberapa keadaan awal uji, hitung entropi masing-masing pada waktu $t$, lalu pilih yang paling kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk kanal *phase damping* di basis $z$, $|0\rangle$ memiliki $S(t)=0$ (pemenang tapisan), sedangkan $|+\rangle$ memiliki $S(t)>0$ naik menuju 1 bit [S3]. Latihan: keadaan mana yang tercepat menghasilkan entropi dalam kopling $\sigma_z$? (jawaban: superposisi ekuator seperti $|+\rangle$).</p>
+  <p>Contoh: untuk kanal <em>phase damping</em> di basis $z$, $|0\rangle$ memiliki $S(t)=0$ (pemenang tapisan), sedangkan $|+\rangle$ memiliki $S(t)>0$ naik menuju 1 bit [S3]. Latihan: keadaan mana yang tercepat menghasilkan entropi dalam kopling $\sigma_z$? (jawaban: superposisi ekuator seperti $|+\rangle$).</p>
   <h4>Batas Cakupan</h4>
   <p>Pendekatan komparatif dasar.</p>
   <h4>Keterkaitan</h4>
@@ -677,7 +677,7 @@
   <h4>Tujuan</h4>
   <p>Menghubungkan rantai von Neumann $S\to A\to E$ (sistem, aparat, lingkungan) [S2].</p>
   <h4>Poin bahasan</h4>
-  <p>Aparat makroskopik $A$ mengalami *einselection* oleh lingkungan $E$.</p>
+  <p>Aparat makroskopik $A$ mengalami <em>einselection</em> oleh lingkungan $E$.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$|\psi_S\rangle|A_0\rangle|E_0\rangle\to\sum_i c_i|s_i\rangle|A_i\rangle|E_i\rangle$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -689,7 +689,7 @@
   <h4>Keterkaitan</h4>
   <p>Jembatan langsung ke Bab 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengklaim *einselection* telah menurunkan aturan Born dan kolaps tunggal tanpa asumsi tambahan.</p>
+  <p>Mengklaim <em>einselection</em> telah menurunkan aturan Born dan kolaps tunggal tanpa asumsi tambahan.</p>
   </details>
 </details>
 
@@ -711,7 +711,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: superposisi dua paket terpisah $(|\alpha\rangle+|-\alpha\rangle)/\sqrt{2}$ kehilangan koherensi pada laju $2|\alpha|^2\gamma$, sedangkan $|\alpha\rangle$ tunggal tidak menghasilkan interferensi silang yang rapuh [S1]. Latihan: bila $|\alpha|=10$ ($\bar{n}=100$ foton), berapa kali lebih cepat keadaan kucing terdekoherensi dibanding peluruhan energi $\gamma$? (jawaban: $200\times$ lebih cepat).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas *squeezed states*.</p>
+  <p>Tidak membahas <em>squeezed states</em>.</p>
   <h4>Keterkaitan</h4>
   <p>Dasar eksperimen kucing Schrödinger rongga Bab 10.</p>
   <h4>Kesalahan umum</h4>
@@ -782,7 +782,7 @@
   </details>
   <details>
   <summary><h3>E. Darwinisme Kuantum dan Objektivitas Klasik</h3></summary>
-  <p><strong>Catatan:</strong> Memperkenalkan ide Zurek bahwa lingkungan menyimpan banyak salinan redundan informasi *pointer state* sehingga banyak pengamat dapat sepakat.</p>
+  <p><strong>Catatan:</strong> Memperkenalkan ide Zurek bahwa lingkungan menyimpan banyak salinan redundan informasi <em>pointer state</em> sehingga banyak pengamat dapat sepakat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menjelaskan konsep redundansi salinan $R_\delta$ [S3].</p>
@@ -829,16 +829,16 @@
   </details>
   <details>
   <summary><h3>B. Interpretasi Banyak Dunia (Everett / MWI)</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan peran penting dekoherensi dalam menjelaskan pemisahan efektif cabang-cabang dunia (*branching*).</p>
+  <p><strong>Catatan:</strong> Menunjukkan peran penting dekoherensi dalam menjelaskan pemisahan efektif cabang-cabang dunia (<em>branching</em>).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menjelaskan mengapa cabang-cabang tidak lagi saling berinterferensi setelah $\tau_D$ [S3].</p>
   <h4>Poin bahasan</h4>
-  <p>Percabangan basis *pointer states*; ketiadaan mekanisme kolaps tambahan.</p>
+  <p>Percabangan basis <em>pointer states</em>; ketiadaan mekanisme kolaps tambahan.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$|\Psi\rangle=\sum_i c_i|s_i\rangle|A_i\rangle|E_i\rangle$ (tetap uniter global) [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tunjukkan bagaimana dekoherensi memecahkan masalah *preferred basis* dalam MWI.</p>
+  <p>Tunjukkan bagaimana dekoherensi memecahkan masalah <em>preferred basis</em> dalam MWI.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: setelah foton menyebar ke ruangan, cabang dunia $|A_0\rangle$ dan $|A_1\rangle$ praktis terpisah karena $\langle E_1|E_0\rangle\approx 0$ [S3]. Latihan: masalah utama apa yang masih diperdebatkan dalam MWI meski dekoherensi sudah diterima? (jawaban: asal-usul probabilitas aturan Born $|c_i|^2$).</p>
   <h4>Batas Cakupan</h4>
@@ -899,7 +899,7 @@
   <h4>Poin bahasan</h4>
   <p>Diselesaikan: hilangnya interferensi, pemilihan basis stabil, cepatnya skala klasik; belum: mengapa satu hasil spesifik teramati (problem of outcomes).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Daftar pembeda tegas: *apparent collapse* vs *true collapse* [S3].</p>
+  <p>Daftar pembeda tegas: <em>apparent collapse</em> vs <em>true collapse</em> [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan tabel pembeda saat menulis ulasan atau berdiskusi tentang fondasi kuantum.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -981,7 +981,7 @@
   </details>
   <details>
   <summary><h3>D. Penghapus Kuantum (Quantum Eraser) dan Keterikatan Terbalik</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan eksperimen yang membuktikan hilangnya interferensi berasal dari informasi *which-path* yang tersimpan, bukan sekadar benturan mekanis.</p>
+  <p><strong>Catatan:</strong> Menjelaskan eksperimen yang membuktikan hilangnya interferensi berasal dari informasi <em>which-path</em> yang tersimpan, bukan sekadar benturan mekanis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menghitung kembalinya frinji saat foton pasangan diproyeksikan ke basis diagonal [S1].</p>
@@ -992,13 +992,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan pola total (tanpa memilih hasil detektor pasangan) dengan pola koinsidensi bersyarat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika kepastian jalur $D=1$, maka visibilitas $V$ harus tepat $0$; bila $D=0{,}8$, visibilitas maksimum yang mungkin hanyalah $\sqrt{1-0{,}64}=0{,}6$ [S1]. Latihan: apakah *quantum eraser* memungkinkan pengiriman pesan lebih cepat dari cahaya? (jawaban: tidak, pola frinji hanya tampak setelah data klasik koinsidensi dibandingkan).</p>
+  <p>Contoh: jika kepastian jalur $D=1$, maka visibilitas $V$ harus tepat $0$; bila $D=0{,}8$, visibilitas maksimum yang mungkin hanyalah $\sqrt{1-0{,}64}=0{,}6$ [S1]. Latihan: apakah <em>quantum eraser</em> memungkinkan pengiriman pesan lebih cepat dari cahaya? (jawaban: tidak, pola frinji hanya tampak setelah data klasik koinsidensi dibandingkan).</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya fisika informasi jalur.</p>
   <h4>Keterkaitan</h4>
   <p>Menguatkan Bab 3.D dan 3.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira *quantum eraser* mengubah masa lalu secara kausal.</p>
+  <p>Mengira <em>quantum eraser</em> mengubah masa lalu secara kausal.</p>
   </details>
   <details>
   <summary><h3>E. Tantangan Eksperimen Massa Makroskopik (Optomekanik)</h3></summary>
@@ -1066,7 +1066,7 @@
   <h4>Keterkaitan</h4>
   <p>Menghubungkan ke kontrol koheren.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap *dynamical decoupling* dapat memperbaiki derau kehilangan energi $T_1$.</p>
+  <p>Menganggap <em>dynamical decoupling</em> dapat memperbaiki derau kehilangan energi $T_1$.</p>
   </details>
   <details>
   <summary><h3>C. Subruang Bebas Decoherence (DFS)</h3></summary>
@@ -1096,7 +1096,7 @@
   <h4>Tujuan</h4>
   <p>Menghitung penurunan peluang galat logis dari $p$ menjadi $3p^2-2p^3$ [S3].</p>
   <h4>Poin bahasan</h4>
-  <p>Kode 3-qubit; pengukuran sindrom tanpa merusak superposisi; ambang *threshold*.</p>
+  <p>Kode 3-qubit; pengukuran sindrom tanpa merusak superposisi; ambang <em>threshold</em>.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$P_{\text{galat,logis}}=3p^2(1-p)+p^3=3p^2-2p^3$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1104,7 +1104,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: jika galat fisik $p=0{,}01$ (1%), maka galat logis turun menjadi $3(0{,}0001)-0{,}000002\approx 0{,}0003$ (0,03%, turun $33\times$!) [S3]. Latihan: untuk nilai $p$ berapa kode 3-qubit tidak lagi menguntungkan? (jawaban: saat $p\ge 0{,}5$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Kode 3-qubit hanya memperbaiki *bit-flip*, belum *phase-flip* (butuh kode Shor 9-qubit atau kode permukaan).</p>
+  <p>Kode 3-qubit hanya memperbaiki <em>bit-flip</em>, belum <em>phase-flip</em> (butuh kode Shor 9-qubit atau kode permukaan).</p>
   <h4>Keterkaitan</h4>
   <p>Penutup teknis Bab 10.</p>
   <h4>Kesalahan umum</h4>
@@ -1117,7 +1117,7 @@
   <h4>Tujuan</h4>
   <p>Menilai alasan pemilihan $^{28}$Si ($I=0$) untuk qubit spin silikon [S3].</p>
   <h4>Poin bahasan</h4>
-  <p>Silikon alami mengandung 4,7% $^{29}$Si ($I=1/2$) sebagai sumber *spin bath*.</p>
+  <p>Silikon alami mengandung 4,7% $^{29}$Si ($I=1/2$) sebagai sumber <em>spin bath</em>.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Peningkatan $T_2^*$ saat $^{29}$Si ditekan dari $4{,}7\%$ ke $<0{,}01\%$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1164,7 +1164,7 @@
   <h4>Tujuan</h4>
   <p>Membedakan koherensi vibronik pendek dari komputasi kuantum penuh [S3].</p>
   <h4>Poin bahasan</h4>
-  <p>Skala transfer energi $\sim 1$ ps; peran kebisingan lingkungan dalam membantu transpor (*dephasing-assisted transport*).</p>
+  <p>Skala transfer energi $\sim 1$ ps; peran kebisingan lingkungan dalam membantu transpor (<em>dephasing-assisted transport</em>).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Efisiensi transfer tinggi $\sim 95\%$ pada rentang ratusan fs [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1274,7 +1274,7 @@
   <h4>Tujuan</h4>
   <p>Membedakan reversibilitas mikroskopik persamaan Schrödinger dari ireversibilitas makroskopik [S3].</p>
   <h4>Poin bahasan</h4>
-  <p>Korelasi mengalir dari sistem ke lingkungan (*information scrambling*).</p>
+  <p>Korelasi mengalir dari sistem ke lingkungan (<em>information scrambling</em>).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Alur: keadaan produk teratur $\to$ keterikatan luas $\to$ dekoherensi lokal [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1314,7 +1314,7 @@
   <p><strong>Catatan:</strong> Menyinggung sekilas bagaimana sistem banyak-benda terisolasi bertindak sebagai lingkungan bagi subsistem kecilnya sendiri.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menjelaskan konsep *self-decoherence* dalam sistem tertutup kompleks [S3].</p>
+  <p>Menjelaskan konsep <em>self-decoherence</em> dalam sistem tertutup kompleks [S3].</p>
   <h4>Poin bahasan</h4>
   <p>Subsistem $A$ melihat sisanya $B$ sebagai reservoir termal.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1415,30 +1415,30 @@
   <h4>Batas Cakupan</h4>
   <p>Derau fase lokal independen.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan kerentanan *entanglement* skala besar.</p>
+  <p>Menjelaskan kerentanan <em>entanglement</em> skala besar.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap keadaan GHZ bertahan selama $T_2$ satu qubit.</p>
   </details>
   <details>
   <summary><h3>D. Kasus 4: Perbandingan Kanal Depolarisasi vs Phase Damping</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan matriks kerapatan setelah kanal depolarisasi $\rho\to (1-p)\rho+(p/3)(X\rho X+Y\rho Y+Z\rho Z)$ dengan *phase damping*.</p>
+  <p><strong>Catatan:</strong> Membandingkan matriks kerapatan setelah kanal depolarisasi $\rho\to (1-p)\rho+(p/3)(X\rho X+Y\rho Y+Z\rho Z)$ dengan <em>phase damping</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menghitung penyusutan elemen diagonal dan luar-diagonal kedua kanal [S3].</p>
   <h4>Poin bahasan</h4>
-  <p>Depolarisasi menyusutkan ketiga sumbu Bloch sama kuat; *phase damping* hanya menyusutkan bidang $xy$.</p>
+  <p>Depolarisasi menyusutkan ketiga sumbu Bloch sama kuat; <em>phase damping</em> hanya menyusutkan bidang $xy$.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Depolarisasi: $\mathbf{r}\mapsto (1-4p/3)\mathbf{r}$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Evaluasi perubahan $\mathbf{r}$ dimulai dari $|0\rangle$ ($\mathbf{r}=(0,0,1)$) pada kedua kanal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $|0\rangle$, *phase damping* tidak mengubah apa pun ($\mathbf{r}=(0,0,1)$ tetap murni), sedangkan depolarisasi $p=0{,}15$ menyusutkannya menjadi $(0,0,0{,}80)$ [S3]. Latihan: keadaan mana yang tidak berubah pada kanal depolarisasi? (jawaban: campuran maksimal $I/2$).</p>
+  <p>Contoh: pada $|0\rangle$, <em>phase damping</em> tidak mengubah apa pun ($\mathbf{r}=(0,0,1)$ tetap murni), sedangkan depolarisasi $p=0{,}15$ menyusutkannya menjadi $(0,0,0{,}80)$ [S3]. Latihan: keadaan mana yang tidak berubah pada kanal depolarisasi? (jawaban: campuran maksimal $I/2$).</p>
   <h4>Batas Cakupan</h4>
   <p>Memakai definisi kanal standar [S3].</p>
   <h4>Keterkaitan</h4>
   <p>Memperjelas Bab 4.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyamakan kanal depolarisasi dengan *phase damping* murni.</p>
+  <p>Menyamakan kanal depolarisasi dengan <em>phase damping</em> murni.</p>
   </details>
   <details>
   <summary><h3>E. Kasus 5: Estimasi Jarak Dekoherensi dari Data Lebar Pita</h3></summary>
@@ -1489,7 +1489,7 @@
   </details>
   <details>
   <summary><h3>B. Mengira Decoherence = Kolaps Tunggal Eksak</h3></summary>
-  <p><strong>Catatan:</strong> Menegaskan ulang perbedaan antara diagonalitas matriks kerapatan tereduksi (*apparent collapse*) dan pemilihan satu hasil pasti.</p>
+  <p><strong>Catatan:</strong> Menegaskan ulang perbedaan antara diagonalitas matriks kerapatan tereduksi (<em>apparent collapse</em>) dan pemilihan satu hasil pasti.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memeriksa apakah evolusi uniter dapat mengubah superposisi menjadi satu keadaan murni tunggal [S3].</p>
@@ -1536,7 +1536,7 @@
   <h4>Tujuan</h4>
   <p>Membedakan $[H_S, H_{SE}]=0$ (dephasing murni) dari $[H_S, H_{SE}]\neq 0$ (relaksasi energi) [S3].</p>
   <h4>Poin bahasan</h4>
-  <p>Kekekalan energi $\langle H_S\rangle$ pada *phase damping*.</p>
+  <p>Kekekalan energi $\langle H_S\rangle$ pada <em>phase damping</em>.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$\frac{d\langle H_S\rangle}{dt}=0$ bila $[H_S, H_{SE}]=0$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1563,7 +1563,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan checklist ini sebelum menuliskan kesimpulan esai atau eksperimen.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: argumen 'objek ini terlalu besar sehingga runtuh sendiri' gagal di poin (1), (2), dan (3). Latihan: poin mana yang sering dilupakan oleh buku populer? (jawaban: poin 5, pengakuan batas antara *apparent* vs *true collapse*).</p>
+  <p>Contoh: argumen 'objek ini terlalu besar sehingga runtuh sendiri' gagal di poin (1), (2), dan (3). Latihan: poin mana yang sering dilupakan oleh buku populer? (jawaban: poin 5, pengakuan batas antara <em>apparent</em> vs <em>true collapse</em>).</p>
   <h4>Batas Cakupan</h4>
   <p>Alat evaluasi mandiri.</p>
   <h4>Keterkaitan</h4>
@@ -1699,20 +1699,20 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan lembar ini sebagai panduan cepat saat meninjau eksperimen atau ujian.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa cepat kemurnian campuran maksimal $d=2$ adalah $1/2$ dan entropinya $1$ bit [S3]. Latihan: apa syarat komutasi *pointer state*? (jawaban: $[H_{SE}, \Pi_n]=0$).</p>
+  <p>Contoh: periksa cepat kemurnian campuran maksimal $d=2$ adalah $1/2$ dan entropinya $1$ bit [S3]. Latihan: apa syarat komutasi <em>pointer state</em>? (jawaban: $[H_{SE}, \Pi_n]=0$).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan penurunan rinci di bab isi.</p>
   <h4>Keterkaitan</h4>
   <p>Merangkum Bab 1–15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan rumus *pure state* $|\psi\rangle$ saat sistem sudah terbelit dengan lingkungan.</p>
+  <p>Menggunakan rumus <em>pure state</em> $|\psi\rangle$ saat sistem sudah terbelit dengan lingkungan.</p>
   </details>
   <details>
   <summary><h3>B. Glosarium Istilah Inti Bahasa Indonesia–Inggris</h3></summary>
   <p><strong>Catatan:</strong> Menyelaraskan istilah baku agar konsisten saat merujuk jurnal fondasi kuantum.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Membedakan *decoherence*, *einselection*, *pointer state*, *partial trace*, dan *quantum Darwinism* [S3].</p>
+  <p>Membedakan <em>decoherence</em>, <em>einselection</em>, <em>pointer state</em>, <em>partial trace</em>, dan <em>quantum Darwinism</em> [S3].</p>
   <h4>Poin bahasan</h4>
   <p>Dekoherensi, seleksi lingkungan, keadaan penunjuk, jejak parsial, matriks kerapatan tereduksi, campuran semu.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1726,14 +1726,14 @@
   <h4>Keterkaitan</h4>
   <p>Mendukung seluruh bab buku.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menerjemahkan *decoherence* menjadi 'keruntuhan'.</p>
+  <p>Menerjemahkan <em>decoherence</em> menjadi 'keruntuhan'.</p>
   </details>
   <details>
   <summary><h3>C. Daftar Periksa Kesiapan Pembaca</h3></summary>
   <p><strong>Catatan:</strong> Menilai penguasaan lima keterampilan inti sebelum melanjutkan ke `Buku 05`.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mengecek penguasaan perhitungan $\rho_S$, $\operatorname{Tr}(\rho^2)$, $\tau_D$, *pointer states*, dan batas interpretasi [S3].</p>
+  <p>Mengecek penguasaan perhitungan $\rho_S$, $\operatorname{Tr}(\rho^2)$, $\tau_D$, <em>pointer states</em>, dan batas interpretasi [S3].</p>
   <h4>Poin bahasan</h4>
   <p>Ambang kesiapan: minimal 4 dari 5 latihan Bab 15 terjawab benar.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1741,7 +1741,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ulangi bab terkait bila masih bingung membedakan dekoherensi dan kolaps sejati.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika masih keliru di perhitungan $\operatorname{Tr}_E$, ulangi Bab 3.B dan Bab 13.A. Latihan: konsep mana yang paling penting untuk memahami eksperimen *cavity QED* Buku 05? (jawaban: keadaan koheren dan faktor dekoherensi kucing Bab 7.A dan 9.B).</p>
+  <p>Contoh: jika masih keliru di perhitungan $\operatorname{Tr}_E$, ulangi Bab 3.B dan Bab 13.A. Latihan: konsep mana yang paling penting untuk memahami eksperimen <em>cavity QED</em> Buku 05? (jawaban: keadaan koheren dan faktor dekoherensi kucing Bab 7.A dan 9.B).</p>
   <h4>Batas Cakupan</h4>
   <p>Evaluasi mandiri non-formal.</p>
   <h4>Keterkaitan</h4>
@@ -1803,13 +1803,13 @@
   <h4>Tujuan</h4>
   <p>Mengenali suku evolusi uniter ($-i[H,\rho]/\hbar$) dan suku disipator ($\mathcal{D}[\rho]$) [S3].</p>
   <h4>Poin bahasan</h4>
-  <p>Generator Lindblad; operator lompatan (*jump operator*) $L_k$.</p>
+  <p>Generator Lindblad; operator lompatan (<em>jump operator</em>) $L_k$.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$\frac{d\rho}{dt}=-\frac{i}{\hbar}[H,\rho]+\sum_k\left(L_k\rho L_k^\dagger-\frac{1}{2}\{L_k^\dagger L_k,\rho\}\right)$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Identifikasi makna masing-masing suku secara kualitatif sebelum mempelajarinya formal di rumpun lain.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk *phase damping* murni, operator lompatan sebanding dengan matriks Pauli $\sigma_z$ [S3]. Latihan: suku mana yang menghilang jika sistem terisolasi sempurna? (jawaban: seluruh suku penjumlahan $L_k$).</p>
+  <p>Contoh: untuk <em>phase damping</em> murni, operator lompatan sebanding dengan matriks Pauli $\sigma_z$ [S3]. Latihan: suku mana yang menghilang jika sistem terisolasi sempurna? (jawaban: seluruh suku penjumlahan $L_k$).</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya pratinjau; derivasi lengkap berada di rumpun Metode Hampiran.</p>
   <h4>Keterkaitan</h4>
@@ -1822,9 +1822,9 @@
   <p><strong>Catatan:</strong> Menghubungkan batas galat $p$ akibat dekoherensi dengan kebutuhan arsitektur komputer kuantum toleran galat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menjelaskan konsep ambang galat (*fault-tolerance threshold*) $\sim 1\%$ [S3].</p>
+  <p>Menjelaskan konsep ambang galat (<em>fault-tolerance threshold</em>) $\sim 1\%$ [S3].</p>
   <h4>Poin bahasan</h4>
-  <p>Kode permukaan (*surface code*); overhead ratusan hingga ribuan qubit fisik per qubit logis.</p>
+  <p>Kode permukaan (<em>surface code</em>); overhead ratusan hingga ribuan qubit fisik per qubit logis.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Syarat skala: $p_{\text{fisik}}<p_{\text{th}}$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1861,7 +1861,7 @@
   </details>
   <details>
   <summary><h3>D. Simulasi Numerik Sederhana di Komputer Klasik</h3></summary>
-  <p><strong>Catatan:</strong> Memberikan gagasan implementasi simulasi qubit $2\times 2$ yang mengalami *phase damping* dengan matriks.</p>
+  <p><strong>Catatan:</strong> Memberikan gagasan implementasi simulasi qubit $2\times 2$ yang mengalami <em>phase damping</em> dengan matriks.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Merancang pseudokode iterasi $\rho(t+\Delta t)$ menggunakan operator Kraus [S3].</p>
@@ -1911,7 +1911,7 @@
   <p><strong>Catatan:</strong> Merangkum benang merah dari Bab 1 hingga Bab 17 dalam satu narasi terpadu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menjelaskan hubungan keterikatan lingkungan, *pointer states*, dan lenyapnya interferensi makroskopik [S3].</p>
+  <p>Menjelaskan hubungan keterikatan lingkungan, <em>pointer states</em>, dan lenyapnya interferensi makroskopik [S3].</p>
   <h4>Poin bahasan</h4>
   <p>Tiga pilar: jejak parsial ($\rho_S$), seleksi lingkungan ($[H_{SE},\Pi_n]=0$), dan skala waktu $\tau_D$.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1929,7 +1929,7 @@
   </details>
   <details>
   <summary><h3>B. Estafet ke Buku 05 (Eksperimen Landmark)</h3></summary>
-  <p><strong>Catatan:</strong> Menjembatani pembaca menuju seri eksperimen nyata mulai dari sinar katoda, celah ganda, Davisson–Germer, hingga *cavity QED*.</p>
+  <p><strong>Catatan:</strong> Menjembatani pembaca menuju seri eksperimen nyata mulai dari sinar katoda, celah ganda, Davisson–Germer, hingga <em>cavity QED</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menjelaskan bagaimana konsep Buku 04 diuji pada eksperimen Buku 05 [S1][S2].</p>
@@ -1940,7 +1940,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Siapkan pemahaman tentang visibilitas frinji dan keadaan koheren sebelum membuka Buku 05.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: eksperimen kucing Schrödinger rongga yang disentuh singkat di Bab 9.B akan diulas utuh dalam konteks *cavity QED* di Buku 05 [S2]. Latihan: eksperimen mana di Buku 05 yang membuktikan sifat gelombang elektron pertama kali pada kristal nikel? (jawaban: Davisson–Germer).</p>
+  <p>Contoh: eksperimen kucing Schrödinger rongga yang disentuh singkat di Bab 9.B akan diulas utuh dalam konteks <em>cavity QED</em> di Buku 05 [S2]. Latihan: eksperimen mana di Buku 05 yang membuktikan sifat gelombang elektron pertama kali pada kristal nikel? (jawaban: Davisson–Germer).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengambil alih materi Buku 05.</p>
   <h4>Keterkaitan</h4>
@@ -1980,9 +1980,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Urutan disarankan: [S1] $\to$ [S2] $\to$ [S3] [S1][S2][S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Mulai dari bab formalisme dasar sebelum masuk bab 8 [S3] tentang *quantum noise*.</p>
+  <p>Mulai dari bab formalisme dasar sebelum masuk bab 8 [S3] tentang <em>quantum noise</em>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk menguasai kanal *phase damping*, *bit-flip*, dan depolarisasi secara matematis lengkap, baca Bab 8 pada [S3]. Latihan: buku mana yang paling cocok untuk mengulang teorema Ehrenfest? (jawaban: [S1] Griffiths &amp; Schroeter).</p>
+  <p>Contoh: untuk menguasai kanal <em>phase damping</em>, <em>bit-flip</em>, dan depolarisasi secara matematis lengkap, baca Bab 8 pada [S3]. Latihan: buku mana yang paling cocok untuk mengulang teorema Ehrenfest? (jawaban: [S1] Griffiths &amp; Schroeter).</p>
   <h4>Batas Cakupan</h4>
   <p>Berbasis edisi terbaru yang terverifikasi.</p>
   <h4>Keterkaitan</h4>
