@@ -49,12 +49,12 @@
   <details open>
   <summary><h3>B. Struktur Ujian MikroTik MTCNA dan Prasyarat Kelulusan</h3></summary>
 
-  <p><em>Komposisi modul ujian daring MTCNA dan aturan skor minimum 60% (Lammle, 2020)</em></p>
+  <p><em>Komposisi modul ujian daring MTCNA dan aturan skor minimum 60% (MikroTik, 2026)</em></p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menguraikan sembilan modul resmi MTCNA, durasi 60 menit, dan ambang kelulusan sertifikasi MikroTik tingkat dasar. (Lammle, 2020)</p>
+  <p>Menguraikan sembilan modul resmi MTCNA, durasi 60 menit, dan ambang kelulusan sertifikasi MikroTik tingkat dasar. (MikroTik, 2026)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -64,7 +64,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Skor persentase ujian S dinyatakan sebagai S = (B / N) x 100% dengan B adalah jumlah jawaban benar dan N adalah total butir soal ujian MTCNA (umumnya 25 soal). (Lammle, 2020)</p>
+  <p>Skor persentase ujian S dinyatakan sebagai S = (B / N) x 100% dengan B adalah jumlah jawaban benar dan N adalah total butir soal ujian MTCNA (umumnya 25 soal). (MikroTik, 2026)</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Verifikasi jumlah soal aktif pada sesi ujian resmi. 2. Hitung batas minimum jawaban benar B_min = ceil(0,60 x N). 3. Selesaikan soal konseptual sebelum menghitung subnetting atau urutan rule.</p>
@@ -928,12 +928,12 @@
   <details open>
   <summary><h3>E. Arsitektur Bridge pada MikroTik RouterOS untuk MTCNA</h3></summary>
 
-  <p><em>Penggabungan port fisik dan pemrosesan Hardware Offload (Lammle, 2020)</em></p>
+  <p><em>Penggabungan port fisik dan pemrosesan Hardware Offload (Discher, 2016)</em></p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami cara kerja interface bridge pada MikroTik RouterOS beserta dampaknya terhadap beban CPU. (Lammle, 2020)</p>
+  <p>Memahami cara kerja interface bridge pada MikroTik RouterOS beserta dampaknya terhadap beban CPU. (Discher, 2016)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -943,7 +943,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Throughput bridge efektif dengan batas pemrosesan CPU B_cpu dinyatakan min(R_port, B_cpu) bila hardware offload nonaktif. (Lammle, 2020)</p>
+  <p>Throughput bridge efektif dengan batas pemrosesan CPU B_cpu dinyatakan min(R_port, B_cpu) bila hardware offload nonaktif. (Discher, 2016)</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Pastikan flag H aktif pada daftar bridge port untuk lalu lintas L2 murni. 2. Nonaktifkan opsi use-ip-firewall jika tidak ada filter L3 antar-port bridge. 3. Pastikan alamat IP ditempelkan pada interface bridge, bukan port slave.</p>
@@ -1157,12 +1157,12 @@
   <details open>
   <summary><h3>F. Perbandingan Konsep VLAN Cisco dan MikroTik RouterOS</h3></summary>
 
-  <p><em>Translasi istilah access, trunk, dan SVI ke menu bridge VLAN MikroTik (Lammle, 2020)</em></p>
+  <p><em>Translasi istilah access, trunk, dan SVI ke menu bridge VLAN MikroTik (Discher, 2016)</em></p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memetakan konfigurasi VLAN Cisco IOS ke konsep tagged, untagged, PVID, dan interface VLAN pada RouterOS. (Lammle, 2020)</p>
+  <p>Memetakan konfigurasi VLAN Cisco IOS ke konsep tagged, untagged, PVID, dan interface VLAN pada RouterOS. (Discher, 2016)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1172,7 +1172,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Jumlah entri aturan bridge VLAN minimum untuk M VLAN adalah M baris tabel yang masing-masing mendaftarkan himpunan port tagged dan untagged. (Lammle, 2020)</p>
+  <p>Jumlah entri aturan bridge VLAN minimum untuk M VLAN adalah M baris tabel yang masing-masing mendaftarkan himpunan port tagged dan untagged. (Discher, 2016)</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tentukan daftar VLAN ID dan interface bridge induk. 2. Daftarkan port trunk sebagai tagged dan port access sebagai untagged beserta PVID. 3. Aktifkan vlan-filtering hanya setelah akses manajemen aman.</p>
@@ -2161,12 +2161,12 @@
   <details open>
   <summary><h3>A. Hierarki Akses RouterOS: WinBox, WebFig, SSH, dan MAC-Telnet</h3></summary>
 
-  <p><em>Manajemen awal aman dan penonaktifan layanan tidak perlu (Lammle, 2020)</em></p>
+  <p><em>Manajemen awal aman dan penonaktifan layanan tidak perlu (Discher, 2016)</em></p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memilih metode akses manajemen MikroTik yang aman dan mengidentifikasi port bawaan untuk keperluan soal MTCNA. (Lammle, 2020)</p>
+  <p>Memilih metode akses manajemen MikroTik yang aman dan mengidentifikasi port bawaan untuk keperluan soal MTCNA. (Discher, 2016)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2176,7 +2176,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengurangan permukaan serangan (attack surface) dihitung sebagai ((L_awal - L_aktif) / L_awal) x 100%. (Lammle, 2020)</p>
+  <p>Pengurangan permukaan serangan (attack surface) dihitung sebagai ((L_awal - L_aktif) / L_awal) x 100%. (Discher, 2016)</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Masuk lewat WinBox/SSH dan ubah kredensial bawaan admin. 2. Matikan Telnet, FTP, WWW, dan API yang tidak terpakai. 3. Batasi IP sumber pada layanan WinBox dan SSH.</p>
@@ -2198,12 +2198,12 @@
   <details open>
   <summary><h3>B. Tingkatan Lisensi RouterOS dan Manajemen Paket/Upgrade</h3></summary>
 
-  <p><em>Perbandingan Level 3, 4, 5, dan 6 serta fungsi Netinstall (Lammle, 2020)</em></p>
+  <p><em>Perbandingan Level 3, 4, 5, dan 6 serta fungsi Netinstall (Discher, 2016)</em></p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membedakan kapabilitas setiap level lisensi RouterOS serta prosedur pemulihan firmware menggunakan Netinstall. (Lammle, 2020)</p>
+  <p>Membedakan kapabilitas setiap level lisensi RouterOS serta prosedur pemulihan firmware menggunakan Netinstall. (Discher, 2016)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2213,7 +2213,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Rasio pemakaian kuota sesi aktif terhadap batas lisensi dihitung U_lis = (S_aktif / S_maks) x 100%. (Lammle, 2020)</p>
+  <p>Rasio pemakaian kuota sesi aktif terhadap batas lisensi dihitung U_lis = (S_aktif / S_maks) x 100%. (Discher, 2016)</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Cek level lisensi perangkat dengan perintah /system license print. 2. Pastikan ruang flash mencukupi sebelum mengunggah paket upgrade. 3. Samakan versi RouterBOARD firmware pasca-reboot.</p>
@@ -2235,12 +2235,12 @@
   <details open>
   <summary><h3>C. Konfigurasi IP Address, DHCP Client, dan DHCP Server MikroTik</h3></summary>
 
-  <p><em>Alur /ip pool, jaringan, DNS, serta status lease static/dynamic (Lammle, 2020)</em></p>
+  <p><em>Alur /ip pool, jaringan, DNS, serta status lease static/dynamic (Discher, 2016)</em></p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membangun layanan pengalamatan otomatis MikroTik dan menganalisis konflik alamat serta masa sewa (lease time). (Lammle, 2020)</p>
+  <p>Membangun layanan pengalamatan otomatis MikroTik dan menganalisis konflik alamat serta masa sewa (lease time). (Discher, 2016)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2250,7 +2250,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika masa sewa (lease time) disetel L menit dan terdapat K klien stabil yang memperbarui sewa pada 50% waktu (T1), frekuensi pesan pembaruan adalah F = K / (0,5 x L) per menit. (Lammle, 2020)</p>
+  <p>Jika masa sewa (lease time) disetel L menit dan terdapat K klien stabil yang memperbarui sewa pada 50% waktu (T1), frekuensi pesan pembaruan adalah F = K / (0,5 x L) per menit. (Discher, 2016)</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Pasang alamat IP gateway pada interface LAN/bridge. 2. Buat rentang pool yang tidak memuat alamat IP gateway. 3. Sesuaikan lease time (pendek untuk Wi-Fi tamu, panjang untuk kantor).</p>
@@ -2272,12 +2272,12 @@
   <details open>
   <summary><h3>D. Backup Biner (.backup) vs Export Skrip (.rsc) dan Keamanan</h3></summary>
 
-  <p><em>Perbedaan kegunaan pemulihan penuh vs migrasi konfigurasi lintas model (Lammle, 2020)</em></p>
+  <p><em>Perbedaan kegunaan pemulihan penuh vs migrasi konfigurasi lintas model (Discher, 2016)</em></p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memilih format pencadangan yang tepat untuk pemulihan perangkat identik dibandingkan migrasi ke seri hardware berbeda. (Lammle, 2020)</p>
+  <p>Memilih format pencadangan yang tepat untuk pemulihan perangkat identik dibandingkan migrasi ke seri hardware berbeda. (Discher, 2016)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2287,7 +2287,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Waktu pemulihan rata-rata (MTTR) berkas konfigurasi bergantung pada rasio ukuran; skrip teks .rsc jauh lebih ringkas dibanding biner. (Lammle, 2020)</p>
+  <p>Waktu pemulihan rata-rata (MTTR) berkas konfigurasi bergantung pada rasio ukuran; skrip teks .rsc jauh lebih ringkas dibanding biner. (Discher, 2016)</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Buat file .backup dengan kata sandi enkripsi untuk arsip lokal. 2. Jalankan /export file=nama untuk dokumentasi perubahan dan migrasi. 3. Simpan salinan di luar perangkat (off-device).</p>
@@ -2353,12 +2353,12 @@
   <details open>
   <summary><h3>A. Membaca Flag Tabel Routing RouterOS (D, A, C, S, O, B)</h3></summary>
 
-  <p><em>Arti kode status aktif, dinamis, terhubung, dan statis (Lammle, 2020)</em></p>
+  <p><em>Arti kode status aktif, dinamis, terhubung, dan statis (Discher, 2016)</em></p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menafsirkan setiap flag rute pada perintah /ip route print untuk memastikan rute aktif mana yang digunakan. (Lammle, 2020)</p>
+  <p>Menafsirkan setiap flag rute pada perintah /ip route print untuk memastikan rute aktif mana yang digunakan. (Discher, 2016)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2368,7 +2368,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Bila dua entri rute identik sama-sama memenuhi syarat, entri aktif adalah yang memiliki nilai Distance d = min(d_1, d_2). (Lammle, 2020)</p>
+  <p>Bila dua entri rute identik sama-sama memenuhi syarat, entri aktif adalah yang memiliki nilai Distance d = min(d_1, d_2). (Discher, 2016)</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Periksa prefix tujuan yang paling spesifik. 2. Cek apakah rute memiliki flag A (Active) dan S (Static). 3. Bila tidak aktif, periksa keterjangkauan gateway (unreachable).</p>
@@ -2390,12 +2390,12 @@
   <details open>
   <summary><h3>B. Konfigurasi Default Route dan Gateway Check (Ping/ARP)</h3></summary>
 
-  <p><em>Deteksi putusnya koneksi hulu tanpa menunggu interface fisik mati (Lammle, 2020)</em></p>
+  <p><em>Deteksi putusnya koneksi hulu tanpa menunggu interface fisik mati (Discher, 2016)</em></p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Merancang mekanisme deteksi gangguan ISP menggunakan parameter check-gateway=ping dan recursive routing dasar. (Lammle, 2020)</p>
+  <p>Merancang mekanisme deteksi gangguan ISP menggunakan parameter check-gateway=ping dan recursive routing dasar. (Discher, 2016)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2405,7 +2405,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Dengan interval probe check-gateway t_p = 10 detik dan toleransi k = 2 kegagalan berturut-turut, waktu deteksi dasar adalah T_det = k x t_p = 20 detik. (Lammle, 2020)</p>
+  <p>Dengan interval probe check-gateway t_p = 10 detik dan toleransi k = 2 kegagalan berturut-turut, waktu deteksi dasar adalah T_det = k x t_p = 20 detik. (Discher, 2016)</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tetapkan ISP utama dengan Distance 1 dan check-gateway=ping. 2. Tetapkan ISP cadangan dengan Distance 2. 3. Untuk pemantauan hingga internet publik (bukan sekadar modem), gunakan recursive route ke host eksternal.</p>
@@ -2501,12 +2501,12 @@
   <details open>
   <summary><h3>E. Debugging Masalah Routing MikroTik di Skenario Ujian</h3></summary>
 
-  <p><em>Pemeriksaan sistematis rute, ARP, dan aturan masquerade (Lammle, 2020)</em></p>
+  <p><em>Pemeriksaan sistematis rute, ARP, dan aturan masquerade (Discher, 2016)</em></p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengurai alasan klasik mengapa router MikroTik bisa ping ke internet tetapi klien LAN tidak dapat mengakses internet. (Lammle, 2020)</p>
+  <p>Mengurai alasan klasik mengapa router MikroTik bisa ping ke internet tetapi klien LAN tidak dapat mengakses internet. (Discher, 2016)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2516,7 +2516,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Laju keberhasilan ping dihitung P_sukses = ((N_kirim - N_hilang) / N_kirim) x 100%. (Lammle, 2020)</p>
+  <p>Laju keberhasilan ping dihitung P_sukses = ((N_kirim - N_hilang) / N_kirim) x 100%. (Discher, 2016)</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Uji ping dari klien ke IP LAN router. 2. Uji ping dari router ke 8.8.8.8 dan dari router dengan src-address=IP_LAN. 3. Periksa log firewall filter dan aturan NAT.</p>
@@ -2545,12 +2545,12 @@
   <details open>
   <summary><h3>A. Arsitektur Chain Firewall: Input, Forward, dan Output</h3></summary>
 
-  <p><em>Penentuan chain yang tepat berdasarkan asal dan tujuan paket (Lammle, 2020)</em></p>
+  <p><em>Penentuan chain yang tepat berdasarkan asal dan tujuan paket (Discher, 2016)</em></p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengklasifikasikan setiap skenario trafik ke dalam chain input, forward, atau output secara tanpa ragu. (Lammle, 2020)</p>
+  <p>Mengklasifikasikan setiap skenario trafik ke dalam chain input, forward, atau output secara tanpa ragu. (Discher, 2016)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2560,7 +2560,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Total evaluasi aturan firewall per detik pada router adalah E_s = P_s x R_avg, dengan P_s paket/detik dan R_avg rata-rata aturan yang dilalui. (Lammle, 2020)</p>
+  <p>Total evaluasi aturan firewall per detik pada router adalah E_s = P_s x R_avg, dengan P_s paket/detik dan R_avg rata-rata aturan yang dilalui. (Discher, 2016)</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tanyakan apakah tujuan akhir paket adalah alamat IP milik router (input). 2. Jika bukan milik router dan bukan berasal dari router, gunakan forward. 3. Gunakan output hanya untuk trafik keluar milik router.</p>
@@ -2582,12 +2582,12 @@
   <details open>
   <summary><h3>B. Connection Tracking dan State Paket (New, Established, Related, Invalid)</h3></summary>
 
-  <p><em>Optimasi performa stateful firewall RouterOS (Odom, 2019)</em></p>
+  <p><em>Optimasi performa stateful firewall RouterOS (Discher, 2016)</em></p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memanfaatkan keempat status connection tracking untuk membangun firewall stateful yang cepat dan aman. (Odom, 2019)</p>
+  <p>Memanfaatkan keempat status connection tracking untuk membangun firewall stateful yang cepat dan aman. (Discher, 2016)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2597,7 +2597,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pemakaian memori tabel connection tracking kira-kira M_ct = N_sesi x S_entri byte (umumnya sekitar 250–350 byte per entri). (Odom, 2019)</p>
+  <p>Pemakaian memori tabel connection tracking kira-kira M_ct = N_sesi x S_entri byte (umumnya sekitar 250–350 byte per entri). (Discher, 2016)</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tempatkan aturan accept established,related,untracked di baris teratas input dan forward. 2. Buang paket invalid segera setelahnya. 3. Filter koneksi new secara spesifik di baris bawahnya.</p>
@@ -2619,12 +2619,12 @@
   <details open>
   <summary><h3>C. SRC-NAT, Masquerade, dan DST-NAT (Port Forwarding)</h3></summary>
 
-  <p><em>Translasi alamat keluar dan penerusan port server internal (Lammle, 2020)</em></p>
+  <p><em>Translasi alamat keluar dan penerusan port server internal (Discher, 2016)</em></p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memilih kapan memakai masquerade versus src-nat serta menyusun aturan dst-nat port forwarding dengan benar. (Lammle, 2020)</p>
+  <p>Memilih kapan memakai masquerade versus src-nat serta menyusun aturan dst-nat port forwarding dengan benar. (Discher, 2016)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2634,7 +2634,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Panjang perjalanan pemrosesan NAT hanya mengevaluasi paket pertama (state new) per sesi koneksi; paket berikutnya langsung mengikuti tabel koneksi. (Lammle, 2020)</p>
+  <p>Panjang perjalanan pemrosesan NAT hanya mengevaluasi paket pertama (state new) per sesi koneksi; paket berikutnya langsung mengikuti tabel koneksi. (Discher, 2016)</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tentukan apakah IP WAN statis (pakai src-nat) atau dinamis (pakai masquerade). 2. Sertakan out-interface atau out-interface-list=WAN agar tidak me-NAT trafik lokal. 3. Pastikan aturan dst-nat diikuti izin di filter forward bila default drop aktif.</p>
@@ -2656,12 +2656,12 @@
   <details open>
   <summary><h3>D. Address List dan Filter Lapisan Akses Berkelompok</h3></summary>
 
-  <p><em>Penyederhanaan aturan firewall menggunakan daftar IP dinamis (Lammle, 2020)</em></p>
+  <p><em>Penyederhanaan aturan firewall menggunakan daftar IP dinamis (Discher, 2016)</em></p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengelompokkan banyak subnet atau IP pengganggu ke dalam address-list agar aturan firewall ringkas dan efisien. (Lammle, 2020)</p>
+  <p>Mengelompokkan banyak subnet atau IP pengganggu ke dalam address-list agar aturan firewall ringkas dan efisien. (Discher, 2016)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2671,7 +2671,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Penurunan jumlah baris aturan firewall akibat pengelompokan K alamat menjadi 1 aturan adalah D = K - 1 baris. (Lammle, 2020)</p>
+  <p>Penurunan jumlah baris aturan firewall akibat pengelompokan K alamat menjadi 1 aturan adalah D = K - 1 baris. (Discher, 2016)</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Buat address-list dengan nama deskriptif (mis. ADMIN_IP, BOGON_LIST). 2. Rujuk daftar tersebut pada satu baris firewall filter. 3. Gunakan opsi timeout agar IP terblokir otomatis bersih setelah masa sanksi selesai.</p>
@@ -2730,12 +2730,12 @@
   <details open>
   <summary><h3>F. FastTrack Connection dan Interaksinya dengan Simple Queue</h3></summary>
 
-  <p><em>Peningkatan throughput CPU serta konsekuensi pemintasan antrean (Lammle, 2020)</em></p>
+  <p><em>Peningkatan throughput CPU serta konsekuensi pemintasan antrean (Discher, 2016)</em></p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menjelaskan manfaat kecepatan FastTrack pada RouterOS sekaligus mengapa FastTrack memutus kerja Simple Queue dan mangle. (Lammle, 2020)</p>
+  <p>Menjelaskan manfaat kecepatan FastTrack pada RouterOS sekaligus mengapa FastTrack memutus kerja Simple Queue dan mangle. (Discher, 2016)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2745,7 +2745,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Penghematan siklus CPU per paket melalui FastTrack mencapai sekitar R_save = (C_normal - C_ft) / C_normal x 100%. (Lammle, 2020)</p>
+  <p>Penghematan siklus CPU per paket melalui FastTrack mencapai sekitar R_save = (C_normal - C_ft) / C_normal x 100%. (Discher, 2016)</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Verifikasi apakah router menggunakan Simple Queue atau policy routing. 2. Jika hanya memakai firewall dasar + NAT, aktifkan FastTrack di baris atas forward. 3. Kecualikan subnet yang wajib dilimitasi bila FastTrack tetap ingin dipakai selektif.</p>
@@ -2774,12 +2774,12 @@
   <details open>
   <summary><h3>A. Parameter Target, Max-Limit, dan Limit-At pada Simple Queue</h3></summary>
 
-  <p><em>Perbedaan batas garansi (CIR) dan batas maksimum (MIR) (Lammle, 2020)</em></p>
+  <p><em>Perbedaan batas garansi (CIR) dan batas maksimum (MIR) (Discher, 2016)</em></p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menentukan nilai alokasi bandwidth terjamin (limit-at) dan batas puncak (max-limit) pada hierarki antrean. (Lammle, 2020)</p>
+  <p>Menentukan nilai alokasi bandwidth terjamin (limit-at) dan batas puncak (max-limit) pada hierarki antrean. (Discher, 2016)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2789,7 +2789,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada desain hierarki antrean yang sehat, jumlah limit-at seluruh child harus memenuhi sum(limit-at_i) <= max-limit_parent. (Lammle, 2020)</p>
+  <p>Pada desain hierarki antrean yang sehat, jumlah limit-at seluruh child harus memenuhi sum(limit-at_i) <= max-limit_parent. (Discher, 2016)</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tetapkan satu parent queue sesuai kapasitas langganan ISP nyata. 2. Bagikan limit-at ke child sehingga totalnya tidak melebihi kapasitas parent. 3. Setel max-limit child agar bisa meminjam sisa bandwidth kosong.</p>
@@ -2811,12 +2811,12 @@
   <details open>
   <summary><h3>B. Konsep Burst: Burst-Limit, Burst-Threshold, dan Burst-Time</h3></summary>
 
-  <p><em>Perhitungan durasi burst efektif tanpa terjebak salah kaprah burst-time (Lammle, 2020)</em></p>
+  <p><em>Perhitungan durasi burst efektif tanpa terjebak salah kaprah burst-time (Discher, 2016)</em></p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung kecepatan rata-rata pembanding serta lama waktu burst sebenarnya pada soal hitungan khas MTCNA. (Lammle, 2020)</p>
+  <p>Menghitung kecepatan rata-rata pembanding serta lama waktu burst sebenarnya pada soal hitungan khas MTCNA. (Discher, 2016)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2826,7 +2826,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Dari kondisi trafik nol (diam), durasi burst aktual dapat didekati dengan t_burst = (burst-threshold x burst-time) / burst-limit. (Lammle, 2020)</p>
+  <p>Dari kondisi trafik nol (diam), durasi burst aktual dapat didekati dengan t_burst = (burst-threshold x burst-time) / burst-limit. (Discher, 2016)</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Pastikan burst-limit >= max-limit dan burst-threshold <= max-limit. 2. Hitung laju rata-rata jendela waktu burst-time. 3. Gunakan rumus durasi aktual untuk memprediksi kapan kecepatan turun kembali ke max-limit.</p>
@@ -2885,12 +2885,12 @@
   <details open>
   <summary><h3>D. Konsep PCQ (Per Connection Queue) untuk Pembagian Merata</h3></summary>
 
-  <p><em>Pembagian bandwidth otomatis per klien dengan pcq-rate (Lammle, 2020)</em></p>
+  <p><em>Pembagian bandwidth otomatis per klien dengan pcq-rate (Discher, 2016)</em></p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung alokasi bandwidth dinamis per pengguna menggunakan tipe antrean PCQ ketika jumlah klien berubah-ubah. (Lammle, 2020)</p>
+  <p>Menghitung alokasi bandwidth dinamis per pengguna menggunakan tipe antrean PCQ ketika jumlah klien berubah-ubah. (Discher, 2016)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2900,7 +2900,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Ketika pcq-rate = 0, bandwidth efektif per klien aktif N pada tautan B_total adalah B_klien = B_total / N. (Lammle, 2020)</p>
+  <p>Ketika pcq-rate = 0, bandwidth efektif per klien aktif N pada tautan B_total adalah B_klien = B_total / N. (Discher, 2016)</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Gunakan src-address sebagai classifier untuk antrean upload dan dst-address untuk download. 2. Setel pcq-rate=0 untuk pembagian elastis murni atau beri batas angka untuk plafon per klien. 3. Verifikasi pcq-total-limit cukup besar untuk seluruh klien aktif.</p>
@@ -2922,12 +2922,12 @@
   <details open>
   <summary><h3>E. Urutan Evaluasi Simple Queue dan Pembacaan Indikator Warna</h3></summary>
 
-  <p><em>Membaca status hijau, kuning, merah pada antrean WinBox (Lammle, 2020)</em></p>
+  <p><em>Membaca status hijau, kuning, merah pada antrean WinBox (Discher, 2016)</em></p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menafsirkan arti indikator warna beban antrean serta dampak urutan posisi Simple Queue dari atas ke bawah. (Lammle, 2020)</p>
+  <p>Menafsirkan arti indikator warna beban antrean serta dampak urutan posisi Simple Queue dari atas ke bawah. (Discher, 2016)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2937,7 +2937,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Persentase utilisasi antrean U = (Rate_aktual / Max_Limit) x 100% menentukan kelas indikator warna. (Lammle, 2020)</p>
+  <p>Persentase utilisasi antrean U = (Rate_aktual / Max_Limit) x 100% menentukan kelas indikator warna. (Discher, 2016)</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tempatkan queue pengecualian (trafik lokal LAN/server) paling atas. 2. Letakkan queue IP spesifik di atas queue subnet luas. 3. Pantau indikator warna pada jam sibuk untuk mengevaluasi kebutuhan upgrade.</p>
@@ -2966,12 +2966,12 @@
   <details open>
   <summary><h3>A. Dasar Wireless 802.11 pada MTCNA: Mode, Kanal, dan Keamanan</h3></summary>
 
-  <p><em>Mode station, ap-bridge, bridge, serta pemilihan kanal 2,4 GHz non-tumpang tindih (Lammle, 2020)</em></p>
+  <p><em>Mode station, ap-bridge, bridge, serta pemilihan kanal 2,4 GHz non-tumpang tindih (Discher, 2016)</em></p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membedakan mode kerja interface wireless MikroTik serta menghindari interferensi kanal 2,4 GHz. (Lammle, 2020)</p>
+  <p>Membedakan mode kerja interface wireless MikroTik serta menghindari interferensi kanal 2,4 GHz. (Discher, 2016)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2981,7 +2981,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada pita 2,4 GHz, jarak pusat antar-kanal berurutan hanya 5 MHz sementara lebar satu kanal standar adalah 20 MHz, sehingga kanal yang tidak saling bertindih berjarak minimal 25 MHz (5 kanal). (Lammle, 2020)</p>
+  <p>Pada pita 2,4 GHz, jarak pusat antar-kanal berurutan hanya 5 MHz sementara lebar satu kanal standar adalah 20 MHz, sehingga kanal yang tidak saling bertindih berjarak minimal 25 MHz (5 kanal). (Discher, 2016)</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Pilih mode sesuai jumlah klien dan level lisensi. 2. Gunakan hanya kanal 1, 6, atau 11 pada 2,4 GHz untuk mengurangi co-channel interference. 3. Kunci kekuatan sinyal (tx-power) dan keamanan WPA2-AES.</p>
@@ -3232,12 +3232,12 @@
   <details open>
   <summary><h3>C. Checklist Troubleshooting MikroTik RouterOS untuk MTCNA</h3></summary>
 
-  <p><em>Urutan pemeriksaan cepat IP, Route, Firewall, NAT, dan Queue (Lammle, 2020)</em></p>
+  <p><em>Urutan pemeriksaan cepat IP, Route, Firewall, NAT, dan Queue (Discher, 2016)</em></p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menelusuri gangguan konektivitas jaringan MikroTik dari sisi fisik hingga aturan layanan secara berurutan. (Lammle, 2020)</p>
+  <p>Menelusuri gangguan konektivitas jaringan MikroTik dari sisi fisik hingga aturan layanan secara berurutan. (Discher, 2016)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3247,7 +3247,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Jumlah titik pemeriksaan inti ada 6 subsistem; dengan 25 detik per subsistem, audit menyeluruh satu router selesai dalam 150 detik (2,5 menit). (Lammle, 2020)</p>
+  <p>Jumlah titik pemeriksaan inti ada 6 subsistem; dengan 25 detik per subsistem, audit menyeluruh satu router selesai dalam 150 detik (2,5 menit). (Discher, 2016)</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Verifikasi interface aktif (R) dan pasangan IP/prefix benar. 2. Uji ping ke gateway, lalu ke IP publik, lalu resolusi domain DNS. 3. Cek apakah ada aturan drop atau FastTrack yang mengganggu.</p>
@@ -3387,12 +3387,12 @@
   <details open>
   <summary><h3>B. Strategi Menjawab Soal Ujian Daring MTCNA</h3></summary>
 
-  <p><em>Perbedaan navigasi soal fleksibel dan pengecekan ulang sebelum Submit (Lammle, 2020)</em></p>
+  <p><em>Perbedaan navigasi soal fleksibel dan pengecekan ulang sebelum Submit (MikroTik, 2026)</em></p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memanfaatkan kebebasan meninjau ulang jawaban pada ujian daring MTCNA sambil menjaga efisiensi waktu 60 menit. (Lammle, 2020)</p>
+  <p>Memanfaatkan kebebasan meninjau ulang jawaban pada ujian daring MTCNA sambil menjaga efisiensi waktu 60 menit. (MikroTik, 2026)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3402,7 +3402,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Bila putaran pertama mengambil waktu 35 menit dan putaran hitungan 15 menit, waktu verifikasi akhir adalah 60 - 35 - 15 = 10 menit. (Lammle, 2020)</p>
+  <p>Bila putaran pertama mengambil waktu 35 menit dan putaran hitungan 15 menit, waktu verifikasi akhir adalah 60 - 35 - 15 = 10 menit. (MikroTik, 2026)</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Selesaikan seluruh soal hafalan konsep dan definisi di putaran pertama. 2. Kerjakan soal hitungan subnet, firewall chain, dan burst di putaran kedua. 3. Cek ulang apakah ada kata kunci kecuali atau bukan.</p>
@@ -3498,12 +3498,12 @@
   <details open>
   <summary><h3>E. Checklist Logistik Hari-H: Identitas, Perangkat, dan Mental</h3></summary>
 
-  <p><em>Persiapan teknis ujian di pusat uji maupun online proctored (Lammle, 2020)</em></p>
+  <p><em>Persiapan teknis ujian di pusat uji maupun online proctored (MikroTik, 2026)</em></p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memastikan tidak ada kegagalan administratif atau kendala teknis webcam/jaringan saat hari pelaksanaan ujian. (Lammle, 2020)</p>
+  <p>Memastikan tidak ada kegagalan administratif atau kendala teknis webcam/jaringan saat hari pelaksanaan ujian. (MikroTik, 2026)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3513,7 +3513,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Anggaran tiba atau check-in lebih awal disarankan minimal T_buffer = 30 menit sebelum jadwal mulai ujian. (Lammle, 2020)</p>
+  <p>Anggaran tiba atau check-in lebih awal disarankan minimal T_buffer = 30 menit sebelum jadwal mulai ujian. (MikroTik, 2026)</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Lakukan uji sistem perangkat 24 jam sebelumnya untuk ujian daring. 2. Siapkan dokumen identitas cadangan (KTP + Paspor/SIM). 3. Beri waktu jeda hening 10 menit sebelum masuk untuk menurunkan stres.</p>
@@ -3616,25 +3616,25 @@
   <details open>
   <summary><h3>C. Strategi Resertifikasi dan Continuing Education (CE Credits)</h3></summary>
 
-  <p><em>Menjaga status aktif sertifikat tanpa harus selalu mengulang ujian dasar (Odom, 2019)</em></p>
+  <p><em>Menjaga status aktif sertifikat tanpa harus selalu mengulang ujian dasar (Odom, 2019; MikroTik, 2026)</em></p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Merencanakan perpanjangan masa berlaku 3 tahun sertifikat Cisco (30 CE credits atau ujian) dan MikroTik. (Odom, 2019)</p>
+  <p>Merencanakan perpanjangan masa berlaku 3 tahun sertifikat Cisco (30 CE credits atau ujian) dan MikroTik. (Odom, 2019; MikroTik, 2026)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
     <li>Masa berlaku Cisco CCNA: 3 tahun, dapat diperpanjang dengan ujian lebih tinggi atau 30 CE credits</li>
-    <li>Masa berlaku MikroTik MTCNA: 3 tahun, diperpanjang melalui ujian ulang atau lulus tingkat di atasnya</li>
+    <li>Masa berlaku MikroTik MTCNA: 3 tahun; mengikuti ujian tingkat engineer seperti MTCRE tidak otomatis memperpanjang MTCNA, sehingga perpanjangan wajib melalui re-certification course resmi</li>
     <li>Penjadwalan pengingat perpanjangan pada bulan ke-24 dan ke-30</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Dengan menyisihkan waktu belajar rata-rata 10 jam per tahun selama 3 tahun, akumulasi belajar mencapai 30 jam untuk pemenuhan kredit berkelanjutan. (Odom, 2019)</p>
+  <p>Dengan menyisihkan waktu belajar rata-rata 10 jam per tahun selama 3 tahun, akumulasi belajar mencapai 30 jam untuk pemenuhan kredit berkelanjutan. (Odom, 2019; MikroTik, 2026)</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Catat tanggal kedaluwarsa sertifikat di kalender digital. 2. Kumpulkan kredit pelatihan resmi Cisco secara bertahap sebelum bulan ke-33. 3. Pertimbangkan naik kelas ke MTCRE/CCNP sekaligus memperpanjang sertifikat lama.</p>
+  <p>1. Catat tanggal kedaluwarsa sertifikat di kalender digital. 2. Kumpulkan kredit pelatihan resmi Cisco secara bertahap sebelum bulan ke-33. 3. Untuk MikroTik MTCNA, daftarkan diri ke sesi re-certification resmi (daring atau luring) sebelum masa 3 tahun berakhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jika seorang engineer memiliki 36 bulan masa aktif CCNA dan mulai menyusun perpanjangan pada bulan ke-30, tersisa tepat 6 bulan untuk mengumpulkan 30 CE credits — setara rata-rata 30 / 6 = 5 kredit per bulan. Latihan: Jika baru dimulai pada bulan ke-32 (sisa 4 bulan), berapa kredit per bulan yang wajib dipenuhi?</p>
@@ -3703,6 +3703,8 @@
     <li>Odom, W. (2019). CCNA 200-301 Official Cert Guide, Volume 1. Cisco Press. ISBN 978-0-13-579273-5 (Edisi ke-2 2024: ISBN 978-0-13-822963-4).</li>
     <li>Odom, W. (2019). CCNA 200-301 Official Cert Guide, Volume 2. Cisco Press. ISBN 978-1-58714-713-5 (Edisi ke-2 2024: ISBN 978-0-13-821495-1).</li>
     <li>Lammle, T. (2020). Understanding Cisco Networking Technologies, Volume 1: Exam 200-301. Sybex. ISBN 978-1-119-65902-0.</li>
+    <li>Discher, S. R. W. (2016). RouterOS by Example (2nd Ed., Full Color). ISP Services, Inc. ISBN 978-0-692-77790-9 (Edisi B&W: ISBN 978-0-692-77708-4).</li>
+    <li>MikroTik SIA. (2026). MikroTik Certified Network Associate (MTCNA) Training Outline & Training FAQ. https://mikrotik.com/training/about dan https://cdn.mikrotik.com/web-assets/training/course_outlines/MTCNA_course_outline.pdf.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3712,7 +3714,7 @@
   <p>1. Cocokkan setiap sitasi dalam teks dengan empat referensi utama di daftar ini. 2. Gunakan dokumentasi resmi Cisco dan MikroTik Wiki/Help untuk pembaruan fitur versi terbaru. 3. Pastikan tidak ada sumber fiktif atau yatim.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Seluruh 98 subbab dalam 19 bab Buku 32 merujuk pada 4 pustaka terverifikasi (rata-rata sekitar 24,5 sitasi per buku acuan) dengan rincian keterlacakan penuh 100%. Latihan: Kelompokkan keempat buku acuan berdasarkan apakah fokus utamanya teori protokol jaringan (top-down) atau panduan praktis sertifikasi ujian.</p>
+  <p>Seluruh 97 subbab dalam 19 bab Buku 32 (17 bab berisi 5 subbab dan 2 bab, yaitu Bab 6 dan Bab 14, berisi 6 subbab) merujuk secara akurat pada 6 sumber primer terverifikasi (rata-rata 16,17 subbab per sumber). Sumber teori protokol dipegang Kurose & Ross (2021), materi Cisco CCNA merujuk Odom (2019) dan Lammle (2020), serta materi khusus MikroTik MTCNA/RouterOS merujuk Discher (2016) dan dokumentasi resmi MikroTik (2026). Latihan: Kelompokkan keenam acuan tersebut ke dalam tiga kategori: teori protokol umum, sertifikasi Cisco CCNA, dan sertifikasi MikroTik MTCNA.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Daftar pustaka khusus materi Buku 32; dokumentasi tambahan RouterOS v7 dan RFC dapat dirujuk langsung melalui situs resmi vendor.</p>
