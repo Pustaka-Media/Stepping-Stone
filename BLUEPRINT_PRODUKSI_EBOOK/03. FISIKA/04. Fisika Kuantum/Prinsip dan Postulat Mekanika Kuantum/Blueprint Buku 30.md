@@ -281,7 +281,7 @@
   <p>1. Hitung ⟨ÂB̂ + B̂Â⟩/2. 2. Kurangkan ⟨Â⟩⟨B̂⟩. 3. Pastikan hasil bernilai real. 4. Evaluasi peran Cov(A, B) terhadap batas Robertson–Schrödinger.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: misalkan ψ(x) = (2πσ²)^{−1/4} exp(−x²/(4σ²) + iαx²) dengan σ = 1,00 nm dan α = 2,00 nm⁻². Maka p̂ψ = ħ(2iαx − x/(2σ²))ψ, sehingga bagian real ⟨x̂p̂ + p̂x̂⟩/2 = 2ħασ² = 4,00 ħ. Latihan: hitung Cov(x, p) bila α = 0 (paket Gaussian minimum). (Kunci: 0). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 1 (§1.6) &amp; Bab 2 (§2.4)).</p>
+  <p>Contoh: misalkan ψ(x) = (2πσ²)^{−1/4} exp(−x²/(4σ²) + iαx²) dengan σ = 1,00 nm dan α = 2,00 nm⁻². Maka p̂ψ = −iħ(2iαx − x/(2σ²))ψ = ħ(2αx + ix/(2σ²))ψ, sehingga bagian real ⟨x̂p̂ + p̂x̂⟩/2 = 2ħασ² = 4,00 ħ. Latihan: hitung Cov(x, p) bila α = 0 (paket Gaussian minimum). (Kunci: 0). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 1 (§1.6) &amp; Bab 2 (§2.4)).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas matriks kovarians umum mode multikopeling dalam optika kuantum.</p>
@@ -1893,7 +1893,7 @@
   <p>1. Periksa kekontinuan fungsi gelombang ψ(x). 2. Bila ada lompatan tangga, turunan pertama memuat δ(x − x₀). 3. Kuadrat delta Dirac menyebabkan integral ⟨p̂²⟩ divergen (∞).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji fungsi gelombang profil segitiga kontinu ψ(x) = A(1 − |x|/a) pada [−a, a]: ψ kontinu namun turunannya melompat, sehingga ⟨p̂²⟩ = ∫ħ²|ψ'|² dx tetap BERHINGGA! Sebaliknya fungsi persegi datar punya ⟨p̂²⟩ = ∞. Latihan: apakah fungsi ψ(x) = A/(1 + x²) memiliki σ_x berhingga? (Kunci: tidak, karena x²|ψ|² ~ 1/x² masih konvergen? Cek: x²/(1+x²)² ~ 1/x² KONVERGEN, σ_x = 1! Namun jika |ψ|² ~ 1/(1+x²), σ_x divergen!). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 2 (§2.2–2.4)).</p>
+  <p>Contoh: uji fungsi gelombang profil segitiga kontinu ψ(x) = A(1 − |x|/a) pada [−a, a]: ψ kontinu namun turunannya melompat, sehingga ⟨p̂²⟩ = ∫ħ²|ψ'|² dx tetap BERHINGGA! Sebaliknya fungsi persegi datar punya ⟨p̂²⟩ = ∞. Latihan: apakah distribusi probabilitas Lorentz |ψ(x)|² = A²/(1 + x²) memiliki σ_x berhingga? (Kunci: tidak, karena x²|ψ|² ~ 1 tidak terintegralkan sehingga σ_x = ∞). (Sumber: Griffiths, D. J. &amp; Schroeter, D. F. (2018), Introduction to Quantum Mechanics, 3rd ed., Cambridge University Press, Bab 2 (§2.2–2.4)).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas ruang Sobolev H¹ untuk klasifikasi domain energi kinetik.</p>
@@ -3154,7 +3154,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Dua sumber primer terverifikasi yang dikutip konsisten di seluruh bab: Griffiths &amp; Schroeter (2018) Bab 1, Bab 2, Bab 3, dan Bab 4; serta NIST CODATA 2022 (SP 961, Mei 2024).</li>
+    <li>Dua sumber primer terverifikasi yang dikutip konsisten di seluruh bab: Griffiths &amp; Schroeter (2018) Bab 1, Bab 2, Bab 3, Bab 4, dan Bab 5; serta NIST CODATA 2022 (SP 961, Mei 2024).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
