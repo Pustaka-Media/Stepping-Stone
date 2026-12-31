@@ -1,6596 +1,2013 @@
 <h1>Scattering Kuantum: Cross Section dan Partial Wave</h1>
 
 <h2>Daftar Bab Buku 20</h2>
+<p><strong>Bidang / Cabang / Rumpun:</strong> 03. FISIKA / 04. Fisika Kuantum / Metode Hampiran dan Aplikasi Mekanika Kuantum</p>
+<p><strong>Batas Cakupan:</strong> Amplitudo scattering f(theta); cross section diferensial dan total; Teorema Optik; persamaan Lippmann-Schwinger; partial wave analysis dan pergeseran fase; hamburan bola keras, sumur persegi, dan energi rendah (scattering length, effective range); aproksimasi Born pertama dan kedua; hamburan Coulomb/Rutherford; serta resonansi Breit-Wigner dan pengantar kutub Regge. TIDAK membahas scattering relativistik dan diagram Feynman (milik cabang Teori Kuantum Medan).</p>
 
-<p><strong>Batas Cakupan:</strong> Amplitudo scattering f(theta); cross section diferensial; partial wave analysis; resonansi dan Regge poles sekilas. TIDAK membahas scattering relativistik (milik TQM di cabang Teori Kuantum Medan)</p>
+<h2>Daftar Rujukan Utama</h2>
+<ul>
+<li>Griffiths, D. J., &amp; Schroeter, D. F. (2018). Introduction to Quantum Mechanics (ed. ke-3). Cambridge University Press.</li>
+<li>Sakurai, J. J., &amp; Napolitano, J. (2020). Modern Quantum Mechanics (ed. ke-3). Cambridge University Press.</li>
+<li>Shankar, R. (1994). Principles of Quantum Mechanics (ed. ke-2). Plenum Press / Springer.</li>
+</ul>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Scattering Kuantum: Cross Section dan Partial Wave" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini; Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Peta Buku, Konsep Hamburan, dan Konvensi Satuan</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka menempatkan teori hamburan nonrelativistik dalam mekanika kuantum serta menetapkan konvensi notasi dan peta 18 bab.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>A. Kedudukan Teori Hamburan dalam Fisika Kuantum</h3></summary>
+  <p><strong>Catatan:</strong> Posisi Buku 20 di antara mekanika kuantum dasar dan TQM</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave.</p>
-
+  <p>Memetakan bagaimana eksperimen hamburan mengungkap struktur potensial mikroskopis tanpa pengamatan langsung.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; kerangka kerja terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Perbedaan keadaan terikat (E &lt; 0) dan keadaan hamburan (E &gt; 0); peran hamburan Rutherford, neutron, dan atom dingin; demarkasi terhadap hamburan relativistik TQM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Energi datang E = hbar^2 k^2 / (2m) (J atau eV); bilangan gelombang k (m^-1); massa tereduksi mu (kg).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Tentukan apakah energi total sistem positif; (2) ubah kerangka ke pusat massa (CM) menggunakan massa tereduksi mu; (3) pilih pendekatan gelombang parsial (energi rendah) atau Born (energi tinggi).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Elektron berenergi E = 13,6 eV (m = 9,109e-31 kg) memiliki bilangan gelombang k = sqrt(2 m E)/hbar = 1,889e10 m^-1 (panjang gelombang de Broglie 0,333 nm). Latihan: Hitung k untuk elektron berenergi 54,4 eV. Jawaban: 2 x 1,889e10 = 3,778e10 m^-1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas diagram Feynman maupun hamburan relativistik (milik cabang Teori Kuantum Medan).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem aturan emas Fermi untuk laju transisi terinduksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dimensi hitung terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Kuantum — Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: aturan emas Fermi untuk laju transisi terinduksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave dengan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.1.2; Sakurai dan Napolitano (2020), Bab 7.1. Menjadi fondasi menuju Bab 1.B dan Bab 2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggunakan massa partikel proyektil m_1 langsung saat target memiliki massa sebanding m_2 tanpa mengganti ke massa tereduksi mu.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>B. Konvensi Notasi Amplitudo, Sudut, dan Satuan Cross Section</h3></summary>
+  <p><strong>Catatan:</strong> Menyeragamkan simbol theta, phi, dsigma/dOmega, dan barn</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menetapkan sistem satuan luas hamburan dan sudut ruang dOmega yang dipakai konsisten di seluruh 18 bab.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; dimensi hitung terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Sudut polar theta diukur dari sumbu berkas datang +z; elemen sudut ruang dOmega = sin(theta) dtheta dphi; satuan barn (1 b = 10^-28 m^2).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Kuantum — g-2 elektron menguji QED lewat 1/alfa=137,035999710. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>dsigma/dOmega (m^2/sr atau b/sr); sigma_tot (m^2 atau b); amplitudo hamburan f(theta, phi) (m).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: Shor mereduksi faktorisasi ke pencarian periode via QFT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Tetapkan sumbu z searah berkas datang; (2) nyatakan fluks datang J_in (m^-2 s^-1); (3) konversi satuan m^2 ke barn dengan mengalikan 10^28.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Cross section total 2,50e-28 m^2 setara dengan 2,50 barn (2500 mb); untuk atom gas radius ~0,1 nm, cross section orde 3,14e-20 m^2 = 3,14e8 b. Latihan: Konversi 4,2 mb ke meter persegi. Jawaban: 4,2e-31 m^2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggunakan satuan natural hbar = c = 1 agar dimensi SI tetap transparan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave dengan pakem transmisi WKB antar dua titik balik klasik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; dimensi hitung terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Kuantum: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem Shor mereduksi faktorisasi ke pencarian periode via QFT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: aturan emas Fermi untuk laju transisi terinduksi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: scattering Kuantum: Cross Section dan Partial Wave untuk dipakai pada bab berikutnya, "Resonansi dan Regge poles sekilas". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.1; Griffiths dan Schroeter (2018), Bab 10.1.1. Melanjutkan Bab 1.A menuju Bab 1.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (aturan emas Fermi untuk laju transisi terinduksi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira satuan cross section diferensial m^2/sr adalah satuan tanpa dimensi karena steradian tampak tak berdimensi.</p>
   </details>
-
+  <details>
+  <summary><h3>C. Transformasi Kerangka Laboratorium ke Pusat Massa</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan sudut hamburan dan cross section lab ke CM</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengonversi hasil pengukuran detektor di kerangka laboratorium ke dalam persamaan Schrödinger pusat massa.</p>
+  <h4>Poin bahasan</h4>
+  <p>Hubungan massa tereduksi mu = m_1 m_2 / (m_1 + m_2); relasi sudut tan(theta_lab) = sin(theta_cm)/(gamma + cos(theta_cm)) dengan gamma = m_1/m_2.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>gamma = m_1/m_2; theta_lab, theta_cm (rad); energi efektif pusat massa E_cm.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Hitung massa tereduksi mu; (2) evaluasi rasio massa gamma = m_1/m_2; (3) transformasikan sudut dan dsigma/dOmega melalui Jacobian.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk dua partikel bermassa sama (gamma = 1, misalnya hamburan neutron-proton), tan(theta_lab) = tan(theta_cm / 2) sehingga theta_lab = theta_cm / 2 (hamburan selalu &lt;= 90 derajat). Latihan: Jika m_1 &lt;&lt; m_2 (target sangat berat), berapa hubungan theta_lab dan theta_cm? Jawaban: theta_lab ~ theta_cm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada tumbukan elastik nonrelativistik; kinematika relativistik dibahas di cabang TQM.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sakurai dan Napolitano (2020), Bab 7.1; Shankar (1994), Bab 19.1. Menyiapkan perbandingan klasik Bab 1.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan sudut hamburan laboratorium dengan sudut pusat massa pada tumbukan dua proton bermassa sama.</p>
+  </details>
+  <details>
+  <summary><h3>D. Perbandingan Hamburan Klasik dan Hamburan Kuantum</h3></summary>
+  <p><strong>Catatan:</strong> Parameter tumbukan b vs difraksi gelombang</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membedakan lintasan klasik terdefinisi dari interferensi gelombang bidang pada hamburan kuantum.</p>
+  <h4>Poin bahasan</h4>
+  <p>Cross section klasik dsigma/dOmega = (b / sin theta) |db/dtheta|; divergensi sigma_tot klasik untuk potensial berjangkauan panjang vs batas kuantum.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Parameter tumbukan b (m); sudut hamburan theta(b); panjang gelombang tereduksi 1/k (m).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Tentukan hubungan b(theta) pada potensial klasik; (2) hitung |db/dtheta|; (3) bandingkan apakah k a &gt;&gt; 1 (klasik) atau k a &lt;= 1 (kuantum).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bola keras klasik radius R = 1,0e-10 m memiliki sigma_tot klasik = pi R^2 = 3,142e-20 m^2; dalam mekanika kuantum energi tinggi (kR &gt;&gt; 1), sigma_tot mendekati 2 pi R^2 = 6,283e-20 m^2 (paradoks bayangan difraksi). Latihan: Berapa sigma_tot kuantum bola keras energi sangat rendah (kR &lt;&lt; 1)? Jawaban: 4 pi R^2 = 1,257e-19 m^2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis mendalam bola keras kuantum diuraikan pada Bab 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Griffiths dan Schroeter (2018), Bab 10.1.1; Shankar (1994), Bab 19.1. Menuju syarat asimtotik Bab 1.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap hamburan energi tinggi selalu memberi cross section total persis sama dengan luas penampang geometris pi R^2.</p>
+  </details>
+  <details>
+  <summary><h3>E. Bentuk Asimtotik Fungsi Gelombang Hamburan</h3></summary>
+  <p><strong>Catatan:</strong> Gelombang bidang datang ditambah gelombang sferis keluar</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menulis kondisi batas asimtotik psi(r) pada jarak jauh r &gt;&gt; jangkauan potensial.</p>
+  <h4>Poin bahasan</h4>
+  <p>Komponen datang e^(i k z) dan komponen terhambur f(theta, phi) e^(i k r)/r; kerapatan arus probabilitas keluar.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>psi(r) ~ A [e^(i k z) + f(theta, phi) e^(i k r) / r]; faktor normalisasi A.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Pastikan potensial meluruh lebih cepat dari 1/r saat r -&gt; tak hingga; (2) hitung fluks datang J_in = |A|^2 hbar k / mu; (3) hitung fluks terhambur J_sc = |A|^2 |f|^2 hbar k / (mu r^2).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari definisi dsigma/dOmega = (J_sc r^2) / J_in langsung diperoleh dsigma/dOmega = |f(theta, phi)|^2; bila |f| = 2,0 fm pada theta = 30 derajat, maka dsigma/dOmega = 4,0 fm^2/sr = 40 mb/sr. Latihan: Jika |f| = 0,50 fm, berapa dsigma/dOmega dalam mb/sr? Jawaban: 0,25 fm^2/sr = 2,5 mb/sr.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Potensial Coulomb 1/r memerlukan bentuk logaritmik khusus (dibahas pada Bab 15).</p>
+  <h4>Keterkaitan</h4>
+  <p>Griffiths dan Schroeter (2018), Bab 10.1.2; Sakurai dan Napolitano (2020), Bab 7.2. Menuju peta 18 bab Bab 1.F.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan bentuk asimtotik standar e^(ikr)/r untuk potensial Coulomb tanpa faktor fase logaritmik.</p>
+  </details>
+  <details>
+  <summary><h3>F. Peta Blok 18 Bab Buku 20</h3></summary>
+  <p><strong>Catatan:</strong> Panduan navigasi empat blok kurikulum</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memetakan struktur 18 bab dan 91 subbab dari cross section hingga resonansi dan kutub Regge.</p>
+  <h4>Poin bahasan</h4>
+  <p>Blok I Fondasi Cross Section &amp; Fluks (Bab 1-5, 26 subbab); Blok II Analisis Gelombang Parsial &amp; Pergeseran Fase (Bab 6-10, 25 subbab); Blok III Hamburan Energi Rendah, Aproksimasi Born, &amp; Coulomb (Bab 11-15, 25 subbab); Blok IV Resonansi, Kutub Regge, &amp; Sintesis (Bab 16-18, 15 subbab).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Total 18 bab, 91 subbab (Bab 1: A-F; Bab 2-18: A-E).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Kuasai Blok I sebelum menurunkan deret Legendre; (2) pelajari Blok II untuk pergeseran fase delta_l; (3) gunakan Blok III-IV untuk Born, Coulomb, dan resonansi Breit-Wigner.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pembaca yang meneliti hamburan atom ultra-dingin dapat mengikuti jalur Bab 1.E -&gt; Bab 6 -&gt; Bab 8 -&gt; Bab 11 (scattering length). Latihan: Di blok mana resonansi Breit-Wigner dibahas? Jawaban: Blok IV (Bab 16).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup teori medan kuantum atau hamburan inelastik multi-saluran relativistik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Griffiths dan Schroeter (2018), Bab 10; Sakurai dan Napolitano (2020), Bab 7; Shankar (1994), Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menghafal rumus cross section Breit-Wigner tanpa memahami sifat unitaritas dan pergeseran fase Bab 8-9.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Resonansi dan Regge poles sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Scattering Kuantum: Cross Section dan Partial Wave" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui besaran penentu dan hubungan dasar resonansi dan Regge poles sekilas; Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas; Sejarah singkat pemahaman tentang resonansi dan Regge poles sekilas; Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan resonansi dan Regge poles sekilas sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Cross Section Diferensial, Total, dan Detektor</h2></summary>
+<p><strong>Catatan:</strong> Menghitung laju cacah partikel terhambur dan efisiensi detektor dalam eksperimen.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar resonansi dan Regge poles sekilas</h3></summary>
-
+  <summary><h3>A. Hubungan Laju Cacah Eksperimental dengan dsigma/dOmega</h3></summary>
+  <p><strong>Catatan:</strong> Persamaan R = J_in N_t (dsigma/dOmega) dOmega</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian resonansi dan Regge poles sekilas. Pada akhir subbab, pembaca sanggup membedakan resonansi dari regge poles sekilas dan memilih pendekatan yang tepat untuk masing-masing di dalam resonansi dan Regge poles sekilas.</p>
-
+  <p>Menghitung laju deteksi partikel per detik dari fluks berkas, kerapatan target, dan sudut ruang detektor.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam resonansi dan Regge poles sekilas</li>
-    <li>Pokok hubungan dasar resonansi pada subbab ini</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dimensi hitung terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Asumsi target tipis (tidak ada hamburan ganda); definisi luminisitas L = J_in N_t.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi dan Regge poles sekilas, dibaca persis dalam pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Unsur istilah yang menyusunnya (resonansi; regge poles sekilas) diurai lebih dulu, sebab kekeliruan pada resonansi dan Regge poles sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>R (s^-1): laju deteksi; N_t: jumlah atom target; dOmega = A_det / r_det^2 (sr).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi dan Regge poles sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi dan Regge poles sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Hitung dOmega dari luas detektor dibagi kuadrat jaraknya; (2) kalikan fluks J_in dengan N_t; (3) kalikan dsigma/dOmega untuk mendapatkan R.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang resonansi dan Regge poles sekilas yang memuat resonansi: diketahui dan ditanyakan ditulis lebih dulu, pakem aturan emas Fermi untuk laju transisi terinduksi diterapkan pada resonansi dan Regge poles sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi dan Regge poles sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Berkas J_in = 1,0e10 m^-2 s^-1 menumbuk N_t = 1,0e20 inti dengan dsigma/dOmega = 5,0e-28 m^2/sr dan detektor dOmega = 0,010 sr menghasilkan R = 5,0 cps. Latihan: Jika jarak detektor digandakan 2 kali, berapa laju deteksi baru? Jawaban: 1,25 cps (turun faktor 4).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam resonansi dan Regge poles sekilas. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Koreksi atenuasi berkas untuk target tebal dibahas pada Bab 2.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, resonansi dan Regge poles sekilas meletakkan bekal bagi seluruh rangkaian resonansi dan Regge poles sekilas. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem Shor mereduksi faktorisasi ke pencarian periode via QFT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.1. Melanjutkan Bab 1.E menuju integrasi total Bab 2.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada resonansi dan Regge poles sekilas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga Goldstone diserap menjadi massa longitudinal W dan Z); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memakai luas detektor A_det langsung sebagai dOmega tanpa membagi kuadrat jarak r_det^2.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas</h3></summary>
-
+  <summary><h3>B. Cross Section Total sigma_tot dan Integrasi Sudut</h3></summary>
+  <p><strong>Catatan:</strong> Integral atas seluruh bola 4pi steradian</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian resonansi dan Regge poles sekilas. Pada akhir subbab, pembaca sanggup membedakan resonansi dari regge poles sekilas dan memilih pendekatan yang tepat untuk masing-masing di dalam resonansi dan Regge poles sekilas.</p>
-
+  <p>Menghitung sigma_tot dari fungsi hamburan simetri azimut maupun bergantung phi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam resonansi dan Regge poles sekilas</li>
-    <li>Pokok kegagalan model resonansi pada subbab ini</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dimensi hitung terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Integrasi 2pi int_0^pi (dsigma/dOmega) sin(theta) dtheta; perbedaan terhadap cross section transpor.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi dan Regge poles sekilas, dibaca persis dalam pakem cabang Fisika Kuantum: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Unsur istilah yang menyusunnya (resonansi; regge poles sekilas) diurai lebih dulu, sebab kekeliruan pada resonansi dan Regge poles sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>sigma_tot (m^2 atau b); dOmega = sin(theta) dtheta dphi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi dan Regge poles sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi dan Regge poles sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Pastikan apakah f bergantung pada phi; (2) bila simetri azimut, integralkan phi menjadi 2pi; (3) integralkan sin(theta) dtheta dari 0 sampai pi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang resonansi dan Regge poles sekilas yang memuat resonansi: diketahui dan ditanyakan ditulis lebih dulu, pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar diterapkan pada resonansi dan Regge poles sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi dan Regge poles sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk hamburan isotropik dsigma/dOmega = 0,25 b/sr, sigma_tot = 4pi x 0,25 = 3,142 b. Latihan: Hitung sigma_tot bila dsigma/dOmega = C cos^2(theta) dengan C = 0,30 b/sr. Jawaban: 2pi C (2/3) = 1,257 b.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam resonansi dan Regge poles sekilas. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar resonansi dan Regge poles sekilas") dan subbab berikutnya ("Sejarah singkat pemahaman tentang resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas divergensi sudut depan Coulomb diulas pada Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem Shor mereduksi faktorisasi ke pencarian periode via QFT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.1.2. Berlanjut ke cross section transpor Bab 2.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menyertakan faktor Jacobian sin(theta) saat mengintegralkan dsigma/dOmega terhadap theta.</p>
   </details>
-
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang resonansi dan Regge poles sekilas</h3></summary>
-
+  <summary><h3>C. Cross Section Transpor dan Transfer Momentum</h3></summary>
+  <p><strong>Catatan:</strong> Faktor bobot (1 - cos theta)</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian resonansi dan Regge poles sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil resonansi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengevaluasi sigma_tr yang dominan dalam mobilitas elektron dan difusi gas.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang resonansi dalam resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dimensi hitung terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Penekanan hamburan sudut kecil (theta ~ 0) vs bobot 2 untuk hamburan balik (theta = pi).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi dan Regge poles sekilas, dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — resonansi; regge poles sekilas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di resonansi dan Regge poles sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>sigma_tr = int (1 - cos theta) (dsigma/dOmega) dOmega (m^2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi dan Regge poles sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi dan Regge poles sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Kalikan dsigma/dOmega dengan (1 - cos theta); (2) integralkan ke seluruh sudut ruang; (3) bandingkan sigma_tr terhadap sigma_tot.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang resonansi dan Regge poles sekilas yang memuat resonansi: diketahui dan ditanyakan ditulis lebih dulu, pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 diterapkan pada resonansi dan Regge poles sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi dan Regge poles sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk hamburan isotropik sigma_tot = 10 b, nilai rata-rata cos(theta) = 0 sehingga sigma_tr = 10 b; untuk hamburan maju dominan &lt;cos theta&gt; = 0,80, sigma_tr hanya 2,0 b. Latihan: Berapa sigma_tr jika seluruh hamburan tepat berbalik arah 180 derajat? Jawaban: 2 x sigma_tot.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam resonansi dan Regge poles sekilas. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas solusi persamaan transpor Boltzmann penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem aturan emas Fermi untuk laju transisi terinduksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Shankar (1994), Bab 19.1. Menuju atenuasi target tebal Bab 2.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan cross section transpor dengan cross section total pada hamburan maju kuat (misalnya Coulomb).</p>
   </details>
-
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas</h3></summary>
-
+  <summary><h3>D. Atenuasi Berkas pada Target Tebal dan Jalan Bebas Rata-Rata</h3></summary>
+  <p><strong>Catatan:</strong> Peluruhan eksponensial I(x) = I_0 e^(-n sigma_tot x)</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian resonansi dan Regge poles sekilas. Pada akhir subbab, pembaca sanggup membedakan resonansi dari regge poles sekilas dan memilih pendekatan yang tepat untuk masing-masing di dalam resonansi dan Regge poles sekilas.</p>
-
+  <p>Menghitung panjang atenuasi dan probabilitas tumbukan pertama dalam lempeng target berketebalan x.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam resonansi dalam resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; kerangka kerja terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Hubungan jalan bebas rata-rata lambda_mfp = 1 / (n sigma_tot); ketebalan optik n sigma_tot x.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi dan Regge poles sekilas, dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — resonansi; regge poles sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam resonansi dan Regge poles sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>n (m^-3): kerapatan jumlah inti target; x (m): ketebalan target; lambda_mfp (m).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi dan Regge poles sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi dan Regge poles sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Hitung kerapatan atom n = rho N_A / M; (2) hitung lambda_mfp = 1 / (n sigma_tot); (3) evaluasi fraksi transmisi e^(-x / lambda_mfp).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang resonansi dan Regge poles sekilas yang memuat resonansi: diketahui dan ditanyakan ditulis lebih dulu, pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal diterapkan pada resonansi dan Regge poles sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi dan Regge poles sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk n = 5,0e28 m^-3 dan sigma_tot = 2,0 b (2,0e-28 m^2), lambda_mfp = 0,10 m (10 cm); lempeng tebal 2,0 cm meloloskan e^-0,2 = 81,9% berkas. Latihan: Berapa ketebalan target untuk meloloskan tepat 50% berkas? Jawaban: 0,10 ln(2) = 6,93 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam resonansi dan Regge poles sekilas. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang resonansi dan Regge poles sekilas") dan subbab berikutnya ("Sintesis sementara mengenai resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hamburan ganda (multiple scattering) dalam detektor tebal tidak dibahas rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem aturan emas Fermi untuk laju transisi terinduksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.1. Menutup Bab 2 dengan interferensi identitas Bab 2.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan aproksimasi linear 1 - n sigma x pada ketebalan x yang mendekati atau melampaui lambda_mfp.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai resonansi dan Regge poles sekilas</h3></summary>
-
+  <summary><h3>E. Hamburan Partikel Identik (Boson dan Fermion)</h3></summary>
+  <p><strong>Catatan:</strong> Simetrisasi f(theta) + f(pi - theta) dan antisimetrisasi</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian resonansi dan Regge poles sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok resonansi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan modifikasi cross section ketika proyektil dan target adalah partikel identik tak terbedakan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai resonansi dalam resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; kerangka kerja terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Interferensi dua amplitudo pada sudut theta dan pi - theta; aturan spin triplet/singlet untuk dua proton atau dua elektron.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Istilah penyusunnya — resonansi; regge poles sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam resonansi dan Regge poles sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>dsigma/dOmega = |f(theta) +/- f(pi - theta)|^2; tanda + untuk boson/spin singlet, - untuk fermion/spin triplet.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Tentukan simetri spin total; (2) tentukan simetri ruang (genap + atau ganjil -); (3) kuadratkan jumlah/selisih amplitudo.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada hamburan dua boson identik (tanpa spin) dengan f(theta) = 2,0 fm konstan, di theta = 90 derajat dsigma/dOmega = |2 + 2|^2 = 16 fm^2/sr (2 kali nilai klasik 8 fm^2/sr!). Latihan: Berapa dsigma/dOmega di theta = 90 derajat untuk dua fermion spin-sejajar (triplet)? Jawaban: |f - f|^2 = 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam resonansi dan Regge poles sekilas. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas statistik anyon dua dimensi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal resonansi dan Regge poles sekilas untuk dipakai pada bab berikutnya, "Keterkaitan cross section diferensial dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.1.2; Sakurai dan Napolitano (2020), Bab 7.7. Menuju arus probabilitas Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan cross section klasik |f(theta)|^2 + |f(pi - theta)|^2 untuk partikel identik tanpa suku interferensi.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Keterkaitan cross section diferensial dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Scattering Kuantum: Cross Section dan Partial Wave" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui besaran penentu dan hubungan dasar cross section diferensial; Salah tafsir yang lazim mengenai cross section diferensial; Pertanyaan terbuka terkait cross section diferensial; Sejarah singkat pemahaman tentang cross section diferensial. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan cross section diferensial dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Amplitudo Hamburan dan Teorema Optik</h2></summary>
+<p><strong>Catatan:</strong> Menghubungkan bagian imajiner amplitudo hamburan arah depan f(0) dengan cross section total.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar cross section diferensial</h3></summary>
-
+  <summary><h3>A. Kerapatan Arus Probabilitas dan Konservasi Fluks</h3></summary>
+  <p><strong>Catatan:</strong> Hukum kekekalan int J . dS = 0 pada bola r besar</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian keterkaitan cross section diferensial dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan cross section diferensial dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan cross section diferensial dengan bahasan lain di buku ini.</p>
-
+  <p>Membuktikan bahwa suku interferensi antara gelombang datang dan gelombang terhambur menghapus fluks di sudut depan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan cross section diferensial dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar cross section diferensial pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Dekomposisi J = J_in + J_out + J_int; evaluasi suku silang menggunakan metode fase stasioner.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cross section diferensial dipahami mengikuti pakem cabang Fisika Kuantum — QCD: kebebasan asimtotik dekat, kurungan warna jauh. Pembaca dikenalkan pada kosakata pokoknya — cross section diferensial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan cross section diferensial dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>J = (hbar / 2 mu i)(psi* grad psi - psi grad psi*) (m^-2 s^-1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cross section diferensial bertumpu pada pakem cabang ini: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cross section diferensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Masukkan psi_in + psi_sc ke definisi J; (2) hitung komponen radial J_r di bola r besar; (3) pastikan integral permukaan tertutup J_r r^2 dOmega = 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan cross section diferensial dengan bahasan lain di buku ini diambil kasus yang memuat cross section diferensial, lalu cross section diferensial dikerjakan mengikuti pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cross section diferensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cross section diferensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika gelombang datang menyumbang J_in = 1,0e8 m^-2 s^-1 dan fluks terhambur total setara sigma_tot = 4,0 b, fluks bayangan yang hilang tepat di arah theta = 0 harus bernilai 4,0e-20 s^-1. Latihan: Apa arti fisis jika int J . dS bernilai negatif? Jawaban: Terjadi penyerapan (absorpsi) oleh target.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan cross section diferensial dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Potensial kompleks optik absorptif dibahas singkat di Bab 9.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, cross section diferensial meletakkan bekal bagi seluruh rangkaian keterkaitan cross section diferensial dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai cross section diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan keterkaitan cross section diferensial dengan bahasan lain di buku ini dengan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.2; Shankar (1994), Bab 19.2. Mengantar Teorema Optik Bab 3.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada cross section diferensial, kekeliruan khas pembaca adalah tertukar antara cross section diferensial dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan suku interferensi J_int ketika menghitung fluks total pada bola besar.</p>
   </details>
-
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai cross section diferensial</h3></summary>
-
+  <summary><h3>B. Penurunan dan Makna Fisis Teorema Optik</h3></summary>
+  <p><strong>Catatan:</strong> sigma_tot = (4pi / k) Im[f(0)]</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian keterkaitan cross section diferensial dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan cross section diferensial dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan cross section diferensial dengan bahasan lain di buku ini.</p>
-
+  <p>Menghitung cross section total langsung dari bagian imajiner amplitudo hamburan maju.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai cross section diferensial dalam keterkaitan cross section diferensial dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Syarat unitaritas; mengapa partikel terhambur harus 'mencuri' fluks dari berkas datang tepat di theta = 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cross section diferensial, dibaca persis dalam pakem cabang Fisika Kuantum: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Istilah penyusunnya — cross section diferensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan cross section diferensial dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Im[f(0)] (m): bagian imajiner amplitudo arah theta = 0; k (m^-1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cross section diferensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cross section diferensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Hitung f(theta) pada theta = 0; (2) ambil bagian imajinernya Im[f(0)]; (3) kalikan dengan 4pi / k.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan cross section diferensial dengan bahasan lain di buku ini yang memuat cross section diferensial: diketahui dan ditanyakan ditulis lebih dulu, pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning diterapkan pada cross section diferensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cross section diferensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cross section diferensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk gelombang dengan k = 2,0 fm^-1 dan Im[f(0)] = 0,50 fm, Teorema Optik memberi sigma_tot = (4pi / 2,0)(0,50) = pi = 3,142 fm^2 = 31,4 mb. Latihan: Berapa Im[f(0)] jika sigma_tot = 40 mb (4,0 fm^2) pada k = 1,0 fm^-1? Jawaban: 4,0 / (4pi) = 0,318 fm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan cross section diferensial dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar cross section diferensial") dan subbab berikutnya ("Pertanyaan terbuka terkait cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya eksak untuk interaksi yang mempertahankan probabilitas (atau ditambah sigma_abs pada hamburan inelastik).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar cross section diferensial" sebagai bekal masuk; tanpa bekal itu, cross section diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait cross section diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem transmisi WKB antar dua titik balik klasik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.2.2; Sakurai dan Napolitano (2020), Bab 7.3. Menuju sifat analitik Bab 3.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cross section diferensial ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ketidakpastian bersumber dari komutator [x,p]=i h-bar); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengambil bagian riil Re[f(0)] atau modulus |f(0)| alih-alih Im[f(0)] pada Teorema Optik.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait cross section diferensial</h3></summary>
-
+  <summary><h3>C. Mengapa Aproksimasi Born Pertama Melanggar Teorema Optik</h3></summary>
+  <p><strong>Catatan:</strong> Kegagalan f_B1 bernilai riil murni</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian keterkaitan cross section diferensial dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cross section diferensial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menunjukkan keterbatasan intrinsik aproksimasi Born orde satu terhadap unitaritas.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait cross section diferensial dalam keterkaitan cross section diferensial dengan bahasan lain di buku ini</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; kerangka kerja terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Untuk potensial riil V(r), transformasi Fourier menghasilkan f_B1 riil sehingga Im[f_B1(0)] = 0 namun sigma_tot &gt; 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cross section diferensial dipahami mengikuti pakem cabang Fisika Kuantum — aturan emas Fermi untuk laju transisi terinduksi. Pembaca dikenalkan pada kosakata pokoknya — cross section diferensial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan cross section diferensial dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>f_B1(theta) (riil murni); koreksi orde dua f_B2 (memuat suku imajiner).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cross section diferensial bertumpu pada pakem cabang ini: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cross section diferensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Evaluasi f_B1(0) untuk potensial pusat riil; (2) amati Im[f_B1(0)] = 0; (3) bandingkan dengan hasil positif integral |f_B1|^2 dOmega.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan cross section diferensial dengan bahasan lain di buku ini diambil kasus yang memuat cross section diferensial, lalu cross section diferensial dikerjakan mengikuti pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cross section diferensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cross section diferensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika potensial Yukawa memberi f_B1(0) = -2,0 fm (riil murni), maka Im[f_B1(0)] = 0 meski sigma_tot dari integral |f_B1|^2 bernilai positif (misalnya 12 fm^2). Latihan: Orde Born minimal berapa yang memunculkan suku imajiner pertama? Jawaban: Orde kedua (Born kedua).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan cross section diferensial dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai cross section diferensial") dan subbab berikutnya ("Sejarah singkat pemahaman tentang cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rincian penurunan Born pertama dikaji pada Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai cross section diferensial" sebagai bekal masuk; tanpa bekal itu, cross section diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang cross section diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan keterkaitan cross section diferensial dengan bahasan lain di buku ini dengan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang cross section diferensial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian keterkaitan cross section diferensial dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cross section diferensial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang cross section diferensial dalam keterkaitan cross section diferensial dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; kerangka kerja terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cross section diferensial sebagaimana dirumuskan pakem cabang Fisika Kuantum: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Istilah penyusunnya — cross section diferensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan cross section diferensial dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cross section diferensial diringkas oleh pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cross section diferensial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cross section diferensial dari awal sampai akhir: rumusan soal, penerapan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning pada cross section diferensial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cross section diferensial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cross section diferensial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan cross section diferensial dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait cross section diferensial") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait cross section diferensial" sebagai bekal masuk; tanpa bekal itu, cross section diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan cross section diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cross section diferensial sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan cross section diferensial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian keterkaitan cross section diferensial dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cross section diferensial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan cross section diferensial dalam keterkaitan cross section diferensial dengan bahasan lain di buku ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cross section diferensial, dibaca persis dalam pakem cabang Fisika Kuantum: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Istilah penyusunnya — cross section diferensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan cross section diferensial dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cross section diferensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cross section diferensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan cross section diferensial dengan bahasan lain di buku ini yang memuat cross section diferensial: diketahui dan ditanyakan ditulis lebih dulu, pakem aturan emas Fermi untuk laju transisi terinduksi diterapkan pada cross section diferensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cross section diferensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cross section diferensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan cross section diferensial dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang cross section diferensial") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang cross section diferensial" sebagai bekal masuk; tanpa bekal itu, cross section diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam cross section diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.2. Berlanjut ke sifat simetri Bab 3.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cross section diferensial ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ketidakpastian bersumber dari komutator [x,p]=i h-bar); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menerapkan Teorema Optik pada f_B1 lalu keliru menyimpulkan sigma_tot bernilai nol.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam cross section diferensial</h3></summary>
-
+  <summary><h3>D. Sifat Simetri Waktu dan Resiprositas f(k', k) = f(-k, -k')</h3></summary>
+  <p><strong>Catatan:</strong> Prinsip invariansi pembalikan waktu</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian keterkaitan cross section diferensial dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cross section diferensial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghubungkan amplitudo hamburan dari arah k ke k' dengan proses kebalikannya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam cross section diferensial dalam keterkaitan cross section diferensial dengan bahasan lain di buku ini</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; dimensi hitung terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Invariansi rotasi untuk potensial sentral V(r) memaksa f hanya bergantung pada sudut apit theta.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cross section diferensial dipahami mengikuti pakem cabang Fisika Kuantum — dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Unsur istilah yang menyusunnya (cross section diferensial) diurai lebih dulu, sebab kekeliruan pada keterkaitan cross section diferensial dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Vektor gelombang datang k dan keluar k'; |k'| = |k| untuk hamburan elastik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cross section diferensial bertumpu pada pakem cabang ini: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cross section diferensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Periksa apakah potensial invarian rotasi; (2) terapkan operator pembalikan waktu; (3) simpulkan kesamaan cross section proses balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan cross section diferensial dengan bahasan lain di buku ini diambil kasus yang memuat cross section diferensial, lalu cross section diferensial dikerjakan mengikuti pakem transmisi WKB antar dua titik balik klasik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cross section diferensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cross section diferensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk potensial sentral pada E = 10 MeV, hamburan dari sudut 0 derajat ke 45 derajat memiliki |f| sama persis dengan hamburan dari 45 derajat ke 0 derajat. Latihan: Apakah hamburan oleh potensial tak sentral (dipol magnetik) bergantung pada sudut azimut phi? Jawaban: Ya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan cross section diferensial dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan cross section diferensial") dan subbab berikutnya ("Sintesis sementara mengenai cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hamburan dengan interaksi spin-orbit dibahas ringkas di Bab 17.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan cross section diferensial" sebagai bekal masuk; tanpa bekal itu, cross section diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai cross section diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan keterkaitan cross section diferensial dengan bahasan lain di buku ini dengan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.2. Menuju persamaan Lippmann-Schwinger Bab 4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap amplitudo hamburan f selalu simetris terhadap theta -&gt; pi - theta untuk partikel tak identik.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai cross section diferensial</h3></summary>
-
+  <summary><h3>E. Batas Unitaritas Parsial untuk Satu Nilai Momentum Sudut</h3></summary>
+  <p><strong>Catatan:</strong> Batas atas sigma_l &lt;= 4pi(2l+1)/k^2</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian keterkaitan cross section diferensial dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan cross section diferensial dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan cross section diferensial dengan bahasan lain di buku ini.</p>
-
+  <p>Menurunkan batas atas maksimum cross section dari setiap gelombang parsial l.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai cross section diferensial dalam keterkaitan cross section diferensial dengan bahasan lain di buku ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Hubungan |S_l| = 1 dan nilai maksimum sin^2(delta_l) = 1 saat pergeseran fase delta_l = pi/2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cross section diferensial, dibaca persis dalam pakem cabang Fisika Kuantum: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Pembaca dikenalkan pada kosakata pokoknya — cross section diferensial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan cross section diferensial dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>sigma_l (m^2); bilangan kuantum momentum sudut orbital l = 0, 1, 2, ...</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cross section diferensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cross section diferensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Tulis sigma_l = (4pi/k^2)(2l+1) sin^2(delta_l); (2) tetapkan sin^2(delta_l) = 1; (3) evaluasi batas unitaritas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan cross section diferensial dengan bahasan lain di buku ini yang memuat cross section diferensial: diketahui dan ditanyakan ditulis lebih dulu, pakem transmisi WKB antar dua titik balik klasik diterapkan pada cross section diferensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cross section diferensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cross section diferensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk gelombang-s (l = 0) dengan k = 1,0 fm^-1, batas unitaritas adalah 4pi = 12,57 fm^2 (125,7 mb). Latihan: Berapa batas unitaritas gelombang-p (l = 1) pada k = 1,0 fm^-1? Jawaban: 12pi = 37,70 fm^2 (377,0 mb).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan cross section diferensial dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Aplikasi batas unitaritas pada resonansi diulas di Bab 16.A.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam cross section diferensial" sebagai bekal masuk; tanpa bekal itu, cross section diferensial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan cross section diferensial dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar amplitudo scattering f(theta)". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.2.1. Membuka formalisme Lippmann-Schwinger Bab 4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan faktor degenerasi (2l + 1) saat menghitung batas unitaritas gelombang-p atau gelombang-d.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Pertanyaan terbuka seputar amplitudo scattering f(theta)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Scattering Kuantum: Cross Section dan Partial Wave" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui pengertian amplitudo scattering f(theta) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar amplitudo scattering f(theta); Penerapan amplitudo scattering f(theta) pada kasus nyata; Batas keabsahan dan kegagalan model amplitudo scattering f(theta). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar amplitudo scattering f(theta) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Persamaan Lippmann-Schwinger dan Fungsi Green</h2></summary>
+<p><strong>Catatan:</strong> Merumuskan persamaan integral hamburan sebagai alternatif persamaan diferensial Schrödinger.</p>
   <details>
-  <summary><h3>A. Pengertian amplitudo scattering f(theta) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Bentuk Operator Lippmann-Schwinger</h3></summary>
+  <p><strong>Catatan:</strong> |psi^(+)&gt; = |phi&gt; + G_0^(+) V |psi^(+)&gt;</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan amplitudo scattering f(theta) secara tepat dalam rangkaian pertanyaan terbuka seputar amplitudo scattering f(theta). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai amplitudo scattering f(theta) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menuliskan keadaan hamburan penuh secara formal menggunakan operator resolvent bebas.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian amplitudo scattering f(theta) dalam pertanyaan terbuka seputar amplitudo scattering f(theta)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; dimensi hitung terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Batas energi riil E + i epsilon agar memilih gelombang sferis keluar; perbedaan solusi masuk (-) dan keluar (+).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti amplitudo scattering f(theta) sebagaimana dirumuskan pakem cabang Fisika Kuantum: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Istilah penyusunnya — amplitudo scattering f(theta) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar amplitudo scattering f(theta). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>G_0^(+) = 1 / (E - H_0 + i epsilon); |phi&gt; adalah gelombang bidang bebas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur amplitudo scattering f(theta) diringkas oleh pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi amplitudo scattering f(theta) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Tulis (E - H_0)|psi&gt; = V|psi&gt;; (2) balik operator dengan menambahkan +i epsilon; (3) tambahkan solusi homogen |phi&gt;.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus amplitudo scattering f(theta) dari awal sampai akhir: rumusan soal, penerapan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal pada amplitudo scattering f(theta), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data amplitudo scattering f(theta) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang amplitudo scattering f(theta) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk parameter regulasi numerik epsilon = 1e-6 eV &lt;&lt; E = 10 eV, posisi kutub bergeser halus ke kuadran kompleks atas sehingga menjamin syarat radiasi keluar. Latihan: Tanda epsilon mana yang dipilih untuk gelombang sferis masuk? Jawaban: -i epsilon.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar amplitudo scattering f(theta). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar amplitudo scattering f(theta)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kalkulus kontur residu lanjut di luar kebutuhan fungsi Green 3D.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, amplitudo scattering f(theta) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar amplitudo scattering f(theta). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar amplitudo scattering f(theta)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil amplitudo scattering f(theta) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar amplitudo scattering f(theta)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan amplitudo scattering f(theta) secara tepat dalam rangkaian pertanyaan terbuka seputar amplitudo scattering f(theta). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai amplitudo scattering f(theta) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar amplitudo scattering f(theta)</li>
-    <li>Pokok hubungan dasar amplitudo scattering f(theta) pada subbab ini</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; dimensi hitung terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti amplitudo scattering f(theta) sebagaimana dirumuskan pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Pembaca dikenalkan pada kosakata pokoknya — amplitudo scattering f(theta) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar amplitudo scattering f(theta), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur amplitudo scattering f(theta) diringkas oleh pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi amplitudo scattering f(theta) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus amplitudo scattering f(theta) dari awal sampai akhir: rumusan soal, penerapan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning pada amplitudo scattering f(theta), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data amplitudo scattering f(theta) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang amplitudo scattering f(theta) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar amplitudo scattering f(theta). Ruang subbab sebelumnya ("Pengertian amplitudo scattering f(theta) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan amplitudo scattering f(theta) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian amplitudo scattering f(theta) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, amplitudo scattering f(theta) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan amplitudo scattering f(theta) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil amplitudo scattering f(theta) sebagai bahan mentahnya.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.2; Shankar (1994), Bab 19.3. Berlanjut ke fungsi Green 3D Bab 4.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada amplitudo scattering f(theta) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar amplitudo scattering f(theta). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membalik (E - H_0) tanpa +i epsilon sehingga solusi tercampur gelombang masuk dan keluar tak fisis.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan amplitudo scattering f(theta) pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Fungsi Green Helmholtz 3D Keluar</h3></summary>
+  <p><strong>Catatan:</strong> G_+(r, r') = -e^(i k |r - r'|) / (4pi |r - r'|)</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan amplitudo scattering f(theta) secara tepat dalam rangkaian pertanyaan terbuka seputar amplitudo scattering f(theta). Pada akhir subbab, pembaca sanggup membedakan amplitudo scattering f(theta) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar amplitudo scattering f(theta).</p>
-
+  <p>Menggunakan fungsi Green ruang koordinat untuk mengubah persamaan Schrödinger menjadi persamaan integral.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan amplitudo scattering f(theta) pada kasus nyata dalam pertanyaan terbuka seputar amplitudo scattering f(theta)</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; kerangka kerja terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Verifikasi (nabla^2 + k^2) G_+ = delta^3(r - r'); faktor 1/(4pi) dari fluks bola 3D.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: amplitudo scattering f(theta) dipahami mengikuti pakem cabang Fisika Kuantum — BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Istilah penyusunnya — amplitudo scattering f(theta) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar amplitudo scattering f(theta). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>G_+(r, r') (m^-1); vektor jarak |r - r'| (m).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada amplitudo scattering f(theta) bertumpu pada pakem cabang ini: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal amplitudo scattering f(theta) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Terapkan transformasi Fourier pada 1/(k^2 - q^2 + i epsilon); (2) tutup kontur di bidang atas; (3) hasilkan bentuk Yukawa kompleks e^(ikr)/r.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar amplitudo scattering f(theta) diambil kasus yang memuat amplitudo scattering f(theta), lalu amplitudo scattering f(theta) dikerjakan mengikuti pakem transmisi WKB antar dua titik balik klasik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data amplitudo scattering f(theta) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga amplitudo scattering f(theta) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada jarak |r - r'| = 2,0 fm dengan k = 1,0 fm^-1, besar modulus |G_+| = 1/(8pi) = 0,0398 fm^-1. Latihan: Berapa |G_+| jika jarak diperbesar menjadi 4,0 fm? Jawaban: 0,0199 fm^-1 (turun setengah).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar amplitudo scattering f(theta). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar amplitudo scattering f(theta)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model amplitudo scattering f(theta)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bentuk 1D dan 2D berada di luar fokus buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar amplitudo scattering f(theta)" sebagai bekal masuk; tanpa bekal itu, amplitudo scattering f(theta) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model amplitudo scattering f(theta)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar amplitudo scattering f(theta) dengan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.4.1; Sakurai dan Napolitano (2020), Bab 7.2. Menuju integral f(theta) Bab 4.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada amplitudo scattering f(theta), kekeliruan khas pembaca adalah tertukar antara amplitudo scattering f(theta) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Salah meletakkan tanda minus pada fungsi Green sehingga tanda f(theta) terbalik.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model amplitudo scattering f(theta)</h3></summary>
-
+  <summary><h3>C. Rumus Integral Eksak untuk Amplitudo Hamburan</h3></summary>
+  <p><strong>Catatan:</strong> f = -(mu / 2pi hbar^2) &lt;k'|V|psi^(+)&gt;</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan amplitudo scattering f(theta) secara tepat dalam rangkaian pertanyaan terbuka seputar amplitudo scattering f(theta). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok amplitudo scattering f(theta) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menurunkan representasi integral eksak amplitudo hamburan dari batas r &gt;&gt; r'.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar amplitudo scattering f(theta)</li>
-    <li>Pokok kegagalan model amplitudo scattering f(theta) pada subbab ini</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dimensi hitung terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Aproksimasi medan jauh |r - r'| ~ r - r_hat . r'; identifikasi vektor gelombang akhir k' = k r_hat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti amplitudo scattering f(theta) sebagaimana dirumuskan pakem cabang Fisika Kuantum: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Istilah penyusunnya — amplitudo scattering f(theta) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar amplitudo scattering f(theta). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>k' = k r_hat (m^-1); faktor skala -(mu / 2pi hbar^2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur amplitudo scattering f(theta) diringkas oleh pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi amplitudo scattering f(theta) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Ekspansikan |r - r'| pada eksponen sampai orde pertama; (2) ambil r di penyebut; (3) pisahkan koefisien e^(ikr)/r sebagai f(k', k).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus amplitudo scattering f(theta) dari awal sampai akhir: rumusan soal, penerapan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal pada amplitudo scattering f(theta), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data amplitudo scattering f(theta) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang amplitudo scattering f(theta) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk elektron (2m/hbar^2 = 0,2625 eV^-1 A^-2), koefisien -(mu/2pi hbar^2) bernilai -0,0209 eV^-1 A^-2. Latihan: Apa tanda amplitudo f untuk potensial tolak V &gt; 0 di orde pertama? Jawaban: Negatif (karena minus di depan integral).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar amplitudo scattering f(theta). Ruang subbab sebelumnya ("Penerapan amplitudo scattering f(theta) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai amplitudo scattering f(theta)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penggantian |psi^(+)&gt; dengan |phi&gt; dibahas sebagai aproksimasi Born di Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan amplitudo scattering f(theta) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, amplitudo scattering f(theta) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai amplitudo scattering f(theta)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil amplitudo scattering f(theta) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai amplitudo scattering f(theta)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan amplitudo scattering f(theta) secara tepat dalam rangkaian pertanyaan terbuka seputar amplitudo scattering f(theta). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil amplitudo scattering f(theta) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai amplitudo scattering f(theta) dalam pertanyaan terbuka seputar amplitudo scattering f(theta)</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; kerangka kerja terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti amplitudo scattering f(theta) sebagaimana dirumuskan pakem cabang Fisika Kuantum: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Unsur istilah yang menyusunnya (amplitudo scattering f(theta)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar amplitudo scattering f(theta) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur amplitudo scattering f(theta) diringkas oleh pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi amplitudo scattering f(theta) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus amplitudo scattering f(theta) dari awal sampai akhir: rumusan soal, penerapan pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 pada amplitudo scattering f(theta), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data amplitudo scattering f(theta) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang amplitudo scattering f(theta) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar amplitudo scattering f(theta) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model amplitudo scattering f(theta)") dan subbab berikutnya ("Pertanyaan terbuka terkait amplitudo scattering f(theta)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model amplitudo scattering f(theta)" sebagai bekal masuk; tanpa bekal itu, amplitudo scattering f(theta) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait amplitudo scattering f(theta)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem transmisi WKB antar dua titik balik klasik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil amplitudo scattering f(theta) sebagai bahan mentahnya.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.4.1; Sakurai dan Napolitano (2020), Bab 7.2. Menuju matriks-T Bab 4.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada amplitudo scattering f(theta) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar amplitudo scattering f(theta). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Shor mereduksi faktorisasi ke pencarian periode via QFT, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira rumus -(mu/2pi hbar^2) int e^(-ik'.r') V(r') psi(r') d^3r' sudah merupakan aproksimasi, padahal masih eksak bila psi eksak.</p>
   </details>
-
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait amplitudo scattering f(theta)</h3></summary>
-
+  <summary><h3>D. Matriks Transisi T dan Deret Iterasi Born</h3></summary>
+  <p><strong>Catatan:</strong> Persamaan T = V + V G_0^+ T</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan amplitudo scattering f(theta) secara tepat dalam rangkaian pertanyaan terbuka seputar amplitudo scattering f(theta). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok amplitudo scattering f(theta) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghubungkan amplitudo hamburan langsung dengan elemen matriks transisi on-shell.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait amplitudo scattering f(theta) dalam pertanyaan terbuka seputar amplitudo scattering f(theta)</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; kerangka kerja terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Iterasi berulang menghasilkan deret Born V + V G_0 V + V G_0 V G_0 V + ...; interpretasi tumbukan jamak.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: amplitudo scattering f(theta) dipahami mengikuti pakem cabang Fisika Kuantum — pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Istilah penyusunnya — amplitudo scattering f(theta) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar amplitudo scattering f(theta). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Operator T (J atau eV); syarat on-shell |k'| = |k|.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada amplitudo scattering f(theta) bertumpu pada pakem cabang ini: Shor mereduksi faktorisasi ke pencarian periode via QFT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal amplitudo scattering f(theta) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Definisikan T|phi&gt; = V|psi^(+)&gt;; (2) substitusikan ke persamaan Lippmann-Schwinger; (3) uraikan iterasi orde 1, 2, dan seterusnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar amplitudo scattering f(theta) diambil kasus yang memuat amplitudo scattering f(theta), lalu amplitudo scattering f(theta) dikerjakan mengikuti pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data amplitudo scattering f(theta) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga amplitudo scattering f(theta) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Bila suku koreksi rasio |T_2 / T_1| = 0,10, maka galat pemotongan deret di orde pertama sekitar 10% pada amplitudo. Latihan: Jika rasio |T_2 / T_1| = 1,2, apakah deret Born konvergen? Jawaban: Tidak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar amplitudo scattering f(theta). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai amplitudo scattering f(theta)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan amplitudo scattering f(theta)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Teori matriks-T off-shell penuh dibahas di fisika nuklir lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai amplitudo scattering f(theta)" sebagai bekal masuk; tanpa bekal itu, amplitudo scattering f(theta) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan amplitudo scattering f(theta)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar amplitudo scattering f(theta) dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan amplitudo scattering f(theta)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan amplitudo scattering f(theta) secara tepat dalam rangkaian pertanyaan terbuka seputar amplitudo scattering f(theta). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok amplitudo scattering f(theta) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan amplitudo scattering f(theta) dalam pertanyaan terbuka seputar amplitudo scattering f(theta)</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah amplitudo scattering f(theta), dibaca persis dalam pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Unsur istilah yang menyusunnya (amplitudo scattering f(theta)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar amplitudo scattering f(theta) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks amplitudo scattering f(theta).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada amplitudo scattering f(theta), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar amplitudo scattering f(theta) yang memuat amplitudo scattering f(theta): diketahui dan ditanyakan ditulis lebih dulu, pakem transmisi WKB antar dua titik balik klasik diterapkan pada amplitudo scattering f(theta) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada amplitudo scattering f(theta) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada amplitudo scattering f(theta), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar amplitudo scattering f(theta). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait amplitudo scattering f(theta)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait amplitudo scattering f(theta)" sebagai bekal masuk; tanpa bekal itu, amplitudo scattering f(theta) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar amplitudo scattering f(theta) untuk dipakai pada bab berikutnya, "Pendalaman: partial wave analysis". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.2. Menuju syarat gelombang bidang Bab 4.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada amplitudo scattering f(theta) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga Goldstone diserap menjadi massa longitudinal W dan Z); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggunakan deret Born untuk potensial sumur dalam yang memiliki keadaan terikat energi rendah.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Perbandingan Metode Gelombang Parsial vs Born</h3></summary>
+  <p><strong>Catatan:</strong> Matriks pemilihan metode berdasar k a dan V_0</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menetapkan pedoman keputusan cepat memilih metode paling efisien untuk suatu soal hamburan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kriteria k a &lt;&lt; 1 (gelombang-s dominan); k a &gt;&gt; 1 dan V_0 &lt;&lt; E (Born); potensial bola berlapis (partial wave).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Parameter jangkauan a (m); energi kinetik E; kedalaman potensial V_0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Hitung k a; (2) periksa rasio V_0 / E; (3) pilih partial wave jika hanya sedikit l yang aktif, atau Born jika V_0/E kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Hamburan neutron lambat (1 eV) pada inti radius 5 fm memiliki k a ~ 1,1e-3 &lt;&lt; 1 sehingga cukup 1 suku gelombang-s (l = 0). Latihan: Metode mana yang paling cocok untuk hamburan elektron 1 keV pada atom hidrogen? Jawaban: Aproksimasi Born.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup metode eikonal energi ultra-tinggi secara rinci.</p>
+  <h4>Keterkaitan</h4>
+  <p>Griffiths dan Schroeter (2018), Bab 10.2 dan Bab 10.4. Menutup Bab 4 sebelum masuk ke gelombang bola Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung 50 suku gelombang parsial untuk potensial lemah energi tinggi yang selesai dalam satu baris Born.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 5: Pendalaman: partial wave analysis</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Scattering Kuantum: Cross Section dan Partial Wave" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui besaran penentu dan hubungan dasar partial wave analysis; Mekanisme partial wave analysis langkah demi langkah; Penerapan partial wave analysis pada kasus nyata; Batas keabsahan dan kegagalan model partial wave analysis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: partial wave analysis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Koordinat Bola, Fungsi Bessel, dan Gelombang Bidang</h2></summary>
+<p><strong>Catatan:</strong> Menyiapkan perkakas matematis ekspansi gelombang bidang ke dalam gelombang parsial.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar partial wave analysis</h3></summary>
-
+  <summary><h3>A. Persamaan Schrödinger Radial Bebas</h3></summary>
+  <p><strong>Catatan:</strong> Solusi fungsi Bessel sferis j_l(kr) dan Neumann n_l(kr)</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan partial wave analysis secara tepat dalam rangkaian pendalaman: partial wave analysis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil partial wave analysis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menyelesaikan persamaan radial energi positif E &gt; 0 di daerah bebas potensial V = 0.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: partial wave analysis</li>
-    <li>Pokok hubungan dasar partial wave analysis pada subbab ini</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; kerangka kerja terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Bentuk radial u_l(r) = r R_l(r); syarat keteraturan di titik asal membuang n_l(kr).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: partial wave analysis dipahami mengikuti pakem cabang Fisika Kuantum — g-2 elektron menguji QED lewat 1/alfa=137,035999710. Pembaca dikenalkan pada kosakata pokoknya — partial wave analysis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: partial wave analysis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>j_l(kr) (teratur di r = 0); n_l(kr) (singular di r = 0); k = sqrt(2 mu E)/hbar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada partial wave analysis bertumpu pada pakem cabang ini: transmisi WKB antar dua titik balik klasik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal partial wave analysis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Tulis u_l'' + [k^2 - l(l+1)/r^2] u_l = 0; (2) identifikasi solusi linear A_l r j_l(kr) + B_l r n_l(kr); (3) pilih B_l = 0 jika titik asal termasuk domain.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: partial wave analysis diambil kasus yang memuat partial wave analysis, lalu partial wave analysis dikerjakan mengikuti pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data partial wave analysis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga partial wave analysis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk l = 0, j_0(x) = sin(x)/x dan n_0(x) = -cos(x)/x; pada x = pi/2, j_0 = 0,6366 dan n_0 = 0. Latihan: Berapa nilai batas j_0(x) saat x -&gt; 0? Jawaban: 1,0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: partial wave analysis dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme partial wave analysis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukti relasi rekurensi Bessel berada di cabang Matematika Fisika.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, partial wave analysis meletakkan bekal bagi seluruh rangkaian pendalaman: partial wave analysis. Ke depan, hasilnya diteruskan ke "Mekanisme partial wave analysis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan pendalaman: partial wave analysis dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 4.1.3 dan Bab 10.2.1. Berlanjut ke Hankel Bab 5.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada partial wave analysis, kekeliruan khas pembaca adalah tertukar antara partial wave analysis dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membuang fungsi Neumann n_l(kr) di daerah LUAR potensial r &gt; a, padahal n_l sah dan esensial di r &gt; a.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme partial wave analysis langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Fungsi Hankel Sferis h_l^(1) dan h_l^(2)</h3></summary>
+  <p><strong>Catatan:</strong> Kombinasi gelombang keluar dan masuk</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan partial wave analysis secara tepat dalam rangkaian pendalaman: partial wave analysis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok partial wave analysis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menguraikan gelombang sferis keluar dan masuk per momentum sudut l.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme partial wave analysis langkah demi langkah dalam pendalaman: partial wave analysis</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; kerangka kerja terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Definisi h_l^(1) = j_l + i n_l dan h_l^(2) = j_l - i n_l; bentuk asimtotik r -&gt; tak hingga.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti partial wave analysis sebagaimana dirumuskan pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Pembaca dikenalkan pada kosakata pokoknya — partial wave analysis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: partial wave analysis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>h_l^(1)(kr) ~ (-i)^(l+1) e^(i kr) / (kr); h_l^(2)(kr) ~ i^(l+1) e^(-i kr) / (kr).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur partial wave analysis diringkas oleh pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi partial wave analysis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Gabungkan j_l dan i n_l; (2) ambil limit kr &gt;&gt; l^2; (3) identifikasi tanda +ikr sebagai gelombang keluar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus partial wave analysis dari awal sampai akhir: rumusan soal, penerapan pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 pada partial wave analysis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data partial wave analysis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang partial wave analysis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk l = 0, h_0^(1)(x) = -i e^(ix)/x sehingga besarnya selalu tepat 1/x untuk semua x &gt; 0. Latihan: Berapa bentuk eksak h_0^(2)(x)? Jawaban: i e^(-ix)/x.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: partial wave analysis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar partial wave analysis") dan subbab berikutnya ("Penerapan partial wave analysis pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas fungsi Hankel termodifikasi untuk energi negatif.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar partial wave analysis" sebagai bekal masuk; tanpa bekal itu, partial wave analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan partial wave analysis pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem Shor mereduksi faktorisasi ke pencarian periode via QFT; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil partial wave analysis sebagai bahan mentahnya.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.2.1; Sakurai dan Napolitano (2020), Bab 7.5. Menuju ekspansi Rayleigh Bab 5.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada partial wave analysis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: partial wave analysis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Tertukar antara h_l^(1) (gelombang keluar) dan h_l^(2) (gelombang masuk).</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan partial wave analysis pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Rumus Ekspansi Rayleigh Gelombang Bidang</h3></summary>
+  <p><strong>Catatan:</strong> e^(i k z) = sum (2l+1) i^l j_l(kr) P_l(cos theta)</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan partial wave analysis secara tepat dalam rangkaian pendalaman: partial wave analysis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil partial wave analysis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menguraikan gelombang datang bidang menjadi superposisi seluruh gelombang parsial l.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan partial wave analysis pada kasus nyata dalam pendalaman: partial wave analysis</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; kerangka kerja terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Peran polinomial Legendre P_l(cos theta); faktor ortogonalitas int P_l P_l' d(cos theta) = 2/(2l+1) delta_ll'.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: partial wave analysis dipahami mengikuti pakem cabang Fisika Kuantum — qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Unsur istilah yang menyusunnya (partial wave analysis) diurai lebih dulu, sebab kekeliruan pada pendalaman: partial wave analysis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>P_0(x) = 1; P_1(x) = x; P_2(x) = (3x^2 - 1)/2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada partial wave analysis bertumpu pada pakem cabang ini: transmisi WKB antar dua titik balik klasik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal partial wave analysis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Tulis e^(i k r cos theta) dalam deret P_l; (2) gunakan sifat ortogonalitas untuk mencari koefisien; (3) dapatkan faktor (2l+1) i^l j_l(kr).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: partial wave analysis diambil kasus yang memuat partial wave analysis, lalu partial wave analysis dikerjakan mengikuti pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data partial wave analysis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga partial wave analysis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada titik asal r = 0, semua j_l(0) = 0 kecuali j_0(0) = 1 sehingga deret menghasilkan 1 x 1 x 1 = 1 = e^0. Latihan: Berapa nilai P_2(cos theta) saat theta = 90 derajat? Jawaban: -0,5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: partial wave analysis. Ruang subbab sebelumnya ("Mekanisme partial wave analysis langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model partial wave analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembuktian lengkap ortogonalitas polinomial Legendre merujuk Matematika Fisika.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme partial wave analysis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, partial wave analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model partial wave analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan pendalaman: partial wave analysis dengan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.2.1; Sakurai dan Napolitano (2020), Bab 7.5. Menuju jumlah suku aktif Bab 5.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada partial wave analysis, kekeliruan khas pembaca adalah tertukar antara partial wave analysis dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Lupa mengalikan faktor fase i^l pada setiap suku ekspansi Rayleigh.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model partial wave analysis</h3></summary>
-
+  <summary><h3>D. Estimasi Jumlah Gelombang Parsial Aktif l_max ~ k a</h3></summary>
+  <p><strong>Catatan:</strong> Argumen klasik momentum sudut L = b p</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan partial wave analysis secara tepat dalam rangkaian pendalaman: partial wave analysis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil partial wave analysis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memperkirakan batas potong jumlah suku l yang diperlukan dalam perhitungan numerik hamburan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: partial wave analysis</li>
-    <li>Pokok kegagalan model partial wave analysis pada subbab ini</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; kerangka kerja terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Kaitan L = hbar sqrt(l(l+1)) &lt;= hbar k a; peluruhan cepat j_l(ka) ~ (ka)^l / (2l+1)!! untuk l &gt;&gt; ka.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti partial wave analysis sebagaimana dirumuskan pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Unsur istilah yang menyusunnya (partial wave analysis) diurai lebih dulu, sebab kekeliruan pada pendalaman: partial wave analysis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Jangkauan potensial a (m); bilangan gelombang k (m^-1); l_max ~ floor(k a) + 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur partial wave analysis diringkas oleh pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi partial wave analysis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Hitung parameter tak berdimensi k a; (2) tentukan l_max = k a; (3) periksa apakah suku l_max + 1 sudah dapat diabaikan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus partial wave analysis dari awal sampai akhir: rumusan soal, penerapan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z pada partial wave analysis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data partial wave analysis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang partial wave analysis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Jika k a = 0,20, maka suku l = 1 hanya sebanding (0,2)^2 = 0,04 dibanding l = 0 sehingga cukup l = 0 saja; jika k a = 5, diperlukan sekitar l = 0 sampai 6. Latihan: Berapa taksiran l_max untuk k = 2 fm^-1 dan a = 3 fm? Jawaban: Sekitar 6.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: partial wave analysis. Ruang subbab sebelumnya ("Penerapan partial wave analysis pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang partial wave analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Potensial berekor panjang seperti Coulomb memerlukan jumlah l tak hingga.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan partial wave analysis pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, partial wave analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang partial wave analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil partial wave analysis sebagai bahan mentahnya.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.5; Shankar (1994), Bab 19.5. Menuju penghalang sentrifugal Bab 5.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil l_max = 0 saat parameter k a sudah mencapai 2 atau lebih.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang partial wave analysis</h3></summary>
-
+  <summary><h3>E. Peran Penghalang Sentrifugal pada l &gt;= 1</h3></summary>
+  <p><strong>Catatan:</strong> Menahan gelombang parsial tinggi menembus inti</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan partial wave analysis secara tepat dalam rangkaian pendalaman: partial wave analysis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil partial wave analysis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan secara fisis mengapa potensial berjangkauan pendek hanya dirasakan oleh l kecil pada energi rendah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang partial wave analysis dalam pendalaman: partial wave analysis</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; dimensi hitung terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Potensial efektif V_eff = V(r) + hbar^2 l(l+1)/(2 mu r^2); titik balik klasik r_t ~ l / k.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah partial wave analysis, dibaca persis dalam pakem cabang Fisika Kuantum: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Istilah penyusunnya — partial wave analysis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: partial wave analysis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>hbar^2 l(l+1)/(2 mu r^2) (J atau eV); radius jangkauan a.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks partial wave analysis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada partial wave analysis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Evaluasi tinggi penghalang sentrifugal di r = a; (2) bandingkan dengan energi datang E; (3) jika E &lt;&lt; V_cent(a), pergeseran fase delta_l mendekati nol.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: partial wave analysis yang memuat partial wave analysis: diketahui dan ditanyakan ditulis lebih dulu, pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh diterapkan pada partial wave analysis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada partial wave analysis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada partial wave analysis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk elektron l = 1 pada a = 0,1 nm, tinggi penghalang sentrifugal hbar^2/(mu a^2) = 7,62 eV; jika E = 0,05 eV &lt;&lt; 7,62 eV, hamburan gelombang-p tertekan kuat. Latihan: Berapa tinggi penghalang di a = 0,1 nm untuk l = 2? Jawaban: 3 x 7,62 = 22,9 eV.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: partial wave analysis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model partial wave analysis") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam partial wave analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Efek terowongan resonansi melintasi penghalang sentrifugal dibahas di Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model partial wave analysis" sebagai bekal masuk; tanpa bekal itu, partial wave analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam partial wave analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.2.1. Menutup Blok I sebelum masuk ke analisis gelombang parsial Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira gelombang-s (l = 0) juga mengalami penghalang sentrifugal padahal l(l+1) = 0.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam partial wave analysis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan partial wave analysis secara tepat dalam rangkaian pendalaman: partial wave analysis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil partial wave analysis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam partial wave analysis dalam pendalaman: partial wave analysis</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; kerangka kerja terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: partial wave analysis dipahami mengikuti pakem cabang Fisika Kuantum — tiga Goldstone diserap menjadi massa longitudinal W dan Z. Pembaca dikenalkan pada kosakata pokoknya — partial wave analysis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: partial wave analysis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada partial wave analysis bertumpu pada pakem cabang ini: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal partial wave analysis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: partial wave analysis diambil kasus yang memuat partial wave analysis, lalu partial wave analysis dikerjakan mengikuti pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data partial wave analysis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga partial wave analysis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: partial wave analysis. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang partial wave analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang partial wave analysis" sebagai bekal masuk; tanpa bekal itu, partial wave analysis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: partial wave analysis untuk dipakai pada bab berikutnya, "Studi kasus: partial wave analysis pada sistem nyata". Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan pendalaman: partial wave analysis dengan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Studi kasus: partial wave analysis pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Scattering Kuantum: Cross Section dan Partial Wave" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui mekanisme partial wave analysis langkah demi langkah; Bukti, data, dan contoh pendukung partial wave analysis; Penerapan partial wave analysis pada kasus nyata; Salah tafsir yang lazim mengenai partial wave analysis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: partial wave analysis pada sistem nyata sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Formalisme Analisis Gelombang Parsial (Partial Wave)</h2></summary>
+<p><strong>Catatan:</strong> Menghubungkan amplitudo hamburan f(theta) dengan koefisien gelombang parsial a_l.</p>
   <details>
-  <summary><h3>A. Mekanisme partial wave analysis langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Dekomposisi Amplitudo Hamburan f(theta)</h3></summary>
+  <p><strong>Catatan:</strong> Deret f(theta) = sum (2l+1) a_l P_l(cos theta)</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan partial wave analysis secara tepat dalam rangkaian studi kasus: partial wave analysis pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai partial wave analysis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menuliskan solusi asimtotik lengkap sebagai jumlah gelombang bidang datang dan gelombang parsial keluar.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme partial wave analysis langkah demi langkah dalam studi kasus: partial wave analysis pada sistem nyata</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Hubungan antara amplitudo parsial a_l dan koefisien h_l^(1); penguraian sudut theta ke polinomial Legendre.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti partial wave analysis sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (partial wave analysis) diurai lebih dulu, sebab kekeliruan pada studi kasus: partial wave analysis pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>a_l = f_l (m): amplitudo gelombang parsial ke-l.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur partial wave analysis diringkas oleh pakem cabang berikut: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi partial wave analysis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Substitusi ekspansi Rayleigh ke bentuk asimtotik psi; (2) samakan koefisien e^(ikr)/r untuk tiap l; (3) identifikasi a_l = (S_l - 1)/(2 i k).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus partial wave analysis dari awal sampai akhir: rumusan soal, penerapan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 pada partial wave analysis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data partial wave analysis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang partial wave analysis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Jika hanya gelombang-s dan gelombang-p yang aktif (k = 1 fm^-1, a_0 = 0,5i fm, a_1 = 0,2i fm), maka f(0) = 0,5i + 3(0,2i) = 1,1i fm. Latihan: Hitung f(180 derajat) pada contoh sama (P_1(-1) = -1). Jawaban: 0,5i - 0,6i = -0,1i fm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: partial wave analysis pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung partial wave analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Terbatas pada potensial sentral elastik simetri azimut.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, partial wave analysis meletakkan bekal bagi seluruh rangkaian studi kasus: partial wave analysis pada sistem nyata. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung partial wave analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem aturan emas Fermi untuk laju transisi terinduksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil partial wave analysis sebagai bahan mentahnya.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.2.1; Sakurai dan Napolitano (2020), Bab 7.5. Berlanjut ke matriks-S Bab 6.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada partial wave analysis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: partial wave analysis pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa mengalikan faktor (2l + 1) saat menjumlahkan kontribusi gelombang parsial ke f(theta).</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung partial wave analysis</h3></summary>
-
+  <summary><h3>B. Elemen Matriks-S dan Syarat Unitaritas |S_l| = 1</h3></summary>
+  <p><strong>Catatan:</strong> Hubungan S_l = e^(2 i delta_l)</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan partial wave analysis secara tepat dalam rangkaian studi kasus: partial wave analysis pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai partial wave analysis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membuktikan bahwa kekekalan fluks di tiap gelombang parsial memaksa amplitudo keluar sama besar dengan masuk.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: partial wave analysis pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung partial wave analysis pada subbab ini</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; kerangka kerja terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Definisi S_l sebagai rasio koefisien gelombang keluar terhadap gelombang masuk; representasi fase 2 delta_l.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah partial wave analysis, dibaca persis dalam pakem cabang Fisika Kuantum: aturan emas Fermi untuk laju transisi terinduksi. Unsur istilah yang menyusunnya (partial wave analysis) diurai lebih dulu, sebab kekeliruan pada studi kasus: partial wave analysis pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>S_l = e^(2 i delta_l) (tak berdimensi); delta_l (rad): pergeseran fase ke-l.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks partial wave analysis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada partial wave analysis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Ubah e^(ikr) dan e^(-ikr) ke bentuk masuk/keluar; (2) tetapkan |S_l| = 1 untuk hamburan elastik; (3) nyatakan f_l = e^(i delta_l) sin(delta_l) / k.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: partial wave analysis pada sistem nyata yang memuat partial wave analysis: diketahui dan ditanyakan ditulis lebih dulu, pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% diterapkan pada partial wave analysis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada partial wave analysis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada partial wave analysis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk delta_0 = pi/4 (45 derajat), S_0 = e^(i pi/2) = i dan f_0 = (1/k)(0,707 + 0,707i)(0,707) = (0,5 + 0,5i)/k. Latihan: Berapa nilai S_l bila tidak ada potensial (delta_l = 0)? Jawaban: 1,0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: partial wave analysis pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme partial wave analysis langkah demi langkah") dan subbab berikutnya ("Penerapan partial wave analysis pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bila ada absorpsi inelastik, |S_l| &lt; 1 (dibahas di Bab 9.D).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme partial wave analysis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, partial wave analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan partial wave analysis pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan partial wave analysis pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan partial wave analysis secara tepat dalam rangkaian studi kasus: partial wave analysis pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil partial wave analysis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan partial wave analysis pada kasus nyata dalam studi kasus: partial wave analysis pada sistem nyata</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dimensi hitung terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: partial wave analysis dipahami mengikuti pakem cabang Fisika Kuantum — transmisi WKB antar dua titik balik klasik. Unsur istilah yang menyusunnya (partial wave analysis) diurai lebih dulu, sebab kekeliruan pada studi kasus: partial wave analysis pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada partial wave analysis bertumpu pada pakem cabang ini: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal partial wave analysis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: partial wave analysis pada sistem nyata diambil kasus yang memuat partial wave analysis, lalu partial wave analysis dikerjakan mengikuti pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data partial wave analysis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga partial wave analysis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: partial wave analysis pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung partial wave analysis") dan subbab berikutnya ("Salah tafsir yang lazim mengenai partial wave analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung partial wave analysis" sebagai bekal masuk; tanpa bekal itu, partial wave analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai partial wave analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan studi kasus: partial wave analysis pada sistem nyata dengan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.5; Shankar (1994), Bab 19.5. Menuju sigma_tot Bab 6.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada partial wave analysis, kekeliruan khas pembaca adalah tertukar antara partial wave analysis dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menulis S_l = e^(i delta_l) tanpa faktor 2 di dalam eksponen.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai partial wave analysis</h3></summary>
-
+  <summary><h3>C. Rumus Cross Section Total dari Pergeseran Fase</h3></summary>
+  <p><strong>Catatan:</strong> sigma_tot = (4pi/k^2) sum (2l+1) sin^2(delta_l)</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan partial wave analysis secara tepat dalam rangkaian studi kasus: partial wave analysis pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil partial wave analysis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung sigma_tot secara langsung dari daftar pergeseran fase tanpa melakukan integrasi sudut.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai partial wave analysis dalam studi kasus: partial wave analysis pada sistem nyata</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; kerangka kerja terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Aplikasi ortogonalitas Legendre saat mengintegralkan |f(theta)|^2; penjumlahan tak koheren antar nilai l.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti partial wave analysis sebagaimana dirumuskan pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Unsur istilah yang menyusunnya (partial wave analysis) diurai lebih dulu, sebab kekeliruan pada studi kasus: partial wave analysis pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>sigma_tot (m^2); faktor (2l+1) degenerasi azimut; sin^2(delta_l).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur partial wave analysis diringkas oleh pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi partial wave analysis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Hitung delta_l untuk l = 0 sampai l_max; (2) kuadratkan sin(delta_l); (3) kalikan (2l+1) lalu jumlahkan dan kalikan 4pi/k^2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus partial wave analysis dari awal sampai akhir: rumusan soal, penerapan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning pada partial wave analysis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data partial wave analysis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang partial wave analysis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Bila k = 1,0 fm^-1, delta_0 = 30 derajat (sin^2 = 0,25), dan delta_1 = 10 derajat (sin^2 = 0,0302), maka sigma_tot = 4pi [1(0,25) + 3(0,0302)] = 4,28 fm^2 = 42,8 mb. Latihan: Berapa sigma_tot jika delta_0 = 90 derajat dan l &gt;= 1 nol? Jawaban: 4pi fm^2 = 125,7 mb.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: partial wave analysis pada sistem nyata. Ruang subbab sebelumnya ("Penerapan partial wave analysis pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam partial wave analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Interferensi antar-l tetap muncul pada dsigma/dOmega meski hilang pada sigma_tot.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan partial wave analysis pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, partial wave analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam partial wave analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem aturan emas Fermi untuk laju transisi terinduksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil partial wave analysis sebagai bahan mentahnya.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.2.1; Sakurai dan Napolitano (2020), Bab 7.5. Menuju dsigma/dOmega Bab 6.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada partial wave analysis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: partial wave analysis pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira cross section diferensial juga dapat dijumlahkan tanpa suku silang interferensi antar l.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam partial wave analysis</h3></summary>
-
+  <summary><h3>D. Interferensi Antar Gelombang Parsial pada dsigma/dOmega</h3></summary>
+  <p><strong>Catatan:</strong> Asimetri depan-belakang dari suku s-p</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan partial wave analysis secara tepat dalam rangkaian studi kasus: partial wave analysis pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai partial wave analysis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menganalisis bagaimana interferensi gelombang-s dan gelombang-p memicu ketidaksimetrian sudut maju vs mundur.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam partial wave analysis dalam studi kasus: partial wave analysis pada sistem nyata</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; kerangka kerja terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Ekspansi |f_0 + 3 f_1 cos(theta)|^2; munculnya suku silang cos(delta_0 - delta_1) cos(theta).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: partial wave analysis dipahami mengikuti pakem cabang Fisika Kuantum — aturan emas Fermi untuk laju transisi terinduksi. Istilah penyusunnya — partial wave analysis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: partial wave analysis pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Suku interferensi 6 |f_0| |f_1| cos(delta_0 - delta_1) cos(theta).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada partial wave analysis bertumpu pada pakem cabang ini: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal partial wave analysis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Tulis f(theta) = f_0 + 3 f_1 cos(theta); (2) hitung kuadrat modulus f f*; (3) evaluasi rasio dsigma(0)/dsigma(pi).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: partial wave analysis pada sistem nyata diambil kasus yang memuat partial wave analysis, lalu partial wave analysis dikerjakan mengikuti pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data partial wave analysis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga partial wave analysis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika k = 1 fm^-1, delta_0 = 45 derajat, delta_1 = 15 derajat, maka f_0 = 0,5+0,5i dan 3 f_1 = 0,75 cos(15)e^(15i) = ... (suku maju lebih besar dari mundur). Latihan: Jika hanya ada gelombang-s (l=0), bagaimana distribusi sudutnya? Jawaban: Isotropik sempurna di semua theta.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: partial wave analysis pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai partial wave analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas interferensi orde tinggi s-d-f secara panjang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai partial wave analysis" sebagai bekal masuk; tanpa bekal itu, partial wave analysis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: partial wave analysis pada sistem nyata untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang amplitudo scattering f(theta)". Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan studi kasus: partial wave analysis pada sistem nyata dengan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.2.2; Sakurai dan Napolitano (2020), Bab 7.5. Menuju verifikasi Teorema Optik Bab 6.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengharapkan puncak maju selalu lebih besar tanpa memeriksa tanda cos(delta_0 - delta_1).</p>
   </details>
-
+  <details>
+  <summary><h3>E. Verifikasi Teorema Optik dalam Bahasa Gelombang Parsial</h3></summary>
+  <p><strong>Catatan:</strong> Kesesuaian eksak Im[f(0)] dan sigma_tot</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan bahwa representasi pergeseran fase secara otomatis memenuhi Teorema Optik pada setiap nilai l.</p>
+  <h4>Poin bahasan</h4>
+  <p>Identitas Im[e^(i delta_l) sin(delta_l)] = sin^2(delta_l); P_l(1) = 1.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Im[f(0)] = (1/k) sum (2l+1) sin^2(delta_l).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Evaluasi f(0) dengan menetapkan P_l(1) = 1; (2) ambil bagian imajiner tiap suku; (3) kalikan 4pi/k untuk memperoleh kembali sigma_tot.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk delta_0 = pi/3 (sin^2 = 0,75) pada k = 2 fm^-1, Im[f(0)] = 0,375 fm dan (4pi/k)Im[f(0)] = 2,356 fm^2, identik dengan (4pi/4)(0,75) = 2,356 fm^2. Latihan: Periksa kesamaan nilai pada delta_0 = pi/2. Jawaban: Keduanya tepat pi fm^2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku eksak bila penjumlahan menyertakan seluruh l aktif.</p>
+  <h4>Keterkaitan</h4>
+  <p>Griffiths dan Schroeter (2018), Bab 10.2.2; Sakurai dan Napolitano (2020), Bab 7.5. Membuka strategi pencocokan syarat batas Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai P_l(-1) = (-1)^l alih-alih P_l(1) = 1 saat memverifikasi Teorema Optik.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Batas keabsahan uraian tentang amplitudo scattering f(theta)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Scattering Kuantum: Cross Section dan Partial Wave" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui pengertian amplitudo scattering f(theta) dan kedudukannya dalam bab ini; Mekanisme amplitudo scattering f(theta) langkah demi langkah; Sejarah singkat pemahaman tentang amplitudo scattering f(theta); Perbandingan dengan pendekatan lain dalam amplitudo scattering f(theta). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang amplitudo scattering f(theta) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Strategi Pencocokan Syarat Batas dan Pergeseran Fase</h2></summary>
+<p><strong>Catatan:</strong> Menurunkan prosedur baku untuk menghitung delta_l dari potensial pusat V(r).</p>
   <details>
-  <summary><h3>A. Pengertian amplitudo scattering f(theta) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Kontinuitas Turunan Logaritmik beta_l = r R_l'/R_l</h3></summary>
+  <p><strong>Catatan:</strong> Menghilangkan konstanta normalisasi yang tidak perlu</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan amplitudo scattering f(theta) secara tepat dalam rangkaian batas keabsahan uraian tentang amplitudo scattering f(theta). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok amplitudo scattering f(theta) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menggunakan turunan logaritmik di batas r = a untuk langsung menentukan tan(delta_l).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian amplitudo scattering f(theta) dalam batas keabsahan uraian tentang amplitudo scattering f(theta)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; dimensi hitung terkait: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Syarat kontinuitas fungsi gelombang dan turunannya di r = a; eliminasi konstanta amplitudo dalam dan luar.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah amplitudo scattering f(theta), dibaca persis dalam pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Pembaca dikenalkan pada kosakata pokoknya — amplitudo scattering f(theta) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang amplitudo scattering f(theta), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>beta_l = (a u_l'(a)) / u_l(a) (tak berdimensi); fungsi j_l(ka) dan n_l(ka).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks amplitudo scattering f(theta).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada amplitudo scattering f(theta), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Selesaikan fungsi radial dalam u_in(r); (2) hitung beta_l di r = a; (3) cocokkan dengan u_out = A[j_l cos delta_l - n_l sin delta_l] untuk memperoleh tan(delta_l).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang amplitudo scattering f(theta) yang memuat amplitudo scattering f(theta): diketahui dan ditanyakan ditulis lebih dulu, pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z diterapkan pada amplitudo scattering f(theta) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada amplitudo scattering f(theta) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada amplitudo scattering f(theta), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk gelombang-s (l = 0), rumus tereduksi menjadi tan(k a + delta_0) = k a / beta_0. Jika k a = 1 dan beta_0 = 1, maka tan(1 + delta_0) = 1 -&gt; delta_0 = -0,215 rad. Latihan: Berapa nilai beta_0 untuk dinding keras (u_in(a) = 0)? Jawaban: Tak hingga (tan(ka + delta_0) = 0 -&gt; delta_0 = -ka).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang amplitudo scattering f(theta). Ruang subbab berikutnya ("Mekanisme amplitudo scattering f(theta) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas solusi numerik persamaan diferensial radial di sini (dibahas pada Buku 22).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, amplitudo scattering f(theta) meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang amplitudo scattering f(theta). Ke depan, hasilnya diteruskan ke "Mekanisme amplitudo scattering f(theta) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme amplitudo scattering f(theta) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan amplitudo scattering f(theta) secara tepat dalam rangkaian batas keabsahan uraian tentang amplitudo scattering f(theta). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai amplitudo scattering f(theta) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme amplitudo scattering f(theta) langkah demi langkah dalam batas keabsahan uraian tentang amplitudo scattering f(theta)</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; kerangka kerja terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah amplitudo scattering f(theta), dibaca persis dalam pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Pembaca dikenalkan pada kosakata pokoknya — amplitudo scattering f(theta) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang amplitudo scattering f(theta), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks amplitudo scattering f(theta).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada amplitudo scattering f(theta), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang amplitudo scattering f(theta) yang memuat amplitudo scattering f(theta): diketahui dan ditanyakan ditulis lebih dulu, pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 diterapkan pada amplitudo scattering f(theta) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada amplitudo scattering f(theta) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada amplitudo scattering f(theta), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang amplitudo scattering f(theta). Ruang subbab sebelumnya ("Pengertian amplitudo scattering f(theta) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang amplitudo scattering f(theta)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian amplitudo scattering f(theta) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, amplitudo scattering f(theta) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang amplitudo scattering f(theta)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem Shor mereduksi faktorisasi ke pencarian periode via QFT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.5; Griffiths dan Schroeter (2018), Bab 10.3. Berlanjut ke tanda delta_l Bab 7.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada amplitudo scattering f(theta) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ketidakpastian bersumber dari komutator [x,p]=i h-bar); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mencoba mencocokkan nilai dan turunan secara terpisah padahal rasio keduanya jauh lebih ringkas dan bebas normalisasi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang amplitudo scattering f(theta)</h3></summary>
-
+  <summary><h3>B. Tanda Pergeseran Fase: Potensial Tarik vs Potensial Tolak</h3></summary>
+  <p><strong>Catatan:</strong> Tarikan menarik gelombang masuk (delta &gt; 0)</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan amplitudo scattering f(theta) secara tepat dalam rangkaian batas keabsahan uraian tentang amplitudo scattering f(theta). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil amplitudo scattering f(theta) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menafsirkan secara geometris makna positif dan negatif dari pergeseran fase delta_l.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang amplitudo scattering f(theta) dalam batas keabsahan uraian tentang amplitudo scattering f(theta)</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Potensial tarik (V &lt; 0) mempercepat osilasi lokal -&gt; menarik simpul ke dalam -&gt; delta_l &gt; 0; potensial tolak (V &gt; 0) mendorong simpul ke luar -&gt; delta_l &lt; 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: amplitudo scattering f(theta) dipahami mengikuti pakem cabang Fisika Kuantum — aturan emas Fermi untuk laju transisi terinduksi. Istilah penyusunnya — amplitudo scattering f(theta) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang amplitudo scattering f(theta). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>delta_l &gt; 0 (atraktif); delta_l &lt; 0 (repulsif) untuk potensial lemah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada amplitudo scattering f(theta) bertumpu pada pakem cabang ini: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal amplitudo scattering f(theta) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Bandingkan fungsi radial tergeser sin(kr + delta_0) terhadap gelombang bebas sin(kr); (2) amati pergeseran simpul pertama; (3) identifikasi tanda delta_0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang amplitudo scattering f(theta) diambil kasus yang memuat amplitudo scattering f(theta), lalu amplitudo scattering f(theta) dikerjakan mengikuti pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data amplitudo scattering f(theta) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga amplitudo scattering f(theta) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada hamburan bola keras radius a = 1 fm dengan k = 0,5 fm^-1, simpul terdorong ke r = a sehingga delta_0 = -0,50 rad (&lt; 0, repulsif). Latihan: Bila potensial sumur lemah menarik gelombang ke dalam sejauh 0,2 rad, berapa tanda delta_0? Jawaban: Positif (+0,2 rad).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang amplitudo scattering f(theta). Ruang subbab sebelumnya ("Mekanisme amplitudo scattering f(theta) langkah demi langkah") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam amplitudo scattering f(theta)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengecualian akibat pergeseran modulo pi (teorema Levinson) dibahas pada Bab 8.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme amplitudo scattering f(theta) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, amplitudo scattering f(theta) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam amplitudo scattering f(theta)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang amplitudo scattering f(theta) dengan pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.5; Shankar (1994), Bab 19.5. Menuju relasi delta_l dan V Bab 7.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan potensial pasti repulsif hanya karena delta_0 negatif modulo pi ketika terdapat keadaan terikat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam amplitudo scattering f(theta)</h3></summary>
-
+  <summary><h3>C. Rumus Integral Pergeseran Fase Eksak</h3></summary>
+  <p><strong>Catatan:</strong> sin(delta_l) = -(2 mu k / hbar^2) int r^2 j_l(kr) V(r) R_l(r) dr</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan amplitudo scattering f(theta) secara tepat dalam rangkaian batas keabsahan uraian tentang amplitudo scattering f(theta). Pada akhir subbab, pembaca sanggup membedakan amplitudo scattering f(theta) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang amplitudo scattering f(theta).</p>
-
+  <p>Menurunkan hubungan integral antara pergeseran fase dan potensial yang mempermudah aproksimasi lemah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam amplitudo scattering f(theta) dalam batas keabsahan uraian tentang amplitudo scattering f(theta)</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; kerangka kerja terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Identitas Wronskian untuk persamaan radial bebas dan terganggu; batas potensial lemah R_l ~ j_l.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti amplitudo scattering f(theta) sebagaimana dirumuskan pakem cabang Fisika Kuantum: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Unsur istilah yang menyusunnya (amplitudo scattering f(theta)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang amplitudo scattering f(theta) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>j_l(kr): fungsi Bessel sferis; R_l(r): fungsi radial eksak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur amplitudo scattering f(theta) diringkas oleh pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi amplitudo scattering f(theta) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Kalikan persamaan terganggu dengan r j_l dan persamaan bebas dengan r R_l; (2) kurangkan lalu integralkan dari 0 ke tak hingga; (3) ambil limit r besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus amplitudo scattering f(theta) dari awal sampai akhir: rumusan soal, penerapan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 pada amplitudo scattering f(theta), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data amplitudo scattering f(theta) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang amplitudo scattering f(theta) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk potensial lemah l = 0, delta_0 ~ -(2 mu k/hbar^2) int_0^inf r^2 [sin(kr)/(kr)]^2 V(r) dr; bila V &gt; 0 maka integral positif sehingga delta_0 &lt; 0. Latihan: Tanda delta_l pada aproksimasi lemah untuk potensial V &lt; 0? Jawaban: Positif.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang amplitudo scattering f(theta). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang amplitudo scattering f(theta)") dan subbab berikutnya ("Sintesis sementara mengenai amplitudo scattering f(theta)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya cepat dihitung saat R_l dapat diganti j_l (aproksimasi Born gelombang parsial).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang amplitudo scattering f(theta)" sebagai bekal masuk; tanpa bekal itu, amplitudo scattering f(theta) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai amplitudo scattering f(theta)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil amplitudo scattering f(theta) sebagai bahan mentahnya.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.5. Menuju gelombang-s Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan faktor r^2 elemen volume bola saat mengevaluasi integral radial.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai amplitudo scattering f(theta)</h3></summary>
-
+  <summary><h3>D. Ambang Energi Rendah dan Hukum Pangkat delta_l ~ k^(2l+1)</h3></summary>
+  <p><strong>Catatan:</strong> Dominasi gelombang-s saat k -&gt; 0</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan amplitudo scattering f(theta) secara tepat dalam rangkaian batas keabsahan uraian tentang amplitudo scattering f(theta). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil amplitudo scattering f(theta) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan mengapa gelombang dengan l lebih tinggi menghilang sangat cepat pada energi rendah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai amplitudo scattering f(theta) dalam batas keabsahan uraian tentang amplitudo scattering f(theta)</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; dimensi hitung terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Perilaku limit kecil j_l(x) ~ x^l / (2l+1)!! dan n_l(x) ~ -(2l-1)!! / x^(l+1).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah amplitudo scattering f(theta), dibaca persis dalam pakem cabang Fisika Kuantum: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Unsur istilah yang menyusunnya (amplitudo scattering f(theta)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang amplitudo scattering f(theta) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>tan(delta_l) proporsional k^(2l+1) untuk potensial berjangkauan pendek.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks amplitudo scattering f(theta).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada amplitudo scattering f(theta), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Substitusi bentuk limit kecil j_l dan n_l ke rumus tan(delta_l); (2) kumpulkan pangkat k; (3) verifikasi pangkat 1 (l=0), 3 (l=1), 5 (l=2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang amplitudo scattering f(theta) yang memuat amplitudo scattering f(theta): diketahui dan ditanyakan ditulis lebih dulu, pakem transmisi WKB antar dua titik balik klasik diterapkan pada amplitudo scattering f(theta) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada amplitudo scattering f(theta) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada amplitudo scattering f(theta), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika k diperkecil menjadi 1/10, maka tan(delta_0) turun 10 kali, tetapi tan(delta_1) turun 1.000 kali dan tan(delta_2) turun 100.000 kali. Latihan: Rasio penurunan tan(delta_1) jika k dibagi 2? Jawaban: Turun faktor 8.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang amplitudo scattering f(theta). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam amplitudo scattering f(theta)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Potensial 1/r^n berjangkauan panjang dapat memodifikasi hukum pangkat ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam amplitudo scattering f(theta)" sebagai bekal masuk; tanpa bekal itu, amplitudo scattering f(theta) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang amplitudo scattering f(theta) untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang amplitudo scattering f(theta)". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Shankar (1994), Bab 19.5; Sakurai dan Napolitano (2020), Bab 7.6. Mengantar panjang hamburan Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira kontribusi gelombang-p tetap sebanding dengan gelombang-s pada energi mikrokelvin.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Prosedur Komputasi Pergeseran Fase pada Sumur Terbatas</h3></summary>
+  <p><strong>Catatan:</strong> Empat langkah perhitungan analitik sumur persegi</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyatukan strategi pencocokan batas pada contoh standar sumur persegi radius a dan kedalaman V_0.</p>
+  <h4>Poin bahasan</h4>
+  <p>Bilangan gelombang dalam K = sqrt(2 mu (E + V_0))/hbar; fungsi Bessel dalam j_l(Ka) vs luar j_l, n_l(ka).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>K (dalam); k (luar); parameter kekuatan sumur gamma_0 = a sqrt(2 mu V_0)/hbar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Hitung K dan k; (2) evaluasi beta_l dari j_l(Ka); (3) hitung tan(delta_l) dari pencocokan di r = a; (4) cek konvergensi saat V_0 -&gt; 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sumur l = 0 dengan k a = 1,0 dan K a = 2,0 memberi beta_0 = 2 cot(2) = -0,9154; maka tan(1 + delta_0) = 1/(-0,9154) = -1,0924 -&gt; delta_0 = 1,313 rad. Latihan: Berapa nilai delta_0 saat K = k (V_0 = 0)? Jawaban: 0 rad.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fenomena efek Ramsauer-Townsend diuraikan pada Bab 10.C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Griffiths dan Schroeter (2018), Bab 10.3. Menuju sifat umum delta_l dan Teorema Levinson Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa bahwa untuk l = 0, K dan k harus memakai satuan yang konsisten dengan radius a.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Salah tafsir yang lazim tentang amplitudo scattering f(theta)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Scattering Kuantum: Cross Section dan Partial Wave" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui pengertian amplitudo scattering f(theta) dan kedudukannya dalam bab ini; Mekanisme amplitudo scattering f(theta) langkah demi langkah; Bukti, data, dan contoh pendukung amplitudo scattering f(theta); Penerapan amplitudo scattering f(theta) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang amplitudo scattering f(theta) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Sifat Analitik Pergeseran Fase dan Teorema Levinson</h2></summary>
+<p><strong>Catatan:</strong> Mengaitkan jumlah keadaan terikat potensial dengan perilaku delta_l(0).</p>
   <details>
-  <summary><h3>A. Pengertian amplitudo scattering f(theta) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Ambiguitas Modulo pi pada Pergeseran Fase</h3></summary>
+  <p><strong>Catatan:</strong> Memilih cabang kontinu delta_l(E) terhadap energi</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan amplitudo scattering f(theta) secara tepat dalam rangkaian salah tafsir yang lazim tentang amplitudo scattering f(theta). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai amplitudo scattering f(theta) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menjelaskan mengapa nilai sin^2(delta_l) tidak unik menentukan delta_l tanpa syarat batas energi tinggi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian amplitudo scattering f(theta) dalam salah tafsir yang lazim tentang amplitudo scattering f(theta)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Syarat konvensi delta_l(E -&gt; tak hingga) = 0; penelusuran kontinu saat energi diturunkan menuju 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti amplitudo scattering f(theta) sebagaimana dirumuskan pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Unsur istilah yang menyusunnya (amplitudo scattering f(theta)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang amplitudo scattering f(theta) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>delta_l(k) kontinu pada k &gt;= 0; lonjakan pi/2 saat resonansi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur amplitudo scattering f(theta) diringkas oleh pakem cabang berikut: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi amplitudo scattering f(theta) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Tetapkan delta_l = 0 pada energi tak hingga; (2) turunkan energi perlahan secara kontinu; (3) catat setiap lintasan kelipatan pi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus amplitudo scattering f(theta) dari awal sampai akhir: rumusan soal, penerapan pakem aturan emas Fermi untuk laju transisi terinduksi pada amplitudo scattering f(theta), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data amplitudo scattering f(theta) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang amplitudo scattering f(theta) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Nilai sin^2(delta_0) = 0,50 dapat cocok dengan 45 derajat, 135 derajat, atau 225 derajat; pelacakan kontinu dari energi tinggi menentukan cabang fisis sejati. Latihan: Berapa nilai delta_l pada k -&gt; tak hingga untuk semua potensial halus? Jawaban: 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang amplitudo scattering f(theta). Ruang subbab berikutnya ("Mekanisme amplitudo scattering f(theta) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas potensial singular di r = 0 seperti -1/r^2.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, amplitudo scattering f(theta) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang amplitudo scattering f(theta). Ke depan, hasilnya diteruskan ke "Mekanisme amplitudo scattering f(theta) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil amplitudo scattering f(theta) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme amplitudo scattering f(theta) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan amplitudo scattering f(theta) secara tepat dalam rangkaian salah tafsir yang lazim tentang amplitudo scattering f(theta). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil amplitudo scattering f(theta) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme amplitudo scattering f(theta) langkah demi langkah dalam salah tafsir yang lazim tentang amplitudo scattering f(theta)</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dimensi hitung terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: amplitudo scattering f(theta) dipahami mengikuti pakem cabang Fisika Kuantum — qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Istilah penyusunnya — amplitudo scattering f(theta) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang amplitudo scattering f(theta). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada amplitudo scattering f(theta) bertumpu pada pakem cabang ini: aturan emas Fermi untuk laju transisi terinduksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal amplitudo scattering f(theta) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang amplitudo scattering f(theta) diambil kasus yang memuat amplitudo scattering f(theta), lalu amplitudo scattering f(theta) dikerjakan mengikuti pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data amplitudo scattering f(theta) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga amplitudo scattering f(theta) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang amplitudo scattering f(theta). Ruang subbab sebelumnya ("Pengertian amplitudo scattering f(theta) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung amplitudo scattering f(theta)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian amplitudo scattering f(theta) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, amplitudo scattering f(theta) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung amplitudo scattering f(theta)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang amplitudo scattering f(theta) dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.5. Menuju Teorema Levinson Bab 8.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada amplitudo scattering f(theta), kekeliruan khas pembaca adalah tertukar antara amplitudo scattering f(theta) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Hanya menggunakan nilai utama arctan (-pi/2 sampai pi/2) sehingga kehilangan hitungan jumlah keadaan terikat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung amplitudo scattering f(theta)</h3></summary>
-
+  <summary><h3>B. Teorema Levinson: delta_l(0) - delta_l(inf) = n_l pi</h3></summary>
+  <p><strong>Catatan:</strong> Koneksi keadaan terikat dengan hamburan</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan amplitudo scattering f(theta) secara tepat dalam rangkaian salah tafsir yang lazim tentang amplitudo scattering f(theta). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok amplitudo scattering f(theta) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung jumlah keadaan terikat n_l pada gelombang parsial ke-l dari limit energi nol pergeseran fase.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang amplitudo scattering f(theta)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung amplitudo scattering f(theta) pada subbab ini</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; kerangka kerja terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Bukti kualitatif dari penarikan simpul ke dalam sumur; kasus khusus keadaan terikat energi nol (n + 1/2) pi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah amplitudo scattering f(theta), dibaca persis dalam pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Pembaca dikenalkan pada kosakata pokoknya — amplitudo scattering f(theta) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang amplitudo scattering f(theta), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>n_l: bilangan bulat jumlah keadaan terikat dengan momentum sudut l.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks amplitudo scattering f(theta).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada amplitudo scattering f(theta), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Pastikan potensial meluruh cepat; (2) hitung delta_l(0) secara kontinu dari delta_l(inf) = 0; (3) bagi dengan pi untuk memperoleh n_l.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang amplitudo scattering f(theta) yang memuat amplitudo scattering f(theta): diketahui dan ditanyakan ditulis lebih dulu, pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z diterapkan pada amplitudo scattering f(theta) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada amplitudo scattering f(theta) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada amplitudo scattering f(theta), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Sumur 3D memiliki 2 keadaan terikat gelombang-s (l = 0) maka delta_0(0) = 2pi; untuk bola keras (0 keadaan terikat), delta_0(0) = 0. Latihan: Jika suatu potensial memiliki delta_0(0) = 3pi, berapa keadaan terikat l = 0 yang dimilikinya? Jawaban: 3 buah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang amplitudo scattering f(theta). Ruang subbab sebelumnya ("Mekanisme amplitudo scattering f(theta) langkah demi langkah") dan subbab berikutnya ("Penerapan amplitudo scattering f(theta) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Untuk potensial Coulomb dengan tak hingga keadaan terikat, teorema ini tidak berlaku langsung.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme amplitudo scattering f(theta) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, amplitudo scattering f(theta) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan amplitudo scattering f(theta) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan amplitudo scattering f(theta) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan amplitudo scattering f(theta) secara tepat dalam rangkaian salah tafsir yang lazim tentang amplitudo scattering f(theta). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai amplitudo scattering f(theta) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan amplitudo scattering f(theta) pada kasus nyata dalam salah tafsir yang lazim tentang amplitudo scattering f(theta)</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; kerangka kerja terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti amplitudo scattering f(theta) sebagaimana dirumuskan pakem cabang Fisika Kuantum: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Istilah penyusunnya — amplitudo scattering f(theta) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang amplitudo scattering f(theta). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur amplitudo scattering f(theta) diringkas oleh pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi amplitudo scattering f(theta) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus amplitudo scattering f(theta) dari awal sampai akhir: rumusan soal, penerapan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 pada amplitudo scattering f(theta), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data amplitudo scattering f(theta) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang amplitudo scattering f(theta) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang amplitudo scattering f(theta). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung amplitudo scattering f(theta)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai amplitudo scattering f(theta)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung amplitudo scattering f(theta)" sebagai bekal masuk; tanpa bekal itu, amplitudo scattering f(theta) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai amplitudo scattering f(theta)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil amplitudo scattering f(theta) sebagai bahan mentahnya.</p>
-
+  <p>Shankar (1994), Bab 19.5; Sakurai dan Napolitano (2020), Bab 7.6. Menuju anomali ambang Bab 8.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada amplitudo scattering f(theta) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang amplitudo scattering f(theta). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa memeriksa apakah ada keadaan terikat tepat di ambang E = 0 yang menghasilkan (n + 1/2) pi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai amplitudo scattering f(theta)</h3></summary>
-
+  <summary><h3>C. Hubungan Pergeseran Fase dengan Energi Keadaan Terikat</h3></summary>
+  <p><strong>Catatan:</strong> Ekstrapolasi kutub matriks-S pada k = i kappa</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan amplitudo scattering f(theta) secara tepat dalam rangkaian salah tafsir yang lazim tentang amplitudo scattering f(theta). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok amplitudo scattering f(theta) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menunjukkan bahwa keadaan terikat muncul sebagai kutub matriks-S pada sumbu imajiner positif k.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai amplitudo scattering f(theta) dalam salah tafsir yang lazim tentang amplitudo scattering f(theta)</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Substitusi k = i kappa ke h_0^(1)(ikr) ~ e^(-kappa r)/r; pemenuhan syarat normalisasi L^2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah amplitudo scattering f(theta), dibaca persis dalam pakem cabang Fisika Kuantum: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Istilah penyusunnya — amplitudo scattering f(theta) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang amplitudo scattering f(theta). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>kappa = sqrt(2 mu |E_B|)/hbar (m^-1); energi ikat E_B &lt; 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks amplitudo scattering f(theta).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada amplitudo scattering f(theta), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Cari solusi S_l(k) sebagai fungsi analitik k; (2) cari kutub di bidang kompleks atas k = i kappa; (3) hitung E_B = -hbar^2 kappa^2 / (2 mu).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang amplitudo scattering f(theta) yang memuat amplitudo scattering f(theta): diketahui dan ditanyakan ditulis lebih dulu, pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar diterapkan pada amplitudo scattering f(theta) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada amplitudo scattering f(theta) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada amplitudo scattering f(theta), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Deuteron memiliki energi ikat E_B = -2,22 MeV (mu = 469,5 MeV/c^2) sehingga kappa = sqrt(2 x 469,5 x 2,22)/197,3 = 0,231 fm^-1. Latihan: Berapa panjang peluruhan ekor gelombang 1/kappa deuteron? Jawaban: 4,32 fm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang amplitudo scattering f(theta) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan amplitudo scattering f(theta) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait amplitudo scattering f(theta)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Resonansi terkait kutub di kuadran bawah dibahas di Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan amplitudo scattering f(theta) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, amplitudo scattering f(theta) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait amplitudo scattering f(theta)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem aturan emas Fermi untuk laju transisi terinduksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.6. Menuju sifat bola keras Bab 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada amplitudo scattering f(theta) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (g-2 elektron menguji QED lewat 1/alfa=137,035999710); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mencari keadaan terikat pada sumbu imajiner negatif k = -i kappa yang meledak di r -&gt; tak hingga.</p>
   </details>
-
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait amplitudo scattering f(theta)</h3></summary>
-
+  <summary><h3>D. Anomali Ambang Saat Keadaan Terikat Hampir Terbentuk</h3></summary>
+  <p><strong>Catatan:</strong> Lonjakan besar sigma_tot di k -&gt; 0</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan amplitudo scattering f(theta) secara tepat dalam rangkaian salah tafsir yang lazim tentang amplitudo scattering f(theta). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok amplitudo scattering f(theta) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan bagaimana keadaan hampir-terikat (virtual state) memicu cross section sangat besar di energi rendah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait amplitudo scattering f(theta) dalam salah tafsir yang lazim tentang amplitudo scattering f(theta)</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Bentuk k cot(delta_0) = -1/a_s; divergensi panjang hamburan a_s saat energi ikat mendekati nol.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: amplitudo scattering f(theta) dipahami mengikuti pakem cabang Fisika Kuantum — BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Istilah penyusunnya — amplitudo scattering f(theta) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang amplitudo scattering f(theta). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>a_s (panjang hamburan s-wave, m).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada amplitudo scattering f(theta) bertumpu pada pakem cabang ini: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal amplitudo scattering f(theta) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Gunakan sigma_0 = 4pi a_s^2 / (1 + k^2 a_s^2); (2) evaluasi saat a_s sangat besar; (3) lihat sigma_0 mencapai batas unitaritas 4pi/k^2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang amplitudo scattering f(theta) diambil kasus yang memuat amplitudo scattering f(theta), lalu amplitudo scattering f(theta) dikerjakan mengikuti pakem Shor mereduksi faktorisasi ke pencarian periode via QFT sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data amplitudo scattering f(theta) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga amplitudo scattering f(theta) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada hamburan neutron-proton singlet (virtual state dekat E = 0), panjang hamburan |a_s| = 23,7 fm sehingga sigma_0 ~ 4pi (23,7)^2 = 7058 fm^2 = 70,6 barn. Latihan: Bandingkan dengan nilai triplet a_t = 5,4 fm. Jawaban: 4pi(5,4)^2 = 3,66 barn.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang amplitudo scattering f(theta). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai amplitudo scattering f(theta)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam amplitudo scattering f(theta)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ekspansi effective range dibahas lengkap pada Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai amplitudo scattering f(theta)" sebagai bekal masuk; tanpa bekal itu, amplitudo scattering f(theta) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam amplitudo scattering f(theta)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang amplitudo scattering f(theta) dengan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.6. Menutup Bab 8 menuju bola keras Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira virtual state dengan energi positif kecil juga tercatat sebagai keadaan terikat sejati di Teorema Levinson.</p>
   </details>
-
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam amplitudo scattering f(theta)</h3></summary>
-
+  <summary><h3>E. Kasus Penyerapan dan Matriks-S Sub-Uniter</h3></summary>
+  <p><strong>Catatan:</strong> Potensial optik kompleks V = V_R - i V_I</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan amplitudo scattering f(theta) secara tepat dalam rangkaian salah tafsir yang lazim tentang amplitudo scattering f(theta). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil amplitudo scattering f(theta) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memperluas formalisme gelombang parsial ketika sebagian berkas hilang diserap atau mengalami reaksi inelastik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam amplitudo scattering f(theta) dalam salah tafsir yang lazim tentang amplitudo scattering f(theta)</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Syarat |S_l| = eta_l &lt;= 1; definisi sigma_elastik dan sigma_reaksi (absorpsi).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah amplitudo scattering f(theta), dibaca persis dalam pakem cabang Fisika Kuantum: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Unsur istilah yang menyusunnya (amplitudo scattering f(theta)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang amplitudo scattering f(theta) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>eta_l (0 &lt;= eta_l &lt;= 1): parameter inelastisitas; sigma_abs = (pi/k^2) sum (2l+1)(1 - eta_l^2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks amplitudo scattering f(theta).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada amplitudo scattering f(theta), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Ubah S_l menjadi eta_l e^(2 i delta_l); (2) hitung sigma_el = (pi/k^2)(2l+1)|1 - S_l|^2; (3) hitung sigma_abs = (pi/k^2)(2l+1)(1 - eta_l^2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang amplitudo scattering f(theta) yang memuat amplitudo scattering f(theta): diketahui dan ditanyakan ditulis lebih dulu, pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% diterapkan pada amplitudo scattering f(theta) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada amplitudo scattering f(theta) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada amplitudo scattering f(theta), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk l = 0, penyerapan maksimum (eta_0 = 0, cakram hitam) memberi sigma_abs = pi/k^2 dan secara otomatis wajib disertai sigma_el = pi/k^2 (hamburan bayangan difraksi). Latihan: Berapa sigma_tot cakram hitam l = 0? Jawaban: 2pi/k^2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang amplitudo scattering f(theta). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait amplitudo scattering f(theta)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas detail model optik nuklir multi-parameter.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait amplitudo scattering f(theta)" sebagai bekal masuk; tanpa bekal itu, amplitudo scattering f(theta) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang amplitudo scattering f(theta) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang amplitudo scattering f(theta)". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.5; Shankar (1994), Bab 19.5. Mengantar bola keras Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira target penyerap sempurna (eta_l = 0) tidak menimbulkan hamburan elastik sama sekali.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Sejarah perkembangan pemahaman tentang amplitudo scattering f(theta)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Scattering Kuantum: Cross Section dan Partial Wave" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui mekanisme amplitudo scattering f(theta) langkah demi langkah; Bukti, data, dan contoh pendukung amplitudo scattering f(theta); Salah tafsir yang lazim mengenai amplitudo scattering f(theta); Sejarah singkat pemahaman tentang amplitudo scattering f(theta). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang amplitudo scattering f(theta) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Hamburan Bola Keras (Hard Sphere) dan Sumur Persegi</h2></summary>
+<p><strong>Catatan:</strong> Mengaplikasikan analisis gelombang parsial pada dua model potensial klasik paling terkenal.</p>
   <details>
-  <summary><h3>A. Mekanisme amplitudo scattering f(theta) langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Bola Keras Energi Rendah (k a &lt;&lt; 1)</h3></summary>
+  <p><strong>Catatan:</strong> delta_0 = -k a dan sigma_tot = 4 pi a^2</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan amplitudo scattering f(theta) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang amplitudo scattering f(theta). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil amplitudo scattering f(theta) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menurunkan cross section gelombang-s pada bola keras dan membandingkannya dengan nilai klasik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme amplitudo scattering f(theta) langkah demi langkah dalam sejarah perkembangan pemahaman tentang amplitudo scattering f(theta)</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; kerangka kerja terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Syarat batas u_0(a) = 0; hasil eksak delta_0 = -k a; faktor 4 kali lipat terhadap pi a^2 klasik.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti amplitudo scattering f(theta) sebagaimana dirumuskan pakem cabang Fisika Kuantum: aturan emas Fermi untuk laju transisi terinduksi. Istilah penyusunnya — amplitudo scattering f(theta) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang amplitudo scattering f(theta). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Radius bola keras a (m); k a &lt;&lt; 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur amplitudo scattering f(theta) diringkas oleh pakem cabang berikut: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi amplitudo scattering f(theta) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Tulis u_0(r) = A sin(k(r - a)) untuk r &gt;= a; (2) cocokkan dengan sin(kr + delta_0); (3) hitung sigma_tot = (4pi/k^2) sin^2(ka) ~ 4pi a^2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus amplitudo scattering f(theta) dari awal sampai akhir: rumusan soal, penerapan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar pada amplitudo scattering f(theta), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data amplitudo scattering f(theta) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang amplitudo scattering f(theta) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Bola keras a = 0,20 nm pada k = 0,50 nm^-1 (k a = 0,10) memberi delta_0 = -0,10 rad dan sigma_tot = 4pi(0,04) = 0,503 nm^2. Latihan: Berapa sigma_tot klasiknya? Jawaban: pi(0,04) = 0,126 nm^2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang amplitudo scattering f(theta) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung amplitudo scattering f(theta)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perilaku gelombang tinggi diulas pada Bab 9.B.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, amplitudo scattering f(theta) meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang amplitudo scattering f(theta). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung amplitudo scattering f(theta)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil amplitudo scattering f(theta) sebagai bahan mentahnya.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.2.2; Sakurai dan Napolitano (2020), Bab 7.6. Menuju limit energi tinggi Bab 9.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada amplitudo scattering f(theta) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang amplitudo scattering f(theta). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira hasil 4 pi a^2 tetap berlaku saat k a &gt;&gt; 1.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung amplitudo scattering f(theta)</h3></summary>
-
+  <summary><h3>B. Bola Keras Energi Tinggi (k a &gt;&gt; 1)</h3></summary>
+  <p><strong>Catatan:</strong> Paradoks bayangan difraksi sigma_tot -&gt; 2 pi a^2</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan amplitudo scattering f(theta) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang amplitudo scattering f(theta). Pada akhir subbab, pembaca sanggup membedakan amplitudo scattering f(theta) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang amplitudo scattering f(theta).</p>
-
+  <p>Menjelaskan mengapa cross section total kuantum menjadi dua kali luas geometris bola keras.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang amplitudo scattering f(theta)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung amplitudo scattering f(theta) pada subbab ini</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Penjumlahan l = 0 sampai k a; rata-rata &lt;sin^2(delta_l)&gt; = 1/2; pemisahan hamburan klasik (pi a^2) dan difraksi maju (pi a^2).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti amplitudo scattering f(theta) sebagaimana dirumuskan pakem cabang Fisika Kuantum: aturan emas Fermi untuk laju transisi terinduksi. Unsur istilah yang menyusunnya (amplitudo scattering f(theta)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang amplitudo scattering f(theta) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>l_max ~ k a; sigma_tot = (4pi/k^2) sum_(l=0)^(ka) (2l+1)(1/2) ~ 2 pi a^2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur amplitudo scattering f(theta) diringkas oleh pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi amplitudo scattering f(theta) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Terapkan rata-rata fase acak sin^2(delta_l) -&gt; 1/2 untuk banyak l; (2) jumlahkan sum(2l+1) = (ka)^2; (3) kalikan 2pi/k^2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus amplitudo scattering f(theta) dari awal sampai akhir: rumusan soal, penerapan pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 pada amplitudo scattering f(theta), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data amplitudo scattering f(theta) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang amplitudo scattering f(theta) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Bola keras radius a = 2,0 fm pada k a = 50 memiliki sigma_tot ~ 2pi(4) = 25,1 fm^2 (separuh pantul isotropik, separuh difraksi sempit sudut theta ~ 1/(ka) = 1,15 derajat). Latihan: Berapa luas geometris klasiknya? Jawaban: 12,6 fm^2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang amplitudo scattering f(theta). Ruang subbab sebelumnya ("Mekanisme amplitudo scattering f(theta) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai amplitudo scattering f(theta)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas solusi tepat difraksi Mie gelombang elektromagnetik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme amplitudo scattering f(theta) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, amplitudo scattering f(theta) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai amplitudo scattering f(theta)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil amplitudo scattering f(theta) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai amplitudo scattering f(theta)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan amplitudo scattering f(theta) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang amplitudo scattering f(theta). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok amplitudo scattering f(theta) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai amplitudo scattering f(theta) dalam sejarah perkembangan pemahaman tentang amplitudo scattering f(theta)</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: amplitudo scattering f(theta) dipahami mengikuti pakem cabang Fisika Kuantum — qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Istilah penyusunnya — amplitudo scattering f(theta) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang amplitudo scattering f(theta). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada amplitudo scattering f(theta) bertumpu pada pakem cabang ini: transmisi WKB antar dua titik balik klasik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal amplitudo scattering f(theta) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang amplitudo scattering f(theta) diambil kasus yang memuat amplitudo scattering f(theta), lalu amplitudo scattering f(theta) dikerjakan mengikuti pakem aturan emas Fermi untuk laju transisi terinduksi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data amplitudo scattering f(theta) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga amplitudo scattering f(theta) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang amplitudo scattering f(theta). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung amplitudo scattering f(theta)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang amplitudo scattering f(theta)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung amplitudo scattering f(theta)" sebagai bekal masuk; tanpa bekal itu, amplitudo scattering f(theta) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang amplitudo scattering f(theta)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang amplitudo scattering f(theta) dengan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.6; Shankar (1994), Bab 19.5. Menuju efek Ramsauer-Townsend Bab 9.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada amplitudo scattering f(theta), kekeliruan khas pembaca adalah tertukar antara amplitudo scattering f(theta) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Lupa bahwa kontribusi tambahan pi a^2 hanya terkonsentrasi sangat tajam di sekitar sudut maju theta = 0.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang amplitudo scattering f(theta)</h3></summary>
-
+  <summary><h3>C. Efek Ramsauer-Townsend pada Sumur Potensial</h3></summary>
+  <p><strong>Catatan:</strong> Transparansi total saat delta_0 = pi</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan amplitudo scattering f(theta) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang amplitudo scattering f(theta). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil amplitudo scattering f(theta) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan gejala unik mengapa elektron energi rendah dapat menembus atom gas mulia tanpa terhambur.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang amplitudo scattering f(theta) dalam sejarah perkembangan pemahaman tentang amplitudo scattering f(theta)</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Kondisi K a = n pi pada sumur persegi sehingga sin^2(delta_0) = 0; minimnya cross section di sekitar 0,7 eV.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: amplitudo scattering f(theta) dipahami mengikuti pakem cabang Fisika Kuantum — dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Istilah penyusunnya — amplitudo scattering f(theta) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang amplitudo scattering f(theta). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bilangan gelombang dalam K; kedalaman sumur V_0; syarat sin(K a) = 0 (atau tan(Ka) = Ka/tan(ka)).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada amplitudo scattering f(theta) bertumpu pada pakem cabang ini: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal amplitudo scattering f(theta) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Hitung parameter sumur a dan V_0; (2) cari energi rendah di mana delta_0 melewati kelipatan pi; (3) verifikasi bahwa gelombang l &gt;= 1 masih tertekan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang amplitudo scattering f(theta) diambil kasus yang memuat amplitudo scattering f(theta), lalu amplitudo scattering f(theta) dikerjakan mengikuti pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data amplitudo scattering f(theta) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga amplitudo scattering f(theta) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk sumur radius a = 0,15 nm dan kedalaman V_0 = 16,7 eV, pada energi rendah elektron K a ~ pi sehingga gelombang-s tidak mengalami hamburan (transparansi lokal). Latihan: Berapa nilai sin^2(delta_0) tepat pada minimum Ramsauer-Townsend ideal? Jawaban: 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang amplitudo scattering f(theta). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai amplitudo scattering f(theta)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam amplitudo scattering f(theta)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Efek korelasi banyak elektron atom gas mulia dibahas pada Fisika Atom.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai amplitudo scattering f(theta)" sebagai bekal masuk; tanpa bekal itu, amplitudo scattering f(theta) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam amplitudo scattering f(theta)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang amplitudo scattering f(theta) dengan pakem aturan emas Fermi untuk laju transisi terinduksi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.3; Shankar (1994), Bab 19.5. Menuju hamburan bola delta Bab 9.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka transparansi Ramsauer-Townsend berarti tidak ada interaksi sama sekali (fungsi gelombang di dalam sumur tetap sangat berubah).</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam amplitudo scattering f(theta)</h3></summary>
-
+  <summary><h3>D. Cangkang Bola Fungsi Delta V(r) = g delta(r - a)</h3></summary>
+  <p><strong>Catatan:</strong> Model analitik cepat untuk resonansi sempit</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan amplitudo scattering f(theta) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang amplitudo scattering f(theta). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil amplitudo scattering f(theta) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menggunakan potensial cangkang tipis untuk mendemonstrasikan lompatan syarat batas dan resonansi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam amplitudo scattering f(theta) dalam sejarah perkembangan pemahaman tentang amplitudo scattering f(theta)</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Lompatan turunan u'(a+) - u'(a-) = (2 mu g / hbar^2) u(a); parameter tanpa dimensi beta = 2 mu g a / hbar^2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah amplitudo scattering f(theta), dibaca persis dalam pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Pembaca dikenalkan pada kosakata pokoknya — amplitudo scattering f(theta) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang amplitudo scattering f(theta), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kekuatan cangkang g (J m); parameter beta = 2 mu g a / hbar^2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks amplitudo scattering f(theta).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada amplitudo scattering f(theta), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Tulis u_in = sin(kr) dan u_out = B sin(kr + delta_0); (2) terapkan kontinuitas u dan lompatan u' di r = a; (3) selesaikan tan(delta_0).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang amplitudo scattering f(theta) yang memuat amplitudo scattering f(theta): diketahui dan ditanyakan ditulis lebih dulu, pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar diterapkan pada amplitudo scattering f(theta) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada amplitudo scattering f(theta) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada amplitudo scattering f(theta), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Saat beta sangat besar (dinding hampir tak tembus), delta_0 ~ -ka kecuali sangat dekat dengan k a = n pi tempat resonansi tajam muncul. Latihan: Apa tanda beta untuk cangkang penghalang repulsif? Jawaban: Positif.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang amplitudo scattering f(theta) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang amplitudo scattering f(theta)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Resonansi Breit-Wigner formal diuraikan pada Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang amplitudo scattering f(theta)" sebagai bekal masuk; tanpa bekal itu, amplitudo scattering f(theta) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang amplitudo scattering f(theta) untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada resonansi dan Regge poles sekilas". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.3. Menuju perbandingan bola transparan Bab 9.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap turunan u'(r) tetap kontinu melintasi fungsi delta Dirac.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Hamburan Penghalang Persegi Terbatas (V_0 &gt; 0)</h3></summary>
+  <p><strong>Catatan:</strong> Transisi mulus ke batas bola keras</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membandingkan pergeseran fase penghalang terbatas terhadap batas V_0 -&gt; tak hingga.</p>
+  <h4>Poin bahasan</h4>
+  <p>Solusi peluruhan eksponensial sinh(kappa r) di dalam penghalang saat E &lt; V_0; efek penetrasi kulit.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>kappa = sqrt(2 mu (V_0 - E))/hbar (m^-1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Gunakan u_in = sinh(kappa r) untuk l = 0; (2) hitung beta_0 = kappa a coth(kappa a); (3) cocokkan di r = a untuk mencari delta_0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk kappa a = 2,0 dan k a = 0,5, beta_0 = 2 coth(2) = 2,076; maka tan(0,5 + delta_0) = 0,5/2,076 = 0,2409 -&gt; delta_0 = -0,263 rad (lebih kecil dari bola keras -0,50 rad). Latihan: Ke nilai berapa delta_0 menuju saat kappa a -&gt; tak hingga? Jawaban: -k a = -0,50 rad.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menyiapkan pembahasan energi rendah Bab 10-11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Griffiths dan Schroeter (2018), Bab 10.3. Menutup Bab 9 sebelum masuk ke effective range Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai fungsi sin(Kr) di dalam penghalang saat energi datang E masih berada di bawah tinggi penghalang V_0.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Besaran dan hubungan kunci pada resonansi dan Regge poles sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Scattering Kuantum: Cross Section dan Partial Wave" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui pengertian resonansi dan Regge poles sekilas dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar resonansi dan Regge poles sekilas; Penerapan resonansi dan Regge poles sekilas pada kasus nyata; Salah tafsir yang lazim mengenai resonansi dan Regge poles sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada resonansi dan Regge poles sekilas sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Gelombang Parsial Tinggi (p, d, f) dan Sudut Hamburan</h2></summary>
+<p><strong>Catatan:</strong> Menganalisis kontribusi l &gt;= 1 ketika energi meningkat melewati ambang gelombang-s.</p>
   <details>
-  <summary><h3>A. Pengertian resonansi dan Regge poles sekilas dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Gelombang-p (l = 1) dan Fungsi Bessel j_1, n_1</h3></summary>
+  <p><strong>Catatan:</strong> Pergeseran fase p-wave untuk k a sedang</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian besaran dan hubungan kunci pada resonansi dan Regge poles sekilas. Pada akhir subbab, pembaca sanggup membedakan resonansi dari regge poles sekilas dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada resonansi dan Regge poles sekilas.</p>
-
+  <p>Menghitung pergeseran fase gelombang-p pada bola keras dan sumur dangkal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian resonansi dalam besaran dan hubungan kunci pada resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; kerangka kerja terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Bentuk eksplisit j_1(x) = sin(x)/x^2 - cos(x)/x dan n_1(x) = -cos(x)/x^2 - sin(x)/x; perilaku limit kecil delta_1 ~ -(ka)^3/3.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Unsur istilah yang menyusunnya (resonansi; regge poles sekilas) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada resonansi dan Regge poles sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>delta_1 (rad); faktor degenerasi 2l+1 = 3.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Evaluasi j_1(ka) dan n_1(ka); (2) gunakan tan(delta_1) = j_1(ka)/n_1(ka) untuk bola keras; (3) cek limit kecil -(ka)^3/3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada bola keras k a = 0,50, j_1(0,5) = 0,1625 dan n_1(0,5) = -3,971 sehingga delta_1 = -0,0409 rad (mendekati limit -(0,5)^3/3 = -0,0417 rad). Latihan: Berapa kontribusi sigma_1 terhadap sigma_tot pada k = 1 fm^-1 dan delta_1 = -0,0409 rad? Jawaban: (12pi)(0,00167) = 0,063 fm^2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada resonansi dan Regge poles sekilas. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kopling spin-orbit p_1/2 dan p_3/2 di bab ini (dibahas di Bab 17.B).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, resonansi dan Regge poles sekilas meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada resonansi dan Regge poles sekilas. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar resonansi dan Regge poles sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian besaran dan hubungan kunci pada resonansi dan Regge poles sekilas. Pada akhir subbab, pembaca sanggup membedakan resonansi dari regge poles sekilas dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada resonansi dan Regge poles sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada resonansi dan Regge poles sekilas</li>
-    <li>Pokok hubungan dasar resonansi pada subbab ini</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: resonansi dan Regge poles sekilas dipahami mengikuti pakem cabang Fisika Kuantum — BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Unsur istilah yang menyusunnya (resonansi; regge poles sekilas) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada resonansi dan Regge poles sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada resonansi dan Regge poles sekilas bertumpu pada pakem cabang ini: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal resonansi dan Regge poles sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada resonansi dan Regge poles sekilas diambil kasus yang memuat resonansi, lalu resonansi dan Regge poles sekilas dikerjakan mengikuti pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data resonansi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga resonansi dan Regge poles sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada resonansi dan Regge poles sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian resonansi dan Regge poles sekilas dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan resonansi dan Regge poles sekilas pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian resonansi dan Regge poles sekilas dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan resonansi dan Regge poles sekilas pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada resonansi dan Regge poles sekilas dengan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.2.1; Sakurai dan Napolitano (2020), Bab 7.5. Melanjutkan Bab 9 menuju distribusi sudut Bab 10.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada resonansi dan Regge poles sekilas, kekeliruan khas pembaca adalah tertukar antara resonansi dan regge poles sekilas, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira kontribusi l = 1 baru mulai penting di k a = 10, padahal pada k a = 1 sudah sangat terasa.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan resonansi dan Regge poles sekilas pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Bola Keras pada k a = 1: Gabungan s dan p</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung asimetri sudut dari dua suku</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian besaran dan hubungan kunci pada resonansi dan Regge poles sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil resonansi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menggabungkan gelombang-s dan gelombang-p untuk memetakan pola distribusi sudut dsigma/dOmega.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan resonansi dalam besaran dan hubungan kunci pada resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Evaluasi eksak delta_0 = -1,0 rad dan delta_1 = -0,245 rad; pemetaan theta = 0, 90, 180 derajat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: resonansi dan Regge poles sekilas dipahami mengikuti pakem cabang Fisika Kuantum — BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Istilah penyusunnya — resonansi; regge poles sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada resonansi dan Regge poles sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>f(theta) = f_0 + 3 f_1 cos(theta); sigma_tot = (4pi/k^2)[sin^2 delta_0 + 3 sin^2 delta_1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada resonansi dan Regge poles sekilas bertumpu pada pakem cabang ini: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal resonansi dan Regge poles sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Hitung f_0 dan f_1 kompleks; (2) evaluasi |f(0)|^2 dan |f(pi)|^2; (3) bandingkan rasio maju/mundur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada resonansi dan Regge poles sekilas diambil kasus yang memuat resonansi, lalu resonansi dan Regge poles sekilas dikerjakan mengikuti pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data resonansi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga resonansi dan Regge poles sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada k a = 1,0, sin^2(delta_0) = 0,7081 dan 3 sin^2(delta_1) = 0,1765 sehingga sigma_tot = 4pi(0,8846)/k^2 = 11,12 a^2 (turun dari 12,57 a^2 pada k a -&gt; 0). Latihan: Hitung kontribusi persentase gelombang-p terhadap sigma_tot di k a = 1,0. Jawaban: 0,1765/0,8846 = 20,0%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada resonansi dan Regge poles sekilas. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar resonansi dan Regge poles sekilas") dan subbab berikutnya ("Salah tafsir yang lazim mengenai resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Konvergensi untuk k a &gt; 5 sebaiknya memakai komputasi numerik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada resonansi dan Regge poles sekilas dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.5. Menuju aturan seleksi paritas Bab 10.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada resonansi dan Regge poles sekilas, kekeliruan khas pembaca adalah tertukar antara resonansi dan regge poles sekilas, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan tanda negatif pada cos(pi) = -1 saat menghitung hamburan mundur 180 derajat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai resonansi dan Regge poles sekilas</h3></summary>
-
+  <summary><h3>C. Aturan Paritas pada Polinomial Legendre</h3></summary>
+  <p><strong>Catatan:</strong> P_l(-cos theta) = (-1)^l P_l(cos theta)</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian besaran dan hubungan kunci pada resonansi dan Regge poles sekilas. Pada akhir subbab, pembaca sanggup membedakan resonansi dari regge poles sekilas dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada resonansi dan Regge poles sekilas.</p>
-
+  <p>Memanfaatkan simetri paritas untuk memisahkan suku genap (s, d) dari suku ganjil (p, f) pada partikel identik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai resonansi dalam besaran dan hubungan kunci pada resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; kerangka kerja terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pembatalan seluruh l ganjil untuk boson identik dan l genap untuk fermion triplet.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Unsur istilah yang menyusunnya (resonansi; regge poles sekilas) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada resonansi dan Regge poles sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Paritas (-1)^l; theta -&gt; pi - theta.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Tentukan apakah dua partikel identik dan bagaimana simetri spinnya; (2) buang seluruh suku l ganjil atau genap yang terlarang; (3) kalikan koefisien tersisa dengan 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada hamburan dua inti alfa (boson spin 0) di energi rendah, semua suku p, f, ... lenyap sehingga dsigma/dOmega hanya memuat l = 0, 2, 4 dan simetris terhadap 90 derajat. Latihan: Suku l mana saja yang tersisa untuk dua proton dalam keadaan spin triplet? Jawaban: Hanya l ganjil (1, 3, 5, ...).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada resonansi dan Regge poles sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan resonansi dan Regge poles sekilas pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas polarisasi spin penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan resonansi dan Regge poles sekilas pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem Shor mereduksi faktorisasi ke pencarian periode via QFT; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.1.2; Sakurai dan Napolitano (2020), Bab 7.7. Menuju ekstraksi delta_l Bab 10.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada resonansi dan Regge poles sekilas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada resonansi dan Regge poles sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memasukkan suku gelombang-s (l = 0) dalam hamburan dua fermion berkeadaan spin sejajar sempurna.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang resonansi dan Regge poles sekilas</h3></summary>
-
+  <summary><h3>D. Ekstraksi Pergeseran Fase dari Data Eksperimen</h3></summary>
+  <p><strong>Catatan:</strong> Pencocokan deret cos^n(theta)</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian besaran dan hubungan kunci pada resonansi dan Regge poles sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil resonansi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan bagaimana fisikawan mengekstrak delta_0, delta_1, delta_2 dari kurva terukur dsigma/dOmega.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang resonansi dalam besaran dan hubungan kunci pada resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Ekspansi dsigma/dOmega = A + B cos(theta) + C cos^2(theta); identifikasi kehadiran gelombang-d dari suku cos^4.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Unsur istilah yang menyusunnya (resonansi; regge poles sekilas) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada resonansi dan Regge poles sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Koefisien polinomial A, B, C (b/sr).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Plot data dsigma/dOmega terhadap cos(theta); (2) cocokkan derajat polinomial tertinggi 2 l_max; (3) pecahkan sistem persamaan aljabar untuk delta_l.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem transmisi WKB antar dua titik balik klasik pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Bila data eksperimen menunjukkan kurva linear A + B cos(theta) tanpa komponen cos^2(theta) nyata, hamburan didominasi interferensi s-p dengan delta_1 sangat kecil. Latihan: Berapa pangkat maksimum cos(theta) jika gelombang-d (l = 2) aktif kuat? Jawaban: Pangkat 4 (cos^4 theta).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada resonansi dan Regge poles sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai resonansi dan Regge poles sekilas") dan subbab berikutnya ("Sintesis sementara mengenai resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Regresi non-linear ketidakpastian statistik penuh tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
+  <p>Shankar (1994), Bab 19.5. Menuju difraksi maju Bab 10.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan gelombang-d absen hanya karena grafik tampak simetris terhadap 90 derajat.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai resonansi dan Regge poles sekilas</h3></summary>
-
+  <summary><h3>E. Difraksi Fraunhofer Maju dari Banyak Gelombang Parsial</h3></summary>
+  <p><strong>Catatan:</strong> Koneksi dengan pola Airy cakram gelap</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian besaran dan hubungan kunci pada resonansi dan Regge poles sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai resonansi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menunjukkan kemunculan puncak tajam maju theta ~ 3,83/(ka) saat banyak gelombang parsial dijumlahkan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai resonansi dalam besaran dan hubungan kunci pada resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pendekatan fungsi Bessel silinder J_1(k a theta)/(k a theta) pada sudut sangat kecil.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: resonansi dan Regge poles sekilas dipahami mengikuti pakem cabang Fisika Kuantum — BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Unsur istilah yang menyusunnya (resonansi; regge poles sekilas) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada resonansi dan Regge poles sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>theta_min ~ 3,83 / (k a) (rad): lokasi minimum difraksi pertama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada resonansi dan Regge poles sekilas bertumpu pada pakem cabang ini: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal resonansi dan Regge poles sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Hitung parameter k a &gt;&gt; 1; (2) evaluasi theta_min = 3,83/(k a); (3) periksa puncak maju dsigma(0)/dOmega ~ (k a^2 / 2)^2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada resonansi dan Regge poles sekilas diambil kasus yang memuat resonansi, lalu resonansi dan Regge poles sekilas dikerjakan mengikuti pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data resonansi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga resonansi dan Regge poles sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Inti atom radius a = 5,0 fm ditumbuk partikel k = 2,0 fm^-1 (k a = 10) menunjukkan minimum difraksi pertama di theta_min = 0,383 rad (21,9 derajat). Latihan: Di sudut mana minimum pertama muncul jika k digandakan menjadi 4,0 fm^-1? Jawaban: 11,0 derajat (menyempit setengah).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada resonansi dan Regge poles sekilas. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Keterkaitan dengan difraksi optika klasik dibahas pada kelompok Optika Klasik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada resonansi dan Regge poles sekilas untuk dipakai pada bab berikutnya, "Teknik analisis terkait resonansi dan Regge poles sekilas". Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada resonansi dan Regge poles sekilas dengan pakem aturan emas Fermi untuk laju transisi terinduksi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.6. Membuka teori energi rendah dan scattering length Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan rumus aproksimasi Bessel J_1 untuk sudut lebar (theta &gt; 60 derajat).</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Teknik analisis terkait resonansi dan Regge poles sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Scattering Kuantum: Cross Section dan Partial Wave" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui mekanisme resonansi dan Regge poles sekilas langkah demi langkah; Penerapan resonansi dan Regge poles sekilas pada kasus nyata; Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas; Salah tafsir yang lazim mengenai resonansi dan Regge poles sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait resonansi dan Regge poles sekilas sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Hamburan Energi Rendah: Scattering Length dan Effective Range</h2></summary>
+<p><strong>Catatan:</strong> Memperdalam parameter kunci fisika nuklir energi rendah dan atom ultra-dingin.</p>
   <details>
-  <summary><h3>A. Mekanisme resonansi dan Regge poles sekilas langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Definisi Panjang Hamburan a_s</h3></summary>
+  <p><strong>Catatan:</strong> Limit k cot(delta_0) -&gt; -1/a_s</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian teknik analisis terkait resonansi dan Regge poles sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok resonansi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung dan menafsirkan secara geometris panjang hamburan gelombang-s sebagai perpotongan garis lurus u_0(r).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme resonansi dalam teknik analisis terkait resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; dimensi hitung terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Makna tanda a_s &gt; 0 (repulsif atau ada keadaan terikat dangkal) dan a_s &lt; 0 (atraktif belum mengikat); hubungan f_0 -&gt; -a_s.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi dan Regge poles sekilas, dibaca persis dalam pakem cabang Fisika Kuantum: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Unsur istilah yang menyusunnya (resonansi; regge poles sekilas) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait resonansi dan Regge poles sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>a_s (m atau fm); sigma_0(k-&gt;0) = 4 pi a_s^2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi dan Regge poles sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi dan Regge poles sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Hitung delta_0 pada k sangat kecil; (2) ambil limit a_s = -lim(tan delta_0 / k); (3) evaluasi sigma_0 = 4 pi a_s^2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait resonansi dan Regge poles sekilas yang memuat resonansi: diketahui dan ditanyakan ditulis lebih dulu, pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 diterapkan pada resonansi dan Regge poles sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi dan Regge poles sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada bola keras radius R = 1,5 fm, delta_0 = -kR memberi a_s = +1,5 fm dan sigma_0 = 4pi(2,25) = 28,3 fm^2. Latihan: Jika suatu potensial memiliki a_s = -2,0 fm, berapa nilai limit sigma_0? Jawaban: 4pi(4,0) = 50,3 fm^2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait resonansi dan Regge poles sekilas. Ruang subbab berikutnya ("Penerapan resonansi dan Regge poles sekilas pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Keterkaitan dengan kondensat Bose-Einstein dibahas pada fisika atom ultra-dingin.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, resonansi dan Regge poles sekilas meletakkan bekal bagi seluruh rangkaian teknik analisis terkait resonansi dan Regge poles sekilas. Ke depan, hasilnya diteruskan ke "Penerapan resonansi dan Regge poles sekilas pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.6; Griffiths dan Schroeter (2018), Bab 10.2. Melanjutkan Bab 10 menuju ekspansi effective range Bab 11.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada resonansi dan Regge poles sekilas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (g-2 elektron menguji QED lewat 1/alfa=137,035999710); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Tertukar tanda antara definisi fisika nuklir (f = -a_s) dan definisi alternatif (f = +a_s).</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan resonansi dan Regge poles sekilas pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Ekspansi Effective Range: k cot(delta_0) = -1/a_s + (1/2) r_e k^2</h3></summary>
+  <p><strong>Catatan:</strong> Independensi bentuk detail potensial</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian teknik analisis terkait resonansi dan Regge poles sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai resonansi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menggunakan dua parameter saja (a_s dan r_e) untuk mereproduksi data hamburan energi rendah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan resonansi dalam teknik analisis terkait resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dimensi hitung terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Mengapa potensial Yukawa, Gaussian, dan sumur persegi memberi kurva identik bila a_s dan r_e sama.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi dan Regge poles sekilas, dibaca persis dalam pakem cabang Fisika Kuantum: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Istilah penyusunnya — resonansi; regge poles sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait resonansi dan Regge poles sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>r_e (effective range, m atau fm); k (m^-1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi dan Regge poles sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi dan Regge poles sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Plot k cot(delta_0) terhadap k^2; (2) baca titik potong sumbu y sebagai -1/a_s; (3) baca kemiringan garis lurus sebagai r_e / 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait resonansi dan Regge poles sekilas yang memuat resonansi: diketahui dan ditanyakan ditulis lebih dulu, pakem aturan emas Fermi untuk laju transisi terinduksi diterapkan pada resonansi dan Regge poles sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi dan Regge poles sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk sistem neutron-proton triplet (a_t = 5,42 fm, r_e = 1,75 fm) pada k = 0,20 fm^-1, k cot(delta_0) = -0,1845 + 0,0350 = -0,1495 fm^-1 -&gt; delta_0 = 2,213 rad. Latihan: Berapa nilai k^2 saat suku kedua mulai mencapai 10% dari suku pertama pada contoh ini? Jawaban: 0,0211 fm^-2 (k = 0,145 fm^-1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait resonansi dan Regge poles sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme resonansi dan Regge poles sekilas langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas suku orde k^4 (shape parameter).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme resonansi dan Regge poles sekilas langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.6; Shankar (1994), Bab 19.5. Menuju resonansi Feshbach Bab 11.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada resonansi dan Regge poles sekilas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pelanggaran CHSH menyingkirkan variabel tersembunyi lokal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menerapkan ekspansi effective range pada energi di atas batas validitas k r_e &gt;&gt; 1.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas</h3></summary>
-
+  <summary><h3>C. Hubungan a_s dengan Energi Ikat Dangkal E_B</h3></summary>
+  <p><strong>Catatan:</strong> Aproksimasi universal E_B = -hbar^2 / (2 mu a_s^2)</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian teknik analisis terkait resonansi dan Regge poles sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok resonansi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung energi ikat keadaan terikat dangkal langsung dari panjang hamburan positif besar.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait resonansi dan Regge poles sekilas</li>
-    <li>Pokok kegagalan model resonansi pada subbab ini</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; dimensi hitung terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Identifikasi kutub cot(delta_0) = i pada k = i kappa; syarat validitas a_s &gt;&gt; r_e.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Istilah penyusunnya — resonansi; regge poles sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait resonansi dan Regge poles sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>E_B (MeV atau J); kappa ~ 1 / a_s.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Pastikan a_s &gt; 0 dan jauh lebih besar dari r_e; (2) hitung kappa ~ 1/a_s; (3) evaluasi E_B = -hbar^2 kappa^2 / (2 mu).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk deuteron (a_t = 5,42 fm, hbar^2/(2 mu) = 41,47 MeV fm^2), aproksimasi nol-range memberi E_B = -41,47 / 5,42^2 = -1,41 MeV (koreksi r_e = 1,75 fm menggesernya tepat ke -2,22 MeV). Latihan: Berapa E_B jika a_s = 10 fm (tanpa koreksi r_e)? Jawaban: -0,415 MeV.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait resonansi dan Regge poles sekilas. Ruang subbab sebelumnya ("Penerapan resonansi dan Regge poles sekilas pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Keadaan terikat dalam (a_s ~ r_e) memerlukan solusi potensial eksak.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan resonansi dan Regge poles sekilas pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem aturan emas Fermi untuk laju transisi terinduksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai resonansi dan Regge poles sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian teknik analisis terkait resonansi dan Regge poles sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil resonansi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai resonansi dalam teknik analisis terkait resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: aturan emas Fermi untuk laju transisi terinduksi. Istilah penyusunnya — resonansi; regge poles sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait resonansi dan Regge poles sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait resonansi dan Regge poles sekilas. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas") dan subbab berikutnya ("Pertanyaan terbuka terkait resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.6. Menuju hamburan neutron-proton Bab 11.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada resonansi dan Regge poles sekilas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait resonansi dan Regge poles sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menerapkan rumus keadaan terikat universal ini pada panjang hamburan negatif a_s &lt; 0.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait resonansi dan Regge poles sekilas</h3></summary>
-
+  <summary><h3>D. Studi Kasus Hamburan Neutron-Proton Energi Rendah</h3></summary>
+  <p><strong>Catatan:</strong> Kombinasi 3/4 triplet + 1/4 singlet</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian teknik analisis terkait resonansi dan Regge poles sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok resonansi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung cross section total tak terpolarisasi neutron-proton dari komponen spin.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait resonansi dalam teknik analisis terkait resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Bobot statistik spin: 3 keadaan triplet (S = 1) dan 1 keadaan singlet (S = 0).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi dan Regge poles sekilas, dibaca persis dalam pakem cabang Fisika Kuantum: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Unsur istilah yang menyusunnya (resonansi; regge poles sekilas) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait resonansi dan Regge poles sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>sigma_tot = (3/4) sigma_t + (1/4) sigma_s.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi dan Regge poles sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi dan Regge poles sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Hitung sigma_t dari a_t = 5,42 fm; (2) hitung sigma_s dari a_s = -23,7 fm; (3) rata-ratakan dengan bobot 3/4 dan 1/4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait resonansi dan Regge poles sekilas yang memuat resonansi: diketahui dan ditanyakan ditulis lebih dulu, pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh diterapkan pada resonansi dan Regge poles sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi dan Regge poles sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Di limit E -&gt; 0, sigma_t = 3,69 barn dan sigma_s = 70,6 barn sehingga sigma_tot = 0,75(3,69) + 0,25(70,6) = 20,4 barn, cocok sempurna dengan data eksperimen ~20,4 b. Latihan: Mengapa rata-rata tidak bernilai 1/2 dan 1/2? Jawaban: Karena degenerasi triplet (2S+1 = 3) tiga kali lebih besar daripada singlet (2S+1 = 1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait resonansi dan Regge poles sekilas. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai resonansi dan Regge poles sekilas") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Efek ikatan kimia molekul H_2 (para/orto hidrogen) dibahas pada fisika molekuler.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem transmisi WKB antar dua titik balik klasik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan resonansi dan Regge poles sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian teknik analisis terkait resonansi dan Regge poles sekilas. Pada akhir subbab, pembaca sanggup membedakan resonansi dari regge poles sekilas dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait resonansi dan Regge poles sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan resonansi dalam teknik analisis terkait resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; kerangka kerja terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Istilah penyusunnya — resonansi; regge poles sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait resonansi dan Regge poles sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem aturan emas Fermi untuk laju transisi terinduksi pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait resonansi dan Regge poles sekilas. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait resonansi dan Regge poles sekilas") dan subbab berikutnya ("Sintesis sementara mengenai resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.6; Shankar (1994), Bab 19.5. Menutup Bab 11 menuju resonansi Feshbach Bab 11.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada resonansi dan Regge poles sekilas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait resonansi dan Regge poles sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Merata-ratakan amplitudo (3/4 a_t + 1/4 a_s) lalu mengkuadratkannya alih-alih merata-ratakan cross sectionnya.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai resonansi dan Regge poles sekilas</h3></summary>
-
+  <summary><h3>E. Penyetelan Panjang Hamburan dan Resonansi Feshbach (Sekilas)</h3></summary>
+  <p><strong>Catatan:</strong> Kontrol interaksi atom ultra-dingin dengan medan magnet</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian teknik analisis terkait resonansi dan Regge poles sekilas. Pada akhir subbab, pembaca sanggup membedakan resonansi dari regge poles sekilas dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait resonansi dan Regge poles sekilas.</p>
-
+  <p>Memperkenalkan konsep resonansi magnetik Feshbach yang mengubah tanda dan besar a_s.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai resonansi dalam teknik analisis terkait resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Rumus a(B) = a_bg [1 - Delta / (B - B_0)]; divergensi a_s saat B mendekati B_0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Pembaca dikenalkan pada kosakata pokoknya — resonansi; regge poles sekilas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait resonansi dan Regge poles sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>a_bg (panjang hamburan latar); posisi resonansi B_0 (G); lebar resonansi Delta (G).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Identifikasi posisi B_0 dan lebar Delta; (2) hitung a(B) di sekitar resonansi; (3) amati peralihan dari repulsif (a &gt; 0) ke atraktif (a &lt; 0).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Jika a_bg = 100 a_0, B_0 = 834 G, dan Delta = 300 G, maka di B = 934 G nilai a(B) = 100(1 - 3) = -200 a_0. Latihan: Di nilai B berapa panjang hamburan tepat nol (zero crossing)? Jawaban: B = B_0 + Delta = 1134 G.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait resonansi dan Regge poles sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan BEC-BCS crossover lengkap berada pada fisika atom ultra-dingin lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait resonansi dan Regge poles sekilas untuk dipakai pada bab berikutnya, "Partial wave analysis". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem Shor mereduksi faktorisasi ke pencarian periode via QFT; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.6. Membuka kajian aproksimasi Born Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira resonansi Feshbach dapat dipakai untuk mengubah massa atom, padahal hanya mengubah interaksi hamburan.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Partial wave analysis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Scattering Kuantum: Cross Section dan Partial Wave" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui pengertian partial wave analysis dan kedudukannya dalam bab ini; Salah tafsir yang lazim mengenai partial wave analysis; Pertanyaan terbuka terkait partial wave analysis; Teknik pengukuran yang terkait dengan partial wave analysis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan partial wave analysis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Aproksimasi Born Pertama dan Transformasi Fourier</h2></summary>
+<p><strong>Catatan:</strong> Menghitung amplitudo hamburan secara langsung untuk potensial lemah atau energi tinggi.</p>
   <details>
-  <summary><h3>A. Pengertian partial wave analysis dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Penurunan Rumus Born Pertama f_B1(q)</h3></summary>
+  <p><strong>Catatan:</strong> Transformasi Fourier potensial V(r)</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan partial wave analysis secara tepat dalam rangkaian partial wave analysis. Pada akhir subbab, pembaca sanggup membedakan partial wave analysis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam partial wave analysis.</p>
-
+  <p>Mengganti fungsi gelombang eksak di Lippmann-Schwinger dengan gelombang bidang datang e^(ik.r).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian partial wave analysis dalam partial wave analysis</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; kerangka kerja terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Definisi vektor transfer momentum q = k' - k; besar q = 2 k sin(theta/2).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: partial wave analysis dipahami mengikuti pakem cabang Fisika Kuantum — Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Istilah penyusunnya — partial wave analysis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam partial wave analysis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>q (m^-1); f_B1(q) = -(mu / 2pi hbar^2) int e^(-i q . r') V(r') d^3r'.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada partial wave analysis bertumpu pada pakem cabang ini: Shor mereduksi faktorisasi ke pencarian periode via QFT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal partial wave analysis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Hitung q = 2 k sin(theta/2); (2) integralkan V(r') terhadap e^(-i q.r'); (3) kuadratkan modulusnya untuk dsigma/dOmega.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi partial wave analysis diambil kasus yang memuat partial wave analysis, lalu partial wave analysis dikerjakan mengikuti pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data partial wave analysis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga partial wave analysis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada theta = 60 derajat (sin 30 = 0,5), besar transfer momentum tepat q = k; pada theta = 180 derajat, q mencapai maksimum 2 k. Latihan: Berapa q pada arah hamburan maju theta = 0? Jawaban: 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam partial wave analysis. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai partial wave analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya sah jika gelombang terhambur jauh lebih kecil dari gelombang datang di dalam potensial.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, partial wave analysis meletakkan bekal bagi seluruh rangkaian partial wave analysis. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai partial wave analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan partial wave analysis dengan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai partial wave analysis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan partial wave analysis secara tepat dalam rangkaian partial wave analysis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil partial wave analysis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai partial wave analysis dalam partial wave analysis</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; dimensi hitung terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: partial wave analysis dipahami mengikuti pakem cabang Fisika Kuantum — pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Unsur istilah yang menyusunnya (partial wave analysis) diurai lebih dulu, sebab kekeliruan pada partial wave analysis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada partial wave analysis bertumpu pada pakem cabang ini: aturan emas Fermi untuk laju transisi terinduksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal partial wave analysis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi partial wave analysis diambil kasus yang memuat partial wave analysis, lalu partial wave analysis dikerjakan mengikuti pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data partial wave analysis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga partial wave analysis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam partial wave analysis. Ruang subbab sebelumnya ("Pengertian partial wave analysis dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait partial wave analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian partial wave analysis dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, partial wave analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait partial wave analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan partial wave analysis dengan pakem Shor mereduksi faktorisasi ke pencarian periode via QFT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.4.2; Sakurai dan Napolitano (2020), Bab 7.2. Menuju potensial sentral Bab 12.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada partial wave analysis, kekeliruan khas pembaca adalah tertukar antara partial wave analysis dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memakai q = k sin(theta) alih-alih q = 2 k sin(theta/2).</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait partial wave analysis</h3></summary>
-
+  <summary><h3>B. Aproksimasi Born untuk Potensial Sentral V(r)</h3></summary>
+  <p><strong>Catatan:</strong> Integral radial 1D dengan sin(qr)/(qr)</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan partial wave analysis secara tepat dalam rangkaian partial wave analysis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok partial wave analysis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menyederhanakan integral 3D menjadi integral radial 1D melalui integrasi sudut analitik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait partial wave analysis dalam partial wave analysis</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; kerangka kerja terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Integrasi cos(theta') menghasilkan 4pi sin(qr)/(qr); ketergantungan hanya pada besar q.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah partial wave analysis, dibaca persis dalam pakem cabang Fisika Kuantum: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Unsur istilah yang menyusunnya (partial wave analysis) diurai lebih dulu, sebab kekeliruan pada partial wave analysis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>f_B1(q) = -(2 mu / hbar^2 q) int_0^inf r V(r) sin(q r) dr.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks partial wave analysis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada partial wave analysis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Lakukan integrasi phi (= 2pi) dan theta' (= 2 sin(qr)/(qr)); (2) kalikan -(mu/2pi hbar^2) dengan 4pi; (3) selesaikan integral 1D terhadap r.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang partial wave analysis yang memuat partial wave analysis: diketahui dan ditanyakan ditulis lebih dulu, pakem aturan emas Fermi untuk laju transisi terinduksi diterapkan pada partial wave analysis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada partial wave analysis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada partial wave analysis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk potensial bola delta V(r) = g delta(r - a), diperoleh f_B1(q) = -(2 mu g a / hbar^2) sin(qa)/(qa); saat q -&gt; 0, nilainya -2 mu g a^2 / hbar^2. Latihan: Apa faktor pengali saat q -&gt; 0 pada sin(qa)/(qa)? Jawaban: 1,0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam partial wave analysis. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai partial wave analysis") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan partial wave analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak berlaku jika potensial bergantung sudut seperti interaksi dipol-dipol.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai partial wave analysis" sebagai bekal masuk; tanpa bekal itu, partial wave analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan partial wave analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan partial wave analysis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan partial wave analysis secara tepat dalam rangkaian partial wave analysis. Pada akhir subbab, pembaca sanggup membedakan partial wave analysis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam partial wave analysis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan partial wave analysis dalam partial wave analysis</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: partial wave analysis dipahami mengikuti pakem cabang Fisika Kuantum — dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Unsur istilah yang menyusunnya (partial wave analysis) diurai lebih dulu, sebab kekeliruan pada partial wave analysis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada partial wave analysis bertumpu pada pakem cabang ini: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal partial wave analysis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi partial wave analysis diambil kasus yang memuat partial wave analysis, lalu partial wave analysis dikerjakan mengikuti pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data partial wave analysis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga partial wave analysis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam partial wave analysis. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait partial wave analysis") dan subbab berikutnya ("Sintesis sementara mengenai partial wave analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait partial wave analysis" sebagai bekal masuk; tanpa bekal itu, partial wave analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai partial wave analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan partial wave analysis dengan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.4.2; Shankar (1994), Bab 19.3. Menuju potensial Yukawa Bab 12.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada partial wave analysis, kekeliruan khas pembaca adalah tertukar antara partial wave analysis dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Lupa membagi dengan q ketika menarik sin(qr) keluar dari turunan sudut cos(theta').</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai partial wave analysis</h3></summary>
-
+  <summary><h3>C. Hamburan Born pada Potensial Yukawa</h3></summary>
+  <p><strong>Catatan:</strong> V(r) = beta e^(-mu_y r) / r</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan partial wave analysis secara tepat dalam rangkaian partial wave analysis. Pada akhir subbab, pembaca sanggup membedakan partial wave analysis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam partial wave analysis.</p>
-
+  <p>Menghitung f_B1 dan sigma_tot untuk interaksi gaya nuklir berjangkauan pendek dan Coulomb terhalang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai partial wave analysis dalam partial wave analysis</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; dimensi hitung terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Integral Laplace int e^(-mu_y r) sin(qr) dr = q / (mu_y^2 + q^2); transisi ke Rutherford saat mu_y -&gt; 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti partial wave analysis sebagaimana dirumuskan pakem cabang Fisika Kuantum: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Istilah penyusunnya — partial wave analysis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam partial wave analysis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Parameter jangkauan 1/mu_y (m); kekuatan potensial beta (J m).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur partial wave analysis diringkas oleh pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi partial wave analysis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Masukkan Yukawa ke rumus integral radial; (2) hasilkan f_B1 = -(2 mu beta / hbar^2) / (mu_y^2 + q^2); (3) hitung sigma_tot analitik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus partial wave analysis dari awal sampai akhir: rumusan soal, penerapan pakem aturan emas Fermi untuk laju transisi terinduksi pada partial wave analysis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data partial wave analysis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang partial wave analysis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Saat q = 0 (maju), f_B1(0) = -(2 mu beta)/(hbar^2 mu_y^2); bila mu_y = 1,0 fm^-1, nilai di q = 1,0 fm^-1 turun menjadi setengah dari f_B1(0). Latihan: Bagaimana perilaku dsigma/dOmega saat mu_y -&gt; 0? Jawaban: Menjadi proporsional 1/q^4 = 1/sin^4(theta/2) (Rutherford).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam partial wave analysis. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan partial wave analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Derivasi khusus Coulomb tanpa screening dibahas di Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan partial wave analysis" sebagai bekal masuk; tanpa bekal itu, partial wave analysis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal partial wave analysis untuk dipakai pada bab berikutnya, "Keterkaitan partial wave analysis dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil partial wave analysis sebagai bahan mentahnya.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.4.2; Sakurai dan Napolitano (2020), Bab 7.2. Menuju syarat validitas Bab 12.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah memasukkan konstanta massa partikel proyektil mu ke posisi parameter screening mu_y.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Syarat Validitas Aproksimasi Born</h3></summary>
+  <p><strong>Catatan:</strong> Energi rendah (V_0 a^2 &lt;&lt; hbar^2/mu) vs energi tinggi (V_0 a &lt;&lt; hbar v)</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menguji secara kuantitatif apakah hasil aproksimasi Born pertama dapat dipercaya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Rasio amplitudo terhambur terhadap gelombang datang di titik asal |psi_sc(0)| &lt;&lt; 1.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kedalaman V_0; jangkauan a; kecepatan v = hbar k / mu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Hitung parameter energi rendah 2 mu V_0 a^2 / hbar^2; (2) hitung parameter energi tinggi V_0 a / (hbar v); (3) pastikan salah satunya &lt;&lt; 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Elektron pada potensial V_0 = 5 eV, a = 0,1 nm memberi 2m V_0 a^2 / hbar^2 = 0,131 &lt;&lt; 1 sehingga Born valid bahkan di energi rendah. Latihan: Jika V_0 dinaikkan menjadi 50 eV, berapa energi kinetik E minimal agar Born energi tinggi tetap baik? Jawaban: Jauh di atas (50 x 0,1/0,2) ~ 200 eV.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Metode eikonal dan Born kedua diuraikan di Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Griffiths dan Schroeter (2018), Bab 10.4.2; Sakurai dan Napolitano (2020), Bab 7.2. Menuju contoh Born lainnya Bab 12.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap Born selalu gagal di energi rendah, padahal tetap valid bila potensial sangat lemah (V_0 a^2 &lt;&lt; hbar^2/mu).</p>
+  </details>
+  <details>
+  <summary><h3>E. Hamburan Born pada Sumur Persegi dan Potensial Gaussian</h3></summary>
+  <p><strong>Catatan:</strong> Perbandingan puncak difraksi</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung transformasi Fourier dari potensial bertepi tajam dan potensial halus.</p>
+  <h4>Poin bahasan</h4>
+  <p>Sumur persegi menghasilkan osilasi sin(qa) - qa cos(qa); Gaussian menghasilkan peluruhan mulus exp(-q^2 a^2 / 4).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Lebar Gaussian a (m); kedalaman V_0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Evaluasi int r V_0 exp(-r^2/a^2) sin(qr) dr; (2) peroleh f_B1(q) proporsional exp(-q^2 a^2 / 4); (3) cek penurunan cepat di sudut besar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada potensial Gaussian lebar a = 1,0 fm, ketika q = 2,0 fm^-1 maka faktor eksponen exp(-1) = 0,368 sehingga dsigma/dOmega turun ke 0,135 kali nilai arah maju. Latihan: Mana yang meluruh lebih cepat di q besar: tepi tajam sumur persegi atau potensial halus Gaussian? Jawaban: Potensial halus Gaussian.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sifat peluruhan transformasi Fourier dibahas di Matematika Fisika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sakurai dan Napolitano (2020), Bab 7.2. Membuka kajian Born kedua dan eikonal Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan sifat bahwa potensial halus selalu menekan hamburan balik sudut besar.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 13: Keterkaitan partial wave analysis dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Scattering Kuantum: Cross Section dan Partial Wave" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui bukti, data, dan contoh pendukung partial wave analysis; Salah tafsir yang lazim mengenai partial wave analysis; Pertanyaan terbuka terkait partial wave analysis; Sejarah singkat pemahaman tentang partial wave analysis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan partial wave analysis dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Koreksi Born Kedua dan Aproksimasi Eikonal (Sekilas)</h2></summary>
+<p><strong>Catatan:</strong> Melampaui Born pertama untuk memperbaiki unitaritas dan hamburan energi tinggi.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung partial wave analysis</h3></summary>
-
+  <summary><h3>A. Bentuk Deret Born Kedua f_B2</h3></summary>
+  <p><strong>Catatan:</strong> Dua kali tumbukan melalui propagator G_0^+</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan partial wave analysis secara tepat dalam rangkaian keterkaitan partial wave analysis dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok partial wave analysis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menunjukkan cara suku orde kedua memunculkan bagian imajiner sehingga memulihkan Teorema Optik secara bertahap.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan partial wave analysis dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung partial wave analysis pada subbab ini</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dimensi hitung terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Interpretasi fisik: partikel terhambur dari r' ke r'' lalu keluar ke arah k'.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti partial wave analysis sebagaimana dirumuskan pakem cabang Fisika Kuantum: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Unsur istilah yang menyusunnya (partial wave analysis) diurai lebih dulu, sebab kekeliruan pada keterkaitan partial wave analysis dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>f = f_B1 + f_B2; Im[f_B2(0)] = (k / 4pi) sigma_B1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur partial wave analysis diringkas oleh pakem cabang berikut: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi partial wave analysis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Evaluasi integral ganda dengan G_+(r' - r''); (2) ambil theta = 0; (3) verifikasi bahwa bagian imajiner f_B2(0) tepat cocok dengan sigma_tot dari Born pertama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus partial wave analysis dari awal sampai akhir: rumusan soal, penerapan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal pada partial wave analysis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data partial wave analysis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang partial wave analysis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Jika sigma_B1 = 10 fm^2 pada k = 2,0 fm^-1, maka Teorema Optik memaksa Im[f_B2(0)] = (2,0 x 10)/(4pi) = 1,592 fm. Latihan: Apakah f_B2 selalu dapat diselesaikan analitik untuk semua potensial? Jawaban: Sangat jarang; biasanya dihitung numerik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan partial wave analysis dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai partial wave analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pendekatan diagramatik penuh berada di cabang Teori Kuantum Medan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, partial wave analysis meletakkan bekal bagi seluruh rangkaian keterkaitan partial wave analysis dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai partial wave analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil partial wave analysis sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai partial wave analysis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan partial wave analysis secara tepat dalam rangkaian keterkaitan partial wave analysis dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan partial wave analysis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan partial wave analysis dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai partial wave analysis dalam keterkaitan partial wave analysis dengan bahasan lain di buku ini</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti partial wave analysis sebagaimana dirumuskan pakem cabang Fisika Kuantum: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Istilah penyusunnya — partial wave analysis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan partial wave analysis dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur partial wave analysis diringkas oleh pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi partial wave analysis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus partial wave analysis dari awal sampai akhir: rumusan soal, penerapan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal pada partial wave analysis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data partial wave analysis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang partial wave analysis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan partial wave analysis dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung partial wave analysis") dan subbab berikutnya ("Pertanyaan terbuka terkait partial wave analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung partial wave analysis" sebagai bekal masuk; tanpa bekal itu, partial wave analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait partial wave analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil partial wave analysis sebagai bahan mentahnya.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.2. Berlanjut ke aproksimasi eikonal Bab 13.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada partial wave analysis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan partial wave analysis dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem transmisi WKB antar dua titik balik klasik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menghitung sigma_tot dari |f_B1 + f_B2|^2 tanpa menjaga konsistensi orde perturbasi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait partial wave analysis</h3></summary>
-
+  <summary><h3>B. Aproksimasi Eikonal pada Energi Tinggi Sudut Kecil</h3></summary>
+  <p><strong>Catatan:</strong> Akumulasi fase sepanjang garis lurus z</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan partial wave analysis secara tepat dalam rangkaian keterkaitan partial wave analysis dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil partial wave analysis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memodelkan hamburan energi tinggi k a &gt;&gt; 1 dengan mengasumsikan lintasan partikel hampir lurus.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait partial wave analysis dalam keterkaitan partial wave analysis dengan bahasan lain di buku ini</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; kerangka kerja terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pergeseran fase eikonal 2 delta(b) = -(1/(hbar v)) int_{-inf}^{inf} V(b, z) dz; transformasi Fourier-Bessel J_0(qb).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti partial wave analysis sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — partial wave analysis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan partial wave analysis dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Parameter tumbukan b (m); fase profil chi(b) = - (1/(hbar v)) int V dz.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur partial wave analysis diringkas oleh pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi partial wave analysis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Integralkan potensial sepanjang sumbu z pada b tetap; (2) hitung profil 1 - e^(i chi(b)); (3) integralkan b J_0(qb) db.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus partial wave analysis dari awal sampai akhir: rumusan soal, penerapan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z pada partial wave analysis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data partial wave analysis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang partial wave analysis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk potensial kecil chi(b) &lt;&lt; 1, 1 - e^(i chi) ~ -i chi sehingga aproksimasi eikonal tepat mereduksi menjadi Born pertama. Latihan: Berapa nilai 1 - e^(i chi) pada cakram penyerap hitam? Jawaban: 1 (untuk b &lt;= a).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan partial wave analysis dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai partial wave analysis") dan subbab berikutnya ("Sejarah singkat pemahaman tentang partial wave analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Eikonal akurat untuk sudut kecil theta &lt;&lt; 1/sqrt(ka).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai partial wave analysis" sebagai bekal masuk; tanpa bekal itu, partial wave analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang partial wave analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil partial wave analysis sebagai bahan mentahnya.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.4. Menuju perbandingan eikonal vs Born Bab 13.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan aproksimasi eikonal pada energi rendah saat panjang gelombang lebih besar dari target.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang partial wave analysis</h3></summary>
-
+  <summary><h3>C. Perbandingan Unitaritas Born vs Eikonal</h3></summary>
+  <p><strong>Catatan:</strong> Keunggulan eikonal pada potensial kuat energi tinggi</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan partial wave analysis secara tepat dalam rangkaian keterkaitan partial wave analysis dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok partial wave analysis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan mengapa eikonal tetap memenuhi Teorema Optik pada sudut maju meskipun V_0 &gt;&gt; E_kecil.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang partial wave analysis dalam keterkaitan partial wave analysis dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Perbandingan sifat imajiner f_eik(0) terhadap eksponensial e^(i chi(b)).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: partial wave analysis dipahami mengikuti pakem cabang Fisika Kuantum — QCD: kebebasan asimtotik dekat, kurungan warna jauh. Pembaca dikenalkan pada kosakata pokoknya — partial wave analysis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan partial wave analysis dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>f_eik(0) = -i k int_0^inf b [e^(i chi(b)) - 1] db.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada partial wave analysis bertumpu pada pakem cabang ini: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal partial wave analysis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Ambil theta = 0 sehingga J_0(0) = 1; (2) evaluasi Im[f_eik(0)]; (3) verifikasi 4pi/k Im[f_eik(0)] = 4pi int b [1 - cos chi(b)] db = sigma_tot.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan partial wave analysis dengan bahasan lain di buku ini diambil kasus yang memuat partial wave analysis, lalu partial wave analysis dikerjakan mengikuti pakem aturan emas Fermi untuk laju transisi terinduksi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data partial wave analysis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga partial wave analysis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk bola hitam radius a, integral b db dari 0 ke a memberi a^2/2 sehingga sigma_tot = 2 pi a^2, cocok tepat dengan paradoks bayangan difraksi. Latihan: Apakah Born pertama dapat menghasilkan sigma_tot = 2 pi a^2 untuk bola hitam? Jawaban: Tidak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan partial wave analysis dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait partial wave analysis") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam partial wave analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas koreksi eikonal Glauber untuk hamburan inti majemuk.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait partial wave analysis" sebagai bekal masuk; tanpa bekal itu, partial wave analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam partial wave analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan keterkaitan partial wave analysis dengan bahasan lain di buku ini dengan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.4. Menuju faktor bentuk atom Bab 13.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan rumus eikonal untuk hamburan sudut balik theta = 180 derajat.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam partial wave analysis</h3></summary>
-
+  <summary><h3>D. Hamburan Elektron pada Atom dan Faktor Bentuk (Form Factor)</h3></summary>
+  <p><strong>Catatan:</strong> Pemetaan kerapatan muatan target</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan partial wave analysis secara tepat dalam rangkaian keterkaitan partial wave analysis dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil partial wave analysis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghubungkan amplitudo Born dengan faktor bentuk distribusi muatan F(q).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam partial wave analysis dalam keterkaitan partial wave analysis dengan bahasan lain di buku ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Rumus f(q) = f_titik(q) F(q); penentuan jari-jari rms target dari kemiringan F(q) di q kecil.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: partial wave analysis dipahami mengikuti pakem cabang Fisika Kuantum — ketidakpastian bersumber dari komutator [x,p]=i h-bar. Unsur istilah yang menyusunnya (partial wave analysis) diurai lebih dulu, sebab kekeliruan pada keterkaitan partial wave analysis dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>F(q) = int rho_norm(r) e^(-i q.r) d^3r; F(0) = 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada partial wave analysis bertumpu pada pakem cabang ini: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal partial wave analysis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Normalisasi kerapatan muatan target; (2) transformasi Fourier menjadi F(q); (3) baca jari-jari rms dari ekspansi F(q) ~ 1 - q^2 &lt;r^2&gt;/6.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan partial wave analysis dengan bahasan lain di buku ini diambil kasus yang memuat partial wave analysis, lalu partial wave analysis dikerjakan mengikuti pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data partial wave analysis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga partial wave analysis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika F(q) turun menjadi 0,90 pada q = 0,50 fm^-1, maka &lt;r^2&gt; ~ 6(0,10)/0,25 = 2,4 fm^2 sehingga r_rms ~ 1,55 fm. Latihan: Berapa nilai F(0) untuk semua distribusi muatan ternormalisasi? Jawaban: 1,0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan partial wave analysis dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang partial wave analysis") dan subbab berikutnya ("Sintesis sementara mengenai partial wave analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Struktur faktor kristal dibahas di cabang Fisika Zat Padat.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang partial wave analysis" sebagai bekal masuk; tanpa bekal itu, partial wave analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai partial wave analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan keterkaitan partial wave analysis dengan bahasan lain di buku ini dengan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.3. Menuju ringkasan Bab 13.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira faktor bentuk F(q) konstan 1 meski panjang gelombang elektron jauh lebih kecil daripada diameter target.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai partial wave analysis</h3></summary>
-
+  <summary><h3>E. Hamburan Elektron pada Atom Hidrogen (Ground State)</h3></summary>
+  <p><strong>Catatan:</strong> Contoh integrasi Born dengan muatan terhalang</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan partial wave analysis secara tepat dalam rangkaian keterkaitan partial wave analysis dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan partial wave analysis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan partial wave analysis dengan bahasan lain di buku ini.</p>
-
+  <p>Menghitung cross section diferensial elektron cepat yang menumbuk atom hidrogen netral.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai partial wave analysis dalam keterkaitan partial wave analysis dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Potensial efektif elektrostatik inti + awan elektron 1s; peluruhan dsigma/dOmega ~ 1/(4 + q^2 a_0^2)^2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: partial wave analysis dipahami mengikuti pakem cabang Fisika Kuantum — dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Istilah penyusunnya — partial wave analysis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan partial wave analysis dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jari-jari Bohr a_0 = 0,0529 nm.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada partial wave analysis bertumpu pada pakem cabang ini: aturan emas Fermi untuk laju transisi terinduksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal partial wave analysis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Hitung kerapatan elektron |psi_100|^2; (2) tentukan F(q) = 1/(1 + q^2 a_0^2 / 4)^2; (3) kalikan dengan amplitudo Coulomb [Z - F(q)].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan partial wave analysis dengan bahasan lain di buku ini diambil kasus yang memuat partial wave analysis, lalu partial wave analysis dikerjakan mengikuti pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data partial wave analysis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga partial wave analysis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada q = 0, [1 - F(0)] = 0 membatalkan singularitas Coulomb sehingga dsigma/dOmega berhingga (4 a_0^2 = 0,0112 nm^2/sr)! Latihan: Apa terjadi saat q a_0 &gt;&gt; 1? Jawaban: F(q) -&gt; 0 sehingga mendekati hamburan Rutherford murni pada inti proton.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan partial wave analysis dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam partial wave analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Efek pertukaran elektron proyektil dan elektron atom diabaikan di energi tinggi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam partial wave analysis" sebagai bekal masuk; tanpa bekal itu, partial wave analysis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan partial wave analysis dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar resonansi dan Regge poles sekilas". Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan keterkaitan partial wave analysis dengan bahasan lain di buku ini dengan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.4.2; Sakurai dan Napolitano (2020), Bab 7.3. Menuju potensial inelastik Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan kontribusi awan elektron 1s sehingga memprediksi singularitas tak hingga di theta = 0 untuk atom netral.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Pertanyaan terbuka seputar resonansi dan Regge poles sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Scattering Kuantum: Cross Section dan Partial Wave" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui mekanisme resonansi dan Regge poles sekilas langkah demi langkah; Penerapan resonansi dan Regge poles sekilas pada kasus nyata; Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas; Salah tafsir yang lazim mengenai resonansi dan Regge poles sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar resonansi dan Regge poles sekilas sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Hamburan Inelastik dan Saluran Reaksi (Pengantar)</h2></summary>
+<p><strong>Catatan:</strong> Memperluas kerangka elastik menuju proses eksitasi target dan penyerapan.</p>
   <details>
-  <summary><h3>A. Mekanisme resonansi dan Regge poles sekilas langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Hamburan Elastik vs Inelastik (Beda Energi)</h3></summary>
+  <p><strong>Catatan:</strong> Kekekalan energi E_f = E_i - Delta E</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian pertanyaan terbuka seputar resonansi dan Regge poles sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil resonansi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung perubahan panjang gelombang partikel ketika sebagian energi kinetik dipakai mengeksitasi target.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme resonansi dalam pertanyaan terbuka seputar resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; kerangka kerja terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Perbedaan |k_f| &lt; |k_i|; ambang energi minimum agar saluran inelastik terbuka.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Istilah penyusunnya — resonansi; regge poles sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar resonansi dan Regge poles sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Energi eksitasi Delta E (eV atau MeV); transfer momentum q = k_f - k_i.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Periksa syarat E_i &gt; Delta E; (2) hitung k_f = sqrt(2 mu (E_i - Delta E))/hbar; (3) evaluasi q = sqrt(k_i^2 + k_f^2 - 2 k_i k_f cos theta).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem Shor mereduksi faktorisasi ke pencarian periode via QFT pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Elektron 15 eV mengeksitasi atom hidrogen (n=1 -&gt; n=2, Delta E = 10,2 eV) terhambur dengan sisa energi 4,8 eV (k_f = 1,12e10 m^-1). Latihan: Berapa energi minimum agar saluran n = 2 terbuka? Jawaban: 10,2 eV.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar resonansi dan Regge poles sekilas. Ruang subbab berikutnya ("Penerapan resonansi dan Regge poles sekilas pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas reaksi kimia atau tumbukan reaktif molekuler.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, resonansi dan Regge poles sekilas meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar resonansi dan Regge poles sekilas. Ke depan, hasilnya diteruskan ke "Penerapan resonansi dan Regge poles sekilas pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.3. Berlanjut ke faktor fluks Bab 14.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada resonansi dan Regge poles sekilas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar resonansi dan Regge poles sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memakai rumus q = 2 k sin(theta/2) pada hamburan inelastik di mana k_f != k_i.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan resonansi dan Regge poles sekilas pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Rasio Fluks (k_f / k_i) pada Cross Section Inelastik</h3></summary>
+  <p><strong>Catatan:</strong> dsigma_fi/dOmega = (k_f/k_i) |f_fi|^2</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian pertanyaan terbuka seputar resonansi dan Regge poles sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil resonansi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menyertakan koreksi kecepatan keluar partikel yang lebih lambat pada hamburan inelastik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan resonansi dalam pertanyaan terbuka seputar resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dimensi hitung terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Definisi rasio fluks J_out / J_in; penekanan cross section dekat ambang reaksi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Pembaca dikenalkan pada kosakata pokoknya — resonansi; regge poles sekilas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar resonansi dan Regge poles sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>k_i (m^-1); k_f (m^-1); amplitudo transisi f_fi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Hitung k_i dan k_f; (2) evaluasi amplitudo transisi Born |&lt;f|V|i&gt;|^2; (3) kalikan dengan rasio k_f / k_i.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada tumbukan elektron 10,5 eV -&gt; eksitasi 10,2 eV (sisa 0,3 eV), rasio k_f/k_i = sqrt(0,3/10,5) = 0,169 yang menekan cross section secara tajam. Latihan: Berapa nilai k_f/k_i tepat di ambang eksitasi? Jawaban: 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar resonansi dan Regge poles sekilas. Ruang subbab sebelumnya ("Mekanisme resonansi dan Regge poles sekilas langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teori reaksi multi-partikel tiga benda.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme resonansi dan Regge poles sekilas langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.3. Menuju teorema optik umum Bab 14.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada resonansi dan Regge poles sekilas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar resonansi dan Regge poles sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa mengalikan faktor k_f/k_i saat menghitung cross section eksitasi atom.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas</h3></summary>
-
+  <summary><h3>C. Teorema Optik Diperluas dengan Hamburan Inelastik</h3></summary>
+  <p><strong>Catatan:</strong> sigma_tot = sigma_el + sigma_inel = (4pi/k) Im[f_el(0)]</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian pertanyaan terbuka seputar resonansi dan Regge poles sekilas. Pada akhir subbab, pembaca sanggup membedakan resonansi dari regge poles sekilas dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar resonansi dan Regge poles sekilas.</p>
-
+  <p>Mengaitkan amplitudo elastik maju dengan jumlah seluruh saluran elastik dan inelastik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar resonansi dan Regge poles sekilas</li>
-    <li>Pokok kegagalan model resonansi pada subbab ini</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Hilangnya probabilitas dari saluran elastik terukur sebagai sigma_inel.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: resonansi dan Regge poles sekilas dipahami mengikuti pakem cabang Fisika Kuantum — transmisi WKB antar dua titik balik klasik. Unsur istilah yang menyusunnya (resonansi; regge poles sekilas) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar resonansi dan Regge poles sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>sigma_tot = sigma_el + sigma_inel.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada resonansi dan Regge poles sekilas bertumpu pada pakem cabang ini: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal resonansi dan Regge poles sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Hitung Im[f_el(0)]; (2) evaluasi sigma_tot = (4pi/k) Im[f_el(0)]; (3) kurangi sigma_el untuk mendapatkan sigma_inel.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar resonansi dan Regge poles sekilas diambil kasus yang memuat resonansi, lalu resonansi dan Regge poles sekilas dikerjakan mengikuti pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data resonansi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga resonansi dan Regge poles sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika sigma_tot = 15,0 b dari Teorema Optik dan integrasi sudut elastik memberi sigma_el = 9,5 b, maka cross section inelastik total adalah 5,5 b. Latihan: Jika sigma_el = sigma_tot, apa artinya? Jawaban: Tidak ada saluran inelastik terbuka.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar resonansi dan Regge poles sekilas. Ruang subbab sebelumnya ("Penerapan resonansi dan Regge poles sekilas pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis saluran-terkopel numerik berada di fisika nuklir lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan resonansi dan Regge poles sekilas pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar resonansi dan Regge poles sekilas dengan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai resonansi dan Regge poles sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian pertanyaan terbuka seputar resonansi dan Regge poles sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok resonansi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai resonansi dalam pertanyaan terbuka seputar resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Unsur istilah yang menyusunnya (resonansi; regge poles sekilas) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar resonansi dan Regge poles sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: aturan emas Fermi untuk laju transisi terinduksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar resonansi dan Regge poles sekilas. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas") dan subbab berikutnya ("Pertanyaan terbuka terkait resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.5. Menuju hukum 1/v neutron lambat Bab 14.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada resonansi dan Regge poles sekilas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar resonansi dan Regge poles sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem aturan emas Fermi untuk laju transisi terinduksi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memasukkan f_inel ke dalam rumus Teorema Optik alih-alih f_el(0).</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait resonansi dan Regge poles sekilas</h3></summary>
-
+  <summary><h3>D. Hukum 1/v untuk Penangkapan Neutron Lambat</h3></summary>
+  <p><strong>Catatan:</strong> Skala sigma_abs proporsional 1/k ~ 1/v</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian pertanyaan terbuka seputar resonansi dan Regge poles sekilas. Pada akhir subbab, pembaca sanggup membedakan resonansi dari regge poles sekilas dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar resonansi dan Regge poles sekilas.</p>
-
+  <p>Menjelaskan mengapa reaksi penangkapan neutron lambat oleh inti atom semakin besar saat kecepatan mengecil.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait resonansi dalam pertanyaan terbuka seputar resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dimensi hitung terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Dari sigma_abs = (pi/k^2)(1 - |S_0|^2) dengan (1 - |S_0|^2) proporsional k pada energi rendah.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: resonansi dan Regge poles sekilas dipahami mengikuti pakem cabang Fisika Kuantum — transmisi WKB antar dua titik balik klasik. Pembaca dikenalkan pada kosakata pokoknya — resonansi; regge poles sekilas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar resonansi dan Regge poles sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kecepatan neutron v (m/s); energi termal ~0,025 eV.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada resonansi dan Regge poles sekilas bertumpu pada pakem cabang ini: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal resonansi dan Regge poles sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Evaluasi faktor kinematis 1/k^2; (2) kalikan peluang tembus l=0 proporsional k; (3) hasilkan sigma_abs proporsional 1/v.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar resonansi dan Regge poles sekilas diambil kasus yang memuat resonansi, lalu resonansi dan Regge poles sekilas dikerjakan mengikuti pakem aturan emas Fermi untuk laju transisi terinduksi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data resonansi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga resonansi dan Regge poles sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika sigma_abs neutron termal (v = 2200 m/s) adalah 500 b, pada kecepatan 1100 m/s (energi 1/4 kali) nilai sigma_abs naik menjadi 1000 b. Latihan: Berapa nilai sigma_abs jika kecepatan naik 4 kali? Jawaban: 125 b.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar resonansi dan Regge poles sekilas. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai resonansi dan Regge poles sekilas") dan subbab berikutnya ("Sintesis sementara mengenai resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fisika reaktor fisi dibahas lengkap di cabang Fisika Nuklir.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar resonansi dan Regge poles sekilas dengan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Shankar (1994), Bab 19.5. Menuju batas cakupan Bab 14.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira hukum 1/v berlaku melintasi puncak resonansi tajam neutron.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai resonansi dan Regge poles sekilas</h3></summary>
-
+  <summary><h3>E. Keterkaitan Aturan Emas Fermi dengan Matriks-T</h3></summary>
+  <p><strong>Catatan:</strong> Transisi dari cross section ke laju transisi W</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian pertanyaan terbuka seputar resonansi dan Regge poles sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil resonansi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghubungkan teori hamburan Born dengan laju transisi perturbasi bergantung waktu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai resonansi dalam pertanyaan terbuka seputar resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; kerangka kerja terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>W_{i-&gt;f} = (2pi/hbar) |T_fi|^2 rho(E_f); kesetaraan langsung dengan dsigma/dOmega.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi dan Regge poles sekilas, dibaca persis dalam pakem cabang Fisika Kuantum: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Pembaca dikenalkan pada kosakata pokoknya — resonansi; regge poles sekilas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar resonansi dan Regge poles sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kerapatan keadaan akhir rho(E_f); volume kotak normalisasi V.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi dan Regge poles sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi dan Regge poles sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Tulis kerapatan keadaan bola 3D; (2) bagi laju transisi dengan fluks datang v/V; (3) pastikan volume kotak V saling menghapus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar resonansi dan Regge poles sekilas yang memuat resonansi: diketahui dan ditanyakan ditulis lebih dulu, pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh diterapkan pada resonansi dan Regge poles sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi dan Regge poles sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika volume kotak normalisasi digandakan 8 kali, fluks datang turun 8 kali dan rho(E_f) naik 8 kali sehingga cross section fisik tetap tidak berubah. Latihan: Besaran fisik apa yang seharusnya tidak pernah bergantung pada ukuran kotak normalisasi V? Jawaban: Cross section dan laju peluruhan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar resonansi dan Regge poles sekilas. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rincian perturbasi bergantung waktu diulas di buku sebelumnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar resonansi dan Regge poles sekilas untuk dipakai pada bab berikutnya, "Teknik analisis terkait cross section diferensial". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 5.7 dan Bab 7.2. Membuka hamburan Coulomb Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meninggalkan faktor volume kotak V di hasil akhir cross section.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Teknik analisis terkait cross section diferensial</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Scattering Kuantum: Cross Section dan Partial Wave" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui pengertian cross section diferensial dan kedudukannya dalam bab ini; Penerapan cross section diferensial pada kasus nyata; Batas keabsahan dan kegagalan model cross section diferensial; Sejarah singkat pemahaman tentang cross section diferensial. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait cross section diferensial sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Hamburan Coulomb dan Rumus Rutherford</h2></summary>
+<p><strong>Catatan:</strong> Menganalisis interaksi berjangkauan panjang 1/r yang tidak meluruh lebih cepat dari 1/r.</p>
   <details>
-  <summary><h3>A. Pengertian cross section diferensial dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Kegagalan Bentuk Asimtotik Standar pada Potensial 1/r</h3></summary>
+  <p><strong>Catatan:</strong> Munculnya fase logaritmik Coulomb</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian teknik analisis terkait cross section diferensial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cross section diferensial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menjelaskan mengapa gelombang partikel dalam potensial Coulomb tidak pernah menjadi gelombang bidang bebas sempurna.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian cross section diferensial dalam teknik analisis terkait cross section diferensial</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dimensi hitung terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Parameter Sommerfeld eta = Z_1 Z_2 e^2 / (4pi eps_0 hbar v); modifikasi fase -eta ln(2kr).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cross section diferensial sebagaimana dirumuskan pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Istilah penyusunnya — cross section diferensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait cross section diferensial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>eta (tak berdimensi); muatan proyektil Z_1 e dan target Z_2 e.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cross section diferensial diringkas oleh pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cross section diferensial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Hitung parameter Sommerfeld eta; (2) ganti kr dengan kr - eta ln(2kr) pada fungsi gelombang asimtotik; (3) pisahkan amplitudo Coulomb f_c(theta).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cross section diferensial dari awal sampai akhir: rumusan soal, penerapan pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 pada cross section diferensial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cross section diferensial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cross section diferensial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Hamburan proton 1 MeV (v = 1,38e7 m/s) pada inti emas (Z = 79) memiliki parameter Sommerfeld eta = 79 x 1,44 / (197,3 x 0,046) = 12,5 &gt;&gt; 1. Latihan: Apa tanda eta untuk hamburan elektron-proton? Jawaban: Negatif.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait cross section diferensial. Ruang subbab berikutnya ("Penerapan cross section diferensial pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menurunkan fungsi hipergeometrik konfluen penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, cross section diferensial meletakkan bekal bagi seluruh rangkaian teknik analisis terkait cross section diferensial. Ke depan, hasilnya diteruskan ke "Penerapan cross section diferensial pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cross section diferensial sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan cross section diferensial pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian teknik analisis terkait cross section diferensial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cross section diferensial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan cross section diferensial pada kasus nyata dalam teknik analisis terkait cross section diferensial</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; kerangka kerja terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cross section diferensial, dibaca persis dalam pakem cabang Fisika Kuantum: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Unsur istilah yang menyusunnya (cross section diferensial) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait cross section diferensial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cross section diferensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cross section diferensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait cross section diferensial yang memuat cross section diferensial: diketahui dan ditanyakan ditulis lebih dulu, pakem aturan emas Fermi untuk laju transisi terinduksi diterapkan pada cross section diferensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cross section diferensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cross section diferensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait cross section diferensial. Ruang subbab sebelumnya ("Pengertian cross section diferensial dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian cross section diferensial dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, cross section diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model cross section diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.10; Shankar (1994), Bab 19.6. Berlanjut ke rumus Rutherford Bab 15.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cross section diferensial ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Shor mereduksi faktorisasi ke pencarian periode via QFT); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menerapkan deret gelombang parsial standar tanpa modifikasi fase Coulomb.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model cross section diferensial</h3></summary>
-
+  <summary><h3>B. Kesamaan Ajaib Rumus Rutherford Klasik dan Kuantum</h3></summary>
+  <p><strong>Catatan:</strong> dsigma/dOmega = [Z_1 Z_2 e^2 / (16pi eps_0 E sin^2(theta/2))]^2</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian teknik analisis terkait cross section diferensial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cross section diferensial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membuktikan bahwa mekanika kuantum (Born maupun eksak) memberi cross section Rutherford identik dengan klasik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait cross section diferensial</li>
-    <li>Pokok kegagalan model cross section diferensial pada subbab ini</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; dimensi hitung terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Hilangnya konstanta Planck hbar dari hasil akhir |f_c|^2; divergensi di sudut depan theta -&gt; 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cross section diferensial dipahami mengikuti pakem cabang Fisika Kuantum — pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Istilah penyusunnya — cross section diferensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait cross section diferensial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>E (energi kinetik pusat massa); faktor sin^4(theta/2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cross section diferensial bertumpu pada pakem cabang ini: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cross section diferensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Hitung jarak pendekatan terdekat d_0 = Z_1 Z_2 e^2 / (4pi eps_0 E); (2) evaluasi dsigma/dOmega = (d_0 / 4)^2 / sin^4(theta/2); (3) periksa satuan luas/sr.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait cross section diferensial diambil kasus yang memuat cross section diferensial, lalu cross section diferensial dikerjakan mengikuti pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cross section diferensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cross section diferensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada theta = 90 derajat (sin^4 45 = 0,25), jika d_0 = 20 fm, maka dsigma/dOmega = (5)^2 / 0,25 = 100 fm^2/sr = 1,0 b/sr. Latihan: Rasio dsigma pada theta = 60 derajat dibanding 180 derajat? Jawaban: (1/0,25)^2 = 16 kali.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait cross section diferensial. Ruang subbab sebelumnya ("Penerapan cross section diferensial pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Efek relativistik (hamburan Mott) berada di cabang TQM.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan cross section diferensial pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, cross section diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang cross section diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan teknik analisis terkait cross section diferensial dengan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang cross section diferensial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian teknik analisis terkait cross section diferensial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cross section diferensial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang cross section diferensial dalam teknik analisis terkait cross section diferensial</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; kerangka kerja terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cross section diferensial, dibaca persis dalam pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Unsur istilah yang menyusunnya (cross section diferensial) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait cross section diferensial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cross section diferensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cross section diferensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait cross section diferensial yang memuat cross section diferensial: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z diterapkan pada cross section diferensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cross section diferensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cross section diferensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait cross section diferensial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model cross section diferensial") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model cross section diferensial" sebagai bekal masuk; tanpa bekal itu, cross section diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan cross section diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan cross section diferensial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian teknik analisis terkait cross section diferensial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cross section diferensial tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan cross section diferensial dalam teknik analisis terkait cross section diferensial</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; kerangka kerja terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cross section diferensial, dibaca persis dalam pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Unsur istilah yang menyusunnya (cross section diferensial) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait cross section diferensial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cross section diferensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cross section diferensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait cross section diferensial yang memuat cross section diferensial: diketahui dan ditanyakan ditulis lebih dulu, pakem Shor mereduksi faktorisasi ke pencarian periode via QFT diterapkan pada cross section diferensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cross section diferensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cross section diferensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait cross section diferensial. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang cross section diferensial") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang cross section diferensial" sebagai bekal masuk; tanpa bekal itu, cross section diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam cross section diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.4.2; Sakurai dan Napolitano (2020), Bab 7.10. Menuju hamburan Mott/identik Bab 15.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cross section diferensial ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pelanggaran CHSH menyingkirkan variabel tersembunyi lokal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira faktor hbar bertahan di dsigma/dOmega Rutherford padahal hanya muncul di fase f_c.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam cross section diferensial</h3></summary>
-
+  <summary><h3>C. Divergensi Sudut Depan dan Efek Screening</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa sigma_tot atom nyata selalu berhingga</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian teknik analisis terkait cross section diferensial. Pada akhir subbab, pembaca sanggup membedakan cross section diferensial dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait cross section diferensial.</p>
-
+  <p>Menjelaskan bagaimana awan elektron atom memotong ekor 1/r sehingga sigma_tot menjadi terhingga.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam cross section diferensial dalam teknik analisis terkait cross section diferensial</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Perbandingan Rutherford murni (sigma_tot = tak hingga) vs Yukawa/Thomas-Fermi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cross section diferensial, dibaca persis dalam pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Unsur istilah yang menyusunnya (cross section diferensial) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait cross section diferensial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Radius screening a_TF (m); sudut potong minimum theta_min ~ 1/(k a_TF).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cross section diferensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cross section diferensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Tetapkan parameter screening a_TF; (2) potong integral sudut pada theta_min; (3) peroleh sigma_tot ~ pi a_TF^2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait cross section diferensial yang memuat cross section diferensial: diketahui dan ditanyakan ditulis lebih dulu, pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% diterapkan pada cross section diferensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cross section diferensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cross section diferensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Elektron cepat menumbuk atom netral memiliki panjang screening orde 0,05 nm sehingga sigma_tot berhingga (~10^-20 m^2), bukan tak hingga. Latihan: Apa yang menyebabkan tidak adanya elektron bebas sempurna di jarak jauh pada atom netral? Jawaban: Perisai muatan negatif awan elektron.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait cross section diferensial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan cross section diferensial") dan subbab berikutnya ("Sintesis sementara mengenai cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas model potensial screening multi-exponential.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan cross section diferensial" sebagai bekal masuk; tanpa bekal itu, cross section diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai cross section diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem Shor mereduksi faktorisasi ke pencarian periode via QFT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.4.2. Menuju hamburan nuklir+Coulomb Bab 15.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba mengintegralkan rumus Rutherford murni dari 0 sampai pi untuk mencari sigma_tot.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai cross section diferensial</h3></summary>
-
+  <summary><h3>D. Interferensi Hamburan Coulomb dan Gaya Nuklir</h3></summary>
+  <p><strong>Catatan:</strong> Penentuan radius inti dari deviasi Rutherford</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian teknik analisis terkait cross section diferensial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cross section diferensial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menunjukkan cara fisikawan mengukur ukuran inti atom melalui penyimpangan dari hukum Rutherford di sudut besar.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai cross section diferensial dalam teknik analisis terkait cross section diferensial</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; dimensi hitung terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Penjumlahan f_tot = f_c + f_n; sudut kritis di mana jarak terdekat mendekati radius inti R.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cross section diferensial dipahami mengikuti pakem cabang Fisika Kuantum — dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Pembaca dikenalkan pada kosakata pokoknya — cross section diferensial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait cross section diferensial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>R ~ 1,2 A^(1/3) fm; energi batas Coulomb V_c = Z_1 Z_2 e^2 / (4pi eps_0 R).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cross section diferensial bertumpu pada pakem cabang ini: aturan emas Fermi untuk laju transisi terinduksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cross section diferensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Hitung tinggi penghalang Coulomb inti; (2) bandingkan dengan energi proyektil E; (3) amati penurunan tajam di bawah kurva Rutherford saat E &gt; V_c.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait cross section diferensial diambil kasus yang memuat cross section diferensial, lalu cross section diferensial dikerjakan mengikuti pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cross section diferensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cross section diferensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk partikel alfa (Z=2) pada inti emas (Z=79, R ~ 7,0 fm), tinggi penghalang Coulomb adalah (2 x 79 x 1,44)/7,0 = 32,5 MeV. Latihan: Pada energi 5 MeV, apakah hamburan alfa-emas mengikuti Rutherford murni? Jawaban: Ya, di semua sudut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait cross section diferensial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model optik nuklir terperinci dibahas pada cabang Fisika Nuklir.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam cross section diferensial" sebagai bekal masuk; tanpa bekal itu, cross section diferensial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait cross section diferensial untuk dipakai pada bab berikutnya, "Model teoretis untuk resonansi dan Regge poles sekilas". Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan teknik analisis terkait cross section diferensial dengan pakem Shor mereduksi faktorisasi ke pencarian periode via QFT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.10. Menuju pergeseran fase Coulomb Bab 15.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan efek tolakan Coulomb saat memodelkan tumbukan proton-proton energi rendah.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Hamburan Dua Partikel Bermuatan Identik (Mott Nonrelativistik)</h3></summary>
+  <p><strong>Catatan:</strong> Osilasi interferensi di sekitar 90 derajat</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggabungkan rumus Coulomb dengan aturan simetrisasi partikel identik.</p>
+  <h4>Poin bahasan</h4>
+  <p>Suku interferensi cos(eta ln tan^2(theta/2)) untuk dua proton atau dua inti alfa.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Parameter Sommerfeld eta; rasio terhadap Rutherford klasik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Tulis f_c(theta) dan f_c(pi - theta); (2) bentuk |f(theta) +/- f(pi - theta)|^2; (3) amati nilai di theta = 90 derajat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk dua inti alfa (boson spin 0), di theta = 90 derajat cross sectionnya tepat dua kali nilai penjumlahan klasik Rutherford kedua jalur. Latihan: Berapa perbandingan di theta = 90 derajat untuk dua proton spin triplet? Jawaban: 0 (batal destruktif sempurna).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas koreksi spin-1/2 Dirac.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sakurai dan Napolitano (2020), Bab 7.10. Membuka bab resonansi dan kutub Regge Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan suku fase logaritmik relatif antara theta dan pi - theta pada interferensi Coulomb.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Model teoretis untuk resonansi dan Regge poles sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Scattering Kuantum: Cross Section dan Partial Wave" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui pengertian resonansi dan Regge poles sekilas dan kedudukannya dalam bab ini; Penerapan resonansi dan Regge poles sekilas pada kasus nyata; Pertanyaan terbuka terkait resonansi dan Regge poles sekilas; Teknik pengukuran yang terkait dengan resonansi dan Regge poles sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk resonansi dan Regge poles sekilas sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Resonansi Hamburan, Breit-Wigner, dan Kutub Regge</h2></summary>
+<p><strong>Catatan:</strong> Menganalisis puncak tajam cross section akibat keadaan kuasi-terikat dan pengantar kutub Regge.</p>
   <details>
-  <summary><h3>A. Pengertian resonansi dan Regge poles sekilas dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Mekanisme Resonansi dan Lompatan Fase pi</h3></summary>
+  <p><strong>Catatan:</strong> Keadaan kuasi-terikat berumur hidup tau = hbar / Gamma</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian model teoretis untuk resonansi dan Regge poles sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai resonansi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghubungkan lonjakan tajam sigma_l di sekitar energi E_R dengan kenaikan cepat pergeseran fase delta_l melewati pi/2.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian resonansi dalam model teoretis untuk resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; kerangka kerja terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pembentukan gelombang terperangkap sementara di balik penghalang; penundaan waktu Wigner tau_W = 2 hbar d(delta_l)/dE.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Istilah penyusunnya — resonansi; regge poles sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk resonansi dan Regge poles sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Energi resonansi E_R (eV atau MeV); lebar penuh setengah maksimum Gamma (FWHM).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Identifikasi energi E_R tempat delta_l(E_R) = pi/2; (2) ukur kemiringan d(delta_l)/dE; (3) hitung umur hidup tau = hbar / Gamma.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem transmisi WKB antar dua titik balik klasik pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Resonansi nuklir berlebar Gamma = 0,10 MeV memiliki umur hidup keadaan kuasi-terikat tau = 6,58e-22 / 0,10 = 6,58e-21 s. Latihan: Berapa lebar Gamma jika umur hidup diperpanjang 10 kali? Jawaban: 0,010 MeV.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk resonansi dan Regge poles sekilas. Ruang subbab berikutnya ("Penerapan resonansi dan Regge poles sekilas pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas resonansi tumpang tindih banyak tingkat.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, resonansi dan Regge poles sekilas meletakkan bekal bagi seluruh rangkaian model teoretis untuk resonansi dan Regge poles sekilas. Ke depan, hasilnya diteruskan ke "Penerapan resonansi dan Regge poles sekilas pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem aturan emas Fermi untuk laju transisi terinduksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan resonansi dan Regge poles sekilas pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian model teoretis untuk resonansi dan Regge poles sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok resonansi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan resonansi dalam model teoretis untuk resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi dan Regge poles sekilas, dibaca persis dalam pakem cabang Fisika Kuantum: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Istilah penyusunnya — resonansi; regge poles sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk resonansi dan Regge poles sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi dan Regge poles sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi dan Regge poles sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk resonansi dan Regge poles sekilas yang memuat resonansi: diketahui dan ditanyakan ditulis lebih dulu, pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 diterapkan pada resonansi dan Regge poles sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi dan Regge poles sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk resonansi dan Regge poles sekilas. Ruang subbab sebelumnya ("Pengertian resonansi dan Regge poles sekilas dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian resonansi dan Regge poles sekilas dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.6; Shankar (1994), Bab 19.5. Menuju rumus Breit-Wigner Bab 16.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada resonansi dan Regge poles sekilas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga Goldstone diserap menjadi massa longitudinal W dan Z); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira puncak resonansi terjadi saat delta_l = pi (padahal sin^2 pi = 0, justru minimum!).</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait resonansi dan Regge poles sekilas</h3></summary>
-
+  <summary><h3>B. Rumus Resonansi Breit-Wigner</h3></summary>
+  <p><strong>Catatan:</strong> sigma_l(E) = [4pi(2l+1)/k^2] (Gamma^2 / 4) / [(E - E_R)^2 + Gamma^2 / 4]</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian model teoretis untuk resonansi dan Regge poles sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai resonansi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengevaluasi bentuk profil Lorentzian cross section elastik di sekitar resonansi terisolasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait resonansi dalam model teoretis untuk resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Ekspansi cot(delta_l) ~ -2(E - E_R)/Gamma; pencapaian batas unitaritas penuh tepat di E = E_R.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi dan Regge poles sekilas, dibaca persis dalam pakem cabang Fisika Kuantum: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Unsur istilah yang menyusunnya (resonansi; regge poles sekilas) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk resonansi dan Regge poles sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>E_R; Gamma; delta_l = arctan((Gamma/2)/(E_R - E)).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi dan Regge poles sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi dan Regge poles sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Masukkan E_R dan Gamma ke cot(delta_l); (2) hitung sin^2(delta_l) = (Gamma^2/4)/[(E - E_R)^2 + Gamma^2/4]; (3) kalikan dengan batas unitaritas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk resonansi dan Regge poles sekilas yang memuat resonansi: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z diterapkan pada resonansi dan Regge poles sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi dan Regge poles sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Di E = E_R + Gamma/2, nilai sin^2(delta_l) = 0,50 (setengah puncak unitaritas) dengan pergeseran fase delta_l = 135 derajat. Latihan: Pada E berapa pergeseran fase bernilai tepat 45 derajat? Jawaban: E = E_R - Gamma/2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk resonansi dan Regge poles sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan resonansi dan Regge poles sekilas pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Koreksi fase latar belakang delta_bg dibahas di Bab 16.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan resonansi dan Regge poles sekilas pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan resonansi dan Regge poles sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian model teoretis untuk resonansi dan Regge poles sekilas. Pada akhir subbab, pembaca sanggup membedakan resonansi dari regge poles sekilas dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk resonansi dan Regge poles sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan resonansi dalam model teoretis untuk resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; kerangka kerja terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: resonansi dan Regge poles sekilas dipahami mengikuti pakem cabang Fisika Kuantum — dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Unsur istilah yang menyusunnya (resonansi; regge poles sekilas) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk resonansi dan Regge poles sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada resonansi dan Regge poles sekilas bertumpu pada pakem cabang ini: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal resonansi dan Regge poles sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk resonansi dan Regge poles sekilas diambil kasus yang memuat resonansi, lalu resonansi dan Regge poles sekilas dikerjakan mengikuti pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data resonansi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga resonansi dan Regge poles sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk resonansi dan Regge poles sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait resonansi dan Regge poles sekilas") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan model teoretis untuk resonansi dan Regge poles sekilas dengan pakem aturan emas Fermi untuk laju transisi terinduksi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.6. Menuju profil asimetris Fano Bab 16.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada resonansi dan Regge poles sekilas, kekeliruan khas pembaca adalah tertukar antara resonansi dan regge poles sekilas, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memakai lebar penuh Gamma di tempat setengah lebar Gamma/2 pada rumus penyebut.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas</h3></summary>
-
+  <summary><h3>C. Interferensi Resonansi dengan Latar Belakang (Profil Fano)</h3></summary>
+  <p><strong>Catatan:</strong> Asimetri puncak dan lembah</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian model teoretis untuk resonansi dan Regge poles sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil resonansi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan mengapa puncak resonansi eksperimen sering tampak miring disertai penurunan tajam.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam resonansi dalam model teoretis untuk resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Dekomposisi delta_l = delta_bg + delta_res; parameter asimetri Fano q.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi dan Regge poles sekilas, dibaca persis dalam pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Istilah penyusunnya — resonansi; regge poles sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk resonansi dan Regge poles sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>q = -cot(delta_bg); energi tereduksi epsilon = 2(E - E_R)/Gamma.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi dan Regge poles sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi dan Regge poles sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Pisahkan fase latar belakang lambat delta_bg; (2) evaluasi sin^2(delta_bg + delta_res); (3) cocokkan bentuk asimetris (q + epsilon)^2 / (1 + epsilon^2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk resonansi dan Regge poles sekilas yang memuat resonansi: diketahui dan ditanyakan ditulis lebih dulu, pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar diterapkan pada resonansi dan Regge poles sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi dan Regge poles sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Saat delta_bg = 45 derajat (q = -1), di epsilon = +1 nilai cross section tepat jatuh ke nol, sedangkan di epsilon = -1 memuncak di batas unitaritas penuh. Latihan: Pada nilai delta_bg berapa profil Breit-Wigner simetris murni muncul? Jawaban: delta_bg = 0 atau pi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk resonansi dan Regge poles sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan resonansi dan Regge poles sekilas") dan subbab berikutnya ("Sintesis sementara mengenai resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Resonansi Fano optik tidak diulas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.6. Menuju kutub matriks-S Bab 16.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan ada dua resonansi berbeda ketika melihat satu profil Fano yang memiliki puncak dan lembah berdekatan.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai resonansi dan Regge poles sekilas</h3></summary>
-
+  <summary><h3>D. Kutub Matriks-S di Bidang Energi Kompleks</h3></summary>
+  <p><strong>Catatan:</strong> E = E_R - i Gamma/2</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian model teoretis untuk resonansi dan Regge poles sekilas. Pada akhir subbab, pembaca sanggup membedakan resonansi dari regge poles sekilas dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk resonansi dan Regge poles sekilas.</p>
-
+  <p>Menghubungkan resonansi fisis dengan kutub fungsi analitik matriks-S di lembaran Riemann kedua.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai resonansi dalam model teoretis untuk resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; kerangka kerja terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Perilaku evolusi waktu exp(-i E_R t/hbar - Gamma t/(2 hbar)); peluruhan eksponensial probabilitas |psi|^2 ~ e^(-Gamma t/hbar).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: aturan emas Fermi untuk laju transisi terinduksi. Pembaca dikenalkan pada kosakata pokoknya — resonansi; regge poles sekilas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk resonansi dan Regge poles sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Energi kompleks E_pole = E_R - i Gamma/2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Cari nol dari denominator S_l(E) = (E - E_R - i Gamma/2)/(E - E_R + i Gamma/2); (2) baca bagian riil sebagai E_R; (3) baca minus dua kali bagian imajiner sebagai Gamma.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Jika kutub matriks-S terletak di E = (5,0 - 0,2i) MeV, maka energi resonansi adalah 5,0 MeV dan lebar penuh Gamma = 0,40 MeV. Latihan: Berapa umur hidup keadaan itu? Jawaban: 6,58e-22 / 0,40 = 1,65e-21 s.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk resonansi dan Regge poles sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sifat branch cut teori medan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk resonansi dan Regge poles sekilas untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar cross section diferensial". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.6. Menuju pengantar kutub Regge Bab 16.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meletakkan kutub resonansi peluruh di bagian imajiner positif yang membuat probabilitas meledak terhadap waktu.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Pengantar Kutub Regge (Momentum Sudut Kompleks)</h3></summary>
+  <p><strong>Catatan:</strong> Trajektori alpha(E) dan penyatuan resonansi</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memperkenalkan secara ringkas ide melanjutkan bilangan kuantum l ke bidang kompleks.</p>
+  <h4>Poin bahasan</h4>
+  <p>Koneksi antara resonansi berbagai nilai l (p, d, f) yang berada pada satu kurva kontinu alpha(E) = l_R + i l_I.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bilangan sudut kompleks lambda_R = alpha(E); trajektori Regge.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Biarkan l menjadi kontinu kompleks; (2) lacak nilai E ketika Re[alpha(E)] melewati bilangan bulat 0, 1, 2; (3) taksir lebar resonansi dari Im[alpha(E)] / (d Re alpha / dE).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika Re[alpha(E)] melewati l = 2 di E = 3,0 MeV dengan kemiringan 1,0 MeV^-1 dan Im[alpha] = 0,10, maka lebar resonansi diperkirakan Gamma = 2 x 0,10 / 1,0 = 0,20 MeV. Latihan: Nilai riil alpha(E) mana yang sesuai dengan keadaan terikat/resonansi gelombang-d? Jawaban: alpha = 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aplikasi hadronik relativistik teori Regge dibahas pada cabang Teori Kuantum Medan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sakurai dan Napolitano (2020), Bab 7.5-7.6. Menuju spin-orbit dan kesalahan umum Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap bilangan kuantum l tidak boleh diperpanjang secara matematis sebagai parameter analitik kompleks.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Pertanyaan terbuka seputar cross section diferensial</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Scattering Kuantum: Cross Section dan Partial Wave" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui mekanisme cross section diferensial langkah demi langkah; Bukti, data, dan contoh pendukung cross section diferensial; Penerapan cross section diferensial pada kasus nyata; Salah tafsir yang lazim mengenai cross section diferensial. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar cross section diferensial sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Hamburan dengan Spin dan Audit Kesalahan Umum</h2></summary>
+<p><strong>Catatan:</strong> Meninjau efek polarisasi spin serta merangkum kekeliruan tersering dalam soal hamburan.</p>
   <details>
-  <summary><h3>A. Mekanisme cross section diferensial langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Amplitudo Hamburan Spin-1/2 (Direct dan Spin-Flip)</h3></summary>
+  <p><strong>Catatan:</strong> f(theta) + i g(theta) sigma . n_hat</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian pertanyaan terbuka seputar cross section diferensial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cross section diferensial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memperkenalkan dua amplitudo hamburan ketika interaksi spin-orbit hadir.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme cross section diferensial langkah demi langkah dalam pertanyaan terbuka seputar cross section diferensial</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pembentukan polarisasi berkas dari berkas awal tak terpolarisasi; ketergantungan azimut saat hamburan ganda.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cross section diferensial, dibaca persis dalam pakem cabang Fisika Kuantum: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Unsur istilah yang menyusunnya (cross section diferensial) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar cross section diferensial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>f(theta): amplitudo non-spin-flip; g(theta): amplitudo spin-flip; n_hat normal bidang hamburan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cross section diferensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cross section diferensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Tulis dsigma/dOmega = |f|^2 + |g|^2 untuk berkas tak terpolarisasi; (2) hitung polarisasi P = 2 Im(f* g) / (|f|^2 + |g|^2); (3) periksa -1 &lt;= P &lt;= 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar cross section diferensial yang memuat cross section diferensial: diketahui dan ditanyakan ditulis lebih dulu, pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 diterapkan pada cross section diferensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cross section diferensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cross section diferensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Bila f = 2,0 fm dan g = 1,0i fm, maka dsigma/dOmega = 4 + 1 = 5 fm^2/sr dan polarisasi P = 2 Im(2i)/5 = +0,80 (80%). Latihan: Berapa polarisasi jika g = 0 (tanpa interaksi spin-orbit)? Jawaban: 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar cross section diferensial. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan lengkap operator densitas spin berada di mekanika kuantum lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, cross section diferensial meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar cross section diferensial. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung cross section diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.8. Menuju jebakan umum Bab 17.B-E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cross section diferensial ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menghilangkan faktor i sebelum g(theta) sehingga keliru mengambil bagian riil untuk polarisasi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung cross section diferensial</h3></summary>
-
+  <summary><h3>B. Kesalahan Umum: Menggunakan Rumus Born di Luar Validitas</h3></summary>
+  <p><strong>Catatan:</strong> Mendeteksi pelanggaran batas V_0 a^2</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian pertanyaan terbuka seputar cross section diferensial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cross section diferensial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menunjukkan contoh numerik kesalahan pemakaian Born pertama pada sumur dalam energi rendah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar cross section diferensial</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung cross section diferensial pada subbab ini</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; kerangka kerja terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Uji perbandingan sigma_B1 terhadap batas unitaritas 4pi/k^2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cross section diferensial dipahami mengikuti pakem cabang Fisika Kuantum — transmisi WKB antar dua titik balik klasik. Unsur istilah yang menyusunnya (cross section diferensial) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar cross section diferensial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rasio sigma_B1 / (4pi/k^2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cross section diferensial bertumpu pada pakem cabang ini: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cross section diferensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Hitung sigma_tot dari Born pertama; (2) bandingkan dengan batas unitaritas; (3) bila melanggar unitaritas, tolak hasil Born.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar cross section diferensial diambil kasus yang memuat cross section diferensial, lalu cross section diferensial dikerjakan mengikuti pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cross section diferensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cross section diferensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika Born memprediksi sigma_0 = 50 fm^2 padahal pada k = 1 fm^-1 batas unitaritas gelombang-s hanya 4pi = 12,57 fm^2, maka hasil Born dipastikan gagal total. Latihan: Tanda utama hasil Born pertama salah pada potensial riil? Jawaban: Pelanggaran batas unitaritas dan Teorema Optik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar cross section diferensial. Ruang subbab sebelumnya ("Mekanisme cross section diferensial langkah demi langkah") dan subbab berikutnya ("Penerapan cross section diferensial pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Solusi perbaikan memakai partial wave (Bab 6-7).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme cross section diferensial langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, cross section diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan cross section diferensial pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar cross section diferensial dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan cross section diferensial pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian pertanyaan terbuka seputar cross section diferensial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cross section diferensial tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan cross section diferensial pada kasus nyata dalam pertanyaan terbuka seputar cross section diferensial</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; kerangka kerja terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cross section diferensial, dibaca persis dalam pakem cabang Fisika Kuantum: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Istilah penyusunnya — cross section diferensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar cross section diferensial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cross section diferensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cross section diferensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar cross section diferensial yang memuat cross section diferensial: diketahui dan ditanyakan ditulis lebih dulu, pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% diterapkan pada cross section diferensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cross section diferensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cross section diferensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar cross section diferensial. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung cross section diferensial") dan subbab berikutnya ("Salah tafsir yang lazim mengenai cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung cross section diferensial" sebagai bekal masuk; tanpa bekal itu, cross section diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai cross section diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.4.2. Berlanjut ke kesalahan sudut Bab 17.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cross section diferensial ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga Goldstone diserap menjadi massa longitudinal W dan Z); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Langsung menerima angka cross section besar dari integral Fourier tanpa mengecek batas unitaritas.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai cross section diferensial</h3></summary>
-
+  <summary><h3>C. Kesalahan Umum: Tertukar Kerangka Lab dan Pusat Massa</h3></summary>
+  <p><strong>Catatan:</strong> Koreksi Jacobian pada partikel ringan</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian pertanyaan terbuka seputar cross section diferensial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cross section diferensial tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menyoroti galat besar ketika membandingkan teori pusat massa langsung dengan detektor laboratorium.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai cross section diferensial dalam pertanyaan terbuka seputar cross section diferensial</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dimensi hitung terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Kasus tumbukan neutron-proton atau alfa-hidrogen; batas sudut maksimum lab saat m_1 &gt; m_2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cross section diferensial sebagaimana dirumuskan pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Pembaca dikenalkan pada kosakata pokoknya — cross section diferensial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar cross section diferensial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>sin(theta_lab_max) = m_2 / m_1 saat m_1 &gt; m_2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cross section diferensial diringkas oleh pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cross section diferensial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Cek rasio massa gamma = m_1/m_2; (2) jika gamma &gt; 1, hitung sudut batas maksimum lab; (3) transformasikan data lab sebelum mencocokkan teori CM.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cross section diferensial dari awal sampai akhir: rumusan soal, penerapan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal pada cross section diferensial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cross section diferensial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cross section diferensial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Partikel alfa (m_1 = 4) menumbuk proton (m_2 = 1) tidak dapat terhambur melebihi theta_lab_max = arcsin(1/4) = 14,5 derajat di laboratorium. Latihan: Berapa sudut maksimum di lab untuk tumbukan dua proton (m_1 = m_2)? Jawaban: 90 derajat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar cross section diferensial. Ruang subbab sebelumnya ("Penerapan cross section diferensial pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Sudah dirinci dasarnya di Bab 1.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan cross section diferensial pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, cross section diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang cross section diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cross section diferensial sebagai bahan mentahnya.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7.1. Berlanjut ke kesalahan l = 0 Bab 17.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada cross section diferensial rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar cross section diferensial. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mencari detektor alfa pada sudut 90 derajat laboratorium ketika targetnya adalah proton ringan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang cross section diferensial</h3></summary>
-
+  <summary><h3>D. Kesalahan Umum: Melupakan Faktor (2l + 1) dan Jacobian Sudut</h3></summary>
+  <p><strong>Catatan:</strong> Audit aljabar deret Legendre</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian pertanyaan terbuka seputar cross section diferensial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cross section diferensial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Merangkum tiga kekeliruan hitung tersering pada analisis gelombang parsial.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang cross section diferensial dalam pertanyaan terbuka seputar cross section diferensial</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Kehilangan (2l+1); memakai P_l(-1) = 1; menghilangkan sin(theta) dalam dOmega.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cross section diferensial dipahami mengikuti pakem cabang Fisika Kuantum — qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Unsur istilah yang menyusunnya (cross section diferensial) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar cross section diferensial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>sigma_tot = (4pi/k^2) sum (2l+1) sin^2(delta_l).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cross section diferensial bertumpu pada pakem cabang ini: transmisi WKB antar dua titik balik klasik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cross section diferensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Periksa faktor (2l+1) di setiap suku; (2) uji nilai dsigma/dOmega pada theta = 0 dan pi; (3) verifikasi kesesuaian dengan Teorema Optik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar cross section diferensial diambil kasus yang memuat cross section diferensial, lalu cross section diferensial dikerjakan mengikuti pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cross section diferensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cross section diferensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Mengabaikan (2l+1) pada gelombang-d (l = 2) membuat kontribusinya 5 kali lebih kecil daripada nilai benar. Latihan: Berapa nilai faktor degenerasi untuk gelombang-f (l = 3)? Jawaban: 7.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar cross section diferensial. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai cross section diferensial") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mencegah galat di seluruh Bab 6-10.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai cross section diferensial" sebagai bekal masuk; tanpa bekal itu, cross section diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan cross section diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar cross section diferensial dengan pakem Shor mereduksi faktorisasi ke pencarian periode via QFT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan cross section diferensial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian pertanyaan terbuka seputar cross section diferensial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cross section diferensial tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan cross section diferensial dalam pertanyaan terbuka seputar cross section diferensial</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; kerangka kerja terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cross section diferensial sebagaimana dirumuskan pakem cabang Fisika Kuantum: aturan emas Fermi untuk laju transisi terinduksi. Unsur istilah yang menyusunnya (cross section diferensial) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar cross section diferensial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cross section diferensial diringkas oleh pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cross section diferensial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cross section diferensial dari awal sampai akhir: rumusan soal, penerapan pakem transmisi WKB antar dua titik balik klasik pada cross section diferensial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cross section diferensial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cross section diferensial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar cross section diferensial. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang cross section diferensial") dan subbab berikutnya ("Sintesis sementara mengenai cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang cross section diferensial" sebagai bekal masuk; tanpa bekal itu, cross section diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai cross section diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cross section diferensial sebagai bahan mentahnya.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.2. Menuju ringkasan Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada cross section diferensial rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar cross section diferensial. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengintegralkan dsigma/dOmega terhadap dtheta dari 0 ke pi tanpa mengalikan 2pi sin(theta).</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai cross section diferensial</h3></summary>
-
+  <summary><h3>E. Kesalahan Umum: Menganggap Cross Section Selalu Konstan</h3></summary>
+  <p><strong>Catatan:</strong> Ketergantungan tajam energi dan sudut</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian pertanyaan terbuka seputar cross section diferensial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cross section diferensial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membedakan ukuran geometris target dari cross section kuantum yang sangat bergantung energi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai cross section diferensial dalam pertanyaan terbuka seputar cross section diferensial</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Perbandingan bola keras E-&gt;0 (4pi a^2), E-&gt;inf (2pi a^2), dan resonansi Breit-Wigner.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cross section diferensial sebagaimana dirumuskan pakem cabang Fisika Kuantum: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Istilah penyusunnya — cross section diferensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar cross section diferensial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>sigma(E) (m^2 atau barn).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cross section diferensial diringkas oleh pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cross section diferensial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Cek rezim k a dan keberadaan resonansi; (2) jangan memakai luas penampang klasik pi R^2 untuk partikel energi rendah; (3) evaluasi sigma(E) pada energi kerja aktual.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cross section diferensial dari awal sampai akhir: rumusan soal, penerapan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh pada cross section diferensial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cross section diferensial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cross section diferensial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada resonansi neutron lambat di inti uranium atau kadmium, cross section dapat melampaui 10.000 barn, ribuan kali lebih besar dari luas geometris inti (~1 barn). Latihan: Mengapa neutron lambat lebih mudah ditangkap daripada neutron cepat? Jawaban: Karena 1/k^2 dan hukum 1/v membesar tajam di energi rendah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar cross section diferensial. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menutup audit kesalahan Bab 17 sebelum sintesis Bab 18.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan cross section diferensial" sebagai bekal masuk; tanpa bekal itu, cross section diferensial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar cross section diferensial untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem Shor mereduksi faktorisasi ke pencarian periode via QFT; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cross section diferensial sebagai bahan mentahnya.</p>
-
+  <p>Shankar (1994), Bab 19.5. Menuju sintesis akhir Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan partikel titik hanya bisa bertumbukan jika jarak pusatnya lebih kecil dari radius geometris inti.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Scattering Kuantum: Cross Section dan Partial Wave" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui pengertian resonansi dan Regge poles sekilas dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung resonansi dan Regge poles sekilas; Penerapan resonansi dan Regge poles sekilas pada kasus nyata; Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Sintesis, Peta Persamaan, dan Transisi ke Buku 21</h2></summary>
+<p><strong>Catatan:</strong> Menyatukan seluruh perangkat teori hamburan kuantum sebelum berpindah ke osilator harmonik.</p>
   <details>
-  <summary><h3>A. Pengertian resonansi dan Regge poles sekilas dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Tabel Sintesis Persamaan Pokok Hamburan Kuantum</h3></summary>
+  <p><strong>Catatan:</strong> Ringkasan 6 rumus utama</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil resonansi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengompilasi persamaan paling vital dari cross section hingga Breit-Wigner dalam satu acuan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian resonansi dalam sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>dsigma/dOmega = |f|^2; Teorema Optik; Ekspansi Rayleigh; sigma_tot partial wave; Born pertama; Breit-Wigner.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Unsur istilah yang menyusunnya (resonansi; regge poles sekilas) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Simbol standar konsisten SI/barn: k, mu, f, delta_l, a_s, r_e, E_R, Gamma.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Cek k a; (2) pilih cabang partial wave / Born / Rutherford; (3) validasi hasil lewat Teorema Optik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada k = 1 fm^-1, delta_0 = 90 derajat memberi f_0 = i fm, dsigma/dOmega = 1 fm^2/sr, sigma_tot = 4pi fm^2 = 125,7 mb, dan (4pi/k)Im[f(0)] = 4pi fm^2 (konsisten). Latihan: Jika delta_0 = 0 dan delta_1 = 90 derajat pada k = 1 fm^-1, berapa sigma_tot? Jawaban: 12pi fm^2 = 377,0 mb.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup rumus diagram Feynman.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, resonansi dan Regge poles sekilas meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung resonansi dan Regge poles sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil resonansi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung resonansi pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; kerangka kerja terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi dan Regge poles sekilas, dibaca persis dalam pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Pembaca dikenalkan pada kosakata pokoknya — resonansi; regge poles sekilas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi dan Regge poles sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi dan Regge poles sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas yang memuat resonansi: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z diterapkan pada resonansi dan Regge poles sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi dan Regge poles sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian resonansi dan Regge poles sekilas dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan resonansi dan Regge poles sekilas pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian resonansi dan Regge poles sekilas dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan resonansi dan Regge poles sekilas pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan resonansi dan Regge poles sekilas pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil resonansi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan resonansi dalam sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; dimensi hitung terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Unsur istilah yang menyusunnya (resonansi; regge poles sekilas) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung resonansi dan Regge poles sekilas") dan subbab berikutnya ("Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10; Sakurai dan Napolitano (2020), Bab 7. Menuju studi kasus Bab 18.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada resonansi dan Regge poles sekilas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem transmisi WKB antar dua titik balik klasik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mencampur definisi energi E lab dan E pusat massa di dalam satu perhitungan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas</h3></summary>
-
+  <summary><h3>B. Strategi Diagnostik Cepat untuk Soal Hamburan</h3></summary>
+  <p><strong>Catatan:</strong> Pohon keputusan 4 langkah</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai resonansi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memberikan panduan sistematis menentukan metode penyelesaian tercepat untuk setiap soal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas</li>
-    <li>Pokok kegagalan model resonansi pada subbab ini</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Cek potensial (1/r -&gt; Coulomb); cek V_0/E (kecil -&gt; Born); cek ka (kecil -&gt; l=0); cek resonansi (Breit-Wigner).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Istilah penyusunnya — resonansi; regge poles sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Parameter k a; V_0 a^2 mu / hbar^2; rasio V_0/E.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Tentukan kerangka CM; (2) klasifikasikan jangkauan potensial; (3) hitung parameter ka dan V_0/E; (4) terapkan metode paling ringkas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Hamburan proton 10 MeV pada inti emas (Z = 79) memiliki V_c ~ 20 MeV -&gt; gunakan Rutherford; neutron 0,1 eV pada inti -&gt; gunakan gelombang-s a_s. Latihan: Metode terbaik untuk elektron 500 eV pada potensial Gaussian 5 eV? Jawaban: Aproksimasi Born pertama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas. Ruang subbab sebelumnya ("Penerapan resonansi dan Regge poles sekilas pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Panduan ringkas bagi penulis naskah seri Fisika Kuantum.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan resonansi dan Regge poles sekilas pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem transmisi WKB antar dua titik balik klasik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait resonansi dan Regge poles sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil resonansi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait resonansi dalam sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi dan Regge poles sekilas, dibaca persis dalam pakem cabang Fisika Kuantum: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Istilah penyusunnya — resonansi; regge poles sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi dan Regge poles sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi dan Regge poles sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas yang memuat resonansi: diketahui dan ditanyakan ditulis lebih dulu, pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning diterapkan pada resonansi dan Regge poles sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi dan Regge poles sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil resonansi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam resonansi dalam sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; kerangka kerja terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Pembaca dikenalkan pada kosakata pokoknya — resonansi; regge poles sekilas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait resonansi dan Regge poles sekilas") dan subbab berikutnya ("Sintesis sementara mengenai resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai resonansi dan Regge poles sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok resonansi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai resonansi dalam sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Istilah penyusunnya — resonansi; regge poles sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang resonansi dan Regge poles sekilas untuk dipakai pada bab berikutnya, "Keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 19: Keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Scattering Kuantum: Cross Section dan Partial Wave" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui pengertian resonansi dan Regge poles sekilas dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar resonansi dan Regge poles sekilas; Mekanisme resonansi dan Regge poles sekilas langkah demi langkah; Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian resonansi dan Regge poles sekilas dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan resonansi dari regge poles sekilas dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian resonansi dalam keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Pembaca dikenalkan pada kosakata pokoknya — resonansi; regge poles sekilas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem aturan emas Fermi untuk laju transisi terinduksi pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, resonansi dan Regge poles sekilas meletakkan bekal bagi seluruh rangkaian keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar resonansi dan Regge poles sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan resonansi dari regge poles sekilas dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar resonansi pada subbab ini</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; dimensi hitung terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: aturan emas Fermi untuk laju transisi terinduksi. Pembaca dikenalkan pada kosakata pokoknya — resonansi; regge poles sekilas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem Shor mereduksi faktorisasi ke pencarian periode via QFT pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian resonansi dan Regge poles sekilas dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme resonansi dan Regge poles sekilas langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian resonansi dan Regge poles sekilas dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme resonansi dan Regge poles sekilas langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
+  <p>Sakurai dan Napolitano (2020), Bab 7. Menuju uji terpadu Bab 18.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada resonansi dan Regge poles sekilas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Langsung mencoba integrasi fungsi Bessel rumit sebelum mengecek validitas Born pertama.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme resonansi dan Regge poles sekilas langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Uji Kompetensi Terpadu: Analisis Lengkap Sumur Dangkal</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan Born, gelombang parsial, dan a_s</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil resonansi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membandingkan hasil partial wave dan Born pada satu potensial sumur persegi dangkal yang sama.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme resonansi dalam keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini</li>
-    <li>Pokok regge poles sekilas langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Evaluasi k a = 0,20 dan V_0 kecil; perbandingan numerik sigma_tot kedua metode.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Istilah penyusunnya — resonansi; regge poles sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Potensial V = -V_0 untuk r &lt; a, 0 untuk r &gt; a.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Hitung delta_0 via pencocokan batas; (2) hitung f_B1(0) via integral radial; (3) bandingkan selisih relatif kedua hasil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk sumur dangkal 2 mu V_0 a^2/hbar^2 = 0,10, Born pertama memberi a_s ~ -0,033 a (sigma_0 ~ 0,014 a^2), cocok dalam batas &lt; 5% terhadap solusi eksak partial wave. Latihan: Bila kekuatan sumur dinaikkan ke 2,47 (&gt; pi^2/4), berapa keadaan terikat l = 0 yang muncul? Jawaban: 1 buah (membuat Born gagal total).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar resonansi dan Regge poles sekilas") dan subbab berikutnya ("Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menegaskan konsistensi seluruh perangkat Buku 20.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 10.3-10.4. Menuju jembatan Buku 21 Bab 18.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada resonansi dan Regge poles sekilas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Melupakan bahwa pada kedalaman sumur kritis 2 mu V_0 a^2/hbar^2 = pi^2/4, panjang hamburan divergen.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas</h3></summary>
-
+  <summary><h3>D. Jembatan Konseptual Menuju Buku 21 dan Buku 22</h3></summary>
+  <p><strong>Catatan:</strong> Dari keadaan kontinu E &gt; 0 ke spektrum diskrit E &lt; 0</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan resonansi dari regge poles sekilas dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini.</p>
-
+  <p>Menutup teori hamburan kontinu dan membuka transisi menuju osilator harmonik (Buku 21) serta grid finit (Buku 22).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model resonansi pada subbab ini</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Perbedaan spektrum energi kontinu (Buku 20) vs spektrum diskrit terkuantisasi (Buku 21-22).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi dan Regge poles sekilas, dibaca persis dalam pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Istilah penyusunnya — resonansi; regge poles sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Keadaan terikat (normalizable L^2) vs keadaan hamburan (normalisasi delta).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi dan Regge poles sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi dan Regge poles sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Bandingkan syarat batas r -&gt; tak hingga; (2) alihkan fokus ke operator tangga a dan a^dagger pada Buku 21; (3) gunakan diskritisasi grid di Buku 22 untuk potensial terbatas sembarang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini yang memuat resonansi: diketahui dan ditanyakan ditulis lebih dulu, pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar diterapkan pada resonansi dan Regge poles sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi dan Regge poles sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Sementara hamburan partikel bebas memerlukan integrasi energi kontinu E &gt; 0, osilator harmonik memiliki jarak tingkat diskrit seragam Delta E = hbar omega. Latihan: Buku mana yang mengkaji solusi numerik nilai eigen potensial double-well? Jawaban: Buku 22.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme resonansi dan Regge poles sekilas langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menjaga kesinambungan seri Fisika Kuantum.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme resonansi dan Regge poles sekilas langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai resonansi dan Regge poles sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai resonansi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai resonansi dalam keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932; dimensi hitung terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi dan Regge poles sekilas, dibaca persis dalam pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Pembaca dikenalkan pada kosakata pokoknya — resonansi; regge poles sekilas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi dan Regge poles sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi dan Regge poles sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini yang memuat resonansi: diketahui dan ditanyakan ditulis lebih dulu, pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar diterapkan pada resonansi dan Regge poles sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi dan Regge poles sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas") dan subbab berikutnya ("Pertanyaan terbuka terkait resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Griffiths dan Schroeter (2018), Bab 2.3 dan Bab 10. Menuju daftar periksa akhir Bab 18.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada resonansi dan Regge poles sekilas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (transmisi WKB antar dua titik balik klasik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mencoba menormalisasi fungsi gelombang hamburan ke nilai 1 seperti fungsi gelombang keadaan terikat.</p>
   </details>
-
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait resonansi dan Regge poles sekilas</h3></summary>
-
+  <summary><h3>E. Daftar Periksa Kesiapan Naskah Buku 20</h3></summary>
+  <p><strong>Catatan:</strong> Audit akhir batas cakupan dan konsistensi</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai resonansi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memastikan seluruh 18 bab dan 91 subbab memenuhi standar mutu ilmiah dan format seri.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait resonansi dalam keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dimensi hitung terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Verifikasi konversi barn; pemeriksaan tanda delta_l dan a_s; pemisahan tegas terhadap TQM relativistik.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi dan Regge poles sekilas, dibaca persis dalam pakem cabang Fisika Kuantum: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Istilah penyusunnya — resonansi; regge poles sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>18 bab, 91 subbab; 3 rujukan primer akademik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: aturan emas Fermi untuk laju transisi terinduksi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi dan Regge poles sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi dan Regge poles sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Pastikan tidak ada diagram Feynman relativistik; (2) cek seluruh contoh numerik (Teorema Optik, Rutherford, Breit-Wigner); (3) cocokkan semua rujukan tahun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini yang memuat resonansi: diketahui dan ditanyakan ditulis lebih dulu, pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning diterapkan pada resonansi dan Regge poles sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi dan Regge poles sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Seluruh 91 subbab memuat hitungan numerik terverifikasi (seperti sigma_0 = 4pi a^2 pada Bab 9.A dan batas unitaritas 4pi/k^2 pada Bab 3.E). Latihan: Sebutkan rujukan utama untuk ekspansi gelombang parsial buku ini. Jawaban: Griffiths dan Schroeter (2018), Bab 10.2 serta Sakurai dan Napolitano (2020), Bab 7.5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai resonansi dan Regge poles sekilas") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penutup resmi Blueprint Buku 20.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan resonansi dan Regge poles sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil resonansi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan resonansi dalam keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; kerangka kerja terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Pembaca dikenalkan pada kosakata pokoknya — resonansi; regge poles sekilas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Pendalaman: cross section diferensial". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
+  <p>Griffiths dan Schroeter (2018); Sakurai dan Napolitano (2020); Shankar (1994). Menutup seluruh rangkaian Buku 20.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada resonansi dan Regge poles sekilas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan resonansi dan Regge poles sekilas dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membiarkan inkonsistensi satuan antara femtometer (fm) dan meter (m) dalam satu latihan.</p>
   </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Pendalaman: cross section diferensial</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Scattering Kuantum: Cross Section dan Partial Wave" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui pengertian cross section diferensial dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar cross section diferensial; Mekanisme cross section diferensial langkah demi langkah; Salah tafsir yang lazim mengenai cross section diferensial. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: cross section diferensial sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian cross section diferensial dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian pendalaman: cross section diferensial. Pada akhir subbab, pembaca sanggup membedakan cross section diferensial dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: cross section diferensial.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian cross section diferensial dalam pendalaman: cross section diferensial</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; dimensi hitung terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cross section diferensial dipahami mengikuti pakem cabang Fisika Kuantum — Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Unsur istilah yang menyusunnya (cross section diferensial) diurai lebih dulu, sebab kekeliruan pada pendalaman: cross section diferensial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cross section diferensial bertumpu pada pakem cabang ini: Shor mereduksi faktorisasi ke pencarian periode via QFT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cross section diferensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: cross section diferensial diambil kasus yang memuat cross section diferensial, lalu cross section diferensial dikerjakan mengikuti pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cross section diferensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cross section diferensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: cross section diferensial. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, cross section diferensial meletakkan bekal bagi seluruh rangkaian pendalaman: cross section diferensial. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar cross section diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan pendalaman: cross section diferensial dengan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar cross section diferensial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian pendalaman: cross section diferensial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cross section diferensial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: cross section diferensial</li>
-    <li>Pokok hubungan dasar cross section diferensial pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; dimensi hitung terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cross section diferensial dipahami mengikuti pakem cabang Fisika Kuantum — g-2 elektron menguji QED lewat 1/alfa=137,035999710. Istilah penyusunnya — cross section diferensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: cross section diferensial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cross section diferensial bertumpu pada pakem cabang ini: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cross section diferensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: cross section diferensial diambil kasus yang memuat cross section diferensial, lalu cross section diferensial dikerjakan mengikuti pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cross section diferensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cross section diferensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: cross section diferensial. Ruang subbab sebelumnya ("Pengertian cross section diferensial dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme cross section diferensial langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian cross section diferensial dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, cross section diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme cross section diferensial langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan pendalaman: cross section diferensial dengan pakem Shor mereduksi faktorisasi ke pencarian periode via QFT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada cross section diferensial, kekeliruan khas pembaca adalah tertukar antara cross section diferensial dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme cross section diferensial langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian pendalaman: cross section diferensial. Pada akhir subbab, pembaca sanggup membedakan cross section diferensial dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: cross section diferensial.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme cross section diferensial langkah demi langkah dalam pendalaman: cross section diferensial</li>
-    <li>Kerangka: g-2 elektron menguji QED lewat 1/alfa=137,035999710; kerangka kerja terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cross section diferensial, dibaca persis dalam pakem cabang Fisika Kuantum: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Istilah penyusunnya — cross section diferensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: cross section diferensial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cross section diferensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cross section diferensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: cross section diferensial yang memuat cross section diferensial: diketahui dan ditanyakan ditulis lebih dulu, pakem Shor mereduksi faktorisasi ke pencarian periode via QFT diterapkan pada cross section diferensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cross section diferensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cross section diferensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: cross section diferensial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar cross section diferensial") dan subbab berikutnya ("Salah tafsir yang lazim mengenai cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar cross section diferensial" sebagai bekal masuk; tanpa bekal itu, cross section diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai cross section diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem aturan emas Fermi untuk laju transisi terinduksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cross section diferensial ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai cross section diferensial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian pendalaman: cross section diferensial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cross section diferensial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai cross section diferensial dalam pendalaman: cross section diferensial</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; kerangka kerja terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cross section diferensial, dibaca persis dalam pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Istilah penyusunnya — cross section diferensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: cross section diferensial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cross section diferensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cross section diferensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: cross section diferensial yang memuat cross section diferensial: diketahui dan ditanyakan ditulis lebih dulu, pakem transmisi WKB antar dua titik balik klasik diterapkan pada cross section diferensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cross section diferensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cross section diferensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: cross section diferensial. Ruang subbab sebelumnya ("Mekanisme cross section diferensial langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme cross section diferensial langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, cross section diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang cross section diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cross section diferensial ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang cross section diferensial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian pendalaman: cross section diferensial. Pada akhir subbab, pembaca sanggup membedakan cross section diferensial dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: cross section diferensial.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang cross section diferensial dalam pendalaman: cross section diferensial</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; kerangka kerja terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cross section diferensial, dibaca persis dalam pakem cabang Fisika Kuantum: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Unsur istilah yang menyusunnya (cross section diferensial) diurai lebih dulu, sebab kekeliruan pada pendalaman: cross section diferensial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cross section diferensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cross section diferensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: cross section diferensial yang memuat cross section diferensial: diketahui dan ditanyakan ditulis lebih dulu, pakem Shor mereduksi faktorisasi ke pencarian periode via QFT diterapkan pada cross section diferensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cross section diferensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cross section diferensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: cross section diferensial. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai cross section diferensial") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai cross section diferensial" sebagai bekal masuk; tanpa bekal itu, cross section diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam cross section diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem aturan emas Fermi untuk laju transisi terinduksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam cross section diferensial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian pendalaman: cross section diferensial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cross section diferensial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam cross section diferensial dalam pendalaman: cross section diferensial</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; kerangka kerja terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cross section diferensial dipahami mengikuti pakem cabang Fisika Kuantum — tiga Goldstone diserap menjadi massa longitudinal W dan Z. Pembaca dikenalkan pada kosakata pokoknya — cross section diferensial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: cross section diferensial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cross section diferensial bertumpu pada pakem cabang ini: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cross section diferensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: cross section diferensial diambil kasus yang memuat cross section diferensial, lalu cross section diferensial dikerjakan mengikuti pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cross section diferensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cross section diferensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: cross section diferensial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang cross section diferensial") dan subbab berikutnya ("Sintesis sementara mengenai cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang cross section diferensial" sebagai bekal masuk; tanpa bekal itu, cross section diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai cross section diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan pendalaman: cross section diferensial dengan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai cross section diferensial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cross section diferensial secara tepat dalam rangkaian pendalaman: cross section diferensial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cross section diferensial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai cross section diferensial dalam pendalaman: cross section diferensial</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cross section diferensial dipahami mengikuti pakem cabang Fisika Kuantum — Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Istilah penyusunnya — cross section diferensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: cross section diferensial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cross section diferensial bertumpu pada pakem cabang ini: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cross section diferensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: cross section diferensial diambil kasus yang memuat cross section diferensial, lalu cross section diferensial dikerjakan mengikuti pakem aturan emas Fermi untuk laju transisi terinduksi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cross section diferensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cross section diferensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: cross section diferensial. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam cross section diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam cross section diferensial" sebagai bekal masuk; tanpa bekal itu, cross section diferensial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: cross section diferensial untuk dipakai pada bab berikutnya, "Bukti dan data mengenai resonansi dan Regge poles sekilas". Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan pendalaman: cross section diferensial dengan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Bukti dan data mengenai resonansi dan Regge poles sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Scattering Kuantum: Cross Section dan Partial Wave" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui pengertian resonansi dan Regge poles sekilas dan kedudukannya dalam bab ini; Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas; Pertanyaan terbuka terkait resonansi dan Regge poles sekilas; Sejarah singkat pemahaman tentang resonansi dan Regge poles sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai resonansi dan Regge poles sekilas sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian resonansi dan Regge poles sekilas dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian bukti dan data mengenai resonansi dan Regge poles sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai resonansi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian resonansi dalam bukti dan data mengenai resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi dan Regge poles sekilas, dibaca persis dalam pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Unsur istilah yang menyusunnya (resonansi; regge poles sekilas) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai resonansi dan Regge poles sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi dan Regge poles sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi dan Regge poles sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai resonansi dan Regge poles sekilas yang memuat resonansi: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z diterapkan pada resonansi dan Regge poles sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi dan Regge poles sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai resonansi dan Regge poles sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, resonansi dan Regge poles sekilas meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai resonansi dan Regge poles sekilas. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem aturan emas Fermi untuk laju transisi terinduksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian bukti dan data mengenai resonansi dan Regge poles sekilas. Pada akhir subbab, pembaca sanggup membedakan resonansi dari regge poles sekilas dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai resonansi dan Regge poles sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai resonansi dan Regge poles sekilas</li>
-    <li>Pokok kegagalan model resonansi pada subbab ini</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; kerangka kerja terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Unsur istilah yang menyusunnya (resonansi; regge poles sekilas) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai resonansi dan Regge poles sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai resonansi dan Regge poles sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian resonansi dan Regge poles sekilas dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian resonansi dan Regge poles sekilas dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait resonansi dan Regge poles sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian bukti dan data mengenai resonansi dan Regge poles sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil resonansi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait resonansi dalam bukti dan data mengenai resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning; kerangka kerja terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi dan Regge poles sekilas, dibaca persis dalam pakem cabang Fisika Kuantum: Shor mereduksi faktorisasi ke pencarian periode via QFT. Unsur istilah yang menyusunnya (resonansi; regge poles sekilas) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai resonansi dan Regge poles sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi dan Regge poles sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi dan Regge poles sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai resonansi dan Regge poles sekilas yang memuat resonansi: diketahui dan ditanyakan ditulis lebih dulu, pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar diterapkan pada resonansi dan Regge poles sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi dan Regge poles sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai resonansi dan Regge poles sekilas. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas") dan subbab berikutnya ("Sejarah singkat pemahaman tentang resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem aturan emas Fermi untuk laju transisi terinduksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang resonansi dan Regge poles sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian bukti dan data mengenai resonansi dan Regge poles sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok resonansi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang resonansi dalam bukti dan data mengenai resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: resonansi dan Regge poles sekilas dipahami mengikuti pakem cabang Fisika Kuantum — BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Istilah penyusunnya — resonansi; regge poles sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai resonansi dan Regge poles sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada resonansi dan Regge poles sekilas bertumpu pada pakem cabang ini: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal resonansi dan Regge poles sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai resonansi dan Regge poles sekilas diambil kasus yang memuat resonansi, lalu resonansi dan Regge poles sekilas dikerjakan mengikuti pakem transmisi WKB antar dua titik balik klasik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data resonansi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga resonansi dan Regge poles sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai resonansi dan Regge poles sekilas. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait resonansi dan Regge poles sekilas") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai resonansi dan Regge poles sekilas dengan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian bukti dan data mengenai resonansi dan Regge poles sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai resonansi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam resonansi dalam bukti dan data mengenai resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: resonansi dan Regge poles sekilas dipahami mengikuti pakem cabang Fisika Kuantum — qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Istilah penyusunnya — resonansi; regge poles sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai resonansi dan Regge poles sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada resonansi dan Regge poles sekilas bertumpu pada pakem cabang ini: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal resonansi dan Regge poles sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai resonansi dan Regge poles sekilas diambil kasus yang memuat resonansi, lalu resonansi dan Regge poles sekilas dikerjakan mengikuti pakem Shor mereduksi faktorisasi ke pencarian periode via QFT sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data resonansi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga resonansi dan Regge poles sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai resonansi dan Regge poles sekilas. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang resonansi dan Regge poles sekilas") dan subbab berikutnya ("Sintesis sementara mengenai resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai resonansi dan Regge poles sekilas dengan pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai resonansi dan Regge poles sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian bukti dan data mengenai resonansi dan Regge poles sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai resonansi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai resonansi dalam bukti dan data mengenai resonansi dan Regge poles sekilas</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: tiga Goldstone diserap menjadi massa longitudinal W dan Z; dimensi hitung terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Unsur istilah yang menyusunnya (resonansi; regge poles sekilas) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai resonansi dan Regge poles sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai resonansi dan Regge poles sekilas. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai resonansi dan Regge poles sekilas untuk dipakai pada bab berikutnya, "Studi kasus: resonansi dan Regge poles sekilas pada sistem nyata". Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem aturan emas Fermi untuk laju transisi terinduksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 22: Studi kasus: resonansi dan Regge poles sekilas pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Scattering Kuantum: Cross Section dan Partial Wave" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui besaran penentu dan hubungan dasar resonansi dan Regge poles sekilas; Bukti, data, dan contoh pendukung resonansi dan Regge poles sekilas; Penerapan resonansi dan Regge poles sekilas pada kasus nyata; Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: resonansi dan Regge poles sekilas pada sistem nyata sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar resonansi dan Regge poles sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian studi kasus: resonansi dan Regge poles sekilas pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok resonansi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam studi kasus: resonansi dan Regge poles sekilas pada sistem nyata</li>
-    <li>Pokok hubungan dasar resonansi pada subbab ini</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi dan Regge poles sekilas, dibaca persis dalam pakem cabang Fisika Kuantum: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Pembaca dikenalkan pada kosakata pokoknya — resonansi; regge poles sekilas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: resonansi dan Regge poles sekilas pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi dan Regge poles sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi dan Regge poles sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: resonansi dan Regge poles sekilas pada sistem nyata yang memuat resonansi: diketahui dan ditanyakan ditulis lebih dulu, pakem Shor mereduksi faktorisasi ke pencarian periode via QFT diterapkan pada resonansi dan Regge poles sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi dan Regge poles sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: resonansi dan Regge poles sekilas pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, resonansi dan Regge poles sekilas meletakkan bekal bagi seluruh rangkaian studi kasus: resonansi dan Regge poles sekilas pada sistem nyata. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada resonansi dan Regge poles sekilas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung resonansi dan Regge poles sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian studi kasus: resonansi dan Regge poles sekilas pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan resonansi dari regge poles sekilas dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: resonansi dan Regge poles sekilas pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: resonansi dan Regge poles sekilas pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung resonansi pada subbab ini</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; kerangka kerja terkait: QCD: kebebasan asimtotik dekat, kurungan warna jauh</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi dan Regge poles sekilas sebagaimana dirumuskan pakem cabang Fisika Kuantum: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Pembaca dikenalkan pada kosakata pokoknya — resonansi; regge poles sekilas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: resonansi dan Regge poles sekilas pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi dan Regge poles sekilas diringkas oleh pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi dan Regge poles sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi dari awal sampai akhir: rumusan soal, penerapan pakem transmisi WKB antar dua titik balik klasik pada resonansi dan Regge poles sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi dan Regge poles sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: resonansi dan Regge poles sekilas pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar resonansi dan Regge poles sekilas") dan subbab berikutnya ("Penerapan resonansi dan Regge poles sekilas pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan resonansi dan Regge poles sekilas pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi dan Regge poles sekilas sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan resonansi dan Regge poles sekilas pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian studi kasus: resonansi dan Regge poles sekilas pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai resonansi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan resonansi dalam studi kasus: resonansi dan Regge poles sekilas pada sistem nyata</li>
-    <li>Pokok regge poles sekilas pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: resonansi dan Regge poles sekilas dipahami mengikuti pakem cabang Fisika Kuantum — Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Unsur istilah yang menyusunnya (resonansi; regge poles sekilas) diurai lebih dulu, sebab kekeliruan pada studi kasus: resonansi dan Regge poles sekilas pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada resonansi dan Regge poles sekilas bertumpu pada pakem cabang ini: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal resonansi dan Regge poles sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: resonansi dan Regge poles sekilas pada sistem nyata diambil kasus yang memuat resonansi, lalu resonansi dan Regge poles sekilas dikerjakan mengikuti pakem QCD: kebebasan asimtotik dekat, kurungan warna jauh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data resonansi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga resonansi dan Regge poles sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: resonansi dan Regge poles sekilas pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung resonansi dan Regge poles sekilas") dan subbab berikutnya ("Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan studi kasus: resonansi dan Regge poles sekilas pada sistem nyata dengan pakem Shor mereduksi faktorisasi ke pencarian periode via QFT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada resonansi dan Regge poles sekilas, kekeliruan khas pembaca adalah tertukar antara resonansi dan regge poles sekilas, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian studi kasus: resonansi dan Regge poles sekilas pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan resonansi dari regge poles sekilas dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: resonansi dan Regge poles sekilas pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: resonansi dan Regge poles sekilas pada sistem nyata</li>
-    <li>Pokok kegagalan model resonansi pada subbab ini</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; dimensi hitung terkait: ketidakpastian bersumber dari komutator [x,p]=i h-bar</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: resonansi dan Regge poles sekilas dipahami mengikuti pakem cabang Fisika Kuantum — dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Unsur istilah yang menyusunnya (resonansi; regge poles sekilas) diurai lebih dulu, sebab kekeliruan pada studi kasus: resonansi dan Regge poles sekilas pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada resonansi dan Regge poles sekilas bertumpu pada pakem cabang ini: QCD: kebebasan asimtotik dekat, kurungan warna jauh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal resonansi dan Regge poles sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: resonansi dan Regge poles sekilas pada sistem nyata diambil kasus yang memuat resonansi, lalu resonansi dan Regge poles sekilas dikerjakan mengikuti pakem transmisi WKB antar dua titik balik klasik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data resonansi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga resonansi dan Regge poles sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: resonansi dan Regge poles sekilas pada sistem nyata. Ruang subbab sebelumnya ("Penerapan resonansi dan Regge poles sekilas pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan resonansi dan Regge poles sekilas pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan studi kasus: resonansi dan Regge poles sekilas pada sistem nyata dengan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait resonansi dan Regge poles sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian studi kasus: resonansi dan Regge poles sekilas pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil resonansi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait resonansi dalam studi kasus: resonansi dan Regge poles sekilas pada sistem nyata</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; kerangka kerja terkait: Shor mereduksi faktorisasi ke pencarian periode via QFT</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi dan Regge poles sekilas, dibaca persis dalam pakem cabang Fisika Kuantum: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Istilah penyusunnya — resonansi; regge poles sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: resonansi dan Regge poles sekilas pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi dan Regge poles sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi dan Regge poles sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: resonansi dan Regge poles sekilas pada sistem nyata yang memuat resonansi: diketahui dan ditanyakan ditulis lebih dulu, pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% diterapkan pada resonansi dan Regge poles sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi dan Regge poles sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: resonansi dan Regge poles sekilas pada sistem nyata. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian studi kasus: resonansi dan Regge poles sekilas pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan resonansi dari regge poles sekilas dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: resonansi dan Regge poles sekilas pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam resonansi dalam studi kasus: resonansi dan Regge poles sekilas pada sistem nyata</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: ketidakpastian bersumber dari komutator [x,p]=i h-bar; kerangka kerja terkait: Dirac 1928 memprediksi positron; terkonfirmasi Anderson 1932</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi dan Regge poles sekilas, dibaca persis dalam pakem cabang Fisika Kuantum: qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Unsur istilah yang menyusunnya (resonansi; regge poles sekilas) diurai lebih dulu, sebab kekeliruan pada studi kasus: resonansi dan Regge poles sekilas pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi dan Regge poles sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi dan Regge poles sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: resonansi dan Regge poles sekilas pada sistem nyata yang memuat resonansi: diketahui dan ditanyakan ditulis lebih dulu, pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal diterapkan pada resonansi dan Regge poles sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi dan Regge poles sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: resonansi dan Regge poles sekilas pada sistem nyata. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait resonansi dan Regge poles sekilas") dan subbab berikutnya ("Sintesis sementara mengenai resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai resonansi dan Regge poles sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem transmisi WKB antar dua titik balik klasik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai resonansi dan Regge poles sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi dan Regge poles sekilas secara tepat dalam rangkaian studi kasus: resonansi dan Regge poles sekilas pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai resonansi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai resonansi dalam studi kasus: resonansi dan Regge poles sekilas pada sistem nyata</li>
-    <li>Pokok regge poles sekilas pada subbab ini</li>
-    <li>Kerangka: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal; kerangka kerja terkait: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi dan Regge poles sekilas, dibaca persis dalam pakem cabang Fisika Kuantum: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Unsur istilah yang menyusunnya (resonansi; regge poles sekilas) diurai lebih dulu, sebab kekeliruan pada studi kasus: resonansi dan Regge poles sekilas pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi dan Regge poles sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi dan Regge poles sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: resonansi dan Regge poles sekilas pada sistem nyata yang memuat resonansi: diketahui dan ditanyakan ditulis lebih dulu, pakem Shor mereduksi faktorisasi ke pencarian periode via QFT diterapkan pada resonansi dan Regge poles sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi dan Regge poles sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: resonansi dan Regge poles sekilas pada sistem nyata. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam resonansi dan Regge poles sekilas" sebagai bekal masuk; tanpa bekal itu, resonansi dan Regge poles sekilas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: resonansi dan Regge poles sekilas pada sistem nyata untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave". Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem transmisi WKB antar dua titik balik klasik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 23: Sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Scattering Kuantum: Cross Section dan Partial Wave" (Bidang Fisika, cabang Fisika Kuantum, kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: transmisi WKB antar dua titik balik klasik; dimensi hitung terkait: aturan emas Fermi untuk laju transisi terinduksi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Kuantum: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Shor mereduksi faktorisasi ke pencarian periode via QFT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem transmisi WKB antar dua titik balik klasik diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: QCD: kebebasan asimtotik dekat, kurungan warna jauh; kerangka kerja terkait: tiga Goldstone diserap menjadi massa longitudinal W dan Z</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Kuantum: aturan emas Fermi untuk laju transisi terinduksi. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: aturan emas Fermi untuk laju transisi terinduksi; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Kuantum: transmisi WKB antar dua titik balik klasik. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: tiga Goldstone diserap menjadi massa longitudinal W dan Z. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem pelanggaran CHSH menyingkirkan variabel tersembunyi lokal pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Kuantum ditopang oleh pakem Shor mereduksi faktorisasi ke pencarian periode via QFT; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; kerangka kerja terkait: transmisi WKB antar dua titik balik klasik</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Kuantum: g-2 elektron menguji QED lewat 1/alfa=137,035999710. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ketidakpastian bersumber dari komutator [x,p]=i h-bar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ketidakpastian bersumber dari komutator [x,p]=i h-bar); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%; kerangka kerja terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Kuantum — qubit alfa|0&gt;+beta|1&gt; pada bola Bloch; larangan kloning. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: BB84: penyaringan basis menyisakan ±50% kunci; ambang QBER ±11%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem ketidakpastian bersumber dari komutator [x,p]=i h-bar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave dengan pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: Shor mereduksi faktorisasi ke pencarian periode via QFT; kerangka kerja terkait: g-2 elektron menguji QED lewat 1/alfa=137,035999710</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Kuantum — aturan emas Fermi untuk laju transisi terinduksi. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: Shor mereduksi faktorisasi ke pencarian periode via QFT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Kuantum, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave dengan pakem dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: dekoherensi: T2 selalu &lt;= 2 T1; relaksasi lawan defasing; dimensi hitung terkait: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Kuantum: pelanggaran CHSH menyingkirkan variabel tersembunyi lokal. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: transmisi WKB antar dua titik balik klasik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem g-2 elektron menguji QED lewat 1/alfa=137,035999710 diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: scattering Kuantum: Cross Section dan Partial Wave. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Metode Hampiran dan Aplikasi Mekanika Kuantum. Pada peta cabang Fisika Kuantum, pokok ini bertumpu pada pakem tiga Goldstone diserap menjadi massa longitudinal W dan Z dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
