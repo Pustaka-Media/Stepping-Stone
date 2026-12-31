@@ -514,8 +514,8 @@
   <h4>Tujuan</h4><p>Pembaca mampu mereproduksi energi, frekuensi, periode fase, dan pelayangan pada sumur $L = 1{,}0\text{ nm}$.</p>
   <h4>Poin bahasan</h4><p>Keadaan $|\Psi(0)\rangle = \frac{1}{\sqrt{2}}(|\psi_1\rangle + |\psi_2\rangle)$; $E_1 = 0{,}3760\text{ eV}$, $E_2 = 1{,}5041\text{ eV}$, $\Delta E_{21} = 1{,}1281\text{ eV}$, $\lambda_{21} = 1099{,}1\text{ nm}$ (inframerah dekat) (Griffiths dan Schroeter, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>$\langle E\rangle = 0{,}9401\text{ eV}$; $\Delta E = 0{,}5640\text{ eV}$; $T_1 = 10{,}998\text{ fs}$; $T_{\text{beat}} = 3{,}666\text{ fs}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Verifikasi $\langle\hat{H}\rangle$ dan $\Delta E$ konstan sementara $P([0,L/2], t) = \frac{1}{2} + \frac{8}{3\pi}\cos(\omega_{21}t)$ (Zettili, 2022).</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung waktu pertama elektron paling mungkin di paruh kiri ($t = 1{,}833\text{ fs}$) dan pastikan $\lambda_{21} = 1099{,}1\text{ nm}$ termasuk inframerah dekat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi $\langle\hat{H}\rangle$ dan $\Delta E$ konstan sementara $P([0,L/2], t) = \frac{1}{2} + \frac{4}{3\pi}\cos(\omega_{21}t)$ (Zettili, 2022).</p>
+  <h4>Contoh &amp; latihan</h4><p>Hitung waktu pertama elektron paling mungkin di paruh kanan ($t = 1{,}833\text{ fs}$, $P = 0{,}9244$; minimum paruh kiri $0{,}0756$) dan pastikan $\lambda_{21} = 1099{,}1\text{ nm}$ termasuk inframerah dekat.</p>
   <h4>Batas Cakupan</h4><p>Mengabaikan massa efektif semikonduktor nyata.</p>
   <h4>Keterkaitan</h4><p>Menjadi tolok ukur simulasi TDSE Bab 20.</p>
   <h4>Kesalahan umum</h4><p>Menyebut panjang gelombang $1099{,}1\text{ nm}$ sebagai cahaya tampak hijau atau biru.</p>
@@ -629,7 +629,7 @@
   <h4>Poin bahasan</h4><p>$\langle x\rangle = L/2$; $\langle x^2\rangle = L^2[1/3 - 1/(2n^2\pi^2)]$; korespondensi klasik $n \gg 1$ (Griffiths dan Schroeter, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>$\Delta x = L\sqrt{\frac{1}{12} - \frac{1}{2n^2\pi^2}}$; $\Delta p = n\pi\hbar/L$; $\Delta x\,\Delta p = \frac{\hbar}{2}\sqrt{\frac{n^2\pi^2}{3} - 2}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung nilai harapan lalu ambil limit $n \to \infty$ pada $\Delta x$ menuju $L/\sqrt{12}$ (Zettili, 2022).</p>
-  <h4>Contoh &amp; latihan</h4><p>Evaluasi $\Delta x\,\Delta p$ untuk $n=1$ ($0{,}568\,\hbar$) dan $n=2$ ($1{,}663\,\hbar$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Evaluasi $\Delta x\,\Delta p$ untuk $n=1$ ($0{,}568\,\hbar$) dan $n=2$ ($1{,}670\,\hbar$).</p>
   <h4>Batas Cakupan</h4><p>Distribusi Wigner kotak tidak diulas.</p>
   <h4>Keterkaitan</h4><p>Pembanding terhadap keadaan dasar Gaussian osilator harmonik Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Menganggap keadaan dasar sumur tak hingga mencapai batas minimum $\hbar/2$.</p>
@@ -640,7 +640,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menghitung energi dan panjang gelombang transisi $n_i \to n_f$.</p>
   <h4>Poin bahasan</h4><p>$\Delta E_{fi} = E_1(n_f^2 - n_i^2)$; aturan seleksi $\Delta n$ ganjil (Zettili, 2022).</p>
-  <h4>Definisi &amp; notasi</h4><p>$\lambda(\text{nm}) = 1239{,}84/\Delta E(\text{eV})$; untuk $L=1{,}0\text{ nm}$, $\Delta E_{21}=1{,}1281\text{ eV}$, $\lambda_{21}=1099{,}1\text{ nm}$ (inframerah dekat).</p>
+  <h4>Definisi &amp; notasi</h4><p>$\lambda(\text{nm}) = 1239{,}84/\Delta E(\text{eV})$; sebagai acuan balik Bab 7.F ($L=1{,}0\text{ nm}$), $\Delta E_{21}=1{,}1281\text{ eV}$, $\lambda_{21}=1099{,}1\text{ nm}$ (inframerah dekat).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung $E_1$, kalikan $(n_f^2 - n_i^2)$, lalu konversi ke nanometer (Griffiths dan Schroeter, 2018).</p>
   <h4>Contoh &amp; latihan</h4><p>Tentukan lebar kotak $L$ agar transisi $1 \to 2$ menghasilkan cahaya merah $\lambda = 650\text{ nm}$ ($L \approx 0{,}769\text{ nm}$).</p>
   <h4>Batas Cakupan</h4><p>Mengabaikan massa efektif semikonduktor dan interaksi antar-elektron.</p>
@@ -953,7 +953,7 @@
   <h4>Poin bahasan</h4><p>Potensial $-\alpha\delta(x)$; peluruhan $Ae^{-\kappa|x|}$; ketiadaan keadaan ganjil terikat (Griffiths dan Schroeter, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>$\kappa = m\alpha/\hbar^2$; $E = -\hbar^2\kappa^2/(2m)$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Terapkan lompatan $-2\kappa A = -(2m\alpha/\hbar^2)A$ lalu normalisasikan $|A|^2/\kappa = 1$ (Shankar, 1994).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk elektron dengan $\alpha = 1{,}0\text{ eV}\cdot\text{nm}$, hitung $E \approx -3{,}28\text{ eV}$ dan $1/\kappa \approx 0{,}076\text{ nm}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk elektron dengan $\alpha = 1{,}0\text{ eV}\cdot\text{nm}$, hitung $E \approx -6{,}56\text{ eV}$ dan $1/\kappa \approx 0{,}076\text{ nm}$.</p>
   <h4>Batas Cakupan</h4><p>Sumur delta 2D yang perlu regularisasi tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Pembanding terhadap sumur hingga dangkal Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Mencari keadaan ganjil pada sumur delta di $x=0$.</p>
