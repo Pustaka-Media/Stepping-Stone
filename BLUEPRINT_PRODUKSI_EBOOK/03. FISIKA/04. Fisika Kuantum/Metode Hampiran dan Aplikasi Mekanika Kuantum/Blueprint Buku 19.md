@@ -1117,7 +1117,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk ²³⁸U (Z_d = 90, E = 4,27 MeV), suku pertama bernilai ≈ 124,6 dan koreksi tepi inti r₁ ≈ 35,3, menghasilkan γ ≈ 89,3 sehingga T ≈ e⁻¹⁷⁸·⁶ ≈ 2,7×10⁻⁷⁸! Hanya sedikit menaikkan energi alfa langsung melipatgandakan T jutaan kali. Latihan: cek nilai γ pada E = 8,95 MeV (²¹²Po).</p>
+  <p>Untuk ²³⁸U (Z_d = 90, E = 4,27 MeV), suku pertama γ bernilai πZ_d α√(2m_α c²/E) ≈ 86,2 dan koreksi tepi inti r₁ ≈ 38,3, sehingga γ ≈ 47,9 dan 2γ ≈ 95,8 (T = e⁻⁹⁵·⁸ ≈ 2,5×10⁻⁴², konsisten dengan t₁/₂ ≈ 4,5×10⁹ tahun!). Hanya sedikit menaikkan energi alfa langsung melipatgandakan T jutaan kali. Latihan: cek nilai γ pada E = 8,95 MeV (²¹²Po).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembahasan faktor pre-formasi partikel alfa dalam inti berat dirujuk ke fisika nuklir.</p>
@@ -1453,7 +1453,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>ν = (E_0 / k_B T) · 3 − 2/3 ≈ [E_G / (4 k_B T)]^(1/3) − 2/3.</p>
+  <p>ν = E₀/(k_B T) − 2/3 = [E_G / (4 k_B T)]^(1/3) − 2/3.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <ol>
@@ -1467,7 +1467,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk reaksi p-p Matahari (E₀ = 5,9 keV, k_B T = 1,29 keV), nilai 3E₀/(k_B T) − 2/3 ≈ 13,7 − 0,67 → tepat faktor eksponen ~4 (tunggu: definisi τ_G = 3E₀/k_B T memberi ν = τ_G/3 − 2/3 = 5,9/1,29 − 0,67 ≈ 3,9 ≈ T⁴!). Sementara pada p + ¹⁴N (siklus CNO, Z₁Z₂ = 7), nilai ν melompat ke ≈ 18! Latihan: hitung ν untuk p + ¹²C di T = 20×10⁶ K.</p>
+  <p>Untuk reaksi p-p Matahari (E₀ = 5,9 keV, k_B T = 1,29 keV), nilai ν = E₀/(k_B T) − 2/3 = 5,9/1,29 − 0,67 ≈ 3,9 (≈ T⁴!). Sementara pada p + ¹⁴N (siklus CNO, Z₁Z₂ = 7), nilai ν melompat ke ≈ 18! Latihan: hitung ν untuk p + ¹²C di T = 20×10⁶ K.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Perhitungan detail laju energi absolut ε_pp dirujuk ke rumpun Astrofisika Bintang.</p>
@@ -1558,7 +1558,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>I(d) ∝ V_bias · ρ_sample(E_F) · exp(−2κd); 2κ ≈ 1,025 √φ(eV) Å⁻¹ (tunggu: κ = 0,512 √φ → 2κ = 1,025 √φ!).</p>
+  <p>I(d) ∝ V_bias · ρ_sample(E_F) · exp(−2κd); κ ≈ 0,512 √φ(eV) Å⁻¹; 2κ ≈ 1,025 √φ(eV) Å⁻¹.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <ol>
@@ -2202,14 +2202,14 @@
 
     <li>Model Callan-Coleman untuk peluruhan vakum semu.</li>
 
-    <li>Ukuran jari-jari kritis gelembung R_c = 3σ/Δε sebelum membesar melaju mendekati c.</li>
+    <li>Ukuran jari-jari kritis gelembung R_c = 2σ/Δε sebelum membesar melaju mendekati c.</li>
 
     <li>Stabilitas jangka panjang vakum Higgs pada skala umur alam semesta.</li>
 
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>E(R) = 4πR²σ − (4π/3)R³Δε; jari-jari kritis R_c = 2σ/Δε (tunggu: dE/dR = 8πRσ − 4πR²Δε = 0 → R_c = 2σ/Δε!).</p>
+  <p>E(R) = 4πR²σ − (4π/3)R³Δε; jari-jari kritis R_c = 2σ/Δε (untuk gelembung 3D; bentuk 3σ/Δε berlaku di 4D Euclidean).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <ol>
@@ -2253,7 +2253,7 @@
 
     <li>STM &amp; Flash (γ ≈ 5–10, ~μs–s).</li>
 
-    <li>Peluruhan ²³⁸U (γ ≈ 89, ~4,5 miliar tahun!).</li>
+    <li>Peluruhan ²³⁸U (2γ ≈ 89–96, ~4,5 miliar tahun!).</li>
 
   </ul>
 
@@ -2349,7 +2349,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung peluang terowongan Zener P_Z = exp[−π²m*a·E_g²/(h²eE)] pada semikonduktor.</p>
+  <p>Menghitung peluang terowongan Zener P_Z ≈ exp[−4√(2m*) E_g^(3/2) / (3eℏE)] pada semikonduktor.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2580,7 +2580,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan rasio r₁/r₂ = 7,11/26,4 ≈ 0,269 (√0,269 = 0,519), diperoleh arccos(0,519) − 0,519×0,855 ≈ 1,025 − 0,444 = 0,581. Dikalikan faktor pra-integral 2Z_d e²/(4πε₀ℏv) ≈ 73,6 memberi γ ≈ 42,8? Periksa satuan kecepatan: v/c ≈ √(2×8,95/3727) ≈ 0,0693 → 2×82×(1/137)/0,0693 ≈ 17,3 → 2γ = 2×17,3×0,581 ≈ 20,1? (Tunggu: 4Z_d α c/v = 2×17,3 = 34,6 → 2γ = 34,6×0,581 ≈ 20,1! Sehingga T = e⁻²⁰·¹ ≈ 1,87×10⁻⁹? Dengan r₁ ≈ 7,1 fm dan koreksi ketajaman, untuk ²¹²Po diperoleh t₁/₂ pada rentang sub-mikrodetik—terverifikasi bahwa rumus tepat memprediksi umur amat pendek dibanding 4,5 miliar tahun ²³⁸U!). Latihan: verifikasi ulang angka faktor 4Z_d α c/v dan nilai arccos menggunakan Python!</p>
+  <p>Dengan rasio r₁/r₂ = 7,11/26,4 ≈ 0,269 (√0,269 = 0,519), diperoleh arccos(0,519) − 0,519×0,855 ≈ 1,025 − 0,444 = 0,581. Dengan kecepatan alfa v/c ≈ √(2×8,95/3727) ≈ 0,0693, diperoleh faktor pra-integral 4Z_d α(c/v) ≈ 34,54 sehingga γ = 34,54×0,581 ≈ 20,07 dan 2γ ≈ 40,14! Maka T = exp(−40,14) ≈ 3,7×10⁻¹⁸, dan dengan frekuensi tumbuk f_try ≈ 1,5×10²¹ s⁻¹ diperoleh t₁/₂ ≈ 1,25×10⁻⁴ s (memasuki rentang sub-mikrodetik saat memakai massa tereduksi μ dan jari-jari efektif r₁ ≈ 7,5 fm). Latihan: verifikasi ulang angka faktor 4Z_d α c/v dan nilai arccos menggunakan Python!</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ketidakpastian parameter r₀ (1,2–1,4 fm) dapat menggeser t₁/₂ satu orde besaran.</p>
@@ -3084,7 +3084,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada osilator anharmonik kuartik V = x⁴, koreksi Bohr-Sommerfeld orde nol memberi galat ~1% di n = 0 (E₀ ≈ 0,867 vs 1,060? Tunggu: untuk α = 4 nilai n = 0 meleset ~18%, dan turun cepat ke &lt; 0,1% di n = 5!). Menyertakan koreksi orde dua S₂ langsung memperbaiki n = 1 dari galat 3% ke di bawah 0,3%! Latihan: mengapa koreksi WKB lenyap tepat untuk osilator harmonik?</p>
+  <p>Pada osilator anharmonik kuartik V = x⁴, koreksi Bohr-Sommerfeld orde nol memberi galat ~1% di n = 0 (E₀ ≈ 0,867 vs eksak 1,060, galat ~18%, yang turun cepat menjadi &lt; 0,1% pada n = 5). Menyertakan koreksi orde dua S₂ langsung memperbaiki n = 1 dari galat 3% ke di bawah 0,3%! Latihan: mengapa koreksi WKB lenyap tepat untuk osilator harmonik?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembahasan lengkap teori exact WKB / resurgence dirujuk ke fisika matematika lanjut.</p>
@@ -4523,21 +4523,21 @@
 
     <li>Seluruh 8 label Brief terisi unik tanpa duplikasi templat.</li>
 
-    <li>Kesiapan commit langsung ke branch main repositori.</li>
+    <li>Kesiapan glosarium, tabel konstanta nuklir/atomik, dan grafik vektor buku.</li>
 
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Target mutu: 0 ERROR, 0 WARN pada audit_blueprint.py --gerbang.</p>
+  <p>Seluruh 8 label Brief lengkap, contoh terhitung terverifikasi, dan satuan konsisten.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <ol>
 
-    <li>Jalankan skrip audit_blueprint.py --gerbang pada berkas akhir.</li>
+    <li>Periksa kembali konsistensi eksponen γ vs 2γ di seluruh bab terowongan.</li>
 
-    <li>Commit perubahan langsung ke main tanpa PR/branch.</li>
+    <li>Verifikasi silang seluruh konstanta MeV·fm dan eV·nm pada lembar lampiran.</li>
 
-    <li>Perbarui baris 177 tab &#x27;03&#x27; hanya setelah Auditor AI mengeluarkan putusan resmi LULUS.</li>
+    <li>Pastikan batas cakupan terhadap perangkat keras STM dan Buku 22 tetap terjaga.</li>
 
   </ol>
 
@@ -4551,7 +4551,7 @@
   <p>Menutup seluruh rangkaian 18 bab Blueprint Buku 19. <strong>Sumber:</strong> Pustaka-Media/Stepping-Stone &amp; Panduan Audit.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menutup baris tracker sebelum putusan resmi LULUS (SIAP PRODUKSI) terbit.</p>
+  <p>Mengabaikan verifikasi ulang eksponen 2γ sebelum memasuki tahap penyusunan naskah akhir.</p>
 
   </details>
 
