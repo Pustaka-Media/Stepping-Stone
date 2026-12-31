@@ -16,6 +16,8 @@
   <li>[S4] RelayProtect (edisi daring, diakses 2026). <em>How Generator Differential Protection Works: 87G (IEEE C37.102-2023, IEC 60255-1:2022)</em>. <a href="https://relayprotect.com/generator-differential-protection-working-principle/">Tautan Artikel</a></li>
   <li>[S5] IEEE Std 115-2019. <em>IEEE Guide for Test Procedures for Synchronous Machines</em>. Institute of Electrical and Electronics Engineers.</li>
   <li>[S6] GoWatron (edisi daring, diakses 2026). <em>Generator Differential Protection 87G: Principle, Function, and Setpoint</em>. <a href="https://www.gowatron.com/technical-articles/generator-differential-protection-principle-function-setpoint/">Tautan Artikel</a></li>
+  <li>[S7] ISO 8528-1:2018. <em>Reciprocating internal combustion engine driven alternating current generating sets — Part 1: Application, ratings and performance</em>. International Organization for Standardization.</li>
+  <li>[S8] ISO 20816-2:2017 &amp; ISO 20816-3:2022. <em>Mechanical vibration — Measurement and evaluation of machine vibration</em>. International Organization for Standardization.</li>
 </ul>
 
 <details>
@@ -112,7 +114,7 @@
 <h4>Tujuan</h4>
 <p>Membandingkan fungsi rujukan IEEE C50.13 dan IEC 60034-3 untuk turbogenerator serta menghubungkan spesifikasi generator dengan pendinginan dan proteksi.</p>
 <h4>Poin bahasan</h4>
-<p>IEEE C50.13 membahas persyaratan bagi generator sinkron rotor silindris, sedangkan IEC 60034-3 berisi persyaratan khusus untuk generator sinkron yang digerakkan turbin uap. Kedua dokumen tidak boleh dianggap identik: ruang lingkup, istilah, edisi, metode penilaian, dan persyaratan kontrak perlu diperiksa sebelum menetapkan kepatuhan. IEC 60034-3 tidak menjadi alasan untuk memasukkan pembahasan PLTG ke dalam bab ini. Proteksi diferensial generator 87G membandingkan arus pada batas zona proteksi, dengan penerapan yang mengikuti rancangan, relay, dan koordinasi sistem. [S3] [S4] [S5][S6]</p>
+<p>IEEE C50.13 membahas persyaratan bagi generator sinkron rotor silindris, sedangkan IEC 60034-3 berisi persyaratan khusus untuk generator sinkron yang digerakkan turbin uap. Kedua dokumen tidak boleh dianggap identik: ruang lingkup, istilah, edisi, metode penilaian, dan persyaratan kontrak perlu diperiksa sebelum menetapkan kepatuhan. IEC 60034-3 tidak menjadi alasan untuk memasukkan pembahasan PLTG ke dalam bab ini. Proteksi diferensial generator 87G membandingkan arus pada batas zona proteksi, dengan penerapan yang mengikuti rancangan, relay, dan koordinasi sistem. [S3] [S4] [S5] [S6]</p>
 <h4>Definisi &amp; notasi</h4>
 <p>H₂ adalah hidrogen yang dapat digunakan sebagai media pendingin pada rancangan tertentu; H₂O adalah air yang dapat digunakan untuk pendinginan, termasuk pada konfigurasi konduktor tertentu. 87G adalah penamaan fungsi proteksi diferensial generator. MW menyatakan daya aktif dan MVA menyatakan daya semu.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -140,9 +142,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p><var>n</var><sub>s</sub> adalah kecepatan sinkron dalam putaran per menit (rpm), <var>f</var> adalah frekuensi listrik dalam hertz (Hz), dan <var>P</var> adalah jumlah kutub. Rotor silinder memiliki inti tempa dengan kutub medan yang terbentuk melalui distribusi belitan pada slot, bukan melalui kutub menonjol yang terpasang.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Gunakan rumus <var>n</var><sub>s</sub> = 120<var>f</var>/<var>P</var>. Untuk menentukan konfigurasi, tetapkan frekuensi jaringan, pilih jumlah kutub, lalu hitung kecepatan sinkron. Kecepatan operasi aktual generator tersinkron mengikuti kecepatan medan putar, dengan selisih kecil yang dapat muncul selama kondisi transien dan pengukuran.</p>
+<p>Kecepatan sinkron <var>n</var><sub>s</sub> = 120<var>f</var>/<var>P</var> digunakan sebagai prasyarat dari Bab 1. Untuk konfigurasi rotor silinder, evaluasi langkah kutub <var>τ</var><sub>p</sub> = π<var>D</var>/<var>P</var> (m) guna menentukan ruang penempatan belitan medan terdistribusi dan proporsi celah udara seragam sepanjang keliling rotor.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada jaringan 60 Hz, rotor dua kutub memiliki kecepatan sinkron 120 × 60 / 2 = 3.600 rpm. Rotor empat kutub pada frekuensi sama memiliki kecepatan sinkron 120 × 60 / 4 = 1.800 rpm. <strong>Latihan:</strong> Hitung kecepatan sinkron rotor enam kutub pada sistem 50 Hz.</p>
+<p>Untuk diameter luar rotor silinder <var>D</var> = 1,20 m, konfigurasi 2 kutub menghasilkan langkah kutub <var>τ</var><sub>p</sub> = π × 1,20 / 2 ≈ 1,885 m, sedangkan 4 kutub menghasilkan <var>τ</var><sub>p</sub> = π × 1,20 / 4 ≈ 0,942 m. <strong>Latihan:</strong> Hitung langkah kutub rotor silinder 2 kutub berdiameter 1,05 m.</p>
 <h4>Batas Cakupan</h4>
 <p>Bahasan dibatasi pada generator sinkron yang digerakkan turbin uap. Tidak membahas turbogenerator gas (PLTG), generator hidro, atau generator diesel sebagai pokok konstruksi rotor.</p>
 <h4>Keterkaitan</h4>
@@ -222,7 +224,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak menetapkan jarak aman universal antara kecepatan operasi dan kecepatan kritis. Batas yang diterapkan bergantung pada desain, hasil analisis, dokumen pabrikan, dan ketentuan operasi unit.</p>
 <h4>Keterkaitan</h4>
-<p>Kecepatan kritis perlu dipahami bersama konfigurasi dua kutub atau empat kutub, keseimbangan dinamik, kecepatan putar nominal, dan pengukuran getaran. Pemeriksaan proteksi generator seperti diferensial 87G berada pada ranah proteksi listrik dan tidak menggantikan analisis dinamik poros. [S4] [S5][S6]</p>
+<p>Kecepatan kritis perlu dipahami bersama konfigurasi dua kutub atau empat kutub, keseimbangan dinamik, kecepatan putar nominal, dan pengukuran getaran. Pemeriksaan proteksi generator seperti diferensial 87G berada pada ranah proteksi listrik dan tidak menggantikan analisis dinamik poros. [S4] [S5] [S6]</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap kecepatan kritis sama dengan kecepatan sinkron tanpa analisis adalah keliru. Kecepatan kritis merupakan karakteristik dinamik sistem poros; kecepatan sinkron ditentukan oleh frekuensi listrik dan jumlah kutub.</p>
 </details>
@@ -242,9 +244,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p><var>n</var> adalah kecepatan sinkron dalam rpm, <var>f</var> frekuensi dalam Hz, dan <var>P</var> jumlah kutub, yang harus berupa bilangan genap untuk mesin sinkron konvensional.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Gunakan <var>n</var> = 120<var>f</var>/<var>P</var>. Tentukan frekuensi sistem dan kecepatan poros turbin yang direncanakan, lalu pilih jumlah kutub yang menghasilkan kecepatan sinkron sesuai kebutuhan. Periksa kesesuaian dengan rancangan mekanis dan karakteristik turbin.</p>
+<p>Hubungan kecepatan sinkron <var>n</var> = 120<var>f</var>/<var>P</var> merujuk pada Bab 1. Pada rotor kutub menonjol hidro, periksa langkah kutub <var>τ</var><sub>p</sub> = π<var>D</var>/<var>P</var> dan busur kutub <var>b</var><sub>p</sub> = <var>α</var><sub>p</sub> × <var>τ</var><sub>p</sub> (rasio penutupan kutub <var>α</var><sub>p</sub> umum sekitar 0,65–0,75) untuk menilai jarak antar-sepatu kutub dan ruang kumparan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada frekuensi 50 Hz dan 20 kutub, <var>n</var> = 120 × 50/20 = 300 rpm. Pemeriksaan rentang: mesin 10 kutub beroperasi sinkron pada 600 rpm, sedangkan mesin 48 kutub pada 125 rpm. Latihan: hitung kecepatan sinkron mesin 36 kutub pada 50 Hz.</p>
+<p>Contoh: generator hidro 20 kutub dengan diameter rotor <var>D</var> = 4,80 m memiliki langkah kutub <var>τ</var><sub>p</sub> = π × 4,80 / 20 ≈ 0,754 m. Pada rasio penutupan kutub <var>α</var><sub>p</sub> = 0,70, lebar busur sepatu kutub adalah <var>b</var><sub>p</sub> = 0,70 × 0,754 ≈ 0,528 m, menyisakan celah antar-kutub sekitar 0,226 m. Latihan: hitung lebar busur kutub jika <var>D</var> = 5,40 m dan <var>P</var> = 24.</p>
 <h4>Batas Cakupan</h4>
 <p>Angka rentang merupakan gambaran desain yang lazim, bukan batas mutlak untuk semua unit. Pembahasan dibatasi pada generator hidro sinkron; PLTG tidak termasuk cakupan bab.</p>
 <h4>Keterkaitan</h4>
@@ -343,7 +345,7 @@
 <h4>Tujuan</h4>
 <p>Menjelaskan risiko runaway speed dan membedakan pengendalian kecepatan oleh sistem mekanis dari proteksi listrik generator.</p>
 <h4>Poin bahasan</h4>
-<p>Bahas kondisi pelepasan beban, respons governor dan sistem penutup aliran air, batas kecepatan runaway yang ditentukan pabrikan, pemantauan overspeed, serta koordinasi trip. Proteksi diferensial 87G mendeteksi gangguan internal listrik, bukan menggantikan proteksi overspeed mekanis. [S4] [S5][S6]</p>
+<p>Bahas kondisi pelepasan beban, respons governor dan sistem penutup aliran air, batas kecepatan runaway yang ditentukan pabrikan, pemantauan overspeed, serta koordinasi trip. Proteksi diferensial 87G mendeteksi gangguan internal listrik, bukan menggantikan proteksi overspeed mekanis. [S4] [S5] [S6]</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Runaway speed adalah kecepatan yang dapat dicapai turbin-generator saat beban listrik hilang dan masukan energi air masih tersedia. Overspeed adalah kondisi kecepatan melebihi batas atau setelan yang ditentukan untuk unit.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -394,9 +396,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p><var>δ</var> menyatakan sudut rotor, <var>H</var> konstanta inersia dalam detik, <var>P</var><sub>m</sub> daya mekanis, dan <var>P</var><sub>e</sub> daya elektris. Damper winding adalah konduktor pada kutub rotor yang berfungsi menghasilkan torsi peredam saat ada perubahan relatif medan dan rotor.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Persamaan ayunan dalam satuan per unit dapat ditulis 2<var>H</var> d²<var>δ</var>/d<var>t</var>² = <var>P</var><sub>m</sub> − <var>P</var><sub>e</sub>, dengan asumsi frekuensi dasar dan basis per unit konsisten. Untuk kajian praktis, gunakan parameter mesin dan model dinamis pabrikan; verifikasi respons melalui studi kestabilan atau pengujian yang sesuai, bukan hanya dari keberadaan damper winding.</p>
+<p>Persamaan ayunan dalam satuan per unit dapat ditulis (2<var>H</var> / <var>ω</var><sub>s</sub>) d²<var>δ</var>/d<var>t</var>² = <var>P</var><sub>m</sub> − <var>P</var><sub>e</sub>, dengan <var>ω</var><sub>s</sub> = 2π<var>f</var> adalah kecepatan sinkron sudut listrik (rad/s), <var>δ</var> sudut daya listrik (rad), dan <var>H</var> konstanta inersia (s). Untuk kajian praktis, gunakan parameter mesin dan model dinamis pabrikan; verifikasi respons melalui studi kestabilan atau pengujian yang sesuai, bukan hanya dari keberadaan damper winding.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada basis daya 1.000 kW, <var>H</var> = 2 s, dan ketakseimbangan awal <var>P</var><sub>m</sub> − <var>P</var><sub>e</sub> = 0,1 pu, percepatan sudut elektrik awal menurut persamaan ayunan adalah 0,1/(2 × 2) = 0,025 pu per detik kuadrat, sebelum memasukkan respons pengatur dan redaman.</p>
+<p>Contoh: pada sistem 50 Hz (<var>ω</var><sub>s</sub> = 100π ≈ 314,16 rad/s), <var>H</var> = 2 s, dan ketakseimbangan awal <var>P</var><sub>m</sub> − <var>P</var><sub>e</sub> = 0,10 pu, percepatan sudut listrik awalnya adalah d²<var>δ</var>/d<var>t</var>² = (0,10 × 314,16)/(2 × 2) ≈ 7,854 rad/s² (setara sekitar 450,0°/s²), sebelum memasukkan respons pengatur dan redaman.</p>
 <p>Latihan: Dengan basis 800 kW, <var>H</var> = 3 s, dan ketakseimbangan awal 0,12 pu, hitung percepatan sudut elektrik awal. Sebutkan dua data tambahan yang dibutuhkan untuk memodelkan osilasi lengkap.</p>
 <h4>Batas Cakupan</h4>
 <p>Penentuan parameter damper winding dan desain elektromagnetik rotor tidak dibahas. Nilai redaman aktual harus diperoleh dari data mesin atau studi yang tervalidasi.</p>
@@ -412,7 +414,7 @@
 <h4>Tujuan</h4>
 <p>Membedakan rating standby, prime, dan continuous, serta menghindari pemilihan kapasitas hanya berdasarkan angka daya pada pelat nama.</p>
 <h4>Poin bahasan</h4>
-<p>ISO 8528 mengelompokkan rating kelompok pembangkit berdasarkan kondisi penggunaan dan pola beban. Prime power ditujukan untuk operasi dengan beban bervariasi sesuai batas standar dan ketentuan pabrikan; continuous power ditujukan bagi operasi berkelanjutan pada beban konstan sesuai definisi rating; standby power untuk pasokan cadangan saat sumber utama terganggu, dengan batas operasi dan durasi yang ditetapkan. Detail penerapan bergantung pada bagian standar, edisi, serta deklarasi pabrikan. [S1] [S2]</p>
+<p>ISO 8528 mengelompokkan rating kelompok pembangkit berdasarkan kondisi penggunaan dan pola beban. Prime power ditujukan untuk operasi dengan beban bervariasi sesuai batas standar dan ketentuan pabrikan; continuous power ditujukan bagi operasi berkelanjutan pada beban konstan sesuai definisi rating; standby power untuk pasokan cadangan saat sumber utama terganggu, dengan batas operasi dan durasi yang ditetapkan. Detail penerapan bergantung pada bagian standar, edisi, serta deklarasi pabrikan. [S1] [S2] [S7]</p>
 <h4>Definisi &amp; notasi</h4>
 <p><var>P</var><sub>standby</sub>, <var>P</var><sub>prime</sub>, dan <var>P</var><sub>continuous</sub> adalah daya aktif yang dinyatakan pabrikan untuk kelas rating terkait. Daya semu alternator dinyatakan dalam kVA atau MVA; faktor daya menghubungkan daya aktif dengan daya semu pada kondisi sinusoidal.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -456,7 +458,7 @@
 <h4>Tujuan</h4>
 <p>Menghubungkan keputusan rating dan respons transien dengan pengujian, pemantauan, serta proteksi generator yang sesuai.</p>
 <h4>Poin bahasan</h4>
-<p>Pemeriksaan mencakup kecocokan rating mesin dan alternator, urutan fasa, tegangan, frekuensi, faktor daya, kondisi eksitasi, dan batas pembebanan. Proteksi diferensial generator 87G mendeteksi gangguan internal berdasarkan perbandingan arus pada zona yang dilindungi; penerapan harus mempertimbangkan transformator arus, logika, dan koordinasi proteksi. Prosedur pengujian mesin sinkron dan pedoman proteksi perlu merujuk standar serta dokumentasi yang sesuai. [S4] [S5][S6]</p>
+<p>Pemeriksaan mencakup kecocokan rating mesin dan alternator, urutan fasa, tegangan, frekuensi, faktor daya, kondisi eksitasi, dan batas pembebanan. Proteksi diferensial generator 87G mendeteksi gangguan internal berdasarkan perbandingan arus pada zona yang dilindungi; penerapan harus mempertimbangkan transformator arus, logika, dan koordinasi proteksi. Prosedur pengujian mesin sinkron dan pedoman proteksi perlu merujuk standar serta dokumentasi yang sesuai. [S4] [S5] [S6]</p>
 <h4>Definisi &amp; notasi</h4>
 <p>87G adalah fungsi proteksi diferensial generator. Zona proteksi ditentukan oleh lokasi transformator arus. Relay tidak menggantikan proteksi mesin diesel, pemantauan temperatur, atau perlindungan terhadap kondisi operasi di luar batas.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -527,7 +529,7 @@
 <h4>Tujuan</h4>
 <p>Menyusun pemeriksaan awal pemilihan kapasitas GSU berdasarkan daya semu, arus, tegangan, dan kondisi layanan.</p>
 <h4>Poin bahasan</h4>
-<p>Kapasitas GSU dinyatakan dalam MVA dan harus sesuai dengan aliran daya yang direncanakan, tegangan, frekuensi, sistem pendinginan, serta kondisi lingkungan. Penerapan transformator bersama generator sinkron perlu dikoordinasikan dengan karakteristik mesin [S1], [S2]. Batas rating dan pendinginan turbogenerator menjadi pertimbangan antarmuka unit [S3]. Perangkat proteksi diferensial generator 87G melindungi zona generator, tetapi tidak menggantikan evaluasi rating GSU [S4], [S5][S6].</p>
+<p>Kapasitas GSU dinyatakan dalam MVA dan harus sesuai dengan aliran daya yang direncanakan, tegangan, frekuensi, sistem pendinginan, serta kondisi lingkungan. Penerapan transformator bersama generator sinkron perlu dikoordinasikan dengan karakteristik mesin [S1], [S2]. Batas rating dan pendinginan turbogenerator menjadi pertimbangan antarmuka unit [S3]. Perangkat proteksi diferensial generator 87G melindungi zona generator, tetapi tidak menggantikan evaluasi rating GSU [S4], [S5] [S6].</p>
 <h4>Definisi &amp; notasi</h4>
 <p>GSU adalah transformator penaik tegangan antara terminal generator dan jaringan. Rating nameplate GSU adalah kapasitas daya semu pada kondisi rating yang ditetapkan pabrikan, termasuk konfigurasi pendinginan yang dinyatakan.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -571,7 +573,7 @@
 <h4>Tujuan</h4>
 <p>Mengidentifikasi kebutuhan margin suhu lingkungan saat memeriksa rating generator dan GSU untuk operasi kontinu.</p>
 <h4>Poin bahasan</h4>
-<p>Suhu lingkungan memengaruhi kemampuan pelepasan panas dan dapat mengubah kapasitas kontinu yang diizinkan. Koreksi harus bersumber dari kurva atau jaminan pabrikan untuk kondisi pendinginan dan lokasi yang dimaksud. Pendinginan H₂/H₂O pada turbogenerator memiliki batas dan konfigurasi khusus yang perlu diperiksa [S3]. Prinsip mesin dan panas dibahas dalam Chapman [S1] serta Fitzgerald, Kingsley, dan Umans [S2]. Pemeriksaan proteksi generator 87G mengikuti rancangan zona dan koordinasi proteksi; relay bukan alat untuk menaikkan rating termal [S4], [S5][S6].</p>
+<p>Suhu lingkungan memengaruhi kemampuan pelepasan panas dan dapat mengubah kapasitas kontinu yang diizinkan. Koreksi harus bersumber dari kurva atau jaminan pabrikan untuk kondisi pendinginan dan lokasi yang dimaksud. Pendinginan H₂/H₂O pada turbogenerator memiliki batas dan konfigurasi khusus yang perlu diperiksa [S3]. Prinsip mesin dan panas dibahas dalam Chapman [S1] serta Fitzgerald, Kingsley, dan Umans [S2]. Pemeriksaan proteksi generator 87G mengikuti rancangan zona dan koordinasi proteksi; relay bukan alat untuk menaikkan rating termal [S4], [S5] [S6].</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Suhu lingkungan adalah kondisi udara atau media pendingin di lokasi peralatan sesuai titik ukur dan definisi pabrikan. Margin suhu adalah cadangan desain terhadap kondisi lingkungan rujukan; bukan nilai koreksi universal.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -741,9 +743,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p><var>Q</var> adalah laju perpindahan panas; <var>ṁ<sub>w</sub></var> adalah laju aliran massa air; <var>c<sub>p,w</sub></var> adalah kalor jenis air; dan Δ<var>T<sub>w</sub></var> adalah kenaikan suhu air di penukar kalor.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Perkiraan panas yang diserap air: <var>Q</var> = <var>ṁ<sub>w</sub></var> <var>c<sub>p,w</sub></var> Δ<var>T<sub>w</sub></var>. Periksa arah aliran, suhu masuk-keluar, tekanan, indikasi kebocoran, dan kondisi permukaan penukar kalor sesuai prosedur pabrikan.</p>
+<p>Untuk evaluasi penukar kalor TEWAC aliran berlawanan, hitung selisih temperatur rata-rata logaritmik LMTD = (Δ<var>T</var><sub>1</sub> − Δ<var>T</var><sub>2</sub>) / ln(Δ<var>T</var><sub>1</sub> / Δ<var>T</var><sub>2</sub>), dengan Δ<var>T</var><sub>1</sub> = <var>T</var><sub>u,masuk</sub> − <var>T</var><sub>a,keluar</sub> dan Δ<var>T</var><sub>2</sub> = <var>T</var><sub>u,keluar</sub> − <var>T</var><sub>a,masuk</sub>.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Air mengalir 1,2 kg/s dengan kalor jenis 4.180 J/(kg·K) dan naik suhu 5 K. Panas yang diserap adalah 1,2 × 4.180 × 5 = 25.080 W atau 25,08 kW.</p>
+<p>Pada penukar kalor TEWAC, udara panas masuk 62 °C dan keluar 40 °C, sedangkan air pendingin masuk 28 °C dan keluar 34 °C. Diperoleh Δ<var>T</var><sub>1</sub> = 62 − 34 = 28 K dan Δ<var>T</var><sub>2</sub> = 40 − 28 = 12 K, sehingga LMTD = (28 − 12) / ln(28 / 12) ≈ 18,88 K. Penurunan LMTD disertai kenaikan suhu udara keluar menandakan potensi fouling pada sisi air atau udara.</p>
 <p><strong>Latihan:</strong> Tentukan panas yang diserap air pada aliran 0,8 kg/s, kalor jenis 4.180 J/(kg·K), dan kenaikan suhu 6 K.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini membahas sirkuit udara dan penukar kalor air-udara. Sistem pendinginan hidrogen dan air langsung pada belitan dibahas hanya sebagai batas perbandingan, bukan sebagai rancangan terperinci.</p>
@@ -1021,9 +1023,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p><strong>Sirkuit tertutup</strong> adalah lintasan resirkulasi yang dirancang untuk membatasi masuknya kontaminan dari lingkungan. <strong>ΔP</strong> adalah beda tekanan antartitik ukur, sedangkan <strong>Q̇</strong> adalah laju perpindahan panas.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Gunakan neraca panas air, <strong>Q̇ = ṁ c<sub>p</sub> ΔT</strong>, untuk memperkirakan beban yang harus dilepas penukar kalor. Prosedur pemeriksaan mencakup pencatatan kondisi masuk-keluar, pemeriksaan aliran dan tekanan, serta verifikasi bahwa tren pembacaan sesuai kondisi operasi dan batas pabrikan.</p>
+<p>Selain neraca panas (Bab 9A), evaluasi daya pompa sirkuit pendingin air tertutup dengan <strong>P<sub>pompa</sub> = Q<sub>v</sub> ΔP / η</strong>, dengan Q<sub>v</sub> laju alir volumetrik (m³/s), ΔP beda tekan total sirkuit (Pa), dan η efisiensi pompa. Pantau tren ΔP terhadap kurva pompa pabrikan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika aliran air 1 kg/s, kapasitas panas spesifik 4,18 kJ/(kg·K), dan air mendingin 6 K melintasi penukar kalor, panas yang dilepas adalah 1 × 4,18 × 6 = <strong>25,08 kW</strong>.</p>
+<p>Jika pompa sirkulasi mengalirkan air 0,008 m³/s (28,8 m³/jam) melawan rugi tekan total sirkuit ΔP = 250 kPa dengan efisiensi pompa η = 0,72, daya poros yang dibutuhkan adalah P<sub>pompa</sub> = (0,008 × 250.000) / 0,72 ≈ <strong>2.778 W</strong> (2,78 kW). Kenaikan ΔP di atas nilai dasar menjadi indikator penyumbatan filter atau penukar kalor.</p>
 <p><strong>Soal latihan:</strong> Hitung panas yang dilepas pada aliran 0,8 kg/s dengan penurunan temperatur 7 K dan c<sub>p</sub> = 4,18 kJ/(kg·K).</p>
 <h4>Batas Cakupan</h4>
 <p>Bab ini tidak menetapkan ukuran penukar kalor, tekanan desain, atau konfigurasi media sekunder. Nilai tersebut harus diambil dari dokumen desain dan instruksi pabrikan.</p>
@@ -1242,7 +1244,7 @@
 <details>
 <summary><h3>A. Pembagian Zona Proteksi Generator, GSU, dan Unit Auxiliary Transformer</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada batas zona, tumpang tindih pengukuran CT, dan koordinasi proteksi generator dengan transformator unit.</p>
-<p><strong>Brief:</strong> Tetapkan zona proteksi dengan memperhatikan lokasi CT, titik pemutus, dan peralatan yang harus dipisahkan saat gangguan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan cara membentuk zona proteksi generator, generator step-up transformer (GSU), dan unit auxiliary transformer agar gangguan dapat dideteksi serta diisolasi secara selektif.</p>
 <h4>Poin bahasan</h4>
@@ -1288,7 +1290,7 @@
 <details>
 <summary><h3>B. Redundansi Sistem Proteksi A/B dan Pemisahan Rantai Trip</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada independensi kanal proteksi, catu daya, pengukuran, komunikasi, dan rangkaian pemutus.</p>
-<p><strong>Brief:</strong> Rancang kanal A dan B agar kegagalan tunggal pada satu kanal tidak menghilangkan seluruh kemampuan proteksi yang dipersyaratkan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menguraikan prinsip pemisahan sistem proteksi redundan dan cara memeriksa apakah kanal A dan B benar-benar memiliki tingkat independensi yang memadai.</p>
 <h4>Poin bahasan</h4>
@@ -1332,7 +1334,7 @@
 <details>
 <summary><h3>C. Skema Trip 86G1, 86G2, dan 86T</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada fungsi relai pengunci, pemetaan trip, dan pengaturan pemulihan setelah gangguan.</p>
-<p><strong>Brief:</strong> Petakan keluaran fungsi proteksi ke perangkat trip secara eksplisit; penamaan dan penerapan 86G1, 86G2, serta 86T harus konsisten dengan gambar kendali unit.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan peran relay lockout dan hubungan antara deteksi gangguan, isolasi generator, serta trip transformator.</p>
 <h4>Poin bahasan</h4>
@@ -1376,7 +1378,7 @@
 <details>
 <summary><h3>D. Trip Seketika dan Trip Berurutan</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada pemilihan urutan tindakan trip berdasarkan jenis gangguan, kebutuhan isolasi, dan perilaku unit.</p>
-<p><strong>Brief:</strong> Bedakan trip seketika dari sequencing trip dan tetapkan urutan tindakan melalui studi serta logika yang terdokumentasi.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membandingkan trip seketika dan trip berurutan, serta menjelaskan pertimbangan dalam mengoordinasikan pemutus generator, sistem eksitasi, dan penggerak mula.</p>
 <h4>Poin bahasan</h4>
@@ -1420,7 +1422,7 @@
 <details>
 <summary><h3>E. Integrasi CT Kelas PX/TPS pada Proteksi Generator</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada pemilihan, pemodelan, pemasangan, dan verifikasi CT proteksi yang digunakan bersama relai diferensial.</p>
-<p><strong>Brief:</strong> Cocokkan karakteristik CT dengan arus gangguan, beban relai, impedansi rangkaian sekunder, dan persyaratan stabilitas proteksi.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan faktor integrasi CT kelas PX atau TPS ke sistem proteksi generator dan transformator, termasuk verifikasi polaritas dan rangkaian sekunder.</p>
 <h4>Poin bahasan</h4>
@@ -1494,7 +1496,7 @@
 <h4>Tujuan</h4>
 <p>Menguraikan bagaimana arus restrain meningkat bersama arus tembus dan membentuk ambang operasi yang lebih tinggi pada kondisi arus besar.</p>
 <h4>Poin bahasan</h4>
-<p>Karakteristik persentase diferensial mensyaratkan arus operasi melampaui ambang yang dipengaruhi I_bias. Pada relay dual-slope, slope pertama memberi sensitivitas untuk gangguan internal pada arus rendah hingga menengah, sedangkan slope kedua meningkatkan stabilitas pada arus tembus tinggi, termasuk kondisi yang dapat memperbesar kesalahan CT. Titik perubahan slope dan definisi bias bergantung pada model relay. [S4] [S5][S6]</p>
+<p>Karakteristik persentase diferensial mensyaratkan arus operasi melampaui ambang yang dipengaruhi I_bias. Pada relay dual-slope, slope pertama memberi sensitivitas untuk gangguan internal pada arus rendah hingga menengah, sedangkan slope kedua meningkatkan stabilitas pada arus tembus tinggi, termasuk kondisi yang dapat memperbesar kesalahan CT. Titik perubahan slope dan definisi bias bergantung pada model relay. [S4] [S5] [S6]</p>
 <h4>Definisi &amp; notasi</h4>
 <p>I_bias adalah arus restrain yang dihitung dari arus kedua sisi. Salah satu konvensi ialah I_bias = (|I₁| + |I₂|) / 2; konvensi lain dapat memakai nilai maksimum atau perhitungan pabrikan. I_pickup adalah ambang minimum diferensial. S₁ dan S₂ adalah slope pertama dan kedua, dinyatakan sebagai rasio atau persen. I_knee adalah titik peralihan karakteristik.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1557,7 +1559,7 @@
 <h4>Tujuan</h4>
 <p>Menjelaskan indikasi kawat putus atau sambungan bermasalah dan tindakan pemeriksaan yang aman pada rangkaian sekunder CT serta input relay.</p>
 <h4>Poin bahasan</h4>
-<p>Kawat putus, terminal longgar, sambungan berkarat, atau kerusakan kabel dapat menyebabkan arus terukur tidak sesuai, memunculkan ketidakseimbangan diferensial, dan mengurangi kemampuan proteksi. Relay yang memiliki pemantauan rangkaian arus dapat memberi alarm atau menjalankan logika supervisi. Fitur dan ambangnya berbeda menurut model; indikasi pemantauan harus ditafsirkan bersama status relay, rekaman arus, dan inspeksi rangkaian. [S4] [S5][S6]</p>
+<p>Kawat putus, terminal longgar, sambungan berkarat, atau kerusakan kabel dapat menyebabkan arus terukur tidak sesuai, memunculkan ketidakseimbangan diferensial, dan mengurangi kemampuan proteksi. Relay yang memiliki pemantauan rangkaian arus dapat memberi alarm atau menjalankan logika supervisi. Fitur dan ambangnya berbeda menurut model; indikasi pemantauan harus ditafsirkan bersama status relay, rekaman arus, dan inspeksi rangkaian. [S4] [S5] [S6]</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Pengawasan rangkaian CT adalah fungsi untuk mengenali kondisi tidak normal pada jalur pengukuran sekunder. Alarm kawat putus menunjukkan kemungkinan rangkaian terbuka atau kehilangan arus yang terdeteksi; alarm tersebut bukan diagnosis pasti lokasi kerusakan. Blok operasi adalah logika yang menahan fungsi proteksi dalam kondisi tertentu sesuai rancangan.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1996,7 +1998,7 @@
 <details>
 <summary><h3>A. Pemeriksaan Awal, Tahanan Isolasi (IR), dan Polarization Index (PI)</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada kondisi isolasi sebelum uji tegangan tinggi, pengukuran yang dapat diulang, serta penafsiran hasil sesuai suhu dan riwayat mesin.</p>
-<p><strong>Brief:</strong> Subbab ini menjelaskan persiapan mesin, pengukuran tahanan isolasi belitan stator dan rotor, perhitungan PI, serta pencatatan yang diperlukan untuk FAT dan komisioning.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menilai kondisi awal sistem isolasi, mendeteksi indikasi kelembapan atau kontaminasi, dan menetapkan data dasar untuk perbandingan tren. Hasil IR dan PI membantu menentukan kesiapan untuk tahapan uji berikutnya, tetapi tidak berdiri sendiri sebagai bukti bahwa seluruh sistem isolasi bebas cacat.</p>
 <h4>Poin bahasan</h4>
@@ -2019,7 +2021,7 @@
 <details>
 <summary><h3>B. Uji Hi-Pot DC/AC dan Pengendalian Risiko Isolasi</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada tujuan uji tegangan tinggi, pemilihan metode, pengendalian risiko, dan pembatasan kesimpulan dari hasil uji.</p>
-<p><strong>Brief:</strong> Subbab ini menguraikan uji tahan tegangan DC dan AC sebagai bagian dari rencana inspeksi yang disetujui, bukan sebagai prosedur universal yang dapat diterapkan tanpa mempertimbangkan desain belitan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memastikan isolasi mampu menahan tingkat tegangan uji yang ditentukan untuk kondisi pengujian tertentu dan mengidentifikasi kegagalan isolasi yang nyata. Uji ini dapat memberi tekanan pada isolasi sehingga keputusan pelaksanaan harus mempertimbangkan umur, kondisi, riwayat pengujian, dan risiko mesin.</p>
 <h4>Poin bahasan</h4>
@@ -2042,7 +2044,7 @@
 <details>
 <summary><h3>C. Karakteristik Hubung Buka (OCC) dan Hubung Singkat (SCC)</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada pengambilan kurva karakteristik mesin sinkron dengan pengendalian kecepatan, eksitasi, instrumentasi, dan batas keselamatan.</p>
-<p><strong>Brief:</strong> Subbab ini membahas kurva tegangan tanpa beban dan arus hubung singkat sebagai dasar karakterisasi generator serta masukan untuk analisis parameter dan sistem eksitasi.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mengukur hubungan antara arus medan dan tegangan terminal saat tanpa beban, serta antara arus medan dan arus stator saat kondisi hubung singkat yang didefinisikan prosedur. Data digunakan untuk memahami karakteristik magnetisasi dan mendukung penentuan parameter mesin.</p>
 <h4>Poin bahasan</h4>
@@ -2065,7 +2067,7 @@
 <details>
 <summary><h3>D. Penentuan Reaktansi X_d, X'_d, dan X''_d</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada arti parameter reaktansi sumbu langsung, sumber data pengujian, dan batas interpretasi untuk analisis transien serta proteksi.</p>
-<p><strong>Brief:</strong> Subbab ini membedakan reaktansi sinkron, transien, dan subtransien serta menjelaskan bagaimana data pengujian dan model mesin digunakan untuk memperolehnya.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menetapkan atau memverifikasi parameter reaktansi yang dipakai dalam studi hubung singkat, stabilitas, respons transien, dan koordinasi proteksi. Parameter harus dinyatakan dengan basis, kondisi, dan metode penentuan yang jelas.</p>
 <h4>Poin bahasan</h4>
@@ -2088,7 +2090,7 @@
 <details>
 <summary><h3>E. Uji Heat Run dan Verifikasi Kinerja Termal</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada kestabilan temperatur, beban uji, sistem pendinginan, dan penilaian data termal sesuai rating serta batas OEM.</p>
-<p><strong>Brief:</strong> Subbab ini menjelaskan tujuan uji pemanasan, instrumen yang diperlukan, pencatatan selama kondisi tunak, dan kaitan hasil terhadap kemampuan operasi generator.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memverifikasi perilaku termal mesin dan sistem pendingin pada kondisi uji yang ditentukan, termasuk temperatur belitan, inti, bantalan, gas atau air pendingin, serta indikator lain yang disyaratkan spesifikasi. Uji menilai kestabilan kondisi termal, bukan hanya satu pembacaan temperatur.</p>
 <h4>Poin bahasan</h4>
@@ -2111,7 +2113,7 @@
 <details>
 <summary><h3>F. Tan-Delta, Partial Discharge, dan Integrasi Penerimaan</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada interpretasi diagnostik tan-delta dan partial discharge, keterbatasan metode, serta penggabungan bukti uji dalam keputusan penerimaan.</p>
-<p><strong>Brief:</strong> Subbab ini menjelaskan pengukuran faktor disipasi dielektrik, pemantauan aktivitas partial discharge, dan cara menghubungkan hasil dengan kondisi isolasi serta proteksi generator.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mendapatkan indikator tambahan tentang kondisi isolasi belitan, perubahan respons dielektrik, dan aktivitas pelepasan parsial yang terdeteksi oleh sistem ukur. Hasil diagnostik perlu dinilai bersama IR/PI, inspeksi, riwayat, dan data pabrikan.</p>
 <h4>Poin bahasan</h4>
@@ -2138,7 +2140,7 @@
 
 <details><summary><h3>A. Rugi Tembaga Stator dan Rotor</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada rugi resistif belitan dan pengaruh arus serta temperatur terhadap resistansi.</p>
-<p><strong>Brief:</strong> Subbab ini menjelaskan perhitungan rugi I²R pada belitan stator tiga fase dan rangkaian medan rotor, termasuk cara menjaga konsistensi satuan dan kondisi pengukuran.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Peserta mampu menghitung rugi tembaga stator dan rotor serta menjelaskan mengapa rugi stator berubah mengikuti kuadrat arus.</p>
 <h4>Poin bahasan</h4>
@@ -2160,7 +2162,7 @@
 
 <details><summary><h3>B. Rugi Inti Besi: Histeresis dan Arus Pusar</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada rugi magnetik inti stator dan faktor yang memengaruhi komponen histeresis serta arus pusar.</p>
-<p><strong>Brief:</strong> Subbab ini membedakan mekanisme rugi inti, cara menggunakan hasil uji tanpa mengklaim pemisahan yang tidak didukung data, serta kaitannya dengan frekuensi dan fluks.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Peserta mampu menjelaskan asal rugi histeresis dan arus pusar serta menempatkan rugi inti dalam neraca energi generator.</p>
 <h4>Poin bahasan</h4>
@@ -2182,7 +2184,7 @@
 
 <details><summary><h3>C. Rugi Beban Nyasar (Stray Load Loss)</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada rugi tambahan yang muncul saat berbeban dan tidak tercakup secara memadai oleh komponen rugi utama.</p>
-<p><strong>Brief:</strong> Subbab ini memperkenalkan rugi beban nyasar sebagai komponen neraca energi yang ditentukan melalui metode pengujian atau data standar yang sesuai.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Peserta mampu mengidentifikasi rugi beban nyasar, membedakannya dari rugi tembaga dan inti, serta menghindari penghitungan ganda.</p>
 <h4>Poin bahasan</h4>
@@ -2204,7 +2206,7 @@
 
 <details><summary><h3>D. Rugi Angin dan Gesek (Windage &amp; Friction)</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada rugi mekanis akibat hambatan fluida dan gesekan bagian berputar.</p>
-<p><strong>Brief:</strong> Subbab ini membedakan rugi angin dari rugi gesek, menunjukkan cara menjumlahkannya, dan menjelaskan pengaruh konfigurasi pendinginan terhadap interpretasi data.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Peserta mampu mengenali rugi mekanis generator dan memasukkannya satu kali ke dalam neraca daya.</p>
 <h4>Poin bahasan</h4>
@@ -2226,7 +2228,7 @@
 
 <details><summary><h3>E. Neraca Energi dan Efisiensi pada 50%, 75%, dan 100% MCR</h3></summary>
 <p><strong>Catatan:</strong> Fokus teknis pada perhitungan efisiensi generator terhadap keluaran aktif di terminal pada tiga titik beban MCR.</p>
-<p><strong>Brief:</strong> Subbab ini menyusun neraca daya dari masukan mekanis hingga keluaran listrik, membedakan MW dari MVA, serta memberikan contoh efisiensi yang dapat direproduksi.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Peserta mampu menghitung keluaran dan efisiensi generator pada 50%, 75%, dan 100% MCR menggunakan asumsi rugi tetap dan rugi yang berubah terhadap kuadrat beban.</p>
 <h4>Poin bahasan</h4>
@@ -2264,7 +2266,7 @@
 <li>Bandingkan tren keseluruhan dengan spektrum dan fase untuk membantu membedakan kemungkinan ketakseimbangan, ketidakselarasan, kelonggaran, atau sumber elektromagnetik.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Kecepatan getaran dinyatakan dalam mm/s RMS pada rentang frekuensi pengukuran yang ditetapkan. Perpindahan poros dapat dinyatakan dalam mikrometer puncak-ke-puncak. RMS adalah nilai akar kuadrat rata-rata; 1× merujuk pada frekuensi putar poros. ISO 20816 memberi kerangka evaluasi getaran mesin, tetapi pemilihan bagian standar dan batasnya bergantung pada mesin serta titik ukur.</p>
+<p>Kecepatan getaran dinyatakan dalam mm/s RMS pada rentang frekuensi pengukuran yang ditetapkan. Perpindahan poros dapat dinyatakan dalam mikrometer puncak-ke-puncak. RMS adalah nilai akar kuadrat rata-rata; 1× merujuk pada frekuensi putar poros. ISO 20816 memberi kerangka evaluasi getaran mesin, tetapi pemilihan bagian standar dan batasnya bergantung pada mesin serta titik ukur. [S8]</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk sinyal sinusoidal, kecepatan RMS v<sub>RMS</sub> = 2πf x<sub>RMS</sub>, dengan f dalam Hz dan x sebagai perpindahan RMS dalam meter. Prosedur: verifikasi kalibrasi, identifikasi titik dan arah sensor, stabilkan mesin pada kondisi tercatat, ambil data berulang, periksa spektrum, lalu bandingkan terhadap baseline dan kriteria yang berlaku. Eskalasi anomali mengikuti prosedur operasi dan proteksi unit.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2481,7 +2483,7 @@
 <h4>Tujuan</h4>
 <p>Mengintegrasikan perbandingan PLTU 300 MW, PLTA 50 MW, dan PLTD 10 MW berdasarkan rating, eksitasi, pendinginan, serta skema proteksi.</p>
 <h4>Poin bahasan</h4>
-<p>Generator sinkron memakai sistem eksitasi dan AVR untuk mengendalikan medan serta mendukung pengaturan tegangan dan daya reaktif dalam batas kemampuan mesin. Pendinginan berbeda menurut desain: PLTU pada kasus ini memakai H₂/H₂O, PLTA memakai udara tertutup, dan PLTD memakai pendinginan udara. Proteksi diferensial 87G mendeteksi gangguan internal melalui perbandingan arus pada batas zona; penerapannya memerlukan pemilihan transformator arus, pemeriksaan koneksi, dan pengujian yang tepat [S1] [S3] [S4] [S5][S6].</p>
+<p>Generator sinkron memakai sistem eksitasi dan AVR untuk mengendalikan medan serta mendukung pengaturan tegangan dan daya reaktif dalam batas kemampuan mesin. Pendinginan berbeda menurut desain: PLTU pada kasus ini memakai H₂/H₂O, PLTA memakai udara tertutup, dan PLTD memakai pendinginan udara. Proteksi diferensial 87G mendeteksi gangguan internal melalui perbandingan arus pada batas zona; penerapannya memerlukan pemilihan transformator arus, pemeriksaan koneksi, dan pengujian yang tepat [S1] [S3] [S4] [S5] [S6].</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Skema proteksi terpadu adalah susunan fungsi yang saling melengkapi, bukan satu relai tunggal. Fungsi yang dapat dipertimbangkan melalui studi meliputi 87G untuk gangguan internal, 64G untuk gangguan tanah sesuai metode pembumian, 40 untuk kehilangan eksitasi, 32 untuk daya balik, 46 untuk arus urutan negatif, serta 50/51 untuk arus lebih. Fungsi yang digunakan bergantung pada konfigurasi dan analisis risiko unit.</p>
 <h4>Rumus &amp; prosedur</h4>
