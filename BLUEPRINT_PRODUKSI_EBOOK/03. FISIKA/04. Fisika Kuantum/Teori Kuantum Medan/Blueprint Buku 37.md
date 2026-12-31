@@ -242,7 +242,7 @@
   <p>1/α ≈ 137,035999. Langkah: verifikasi pembatalan seluruh dimensi M, L, T, dan Q.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: α = (1,602 × 10^-19)² / [4π (8,854 × 10^-12)(1,055 × 10^-34)(2,998 × 10^-8)] -&gt; pakai c = 2,998 × 10^8 memberi 7,297 × 10^-3 ≈ 1/137,036. Latihan: Hitung e dalam satuan alami jika α = 1/137,036. Kunci: e = √(4πα) ≈ 0,3028.</p>
+  <p>Contoh: α = (1,602 × 10^-19)² / [4π (8,854 × 10^-12)(1,055 × 10^-34)(2,998 × 10^8)] = 7,297 × 10^-3 ≈ 1/137,036. Latihan: Hitung e dalam satuan alami jika α = 1/137,036. Kunci: e = √(4πα) ≈ 0,3028.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Angka dasar seluruh QED.</p>
@@ -636,7 +636,7 @@
   <p>Identitas Gordon adalah kunci penerjemah terakhir yang menyaring bagian momen magnetik anomali murni dari sisa aljabar matriks gamma.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>F_2(0) = (α / π) ∫_0^1 dz ∫_0^{1-z} dx (z) -&gt; tepatnya ∫ dx dy dz δ(x+y+z-1) [2z(1-z)/(1-z)²] = 1/2. Langkah: evaluasi integral sederhana x, y, z.</p>
+  <p>F_2(0) = (α / π) ∫_0^1 dz ∫_0^{1-z} dx (z); bentuk integralnya adalah ∫ dx dy dz δ(x+y+z-1) [2z(1-z)/(1-z)²] = 1/2. Langkah: evaluasi integral sederhana x, y, z.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Integral murni menghasilkan tepat faktor 1/2 sehingga F_2(0) = (α/π) × (1/2) = α/(2π). Latihan: Hitung nilai numerik α / (2π) untuk α = 1/137,036. Kunci: 0,00116141.</p>
