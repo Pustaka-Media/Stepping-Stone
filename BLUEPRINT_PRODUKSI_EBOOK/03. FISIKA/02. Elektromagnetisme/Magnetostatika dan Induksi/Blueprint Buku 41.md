@@ -136,7 +136,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Pastikan panjang kawat minimal ≥ 10 s agar limit tak hingga akurat &gt; 98%.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kawat panjang I = 10 A pada jarak s = 0,05 m menghasilkan B = 4.00e-05 T (40 µT). Latihan: Pada jarak berapa B turun menjadi 10 µT?</p>
   <h4>Batas Cakupan</h4><p>Medan dalam inti kawat tebal dibahas di Bab 8.</p>
-  <h4>Keterkaitan</h4><p>Pembanding utama hukum Ampère Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Pembanding utama Hukum Ampère pada Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Memakai rumus kawat tak hingga saat jarak titik uji sebanding panjang kawat.</p>
   </details>
   <details>
@@ -709,7 +709,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Normalisasi kontur ke nilai B_pusat agar mudah membaca batas ±1% atau ±5%.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Plot kontur Helmholtz pada bidang xz langsung menampilkan zona bulat datar ±1% di pusat. Latihan: Mengapa skala warna logaritmik berguna untuk plot dekat kawat?</p>
   <h4>Batas Cakupan</h4><p>Detail pustaka matplotlib di luar cakupan.</p>
-  <h4>Keterkaitan</h4><p>Mendukung evaluasi MRI Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Mendukung evaluasi homogenitas medan MRI pada Bab 12 (12.B dan 12.C).</p>
   <h4>Kesalahan umum</h4><p>Memakai skala linear yang menyamarkan pola lemah jauh dari kawat.</p>
   </details>
   <details>
@@ -722,7 +722,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi ketidakhomogenan sebelum menentukan jumlah kanal shim.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Magnet MRI menambahkan belasan kumparan shim agar keseragaman medan di zona pasien mencapai &lt; 1 ppm. Latihan: Mengapa ketidaksempurnaan mekanis gulungan nyata memerlukan shim coil?</p>
   <h4>Batas Cakupan</h4><p>Optimasi kuadratis desain shim penuh dirujuk ke riset MRI.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan komputasi ke Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan komputasi shimming ke aplikasi magnet MRI pada Bab 12 (12.B).</p>
   <h4>Kesalahan umum</h4><p>Menganggap lilitan pabrik selalu sempurna bebas toleransi.</p>
   </details>
   <details>
@@ -1264,7 +1264,7 @@
   <p><strong>Catatan:</strong> Menyediakan tolok ukur pemahaman penuh seluruh buku.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan soal gabungan kawat–busur, solenoida berhingga, dan toroid.</p>
-  <h4>Poin bahasan</h4><p>Soal 1: hairpin R = 5 cm; Soal 2: solenoida L/R = 5; Soal 3: fluks penampang persegi toroid.</p>
+  <h4>Poin bahasan</h4><p>Soal 1: hairpin R = 10 cm; Soal 2: solenoida L/R = 5; Soal 3: fluks penampang persegi toroid.</p>
   <h4>Definisi &amp; notasi</h4><p>Standar lulus mandiri: akurasi numerik ±1% dan arah vektor benar (Griffiths, 2024).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tuliskan sketsa diagram, koordinat, rumus, dan satuan pada tiap langkah.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Soal hairpin R = 0,10 m, I = 10 A → B = 5,14×10⁻⁵ T masuk/keluar sesuai arah arus. Latihan: Selesaikan soal solenoida L = 0,20 m, R = 0,04 m, n = 1000/m, I = 2 A.</p>
