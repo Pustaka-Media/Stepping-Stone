@@ -1639,7 +1639,7 @@
   <p>Kalorimeter adalah detektor yang menghentikan partikel dan mengukur seluruh energinya melalui pancaran cahaya atau ionisasi pancuran sekunder.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>R (cm) = p_T (GeV) / (0,3 B (T)). Langkah: hitung jari-jari kelengkungan lintasan bermuatan di dalam solenoid magnet.</p>
+  <p>R (m) = p_T (GeV) / (0,3 B (T)). Langkah: hitung jari-jari kelengkungan lintasan bermuatan di dalam solenoid magnet.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Di dalam magnet solenoid CMS (B = 3,8 T), elektron ber-p_T = 50 GeV memiliki jari-jari lintasan ≈ 50 / (0,3×3,8) = 43,9 m (sangat lurus). Latihan: Berapa jari-jari untuk partikel lembut p_T = 1 GeV? Kunci: ≈ 0,88 m.</p>
@@ -1700,7 +1700,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Energik transversal hilang (E_T^miss) adalah negatif jumlah vektor seluruh momentum transversal partikel yang terukur di detektor.</p>
+  <p>Energi transversal hilang (E_T^miss) adalah negatif jumlah vektor seluruh momentum transversal partikel yang terukur di detektor.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>E⃗_T^miss = -∑_i p⃗_T,i. Langkah: jumlahkan komponen x dan y momentum semua partikel teramati.</p>
@@ -2419,7 +2419,7 @@
   <p>Tanpa penurunan potensial efektif Coleman-Weinberg dua-loop.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Implikasi mengejutkan m_H = 125 GeV. Thomson (2013) Bab 17-18; Griffiths (2008) Bab 12</p>
+  <p>Implikasi mengejutkan m_H = 125 GeV. Thomson (2013) Bab 17-18; Griffiths (2008) Bab 10-11</p>
 
   </details>
 
@@ -2451,7 +2451,7 @@
   <p>Tidak membahas solusi SUSY (di luar cakupan buku).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Pertanyaan terbuka fisika modern. Thomson (2013) Bab 17-18; Griffiths (2008) Bab 12</p>
+  <p>Pertanyaan terbuka fisika modern. Thomson (2013) Bab 17-18; Griffiths (2008) Bab 10-11</p>
 
   </details>
 
@@ -2483,7 +2483,7 @@
   <p>Hanya memetakan fenomena tanpa memperkenalkan model SUSY.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Jembatan ke BB29. Thomson (2013) Bab 17-18; Griffiths (2008) Bab 12</p>
+  <p>Jembatan ke BB29. Thomson (2013) Bab 17-18; Griffiths (2008) Bab 10-11</p>
 
   </details>
 
@@ -2515,7 +2515,7 @@
   <p>Hanya menyebut status umum tanpa klaim penemuan baru.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Pelajaran ketelitian eksperimen. Thomson (2013) Bab 17-18; Griffiths (2008) Bab 12</p>
+  <p>Pelajaran ketelitian eksperimen. Thomson (2013) Bab 17-18; Griffiths (2008) Bab 10-11</p>
 
   </details>
 
@@ -2547,7 +2547,7 @@
   <p>Tidak membahas SUSY.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Disiplin ilmiah akhir Bab 15. Thomson (2013) Bab 17-18; Griffiths (2008) Bab 12</p>
+  <p>Disiplin ilmiah akhir Bab 15. Thomson (2013) Bab 17-18; Griffiths (2008) Bab 10-11</p>
 
   </details>
 
@@ -3081,7 +3081,7 @@
   <p>Satuan alami ħ = c = 1; ħc = 0,197327 GeV·fm. Langkah: gunakan konsistensi satuan GeV dalam seluruh perkalian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Konversi Γ_H = 4,1 MeV = 0,0041 GeV sebelum membagi ħ = 6,582 × 10⁻²⁵ GeV·s. Latihan: Hitung λ dari nilai tabel m_H dan v terbaru. Kunci: λ ≈ 0,1291.</p>
+  <p>Contoh: Konversi Γ_H = 4,1 MeV = 0,0041 GeV sebelum membagi ħ = 6,582 × 10⁻²⁵ GeV·s. Latihan: Taksir sensitivitas pergeseran Δλ/λ jika m_H berubah ±0,2 GeV (sekitar 0,16%) pada v tetap. Kunci: Karena λ ∝ m_H², Δλ/λ ≈ 2 × (Δm_H/m_H) ≈ ±0,32% (Δλ ≈ ±0,0004).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Angka dibulatkan wajar untuk belajar.</p>
@@ -3113,7 +3113,7 @@
   <p>N_obs = L_int × σ × BR × ε. Langkah: pastikan satuan L_int (fb⁻¹) dan σ (pb) disetarakan (1 fb⁻¹ = 1000 pb⁻¹).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk VBF H → ττ di 140 fb⁻¹ sebelum efisiensi: 1,4×10⁵ × 3,78 × 0,0627 ≈ 3,3 × 10⁴ kejadian. Latihan: Berapa kejadian ggF H → γγ mentah pada 140 fb⁻¹? Kunci: 1,4×10⁵ × 48,6 × 0,00227 ≈ 1,54 × 10⁴.</p>
+  <p>Contoh: Untuk VBF H → ττ di 140 fb⁻¹ sebelum efisiensi: 1,4×10⁵ × 3,78 × 0,0627 ≈ 3,3 × 10⁴ kejadian. Latihan: Berapa kejadian tt̄H dengan H → b b̄ mentah yang tercipta pada proyeksi luminositas 300 fb⁻¹ (3×10⁵ pb⁻¹)? Kunci: 3×10⁵ × 0,51 × 0,582 ≈ 8,90 × 10⁴ kejadian.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Batas efisiensi bergantung pada kategori analisis.</p>
