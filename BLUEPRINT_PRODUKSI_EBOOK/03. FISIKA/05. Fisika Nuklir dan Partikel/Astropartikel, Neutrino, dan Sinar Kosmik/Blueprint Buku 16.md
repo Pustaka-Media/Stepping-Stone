@@ -4,7 +4,7 @@
 
 <p><strong>Batas Cakupan:</strong> Kombinasi neutrino, gelombang gravitasi (GW), dan sinar gamma untuk deteksi event astrofisika (SN 1987A, GW170817/GRB 170817A, TXS 0506+056, NGC 1068); mekanisme sumber dan PeVatron; detektor neutrino (IceCube, KM3NeT, Super-K, DUNE, LXe) dan gamma (Fermi, Swift, IACT, LHAASO); sistem peringatan waktu nyata (GCN, SNEWS 2.0, HEALPix); statistik koinsidensi; serta observatorium generasi mendatang. TIDAK membahas fisika teknis interferometer GW secara mendalam (rumpun Relativitas Umum dan Gravitasi).</p>
 
-<p><strong>Daftar Rujukan Utama:</strong> Gaisser, T. K., Engel, R., &amp; Resconi, E. (2016). <em>Cosmic Rays and Particle Physics</em> (ed. ke-2). Cambridge University Press. | Giunti, C., &amp; Kim, C. W. (2007). <em>Fundamentals of Neutrino Physics and Astrophysics</em>. Oxford University Press.</p>
+<p><strong>Daftar Rujukan Utama:</strong> Gaisser, T. K., Engel, R., &amp; Resconi, E. (2016). <em>Cosmic Rays and Particle Physics</em> (ed. ke-2). Cambridge University Press. | Giunti, C., &amp; Kim, C. W. (2007). <em>Fundamentals of Neutrino Physics and Astrophysics</em>. Oxford University Press. | LIGO/Virgo/Fermi/INTEGRAL Collaborations (2017). <em>ApJL</em>, 848, L12-L13 (GW170817 &amp; GRB 170817A). | IceCube Collaboration (2018). <em>Science</em>, 361, eaat1378 (TXS 0506+056); (2022). <em>Science</em>, 378, 538-543 (NGC 1068); (2023). <em>Science</em>, 380, 1338-1343 (Galactic plane). | LHAASO Collaboration (2021). <em>Nature</em>, 594, 33-36 (PeVatron).</p>
 
 <details>
 <summary><h2>Bab 1: Paradigma Astronomi Multimessenger</h2></summary>
@@ -45,7 +45,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada GW170817, gelombang gravitasi tiba 1,7 detik sebelum ledakan sinar gamma GRB 170817A, membuktikan langsung bahwa penggabungan bintang neutron menghasilkan short GRB. Latihan: Mengapa SN 1987A belum disertai sinyal GW? Jawaban: Detektor GW modern (LIGO/Virgo) belum beroperasi pada tahun 1987.</p>
   <h4>Batas Cakupan</h4>
-  <p>Detail analisis masing-masing event dirinci pada Bab 10-12.</p>
+  <p>Detail analisis masing-masing event dirinci pada Bab 9-11.</p>
   <h4>Keterkaitan</h4>
   <p>Gaisser, Engel, dan Resconi (2016), Bab 18; dari Bab 1.A ke Bab 1.C.</p>
   <h4>Kesalahan umum</h4>
@@ -108,7 +108,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk pencarian neutrino koinsiden dengan short GRB berdurasi 1 detik, jendela +-500 s menekan background atmosfer lebih dari 10^5 kali dibanding pencarian kontinu satu tahun. Latihan: Mengapa blazar flare memerlukan jendela waktu berhari-hari hingga berbulan-bulan? Jawaban: Karena aktivitas jet AGN berfluktuasi lambat pada skala minggu-bulan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Detail pencarian stacking GRB dikaji pada Bab 13.</p>
+  <p>Detail pencarian stacking GRB dikaji pada Bab 8.B.</p>
   <h4>Keterkaitan</h4>
   <p>Gaisser, Engel, dan Resconi (2016), Bab 18; dari Bab 1.D ke Bab 1.F.</p>
   <h4>Kesalahan umum</h4>
@@ -121,13 +121,13 @@
   <h4>Tujuan</h4>
   <p>Memetakan struktur 18 bab dan 91 subbab buku Multimessenger Astronomy.</p>
   <h4>Poin bahasan</h4>
-  <p>Blok I Fondasi &amp; Detektor Neutrino/Gamma (Bab 1-5, 26 subbab); Blok II GW sebagai Trigger &amp; Jaringan Alert (Bab 6-9, 20 subbab); Blok III Studi Kasus: SN 1987A, GW170817, TXS 0506+056 (Bab 10-14, 25 subbab); Blok IV Analisis Statistik, Observatorium Masa Depan, &amp; Sintesis (Bab 15-18, 20 subbab).</p>
+  <p>Blok I Fondasi &amp; Detektor Neutrino/Gamma (Bab 1-5, 26 subbab); Blok II Gelombang Gravitasi, Jaringan Alert, &amp; Analisis Statistik (Bab 6-8, 15 subbab); Blok III Studi Kasus: SN 1987A, GW170817, TXS 0506+056, &amp; PeVatron (Bab 9-12, 20 subbab); Blok IV Integrasi Data, Neutrino EeV, Observatorium Masa Depan, &amp; Sintesis (Bab 13-18, 30 subbab).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>18 bab total, 91 subbab (Bab 1: A-F; Bab 2-18: A-E).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>(1) Pahami cara kerja detektor neutrino dan gamma di Blok I; (2) pelajari sistem alert GCN/SNEWS dan koordinasi langit di Blok II; (3) bedah kasus nyata di Blok III; (4) pelajari statistik koinsidensi dan proyek masa depan di Blok IV.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pembaca yang fokus pada cara kerja alert real-time GCN dapat langsung menuju Blok II (Bab 8). Latihan: Di blok mana kilonova dan sintesis elemen r-process GW170817 dikaji? Jawaban: Blok III (Bab 11).</p>
+  <p>Contoh: Pembaca yang fokus pada cara kerja alert real-time GCN dapat langsung menuju Blok II (Bab 7). Latihan: Di blok mana kilonova dan sintesis elemen r-process GW170817 dikaji? Jawaban: Blok III (Bab 10).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas fisika teknis cermin dan isolasi seismik interferometer GW (cabang Relativitas Umum).</p>
   <h4>Keterkaitan</h4>
@@ -328,7 +328,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Karena IceCube berada di Kutub Selatan, Pusat Galaksi (delta = -29 derajat) berada di langit atas sehingga terganggu muon atmosfer, sedangkan KM3NeT di Mediterania melihatnya bersih sebagai event up-going. Latihan: Mengapa kerja sama lintas belahan Bumi sangat vital bagi multimessenger? Jawaban: Agar event GW atau GRB di mana pun di bola langit memiliki pantauan neutrino sensitif.</p>
   <h4>Batas Cakupan</h4>
-  <p>Rencana IceCube-Gen2 dibahas di Bab 16.</p>
+  <p>Rencana IceCube-Gen2 dibahas di Bab 15.A.</p>
   <h4>Keterkaitan</h4>
   <p>Gaisser, Engel, dan Resconi (2016), Bab 18; dari Bab 3.C ke Bab 3.E.</p>
   <h4>Kesalahan umum</h4>
@@ -369,7 +369,7 @@
   <h4>Poin bahasan</h4>
   <p>anti-nu_e + p -&gt; e^+ + n; sinyal prompt positron + sinyal tertunda tangkapan neutron pada H/Gd.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>E_th(IBD) = (m_n + m_e)^2 - m_p^2 / (2 m_p) = 1,806 MeV.</p>
+  <p>E_th(IBD) = [(m_n + m_e)^2 - m_p^2] / (2 m_p) = 1,806 MeV.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>(1) Ukur kilatan prompt positron (E_pos ~ E_nu - 1,3 MeV); (2) tunggu tangkapan neutron (2,2 MeV pada H atau ~8 MeV pada Gd); (3) cocokkan dalam jendela waktu.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -417,7 +417,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk supernova 10 kpc, ratusan event elastis nu-e di Super-Kamiokande dapat menunjuk arah supernova di langit dengan akurasi sekitar 3-8 derajat sebelum cahaya optik terlihat. Latihan: Mengapa reaksi IBD kurang bagus untuk menentukan arah supernova? Jawaban: Karena distribusi sudut positron hasil IBD hampir isotropik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pengukuran waktu tunda triangulasi antar-detektor dibahas pada Bab 8.</p>
+  <p>Pengukuran waktu tunda triangulasi antar-detektor dibahas pada Bab 7.B.</p>
   <h4>Keterkaitan</h4>
   <p>Giunti dan Kim (2007), Bab 5 &amp; 15; dari Bab 4.B ke Bab 4.D.</p>
   <h4>Kesalahan umum</h4>
@@ -459,7 +459,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada masa depan XLZD (60 ton LXe), supernova 10 kpc akan memberi ratusan kejadian CEvNS murni sehingga langsung membatasi temperatur spektrum nu_mu dan nu_tau. Latihan: Mengapa pengukuran flavor nu_x tidak dapat diandalkan dari IBD saja? Jawaban: Karena IBD hanya peka terhadap anti-nu_e.</p>
   <h4>Batas Cakupan</h4>
-  <p>Koordinasi lintas detektor dibahas pada Bab 8.</p>
+  <p>Koordinasi lintas detektor dibahas pada Bab 7.B.</p>
   <h4>Keterkaitan</h4>
   <p>Giunti dan Kim (2007), Bab 15; dari Bab 4.D.</p>
   <h4>Kesalahan umum</h4>
@@ -569,7 +569,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Setelah penemuan kilonova optik AT 2017gfo oleh teleskop optik kecil, koordinat presisi sub-detik busur dikirim ke Chandra dan VLA yang kemudian menemukan afterglow X-ray (hari ke-9) dan radio (hari ke-16). Latihan: Mengapa Chandra tidak langsung memindai seluruh 28 derajat persegi GW170817 sejak hari pertama? Jawaban: Karena bidang pandang Chandra hanya sekitar 0,1 derajat persegi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Protokol alert komputerisasi dibahas pada Bab 8.</p>
+  <p>Protokol alert komputerisasi dibahas pada Bab 7.</p>
   <h4>Keterkaitan</h4>
   <p>Gaisser, Engel, dan Resconi (2016), Bab 18; dari Bab 5.D.</p>
   <h4>Kesalahan umum</h4>
@@ -815,7 +815,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk alert neutrino ber-laju background R_bg = 10/tahun, jika muncul dalam +-500 s (~3,17 x 10^(-5) tahun) dan area 1% langit, nilai mu_bg = 3,17 x 10^(-6), memberi p_chance ~ 3,2 x 10^(-6) (~4,5 sigma tunggal!). Latihan: Apa terjadi jika kita menguji 100 alert sekaligus? Jawaban: Harus dikalikan faktor percobaan (look-elsewhere ~100) sehingga signifikansi turun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Analisis stacking dibahas di Bab 9.B.</p>
+  <p>Analisis stacking dibahas di Bab 8.B.</p>
   <h4>Keterkaitan</h4>
   <p>Gaisser, Engel, dan Resconi (2016), Bab 18; lanjut ke Bab 8.B.</p>
   <h4>Kesalahan umum</h4>
@@ -876,7 +876,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>(1) Ambil jarak sumber D dan selisih waktu tiba maksimum Delta t; (2) evaluasi batas |Delta v|/c; (3) pisahkan efek jeda intrinsik astrofisika.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada GW170817 (D = 40 Mpc = 1,23 x 10^(24) m, t_prop ~ 4,1 x 10^(15) s) dengan jeda 1,7 s, diperoleh batas luar biasa ketat -3 x 10^(-15) &lt;= (v_GW - c)/c &lt;= +7 x 10^(-16). Latihan: Mengapa SN 1987A berhasil membatasi massa neutrino ~10 eV? Jawaban: Karena semua neutrino MeV tiba dalam rentang ~10 detik setelah menempuh 160.000 tahun cahaya.</p>
+  <p>Contoh: Untuk dua neutrino supernova dari LMC (D = 51,4 kpc = 1,59 x 10^(21) m, t_prop = 5,29 x 10^(12) s) dengan energi E_1 = 10 MeV dan E_2 = 30 MeV serta massa uji m_nu c^2 = 10 eV, selisih waktu tiba dispersif adalah Delta t = (t_prop/2)(m_nu c^2)^2 (1/E_1^2 - 1/E_2^2) = 2,35 s (penurunan rinci batas c_GW dari GW170817 dibahas di Bab 10.C). Latihan: Mengapa SN 1987A berhasil membatasi massa neutrino ~10 eV? Jawaban: Karena semua neutrino MeV tiba dalam rentang ~10 detik setelah menempuh 160.000 tahun cahaya.</p>
   <h4>Batas Cakupan</h4>
   <p>Pelanggaran invariansi Lorentz energi tinggi dirujuk ke literatur gravitasi kuantum.</p>
   <h4>Keterkaitan</h4>
@@ -1037,7 +1037,7 @@
   <h4>Batas Cakupan</h4>
   <p>Detail desain interferometer LIGO dirujuk ke rumpun Relativitas Umum.</p>
   <h4>Keterkaitan</h4>
-  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; lanjut ke Bab 10.B.</p>
+  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; LIGO/Virgo/Fermi/INTEGRAL (2017); lanjut ke Bab 10.B.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap ketiadaan deteksi neutrino pada GW170817 membuktikan BNS merger tidak pernah menghasilkan neutrino.</p>
   </details>
@@ -1058,7 +1058,7 @@
   <h4>Batas Cakupan</h4>
   <p>Perhitungan jaringan reaksi nuklir r-process rinci dirujuk ke Astrofisika Nuklir.</p>
   <h4>Keterkaitan</h4>
-  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; dari Bab 10.A ke Bab 10.C.</p>
+  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; LIGO/Virgo/Fermi/INTEGRAL (2017); dari Bab 10.A ke Bab 10.C.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira kilonova ditenagai oleh peluruhan Ni-56 tunggal seperti supernova Tipe Ia.</p>
   </details>
@@ -1079,7 +1079,7 @@
   <h4>Batas Cakupan</h4>
   <p>Formalisme teori Horndeski penuh di luar lingkup buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; dari Bab 10.B ke Bab 10.D.</p>
+  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; LIGO/Virgo/Fermi/INTEGRAL (2017); dari Bab 10.B ke Bab 10.D.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan v_GW pasti lebih lambat dari c semata karena gamma tiba 1,7 s lebih lambat (efek penundaan intrinsik jet).</p>
   </details>
@@ -1100,7 +1100,7 @@
   <h4>Batas Cakupan</h4>
   <p>Ketegangan Hubble H_0 tension dibahas lebih lanjut di cabang Kosmologi.</p>
   <h4>Keterkaitan</h4>
-  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; dari Bab 10.C ke Bab 10.E.</p>
+  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; LIGO/Virgo/Fermi/INTEGRAL (2017); dari Bab 10.C ke Bab 10.E.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan koreksi gerak khusus (peculiar velocity) pada galaksi dekat z &lt; 0,01.</p>
   </details>
@@ -1119,9 +1119,9 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika kilonova serupa AT 2017gfo terjadi di jarak 200 Mpc (5 kali lebih jauh), kecerlangannya turun 25 kali lipat (~3,5 magnitudo lebih redup), menuntut teleskop optik kelas 4-8 m untuk menemukannya. Latihan: Apa peran Vera Rubin Observatory (LSST) pada era mendatang? Jawaban: Memindai area galat langit ratusan derajat persegi dengan kedalaman magnitudo jauh lebih tinggi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Proyeksi Einstein Telescope dan Cosmic Explorer disinggung di Bab 16.</p>
+  <p>Proyeksi Einstein Telescope dan Cosmic Explorer disinggung di Bab 15.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; dari Bab 10.D.</p>
+  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; LIGO/Virgo/Fermi/INTEGRAL (2017); dari Bab 10.D.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira ketiadaan counterpart optik pada event BNS jarak 200 Mpc berarti tidak ada kilonova.</p>
   </details>
@@ -1147,7 +1147,7 @@
   <h4>Batas Cakupan</h4>
   <p>Bukti arsip 2014-2015 dibahas pada Bab 11.B.</p>
   <h4>Keterkaitan</h4>
-  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; lanjut ke Bab 11.B.</p>
+  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; IceCube Collaboration (2018; 2022; 2023); lanjut ke Bab 11.B.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira satu event tunggal IceCube-170922A sudah bernilai 5-sigma penemuan.</p>
   </details>
@@ -1168,7 +1168,7 @@
   <h4>Batas Cakupan</h4>
   <p>Model neutrino-gamma cascade dibahas pada Bab 11.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; dari Bab 11.A ke Bab 11.C.</p>
+  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; IceCube Collaboration (2018; 2022; 2023); dari Bab 11.A ke Bab 11.C.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengharapkan semua sumber neutrino energi tinggi selalu tampak sebagai blazar gamma paling terang.</p>
   </details>
@@ -1189,7 +1189,7 @@
   <h4>Batas Cakupan</h4>
   <p>Simulasi kode transfer radiasi lepto-hadronik tidak dirinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; dari Bab 11.B ke Bab 11.D.</p>
+  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; IceCube Collaboration (2018; 2022; 2023); dari Bab 11.B ke Bab 11.D.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap 100% seluruh luminositas gamma blazar berasal dari peluruhan pion.</p>
   </details>
@@ -1210,7 +1210,7 @@
   <h4>Batas Cakupan</h4>
   <p>Katalog sumber titik IceCube dirujuk ke publikasi terbaru.</p>
   <h4>Keterkaitan</h4>
-  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; dari Bab 11.C ke Bab 11.E.</p>
+  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; IceCube Collaboration (2018; 2022; 2023); dari Bab 11.C ke Bab 11.E.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyingkirkan kandidat sumber neutrino hanya karena tidak terlihat terang pada sinar gamma TeV.</p>
   </details>
@@ -1231,7 +1231,7 @@
   <h4>Batas Cakupan</h4>
   <p>Peta neutrino PeVatron LHAASO dibahas pada Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; dari Bab 11.D.</p>
+  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; IceCube Collaboration (2018; 2022; 2023); dari Bab 11.D.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap seluruh fluks neutrino difus energi tinggi berasal 100% dari sumber di luar Galaksi.</p>
   </details>
@@ -1278,7 +1278,7 @@
   <h4>Batas Cakupan</h4>
   <p>Detail instrumen LHAASO telah dibahas pada Bab 5.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; dari Bab 12.A ke Bab 12.C.</p>
+  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; LHAASO Collaboration (2021); dari Bab 12.A ke Bab 12.C.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan semua sumber gamma 100 TeV otomatis merupakan akselerator proton.</p>
   </details>
@@ -1297,7 +1297,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Proton berenergi 10^20 eV akan kehilangan sebagian besar energinya dalam jarak kurang dari 100 Mpc dan mengubahnya menjadi neutrino cosmogenic energi EeV (10^18 eV). Latihan: Bagaimana pemulihan komposisi inti berat (nitrogen hingga besi) di data Pierre Auger memengaruhi prediksi neutrino GZK? Jawaban: Menurunkan fluks neutrino EeV karena energi per nukleon E/A jauh di bawah ambang GZK.</p>
   <h4>Batas Cakupan</h4>
-  <p>Teknik deteksi radio EeV dibahas di Bab 15.</p>
+  <p>Teknik deteksi radio EeV dibahas di Bab 14.</p>
   <h4>Keterkaitan</h4>
   <p>Gaisser, Engel, dan Resconi (2016), Bab 15-16; dari Bab 12.B ke Bab 12.D.</p>
   <h4>Kesalahan umum</h4>
@@ -1367,7 +1367,7 @@
   <h4>Batas Cakupan</h4>
   <p>Protokol NTP/PTP perangkat keras tidak dirinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; lanjut ke Bab 13.B.</p>
+  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; LIGO/Virgo/Fermi/INTEGRAL (2017); IceCube Collaboration (2018); lanjut ke Bab 13.B.</p>
   <h4>Kesalahan umum</h4>
   <p>Mencampuradukkan waktu lokal, UTC, dan GPS dalam satu tabel pencocokan event.</p>
   </details>
@@ -1388,7 +1388,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pengembangan pipeline ML klasifikasi glitch dirujuk ke kolaborasi LIGO.</p>
   <h4>Keterkaitan</h4>
-  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; dari Bab 13.A ke Bab 13.C.</p>
+  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; LIGO/Virgo/Fermi/INTEGRAL (2017); IceCube Collaboration (2018); dari Bab 13.A ke Bab 13.C.</p>
   <h4>Kesalahan umum</h4>
   <p>Tidak memiliki mekanisme penarikan balik (retraction) otomatis saat sinyal awal ternyata gangguan instrumen.</p>
   </details>
@@ -1409,7 +1409,7 @@
   <h4>Batas Cakupan</h4>
   <p>Arsitektur cloud broker berada di luar cakupan bab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; dari Bab 13.B ke Bab 13.D.</p>
+  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; LIGO/Virgo/Fermi/INTEGRAL (2017); IceCube Collaboration (2018); dari Bab 13.B ke Bab 13.D.</p>
   <h4>Kesalahan umum</h4>
   <p>Mencoba menginspeksi seluruh alert optik di dalam kotak 100 derajat persegi secara manual.</p>
   </details>
@@ -1430,7 +1430,7 @@
   <h4>Batas Cakupan</h4>
   <p>Penjadwalan dinamis multi-teleskop dibahas singkat.</p>
   <h4>Keterkaitan</h4>
-  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; dari Bab 13.C ke Bab 13.E.</p>
+  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; LIGO/Virgo/Fermi/INTEGRAL (2017); IceCube Collaboration (2018); dari Bab 13.C ke Bab 13.E.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengandalkan satu observatorium tunggal untuk merespons event GW acak.</p>
   </details>
@@ -1451,7 +1451,7 @@
   <h4>Batas Cakupan</h4>
   <p>Manajemen database big data tidak dirinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; dari Bab 13.D.</p>
+  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; LIGO/Virgo/Fermi/INTEGRAL (2017); IceCube Collaboration (2018); dari Bab 13.D.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghapus atau tidak mengarsipkan data sub-ambang lama yang kelak dibutuhkan pencarian gabungan.</p>
   </details>
@@ -1587,7 +1587,7 @@
   <h4>Batas Cakupan</h4>
   <p>Jadwal konstruksi spesifik di luar lingkup buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; lanjut ke Bab 15.B.</p>
+  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; IceCube Collaboration (2022; 2023); LHAASO Collaboration (2021); lanjut ke Bab 15.B.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap volume 8x lebih besar otomatis membutuhkan jumlah DOM 8x lebih banyak (jarak antar-string diperlebar untuk energi tinggi).</p>
   </details>
@@ -1608,7 +1608,7 @@
   <h4>Batas Cakupan</h4>
   <p>Detail desain optik Davies-Cotton tidak dirinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; dari Bab 15.A ke Bab 15.C.</p>
+  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; IceCube Collaboration (2022; 2023); LHAASO Collaboration (2021); dari Bab 15.A ke Bab 15.C.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira seluruh teleskop CTAO memiliki diameter cermin dan bidang pandang yang sama.</p>
   </details>
@@ -1629,7 +1629,7 @@
   <h4>Batas Cakupan</h4>
   <p>Detail teknis suspensi kriogenik ET dirujuk ke rumpun Relativitas Umum.</p>
   <h4>Keterkaitan</h4>
-  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; dari Bab 15.B ke Bab 15.D.</p>
+  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; IceCube Collaboration (2022; 2023); LHAASO Collaboration (2021); dari Bab 15.B ke Bab 15.D.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira detektor GW masa depan hanya mengamati event sesudah merger selesai.</p>
   </details>
@@ -1650,7 +1650,7 @@
   <h4>Batas Cakupan</h4>
   <p>Kurva jadwal survei resmi dirujuk ke dokumentasi Rubin.</p>
   <h4>Keterkaitan</h4>
-  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; dari Bab 15.C ke Bab 15.E.</p>
+  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; IceCube Collaboration (2022; 2023); LHAASO Collaboration (2021); dari Bab 15.C ke Bab 15.E.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira LSST hanya cocok untuk survei rutin tanpa kemampuan merespons alert ToO.</p>
   </details>
@@ -1671,7 +1671,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pindah ke sintesis dan daftar periksa di Bab 16-18.</p>
   <h4>Keterkaitan</h4>
-  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; dari Bab 15.D.</p>
+  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; IceCube Collaboration (2022; 2023); LHAASO Collaboration (2021); dari Bab 15.D.</p>
   <h4>Kesalahan umum</h4>
   <p>Merancang observatorium baru secara terisolasi tanpa protokol interoperabilitas alert.</p>
   </details>
@@ -1760,7 +1760,7 @@
   <h4>Batas Cakupan</h4>
   <p>Fisika nuklir padat QCD dirujuk ke cabang Fisika Nuklir.</p>
   <h4>Keterkaitan</h4>
-  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; dari Bab 16.C ke Bab 16.E.</p>
+  <p>Gaisser, Engel, dan Resconi (2016), Bab 18; LIGO/Virgo/Fermi/INTEGRAL (2017); dari Bab 16.C ke Bab 16.E.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira sinyal GW tunggal tanpa informasi kilonova memberi batas bawah yang sama ketatnya.</p>
   </details>
