@@ -36,7 +36,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Pastikan pemahaman dasar Lagrangian Dirac/Klein–Gordon dan notasi empat-vektor sebelum masuk ke Bab 2. 2. Gunakan <strong><code>v ≈ 246,22 GeV</code></strong> dan <strong><code>m_H ≈ 125,20 GeV</code></strong> sebagai angka rujukan tetap sepanjang buku.</p>
   <h4>Contoh &amp; latihan</h4><p>Dari penemuan bersejarah <strong>4 Juli 2012</strong> hingga Nobel Fisika <strong>2013</strong> (Englert &amp; Higgs), boson Higgs adalah kepingan terakhir yang melengkapi tabel partikel Model Standar! Latihan: berapa rasio <strong><code>m_H / m_t</code></strong> (massa Higgs terhadap quark top <code>~172,6 GeV</code>)? Jawaban: <strong><code>~0,725</code></strong> (<code>m_t</code> lebih berat daripada Higgs!).</p>
   <h4>Batas Cakupan</h4><p>Hanya menetapkan batas cakupan seri rumpun Teori Kuantum Medan.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan teori gauge QFT ke eksperimen collider modern di Bab 9–14.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan teori gauge QFT ke eksperimen collider modern di Bab 9–12.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan massa Higgs (<code>125 GeV</code>) dengan nilai ekspektasi vakum <code>v</code> (<code>246 GeV</code>).</p>
   </details>
   <details>
@@ -96,13 +96,13 @@
   <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah peta lima pilar pembelajaran sektor higgs.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan struktur logis Buku 41 dari teori simetri hingga pencarian fisika baru.</p>
-  <h4>Poin bahasan</h4><p>Lima pilar besar: <strong>(1) Simetri &amp; <code>BEH</code></strong> (<code>Bab 1–4</code>: mengapa <code>W, Z, f</code> bermassa); <strong>(2) Presisi &amp; Flavor</strong> (<code>Bab 5–7</code>: <code>S, T, U</code>, <em>Yukawa</em>, <code>CKM</code>); <strong>(3) Unitaritas &amp; Energi Tinggi</strong> (<code>Bab 8</code>: <em>Equivalence Theorem</em> &amp; <code>VBS</code>); <strong>(4) Fenomenologi <code>LHC 125 GeV</code></strong> (<code>Bab 9–14</code>: produksi, peluruhan, <em>kappa framework</em>, penemuan 2012); dan <strong>(5) Masalah Terbuka &amp; <code>BSM</code></strong> (<code>Bab 15–16</code>: hierarki, stabilitas vakum, <em>2HDM/SUSY</em>).</p>
+  <h4>Poin bahasan</h4><p>Lima pilar besar: <strong>(1) Simetri &amp; <code>BEH</code></strong> (<code>Bab 1–4</code>: mengapa <code>W, Z, f</code> bermassa); <strong>(2) Presisi &amp; Flavor</strong> (<code>Bab 5–7</code>: <code>S, T, U</code>, <em>Yukawa</em>, <code>CKM</code>); <strong>(3) Unitaritas &amp; Energi Tinggi</strong> (<code>Bab 8</code>: <em>Equivalence Theorem</em> &amp; <code>VBS</code>); <strong>(4) Fenomenologi <code>LHC 125 GeV</code></strong> (<code>Bab 9–12</code>: produksi, peluruhan, <em>kappa framework</em>, penemuan 2012); dan <strong>(5) Masalah Terbuka &amp; <code>BSM</code></strong> (<code>Bab 13–15</code>: hierarki, stabilitas vakum, <em>2HDM/SUSY</em>).</p>
   <h4>Definisi &amp; notasi</h4><p>Peta navigasi utama: <strong>Teori (<code>1–8</code>) → Eksperimen <code>LHC</code> (<code>9–14</code>) → Fisika Baru (<code>15–16</code>) → Latihan &amp; Glosarium (<code>17–18</code>)</strong> (PDG, 2025).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pahami bahwa setiap parameter yang diukur di Pilar 4 (<code>m_H, κ_t, κ_V, λ₃</code>) langsung menguji konsistensi Pilar 1–2 dan membatasi Pilar 5! 2. Gunakan pilar ini untuk memilih bab prioritas sesuai latar belakang pembaca.</p>
-  <h4>Contoh &amp; latihan</h4><p>Keberadaan satu angka tunggal <strong><code>m_H = 125,20 GeV</code></strong> menautkan seluruh lima pilar tersebut — mulai dari <code>λ = 0,129</code> hingga nasib stabilitas vakum alam semesta pada skala <code>10¹¹ GeV</code>! Latihan: di pilar mana pertanyaan <code>&#x27;mengapa m_H tidak meledak ke skala Planck?&#x27;</code> dibahas? Jawaban: <strong>Pilar 5 (Bab 15 — Masalah Hierarki)</strong>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Keberadaan satu angka tunggal <strong><code>m_H = 125,20 GeV</code></strong> menautkan seluruh lima pilar tersebut — mulai dari <code>λ = 0,129</code> hingga nasib stabilitas vakum alam semesta pada skala <code>10¹¹ GeV</code>! Latihan: di pilar mana pertanyaan <code>&#x27;mengapa m_H tidak meledak ke skala Planck?&#x27;</code> dibahas? Jawaban: <strong>Pilar 5 (Bab 13 — Masalah Hierarki)</strong>.</p>
   <h4>Batas Cakupan</h4><p>Hanya sebagai peta navigasi awal pembaca.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan seluruh alur Bab 1 hingga Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Melompat langsung ke rumus <code>BSM</code> Bab 16 tanpa menguasai <code>ρ = 1</code> dan simetri <em>custodial</em> di Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Melompat langsung ke rumus <code>BSM</code> Bab 15 tanpa menguasai <code>ρ = 1</code> dan simetri <em>custodial</em> di Bab 4.</p>
   </details>
 </details>
 <details>
@@ -154,10 +154,10 @@
   <h4>Tujuan</h4><p>Memahami alasan pion di alam semesta memiliki massa sangat kecil tapi tidak persis nol.</p>
   <h4>Poin bahasan</h4><p>Di dalam <code>QCD</code>, dua quark ringan <code>u, d</code> memiliki simetri kiral aproksimasi <strong><code>SU(2)_L × SU(2)_R</code> (<code>dim = 6</code>)</strong> yang terpecah spontan oleh kondensat quark menjadi <strong><code>SU(2)_V</code> (<code>dim = 3</code>)</strong> → melahirkan <strong><code>3</code> boson Goldstone (<code>π⁺, π⁰, π⁻</code>)</strong>! Karena <code>m_u, m_d ≠ 0</code> sedikit merusak simetri secara <em>eksplisit</em>, ketiga pion mendapat massa kecil <strong><code>m_π ≈ 135–140 MeV</code></strong> (<strong><code>pNGB</code></strong>)!</p>
   <h4>Definisi &amp; notasi</h4><p>Pola <code>pNGB</code>: <strong>simetri global terpecah spontan + <em>explicit breaking</em> kecil ⇒ massa ringan terlindungi (<code>m_π ≪ m_p</code>)!</strong> (Schwartz, 2014).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Bandingkan skala massa pion (<code>~139 MeV</code>) terhadap massa hadron lain seperti rho (<code>m_ρ ≈ 775 MeV</code>) atau proton (<code>938 MeV</code>). 2. Catat bagaimana konsep <code>pNGB</code> juga dipakai pada model <strong>Composite Higgs</strong> modern (Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Bandingkan skala massa pion (<code>~139 MeV</code>) terhadap massa hadron lain seperti rho (<code>m_ρ ≈ 775 MeV</code>) atau proton (<code>938 MeV</code>). 2. Catat bagaimana konsep <code>pNGB</code> juga dipakai pada model <strong>Composite Higgs</strong> modern (Bab 15).</p>
   <h4>Contoh &amp; latihan</h4><p>Rumus <strong>Gell-Mann–Oakes–Renner</strong> membuktikan <strong><code>m_π² ∝ (m_u + m_d) Λ_QCD</code></strong>: bila massa quark tepat nol, pion langsung menjadi persis tak bermassa! Latihan: mengapa <code>π⁺</code> bukan &#x27;boson Goldstone yang dimakan&#x27; oleh <code>W⁺</code> di Model Standar? Jawaban: karena <code>m_W</code> terutama berasal dari <strong><code>v = 246 GeV</code></strong>, jauh melampaui <strong><code>f_π ≈ 92 MeV</code></strong> (~<code>2.700×</code> lebih kecil!).</p>
   <h4>Batas Cakupan</h4><p>Menjelaskan konteks fisis <code>pNGB</code> secara ringkas.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan <code>QCD</code> ke hipotesis <em>Composite Higgs</em> (Bab 16).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan <code>QCD</code> ke hipotesis <em>Composite Higgs</em> (Bab 15).</p>
   <h4>Kesalahan umum</h4><p>Mengira kondensat <code>QCD</code> sudah cukup memberi massa <code>80 GeV</code> bagi boson <code>W</code>.</p>
   </details>
   <details>
@@ -295,7 +295,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung <strong><code>ρ</code></strong> untuk representasi skalar umum ber-isospin <code>T</code> dan hipermuatan <code>Y</code>: <strong><code>ρ = [∑ (T(T+1) − Y²) v_i²] / [∑ 2 Y² v_i²]</code></strong>. 2. Uji rumus untuk <strong>doublet (<code>T = ½, Y = ½</code>)</strong> → <strong><code>(¾ − ¼) / (2 × ¼) = ½ / ½ = 1</code></strong>!</p>
   <h4>Contoh &amp; latihan</h4><p>Seandainya alam memakai <strong>triplet Higgs</strong> (<code>T = 1, Y = 0</code> atau <code>Y = 1</code>), nilai <strong><code>ρ</code></strong> akan menjadi <strong><code>2</code></strong> atau <strong><code>½</code></strong> — langsung gugur oleh presisi <strong><code>ρ ≈ 1,0004</code></strong>! Latihan: mengapa <code>ρ</code> menyimpang sedikit (<code>+0,0004</code>!) dari <code>1</code> pada tingkat <code>1-loop</code>? Jawaban: oleh <strong>massa quark top berat (<code>m_t ≫ m_b</code>)</strong> yang merusak simetri <code>SU(2)_C</code>!</p>
   <h4>Batas Cakupan</h4><p>Kajian simetri <em>custodial</em>; koreksi <code>Δρ ∝ m_t²</code> dibahas di Bab 5.</p>
-  <h4>Keterkaitan</h4><p>Membatasi tegas model <em>beyond the Standard Model</em> (<code>BSM</code>) multi-Higgs di Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Membatasi tegas model <em>beyond the Standard Model</em> (<code>BSM</code>) multi-Higgs di Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Mengira <code>ρ = 1</code> hanya berlaku kebetulan untuk angka <code>g</code> dan <code>g&#x27;</code> tertentu.</p>
   </details>
   <details>
@@ -338,7 +338,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung kontribusi <code>ΔS</code> dan <code>ΔT</code> dari model <code>BSM</code> yang diusulkan. 2. Plot pada bidang <strong><code>(S, T)</code></strong> terhadap elips kepercayaan <strong><code>95% CL</code></strong> data <em>global electroweak fit</em> (<code>GFitter</code>/<code>PDG</code>): bila jatuh di luar elips, model langsung gugur!</p>
   <h4>Contoh &amp; latihan</h4><p>Model <strong><code>Technicolor</code></strong> klasik memprediksi <strong><code>ΔS ≈ +1</code> hingga <code>+2</code></strong> — langsung <strong>dihancurkan oleh data <code>LEP</code></strong> yang membatasi <code>|S| &lt; 0,15</code>! Latihan: parameter oblik mana yang paling kuat terpengaruh oleh pasangan doublet fermion baru bermassa jauh berbeda (<code>m_1 ≫ m_2</code>)? Jawaban: <strong><code>T</code> (<code>∝ (m_1 − m_2)²</code>)</strong>!</p>
   <h4>Batas Cakupan</h4><p>Berfokus pada definisi konseptual &amp; uji saring elips <code>(S, T)</code>.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan data presisi <code>LEP/LHC</code> ke saringan model <code>BSM</code> di Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan data presisi <code>LEP/LHC</code> ke saringan model <code>BSM</code> di Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Mengira elips <code>(S, T)</code> hanya menguji sektor Higgs tanpa sensitif terhadap partikel berat lain.</p>
   </details>
   <details>
@@ -364,7 +364,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Evaluasi <strong><code>β</code>-fungsi satu-loop</strong>: <code>b₂ = −19/6</code> (negatif → turun) dan <code>b₁ = +41/10</code> (positif → naik). 2. Perhatikan titik temu pendekatan <code>g₁, g₂, g₃</code> di sekitar <strong><code>10¹⁵–10¹⁶ GeV</code></strong> (motivasi <strong>Grand Unified Theory / <code>GUT</code></strong>!).</p>
   <h4>Contoh &amp; latihan</h4><p>Pengukuran <em>parity violation</em> di atom <strong><code>Cesium</code></strong> (energi rendah) bersama uji <strong><code>Z</code>-pole <code>LEP</code></strong> (<code>91 GeV</code>) telah <strong>memverifikasi <em>running</em> <code>sin² θ_W</code></strong> secara langsung! Latihan: mengapa <code>SU(3)_c</code> (<code>QCD</code>) jauh lebih cepat mengecil di energi tinggi dibanding <code>SU(2)_L</code>? Jawaban: jumlah generator non-Abelian gluon (<code>8</code>) jauh lebih besar (<code>b₃ = −7</code>).</p>
   <h4>Batas Cakupan</h4><p>Pengantar <em>RGE</em> sektor elektrolemah; <em>RGE</em> kopling kuartik <strong><code>λ(μ)</code></strong> dibahas lengkap di Bab 15.</p>
-  <h4>Keterkaitan</h4><p>Pijakan menuju analisis stabilitas vakum alam semesta pada Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Pijakan menuju analisis stabilitas vakum alam semesta pada Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Menganggap <code>sin² θ_W</code> bernilai konstan tetap <code>0,231</code> di semua skala energi dari <code>eV</code> hingga <code>TeV</code>.</p>
   </details>
   <details>
@@ -375,7 +375,7 @@
   <h4>Poin bahasan</h4><p>Seluruh pengukuran dari <code>LEP</code>, <code>SLC</code>, <code>Tevatron</code>, dan <code>LHC</code> — mulai dari lebar peluruhan <code>Z</code>, asimetri maju-mundur, <code>m_W</code>, <code>m_t</code>, hingga <strong><code>m_H</code></strong> — diuji bersama dalam <strong>satu <em>fit</em> <code>χ²</code> global</strong>. Hasilnya: <strong>Model Standar konsisten sempurna</strong> tanpa satu pun deviasi <code>&gt; 3 σ</code> di sektor elektrolemah murni!</p>
   <h4>Definisi &amp; notasi</h4><p>Kesimpulan empiris <code>PDG</code>: <strong>tidak ada celah besar di sektor <code>EWSB</code> hingga skala <code>~TeV</code></strong>, sehingga pencarian fisika baru wajib makin presisi! (PDG, 2025).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Evaluasi <strong><code>χ² / dof</code></strong>: angka ideal mendekati <strong><code>~1,0</code></strong>. 2. Periksa observabel mana yang memiliki tarikan (<code>pull</code>) terbesar untuk menjadi fokus riset <em>High-Luminosity LHC</em>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kesuksesan luar biasa <em>global EW fit</em> adalah <strong>salah satu prestasi puncak sains manusia</strong>, meski masih menyisakan misteri besar di luar Model Standar (<em>dark matter</em>, massa neutrino, hierarki massa Higgs — Bab 15–16)! Latihan: apakah <em>fit</em> sempurna di skala <code>100 GeV</code> membuktikan tak ada fisika baru pada <code>10 TeV</code>? Jawaban: <strong>tidak</strong> — efek partikel berat <strong><code>M</code></strong> teredam sebagai <strong><code>(m_Z / M)²</code></strong> (<em>decoupling theorem</em>!).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kesuksesan luar biasa <em>global EW fit</em> adalah <strong>salah satu prestasi puncak sains manusia</strong>, meski masih menyisakan misteri besar di luar Model Standar (<em>dark matter</em>, massa neutrino, hierarki massa Higgs — Bab 13–15)! Latihan: apakah <em>fit</em> sempurna di skala <code>100 GeV</code> membuktikan tak ada fisika baru pada <code>10 TeV</code>? Jawaban: <strong>tidak</strong> — efek partikel berat <strong><code>M</code></strong> teredam sebagai <strong><code>(m_Z / M)²</code></strong> (<em>decoupling theorem</em>!).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 5 sebelum masuk ke mekanisme massa fermion <code>Yukawa</code> pada Bab 6.</p>
   <h4>Keterkaitan</h4><p>Menghantar langsung ke interaksi <code>Yukawa</code> dan spektrum massa fermion di Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan ketiadaan penyimpangan di <code>LEP</code> membuktikan Model Standar adalah teori akhir segalanya.</p>
@@ -407,7 +407,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Verifikasi cek hipermuatan quark <code>u_R</code> (<code>Y = +⅔</code>), <code>Q_L</code> (<code>Y = +⅙</code>): <code>−⅙ + (−½) + ⅔ = 0</code> — <strong>sah!</strong> 2. Pastikan <code>Φ̃</code> benar memberi massa pada komponen atas doublet <code>Q_L = (u_L, d_L)ᵀ</code>.</p>
   <h4>Contoh &amp; latihan</h4><p>Keajaiban unik grup <strong><code>SU(2)</code></strong> adalah representasi <code>2</code> dan <code>2*</code> saling <strong>ekuivalen</strong> (<code>i σ₂</code>!) — karena itulah <strong>Model Standar cukup memakai <code>1</code> doublet Higgs saja</strong> (berbeda dengan <strong><code>SUSY/MSSM</code></strong> yang wajib memakai <code>2</code> doublet <code>H_u, H_d</code>!). Latihan: mengapa <code>Φ*</code> saja tanpa <code>i σ₂</code> gagal bertransformasi seperti <code>Φ</code> di <code>SU(2)</code>? Jawaban: karena <code>i σ₂ (τᵃ)* (−i σ₂) = −τᵃ</code> diperlukan untuk membalik urutan matriks Pauli!</p>
   <h4>Batas Cakupan</h4><p>Menjelaskan keunikan <em>one-Higgs-doublet</em> pada Model Standar.</p>
-  <h4>Keterkaitan</h4><p>Berpasangan dengan <code>2HDM/MSSM</code> pada Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Berpasangan dengan <code>2HDM/MSSM</code> pada Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Mengira quark <em>up</em> dan <em>down</em> wajib memiliki dua boson Higgs terpisah di dalam Model Standar.</p>
   </details>
   <details>
@@ -433,7 +433,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Cek dimensi massa operator <strong><code>(L̄ Φ̃)(Φ̃ᵀ L^c)</code></strong>: <code>3/2 + 1 + 1 + 3/2 = 5</code> (butuh pembagi skala baru <strong><code>Λ = M_R</code>!</strong>). 2. Bandingkan skala <code>m_ν ~ 0,05 eV</code> terhadap <code>m_t ~ 173 GeV</code> (selisih <strong><code>&gt; 12</code> orde besaran!</strong>).</p>
   <h4>Contoh &amp; latihan</h4><p>Penemuan massa neutrino adalah <strong>bukti laboratorium paling tegas pertama bahwa Model Standar <em>belum lengkap</em>!</strong> Latihan: apakah massa neutrino Majorana melanggar kekekalan <strong>bilangan lepton <code>L</code></strong>? Jawaban: <strong>ya</strong>, sebesar <strong><code>ΔL = 2</code></strong> (diuji oleh eksperimen peluruhan <em>neutrinoless double beta decay</em>!).</p>
   <h4>Batas Cakupan</h4><p>Pengantar singkat antarmuka sektor Higgs ke fisika neutrino; osilasi neutrino penuh ada di Fisika Partikel.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan salah satu motivasi utama fisika baru di Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan salah satu motivasi utama fisika baru di Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Mengira neutrino mendapat massa Dirac biasa <code>y_ν ~ 10⁻¹³</code> sudah menjadi penjelasan final yang memuaskan.</p>
   </details>
   <details>
@@ -441,12 +441,12 @@
   <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah keterbatasan nilai ekstrem: <code>y_t ≈ 1</code> dan efeknya pada vakum.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyadari peran raksasa quark top sebagai penentu stabilitas potensial Higgs.</p>
-  <h4>Poin bahasan</h4><p>Dari seluruh fermion, hanya <strong>quark top</strong> yang memiliki <strong><code>y_t ≈ 1</code></strong>! Besaran raksasa inilah yang membuat <strong>quark top mendominasi hampir seluruh produksi Higgs di LHC (<code>gg → H</code>)</strong>, <strong>mendominasi koreksi <code>m_t²</code> pada <code>Δρ</code></strong>, dan <strong>menarik kopling diri Higgs <code>λ(μ)</code> ke arah negatif pada energi sangat tinggi</strong> (Bab 15)!</p>
+  <h4>Poin bahasan</h4><p>Dari seluruh fermion, hanya <strong>quark top</strong> yang memiliki <strong><code>y_t ≈ 1</code></strong>! Besaran raksasa inilah yang membuat <strong>quark top mendominasi hampir seluruh produksi Higgs di LHC (<code>gg → H</code>)</strong>, <strong>mendominasi koreksi <code>m_t²</code> pada <code>Δρ</code></strong>, dan <strong>menarik kopling diri Higgs <code>λ(μ)</code> ke arah negatif pada energi sangat tinggi</strong> (Bab 14)!</p>
   <h4>Definisi &amp; notasi</h4><p>Peta dominasi <code>top</code>: <strong><code>y_t ≈ 0,99</code> → menyumbang <code>&gt; 90%</code> koreksi fermion pada <code>RGE</code> Higgs <code>λ(μ)</code>!</strong> (Schwartz, 2014).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung rasio <strong><code>y_t⁴ / y_b⁴</code></strong>: <code>(0,99 / 0,024)⁴ ≈ 3 × 10⁶</code>! 2. Catat bahwa <code>y_t</code> masuk berlawanan tanda terhadap <code>λ</code> di persamaan <code>RGE</code> Higgs (efek <em>fermion loop</em> negatif!).</p>
-  <h4>Contoh &amp; latihan</h4><p>Kombinasi tepat <strong><code>m_t ≈ 172,6 GeV</code></strong> dan <strong><code>m_H ≈ 125,2 GeV</code></strong> menempatkan alam semesta kita tepat di <strong>zona metastabil</strong> yang amat dramatis (Bab 15)! Latihan: bagaimana pengaruh sedikit kenaikan <code>m_t</code> (<code>+2 GeV</code>) terhadap stabilitas vakum? Jawaban: mempercepat <strong><code>λ(μ)</code></strong> turun melewati nol ke arah ketidakstabilan!</p>
+  <h4>Contoh &amp; latihan</h4><p>Kombinasi tepat <strong><code>m_t ≈ 172,6 GeV</code></strong> dan <strong><code>m_H ≈ 125,2 GeV</code></strong> menempatkan alam semesta kita tepat di <strong>zona metastabil</strong> yang amat dramatis (Bab 14)! Latihan: bagaimana pengaruh sedikit kenaikan <code>m_t</code> (<code>+2 GeV</code>) terhadap stabilitas vakum? Jawaban: mempercepat <strong><code>λ(μ)</code></strong> turun melewati nol ke arah ketidakstabilan!</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 6 sebelum masuk ke pencampuran flavor <code>CKM</code> pada Bab 7.</p>
-  <h4>Keterkaitan</h4><p>Pijakan menuju stabilitas vakum (Bab 15) dan produksi <code>ggF</code> (Bab 9).</p>
+  <h4>Keterkaitan</h4><p>Pijakan menuju stabilitas vakum (Bab 14) dan produksi <code>ggF</code> (Bab 9).</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan peran quark top saat mengevaluasi koreksi <em>loop</em> pada potensial Higgs.</p>
   </details>
 </details>
@@ -502,7 +502,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Bagi persamaan ortogonalitas dengan <strong><code>V_cd V_cb*</code></strong> agar alas segitiga terletak di <code>(0, 0)</code> hingga <code>(1, 0)</code> dan puncak di <strong><code>(ρ̄, η̄)</code></strong>. 2. Periksa kecocokan seluruh sudut <strong><code>(α, β, γ)</code></strong> hasil pabrik meson-<code>B</code> (<code>Belle, BaBar, LHCb</code>).</p>
   <h4>Contoh &amp; latihan</h4><p>Pengukuran <strong><code>β</code></strong> dari peluruhan <strong><code>B⁰ → J/ψ K_S</code></strong> cocok presisi dengan puncak <code>(ρ̄, η̄)</code> dari sisi segitiga — membuktikan bahwa <strong>pelanggaran <code>CP</code> yang terukur di lab berasal dari <code>1</code> fase Higgs–Yukawa!</strong> Latihan: apakah <code>J ≈ 3 × 10⁻⁵</code> sudah cukup untuk menjelaskan berlimpahnya materi dibanding antimateri di alam semesta (<em>baryogenesis</em>)? Jawaban: <strong>tidak</strong> — kurang sekitar <strong><code>10</code> orde besaran!</strong></p>
   <h4>Batas Cakupan</h4><p>Ringkasan uji <em>flavor</em> terkait sektor Yukawa.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan ke isu <code>baryogenesis</code> di Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke isu <code>baryogenesis</code> di Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Mengira asal-usul <em>matter–antimatter asymmetry</em> alam semesta sudah terpecahkan tuntas oleh fase <code>δ_CKM</code>.</p>
   </details>
   <details>
@@ -545,7 +545,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung amplitudo <code>s</code>-wave dari <code>ℳ = −2λ</code> (<code>a₀ = ℳ / 16π</code> — dengan faktor identik yang tepat!). 2. Terapkan syarat <strong><code>|Re a₀| ≤ ½</code></strong> untuk mengunci batas atas <strong><code>λ</code></strong> dan <strong><code>m_H = √(2λ) v</code></strong>.</p>
   <h4>Contoh &amp; latihan</h4><p>Fakta bahwa massa Higgs terukur <strong><code>m_H = 125,2 GeV</code></strong> berada <strong>jauh di bawah batas <code>710 GeV</code></strong> memastikan sektor <code>EWSB</code> berada pada rezim <strong>perturbatif lemah yang sangat stabil</strong>! Latihan: berapa nilai <strong><code>λ</code></strong> pada batas <code>m_H = 710 GeV</code>? Jawaban: <strong><code>λ = 710² / (2 × 246²) ≈ 4,16</code></strong> (mendekati batas perturbasi!).</p>
   <h4>Batas Cakupan</h4><p>Analisis <em>tree-level</em> unitaritas parsial <em>s-wave</em>.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi argumen Bab 1C dan memotivasi batas <em>triviality</em> Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi argumen Bab 1C dan memotivasi batas <em>triviality</em> Bab 14C.</p>
   <h4>Kesalahan umum</h4><p>Mengira batas <code>125 GeV</code> diturunkan langsung dari syarat unitaritas (unitaritas hanya membatasi <code>≲ 1 TeV</code>).</p>
   </details>
   <details>
@@ -765,7 +765,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan saluran <strong><code>H → γγ</code></strong> dan <strong><code>H → ZZ* → 4ℓ</code></strong> secara gabungan karena keduanya merekonstruksi penuh energi seluruh produk peluruhan. 2. Perhatikan mengapa ketidakpastian <strong><code>m_H</code></strong> sudah bukan penghambat utama stabilitas vakum (yang justru dibatasi ketidakpastian <strong><code>m_t</code></strong>!).</p>
   <h4>Contoh &amp; latihan</h4><p>Presisi <strong><code>m_H</code></strong> kini sudah lebih baik dari <strong><code>0,1%</code></strong>, membuat <strong><code>λ(m_Z)</code></strong> terkunci sangat rapat dalam analisis <em>running</em> energi tinggi (Bab 15)! Latihan: mengapa <code>H → WW* → ℓνℓν</code> tidak dipakai untuk mengukur massa <code>m_H</code> presisi? Jawaban: dua neutrino menghilang membawa energi tak terukur sehingga puncak massanya amat lebar!</p>
   <h4>Batas Cakupan</h4><p>Menyajikan angka resmi terkini beserta konteks sumber.</p>
-  <h4>Keterkaitan</h4><p>Digunakan langsung pada perhitungan stabilitas vakum di Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Digunakan langsung pada perhitungan stabilitas vakum di Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Mencampur nilai massa Higgs <code>125,20 GeV</code> dengan ketidakpastian pengukuran <code>m_t</code> (<code>~0,3 GeV</code>).</p>
   </details>
   <details>
@@ -834,7 +834,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Pahami bahwa efek <strong><code>dim-6</code></strong> umumnya berskala <strong><code>(v / Λ)²</code></strong> atau <strong><code>(E / Λ)²</code></strong> (tumbuh tajam di ekor energi tinggi <code>p_T</code>!). 2. Satukan data <strong><code>LEP</code>, <code>Higgs LHC</code>, <code>top quark</code>, dan <code>VBS</code></strong> dalam satu <em>global <code>SMEFT</code> fit</em>!</p>
   <h4>Contoh &amp; latihan</h4><p>Dalam <strong><code>SMEFT</code></strong>, pengukuran <strong><code>p_T</code> Higgs tinggi</strong> (<code>&gt; 400 GeV</code>) dan <strong><code>VBS</code></strong> jauh lebih peka terhadap skala baru <strong><code>Λ</code></strong> dibandingkan pengukuran laju total saja! Latihan: jika <code>c_i ≈ 1</code> dan batas eksperimen membatasi <code>|c_i| v² / Λ² &lt; 0,04</code>, berapa batas bawah skala energi baru <strong><code>Λ</code></strong>? Jawaban: <strong><code>Λ &gt; v / √0,04 = 246 / 0,2 = 1,23 TeV</code>!</strong></p>
   <h4>Batas Cakupan</h4><p>Pengantar tingkat atas <em>SMEFT</em> (basis Warsaw); daftar lengkap <code>59</code> operator di luar cakupan.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan data presisi <code>LHC</code> ke batas pencarian <strong><code>BSM</code></strong> Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan data presisi <code>LHC</code> ke batas pencarian <strong><code>BSM</code></strong> Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Mengira operator <strong><code>dim-6</code></strong> hanya mengubah angka total laju tanpa menggeser bentuk distribusi momentum.</p>
   </details>
   <details>
@@ -877,7 +877,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung <strong><code>|δm_H²|</code></strong> untuk <strong><code>Λ = 1 TeV</code></strong>: <code>~0,038 × (10³)² ≈ (195 GeV)²</code> (masih <em>natural</em>!). 2. Hitung untuk <strong><code>Λ = 10¹⁹ GeV</code></strong>: membutuhkan pembatalan <strong><code>34</code> angka desimal tepat</strong> antara <code>m_bare²</code> dan <code>δm_H²</code>!</p>
   <h4>Contoh &amp; latihan</h4><p>Inilah <strong>masalah hierarki (<em>electroweak hierarchy problem</em>)</strong>: bukan kesalahan matematis renormalisasi, melainkan <strong>pertanyaan mengapa dua angka raksasa tak berhubungan saling membatalkan tepat hingga <code>10⁻³⁴</code></strong>! Latihan: mengapa massa elektron tidak mengalami divergensi kuadratik serupa? Jawaban: simetri kiral memaksa <strong><code>δm_e ∝ m_e ln(Λ / m_e)</code></strong> (hanya logaritmik!).</p>
   <h4>Batas Cakupan</h4><p>Berfokus pada pemahaman fisis <em>fine-tuning</em> dan kepekaan UV massa skalar.</p>
-  <h4>Keterkaitan</h4><p>Dasar motivasi seluruh model <strong><code>SUSY</code>, <em>Composite Higgs</em>, dan <em>Extra Dimensions</strong></em> pada Bab 14–16.</p>
+  <h4>Keterkaitan</h4><p>Dasar motivasi seluruh model <strong><code>SUSY</code>, <em>Composite Higgs</em>, dan <em>Extra Dimensions</strong></em> pada Bab 13B–13D dan Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Mengira divergensi kuadratik adalah kesalahan teknik regularisasi dimensional (sensitivitas fisik terhadap partikel berat nyata <code>M</code> tetap ada!).</p>
   </details>
   <details>
@@ -1066,8 +1066,8 @@
   <h4>Definisi &amp; notasi</h4><p>Pola sinergi: <strong>Presisi menyingkap <em>skala</em> fisika baru → Energi tinggi memproduksinya secara langsung!</strong> (PDG, 2025).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pahami pelajaran sejarah: <code>LEP</code> (presisi) memandu <code>Tevatron</code> &amp; <code>LHC</code> (energi tinggi) tepat menuju <code>m_t</code> dan <code>m_H</code>! 2. Gunakan <strong><code>SMEFT</code></strong> untuk menerjemahkan deviasi presisi menjadi target pencarian langsung.</p>
   <h4>Contoh &amp; latihan</h4><p>Sejarah berulang indah: sama seperti pelanggaran unitaritas Fermi menunjuk <code>W/Z</code>, dan <code>LEP</code> menunjuk <code>top/Higgs</code>, <strong>presisi Higgs masa depan adalah kompas terbaik abad ke-21!</strong> Latihan: bila <code>κ_Z</code> terukur menyimpang <strong><code>−1%</code></strong> dengan <code>5 σ</code> di pabrik Higgs, apa langkah eksperimen selanjutnya? Jawaban: membangun <em>energy-frontier collider</em> (<code>FCC-hh</code> / <em>muon collider</em>) di skala energi <strong><code>~1–10 TeV</code></strong>!</p>
-  <h4>Batas Cakupan</h4><p>Menutup Bab 15 sebelum latihan soal kuantitatif menyeluruh di Bab 16.</p>
-  <h4>Keterkaitan</h4><p>Jembatan menuju latihan terpadu Bab 16.</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 15 sebelum latihan soal kuantitatif menyeluruh di Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Jembatan menuju latihan terpadu Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Menganggap kedua strategi (energi tinggi vs presisi) saling menggantikan satu sama lain.</p>
   </details>
 </details>
@@ -1136,7 +1136,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Ubah <code>4,07 MeV = 4,07 × 10⁻³ GeV</code> sebelum membagi <code>ħ</code>. 2. Pastikan satuan <strong><code>σ</code> (<code>fb</code>) × <code>L</code> (<code>fb⁻¹</code>)</strong> langsung saling mencoret menjadi bilangan murni!</p>
   <h4>Contoh &amp; latihan</h4><p><strong>Penyelesaian:</strong> <strong>(a)</strong> <code>τ_H = 6,582×10⁻²⁵ / 4,07×10⁻³ ≈</code> <strong><code>1,62 × 10⁻²² s</code></strong>; <strong>(b)</strong> <code>N_HH = 31 × 3.000 =</code> <strong><code>93.000</code> pasangan <code>HH</code></strong> (bandingkan dengan <code>~165 juta</code> Higgs tunggal!); <strong>(c)</strong> <code>Λ = v / √(2 × 0,01) = 246,2 / 0,1414 ≈</code> <strong><code>1,74 TeV</code></strong>!</p>
   <h4>Batas Cakupan</h4><p>Latihan estimasi <em>back-of-the-envelope</em> khas fisikawan <em>collider</em>.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 16 sebelum glosarium dan rangkuman akhir Bab 17–18.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 15 sebelum glosarium dan rangkuman akhir Bab 17–18.</p>
   <h4>Kesalahan umum</h4><p>Mencampur satuan <code>pb</code> dan <code>fb⁻¹</code> tanpa faktor konversi <strong><code>1 pb = 1.000 fb</code></strong>.</p>
   </details>
 </details>
@@ -1232,7 +1232,7 @@
   <h4>Tujuan</h4><p>Saringan ringkas penguasaan inti mekanisme Higgs dan fenomenologi LHC.</p>
   <h4>Poin bahasan</h4><p>Pastikan <strong>10 poin</strong> ini mantap: <strong>(1)</strong> Mengapa suku massa <code>W/Z/f</code> melanggar <code>SU(2)_L × U(1)_Y</code>; <strong>(2)</strong> Teorema Goldstone (<code>N_GB = dim G − dim H</code>); <strong>(3)</strong> Bagaimana <code>3</code> Goldstone menjadi polaritas longitudinal <code>W⁺, W⁻, Z</code>; <strong>(4)</strong> Turunan <code>m_W = gv/2</code>, <code>m_Z = m_W/cos θ_W</code>, <code>m_γ = 0</code>; <strong>(5)</strong> Makna <strong><code>ρ = 1</code></strong> dan simetri <em>custodial</em>; <strong>(6)</strong> Kopling <em>Yukawa</em> (<code>y_t ≈ 1</code>) &amp; ketiadaan <code>FCNC</code> <em>tree-level</em>; <strong>(7)</strong> Asal <code>1</code> fase <code>CP</code> <code>CKM</code> (<code>N = 3</code>); <strong>(8)</strong> Teorema Ekuivalensi Goldstone &amp; unitaritas <code>W_L W_L</code>; <strong>(9)</strong> Produksi <code>ggF/VBF/VH/tt̄H</code> &amp; peluruhan <code>bb̄/WW*/γγ/ZZ*</code>; <strong>(10)</strong> Masalah hierarki &amp; vakum <em>metastable</em>!</p>
   <h4>Definisi &amp; notasi</h4><p>Tolok ukur ketuntasan: <strong>mampu menjelaskan tiap poin dalam <code>2–3</code> kalimat tanpa membuka catatan!</strong> (Schwartz, 2014).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Beri tanda pada poin yang masih ragu untuk ditinjau ulang di bab terkait. 2. Gunakan latihan Bab 16 sebagai uji akhir penguasaan numerik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Beri tanda pada poin yang masih ragu untuk ditinjau ulang di bab terkait. 2. Gunakan latihan Bab 15 sebagai uji akhir penguasaan numerik.</p>
   <h4>Contoh &amp; latihan</h4><p>Menguasai kesepuluh poin ini membuat Anda siap membaca <strong>ulasan resmi <code>PDG Status of Higgs Boson Physics</code></strong> dan makalah <code>ATLAS/CMS</code> terbaru! Latihan: poin mana yang menjadi penentu terbesar <em>ketelitian masa depan</em> <code>HL-LHC</code>? Jawaban: <strong>poin (9) (<code>κ_t, κ_V, κ_λ</code>) dan poin (10) (stabilitas vakum &amp; <code>BSM</code>)</strong>.</p>
   <h4>Batas Cakupan</h4><p>Panduan tinjauan akhir bagi pembaca.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan ke sintesis tiga pelajaran besar Bab 18C.</p>
