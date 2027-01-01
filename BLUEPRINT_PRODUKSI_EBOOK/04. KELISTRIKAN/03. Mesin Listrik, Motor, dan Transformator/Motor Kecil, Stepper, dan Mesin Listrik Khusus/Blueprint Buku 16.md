@@ -346,7 +346,7 @@
   <h4>Poin bahasan</h4><p>Model rotor sebagai sistem pegas torsi dengan konstanta k = N_r · T_h [S2]; lonjakan amplitudo ayunan rotor saat frekuensi pulsa mendekati f_n (umumnya 50–200 Hz) [S3]; efektivitas microstepping meredam efek loncatan [S4].</p>
   <h4>Definisi &amp; notasi</h4><p>Frekuensi resonansi mekanis alami f_n (Hz): titik saat eksitasi langkah bertepatan dengan periode ayunan bebas rotor.</p>
   <h4>Rumus &amp; prosedur</h4><p>f_n = [1 / (2π)] · √[(N_r · T_h) / J_total] (Hz).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk 17HS4401 tanpa beban (N_r = 50, T_h = 0,40 N·m, J_r = 5,4 × 10⁻⁶ kg·m²) [S5], kekakuan magnetik k = 50 × 0,40 = 20 N·m/rad. Frekuensi resonansi alami f_n = (1/2π) × √(20 / 5,4×10⁻⁶) = 306 Hz (tanpa beban). Bila ditambah inersia beban J_L = 4,5 × 10⁻⁵ kg·m², f_n turun menjadi 99,7 Hz (~30 rpm pada full step!). Latihan: Hitung f_n bila J_total = 2,0 × 10⁻⁵ kg·m².</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk 17HS4401 tanpa beban (N_r = 50, T_h = 0,40 N·m, J_r = 5,4 × 10⁻⁶ kg·m²) [S5], kekakuan magnetik k = 50 × 0,40 = 20 N·m/rad. Frekuensi resonansi alami f_n = (1/2π) × √(20 / 5,4×10⁻⁶) = 306 Hz (tanpa beban). Bila ditambah inersia beban J_L = 4,5 × 10⁻⁵ kg·m², f_n turun menjadi 100,3 Hz (~30 rpm pada full step!). Latihan: Hitung f_n bila J_total = 2,0 × 10⁻⁵ kg·m².</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas osilasi elastis sabuk timing belt panjang.</p>
   <h4>Keterkaitan</h4><p>Prasyarat: Subbab 3D. Menjelaskan mengapa Bab 8 (microstepping) sangat penting.</p>
   <h4>Kesalahan umum</h4><p>Menambah arus motor secara ekstrem saat motor bergetar di kecepatan rendah; hal itu justru menaikkan kekakuan pegas dan tidak selalu menghilangkan resonansi.</p>
@@ -880,7 +880,7 @@
   <h4>Poin bahasan</h4><p>Pemetaan pin: STEP → D3, DIR → D2, ENABLE → D8 (opsional), RST dijembatani ke SLP [S1]; kesamaan referensi GND antara logika 5 V dan suplai motor VMOT [S1]; pemasangan kapasitor 100 μF [S1].</p>
   <h4>Definisi &amp; notasi</h4><p>Common Ground: koneksi wajib antara GND mikrokontroler dan GND catu daya motor agar level sinyal logika terbaca akurat.</p>
   <h4>Rumus &amp; prosedur</h4><p>Urutan penyalaan uji aman: upload kode → sambungkan kabel motor → ukur V_ref (hanya VDD aktif) → nyalakan VMOT.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Rangkaian uji 1-sumbu menggunakan 17HS4401, A4988 (R100, V_ref = 0,80 V), PSU 12 V 3 A, dan Arduino Uno. Program mengirim 200 pulsa dengan jeda 2.000 μs menghasilkan tepat 1 putaran penuh (250 pulsa/s = 75 rpm pada full-step). Latihan: Hitung jeda mikrodetik antar pulsa untuk mencapai 120 rpm pada mode 1/4 step (800 pulsa/rev).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Rangkaian uji 1-sumbu menggunakan 17HS4401, A4988 (R100, V_ref = 0,80 V), PSU 12 V 3 A, dan Arduino Uno. Program mengirim 200 pulsa dengan durasi 2.000 μs HIGH dan 2.000 μs LOW (periode 4.000 μs) menghasilkan tepat 1 putaran penuh (250 pulsa/s = 75 rpm pada full-step). Latihan: Hitung jeda mikrodetik antar pulsa untuk mencapai 120 rpm pada mode 1/4 step (800 pulsa/rev).</p>
   <h4>Batas Cakupan</h4><p>Pastikan pin 3,3 V ESP32 kompatibel dengan logika VDD A4988 (rentang resmi 3,0–5,5 V) [S1].</p>
   <h4>Keterkaitan</h4><p>Prasyarat: Bab 6A dan 7D. Melandasi kode akselerasi Subbab 13B.</p>
   <h4>Kesalahan umum</h4><p>Membiarkan pin RST dan SLP mengambang (floating) sehingga IC A4988 tetap tertidur dan motor sama sekali tidak bergerak.</p>
